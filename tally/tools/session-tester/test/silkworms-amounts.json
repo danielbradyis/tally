@@ -1,0 +1,4 @@
+{
+ "o_amounts": { "tap": ["[data-opt=amounts]"], "note": "Audit item 5: different amounts, so three sides and each against the side without it." },
+ "__visit": ["o_amounts"]
+}

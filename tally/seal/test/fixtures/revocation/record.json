@@ -1,0 +1,23 @@
+{
+  "kind": "tally-plan",
+  "format": 1,
+  "program": {
+    "name": "Tally",
+    "version": "0.0-test"
+  },
+  "questionSet": {
+    "id": "revocation-test",
+    "version": "1"
+  },
+  "installation": "1XCFFVFS138Y0E1FZBFNY0CV",
+  "date": "2026-11-18",
+  "serial": 1,
+  "answers": {
+    "q1": "made-up answer"
+  },
+  "derived": {
+    "parts": [
+      "test"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+Choice: agree, for this dataset: site follows side exactly (all side A at site 1, all side B at site 2), so the effect of the programme cannot be separated from the site and any test would use within-site spread as if it measured between-site spread. Caveat on the prompt: the read-back says "Tally picks at random which participants get the new programme" and "each will take part one at a time", which describes individual randomisation; nothing in the read-back says the site is tied to the side, apart from the line that announces the conclusion. If the participants really were randomised individually at one place, the right analysis would be ANCOVA, end ~ side + start + sex (C32 with C35), which is what Tally names as its choice without the tie.
+1. agree; side A 12, side B 12; pandas groupby('side').size()
+2. agree; side A 24.58, side B 33.48; groupby mean of end
+3. agree; side A 4.929035, side B 6.181202; groupby std(ddof=1) of end
+4. agree; side A 24.535, side B 32.11; groupby median of end
+5. agree; side A 17.89, 36.25; side B 23.89, 45.17; groupby min and max of end
+6. agree; 8.900; difference of the two group means of end
+7. agree; side A 24.5825, side B 25.266667; groupby mean of start
+8. agree; side A -0.0025, side B 8.213333; groupby mean of (end - start)
+9. agree; 8.215833; difference of the two mean changes
+10. agree; 8.427081; statsmodels ols('end ~ C(side) + start'), coefficient of side B (pooled within-side slope 0.691234)
+11. agree; 0.119279; (mean start B - mean start A) / sqrt(pooled within-side variance of start with n - 2 = 22 df), no correction
+Power: agree for all six, by the prompt's rule (difference no more than 3 x sqrt(SE1^2 + SE2^2), Tally's SE from 1000 runs, mine from 40,000 runs). Own simulation, NumPy, 40,000 runs per figure: total SD 5, males +4.472 (0.2 of variance between sexes, sex alternating F, M through the subjects, side A first), site variance = share x the remaining 20, the same site effect added to start and end, within-person correlation 0.65 between start and end residuals, effect +6 on side B end only; cluster figures analysed on site means (mean within each sex first, then the average of the sexes), OLS end_mean ~ side + start_mean, two-sided t on n_sites - 3 df; P6 analysed per person, OLS end ~ side + sex + site + start (site levels floor(j/2) mod 2 + 1).
+ P1 agree; 21.0% (Tally 19.3%, limit 3.8 points)
+ P2 agree; 84.6% (Tally 83.1%, limit 3.6 points)
+ P3 agree; 95.3% (Tally 96.7%, limit 1.7 points; close to the limit)
+ P4 agree; 83.8% (Tally 82.7%, limit 3.6 points)
+ P5 agree; 87.6% (Tally 85.9%, limit 3.3 points)
+ P6 agree; 98.4% with a site share of 0.05, 97.9% with no site effect (Tally 98.8%, limit about 1.05 points; the no-site-effect reading is 0.95 points off, just inside)
+ Prompt ambiguity: the prompt does not say whether a site's effect is shared by the start and end readings or drawn afresh for each. With independent site effects at start and end my figures are P1 16.4%, P2 75.7%, P3 91.2%, P4 82.3%, P5 58.0%, and P2, P3 and P5 would then disagree. Tally's figures match the shared-effect reading only. It also does not say whether P6 carries a between-site variance.
+Largest difference found: numbered results none beyond rounding (largest 0.000002 in item 3, side B); power: largest absolute gap P1 and P5 at 1.7 percentage points (limits 3.8 and 3.3); closest to its limit is P6 under the no-site-effect reading, 0.95 of about 1.05 points (0.45 points with a site share of 0.05), then P3, 1.4 of 1.7 points
+Verdict: pass (with the prompt ambiguities noted: individual randomisation in the read-back against a site tied to the side in the data, and the unstated structure of the site effect in the power model)

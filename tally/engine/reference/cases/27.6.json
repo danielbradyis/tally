@@ -1,0 +1,61 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"27.6","name":"Measures only on survivors"},
+ "cases": [
+  {"id":"all.3g.low","method":"all.3g.low","data":{"storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/0/groups"},"reference":{"kind":"R","tool":"R, coin","version":"R 4.3.3, coin 1.4.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"coin\":\"1.4.3\",\"made\":\"2026-11-19\"}","storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/0"},"test":{"file":"engine/results/test/worst-rank-multi.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kw.H","value":4.613876319758667,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"kw.p","value":0.09956563939774649,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.p","value":0.3152680652680653,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.pHolm","value":0.6305361305361306,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.1.p","value":0.022144522144522144,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.1.pHolm","value":0.06643356643356643,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.2.p","value":0.506993006993007,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"control.4g.high","method":"control.4g.high","data":{"storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/1/groups"},"reference":{"kind":"R","tool":"R, coin","version":"R 4.3.3, coin 1.4.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"coin\":\"1.4.3\",\"made\":\"2026-11-19\"}","storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/1"},"test":{"file":"engine/results/test/worst-rank-multi.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kw.H","value":13.018336492264291,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"kw.p","value":0.0045971190529102285,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.p","value":0.004329004329004329,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.pHolm","value":0.008658008658008658,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.1.p","value":0.636030636030636,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.2.p","value":0.0011655011655011655,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.2.pHolm","value":0.0034965034965034965,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"leftout.3g","method":"leftout.3g","data":{"storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/2/groups"},"reference":{"kind":"R","tool":"R, coin","version":"R 4.3.3, coin 1.4.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"coin\":\"1.4.3\",\"made\":\"2026-11-19\"}","storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/2"},"test":{"file":"engine/results/test/worst-rank-multi.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kw.H","value":12.962276080084292,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"kw.p","value":0.0015320661342236963,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.p","value":0.0011655011655011655,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.pHolm","value":0.0034965034965034965,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.1.p","value":0.09090909090909091,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.2.p","value":0.004329004329004329,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.2.pHolm","value":0.008658008658008658,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"alldead.4g","method":"alldead.4g","data":{"storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/3/groups"},"reference":{"kind":"R","tool":"R, coin","version":"R 4.3.3, coin 1.4.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"coin\":\"1.4.3\",\"made\":\"2026-11-19\"}","storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/3"},"test":{"file":"engine/results/test/worst-rank-multi.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kw.H","value":10.44117647058823,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"kw.p","value":0.01516528663341252,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.p","value":0.2554112554112554,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.pHolm","value":0.5108225108225108,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.1.p","value":0.09523809523809523,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.1.pHolm","value":0.38095238095238093,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.2.p","value":0.047619047619047616,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.2.pHolm","value":0.2857142857142857,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"ratio.3g","method":"ratio.3g","data":{"storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/4/groups"},"reference":{"kind":"R","tool":"R, coin","version":"R 4.3.3, coin 1.4.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"coin\":\"1.4.3\",\"made\":\"2026-11-19\"}","storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/4"},"test":{"file":"engine/results/test/worst-rank-multi.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kw.H","value":5.217709305944597,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"kw.p","value":0.07361881458464467,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.p","value":0.02863802863802864,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.pHolm","value":0.08591408591408592,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.1.p","value":0.8472416472416472,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.2.p","value":0.0979020979020979,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.2.pHolm","value":0.1958041958041958,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"same.differs.3g","method":"same.differs.3g","data":{"storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/5/groups"},"reference":{"kind":"R","tool":"R, coin","version":"R 4.3.3, coin 1.4.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"coin\":\"1.4.3\",\"made\":\"2026-11-19\"}","storedIn":"engine/results/test/refs-worst-rank-multi.json","at":"/cases/5"},"test":{"file":"engine/results/test/worst-rank-multi.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kw.H","value":1.0874191445620076,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"kw.p","value":0.5805905102347713,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.p","value":0.4123303167420814,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.p (2)","value":0.4123303167420814,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]}
+ ]}

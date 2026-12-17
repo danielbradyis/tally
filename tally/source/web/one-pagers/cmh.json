@@ -1,0 +1,206 @@
+{
+ "id": "cmh",
+ "test": "Cochran-Mantel-Haenszel test",
+ "family": "nonparametric",
+ "for": "Does the share with a yes differ between two groups, once something known, such as sex, batch or day, is taken into account?",
+ "plain": "Compares the two groups batch by batch (or sex by sex), so a batch with more yes answers in both groups does not look like an effect of the groups, then adds the batches up into one answer and one odds ratio.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "yes-no",
+   "title": "Each individual counted once",
+   "plain": "Every individual adds one to exactly one box of the table. If the same individual is counted twice, the test thinks it has more evidence than it does."
+  },
+  {
+   "id": "no-interaction",
+   "title": "The same effect at every level of what is allowed for",
+   "plain": "The groups differ by about the same amount in each batch, each sex or each day. If one batch shows the opposite, the average difference can mislead."
+  }
+ ],
+ "notFor": "Not when the effect may go opposite ways in different strata (then report each stratum), and not for measurements (use a model that allows for the strata). It takes into account only what you name and recorded.",
+ "example": {
+  "title": "High blood pressure in women and men, by age band",
+  "question": "Is high blood pressure more common in men than in women, once age is taken into account?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 5,000-person sample. Patel et al. 2016, Zenodo 4998455.",
+  "licence": "CC0",
+  "rows": "Every 10th adult (20 years or older) in the 5,000-person sample with the value, at most 400. These are survey data: the groups were not given anything, so the result describes them and says nothing of cause.",
+  "dataSha": "8b71ebbe3555247f7eba9764e3092a6ee7424d8102a0ae6564d48b4c52916921"
+ },
+ "result": {
+  "words": "High blood pressure did not differ significantly between the female group (47/132) and the male group (35/115), in a stratified analysis with 3 strata (Mantel-Haenszel odds ratio, male against female: 0.69, 95% CI 0.38 to 1.26; Cochran-Mantel-Haenszel test: χ²(1) = 1.44, P = 0.23).",
+  "head": [
+   "Sex",
+   "high blood pressure: yes",
+   "high blood pressure: no",
+   "n"
+  ],
+  "rows": [
+   [
+    "female",
+    "47",
+    "85",
+    "132"
+   ],
+   [
+    "male",
+    "35",
+    "80",
+    "115"
+   ],
+   [
+    "Estimate",
+    "Value"
+   ],
+   [
+    "Mantel-Haenszel odds ratio, male against female",
+    "0.69 (95% CI 0.38 to 1.26)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "cmh",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "female",
+     "n": 132,
+     "yes": 47,
+     "share": 0.3560606060606061,
+     "ci": [
+      0.2795059103512502,
+      0.44075622221198557
+     ],
+     "ciMethod": "wilson"
+    },
+    {
+     "name": "male",
+     "n": 115,
+     "yes": 35,
+     "share": 0.30434782608695654,
+     "ci": [
+      0.22770412356628206,
+      0.393640140913884
+     ],
+     "ciMethod": "wilson"
+    }
+   ],
+   "strata": [
+    {
+     "key": "60 or over",
+     "table": [
+      null,
+      null
+     ],
+     "n": 89,
+     "used": true
+    },
+    {
+     "key": "20 to 39",
+     "table": [
+      null,
+      null
+     ],
+     "n": 93,
+     "used": true
+    },
+    {
+     "key": "40 to 59",
+     "table": [
+      null,
+      null
+     ],
+     "n": 65,
+     "used": true
+    }
+   ],
+   "effect": {
+    "kind": "ratio",
+    "measure": "odds_ratio",
+    "estimate": 0.6914328378588412,
+    "ci": [
+     0.37846471746270277,
+     1.2632072349429633
+    ],
+    "level": 0.95,
+    "of": [
+     "male",
+     "female"
+    ],
+    "method": "mantel_haenszel_rbg"
+   },
+   "other": {
+    "exact": {
+     "p": 0.2864786648160476,
+     "pDoubled": 0.29354992238138233,
+     "oddsRatio": 0.6929970512677888,
+     "ci": [
+      0.3613803951843126,
+      1.3169306442775062
+     ],
+     "method": "conditional_exact"
+    },
+    "homogeneity": "not_tested"
+   },
+   "test": {
+    "statistic": "chi2",
+    "value": 1.4389686965632964,
+    "df": 1,
+    "sided": null,
+    "alpha": 0.05,
+    "correction": "none",
+    "p": 0.2303063006683319,
+    "shown": "0.23",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "mantel_fleiss",
+     "method": "mantel_fleiss_1980",
+     "on": "cmh_chi_square",
+     "value": 33.0515757288501,
+     "threshold": 5,
+     "provisional": true,
+     "outcome": "ok",
+     "switchesTest": false
+    },
+    {
+     "id": "strata_used",
+     "method": "count",
+     "on": "strata",
+     "value": 3,
+     "of": 3,
+     "outcome": "ok",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   },
+   "counts": {
+    "byGroup": [
+     132,
+     115
+    ],
+    "total": 247,
+    "strata": 3,
+    "leftOut": 0
+   }
+  }
+ },
+ "report": {
+  "methods": "The proportions with high blood pressure in the sex groups female and male were compared inside each age band with the Cochran-Mantel-Haenszel test without continuity correction (α = 0.05), with the Mantel-Haenszel common odds ratio and its Robins-Breslow-Greenland 95% interval.",
+  "results": "High blood pressure did not differ significantly between the female group (47/132) and the male group (35/115), in a stratified analysis with 3 strata (Mantel-Haenszel odds ratio, male against female: 0.69, 95% CI 0.38 to 1.26; Cochran-Mantel-Haenszel test: χ²(1) = 1.44, P = 0.23)."
+ },
+ "figure": {
+  "file": "cmh.svg",
+  "legend": "Share of people with a yes for high blood pressure (%) by group (female n = 132, male n = 115), over all 3 strata. Bars are the 95% CI (Wilson). The test compares the groups inside each stratum.",
+  "svgSha": "94f2904860faa6ed9d67e00add74be4f60f0a8b8744d6337d2a528c700469c5b"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

@@ -1,0 +1,78 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"18.2","name":"Richness, Shannon, Simpson, rarefaction"},
+ "cases": [
+  {"id":"18.2.alpha.A","method":"ordinary, zeros present","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/0/inputs"},"reference":{"kind":"R","tool":"R, vegan","version":"R 4.3.3, vegan 2.7.8","call":"vegan::diversity(x, index=, base=), vegan::estimateR(x); Pielou = H/log(S) (NaN when S = 1); unbiased Gini-Simpson = 1 - sum n(n-1)/(N(N-1))","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/0"},"test":{"file":"engine/results/test/diversity.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"shannon_e","value":1.56686185831961,"tolerance":{"rel":1e-8}},
+    {"name":"shannon_2","value":2.26050383275577,"tolerance":{"rel":1e-8}},
+    {"name":"invsimpson","value":4.03225806451613,"tolerance":{"rel":1e-8}},
+    {"name":"pielou","value":0.87448225346601,"tolerance":{"rel":1e-8}},
+    {"name":"gini_simpson_unbiased","value":0.783333333333333,"tolerance":{"rel":1e-8}},
+    {"name":"vegan_simpson_unb_inverse","value":4.61538461538456,"tolerance":{"rel":1e-8}},
+    {"name":"python.shannon_e","value":1.566861858319611,"tolerance":{"abs":1e-12}},
+    {"name":"python.invsimpson","value":4.032258064516129,"tolerance":{"abs":1e-12}},
+    {"name":"python.pielou","value":0.8744822534660097,"tolerance":{"abs":1e-12}},
+    {"name":"python.gini_simpson_unbiased","value":0.7833333333333333,"tolerance":{"abs":1e-12}},
+    {"name":"python.shannon_2","value":2.2605038327557683,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"18.2.alpha.C","method":"perfectly even, no singletons or doubletons","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/2/inputs"},"reference":{"kind":"R","tool":"R, vegan","version":"R 4.3.3, vegan 2.7.8","call":"vegan::diversity(x, index=, base=), vegan::estimateR(x); Pielou = H/log(S) (NaN when S = 1); unbiased Gini-Simpson = 1 - sum n(n-1)/(N(N-1))","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/2"},"test":{"file":"engine/results/test/diversity.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"shannon_e","value":2.07944154167984,"tolerance":{"rel":1e-8}},
+    {"name":"gini_simpson_unbiased","value":0.897435897435897,"tolerance":{"rel":1e-8}},
+    {"name":"vegan_simpson_unb_inverse","value":9.74999999999986,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"18.2.alpha.D","method":"singletons and doubletons","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/3/inputs"},"reference":{"kind":"R","tool":"R, vegan","version":"R 4.3.3, vegan 2.7.8","call":"vegan::diversity(x, index=, base=), vegan::estimateR(x); Pielou = H/log(S) (NaN when S = 1); unbiased Gini-Simpson = 1 - sum n(n-1)/(N(N-1))","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/3"},"test":{"file":"engine/results/test/diversity.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"shannon_e","value":1.33166431029301,"tolerance":{"rel":1e-8}},
+    {"name":"shannon_2","value":1.92118549658855,"tolerance":{"rel":1e-8}},
+    {"name":"simpson_gini","value":0.673469387755102,"tolerance":{"rel":1e-8}},
+    {"name":"invsimpson","value":3.0625,"tolerance":{"rel":1e-8}},
+    {"name":"pielou","value":0.827409557091281,"tolerance":{"rel":1e-8}},
+    {"name":"gini_simpson_unbiased","value":0.725274725274725,"tolerance":{"rel":1e-8}},
+    {"name":"python.vegan_simpson_unb_inverse","value":3.6399999999999997,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"18.2.rarefy.n2","method":"Site B has one species so S = 1 and SE = 0 at every size.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/4/inputs"},"reference":{"kind":"R","tool":"R, vegan","version":"R 4.3.3, vegan 2.7.8","call":"vegan::rarefy(x, sample=2, se=TRUE)","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/4"},"test":{"file":"engine/results/test/diversity.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"S.0","value":1.78333333333333,"tolerance":{"rel":1e-8}},
+    {"name":"se.0","value":0.411973569810256,"tolerance":{"rel":1e-8}},
+    {"name":"python.S.0","value":1.7833333333333332,"tolerance":{"rel":1e-8}},
+    {"name":"python.se.0","value":0.41197356981027544,"tolerance":{"rel":1e-8}},
+    {"name":"S.2","value":1.8974358974359,"tolerance":{"rel":1e-8}},
+    {"name":"se.2","value":0.303388706825548,"tolerance":{"rel":1e-8}},
+    {"name":"python.S.2","value":1.8974358974358978,"tolerance":{"rel":1e-8}},
+    {"name":"python.se.2","value":0.303388706825631,"tolerance":{"rel":1e-8}},
+    {"name":"S.3","value":1.72527472527473,"tolerance":{"rel":1e-8}},
+    {"name":"se.3","value":0.446375736518464,"tolerance":{"rel":1e-8}},
+    {"name":"python.S.3","value":1.7252747252747254,"tolerance":{"rel":1e-8}},
+    {"name":"python.se.3","value":0.44637573651845996,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"18.2.rarefy.n3","method":"Site B has one species so S = 1 and SE = 0 at every size.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/5/inputs"},"reference":{"kind":"R","tool":"R, vegan","version":"R 4.3.3, vegan 2.7.8","call":"vegan::rarefy(x, sample=3, se=TRUE)","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/5"},"test":{"file":"engine/results/test/diversity.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"S.0","value":2.40869565217391,"tolerance":{"rel":1e-8}},
+    {"name":"se.0","value":0.599211832673456,"tolerance":{"rel":1e-8}},
+    {"name":"python.S.0","value":2.408695652173913,"tolerance":{"rel":1e-8}},
+    {"name":"python.se.0","value":0.5992118326734535,"tolerance":{"rel":1e-8}},
+    {"name":"S.2","value":2.7004048582996,"tolerance":{"rel":1e-8}},
+    {"name":"se.2","value":0.47542846439156,"tolerance":{"rel":1e-8}},
+    {"name":"python.S.2","value":2.7004048582995948,"tolerance":{"rel":1e-8}},
+    {"name":"python.se.2","value":0.47542846439156133,"tolerance":{"rel":1e-8}},
+    {"name":"S.3","value":2.27472527472527,"tolerance":{"rel":1e-8}},
+    {"name":"se.3","value":0.630121810410164,"tolerance":{"rel":1e-8}},
+    {"name":"python.S.3","value":2.2747252747252746,"tolerance":{"rel":1e-8}},
+    {"name":"python.se.3","value":0.6301218104101739,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"18.2.rarefy.n5","method":"Site B has one species so S = 1 and SE = 0 at every size.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/6/inputs"},"reference":{"kind":"R","tool":"R, vegan","version":"R 4.3.3, vegan 2.7.8","call":"vegan::rarefy(x, sample=5, se=TRUE)","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/6"},"test":{"file":"engine/results/test/diversity.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"S.0","value":3.33967626576322,"tolerance":{"rel":1e-8}},
+    {"name":"se.0","value":0.77841265693656,"tolerance":{"rel":1e-8}},
+    {"name":"python.S.0","value":3.339676265763222,"tolerance":{"rel":1e-8}},
+    {"name":"python.se.0","value":0.7784126569365599,"tolerance":{"rel":1e-8}},
+    {"name":"S.2","value":4.05315436894382,"tolerance":{"rel":1e-8}},
+    {"name":"se.2","value":0.705179378080977,"tolerance":{"rel":1e-8}},
+    {"name":"python.S.2","value":4.053154368943843,"tolerance":{"rel":1e-8}},
+    {"name":"python.se.2","value":0.705179378081058,"tolerance":{"rel":1e-8}},
+    {"name":"S.3","value":3.07742257742257,"tolerance":{"rel":1e-8}},
+    {"name":"se.3","value":0.763489903938701,"tolerance":{"rel":1e-8}},
+    {"name":"python.S.3","value":3.0774225774225776,"tolerance":{"rel":1e-8}},
+    {"name":"python.se.3","value":0.7634899039387054,"tolerance":{"rel":1e-8}}
+   ]}
+ ]}

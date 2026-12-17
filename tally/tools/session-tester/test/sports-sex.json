@@ -1,0 +1,43 @@
+{
+ "o_sex": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=jump]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "note": "Job K: nothing given on purpose (sports-sex)."
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=groups]"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ]
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=nf]": 24,
+   "[data-f=nm]": 24
+  }
+ },
+ "__visit": [
+  "q_aim",
+  "n_groups"
+ ],
+ "n_groups": {
+  "tap": [
+   "[data-opt=sex]"
+  ]
+ }
+}

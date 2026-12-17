@@ -1,0 +1,205 @@
+/* Tally plan, design plan P2 (released 22 Nov 2026). MIT License, Copyright (c) 2026 Daniel Brady. */
+#plan .pg.plan { padding: 1.6rem 3rem 1rem 3rem; overflow: auto; }
+#plan .pg.plan > h1 { font-size: 1.2rem; line-height: 1.9rem; margin-bottom: 0; }
+#plan .secs { margin-top: 1.1rem; max-width: 58rem; }
+#plan .sec { display: grid; grid-template-columns: 12.5rem minmax(0, 1fr) 2rem; align-items: start; border-top: 1px solid var(--nl-hair); padding: .8rem 0 .85rem; }
+#plan .sec:last-child { border-bottom: 1px solid var(--nl-hair); }
+#plan .sn { display: flex; align-items: flex-start; gap: .6rem; font-weight: 600; color: var(--nl-ink); font-size: .9375rem; line-height: 1.6rem; white-space: nowrap; }
+#plan .ck { width: 1.2rem; height: 1.2rem; margin-top: .2rem; color: var(--nl-ink); }
+#plan .ck svg { stroke-width: 2; }
+#plan .ck.todo { display: inline-block; border: 1.5px dashed var(--nl-mid); border-radius: 50%; }
+#plan .ln { display: flex; flex-direction: column; gap: .15rem; line-height: 1.6rem; color: var(--nl-ink); font-weight: 400; }
+#plan .ln .none { color: var(--nl-grey); font-weight: 400; }
+#plan .pen { display: flex; justify-content: center; color: var(--nl-grey); padding-top: .2rem; border: 0; background: none; cursor: pointer; }
+#plan .pen .i { width: 1.15rem; height: 1.15rem; }
+#plan .acts { display: flex; align-items: center; gap: 1.5rem; margin-top: 1.6rem; }
+#plan .btn.big { height: 2.7rem; padding: 0 1.6rem; border-radius: 6px; font-size: 1rem; font-weight: 500; }
+#plan .lnk { display: inline-flex; align-items: center; min-height: 2.4rem; color: var(--nl-blue); font-weight: 400; border: 0; background: none; cursor: pointer; font-size: 1rem; }
+#plan .q { width: 44rem; max-width: 100%; padding-top: 3.5rem; }
+#plan .q h1 { margin: 0; font-size: 1.3rem; font-weight: 600; line-height: 1.25; color: var(--nl-ink); }
+#plan .qhelp { margin: .8rem 0 0; color: var(--nl-grey); }
+#plan .field { display: flex; align-items: baseline; gap: .6rem; margin-top: 1.8rem; padding-bottom: .45rem; border-bottom: 2px solid var(--nl-blue); }
+#plan .field.n { width: 11rem; }
+#plan .field u { text-decoration: none; font-size: 1.05rem; color: var(--nl-grey); font-weight: 400; }
+#plan .fin { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 1.2rem; color: var(--nl-ink); font-weight: 400; }
+#plan .pills { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.4rem; }
+#plan .pill { display: inline-flex; align-items: center; gap: .5rem; height: 2.6rem; padding: 0 1.4rem; border: 1px solid var(--nl-line); border-radius: 1.4rem; font-size: 1.05rem; color: var(--nl-ink); font-weight: 400; background: var(--nl-card); cursor: pointer; }
+#plan .pill.on { border: 2px solid var(--nl-blue); padding: 0 calc(1.4rem - 1px); background: var(--nl-blue-f); font-weight: 600; }
+#plan .pill .i { width: 1.05rem; height: 1.05rem; }
+#plan .fup { margin: 1.8rem 0 0; font-size: 1.15rem; font-weight: 400; color: var(--nl-ink); }
+#plan .fup + .field, #plan .fup + .pills { margin-top: .9rem; }
+#plan .nextrow { display: flex; align-items: center; gap: 1.5rem; margin-top: 2rem; }
+#plan .qerr { margin: .8rem 0 0; color: var(--nl-red); min-height: 1.2rem; }
+/* sample size (P-8) */
+#plan .szq { margin: .3rem 0 0; color: var(--nl-ink); font-weight: 400; }
+#plan .szrow { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 3rem; margin-top: .6rem; align-items: start; max-width: 62rem; }
+#plan .szsvg svg { display: block; width: 100%; height: auto; max-height: 27rem; }
+#plan .szsay { display: flex; flex-direction: column; gap: .3rem; margin: .4rem 0 0; font-size: .875rem; color: var(--nl-ink); line-height: 1.45; }
+#plan .szp { margin-top: 1.4rem; padding: 1.2rem 1.2rem 1.2rem; border: 1px solid var(--nl-line); border-radius: 6px; box-shadow: 0 2px 10px rgba(29, 43, 58, .08); display: flex; flex-direction: column; gap: .9rem; }
+#plan .szf { display: grid; grid-template-columns: auto auto 1fr; align-items: center; justify-content: start; gap: .35rem .4rem; }
+#plan .szf > * { grid-column: 1 / -1; }
+#plan .szf > b, #plan .szf > .szni > button { grid-column: auto; }
+#plan .szf > .szni { display: contents; }
+#plan .szf b { font-weight: 600; color: var(--nl-ink); font-size: .9375rem; }
+#plan .szb { display: flex; align-items: center; height: 2.4rem; border: 1px solid var(--nl-line); border-radius: 6px; padding: 0 .7rem; }
+#plan .szb input { flex: 1; min-width: 0; border: 0; outline: 0; font: inherit; font-size: .9375rem; color: var(--nl-ink); background: none; }
+#plan .szb u { text-decoration: none; color: var(--nl-grey); }
+#plan .szp .btn { justify-content: center; }
+/* sealed record (P-5, P-6) */
+#plan .cols { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; gap: 3rem; margin-top: 1.1rem; max-width: 62rem; }
+.nlook .srec { display: grid; grid-template-columns: 14rem minmax(0, 1fr); margin: 0; }
+.nlook .srec dt, .nlook .srec dd { margin: 0; padding: .5rem 0; border-top: 1px solid var(--nl-hair); line-height: 1.5rem; }
+.nlook .srec dt { font-weight: 600; color: var(--nl-ink); }
+.nlook .srec dd { color: var(--nl-ink); font-weight: 400; }
+.nlook .srec dt:last-of-type, .nlook .srec dd:last-of-type { border-bottom: 1px solid var(--nl-hair); }
+#plan .stampcol { display: flex; flex-direction: column; align-items: flex-start; gap: .7rem; }
+#plan .stamp { width: 9.5rem; height: 9.5rem; }
+#plan .stamp svg { width: 100%; height: 100%; }
+#plan .sl { display: flex; flex-direction: column; gap: .5rem; font-size: .875rem; line-height: 1.3; color: var(--nl-ink); font-weight: 400; }
+#plan .sl small { display: block; font-size: .875rem; color: var(--nl-grey); font-weight: 400; }
+#plan .sl .lnk { min-height: 0; font-size: .875rem; padding: 0; }
+.sealdlg { width: 46rem; max-width: 92vw; padding: 1.6rem 2rem 1.5rem; border: 1px solid var(--nl-line); border-radius: 8px; background: var(--nl-card); box-shadow: 0 12px 32px rgba(0, 0, 0, .28); font-family: Lexend, sans-serif; font-weight: 400; color: var(--nl-ink); }
+.sealdlg::backdrop { background: rgba(255, 255, 255, .8); }
+.sealdlg h2 { font-size: 1.2rem; font-weight: 400; margin: 0 0 .5rem; }
+.sealdlg .qhelp { margin: 0 0 .9rem; color: var(--nl-grey); }
+.sealdlg .acts { display: flex; align-items: center; gap: 1rem; margin-top: 1.2rem; }
+.sealdlg .btn { display: inline-flex; align-items: center; height: 2.7rem; padding: 0 1.6rem; border-radius: 6px; background: var(--nl-blue); color: #fff; border: 0; font: inherit; font-weight: 500; cursor: pointer; }
+.sealdlg .lnk { color: var(--nl-blue); border: 0; background: none; font: inherit; cursor: pointer; }
+.sealdlg .qerr { color: var(--nl-red); }
+#plan .q.sd { padding-top: 1.2rem; }
+#plan .q.sd .fup { font-size: 1.3rem; }
+#plan .field.n.wide { width: 18rem; }
+#plan .qhelp { font-weight: 400; }
+/* the trusted time (job stamp-trial): under the seal's lines, after a rule, as in the released design's lower block */
+#plan .stl { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; margin-top: .4rem; padding-top: .9rem; border-top: 1px solid var(--nl-line); min-width: 14rem; font-size: .875rem; line-height: 1.3; color: var(--nl-ink); font-weight: 400; }
+#plan .stl small { display: block; font-size: .875rem; color: var(--nl-grey); font-weight: 400; }
+#plan .stl .lnk { min-height: 0; font-size: .875rem; padding: 0; }
+.ttdlg p { margin: 0 0 .8rem; font-size: 1rem; line-height: 1.5; }
+/* the spread from an earlier study (job paper-data-build; paper-data-1 to -3) */
+#plan .pdintro { margin-top: 1.2rem; padding: 1.2rem 1.4rem; border: 1px solid var(--nl-line); border-radius: 6px; }
+#plan .q.sd.pdintro, #plan .q.sd.pdintro + .q.sd { padding: 1rem 1.4rem; }
+#plan .q.sd + .q.sd { margin-top: 1rem; border: 1px solid var(--nl-line); border-radius: 6px; }
+#plan .q.sd { width: 62rem; }
+#plan .pdintro .fup, #plan .pdintro + .q.sd .fup { font-size: 1.15rem; font-weight: 600; margin: 0; }
+#plan .pdintro + .q.sd .field { margin-top: .8rem; }
+#plan .pdintro + .q.sd .nextrow { margin-top: 1rem; }
+#plan .pdp { margin: .5rem 0 0; font-weight: 400; }
+#plan .pdsteps { font-weight: 400; margin: .5rem 0 0; padding-left: 1.4rem; display: flex; flex-direction: column; gap: .4rem; }
+#plan .pdintro .acts { margin-top: 1rem; }
+#plan .pdrow { display: grid; grid-template-columns: minmax(0, 28rem) minmax(0, 36rem); gap: 3rem; margin-top: .6rem; align-items: start; }
+#plan .pdh { margin: 0 0 .6rem; font-size: 1.15rem; font-weight: 600; }
+#plan .pdf { display: flex; flex-direction: column; gap: .3rem; margin-bottom: .8rem; }
+#plan .pdsrc, #plan .pdsm, #plan .pdta { font: inherit; color: var(--nl-ink); border: 1px solid var(--nl-line); border-radius: 6px; padding: .45rem .6rem; background: var(--nl-card); }
+#plan .pdsm { width: 8rem; }
+#plan .pdta { width: 100%; box-sizing: border-box; font-family: inherit; resize: vertical; min-height: 12rem; }
+#plan .pdsheet { max-height: 30rem; overflow: auto; }
+#plan .pdt { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+#plan .pdt th, #plan .pdt td { border: 1px solid var(--nl-line); padding: .35rem .8rem; text-align: right; font-weight: 400; }
+#plan .pdt thead th { background: var(--nl-blue-f); font-weight: 500; }
+#plan .pdt tbody th { background: var(--nl-blue-f); color: var(--nl-grey); text-align: left; }
+#plan .pds tbody th { color: var(--nl-ink); }
+#plan .pdclear { display: block; margin-top: .6rem; }
+#plan .pdcard { padding: 1rem 1.2rem; border: 1px solid var(--nl-line); border-radius: 6px; margin-bottom: 1rem; }
+#plan .pdcard h2 { margin: 0 0 .6rem; font-size: 1.15rem; font-weight: 600; }
+#plan .pdl { margin: .5rem 0 0; }
+#plan .pdbig { margin: .2rem 0 0; font-size: 1.2rem; font-weight: 600; }
+#plan .pdcard .acts { display: flex; gap: 1rem; margin-top: .9rem; flex-wrap: wrap; }
+#plan .pdnote { margin: .4rem 0 0; color: var(--nl-ink); }
+#plan .story-box { margin-top: 1.2rem; max-width: 58rem; border: 1px solid var(--nl-line); border-radius: .65rem; padding: .7rem 1rem; background: var(--nl-card, #fff); }
+#plan .story-sum { font-weight: 600; font-size: .9375rem; color: var(--nl-ink); cursor: pointer; list-style-position: outside; margin-left: 1rem; }
+#plan .story-note { margin: .55rem 0 .25rem; font-size: .86rem; color: var(--nl-grey); line-height: 1.45; }
+#plan .story-toggle { display: inline-block; margin-top: .75rem; padding: 0; border: 0; background: none; color: var(--nl-blue); font: inherit; font-size: .85rem; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+#plan .story-toggle:hover { color: var(--nl-ink); }
+#plan .adv-plan-card { margin-top: 1rem; max-width: 58rem; padding: .85rem 1rem; border: 1px solid #93b4dc; border-left: 4px solid var(--nl-blue); border-radius: .55rem; background: var(--nl-blue-f); }
+#plan .adv-plan-head b { display: block; font-size: .95rem; font-weight: 600; color: var(--nl-ink); margin-bottom: .2rem; }
+#plan .adv-plan-head p { margin: 0 0 .55rem; font-size: .86rem; line-height: 1.45; color: var(--nl-ink); }
+#plan .adv-plan-list { margin: 0 0 .65rem; padding-left: 1.25rem; display: flex; flex-direction: column; gap: .28rem; font-size: .88rem; line-height: 1.4; }
+#plan .adv-qlink { padding: 0; border: 0; background: none; color: var(--nl-blue); font: inherit; font-weight: 500; text-align: left; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+#plan .adv-qlink:hover { color: var(--nl-ink); }
+#plan .adv-qstat { color: var(--nl-grey); font-size: .83rem; }
+#plan .adv-qnote { color: #166534; font-size: .84rem; font-weight: 500; }
+#plan .adv-plan-notes { margin: 0 0 .65rem; padding: .5rem .72rem; border-left: 3px solid #16a34a; border-radius: .35rem; background: #f0fdf4; }
+#plan .adv-plan-notes b { display: block; margin-bottom: .22rem; font-size: .83rem; font-weight: 600; color: #14532d; }
+#plan .adv-plan-nlist { margin: 0; padding-left: 1.15rem; display: flex; flex-direction: column; gap: .2rem; font-size: .84rem; line-height: 1.4; }
+#plan .adv-plan-acts { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+#plan .adv-plan-msg { font-size: .83rem; font-weight: 500; color: #15803d; }
+#plan .fp-plan-card { margin-top: 1.2rem; max-width: 58rem; padding: .85rem 1rem; border: 1px solid var(--nl-line); border-radius: .65rem; background: var(--nl-page, #f8fafc); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 1.2rem; }
+#plan .fp-plan-txt { flex: 1 1 26rem; }
+#plan .fp-plan-txt b { display: block; font-size: .9375rem; font-weight: 600; color: var(--nl-ink); margin-bottom: .2rem; }
+#plan .fp-plan-txt p { margin: 0; font-size: .85rem; line-height: 1.45; color: var(--nl-grey); }
+#plan .story-head { margin: 1rem 0 .2rem; font-size: .88rem; font-weight: 600; color: var(--nl-grey); }
+#plan .story { display: grid; gap: .85rem; margin-top: .6rem; max-width: 58rem; }
+#plan .story-box .stl { display: grid; gap: .35rem; margin-top: 0; padding-top: 0; border-top: 0; font-size: .9375rem; color: var(--nl-ink); }
+#plan .sty { width: 100%; box-sizing: border-box; padding: .5rem .7rem; font: inherit; line-height: 1.5rem; border: 1px solid var(--nl-hair); border-radius: 6px; resize: vertical; background: transparent; color: var(--nl-ink); }
+#plan .sty::placeholder { color: #8c96a4; font-style: italic; }
+#plan .seal-next { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-top: 1.4rem; padding-top: 1.1rem; border-top: 1px solid var(--nl-hair); max-width: 62rem; }
+#plan .seal-next .btn { height: 2.5rem; padding: 0 1.1rem; border-radius: 6px; font-size: .94rem; }
+.stampnote { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.2rem; margin: .4rem 0 1rem; padding: .6rem .9rem; border: 1px solid var(--nl-line); border-radius: 6px; font-weight: 400; color: var(--nl-ink); }
+.stampnote .snb { min-height: 2.4rem; color: var(--nl-blue); font: inherit; font-weight: 400; border: 0; background: none; cursor: pointer; padding: 0; }
+/* experimental layout drawing box (shared/layout-grid) */
+#plan .laybox { margin-top: 1.3rem; max-width: 58rem; border: 1px solid var(--nl-line); border-radius: .65rem; padding: .75rem 1rem; background: var(--nl-card, #fff); }
+#plan .laysum { font-weight: 600; font-size: .9375rem; color: var(--nl-ink); cursor: pointer; list-style-position: outside; margin-left: 1rem; }
+#plan .layhelp { margin: 0 0 .5rem; font-size: .875rem; color: var(--nl-grey); line-height: 1.45; }
+#plan .layguide { margin: .6rem 0 .8rem; padding: .65rem .8rem; border-left: 3px solid var(--nl-blue); border-radius: 4px; background: var(--nl-blue-f); }
+#plan .layguide .layhelp { color: var(--nl-ink); }
+#plan .layguide-acts { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+#plan .layguide-acts .lnk { min-height: 2rem; font-size: .86rem; }
+#plan .laybar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .75rem 1rem; margin-bottom: .8rem; }
+#plan .layf { display: flex; flex-direction: column; gap: .25rem; font-size: .8125rem; color: var(--nl-ink); font-weight: 500; }
+#plan .layctl, #plan .laynum { height: 2.1rem; padding: 0 .5rem; border: 1px solid var(--nl-line); border-radius: .4rem; font: inherit; font-size: .875rem; color: var(--nl-ink); background: var(--nl-card); }
+#plan .laynum { width: 4.5rem; }
+#plan .laybar .lnk { min-height: 2.1rem; font-size: .875rem; margin-left: auto; }
+#plan .laysvg { margin-top: 1.5rem; max-width: 62rem; }
+#plan .laysvg h2 { font-size: 1.05rem; font-weight: 600; margin: 0 0 .7rem; color: var(--nl-ink); }
+#plan .laysvg-grid { display: flex; flex-wrap: wrap; gap: 1rem; }
+#plan .laysvg-item svg { display: block; max-width: 100%; height: auto; border: 1px solid var(--nl-hair); border-radius: .5rem; }
+
+/* plan-novice L2 (10 Dec 2026): the 'i' notes, the paper card and the "Not sure" table of plan-sizing.js */
+#plan .szni { display: inline-flex; flex-direction: column; vertical-align: middle; }
+#plan .szn { margin: .3rem 0 0; max-width: 34rem; font-size: .9375rem; color: var(--nl-ink); }
+#plan .szsel { height: 2.4rem; border: 1px solid var(--nl-line); border-radius: 6px; padding: 0 .5rem; font: inherit; color: var(--nl-ink); background: var(--nl-card); }
+#plan .szta { border: 1px solid var(--nl-line); border-radius: 6px; padding: .4rem .6rem; font: inherit; width: 100%; box-sizing: border-box; }
+#plan .szpf { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; margin: .6rem 0; }
+#plan .szconv tr.szmk td { font-weight: 600; }
+#plan .szconv { margin: .8rem 0; }
+#plan .szhr { margin: .6rem 0; }
+#plan .q.sd.pdno, #plan .q.sd.pdpaper { padding: 1rem 1.4rem; }
+#plan .q.sd.pdno .fup, #plan .q.sd.pdpaper .fup { font-size: 1.15rem; font-weight: 600; margin: 0; }
+#plan .pdno .pdlab { display: inline-block; margin: .8rem .4rem 0 0; vertical-align: middle; font-weight: 600; font-size: .9375rem; }
+#plan .pdno .field { margin-top: .5rem; }
+#plan .pdno .nextrow { margin-top: 1rem; }
+#plan .szconv .szact { white-space: nowrap; text-align: left; }
+#plan .szconv .szpv { margin-right: .4rem; padding: 0 .4rem; border: 1px solid var(--nl-line); border-radius: 4px; font-size: .8125rem; font-weight: 600; }
+
+#plan .szf > .szni > .szn { grid-column: 1 / -1; }
+#plan .szpv { white-space: nowrap; }
+
+/* Astra UX polish (v1.0 plan & power explorer layout) */
+@media screen {
+  #plan .pg.plan { padding: clamp(1rem,3cqi,2.5rem); scrollbar-gutter: stable }
+  #plan .pg.plan > h1 { font-size: 1.5rem; line-height: 1.35; margin-bottom: 1rem }
+  #plan .sec { padding-block: 1.1rem; column-gap: .9rem }
+  #plan .sn { white-space: normal }
+  #plan .ln { overflow-wrap: anywhere }
+  #plan .pen { min-height: 2rem }
+  #plan .alform { grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr)) }
+  #plan :is(.szrow,.pdrow,.cols) { gap: 1.5rem }
+  #plan .pdcard { background: var(--nl-card); padding: 1.25rem;
+    border: 1px solid var(--nl-line); border-radius: 1rem; min-width: 0 }
+  #plan .pdbig { color: var(--ux-value); font-size: 1.65rem; line-height: 1.3 }
+  #plan :is(.pdbig,.altab,.szf) { font-variant-numeric: tabular-nums }
+  #plan .ux-power { max-width: 42rem; line-height: 1.55 }
+  #plan .ux-power meter { display: block; width: 100%; height: 1.4rem }
+  #plan .ux-power meter::-webkit-meter-bar { background: var(--nl-line); border: none }
+  #plan .ux-power meter::-webkit-meter-optimum-value { background: var(--ux-value) }
+  #plan .ux-power .ux-gap { color: var(--ux-caution); font-weight: 600 }
+  #plan .ux-power dl { margin-bottom: 0; display: grid;
+    grid-template-columns: minmax(0,1fr) auto; gap: .6rem 1rem }
+  #plan .ux-power dd { margin: 0; text-align: end; font-variant-numeric: tabular-nums }
+  @container (max-width: 58rem) {
+    #plan :is(.szrow,.pdrow,.cols,.srec) { grid-template-columns: minmax(0,1fr) }
+    #plan .sec { grid-template-columns: minmax(0,1fr) 2rem; row-gap: .5rem }
+    #plan .sec .ln { grid-row: 2; grid-column: 1 / -1 }
+    #plan .sec .pen { grid-area: 1 / 2 }
+  }
+}

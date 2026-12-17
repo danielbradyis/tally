@@ -1,0 +1,10 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"4.3","name":"Average bioequivalence"},
+ "cases": [
+  {"id":"C4.3.abe.1","method":"averageBioequivalence; 2 x 2 crossover, sequences TR (7 subjects) and RT (6), natural logs. Fixed-effects ANOVA with sequence, subject within sequence, period and formulation. Python uses the period-difference form: d = ln(period 1) - ln(period 2) per subject; logDifference (T - R) = (mean d in TR - mean d in RT) / 2; se = sqrt(s_d^2 / 4 (1/n1 + 1/n2)) with s_d^2 the pooled variance of d, df = n1 + n2 - 2; mse = s_d^2 / 2 (the within-subject variance); 90% interval exp(estimate +/- t(0.95, df) se) in percent, then rounded to two decimals and compared with 80.00 and 125.00; cvIntra = sqrt(exp(mse) - 1). Sequence is tested against subjects within sequence (a two-sample t test on the subject totals). R: lm(log y ~ sequence + subject + period + formulation) and confint(level = 0.90); F tests for period and formulation each adjusted for the other (car Anova, type II; with unequal sequence sizes R's sequential anova table gives another period F). Worst agreement with R: 2.6e-14 relative (F.sequence).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step2.json","at":"/cases/14/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels, patsy","version":"SciPy 1.18.1, NumPy 2.5.5, statsmodels 0.15.0, patsy 1.0.3","call":"NumPy and SciPy (NumPy 2.5.5, SciPy 1.18.1, statsmodels 0.15.0, patsy 1.0.3)","storedIn":"docs/research/2026-11-16 R reference values/refs-step2.json","at":"/cases/14"},"test":{"file":"engine/lm/test/emm.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"logDifference","value":0.06439145628364618,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"se","value":0.0732604948978408,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"p.formulation","value":0.398228155832655,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"F.formulation","value":0.7725325697830124,"tolerance":{"rel":1e-8,"abs":1e-10}}
+   ]}
+ ]}

@@ -1,0 +1,29 @@
+﻿							
+Table Analyzed	Escaralata_Water content_invers						
+							
+Two-way ANOVA	Ordinary						
+    Alpha	0.05						
+							
+Source of Variation	% of total variation	P value	P value summary	Significant?			
+    Interaction	1.435	0.1953	ns	No			
+    Haplotype	88.39	<0.0001	****	Yes			
+    Sex	0.3402	0.3714	ns	No			
+							
+ANOVA table	SS	DF	MS	F (DFn, DFd)	P value		
+    Interaction	0.5544	2	0.2772	F (2, 24) = 1.750	P=0.1953		
+    Haplotype	34.16	2	17.08	F (2, 24) = 107.8	P<0.0001		
+    Sex	0.1315	1	0.1315	F (1, 24) = 0.8299	P=0.3714		
+    Residual	3.803	24	0.1584				
+    Total	38.65	29					
+							
+Difference between column means							
+    Mean of Male	9.397						
+    Mean of Female	9.530						
+    Difference between means	-0.1324						
+    SE of difference	0.1453						
+    95% CI of difference	-0.4324 to 0.1676						
+							
+Data summary							
+    Number of columns (Sex)	2						
+    Number of rows (Haplotype)	3						
+    Number of values	30						

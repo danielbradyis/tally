@@ -1,0 +1,164 @@
+{
+ "id": "pairedt",
+ "test": "Paired t-test",
+ "family": "parametric",
+ "for": "Is the mean change within individuals different from zero? Gives the mean difference with a 95% confidence interval.",
+ "plain": "Works out each individual's own change (after minus before), then asks whether the average change is different from zero. Pairing removes the variation between individuals, which often makes the comparison much more sensitive.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-differences",
+   "title": "Differences roughly bell-shaped",
+   "plain": "Each individual's change is what matters: the changes should look like they came from a bell shape. The measurements themselves do not have to."
+  }
+ ],
+ "notFor": "Not for two separate groups (use Welch's test). Do not drop the pairing by treating the two readings as separate groups; each unit needs both readings.",
+ "example": {
+  "title": "Muscle force with caffeine and with placebo",
+  "question": "Is maximal voluntary contraction force different with caffeine than with placebo in the same people?",
+  "source": "Popesco et al., J Neurophysiol 136:94 (2026), 16 people, the post time point. Zenodo 20510676, CC BY 4.0. A subset of the data set.",
+  "licence": "CC BY 4.0",
+  "rows": "The data set does not state the unit of force. Maximal voluntary contraction at the post time point, caffeine and placebo, one row per person and substance (tools/build-field-examples.mjs).",
+  "dataSha": "b3aa1d144683fbc093d326453bb7d5555b50ddf24152ece9520e49c728eab68f"
+ },
+ "result": {
+  "words": "Maximal voluntary contraction did not differ significantly between Caffeine and Placebo (mean difference Placebo minus Caffeine: 3.66, 95% CI −4.77 to 12.08; paired t(15) = 0.92, P = 0.37). Hedges’ g for paired data was 0.22 (95% CI −0.26 to 0.69).",
+  "head": [
+   "Substance",
+   "People",
+   "Maximal voluntary contraction, mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "Caffeine",
+    "16",
+    "150.80 (137.18 to 164.42)"
+   ],
+   [
+    "Placebo",
+    "16",
+    "154.46 (140.11 to 168.80)"
+   ],
+   [
+    "Paired t-test, pair of substances",
+    "Difference (95% CI)",
+    "P"
+   ],
+   [
+    "Placebo minus Caffeine",
+    "3.66 (−4.77 to 12.08)",
+    "0.37"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "paired_t",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "Caffeine",
+     "n": 16,
+     "mean": 150.80125,
+     "sd": 25.558296206907066,
+     "median": 148.605
+    },
+    {
+     "name": "Placebo",
+     "n": 16,
+     "mean": 154.45625,
+     "sd": 26.92602554530963,
+     "median": 155.59
+    }
+   ],
+   "differences": {
+    "n": 16,
+    "mean": 3.655000000000001,
+    "sd": 15.817907151916991,
+    "median": 6.544999999999995
+   },
+   "effect": {
+    "kind": "difference",
+    "estimate": 3.655000000000001,
+    "ci": [
+     -4.77376775266505,
+     12.083767752665052
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "paired_t"
+   },
+   "standardised": {
+    "kind": "hedges_dz",
+    "estimate": 0.21928455501056607,
+    "ci": [
+     -0.25570706323463915,
+     0.6872272073948781
+    ],
+    "level": 0.95,
+    "sd": "differences",
+    "method": "nct_inversion",
+    "correction": "exact_J"
+   },
+   "test": {
+    "statistic": "t",
+    "value": 0.9242689225311447,
+    "df": 15,
+    "se": 3.9544767879792477,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.3699768737836263,
+    "shown": "0.37",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "difference_shape",
+     "method": "shapiro_wilk",
+     "on": "differences",
+     "statistic": "W",
+     "value": 0.6520987988307896,
+     "p": 0.00005246264408397963,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "n": 16,
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     16,
+     16
+    ],
+    "total": 16,
+    "unit": "unit_with_every_reading"
+   },
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   }
+  }
+ },
+ "report": {
+  "methods": "Paired measurements (Caffeine and Placebo) were compared with a paired t-test on the within-individual differences (two-sided, α = 0.05).",
+  "results": "Maximal voluntary contraction did not differ significantly between Caffeine and Placebo (mean difference Placebo minus Caffeine: 3.66, 95% CI −4.77 to 12.08; paired t(15) = 0.92, P = 0.37). Hedges’ g for paired data was 0.22 (95% CI −0.26 to 0.69)."
+ },
+ "figure": {
+  "file": "pairedt.svg",
+  "legend": "Maximal voluntary contraction of people under Caffeine and under Placebo (n = 16 people). Each dot is one person; tied values sit side by side. Grey lines join the readings of each person. Bold mark: mean.  Figure 2. Difference Placebo minus Caffeine for each person. Each dot is one person. Bracket: mean difference and 95% CI. Dashed line: no difference.",
+  "svgSha": "379557b44089d382ed108ee9bcbd9ba823a979a486dcd3115318edb4e85c70cd"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

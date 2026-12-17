@@ -1,0 +1,253 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "statsmodels": "0.15.0",
+  "scipy": "1.18.1",
+  "pandas": "3.0.5"
+ },
+ "checks": {
+  "xover": {
+   "estimate": {
+    "python": -2.1522024999999996,
+    "engine": -2.152202499999999,
+    "ok": true
+   },
+   "ci low": {
+    "python": -5.894369205022354,
+    "engine": -5.894369205022352,
+    "ok": true
+   },
+   "ci high": {
+    "python": 1.5899642050223548,
+    "engine": 1.5899642050223544,
+    "ok": true
+   },
+   "t": {
+    "python": -1.2814517325366834,
+    "engine": -1.2814517325366834,
+    "ok": true
+   },
+   "P": {
+    "python": 0.2289508725435808,
+    "engine": 0.2289508725435808,
+    "ok": true
+   },
+   "df": {
+    "python": 10.0,
+    "engine": 10,
+    "ok": true
+   }
+  },
+  "logxover": {
+   "estimate": {
+    "python": 0.7012943402332845,
+    "engine": 0.7012943402332849,
+    "ok": true
+   },
+   "ci low": {
+    "python": 0.43328039484574493,
+    "engine": 0.43328039484574515,
+    "ok": true
+   },
+   "ci high": {
+    "python": 1.1350934810201412,
+    "engine": 1.1350934810201416,
+    "ok": true
+   },
+   "t": {
+    "python": -1.6418176540079525,
+    "engine": -1.6418176540079512,
+    "ok": true
+   },
+   "P": {
+    "python": 0.13166000482242085,
+    "engine": 0.13166000482242124,
+    "ok": true
+   },
+   "df": {
+    "python": 10.0,
+    "engine": 10,
+    "ok": true
+   }
+  },
+  "xoverrank": {
+   "U": {
+    "python": 18.0,
+    "engine": 18,
+    "ok": true
+   },
+   "P exact (permutation)": {
+    "python": 1.0,
+    "engine": 1,
+    "ok": true
+   },
+   "half the Hodges-Lehmann shift": {
+    "python": 0.0,
+    "engine": 0,
+    "ok": true
+   }
+  },
+  "crossover3": {
+   "F uncorrected": {
+    "python": 0.5298839361646307,
+    "engine": 0.5298839361646533,
+    "ok": true
+   },
+   "P uncorrected": {
+    "python": 0.5909510418313518,
+    "engine": 0.5909510418313386,
+    "ok": true
+   },
+   "pair 2 minus 1 estimate": {
+    "python": -0.044908672827453144,
+    "engine": -0.04490867282745469,
+    "ok": true
+   },
+   "pair 3 minus 1 estimate": {
+    "python": 0.1475276274768653,
+    "engine": 0.1475276274768666,
+    "ok": true
+   },
+   "pair 3 minus 2 estimate": {
+    "python": 0.19243630030431844,
+    "engine": 0.1924363003043213,
+    "ok": true
+   },
+   "Greenhouse-Geisser epsilon": {
+    "python": 0.8087654467121621,
+    "engine": 0.8087654467121622,
+    "ok": true
+   },
+   "P corrected": {
+    "python": 0.553836395242351,
+    "engine": 0.5538363952423391,
+    "ok": true
+   }
+  },
+  "mainlandgart": {
+   "table": {
+    "python": [
+     [
+      8,
+      1
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "engine": [
+     [
+      8,
+      1
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "ok": true
+   },
+   "Fisher P": {
+    "python": 0.08891108891108893,
+    "engine": 0.08891108891108891,
+    "ok": true
+   },
+   "odds ratio (square root)": {
+    "python": 3.534588004556014,
+    "engine": 3.5345880045560123,
+    "ok": true
+   },
+   "ci low": {
+    "python": 0.8643059176062612,
+    "engine": 0.8643059176062715,
+    "ok": true
+   },
+   "ci high": {
+    "python": 29.712148343704968,
+    "engine": 29.71214834370503,
+    "ok": true
+   }
+  },
+  "splitsex": {
+   "main difference": {
+    "python": -0.007094166666666624,
+    "engine": -0.007094166666666624,
+    "ok": true
+   },
+   "main ci low": {
+    "python": -0.038320963300312615,
+    "engine": -0.0383209633003126,
+    "ok": true
+   },
+   "main ci high": {
+    "python": 0.024132629966979367,
+    "engine": 0.024132629966979353,
+    "ok": true
+   },
+   "main P": {
+    "python": 0.6359555693160136,
+    "engine": 0.6359555693160136,
+    "ok": true
+   },
+   "main df": {
+    "python": 15.51327947029719,
+    "engine": 15.513279470297187,
+    "ok": true
+   },
+   "interaction difference": {
+    "python": 0.012181666666666691,
+    "engine": 0.01218166666666668,
+    "ok": true
+   },
+   "interaction ci low": {
+    "python": -0.032564787677753906,
+    "engine": -0.03256478767775392,
+    "ok": true
+   },
+   "interaction ci high": {
+    "python": 0.056928121011087296,
+    "engine": 0.05692812101108728,
+    "ok": true
+   },
+   "interaction P": {
+    "python": 0.5729290704851397,
+    "engine": 0.5729290704851403,
+    "ok": true
+   },
+   "interaction df": {
+    "python": 16.758316340107363,
+    "engine": 16.758316340107363,
+    "ok": true
+   }
+  },
+  "crossovertime": {
+   "hazard ratio": {
+    "python": 1.4638501094227998,
+    "engine": 1.4638501094228,
+    "ok": true
+   },
+   "LR": {
+    "python": 0.7559982235029956,
+    "engine": 0.7559982235029956,
+    "ok": true
+   },
+   "LR P": {
+    "python": 0.384583777107227,
+    "engine": 0.3845837771072272,
+    "ok": true
+   },
+   "profile ci low": {
+    "python": 0.6220929619453632,
+    "engine": 0.6220929619468307,
+    "ok": true
+   },
+   "profile ci high": {
+    "python": 3.6888618424407573,
+    "engine": 3.6888618424300463,
+    "ok": true
+   }
+  }
+ },
+ "differences": []
+}

@@ -1,0 +1,256 @@
+{
+ "date": "2026-11-18T23:03:55.522Z",
+ "node": "v22.23.5",
+ "size": {
+  "tally_dist.wasm": {
+   "raw": 211026,
+   "gzip": 90628
+  },
+  "tally_dist.mjs": {
+   "raw": 3030,
+   "gzip": 1452
+  },
+  "total": {
+   "raw": 214056,
+   "gzip": 92080
+  }
+ },
+ "nodeResult": {
+  "coldLoadMsMedian": 4.69,
+  "coldLoadMsMin": 3.89,
+  "bench": {
+   "norm_cdf": {
+    "msPer10k": 0.502,
+    "allFinite": true
+   },
+   "norm_quantile": {
+    "msPer10k": 0.558,
+    "allFinite": true
+   },
+   "t_cdf": {
+    "msPer10k": 3.221,
+    "allFinite": true
+   },
+   "t_quantile": {
+    "msPer10k": 3.854,
+    "allFinite": true
+   },
+   "f_cdf": {
+    "msPer10k": 8.296,
+    "allFinite": true
+   },
+   "f_quantile": {
+    "msPer10k": 15.109,
+    "allFinite": true
+   },
+   "chi2_cdf": {
+    "msPer10k": 1.923,
+    "allFinite": true
+   },
+   "chi2_quantile": {
+    "msPer10k": 4.088,
+    "allFinite": true
+   },
+   "beta_cdf": {
+    "msPer10k": 3.168,
+    "allFinite": true
+   },
+   "beta_quantile": {
+    "msPer10k": 13.626,
+    "allFinite": true
+   },
+   "gamma_cdf": {
+    "msPer10k": 2.002,
+    "allFinite": true
+   },
+   "gamma_quantile": {
+    "msPer10k": 4.113,
+    "allFinite": true
+   },
+   "nct_cdf": {
+    "msPer10k": 10.619,
+    "allFinite": true
+   },
+   "nct_quantile": {
+    "msPer10k": 74.729,
+    "allFinite": true
+   },
+   "ncchi2_cdf": {
+    "msPer10k": 4.322,
+    "allFinite": true
+   },
+   "ncchi2_quantile": {
+    "msPer10k": 27.067,
+    "allFinite": true
+   },
+   "ncf_cdf": {
+    "msPer10k": 6.535,
+    "allFinite": true
+   },
+   "ncf_quantile": {
+    "msPer10k": 65.602,
+    "allFinite": true
+   },
+   "binom_cdf": {
+    "msPer10k": 2.008,
+    "allFinite": true
+   },
+   "binom_quantile": {
+    "msPer10k": 12.867,
+    "allFinite": true
+   },
+   "pois_cdf": {
+    "msPer10k": 0.976,
+    "allFinite": true
+   },
+   "pois_quantile": {
+    "msPer10k": 3.319,
+    "allFinite": true
+   },
+   "nbinom_cdf": {
+    "msPer10k": 4.008,
+    "allFinite": true
+   },
+   "nbinom_quantile": {
+    "msPer10k": 20.518,
+    "allFinite": true
+   },
+   "hyper_cdf": {
+    "msPer10k": 13.708,
+    "allFinite": true
+   },
+   "hyper_quantile": {
+    "msPer10k": 14.428,
+    "allFinite": true
+   }
+  }
+ },
+ "chromium": {
+  "version": "157.0.8103.78",
+  "csp": {
+   "strict": {
+    "policy": "default-src 'none'; script-src 'self'; connect-src 'self'",
+    "loads": false,
+    "error": "CompileError: WebAssembly.instantiate(): Compiling or instantiating WebAssembly module violates the following Content Security policy directive because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self'\".",
+    "violations": []
+   },
+   "wasmUnsafeEval": {
+    "policy": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'",
+    "loads": true,
+    "error": null,
+    "violations": []
+   }
+  },
+  "result": {
+   "policyUsed": "wasmUnsafeEval",
+   "coldLoadMsMedian": 7.8,
+   "coldLoadMsMin": 5.5,
+   "bench": {
+    "norm_cdf": {
+     "msPer10k": 0.6,
+     "allFinite": true
+    },
+    "norm_quantile": {
+     "msPer10k": 0.6,
+     "allFinite": true
+    },
+    "t_cdf": {
+     "msPer10k": 2.8,
+     "allFinite": true
+    },
+    "t_quantile": {
+     "msPer10k": 4,
+     "allFinite": true
+    },
+    "f_cdf": {
+     "msPer10k": 5.8,
+     "allFinite": true
+    },
+    "f_quantile": {
+     "msPer10k": 14.2,
+     "allFinite": true
+    },
+    "chi2_cdf": {
+     "msPer10k": 1.9,
+     "allFinite": true
+    },
+    "chi2_quantile": {
+     "msPer10k": 4.1,
+     "allFinite": true
+    },
+    "beta_cdf": {
+     "msPer10k": 3.4,
+     "allFinite": true
+    },
+    "beta_quantile": {
+     "msPer10k": 14,
+     "allFinite": true
+    },
+    "gamma_cdf": {
+     "msPer10k": 2.1,
+     "allFinite": true
+    },
+    "gamma_quantile": {
+     "msPer10k": 4,
+     "allFinite": true
+    },
+    "nct_cdf": {
+     "msPer10k": 10.3,
+     "allFinite": true
+    },
+    "nct_quantile": {
+     "msPer10k": 94.2,
+     "allFinite": true
+    },
+    "ncchi2_cdf": {
+     "msPer10k": 4.9,
+     "allFinite": true
+    },
+    "ncchi2_quantile": {
+     "msPer10k": 32.2,
+     "allFinite": true
+    },
+    "ncf_cdf": {
+     "msPer10k": 8.3,
+     "allFinite": true
+    },
+    "ncf_quantile": {
+     "msPer10k": 65.1,
+     "allFinite": true
+    },
+    "binom_cdf": {
+     "msPer10k": 2,
+     "allFinite": true
+    },
+    "binom_quantile": {
+     "msPer10k": 12.8,
+     "allFinite": true
+    },
+    "pois_cdf": {
+     "msPer10k": 1,
+     "allFinite": true
+    },
+    "pois_quantile": {
+     "msPer10k": 3.3,
+     "allFinite": true
+    },
+    "nbinom_cdf": {
+     "msPer10k": 4.1,
+     "allFinite": true
+    },
+    "nbinom_quantile": {
+     "msPer10k": 21.3,
+     "allFinite": true
+    },
+    "hyper_cdf": {
+     "msPer10k": 13.8,
+     "allFinite": true
+    },
+    "hyper_quantile": {
+     "msPer10k": 14.4,
+     "allFinite": true
+    }
+   }
+  }
+ }
+}

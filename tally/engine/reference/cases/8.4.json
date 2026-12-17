@@ -1,0 +1,81 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"8.4","name":"Partial, semi-partial correlation"},
+ "cases": [
+  {"id":"partial.n30.k1","method":"partial.n30.k1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/partial/0/x"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/partial/0"},"test":{"file":"engine/multiplicity/test/partial.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"partial.r","value":0.1922619543109554,"tolerance":{"abs":1e-12}},
+    {"name":"partial.t","value":1.0180148710063899,"tolerance":{"abs":1.01801487100639e-9}},
+    {"name":"partial.p","value":0.31770679945849745,"tolerance":{"abs":3.1870679945849747e-10}},
+    {"name":"partial.ci.0","value":-0.1874525885299308,"tolerance":{"abs":1e-12}},
+    {"name":"partial.ci.1","value":0.5219858482582403,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r","value":0.1625840405849193,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.t","value":1.0180148710063874,"tolerance":{"abs":1.0180148710063875e-9}},
+    {"name":"semipartial.p","value":0.3177067994584984,"tolerance":{"abs":3.187067994584984e-10}},
+    {"name":"semipartial.r2Full","value":0.3113297139194606,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r2Reduced","value":0.28489614366654237,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"partial.n50.k2","method":"partial.n50.k2","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/partial/1/x"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/partial/1"},"test":{"file":"engine/multiplicity/test/partial.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"partial.r","value":0.4186206879846473,"tolerance":{"abs":1e-12}},
+    {"name":"partial.t","value":3.1263433431793204,"tolerance":{"abs":3.1263433431793206e-9}},
+    {"name":"partial.p","value":0.003064916672416212,"tolerance":{"abs":4.064916672416212e-12}},
+    {"name":"partial.ci.0","value":0.15264193315288163,"tolerance":{"abs":1e-12}},
+    {"name":"partial.ci.1","value":0.628051957749606,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r","value":0.3851984075097775,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.t","value":3.1263433431793217,"tolerance":{"abs":3.126343343179322e-9}},
+    {"name":"semipartial.p","value":0.003064916672416199,"tolerance":{"abs":4.064916672416199e-12}},
+    {"name":"semipartial.r2Full","value":0.3016816499514512,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r2Reduced","value":0.15330383680338244,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"partial.n12.k3","method":"partial.n12.k3","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/partial/2/x"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/partial/2"},"test":{"file":"engine/multiplicity/test/partial.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"partial.r","value":0.7637032642956859,"tolerance":{"abs":1e-12}},
+    {"name":"partial.t","value":3.1299114184371355,"tolerance":{"abs":3.129911418437136e-9}},
+    {"name":"partial.p","value":0.016611771706485177,"tolerance":{"abs":1.7611771706485176e-11}},
+    {"name":"partial.ci.0","value":0.20206964871143537,"tolerance":{"abs":1e-12}},
+    {"name":"partial.ci.1","value":0.9473411825289066,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r","value":0.636942906335631,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.t","value":3.129911418437133,"tolerance":{"abs":3.129911418437133e-9}},
+    {"name":"semipartial.p","value":0.016611771706485225,"tolerance":{"abs":1.7611771706485225e-11}},
+    {"name":"semipartial.r2Full","value":0.7101088497530773,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r2Reduced","value":0.30441258382179637,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"partial.n200.k1","method":"partial.n200.k1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/partial/3/x"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/partial/3"},"test":{"file":"engine/multiplicity/test/partial.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"partial.r","value":-0.034257238446896016,"tolerance":{"abs":1e-12}},
+    {"name":"partial.t","value":-0.4811056401271242,"tolerance":{"abs":1e-9}},
+    {"name":"partial.p","value":0.6309753409457813,"tolerance":{"abs":6.319753409457814e-10}},
+    {"name":"partial.ci.0","value":-0.1725251095826188,"tolerance":{"abs":1e-12}},
+    {"name":"partial.ci.1","value":0.10533458878545793,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r","value":-0.030062433785019122,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.t","value":-0.481105640127124,"tolerance":{"abs":1e-9}},
+    {"name":"semipartial.p","value":0.6309753409457814,"tolerance":{"abs":6.319753409457815e-10}},
+    {"name":"semipartial.ci.0","value":-0.15157250117519735,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.ci.1","value":0.0914476336051591,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r2Full","value":0.23081004529630944,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r2Reduced","value":0.22990629537123086,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"partial.n8.k1","method":"partial.n8.k1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/partial/4/x"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/partial/4"},"test":{"file":"engine/multiplicity/test/partial.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"partial.r","value":0.921064444367882,"tolerance":{"abs":1e-12}},
+    {"name":"partial.t","value":5.288928764638814,"tolerance":{"abs":5.2889287646388145e-9}},
+    {"name":"partial.p","value":0.003221208820691053,"tolerance":{"abs":4.221208820691053e-12}},
+    {"name":"partial.ci.0","value":0.5483504803262899,"tolerance":{"abs":1e-12}},
+    {"name":"partial.ci.1","value":0.9884905986418756,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r","value":0.8507075146167299,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.t","value":5.288928764638812,"tolerance":{"abs":5.288928764638812e-9}},
+    {"name":"semipartial.p","value":0.0032212088206910587,"tolerance":{"abs":4.221208820691059e-12}},
+    {"name":"semipartial.r2Full","value":0.8706414594105754,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.r2Reduced","value":0.14693818398520186,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"partial.n25.k0","method":"partial.n25.k0","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/partial/5/x"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/partial/5"},"test":{"file":"engine/multiplicity/test/partial.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"partial.r","value":0.6183441661610568,"tolerance":{"abs":1e-12}},
+    {"name":"partial.t","value":3.773312635026974,"tolerance":{"abs":3.773312635026974e-9}},
+    {"name":"partial.p","value":0.000986070546377836,"tolerance":{"abs":1.986070546377836e-12}},
+    {"name":"partial.ci.0","value":0.2953833652348663,"tolerance":{"abs":1e-12}},
+    {"name":"partial.ci.1","value":0.8144765465012174,"tolerance":{"abs":1e-12}},
+    {"name":"semipartial.t","value":3.773312635026975,"tolerance":{"abs":3.773312635026975e-9}},
+    {"name":"semipartial.p","value":0.0009860705463778316,"tolerance":{"abs":1.9860705463778316e-12}},
+    {"name":"semipartial.r2Full","value":0.38234950782541266,"tolerance":{"abs":1e-12}}
+   ]}
+ ]}

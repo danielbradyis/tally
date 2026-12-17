@@ -1,0 +1,53 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "8.34", "name": "Compare two correlations"},
+ "cases": [
+  {"id": "correlations.independent", "method": "two correlations from independent groups: Fisher z test and the Zou (2007) interval of the difference", "data": {"r1": 0.6, "n1": 40, "r2": 0.3, "n2": 55}, "reference": {"kind": "R", "tool": "R, cocor", "version": "R 4.3.3, cocor 1.1.4", "call": "cocor::cocor.indep.groups(r1.jk, r2.hm, n1, n2): fisher1925, zou2007", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "correlations.independent"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "compare_correlations", "args": [{"r1": 0.6, "n1": 40, "r2": 0.3, "n2": 55}, {}], "read": {"z": "statistic", "p": "p", "lower": "ci.0", "upper": "ci.1"}, "load": true},
+   "expected": [
+    {"name": "z", "value": 1.78368166708444, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "p", "value": 0.0744754067716205, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": -0.0318541752576314, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 0.611470257169658, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "correlations.independent.negative.small", "method": "two correlations from independent groups: Fisher z test and the Zou (2007) interval of the difference", "data": {"r1": -0.45, "n1": 8, "r2": 0.62, "n2": 11}, "reference": {"kind": "R", "tool": "R, cocor", "version": "R 4.3.3, cocor 1.1.4", "call": "cocor::cocor.indep.groups(r1.jk, r2.hm, n1, n2): fisher1925, zou2007", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "correlations.independent.negative.small"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "compare_correlations", "args": [{"r1": -0.45, "n1": 8, "r2": 0.62, "n2": 11}, {}], "read": {"z": "statistic", "p": "p", "lower": "ci.0", "upper": "ci.1"}, "load": true},
+   "expected": [
+    {"name": "z", "value": -2.12196358510686, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "p", "value": 0.0338407961105989, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": -1.57448614574322, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": -0.0586106810965035, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "correlations.shared.variable", "method": "two correlations that share a variable: Steiger (1980) z with the pooled correlation and the Zou (2007) interval", "data": {"r12": 0.5, "r13": 0.3, "r23": 0.4, "n": 60}, "reference": {"kind": "R", "tool": "R, cocor", "version": "R 4.3.3, cocor 1.1.4", "call": "cocor::cocor.dep.groups.overlap(r.jk, r.jh, r.kh, n): steiger1980, zou2007", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "correlations.shared.variable"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "compare_correlations", "args": [{"r12": 0.5, "r13": 0.3, "r23": 0.4, "n": 60}, {}], "read": {"z": "statistic", "p": "p", "lower": "ci.0", "upper": "ci.1"}, "load": true},
+   "expected": [
+    {"name": "z", "value": 1.55986962559577, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "p", "value": 0.118790693696676, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": -0.0501984523546573, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 0.451127029909497, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "correlations.shared.variable.small.n", "method": "two correlations that share a variable: Steiger (1980) z with the pooled correlation and the Zou (2007) interval", "data": {"r12": 0.71, "r13": -0.12, "r23": 0.08, "n": 12}, "reference": {"kind": "R", "tool": "R, cocor", "version": "R 4.3.3, cocor 1.1.4", "call": "cocor::cocor.dep.groups.overlap(r.jk, r.jh, r.kh, n): steiger1980, zou2007", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "correlations.shared.variable.small.n"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "compare_correlations", "args": [{"r12": 0.71, "r13": -0.12, "r23": 0.08, "n": 12}, {}], "read": {"z": "statistic", "p": "p", "lower": "ci.0", "upper": "ci.1"}, "load": true},
+   "expected": [
+    {"name": "z", "value": 2.17789724367814, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "p", "value": 0.0294136877722593, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 0.102287400837691, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 1.37332619125773, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "correlations.no.shared.variable", "method": "two correlations that share no variable: Steiger (1980), Raghunathan, Rosenthal and Rubin (1996) and Pearson and Filon (1898) z tests, Zou (2007) interval", "data": {"r12": 0.5, "r34": 0.2, "r13": 0.3, "r14": 0.25, "r23": 0.35, "r24": 0.4, "n": 60}, "reference": {"kind": "R", "tool": "R, cocor", "version": "R 4.3.3, cocor 1.1.4", "call": "cocor::cocor.dep.groups.nonoverlap(r.jk, r.hm, r.jh, r.jm, r.kh, r.km, n): steiger1980, raghunathan1996, pearson1898, zou2007", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "correlations.no.shared.variable"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "compare_correlations", "args": [{"r12": 0.5, "r34": 0.2, "r13": 0.3, "r14": 0.25, "r23": 0.35, "r24": 0.4, "n": 60}, {}], "read": {"Steiger z": "tests.steiger_1980_pooled.statistic", "Steiger p": "tests.steiger_1980_pooled.p", "Raghunathan z": "tests.raghunathan_1996.statistic", "Raghunathan p": "tests.raghunathan_1996.p", "Pearson-Filon z": "tests.pearson_filon_1898.statistic", "Pearson-Filon p": "tests.pearson_filon_1898.p", "lower": "ci.0", "upper": "ci.1"}, "load": true},
+   "expected": [
+    {"name": "Steiger z", "value": 1.96470969707744, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Steiger p", "value": 0.0494478469624209, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Raghunathan z", "value": 1.96358079257765, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Raghunathan p", "value": 0.0495787266518593, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Pearson-Filon z", "value": 2.02061057108834, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Pearson-Filon p", "value": 0.0433200937781213, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": -8.53427414839181e-05, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 0.591159665295641, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "correlations.no.shared.variable.small.n", "method": "two correlations that share no variable: Steiger (1980), Raghunathan, Rosenthal and Rubin (1996) and Pearson and Filon (1898) z tests, Zou (2007) interval", "data": {"r12": 0.66, "r34": -0.3, "r13": 0.1, "r14": -0.2, "r23": 0.15, "r24": 0.05, "n": 15}, "reference": {"kind": "R", "tool": "R, cocor", "version": "R 4.3.3, cocor 1.1.4", "call": "cocor::cocor.dep.groups.nonoverlap(r.jk, r.hm, r.jh, r.jm, r.kh, r.km, n): steiger1980, raghunathan1996, pearson1898, zou2007", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "correlations.no.shared.variable.small.n"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "compare_correlations", "args": [{"r12": 0.66, "r34": -0.3, "r13": 0.1, "r14": -0.2, "r23": 0.15, "r24": 0.05, "n": 15}, {}], "read": {"Steiger z": "tests.steiger_1980_pooled.statistic", "Steiger p": "tests.steiger_1980_pooled.p", "Raghunathan z": "tests.raghunathan_1996.statistic", "Raghunathan p": "tests.raghunathan_1996.p", "Pearson-Filon z": "tests.pearson_filon_1898.statistic", "Pearson-Filon p": "tests.pearson_filon_1898.p", "lower": "ci.0", "upper": "ci.1"}, "load": true},
+   "expected": [
+    {"name": "Steiger z", "value": 2.66837261539485, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Steiger p", "value": 0.00762196752507327, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Raghunathan z", "value": 2.64245335814339, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Raghunathan p", "value": 0.00823078009330991, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Pearson-Filon z", "value": 3.40548691402977, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Pearson-Filon p", "value": 0.000660461787663102, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 0.242068046932009, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 1.42654258623056, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]}
+ ]}

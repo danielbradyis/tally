@@ -1,0 +1,58 @@
+SECOND CHECK: SEX-SPECIFIC SPREAD IN TALLY'S TWO-WAY ANOVA (participant T01)
+Folder: /tmp/claude-0/-home-user-Oscail/7456ff05-2c44-575b-99fc-9310bf1e6972/scratchpad/g2/second-sexsd
+Scripts: recompute.py (results 5-12, 18-25), power.py (P1-P7, 100,000 runs per figure), p6check.py (P6 claims).
+Only prompt2.txt was read.
+
+1. WHICH ANALYSIS THE PROMPT SAYS IS USED
+The test description under TALLY'S CHOICE says only "Test: Two-way ANOVA" and says nothing about pooled or separate spreads. Every other sentence on the subject says each sex gets its own spread:
+- Dataset section: "The two-way analysis therefore gives each sex a spread of its own (see the test above)."
+- P5: "the two-way analysis with a spread of its own for each sex."
+- P6: "False-alarm rate of the usual two-way ANOVA with one pooled spread ... It is not used here because, with one sex more variable, it gives too many false alarms ..."
+- P7: "10000 made-up studies each, with the analysis above (a spread of its own for each sex)."
+So the prompt states that the main result uses a two-way analysis with a separate residual spread per sex, and explicitly that the pooled ANOVA is NOT used. ("See the test above" points to a test description that does not in fact say this.)
+
+2. RECOMPUTATION (a) pooled vs (b) per-sex spread
+(a) statsmodels OLS y ~ C(side,Sum)*C(sex,Sum), anova_lm typ=3; contrasts from cell means with the pooled MSE on 20 df.
+(b) Per-sex residual variance (pooled over the two sides within each sex, 10 df each); contrasts with Welch-Satterthwaite df. Also tried: per-sex SEs on 20 df, and WLS with weights 1/variance of each sex.
+Key fact: the design is balanced (6 per cell), so for the equal-weight contrasts (average effect, interaction, sex main effect) the per-sex SE equals the pooled SE exactly, and F values coincide. Only the df (and so p and intervals) differ, and the within-sex effects differ outright.
+
+Body weight (result 1), Tally / (a) pooled / (b) per-sex Welch:
+ 5 side F 17.2851, p 0.000486723 / 17.29, 0.000487 / F 17.29 on df 17.04, p 0.000656
+ 6 sex F 5.58022, p 0.0284136 / 5.580, 0.0284 / 5.580, p 0.0303 (fails 2 s.f. and 0.001)
+ 7 interaction F 6.90599, p 0.0161215 / 6.906, 0.0161 / 6.906, p 0.0176 (fails)
+ 8 residual df 20 / 20 / 17.04 (fails)
+ 9 average 6.12917 [3.05398, 9.20436] / 6.129 [3.054, 9.204] / [3.019, 9.239] (fails)
+10 female 10.0033 [5.65436, 14.3523] / [5.654, 14.35] / per-sex df10 [6.455, 13.55]; df20 [6.682, 13.33] (fails)
+11 male 2.255 [-2.09398, 6.60398] / [-2.094, 6.604] / df10 [-3.274, 7.784]; df20 [-2.921, 7.431] (fails)
+12 difference 7.74833 [1.59795, 13.8987] p 0.0161215 / [1.598, 13.90] 0.0161 / [1.529, 13.97] 0.0176 (fails)
+Blood glucose (also 1):
+18 side F 13.6924 p 0.00141614 / 13.69, 0.001416 / df 18.84, p 0.00154 (p agrees within 0.001)
+19 sex F 0.660392 p 0.42599 / 0.6604, 0.4260 / 0.4266 (agrees to 2 s.f.)
+20 interaction F 5.11275 p 0.0350517 / 5.113, 0.03505 / 0.0358 (2 s.f. 0.036 vs 0.035; within 0.001: borderline agree)
+21 df 20 / 20 / 18.84 (fails)
+22 average 1.98833 [0.867462, 3.1092] / [0.8675, 3.109] / [0.8630, 3.114] (fails)
+23 female 3.20333 [1.61818, 4.78848] / [1.618, 4.788] / df10 [1.312, 5.095] (fails)
+24 male 0.773333 [-0.811818, 2.35848] / [-0.8118, 2.358] / df10 [-0.695, 2.242] (fails)
+25 difference 2.43 [0.188257, 4.67174] p 0.0350517 / [0.1883, 4.672] 0.03505 / [0.1794, 4.681] 0.0358 (fails)
+Per-sex SEs on 20 df reproduce 9, 12, 22, 25 but not 10, 11, 23, 24. WLS with per-sex weights gives the same side F (balance) but again its within-sex intervals use each sex's own variance.
+Conclusion: (a), the classical pooled two-way ANOVA, reproduces all 16 results exactly (every digit shown). No per-sex-spread variant does; the within-sex intervals (10, 11, 23, 24) and residual df 20 are decisive.
+Note: in this dataset the observed female SD is smaller than the male SD for body weight (ratio 0.64), despite the generator's 1.73 for females.
+
+3. CONTRADICTION
+Yes. The prompt says (dataset section, P5, P6, P7) that each sex gets its own spread and that the pooled ANOVA is not used, but results 5-12 and 18-25 are the pooled ANOVA. Which side is wrong:
+- The numbers are correct arithmetic for the pooled ANOVA; nothing is miscalculated.
+- But the power section did use a different test from the results. Evidence: P2 (4.1%) and P6 (4.4%, pooled) are said to be on the same made-up studies; with balanced cells a per-sex test has the same statistic and fewer df, so it rejects a subset of the pooled rejections, which is exactly what 4.1 < 4.4 shows. P1 86.6% matches my per-sex Welch simulation (86.6%) better than pooled (87.5%), though both are within Monte Carlo tolerance. P7 (unequal cells) matches per-sex Welch (82.5, 76.6, 89.2) and clearly not pooled (76.1, 64.2, 80.4).
+- So the program's own power and design text use a per-sex analysis, while the results it reports use pooled. This is a defect in the results (they do not implement the analysis the program says it chose and justifies in P6), not merely wording. If the developers intend pooled, then the wording in four places and the whole power section are wrong instead. Either way, the report is internally inconsistent and must fail until results and description use the same analysis. Practical effect here is small (no conclusion flips at 5%), but results 6, 7, 10, 11, 12 and the intervals would change.
+- P6's supporting claims are true: my simulation gives 8.6% (pooled) with 2 females and 3 males per side, females 1.73 times as spread, and 7.6% at 3 and 4 a side ("up to about 7.9%": close).
+
+4. P5 AND P7 SDs
+Generator as described: total SD 5, sex share 0.2, so within-cell variance averages 20 (SD 4.472); with ratio 1.73 held, females 5.476, males 3.165 (matches the dataset's "5.48 and 3.17").
+P5 "males at the stated SD", read literally (males SD 5, females 7.2 or 8.65): per-sex Welch 60.8% and 49.5% vs Tally 69.9% and 59.1%. Differences 9.1 and 9.6 points, tolerance about 4.4: literal reading FAILS.
+Reading "stated SD" as the within-cell SD after the sex share (males 4.472, females 6.440 or 7.737): 70.5% and 58.7%: agrees. Held figures agree: alike 87.5 (Tally 87.4), held 1.44 87.2 (86.9).
+P7 "females' SD 6.12191, males' 3.53868", read literally as within-cell SDs: 73.3% (n 10, 6F 4M), 66.8% (n 9), 81.6% (n 12, 8F 4M) vs Tally 82.3, 76.4, 89.3 (tolerance about 1.2 with 10,000 runs): FAILS.
+Reading them as the SDs before the sex share is removed (6.12191^2 + 3.53868^2 = 50, i.e. average variance 25 = 5^2), so within-cell SDs 5.476 and 3.165: 82.5%, 76.6% (6F 3M; 5F 4M gives 76.2%), 89.2% (8F 4M or 7F 5M): agrees.
+So both descriptions quote SDs that include the between-sex share; the simulations then remove that share. The SD figures in P5 and P7 should state the within-sex SDs actually used (P5: males 4.47, females 6.44 / 7.74; P7: females 5.48, males 3.17), or say plainly that the sex share is taken out of them.
+Other power figures (per-sex Welch, 100,000 runs): P1 86.6 (86.6), P2 4.9 (4.1, within tolerance and within 3 SE of 5%), P3 98.3/53.4 (98.6/53.6), P4 78.5/94.3 (77.9/94.8), P6 pooled 5.2 (4.4): all agree.
+
+VERDICT
+Results 5-12 and 18-25 are correct for the pooled two-way ANOVA but do not match the analysis the prompt says is used (per-sex spread), which the power section does use. Fail on consistency: results 6, 7, 8, 9, 10, 11, 12, 21, 22, 23, 24, 25 would not be reproduced by the stated analysis (5, 18, 19, 20 would still agree within the p tolerance). Power numbers are right, but the SD wording in P5 ("males at the stated SD") and P7 (6.12191/3.53868) does not reproduce them read literally; only the after-sex-share reading does.

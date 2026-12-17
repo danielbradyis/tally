@@ -1,0 +1,34 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"24.3","name":"Attributable risk, NNT"},
+ "cases": [
+  {"id":"B1.nnt.1","method":"nntNewcombe; Control 45/120, treated 27/150 (unequal n); interval excludes 0. rd = p_control - p_treated (absolute risk reduction, positive = treatment benefit). NNT = 1/rd. Interval: (rdLower, rdUpper) from Newcombe 1998 method 10; handRd* rebuilds it from the two Wilson score intervals (l = rd - sqrt((p1-l1)^2 + (u2-p2)^2), u = rd + sqrt((u1-p1)^2 + (p2-l2)^2)). When it excludes 0 the NNT interval is 1/upper to 1/lower (Altman 1998). When it crosses 0 (crossesZero true) nntLower and nntUpper are null: the interval runs from NNT benefit 1/rdUpper (nntBenefitFrom) through infinity to NNT harm 1/|rdLower| (nntHarmFrom), i.e. NNTB from nntBenefitFrom upwards and NNTH from nntHarmFrom upwards.","data":{"storedIn":"engine/results/test/refs-batch1.json","at":"/cases/7/args"},"reference":{"kind":"R","tool":"R, DescTools","version":"R 4.3.3, DescTools 0.99.60","call":"R 4.3.3, DescTools 0.99.60 BinomDiffCI(method = 'score'), which is Newcombe hybrid score (method 10, no continuity correction; 'scorecc' is method 11); hand check from Wilson intervals","storedIn":"engine/results/test/refs-batch1.json","at":"/cases/7"},"test":{"file":"engine/results/test/nnt.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"rdLower","value":0.08808810964367111,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"rdUpper","value":0.2989077757283294,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"handRdLower","value":0.08808810964367113,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"nnt","value":5.128205128205128,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"nntLower","value":3.3455135034990784,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"nntUpper","value":11.35226994931713,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"nnt (2)","value":5.128205128205128,"tolerance":{"rel":1e-12,"abs":1e-14}},
+    {"name":"nntUpper (2)","value":11.35226994931713,"tolerance":{"rel":1e-12,"abs":1e-14}},
+    {"name":"rdLower (2)","value":0.08808810964367111,"tolerance":{"rel":1e-12,"abs":1e-14}}
+   ]},
+  {"id":"B1.nnt.2","method":"nntNewcombe; Control 12/80, treated 8/90; interval for the difference crosses 0. rd = p_control - p_treated (absolute risk reduction, positive = treatment benefit). NNT = 1/rd. Interval: (rdLower, rdUpper) from Newcombe 1998 method 10; handRd* rebuilds it from the two Wilson score intervals (l = rd - sqrt((p1-l1)^2 + (u2-p2)^2), u = rd + sqrt((u1-p1)^2 + (p2-l2)^2)). When it excludes 0 the NNT interval is 1/upper to 1/lower (Altman 1998). When it crosses 0 (crossesZero true) nntLower and nntUpper are null: the interval runs from NNT benefit 1/rdUpper (nntBenefitFrom) through infinity to NNT harm 1/|rdLower| (nntHarmFrom), i.e. NNTB from nntBenefitFrom upwards and NNTH from nntHarmFrom upwards.","data":{"storedIn":"engine/results/test/refs-batch1.json","at":"/cases/8/args"},"reference":{"kind":"R","tool":"R, DescTools","version":"R 4.3.3, DescTools 0.99.60","call":"R 4.3.3, DescTools 0.99.60 BinomDiffCI(method = 'score'), which is Newcombe hybrid score (method 10, no continuity correction; 'scorecc' is method 11); hand check from Wilson intervals","storedIn":"engine/results/test/refs-batch1.json","at":"/cases/8"},"test":{"file":"engine/results/test/nnt.test.mjs","line":21},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"riskTreated","value":0.08888888888888889,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"rd","value":0.0611111111111111,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"rdLower","value":-0.037642014829331244,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"rdUpper","value":0.16466561062926738,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"handRdLower","value":-0.03764201482933123,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"nnt","value":16.363636363636367,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"nntBenefitFrom","value":6.072913440629854,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"nntHarmFrom","value":26.566059349745128,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"nntBenefitFrom (2)","value":6.072913440629854,"tolerance":{"rel":1e-12,"abs":1e-14}}
+   ]},
+  {"id":"B1.nnt.3","method":"nntNewcombe; Awkward: zero events in control (0/25), treated 5/30, so rd < 0 (harm; NNT negative = NNT harm); interval excludes 0. rd = p_control - p_treated (absolute risk reduction, positive = treatment benefit). NNT = 1/rd. Interval: (rdLower, rdUpper) from Newcombe 1998 method 10; handRd* rebuilds it from the two Wilson score intervals (l = rd - sqrt((p1-l1)^2 + (u2-p2)^2), u = rd + sqrt((u1-p1)^2 + (p2-l2)^2)). When it excludes 0 the NNT interval is 1/upper to 1/lower (Altman 1998). When it crosses 0 (crossesZero true) nntLower and nntUpper are null: the interval runs from NNT benefit 1/rdUpper (nntBenefitFrom) through infinity to NNT harm 1/|rdLower| (nntHarmFrom), i.e. NNTB from nntBenefitFrom upwards and NNTH from nntHarmFrom upwards.","data":{"storedIn":"engine/results/test/refs-batch1.json","at":"/cases/9/args"},"reference":{"kind":"R","tool":"R, DescTools","version":"R 4.3.3, DescTools 0.99.60","call":"R 4.3.3, DescTools 0.99.60 BinomDiffCI(method = 'score'), which is Newcombe hybrid score (method 10, no continuity correction; 'scorecc' is method 11); hand check from Wilson intervals","storedIn":"engine/results/test/refs-batch1.json","at":"/cases/9"},"test":{"file":"engine/results/test/nnt.test.mjs","line":21},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"riskTreated","value":0.16666666666666666,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"rd","value":-0.16666666666666666,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"rdLower","value":-0.3356435050641603,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"rdUpper","value":-0.004046564447150236,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]}
+ ]}

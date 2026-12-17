@@ -1,0 +1,1457 @@
+{
+ "format": "tally-reference-cases/1",
+ "statistic": {
+  "id": "25.2",
+  "name": "Dispersion, collocation"
+ },
+ "cases": [
+  {
+   "id": "25.2.gries2008.a",
+   "method": "Gries' DP and Juilland's D (population SD, rates per token); Gries 2008 example corpus, word 'a', five unequal parts",
+   "data": {
+    "counts": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "sizes": [
+     9,
+     10,
+     10,
+     10,
+     11
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, tlda",
+    "version": "tlda 0.1.0, R version 4.3.3 (2024-02-29)",
+    "call": "dp: tlda::disp_DP(subfreq = counts, partsize = sizes, directionality = \"gries\", formula = \"gries_2008\", freq_adjust = FALSE, verbose = FALSE, print_score = FALSE, suppress_warning = TRUE); d: tlda::disp(subfreq = counts, partsize = sizes, directionality = \"conventional\", verbose = FALSE, print_score = FALSE, suppress_warning = TRUE)[[\"D\"]]; each asserted equal within 1e-13 to the base R formula dp = 0.5 * sum(abs(counts / sum(counts) - sizes / sum(sizes))); r = counts / sizes; d = 1 - (sqrt(mean((r - mean(r))^2)) / mean(r)) / sqrt(length(r) - 1)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R"
+   },
+   "expected": [
+    {
+     "name": "dp",
+     "value": 0.17999999999999994,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "d",
+     "value": 0.7851504534504508,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     [
+      9,
+      10,
+      10,
+      10,
+      11
+     ]
+    ],
+    "read": {
+     "dp": "dp",
+     "d": "d"
+    },
+    "load": true
+   },
+   "note": "Published: DP 0.18 (Gries 2008), D 0.785 (Gries 2020). D on raw counts instead of rates fails this case."
+  },
+  {
+   "id": "25.2.equal.1to5",
+   "method": "DP and D; counts 1 to 5 in five equal parts",
+   "data": {
+    "counts": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "sizes": [
+     10,
+     10,
+     10,
+     10,
+     10
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, tlda",
+    "version": "tlda 0.1.0, R version 4.3.3 (2024-02-29)",
+    "call": "dp: tlda::disp_DP(subfreq = counts, partsize = sizes, directionality = \"gries\", formula = \"gries_2008\", freq_adjust = FALSE, verbose = FALSE, print_score = FALSE, suppress_warning = TRUE); d: tlda::disp(subfreq = counts, partsize = sizes, directionality = \"conventional\", verbose = FALSE, print_score = FALSE, suppress_warning = TRUE)[[\"D\"]]; each asserted equal within 1e-13 to the base R formula dp = 0.5 * sum(abs(counts / sum(counts) - sizes / sum(sizes))); r = counts / sizes; d = 1 - (sqrt(mean((r - mean(r))^2)) / mean(r)) / sqrt(length(r) - 1)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R"
+   },
+   "expected": [
+    {
+     "name": "dp",
+     "value": 0.19999999999999996,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "d",
+     "value": 0.7642977396044841,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     [
+      10,
+      10,
+      10,
+      10,
+      10
+     ]
+    ],
+    "read": {
+     "dp": "dp",
+     "d": "d"
+    },
+    "load": true
+   },
+   "note": "Separates the population SD (Tally) from the sample SD of Gries 2008's own example."
+  },
+  {
+   "id": "25.2.n2.general",
+   "method": "DP and D; n = 2, unequal parts",
+   "data": {
+    "counts": [
+     3,
+     1
+    ],
+    "sizes": [
+     100,
+     300
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, tlda",
+    "version": "tlda 0.1.0, R version 4.3.3 (2024-02-29)",
+    "call": "dp: tlda::disp_DP(subfreq = counts, partsize = sizes, directionality = \"gries\", formula = \"gries_2008\", freq_adjust = FALSE, verbose = FALSE, print_score = FALSE, suppress_warning = TRUE); d: tlda::disp(subfreq = counts, partsize = sizes, directionality = \"conventional\", verbose = FALSE, print_score = FALSE, suppress_warning = TRUE)[[\"D\"]]; each asserted equal within 1e-13 to the base R formula dp = 0.5 * sum(abs(counts / sum(counts) - sizes / sum(sizes))); r = counts / sizes; d = 1 - (sqrt(mean((r - mean(r))^2)) / mean(r)) / sqrt(length(r) - 1)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R"
+   },
+   "expected": [
+    {
+     "name": "dp",
+     "value": 0.5,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "d",
+     "value": 0.20000000000000007,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      3,
+      1
+     ],
+     [
+      100,
+      300
+     ]
+    ],
+    "read": {
+     "dp": "dp",
+     "d": "d"
+    },
+    "load": true
+   },
+   "note": "Smallest allowed n; sqrt(n - 1) = 1."
+  },
+  {
+   "id": "25.2.n2.imbalance",
+   "method": "DP and D; n = 2, word only in the large part of a 1 : 1e9 split",
+   "data": {
+    "counts": [
+     0,
+     1
+    ],
+    "sizes": [
+     1,
+     1000000000
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, tlda",
+    "version": "tlda 0.1.0, R version 4.3.3 (2024-02-29)",
+    "call": "dp: tlda::disp_DP(subfreq = counts, partsize = sizes, directionality = \"gries\", formula = \"gries_2008\", freq_adjust = FALSE, verbose = FALSE, print_score = FALSE, suppress_warning = TRUE); d: tlda::disp(subfreq = counts, partsize = sizes, directionality = \"conventional\", verbose = FALSE, print_score = FALSE, suppress_warning = TRUE)[[\"D\"]]; each asserted equal within 1e-13 to the base R formula dp = 0.5 * sum(abs(counts / sum(counts) - sizes / sum(sizes))); r = counts / sizes; d = 1 - (sqrt(mean((r - mean(r))^2)) / mean(r)) / sqrt(length(r) - 1)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R"
+   },
+   "expected": [
+    {
+     "name": "dp",
+     "value": 9.999999717180685e-10,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "d",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1000000000
+     ]
+    ],
+    "read": {
+     "dp": "dp",
+     "d": "d"
+    },
+    "load": true
+   },
+   "note": "D is 0 by clamp while DP is about 1e-9. The absolute tolerance judges DP here; a DP of 0 fails."
+  },
+  {
+   "id": "25.2.n3.proportional",
+   "method": "DP and D; counts exactly proportional to part sizes",
+   "data": {
+    "counts": [
+     10,
+     20,
+     30
+    ],
+    "sizes": [
+     100,
+     200,
+     300
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, tlda",
+    "version": "tlda 0.1.0, R version 4.3.3 (2024-02-29)",
+    "call": "dp: tlda::disp_DP(subfreq = counts, partsize = sizes, directionality = \"gries\", formula = \"gries_2008\", freq_adjust = FALSE, verbose = FALSE, print_score = FALSE, suppress_warning = TRUE); d: tlda::disp(subfreq = counts, partsize = sizes, directionality = \"conventional\", verbose = FALSE, print_score = FALSE, suppress_warning = TRUE)[[\"D\"]]; each asserted equal within 1e-13 to the base R formula dp = 0.5 * sum(abs(counts / sum(counts) - sizes / sum(sizes))); r = counts / sizes; d = 1 - (sqrt(mean((r - mean(r))^2)) / mean(r)) / sqrt(length(r) - 1)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R"
+   },
+   "expected": [
+    {
+     "name": "dp",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "d",
+     "value": 1,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      10,
+      20,
+      30
+     ],
+     [
+      100,
+      200,
+      300
+     ]
+    ],
+    "read": {
+     "dp": "dp",
+     "d": "d"
+    },
+    "load": true
+   },
+   "note": "Zero spread: DP 0 and D 1 analytically; rates of 0.1 do not sum exactly, so D may be one rounding step below 1."
+  },
+  {
+   "id": "25.2.onepart.unequal",
+   "method": "DP and D; word in one part of four unequal parts",
+   "data": {
+    "counts": [
+     0,
+     0,
+     7,
+     0
+    ],
+    "sizes": [
+     100,
+     2000,
+     500,
+     400
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, tlda",
+    "version": "tlda 0.1.0, R version 4.3.3 (2024-02-29)",
+    "call": "dp: tlda::disp_DP(subfreq = counts, partsize = sizes, directionality = \"gries\", formula = \"gries_2008\", freq_adjust = FALSE, verbose = FALSE, print_score = FALSE, suppress_warning = TRUE); d: tlda::disp(subfreq = counts, partsize = sizes, directionality = \"conventional\", verbose = FALSE, print_score = FALSE, suppress_warning = TRUE)[[\"D\"]]; each asserted equal within 1e-13 to the base R formula dp = 0.5 * sum(abs(counts / sum(counts) - sizes / sum(sizes))); r = counts / sizes; d = 1 - (sqrt(mean((r - mean(r))^2)) / mean(r)) / sqrt(length(r) - 1)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R"
+   },
+   "expected": [
+    {
+     "name": "dp",
+     "value": 0.8333333333333334,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "d",
+     "value": -2.220446049250313e-16,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      0,
+      0,
+      7,
+      0
+     ],
+     [
+      100,
+      2000,
+      500,
+      400
+     ]
+    ],
+    "read": {
+     "dp": "dp",
+     "d": "d"
+    },
+    "load": true
+   },
+   "note": "D sits on the lower clamp (the R value may be a rounding step either side of 0); DP is 1 minus that part's share."
+  },
+  {
+   "id": "25.2.near-even.ties",
+   "method": "DP and D; tied counts with a large offset, one count larger by 1",
+   "data": {
+    "counts": [
+     1000000,
+     1000001,
+     1000000
+    ],
+    "sizes": [
+     5000000,
+     5000000,
+     5000000
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, tlda",
+    "version": "tlda 0.1.0, R version 4.3.3 (2024-02-29)",
+    "call": "dp: tlda::disp_DP(subfreq = counts, partsize = sizes, directionality = \"gries\", formula = \"gries_2008\", freq_adjust = FALSE, verbose = FALSE, print_score = FALSE, suppress_warning = TRUE); d: tlda::disp(subfreq = counts, partsize = sizes, directionality = \"conventional\", verbose = FALSE, print_score = FALSE, suppress_warning = TRUE)[[\"D\"]]; each asserted equal within 1e-13 to the base R formula dp = 0.5 * sum(abs(counts / sum(counts) - sizes / sum(sizes))); r = counts / sizes; d = 1 - (sqrt(mean((r - mean(r))^2)) / mean(r)) / sqrt(length(r) - 1)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R"
+   },
+   "expected": [
+    {
+     "name": "dp",
+     "value": 2.2222214812739338e-7,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "d",
+     "value": 0.9999996666667779,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      1000000,
+      1000001,
+      1000000
+     ],
+     [
+      5000000,
+      5000000,
+      5000000
+     ]
+    ],
+    "read": {
+     "dp": "dp",
+     "d": "d"
+    },
+    "load": true
+   },
+   "note": "Cancellation: a one-pass variance formula loses D here."
+  },
+  {
+   "id": "25.2.random.n12.large",
+   "method": "DP and D; 12 parts of 2e8 to 3e9 tokens, Poisson counts (set.seed(2502); runif then rpois)",
+   "data": {
+    "counts": [
+     14,
+     13,
+     3,
+     7,
+     5,
+     5,
+     3,
+     6,
+     2,
+     3,
+     0,
+     3
+    ],
+    "sizes": [
+     2721930746,
+     2559296700,
+     963368536,
+     2827644002,
+     2124408860,
+     1351153911,
+     698222530,
+     947878835,
+     267760910,
+     423619155,
+     342071675,
+     1101623581
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, tlda",
+    "version": "tlda 0.1.0, R version 4.3.3 (2024-02-29)",
+    "call": "dp: tlda::disp_DP(subfreq = counts, partsize = sizes, directionality = \"gries\", formula = \"gries_2008\", freq_adjust = FALSE, verbose = FALSE, print_score = FALSE, suppress_warning = TRUE); d: tlda::disp(subfreq = counts, partsize = sizes, directionality = \"conventional\", verbose = FALSE, print_score = FALSE, suppress_warning = TRUE)[[\"D\"]]; each asserted equal within 1e-13 to the base R formula dp = 0.5 * sum(abs(counts / sum(counts) - sizes / sum(sizes))); r = counts / sizes; d = 1 - (sqrt(mean((r - mean(r))^2)) / mean(r)) / sqrt(length(r) - 1)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R"
+   },
+   "expected": [
+    {
+     "name": "dp",
+     "value": 0.1740490634249079,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "d",
+     "value": 0.847498994116457,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      14,
+      13,
+      3,
+      7,
+      5,
+      5,
+      3,
+      6,
+      2,
+      3,
+      0,
+      3
+     ],
+     [
+      2721930746,
+      2559296700,
+      963368536,
+      2827644002,
+      2124408860,
+      1351153911,
+      698222530,
+      947878835,
+      267760910,
+      423619155,
+      342071675,
+      1101623581
+     ]
+    ],
+    "read": {
+     "dp": "dp",
+     "d": "d"
+    },
+    "load": true
+   },
+   "note": "Ordinary case with rates near 1e-9."
+  },
+  {
+   "id": "25.2.hapax.n200",
+   "method": "DP and D; one occurrence in part 137 of 200 (set.seed(190); runif sizes)",
+   "data": {
+    "counts": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sizes": [
+     34406,
+     35688,
+     3709,
+     46226,
+     45514,
+     31777,
+     45342,
+     49415,
+     11892,
+     31339,
+     16625,
+     44004,
+     14988,
+     45115,
+     38926,
+     5637,
+     37414,
+     26468,
+     39340,
+     35902,
+     11014,
+     8911,
+     11663,
+     10024,
+     35189,
+     18160,
+     39412,
+     12857,
+     45721,
+     12392,
+     43298,
+     42161,
+     36508,
+     6647,
+     29094,
+     43952,
+     5773,
+     23681,
+     40066,
+     33484,
+     6771,
+     45855,
+     19308,
+     31116,
+     18222,
+     21412,
+     39590,
+     19460,
+     47790,
+     36796,
+     3895,
+     24172,
+     35771,
+     41944,
+     33401,
+     39898,
+     21686,
+     18698,
+     47186,
+     26622,
+     3145,
+     34292,
+     20268,
+     32494,
+     13743,
+     20916,
+     3566,
+     33755,
+     43564,
+     47216,
+     39415,
+     28345,
+     22624,
+     10060,
+     16429,
+     37162,
+     37121,
+     15428,
+     27038,
+     9470,
+     43430,
+     27609,
+     45267,
+     17921,
+     45153,
+     16654,
+     17942,
+     13745,
+     20708,
+     16010,
+     12922,
+     47229,
+     18304,
+     4422,
+     40864,
+     46874,
+     1483,
+     45596,
+     15988,
+     13539,
+     9748,
+     43930,
+     45887,
+     49614,
+     49466,
+     43842,
+     6082,
+     24900,
+     27391,
+     38887,
+     26943,
+     17797,
+     10368,
+     36525,
+     30748,
+     27445,
+     19126,
+     32098,
+     43561,
+     45150,
+     20947,
+     45958,
+     7340,
+     12167,
+     42598,
+     3265,
+     5333,
+     29745,
+     29810,
+     29964,
+     5765,
+     5334,
+     43861,
+     1258,
+     7270,
+     36645,
+     12637,
+     23497,
+     29659,
+     45049,
+     47924,
+     22721,
+     18691,
+     37442,
+     3191,
+     11869,
+     24050,
+     28676,
+     8670,
+     1462,
+     20861,
+     35819,
+     44949,
+     44332,
+     43135,
+     24660,
+     33164,
+     49388,
+     7907,
+     5141,
+     31615,
+     40353,
+     3878,
+     2525,
+     16233,
+     46321,
+     21647,
+     8690,
+     5444,
+     40588,
+     37740,
+     7432,
+     25501,
+     41135,
+     36357,
+     15030,
+     12643,
+     30651,
+     30248,
+     36647,
+     6325,
+     41196,
+     20530,
+     23717,
+     22870,
+     37248,
+     36764,
+     2772,
+     29023,
+     40304,
+     29356,
+     46909,
+     46102,
+     3700,
+     31036,
+     47369,
+     12028,
+     36766,
+     1637,
+     28244
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, tlda",
+    "version": "tlda 0.1.0, R version 4.3.3 (2024-02-29)",
+    "call": "dp: tlda::disp_DP(subfreq = counts, partsize = sizes, directionality = \"gries\", formula = \"gries_2008\", freq_adjust = FALSE, verbose = FALSE, print_score = FALSE, suppress_warning = TRUE); d: tlda::disp(subfreq = counts, partsize = sizes, directionality = \"conventional\", verbose = FALSE, print_score = FALSE, suppress_warning = TRUE)[[\"D\"]]; each asserted equal within 1e-13 to the base R formula dp = 0.5 * sum(abs(counts / sum(counts) - sizes / sum(sizes))); r = counts / sizes; d = 1 - (sqrt(mean((r - mean(r))^2)) / mean(r)) / sqrt(length(r) - 1)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R"
+   },
+   "expected": [
+    {
+     "name": "dp",
+     "value": 0.9976393885312054,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "d",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-9,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      34406,
+      35688,
+      3709,
+      46226,
+      45514,
+      31777,
+      45342,
+      49415,
+      11892,
+      31339,
+      16625,
+      44004,
+      14988,
+      45115,
+      38926,
+      5637,
+      37414,
+      26468,
+      39340,
+      35902,
+      11014,
+      8911,
+      11663,
+      10024,
+      35189,
+      18160,
+      39412,
+      12857,
+      45721,
+      12392,
+      43298,
+      42161,
+      36508,
+      6647,
+      29094,
+      43952,
+      5773,
+      23681,
+      40066,
+      33484,
+      6771,
+      45855,
+      19308,
+      31116,
+      18222,
+      21412,
+      39590,
+      19460,
+      47790,
+      36796,
+      3895,
+      24172,
+      35771,
+      41944,
+      33401,
+      39898,
+      21686,
+      18698,
+      47186,
+      26622,
+      3145,
+      34292,
+      20268,
+      32494,
+      13743,
+      20916,
+      3566,
+      33755,
+      43564,
+      47216,
+      39415,
+      28345,
+      22624,
+      10060,
+      16429,
+      37162,
+      37121,
+      15428,
+      27038,
+      9470,
+      43430,
+      27609,
+      45267,
+      17921,
+      45153,
+      16654,
+      17942,
+      13745,
+      20708,
+      16010,
+      12922,
+      47229,
+      18304,
+      4422,
+      40864,
+      46874,
+      1483,
+      45596,
+      15988,
+      13539,
+      9748,
+      43930,
+      45887,
+      49614,
+      49466,
+      43842,
+      6082,
+      24900,
+      27391,
+      38887,
+      26943,
+      17797,
+      10368,
+      36525,
+      30748,
+      27445,
+      19126,
+      32098,
+      43561,
+      45150,
+      20947,
+      45958,
+      7340,
+      12167,
+      42598,
+      3265,
+      5333,
+      29745,
+      29810,
+      29964,
+      5765,
+      5334,
+      43861,
+      1258,
+      7270,
+      36645,
+      12637,
+      23497,
+      29659,
+      45049,
+      47924,
+      22721,
+      18691,
+      37442,
+      3191,
+      11869,
+      24050,
+      28676,
+      8670,
+      1462,
+      20861,
+      35819,
+      44949,
+      44332,
+      43135,
+      24660,
+      33164,
+      49388,
+      7907,
+      5141,
+      31615,
+      40353,
+      3878,
+      2525,
+      16233,
+      46321,
+      21647,
+      8690,
+      5444,
+      40588,
+      37740,
+      7432,
+      25501,
+      41135,
+      36357,
+      15030,
+      12643,
+      30651,
+      30248,
+      36647,
+      6325,
+      41196,
+      20530,
+      23717,
+      22870,
+      37248,
+      36764,
+      2772,
+      29023,
+      40304,
+      29356,
+      46909,
+      46102,
+      3700,
+      31036,
+      47369,
+      12028,
+      36766,
+      1637,
+      28244
+     ]
+    ],
+    "read": {
+     "dp": "dp",
+     "d": "d"
+    },
+    "load": true
+   },
+   "note": "f = 1 over many parts: rounding in the DP sum; D at the lower clamp."
+  }
+ ]
+}

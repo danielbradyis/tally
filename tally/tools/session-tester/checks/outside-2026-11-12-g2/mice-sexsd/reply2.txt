@@ -1,0 +1,40 @@
+Choice: agree, a 2 x 2 factorial (food x sex, different mice in every cell) analysed by two-way ANOVA with the food effect averaged over sex as the pre-set result and the interaction reported with its interval is what I chose in prompt 1; but see the note on items 5 to 12 and 18 to 25: Tally's numbers come from the classical pooled-spread ANOVA, while its own description (THE DATASET, P5, P6) says the analysis gives each sex its own spread.
+1. agree; Two-way ANOVA (food x sex with interaction); statsmodels ols('y ~ C(side,Sum)*C(sex,Sum)')
+2. agree; side A 12, side B 12; pandas groupby count
+3. agree; side A 24.6733, side B 30.8025; pandas groupby mean
+4. agree; female, male; unique levels
+5. agree; F 17.2851, df 1, p 0.000486723; statsmodels anova_lm(typ=3) with sum-to-zero contrasts, pooled residual (df 20). With a spread per sex (Welch-Satterthwaite) the F is the same 17.2851 but df 17.04 and p 0.000656
+6. agree; F 5.58022, df 1, p 0.0284136; same model, anova_lm typ=3
+7. agree; F 6.90599, df 1, p 0.0161215; same model (per-sex spread: p 0.0176, df 17.04)
+8. agree; 20; model df_resid
+9. agree; 6.12917 (3.05398, 9.20436); cell-means contrast ((BF-AF)+(BM-AM))/2, SE sqrt(MSE x 4/6 /4), t(0.975, 20). Per-sex spread would give (3.0194, 9.2389)
+10. agree; 10.0033 (5.65436, 14.3523); contrast BF-AF, SE sqrt(MSE x 2/6), t on 20 df. Per-sex spread would give (6.4551, 13.5515) on 10 df
+11. agree; 2.255 (-2.09398, 6.60398); contrast BM-AM, pooled MSE, t on 20 df. Per-sex spread would give (-3.2740, 7.7840)
+12. agree; 7.74833 (1.59795, 13.8987), p 0.0161215; contrast (BF-AF)-(BM-AM), SE sqrt(MSE x 4/6), t on 20 df. Per-sex spread would give (1.5288, 13.9679), p 0.0176
+13. agree; the interval of the difference excludes zero (under either the pooled or the per-sex spread), so "differs by sex: exploratory" follows Tally's stated rule; logic check of item 12
+14. agree; Two-way ANOVA; as item 1
+15. agree; 12, 12; groupby count
+16. agree; side A 10.7375, side B 12.7258; groupby mean
+17. agree; female, male
+18. agree; F 13.6924, df 1, p 0.00141614; anova_lm typ=3, pooled (per-sex spread: same F, df 18.84, p 0.00154)
+19. agree; F 0.660392, df 1, p 0.42599; anova_lm typ=3
+20. agree; F 5.11275, df 1, p 0.0350517; anova_lm typ=3 (per-sex spread: p 0.0358)
+21. agree; 20; df_resid
+22. agree; 1.98833 (0.867462, 3.10920); pooled contrast as item 9 (per-sex: 0.8630, 3.1136)
+23. agree; 3.20333 (1.61818, 4.78848); pooled contrast as item 10 (per-sex: 1.3118, 5.0948)
+24. agree; 0.773333 (-0.811818, 2.35848); pooled contrast as item 11 (per-sex: -0.6950, 2.2417)
+25. agree; 2.43 (0.188257, 4.67174), p 0.0350517; pooled contrast as item 12 (per-sex: 0.1794, 4.6806, p 0.0358)
+26. agree; interval excludes zero under either spread, so the exploratory reading follows the stated rule
+27. agree; 0.00141614; Holm over a single p value leaves it unchanged (statsmodels multipletests method='holm')
+Power: my own vectorised NumPy simulation (power.py), 40,000 runs per figure (independent noise per figure, not common random numbers), data made as described: mean 25, total SD 5, sex share 0.2 (males +2.236, females -2.236), within-sex residual SDs 5.476 (females) and 3.165 (males), sexes 6/6 per side, rounding to 2 decimals; test = food effect averaged over sex with equal weight, each sex its own variance, Welch-Satterthwaite df, two-sided 5%. Tolerance 3 x sqrt(SE1^2 + SE2^2).
+P1 agree; 86.8% (Tally 86.6%).
+P2 agree; 5.0% (Tally 4.1%); Tally's 4.1% lies within 3 of its own SEs (2.1 points) of 5%.
+P3 agree; SD 3.75: 98.3% (98.6%); SD 7.5: 53.6% (53.6%).
+P4 agree; share 0: 78.8% (77.9%); share 0.4: 94.4% (94.8%).
+P5 agree; alike 87.5% (87.4%); held 1.44: 87.4% (86.9%); raised 1.44: 70.6% (69.9%); raised 1.73: 58.8% (59.1%). The raised figures match only when "males at the stated SD" means the males' within-sex residual SD sqrt(20) = 4.47 with the sex share still applied; if it means the males at SD 5 I get 60.7% and 49.8%, which disagree. Wording ambiguous.
+P6 agree; pooled ANOVA, null, 6/6 cells: 5.3% (4.4%). Side claim checked with 200,000 runs: pooled null with 2 females and 3 males per side, females 1.73 times the spread: 8.65% (Tally about 8.6%); 3 females and 4 males per side: 7.4%; the per-sex analysis at 2/3: 5.8%.
+P7 agree; 10 per side, 6F/4M: 82.1% (82.3%); 9 per side: 76.3% (6F/3M) or 76.2% (5F/4M) (76.4%); 12 per side, 8F/4M: 89.5%, 7F/5M: 89.3% (89.3%). These match only with the within-sex residual SDs 5.476/3.165 plus the sex share. With the SDs Tally quotes for P7 (6.12191 and 3.53868 as within-sex SDs) I get 73.4%, 67.3% and 81.7%, which disagree; so those quoted SDs fix only the allocation ratio, not the simulated spread.
+P8 agree; +1.5: 12.2% (12.5%); +3: 34.0% (33.8%); +4.5: 63.4% (64.0%); +6: 87.0% (86.6%); +7.5: 96.8% (97.4%); +9: 99.6% from 400,000 runs (99.9%; difference 0.3 points, at the edge of the prompt's rule, whose Wald SE from 1 failure in 1000 is unreliable near 100%; exact binomial P(at most 1 failure | 99.6%) is about 0.1, so consistent); +12: 100.0% (100.0%).
+P9 agree; probit interpolation between +4.5 and +6 of my curve: +5.46 (Tally +5.47); direct check at +5.47: 80.1%.
+Largest difference found: numbered results: none beyond rounding (all match to at least 6 significant figures). Power: 0.9 points (P2, 5.0% vs 4.1%; P4 share 0, 78.8% vs 77.9%), within Monte Carlo tolerance. If the per-sex-spread analysis Tally describes were applied to the results, item 10's interval would differ most (lower limit 6.455 vs 5.654).
+Verdict: pass on every number (1 to 27, P1 to P9), with one consistency fault flagged: results 5 to 12 and 18 to 25 are the classical pooled-spread two-way ANOVA (df 20), whereas THE DATASET says "the two-way analysis therefore gives each sex a spread of its own (see the test above)", P5 and P7 simulate that per-sex analysis, and P6 says the pooled ANOVA "is not used here". So the power is computed for a different analysis from the one reported. If the per-sex analysis is the intended one, items 5, 7, 9 to 12, 18, 20 and 22 to 25 would fail (p values and intervals above); the readings in 13 and 26 would not change. Also ambiguous in the prompt: P5 "males at the stated SD" and the P7 SDs 6.12191/3.53868 do not describe what was simulated.

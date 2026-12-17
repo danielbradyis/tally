@@ -1,0 +1,52 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"22.7","name":"Gauge R&R"},
+ "cases": [
+  {"id":"cases.gauge_int.full","method":"cases.gauge_int.full","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_int/full"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_int/full"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":117},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss.0","value":314.194212233333,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ms.0","value":34.9104680259259,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ss.1","value":12.0246628666666,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ms.1","value":6.01233143333332,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ss.2","value":13.3559871333333,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ms.2","value":0.741999285185184,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ss.3","value":17.7179226666667,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ms.3","value":0.295298711111111,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"aovF.2","value":2.51270749673538,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"aovP.2","value":0.00401546782388261,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"randomP.0","value":1.1079148217611e-10,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"randomP.1","value":0.00309427754802475,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]},
+  {"id":"cases.gauge_int.reml_full","method":"cases.gauge_int.reml_full","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_int/reml_full"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_int/reml_full"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":123},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"Residual","value":0.295298743622717,"tolerance":{"rel":0.001,"abs":1e-12}},
+    {"name":"part:operator","value":0.148900043849925,"tolerance":{"rel":0.001,"abs":1e-12}},
+    {"name":"operator","value":0.175700402811237,"tolerance":{"rel":0.001,"abs":1e-12}},
+    {"name":"part","value":3.79640060191135,"tolerance":{"rel":0.001,"abs":1e-12}}
+   ]},
+  {"id":"cases.gauge_noint.full","method":"cases.gauge_noint.full","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_noint/full"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_noint/full"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":131},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss.0","value":330.572696266666,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ms.0","value":36.7302995851851,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ss.1","value":4.05004275555556,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ms.1","value":2.02502137777778,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.gauge_noint.reduced","method":"cases.gauge_noint.reduced","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_noint/reduced"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_noint/reduced"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":131},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss.2","value":14.2248601333333,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"ms.2","value":0.182370001709401,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"F.0","value":201.405380495161,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"P.0","value":3.38365501542316e-50,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"F.1","value":11.103917085029,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"P.1","value":0.0000570852824389902,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]},
+  {"id":"cases.gauge_noint.reml_reduced","method":"cases.gauge_noint.reml_reduced","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_noint/reml_reduced"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_noint/reml_reduced"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":135},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"Residual","value":0.182370141307848,"tolerance":{"rel":0.001,"abs":1e-12}},
+    {"name":"operator","value":0.0614199879063893,"tolerance":{"rel":0.001,"abs":1e-12}},
+    {"name":"part","value":4.06087708450673,"tolerance":{"rel":0.001,"abs":1e-12}}
+   ]},
+  {"id":"cases.gauge_int.reduced","method":"cases.gauge_int.reduced","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_int/reduced"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/gauge_int/reduced"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":159},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F.0","value":87.6303150632889,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"P.1","value":0.00000287996703923479,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]}
+ ]}

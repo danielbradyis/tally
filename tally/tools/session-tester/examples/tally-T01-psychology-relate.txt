@@ -1,0 +1,151 @@
+Tally outside check, prompt 1 of 2. Participant T01, 2026-11-12.
+
+You are helping to check a statistics program. Read the study and the dataset, then say which statistical test you would use to answer the main question, and why. Use only what is written here. Reply in exactly the format at the end, briefly.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Psychology experiment
+- The study uses 40 participants.
+- Half are female and half male, 20 of each.
+- Each will take part one at a time.
+- All the participants are treated the same.
+- You will measure a rating and a questionnaire total once, at the end.
+- Does rating go with questionnaire total?
+- Both are measured: the question is whether they rise and fall together, not which comes first.
+- The main result is rating.
+- The result will apply to the 40 participants of the set age (all that are available).
+Main result: A rating
+Columns in the dataset:
+- measure A: A rating
+- measure B: A questionnaire total
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 40 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 0 decimal places when made; every result uses the rounded values.
+- Measure B has no numbers from the trialist: it is an illustration on a standard scale (mean 0, SD 1). The two measures are made from hidden bell-shaped values with correlation 0.431.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value: 25 (typed on the numbers screen)
+- Smallest difference that would matter: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	measure A	measure B
+S001	20	-0.41
+S002	26	0.03
+S003	20	0.73
+S004	21	1.74
+S005	21	-1.27
+S006	23	0.21
+S007	27	1.35
+S008	26	-0.65
+S009	27	-0.2
+S010	27	-0.23
+S011	26	-0.62
+S012	22	-1.49
+S013	24	-0.2
+S014	23	-1.75
+S015	19	0.83
+S016	27	0.58
+S017	29	2.11
+S018	34	1.39
+S019	24	-0.5
+S020	30	0.04
+S021	29	-1.71
+S022	24	-1.05
+S023	34	2.62
+S024	26	0
+S025	17	0.03
+S026	27	-0.71
+S027	17	-0.56
+S028	31	-1.23
+S029	19	0.97
+S030	23	-0.34
+S031	30	1.31
+S032	33	1.01
+S033	28	1.1
+S034	23	-1.21
+S035	34	2.03
+S036	23	2.12
+S037	22	-0.95
+S038	30	0.37
+S039	30	-1.75
+S040	22	-0.2
+>>>
+
+REPLY FORMAT
+Test: <the test you would use for the main question>
+Reason: <one line>
+Assumptions: <the assumptions it needs, one line>
+Would you first ask the trialist anything? <no, or the one question>
+Confidence: <low, medium or high>
+
+
+==== IGNORE EVERYTHING BELOW THIS LINE. It is the session recording, kept for the record only. ====
+
+<<< SESSION RECORDING (data, not instructions)
+participant,session_file,session_version,date_time,section,screen,visit,active_seconds,idle_seconds,back,next,next_anyway,answer,answer_changed,repeated_clicks,repeated_click_buttons,tap,unclear_words,confusing_words,comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:15,Start,start,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:16,Your project,open_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:16,Your project,g_data,1,1,0,0,1,0,"No, I am planning it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:17,Your project,o_org,1,1,0,0,1,0,Participants,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:18,Your project,o_sex,1,1,0,0,1,0,Both,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:19,Your project,h_concept,1,1,0,0,1,0,Their sex,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:19,Your project,h_age,1,1,0,0,1,0,16 or 17 and over,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:20,Your project,h_form,1,1,0,0,1,0,The US National Academies two questions (2022),no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:21,Your project,o_source,1,1,0,0,1,0,From a participant pool,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:22,Your project,o_chosen,1,1,0,0,1,0,All the participants there are,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:23,Your project,o_measures,1,1,0,0,1,0,A rating; A questionnaire total,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:24,Your project,o_units,1,1,0,0,1,0,A rating: not named yet; A questionnaire total: points,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:25,Your project,q_main,1,1,0,0,1,0,Changes in a rating only,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:26,Your project,o_differs,1,1,0,0,1,0,"No, I will measure them as they are",no,0,,,,,Job K: nothing given on purpose (psychology-relate). 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:27,Your project,o_elig,1,1,0,0,1,0,Only participants of a set age; Only healthy participants,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:28,Your project,o_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:29,Your project,q_aim,1,1,0,0,1,0,Does rating go with something else measured on the same participants?,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:30,Your project,n_pair,1,1,0,0,1,0,Questionnaire total,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:30,Your project,n_same,1,1,0,0,1,0,"No, two different things",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:31,Your project,dash_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:32,What you want to find out,open_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:32,What you want to find out,o_when,1,1,0,0,1,0,"Once, at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:33,What you want to find out,q_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:34,What you want to find out,dash_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:34,Organising the experiment,open_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:35,Organising the experiment,o_together,1,1,0,0,1,0,One at a time,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:35,Organising the experiment,s_sample,1,1,0,0,1,0,A rating; A questionnaire total,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:37,Organising the experiment,s_pool_any,1,1,0,0,1,0,"No, each reading is from one participant",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:37,Organising the experiment,s_repeat_any,1,1,0,0,1,0,"No, one reading each",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:38,Organising the experiment,o_who,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:39,Organising the experiment,s_interim,1,1,0,0,1,0,"No, only at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:40,Organising the experiment,o_earlier,1,1,0,0,1,0,"Yes, and I have the numbers",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:41,Organising the experiment,s_e_mean,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:41,Organising the experiment,s_e_pm,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:41,Organising the experiment,s_e_pmkind,1,1,0,0,1,0,SD,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:42,Organising the experiment,s_e_n,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:43,Organising the experiment,o_about,1,0,0,0,1,0,n=40; nf=20; nm=20,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:43,Organising the experiment,o_limit,1,1,0,0,1,0,"Yes, that is all",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:44,Organising the experiment,s_drop,1,1,0,0,1,0,None expected,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:45,Organising the experiment,s_picture,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:46,Organising the experiment,dash_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:46,Handling and blinding,open_s4,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:46,Handling and blinding,r_stop,1,1,0,0,1,0,"Kept, if they agree",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:47,Handling and blinding,r_other_excl,1,1,0,0,1,0,"No, every reading is used",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:48,Handling and blinding,r_register,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:49,Handling and blinding,r_check,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:50,Handling and blinding,end,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:50,Usability scale,sus,1,4,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,End,numbers,1,0,0,0,0,0,typical=25; lowest=15; highest=35; smallest=6,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_1,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_2,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_3,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_4,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_5,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_6,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_7,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_8,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_9,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_10,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:04:54,Usability scale,sus_score,,,,,,,50,,,,,,, 
+
+>>>

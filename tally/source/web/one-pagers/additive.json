@@ -1,0 +1,322 @@
+{
+ "id": "additive",
+ "test": "Additive model (a general linear model with no interaction)",
+ "family": "parametric",
+ "for": "Do the groups differ once known sources of variation, such as sex, batch or start day, are allowed for?",
+ "plain": "Takes out the variation that comes from things you know about but did not set out to study (sex, the batch, the day), so the groups are compared like with like. It does not ask whether the effect of the groups differs from one batch to the next; it assumes it does not.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-groups",
+   "title": "Each group roughly bell-shaped, or large",
+   "plain": "Each group's values look like they came from a bell shape. With larger groups this matters less, because averages of many values are close to bell-shaped anyway."
+  },
+  {
+   "id": "equal-spread",
+   "title": "Groups equally variable",
+   "plain": "Every group spreads out by about the same amount. Welch's versions of the tests do not need this."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  },
+  {
+   "id": "no-interaction",
+   "title": "The same effect at every level of what is allowed for",
+   "plain": "The groups differ by about the same amount in each batch, each sex or each day. If one batch shows the opposite, the average difference can mislead."
+  }
+ ],
+ "notFor": "Not when the effect of the groups may differ from one batch, sex or day to the next (plan a factorial design and use two-way ANOVA). It allows for what you name; it cannot allow for what you did not record.",
+ "example": {
+  "title": "White blood cells of three mouse strains living outdoors",
+  "question": "Do three inbred mouse strains differ in white blood cell count after five weeks in an outdoor enclosure, allowing for the repeat of the study and for whipworm infection?",
+  "source": "Downie et al., Science Advances (2023), Spatiotemporal-social association predicts immunological similarity in rewilded mice; Zenodo 10141070 (Dryad doi:10.5061/dryad.rjdfn2zjc). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Every mouse with a blood count at five weeks in the outdoor enclosure (72 mice), in two repeats of the study (blocks 1 and 2); infection is whether it was given whipworm. The mice of one repeat shared an enclosure, so they are not fully independent and the P value is optimistic.",
+  "dataSha": "e9a066f6bda64000d699ab8a606dc0ee23aa24e10e9a8e0e1a8c68c331d441be"
+ },
+ "result": {
+  "words": "Allowing for study repeat and infection, white blood cells differed between the groups (F(2, 67) = 8.43, P < 0.001). White blood cells did not differ significantly between the 129 and C57 groups (adjusted mean difference, 129 minus C57: −0.93 10³/µL, 95% CI −1.75 to −0.11 10³/µL; Hedges’ g = −0.59, 95% CI −1.11 to −0.06; t(67) = −2.26, Holm-adjusted P = 0.054). White blood cells did not differ significantly between the PWK and C57 groups (adjusted mean difference, PWK minus C57: 0.87 10³/µL, 95% CI 0.06 to 1.68 10³/µL; Hedges’ g = 0.55, 95% CI 0.03 to 1.07; t(67) = 2.14, Holm-adjusted P = 0.054). Hedges’ g is each adjusted difference divided by the pooled within-group SD of white blood cells, which is not adjusted for the covariates; its 95% CI is approximate and, like that of the difference, is not adjusted for multiple comparisons.",
+  "head": [
+   "Strain",
+   "n",
+   "Mean (10³/µL)",
+   "SD (10³/µL)",
+   "Adjusted mean (95% CI) (10³/µL)"
+  ],
+  "rows": [
+   [
+    "C57",
+    "29",
+    "3.33",
+    "1.28",
+    "3.20 (2.67 to 3.74)"
+   ],
+   [
+    "129",
+    "21",
+    "2.32",
+    "0.93",
+    "2.27 (1.65 to 2.90)"
+   ],
+   [
+    "PWK",
+    "22",
+    "4.22",
+    "2.24",
+    "4.07 (3.45 to 4.69)"
+   ],
+   [
+    "Term",
+    "df",
+    "F",
+    "P"
+   ],
+   [
+    "Strain",
+    "2",
+    "8.43",
+    "< 0.001"
+   ],
+   [
+    "Study repeat",
+    "1",
+    "14.56",
+    "< 0.001"
+   ],
+   [
+    "Infection",
+    "1",
+    "0.56",
+    "0.4561"
+   ],
+   [
+    "Residual",
+    "67",
+    "",
+    ""
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "additive",
+   "scale": "raw",
+   "levels": [
+    "C57",
+    "129",
+    "PWK"
+   ],
+   "groups": [
+    {
+     "name": "C57",
+     "n": 29,
+     "mean": 3.3275862068965516,
+     "sd": 1.279167293795945,
+     "median": 3.48
+    },
+    {
+     "name": "129",
+     "n": 21,
+     "mean": 2.3223809523809527,
+     "sd": 0.9334393647254478,
+     "median": 2.11
+    },
+    {
+     "name": "PWK",
+     "n": 22,
+     "mean": 4.223636363636363,
+     "sd": 2.243926289967029,
+     "median": 3.5700000000000003
+    }
+   ],
+   "adjustedMeans": {
+    "at": "covariates_at_mean",
+    "weights": "equal",
+    "rows": [
+     {
+      "name": "C57",
+      "estimate": 3.2018214417834474,
+      "se": 0.26781679005879366
+     },
+     {
+      "name": "129",
+      "estimate": 2.2729265830199155,
+      "se": 0.313284100862021
+     },
+     {
+      "name": "PWK",
+      "estimate": 4.069936285044878,
+      "se": 0.30992722068268125
+     }
+    ]
+   },
+   "test": {
+    "statistic": "F",
+    "value": 8.430430882594049,
+    "df": [
+     2,
+     67
+    ],
+    "sided": null,
+    "alpha": 0.05,
+    "p": 0.0005423362556940818,
+    "shown": "0.00054",
+    "belowFloor": false
+   },
+   "effect": {
+    "kind": "difference",
+    "level": 0.95,
+    "method": "adjusted_means_contrast",
+    "family": {
+     "adjustment": "holm",
+     "size": 2,
+     "rule": "each_against_control",
+     "control": "C57"
+    },
+    "contrasts": [
+     {
+      "estimate": -0.9288948587635318,
+      "se": 0.41064108418081974,
+      "t": -2.26206021401041,
+      "df": 67,
+      "p": 0.026942383536100824,
+      "shown": "0.027",
+      "belowFloor": false,
+      "pHolm": 0.05388476707220165,
+      "pHolmShown": "0.054",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": true
+     },
+     {
+      "estimate": 0.8681148432614307,
+      "se": 0.4056089949431748,
+      "t": 2.140275127239356,
+      "df": 67,
+      "p": 0.03597658539412772,
+      "shown": "0.036",
+      "belowFloor": false,
+      "pHolm": 0.05388476707220165,
+      "pHolmShown": "0.054",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": true
+     }
+    ]
+   },
+   "model": {
+    "terms": [
+     "group",
+     "block1",
+     "block2"
+    ],
+    "coding": "treatment",
+    "type": 2,
+    "rows": [
+     {
+      "term": "group",
+      "df": 2,
+      "ss": 34.5235197450844,
+      "F": 8.430430882594049,
+      "p": 0.0005423362556940818,
+      "shown": "0.00054"
+     },
+     {
+      "term": "block1",
+      "df": 1,
+      "ss": 29.815925138700578,
+      "F": 14.561730549979824,
+      "p": 0.0002984061944857059,
+      "shown": "0.00030"
+     },
+     {
+      "term": "block2",
+      "df": 1,
+      "ss": 1.1506752045689836,
+      "F": 0.5619755953078803,
+      "p": 0.4560895661222371,
+      "shown": "0.46"
+     }
+    ],
+    "residualDf": 67,
+    "sigma": 1.4309275632459422,
+    "slopes": []
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "model_residuals",
+     "statistic": "W",
+     "value": 0.9632662648464253,
+     "p": 0.03386384808844391,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "n": 72,
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_group",
+     "statistic": "smallest_n",
+     "value": 21,
+     "outcome": "unequal_groups",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     29,
+     21,
+     22
+    ],
+    "total": 72
+   },
+   "blocks": {
+    "used": [
+     {
+      "col": "block1",
+      "difference": 1.3043182158491358,
+      "tested": false
+     },
+     {
+      "col": "block2",
+      "difference": 0.25758843243814483,
+      "tested": false
+     }
+    ],
+    "unused": []
+   },
+   "covariatesDropped": [],
+   "sensitivity": {
+    "id": "hc3",
+    "basis": "catalogue_3_10",
+    "result": {
+     "covariance": "HC3",
+     "contrasts": [
+      null,
+      null
+     ]
+    },
+    "sameClass": false
+   }
+  }
+ },
+ "report": {
+  "methods": "C57, 129 and PWK were compared with a general linear model of white blood cells with no interaction, allowing for study repeat and infection (Type II sums of squares; adjusted means with every level weighted equally), followed by t-tests of each group against C57 with Holm's correction; the 95% confidence intervals are not adjusted (α = 0.05).",
+  "results": "Allowing for study repeat and infection, white blood cells differed between the groups (F(2, 67) = 8.43, P < 0.001). White blood cells did not differ significantly between the 129 and C57 groups (adjusted mean difference, 129 minus C57: −0.93 10³/µL, 95% CI −1.75 to −0.11 10³/µL; Hedges’ g = −0.59, 95% CI −1.11 to −0.06; t(67) = −2.26, Holm-adjusted P = 0.054). White blood cells did not differ significantly between the PWK and C57 groups (adjusted mean difference, PWK minus C57: 0.87 10³/µL, 95% CI 0.06 to 1.68 10³/µL; Hedges’ g = 0.55, 95% CI 0.03 to 1.07; t(67) = 2.14, Holm-adjusted P = 0.054). Hedges’ g is each adjusted difference divided by the pooled within-group SD of white blood cells, which is not adjusted for the covariates; its 95% CI is approximate and, like that of the difference, is not adjusted for multiple comparisons."
+ },
+ "figure": {
+  "file": "additive.svg",
+  "legend": "White blood cells (10³/µL) by group (n = 21 to 29 mice per group). Small marks are single mice; large marks are adjusted means (averaged over study repeat and infection) with bars for their 95% CI.",
+  "svgSha": "78c048c1b1521ac94ef456c8043e7019c11613047623f9a8a37515f82549e38f"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

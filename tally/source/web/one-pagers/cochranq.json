@@ -1,0 +1,198 @@
+{
+ "id": "cochranq",
+ "test": "Cochran's Q test",
+ "family": "counts",
+ "for": "Does the proportion with an outcome differ between three or more conditions in the same individuals? Pairs of conditions are then compared with McNemar's test.",
+ "plain": "The many-condition version of McNemar's test: each individual is its own control, and it asks whether yes answers are more common in some conditions than in others.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "yes-no",
+   "title": "Each individual counted once",
+   "plain": "Every individual adds one to exactly one box of the table. If the same individual is counted twice, the test thinks it has more evidence than it does."
+  }
+ ],
+ "notFor": "Not for separate groups of units or for outcomes that are not yes or no. It says that some condition differs, not which; the pairs are compared afterwards.",
+ "example": {
+  "title": "Nitrite in urine tested three ways",
+  "question": "Do three tests on the same urine samples find nitrite equally often?",
+  "source": "van Delft et al., BMJ Open 6:e011230 (2016), doi:10.1136/bmjopen-2016-011230; Zenodo 4995269 (Dryad doi:10.5061/dryad.rp65k). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "227 patients with a nitrite result from all three tests (positive is \"yes\"): manual dipstick, point-of-care analyser, laboratory analyser.",
+  "dataSha": "7930cdb23e26dce78eb6a4729ee4c3d184372a8188be5d8ed1c650beefa05e3b"
+ },
+ "result": {
+  "words": "The share with a yes for Nitrite differed between the conditions (Cochran's Q test: Q(2) = 8.33, P = 0.016).",
+  "head": [
+   "Condition",
+   "Nitrite: yes",
+   "Nitrite: no",
+   "Nitrite: yes (%)"
+  ],
+  "rows": [
+   [
+    "Dipstick",
+    "54",
+    "173",
+    "24"
+   ],
+   [
+    "Point of care",
+    "49",
+    "178",
+    "22"
+   ],
+   [
+    "Laboratory",
+    "44",
+    "183",
+    "19"
+   ],
+   [
+    "Pair",
+    "Difference in share (percentage points)",
+    "95% CI",
+    "P (Holm)"
+   ],
+   [
+    "Point of care minus Dipstick",
+    "−2",
+    "−5 to 1",
+    "0.36"
+   ],
+   [
+    "Laboratory minus Dipstick",
+    "−4",
+    "−8 to −1",
+    "0.039"
+   ],
+   [
+    "Laboratory minus Point of care",
+    "−2",
+    "−6 to 1",
+    "0.36"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "cochranq",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "Dipstick",
+     "n": 227,
+     "yes": 54,
+     "share": 0.23788546255506607,
+     "ci": [
+      0.18714749717551502,
+      0.2973471832517425
+     ],
+     "ciMethod": "wilson"
+    },
+    {
+     "name": "Point of care",
+     "n": 227,
+     "yes": 49,
+     "share": 0.21585903083700442,
+     "ci": [
+      0.16730426753389024,
+      0.2738706381393553
+     ],
+     "ciMethod": "wilson"
+    },
+    {
+     "name": "Laboratory",
+     "n": 227,
+     "yes": 44,
+     "share": 0.19383259911894274,
+     "ci": [
+      0.14767988891819683,
+      0.25017524200103675
+     ],
+     "ciMethod": "wilson"
+    }
+   ],
+   "effect": null,
+   "follow": {
+    "adjustment": "holm",
+    "size": 3,
+    "of": "all_pairs",
+    "method": "mcnemar_exact",
+    "pairs": [
+     {
+      "estimate": -0.022026431718061675,
+      "level": 0.95,
+      "p": 0.1796875,
+      "pHolm": 0.359375,
+      "pHolmShown": "0.36"
+     },
+     {
+      "estimate": -0.04405286343612335,
+      "level": 0.95,
+      "p": 0.012939453125,
+      "pHolm": 0.038818359375,
+      "pHolmShown": "0.039"
+     },
+     {
+      "estimate": -0.022026431718061675,
+      "level": 0.95,
+      "p": 0.266845703125,
+      "pHolm": 0.359375,
+      "pHolmShown": "0.36"
+     }
+    ]
+   },
+   "test": {
+    "statistic": "Q",
+    "value": 8.333333333333334,
+    "df": 2,
+    "sided": null,
+    "alpha": 0.05,
+    "p": 0.015503853599009314,
+    "shown": "0.016",
+    "belowFloor": false
+   },
+   "resultClass": "C0_difference",
+   "resultClassBasis": "p",
+   "checks": [
+    {
+     "id": "informative_sets",
+     "method": "count",
+     "on": "sets_with_both_answers",
+     "value": 18,
+     "outcome": "reported",
+     "provisional": true,
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   },
+   "counts": {
+    "byGroup": [
+     227,
+     227,
+     227
+    ],
+    "total": 227,
+    "sets": 227,
+    "leftOut": 0
+   }
+  }
+ },
+ "report": {
+  "methods": "Paired outcomes (Dipstick, Point of care and Laboratory) were compared with Cochran's Q test (chi-square approximation), followed by McNemar's exact test of each pair with Holm's correction (α = 0.05).",
+  "results": "The share with a yes for Nitrite differed between the conditions (Cochran's Q test: Q(2) = 8.33, P = 0.016)."
+ },
+ "figure": {
+  "file": "cochranq.svg",
+  "legend": "Share of patients with a yes for Nitrite (%) in Dipstick, Point of care and Laboratory, the same 227 patients in each. Bars are the 95% CI (Wilson) of each share.",
+  "svgSha": "2cb6a2600f683355c88931afe7acf787828cb69533af258334896c3a37af7ba6"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

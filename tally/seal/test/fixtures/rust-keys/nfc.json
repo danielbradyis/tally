@@ -1,0 +1,51 @@
+{
+  "join": {
+    "alg": "Ed25519",
+    "date": "2026-01-11",
+    "domain": "oscail-tally-join-v1",
+    "key": "8VBe9xpXc6O4XZsyJbOpPmyjmYGbO2jrXHNAD+8jTgA=",
+    "keyId": "ed25519:7dae95c42e569ceb512334b004e0bc8c",
+    "label": "Café PC",
+    "owner": "Café Ní Bhriain",
+    "sig": "G0o3ux/gxp5ouVamuDW2+LDotJVyLgrGoiID0PSliap1Nd8wLr9eTjbGDP4YpmBCdlQmE4TKr/bVPAbuotI2CQ=="
+  },
+  "key": "8VBe9xpXc6O4XZsyJbOpPmyjmYGbO2jrXHNAD+8jTgA=",
+  "list": {
+    "events": [
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:7dae95c42e569ceb512334b004e0bc8c",
+        "date": "2026-01-10",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2028-01-10",
+        "key": "8VBe9xpXc6O4XZsyJbOpPmyjmYGbO2jrXHNAD+8jTgA=",
+        "keyId": "ed25519:7dae95c42e569ceb512334b004e0bc8c",
+        "label": "Café PC",
+        "prev": "e08a33cef8828e30e16115606a0bf2bf1f21842d35394c2fae160fefe0ad63e2",
+        "proof": null,
+        "sig": "5RqGkY4d6FYbjwCgI6+NM8OBWSbQxkF5AAOo5KPqUu4rpSFgSjqxYZCdJ7lqgBbi1a3Whl2vIhmabmuu2vzFCQ==",
+        "stamp": null,
+        "type": "add"
+      }
+    ],
+    "format": "tally-keys",
+    "listId": "ed25519:7dae95c42e569ceb512334b004e0bc8c",
+    "owner": "Café Ní Bhriain",
+    "version": 1
+  },
+  "note": {
+    "alg": "Ed25519",
+    "domain": "oscail-tally-revoke-v1",
+    "format": "tally-key-revocation",
+    "key": "8VBe9xpXc6O4XZsyJbOpPmyjmYGbO2jrXHNAD+8jTgA=",
+    "keyId": "ed25519:7dae95c42e569ceb512334b004e0bc8c",
+    "made": "2026-01-10",
+    "reason": "unspecified",
+    "sig": "D7ImJpY+jsZKieOFPm5RNFljzZH7Z8ARPP6oHTZArN4xmEJbL+YqzXpj0OKbp0H4GFeUmrx9ZxtBg6WR7IDJBA==",
+    "version": 1
+  },
+  "typed": {
+    "label": "Café PC",
+    "owner": "Café Ní Bhriain"
+  }
+}

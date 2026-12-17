@@ -1,0 +1,564 @@
+{
+  "format": "tally-reference-cases/1",
+  "statistic": {
+    "id": "21.8",
+    "name": "Block bootstrap, Politis-White block length"
+  },
+  "cases": [
+    {
+      "id": "21.8.circular.ar1.l5",
+      "method": "circular blocks, l = 5, statistic mean; AR(1) phi 0.6, n = 60",
+      "data": {
+        "x": [9.5329999999999995, 7.9980000000000002, 9.141, 8.3900000000000006, 9.2129999999999992, 11.449999999999999, 10.965999999999999, 12.92, 11.055, 10.362, 10.551, 9.8889999999999993, 8.0690000000000008, 9.4649999999999999, 10.932, 12.391999999999999, 10.436, 11.499000000000001, 9.0999999999999996, 8.9090000000000007, 8.9280000000000008, 10.204000000000001, 10.047000000000001, 11.504, 9.968, 9.9250000000000007, 8.2560000000000002, 8.3100000000000005, 9.7479999999999993, 9.4280000000000008, 9.3900000000000006, 10.058999999999999, 10.442, 7.7229999999999999, 9.3469999999999995, 11.672000000000001, 11.989000000000001, 13.135, 12.664999999999999, 10.69, 9.141, 9.5410000000000004, 8.9860000000000007, 10.250999999999999, 10.331, 9.0310000000000006, 10.087999999999999, 10.433999999999999, 9.4209999999999994, 11.492000000000001, 9.9469999999999992, 9.782, 10.031000000000001, 10.135, 11.551, 12.518000000000001, 11.457000000000001, 10.597, 10.536, 10.736000000000001],
+        "blockLength": 5,
+        "type": "circular",
+        "statistic": "mean"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, boot",
+        "version": "R version 4.3.3 (2024-02-29), boot 1.3.30",
+        "call": "set.seed(1); b <- boot::tsboot(x, function(s) mean(s), R = 200000, l = 5, sim = \"fixed\", endcorr = TRUE); estimate = b$t0, se = sd(b$t), bias = mean(b$t) - b$t0; se and bias asserted against the exact moments of the block-resample mean; boot::boot.ci(b, conf = 0.95, type = c(\"perc\", \"basic\"))"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 10.1951,
+          "tolerance": {
+            "rel": 9.9999999999999998e-13,
+            "abs": 0
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.20911054110576588,
+          "tolerance": {
+            "rel": 0.031163003734885276,
+            "abs": 0
+          }
+        },
+        {
+          "name": "bias",
+          "value": -7.8850499999560952e-05,
+          "tolerance": {
+            "rel": 0,
+            "abs": 0.0093048316715060187
+          }
+        },
+        {
+          "name": "percentileLower",
+          "value": 9.8001504167007241,
+          "tolerance": {
+            "rel": 0,
+            "abs": 0.024856097938556435
+          }
+        },
+        {
+          "name": "percentileUpper",
+          "value": 10.617398749897827,
+          "tolerance": {
+            "rel": 0,
+            "abs": 0.024856097938556435
+          }
+        },
+        {
+          "name": "basicLower",
+          "value": 9.772801250102173,
+          "tolerance": {
+            "rel": 0,
+            "abs": 0.024856097938556435
+          }
+        },
+        {
+          "name": "basicUpper",
+          "value": 10.590049583299276,
+          "tolerance": {
+            "rel": 0,
+            "abs": 0.024856097938556435
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "blockBootstrap",
+        "args": [
+          {
+            "x": [9.5329999999999995, 7.9980000000000002, 9.141, 8.3900000000000006, 9.2129999999999992, 11.449999999999999, 10.965999999999999, 12.92, 11.055, 10.362, 10.551, 9.8889999999999993, 8.0690000000000008, 9.4649999999999999, 10.932, 12.391999999999999, 10.436, 11.499000000000001, 9.0999999999999996, 8.9090000000000007, 8.9280000000000008, 10.204000000000001, 10.047000000000001, 11.504, 9.968, 9.9250000000000007, 8.2560000000000002, 8.3100000000000005, 9.7479999999999993, 9.4280000000000008, 9.3900000000000006, 10.058999999999999, 10.442, 7.7229999999999999, 9.3469999999999995, 11.672000000000001, 11.989000000000001, 13.135, 12.664999999999999, 10.69, 9.141, 9.5410000000000004, 8.9860000000000007, 10.250999999999999, 10.331, 9.0310000000000006, 10.087999999999999, 10.433999999999999, 9.4209999999999994, 11.492000000000001, 9.9469999999999992, 9.782, 10.031000000000001, 10.135, 11.551, 12.518000000000001, 11.457000000000001, 10.597, 10.536, 10.736000000000001],
+            "statistic": "mean",
+            "blockLength": 5,
+            "type": "circular",
+            "R": 20000,
+            "seed": 2026,
+            "level": 0.94999999999999996
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "bias": "bias",
+          "percentileLower": "percentile.0",
+          "percentileUpper": "percentile.1",
+          "basicLower": "basic.0",
+          "basicUpper": "basic.1"
+        }
+      },
+      "note": "Monte Carlo on both sides with different generators: tolerance is 6 Monte Carlo standard errors (Tally R = 20000, R R = 200000), computed from R's replicates. Interval ends: boot.ci interpolates at (R+1)p; any usual quantile rule differs by far less than the tolerance at this R."
+    },
+    {
+      "id": "21.8.moving.endspike.l5",
+      "method": "moving blocks, l = 5 (blocks 5 + 5 + 2), statistic mean; n = 12, first value an outlier",
+      "data": {
+        "x": [40, 3.1000000000000001, 2.7000000000000002, 3.3999999999999999, 2.8999999999999999, 3.2999999999999998, 3, 2.6000000000000001, 3.2000000000000002, 2.7999999999999998, 3.5, 3.1000000000000001],
+        "blockLength": 5,
+        "type": "moving",
+        "statistic": "mean"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, boot",
+        "version": "R version 4.3.3 (2024-02-29), boot 1.3.30",
+        "call": "set.seed(2); b <- boot::tsboot(x, function(s) mean(s), R = 200000, l = 5, sim = \"fixed\", endcorr = FALSE); estimate = b$t0, se = sd(b$t), bias = mean(b$t) - b$t0; se and bias asserted against the exact moments of the block-resample mean"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 6.1333333333333337,
+          "tolerance": {
+            "rel": 9.9999999999999998e-13,
+            "abs": 0
+          }
+        },
+        {
+          "name": "se",
+          "value": 1.7585785555510152,
+          "tolerance": {
+            "rel": 0.038770379039976356,
+            "abs": 0
+          }
+        },
+        {
+          "name": "bias",
+          "value": -1.9570687500000004,
+          "tolerance": {
+            "rel": 0,
+            "abs": 0.078251805738697888
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "blockBootstrap",
+        "args": [
+          {
+            "x": [40, 3.1000000000000001, 2.7000000000000002, 3.3999999999999999, 2.8999999999999999, 3.2999999999999998, 3, 2.6000000000000001, 3.2000000000000002, 2.7999999999999998, 3.5, 3.1000000000000001],
+            "statistic": "mean",
+            "blockLength": 5,
+            "type": "moving",
+            "R": 20000,
+            "seed": 2026,
+            "level": 0.94999999999999996
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "bias": "bias"
+        }
+      },
+      "note": "Monte Carlo on both sides with different generators: tolerance is 6 Monte Carlo standard errors (Tally R = 20000, R R = 200000), computed from R's replicates. Moving blocks under-sample the ends, so the bias is far from 0; circular starts would fail this case."
+    },
+    {
+      "id": "21.8.n3.ties.l1",
+      "method": "l = 1 (ordinary bootstrap), statistic mean; n = 3 with ties",
+      "data": {
+        "x": [2, 2, 5],
+        "blockLength": 1,
+        "type": "circular",
+        "statistic": "mean"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, boot",
+        "version": "R version 4.3.3 (2024-02-29), boot 1.3.30",
+        "call": "set.seed(3); b <- boot::tsboot(x, function(s) mean(s), R = 200000, l = 1, sim = \"fixed\", endcorr = TRUE); estimate = b$t0, se = sd(b$t), bias = mean(b$t) - b$t0; se and bias asserted against the exact moments of the block-resample mean"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 3,
+          "tolerance": {
+            "rel": 9.9999999999999998e-13,
+            "abs": 0
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.81605342931146219,
+          "tolerance": {
+            "rel": 0.027216221061200412,
+            "abs": 0
+          }
+        },
+        {
+          "name": "bias",
+          "value": 0.0022649999999999615,
+          "tolerance": {
+            "rel": 0,
+            "abs": 0.036312085247093361
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "blockBootstrap",
+        "args": [
+          {
+            "x": [2, 2, 5],
+            "statistic": "mean",
+            "blockLength": 1,
+            "type": "circular",
+            "R": 20000,
+            "seed": 2026,
+            "level": 0.94999999999999996
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "bias": "bias"
+        }
+      },
+      "note": "Monte Carlo on both sides with different generators: tolerance is 6 Monte Carlo standard errors (Tally R = 20000, R R = 200000), computed from R's replicates. "
+    },
+    {
+      "id": "21.8.n2.moving.l2",
+      "method": "moving blocks, l = n = 2: the only resample is the series itself",
+      "data": {
+        "x": [1.5, 4.25],
+        "blockLength": 2,
+        "type": "moving",
+        "statistic": "mean"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, boot",
+        "version": "R version 4.3.3 (2024-02-29), boot 1.3.30",
+        "call": "set.seed(4); b <- boot::tsboot(x, function(s) mean(s), R = 200, l = 2, sim = \"fixed\", endcorr = FALSE); estimate = b$t0, se = sd(b$t), bias = mean(b$t) - b$t0"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 2.875,
+          "tolerance": {
+            "rel": 9.9999999999999998e-13,
+            "abs": 0
+          }
+        },
+        {
+          "name": "se",
+          "value": 0,
+          "tolerance": {
+            "rel": 0,
+            "abs": 2.8749999999999998e-12
+          }
+        },
+        {
+          "name": "bias",
+          "value": 0,
+          "tolerance": {
+            "rel": 0,
+            "abs": 2.8749999999999998e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "blockBootstrap",
+        "args": [
+          {
+            "x": [1.5, 4.25],
+            "statistic": "mean",
+            "blockLength": 2,
+            "type": "moving",
+            "R": 200,
+            "seed": 2026,
+            "level": 0.94999999999999996
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "bias": "bias"
+        }
+      },
+      "note": "Does not depend on the random generator. boot::boot.ci declines intervals when all replicates are equal, so no interval is referenced here. "
+    },
+    {
+      "id": "21.8.constant.l2",
+      "method": "circular blocks, l = 2, statistic mean; constant series, n = 6",
+      "data": {
+        "x": [0.10000000000000001, 0.10000000000000001, 0.10000000000000001, 0.10000000000000001, 0.10000000000000001, 0.10000000000000001],
+        "blockLength": 2,
+        "type": "circular",
+        "statistic": "mean"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, boot",
+        "version": "R version 4.3.3 (2024-02-29), boot 1.3.30",
+        "call": "set.seed(5); b <- boot::tsboot(x, function(s) mean(s), R = 200, l = 2, sim = \"fixed\", endcorr = TRUE); estimate = b$t0, se = sd(b$t), bias = mean(b$t) - b$t0"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 0.10000000000000001,
+          "tolerance": {
+            "rel": 9.9999999999999998e-13,
+            "abs": 0
+          }
+        },
+        {
+          "name": "se",
+          "value": 0,
+          "tolerance": {
+            "rel": 0,
+            "abs": 9.9999999999999998e-13
+          }
+        },
+        {
+          "name": "bias",
+          "value": 0,
+          "tolerance": {
+            "rel": 0,
+            "abs": 9.9999999999999998e-13
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "blockBootstrap",
+        "args": [
+          {
+            "x": [0.10000000000000001, 0.10000000000000001, 0.10000000000000001, 0.10000000000000001, 0.10000000000000001, 0.10000000000000001],
+            "statistic": "mean",
+            "blockLength": 2,
+            "type": "circular",
+            "R": 200,
+            "seed": 2026,
+            "level": 0.94999999999999996
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "bias": "bias"
+        }
+      },
+      "note": "Does not depend on the random generator. boot::boot.ci declines intervals when all replicates are equal, so no interval is referenced here. "
+    },
+    {
+      "id": "21.8.offset1e9.l5",
+      "method": "circular blocks, l = 5, statistic mean; the AR(1) series plus 1e9",
+      "data": {
+        "x": [1000000009.533, 1000000007.998, 1000000009.141, 1000000008.39, 1000000009.2130001, 1000000011.45, 1000000010.966, 1000000012.92, 1000000011.0549999, 1000000010.362, 1000000010.551, 1000000009.8890001, 1000000008.069, 1000000009.465, 1000000010.932, 1000000012.392, 1000000010.436, 1000000011.499, 1000000009.1, 1000000008.909, 1000000008.928, 1000000010.204, 1000000010.0470001, 1000000011.5039999, 1000000009.9680001, 1000000009.925, 1000000008.256, 1000000008.3099999, 1000000009.748, 1000000009.428, 1000000009.39, 1000000010.059, 1000000010.442, 1000000007.723, 1000000009.347, 1000000011.6720001, 1000000011.989, 1000000013.135, 1000000012.665, 1000000010.6900001, 1000000009.141, 1000000009.541, 1000000008.9859999, 1000000010.251, 1000000010.331, 1000000009.031, 1000000010.0880001, 1000000010.434, 1000000009.421, 1000000011.492, 1000000009.947, 1000000009.7819999, 1000000010.031, 1000000010.135, 1000000011.551, 1000000012.518, 1000000011.457, 1000000010.597, 1000000010.536, 1000000010.7359999],
+        "blockLength": 5,
+        "type": "circular",
+        "statistic": "mean"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, boot",
+        "version": "R version 4.3.3 (2024-02-29), boot 1.3.30",
+        "call": "set.seed(1); b <- boot::tsboot(x, function(s) mean(s), R = 200000, l = 5, sim = \"fixed\", endcorr = TRUE); estimate = b$t0, se = sd(b$t), bias = mean(b$t) - b$t0; se and bias asserted against the exact moments of the block-resample mean"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 1000000010.1950999,
+          "tolerance": {
+            "rel": 9.9999999999999998e-13,
+            "abs": 0
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.20911053998693138,
+          "tolerance": {
+            "rel": 0.031163003749778082,
+            "abs": 0
+          }
+        },
+        {
+          "name": "bias",
+          "value": -7.8797340393066406e-05,
+          "tolerance": {
+            "rel": 0,
+            "abs": 0.0093048316217210249
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "blockBootstrap",
+        "args": [
+          {
+            "x": [1000000009.533, 1000000007.998, 1000000009.141, 1000000008.39, 1000000009.2130001, 1000000011.45, 1000000010.966, 1000000012.92, 1000000011.0549999, 1000000010.362, 1000000010.551, 1000000009.8890001, 1000000008.069, 1000000009.465, 1000000010.932, 1000000012.392, 1000000010.436, 1000000011.499, 1000000009.1, 1000000008.909, 1000000008.928, 1000000010.204, 1000000010.0470001, 1000000011.5039999, 1000000009.9680001, 1000000009.925, 1000000008.256, 1000000008.3099999, 1000000009.748, 1000000009.428, 1000000009.39, 1000000010.059, 1000000010.442, 1000000007.723, 1000000009.347, 1000000011.6720001, 1000000011.989, 1000000013.135, 1000000012.665, 1000000010.6900001, 1000000009.141, 1000000009.541, 1000000008.9859999, 1000000010.251, 1000000010.331, 1000000009.031, 1000000010.0880001, 1000000010.434, 1000000009.421, 1000000011.492, 1000000009.947, 1000000009.7819999, 1000000010.031, 1000000010.135, 1000000011.551, 1000000012.518, 1000000011.457, 1000000010.597, 1000000010.536, 1000000010.7359999],
+            "statistic": "mean",
+            "blockLength": 5,
+            "type": "circular",
+            "R": 20000,
+            "seed": 2026,
+            "level": 0.94999999999999996
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "bias": "bias"
+        }
+      },
+      "note": "Monte Carlo on both sides with different generators: tolerance is 6 Monte Carlo standard errors (Tally R = 20000, R R = 200000), computed from R's replicates. se must equal that of 21.8.circular.ar1.l5 (asserted in R)."
+    },
+    {
+      "id": "21.8.scale1e151.l5",
+      "method": "circular blocks, l = 5, statistic mean; the AR(1) series times 1e151",
+      "data": {
+        "x": [9.5329999999999996e+151, 7.9980000000000003e+151, 9.1409999999999999e+151, 8.3900000000000012e+151, 9.2129999999999996e+151, 1.1449999999999999e+152, 1.0965999999999999e+152, 1.2919999999999999e+152, 1.1055000000000001e+152, 1.0362e+152, 1.0551000000000001e+152, 9.8889999999999995e+151, 8.0690000000000007e+151, 9.4649999999999996e+151, 1.0932000000000001e+152, 1.2391999999999999e+152, 1.0436e+152, 1.1499e+152, 9.1e+151, 8.9090000000000014e+151, 8.9280000000000012e+151, 1.0204000000000001e+152, 1.0047000000000001e+152, 1.1503999999999999e+152, 9.9680000000000002e+151, 9.9250000000000005e+151, 8.2560000000000009e+151, 8.3100000000000012e+151, 9.7479999999999993e+151, 9.4280000000000004e+151, 9.3900000000000008e+151, 1.0059e+152, 1.0442000000000001e+152, 7.7229999999999998e+151, 9.3469999999999999e+151, 1.1672e+152, 1.1989e+152, 1.3134999999999999e+152, 1.2664999999999999e+152, 1.0689999999999999e+152, 9.1409999999999999e+151, 9.541e+151, 8.9860000000000011e+151, 1.0251e+152, 1.0331e+152, 9.0310000000000006e+151, 1.0088e+152, 1.0433999999999999e+152, 9.4209999999999994e+151, 1.1492e+152, 9.9469999999999995e+151, 9.7820000000000005e+151, 1.0031e+152, 1.0135e+152, 1.1550999999999999e+152, 1.2518000000000002e+152, 1.1457000000000001e+152, 1.0597e+152, 1.0536e+152, 1.0736e+152],
+        "blockLength": 5,
+        "type": "circular",
+        "statistic": "mean"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, boot",
+        "version": "R version 4.3.3 (2024-02-29), boot 1.3.30",
+        "call": "set.seed(1); b <- boot::tsboot(x, function(s) mean(s), R = 200000, l = 5, sim = \"fixed\", endcorr = TRUE); estimate = b$t0, se = sd(b$t), bias = mean(b$t) - b$t0; se and bias asserted against the exact moments of the block-resample mean"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 1.01951e+152,
+          "tolerance": {
+            "rel": 9.9999999999999998e-13,
+            "abs": 0
+          }
+        },
+        {
+          "name": "se",
+          "value": 2.0911054110576586e+150,
+          "tolerance": {
+            "rel": 0.031163003734885276,
+            "abs": 0
+          }
+        },
+        {
+          "name": "bias",
+          "value": -7.8850499999390621e+146,
+          "tolerance": {
+            "rel": 0,
+            "abs": 9.304831671506017e+148
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "blockBootstrap",
+        "args": [
+          {
+            "x": [9.5329999999999996e+151, 7.9980000000000003e+151, 9.1409999999999999e+151, 8.3900000000000012e+151, 9.2129999999999996e+151, 1.1449999999999999e+152, 1.0965999999999999e+152, 1.2919999999999999e+152, 1.1055000000000001e+152, 1.0362e+152, 1.0551000000000001e+152, 9.8889999999999995e+151, 8.0690000000000007e+151, 9.4649999999999996e+151, 1.0932000000000001e+152, 1.2391999999999999e+152, 1.0436e+152, 1.1499e+152, 9.1e+151, 8.9090000000000014e+151, 8.9280000000000012e+151, 1.0204000000000001e+152, 1.0047000000000001e+152, 1.1503999999999999e+152, 9.9680000000000002e+151, 9.9250000000000005e+151, 8.2560000000000009e+151, 8.3100000000000012e+151, 9.7479999999999993e+151, 9.4280000000000004e+151, 9.3900000000000008e+151, 1.0059e+152, 1.0442000000000001e+152, 7.7229999999999998e+151, 9.3469999999999999e+151, 1.1672e+152, 1.1989e+152, 1.3134999999999999e+152, 1.2664999999999999e+152, 1.0689999999999999e+152, 9.1409999999999999e+151, 9.541e+151, 8.9860000000000011e+151, 1.0251e+152, 1.0331e+152, 9.0310000000000006e+151, 1.0088e+152, 1.0433999999999999e+152, 9.4209999999999994e+151, 1.1492e+152, 9.9469999999999995e+151, 9.7820000000000005e+151, 1.0031e+152, 1.0135e+152, 1.1550999999999999e+152, 1.2518000000000002e+152, 1.1457000000000001e+152, 1.0597e+152, 1.0536e+152, 1.0736e+152],
+            "statistic": "mean",
+            "blockLength": 5,
+            "type": "circular",
+            "R": 20000,
+            "seed": 2026,
+            "level": 0.94999999999999996
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "bias": "bias"
+        }
+      },
+      "note": "Monte Carlo on both sides with different generators: tolerance is 6 Monte Carlo standard errors (Tally R = 20000, R R = 200000), computed from R's replicates. se must be 1e151 times that of 21.8.circular.ar1.l5 (asserted in R)."
+    }
+  ],
+  "refusals": [
+    {
+      "id": "21.8.refuse.nonfinite-estimate",
+      "method": "statistic not finite on the data",
+      "data": {
+        "x": [7, 7, 7, 7, 7, 7],
+        "blockLength": 2,
+        "type": "circular",
+        "statistic": "lag1"
+      },
+      "engine": "engine/resampling/blockbootstrap.mjs run, line 46",
+      "note": "Expected: returns reason 'nonfinite-estimate', no se or intervals. R: the lag-1 autocorrelation of a constant series is NaN (0/0)."
+    },
+    {
+      "id": "21.8.refuse.nonfinite-resamples",
+      "method": "statistic finite on the data, not on some resamples",
+      "data": {
+        "x": [1, 1, 1, 2],
+        "blockLength": 1,
+        "type": "circular",
+        "statistic": "lag1"
+      },
+      "engine": "engine/resampling/blockbootstrap.mjs run, line 50",
+      "note": "Expected with R = 999: returns reason 'nonfinite-resamples' and failed > 0. Chance a resample is all-equal: 0.320312; share of non-finite replicates in boot::tsboot (R = 999, set.seed(6)): 0.3283."
+    },
+    {
+      "id": "21.8.refuse.n1",
+      "method": "one value",
+      "data": {
+        "x": [3.2000000000000002],
+        "blockLength": 1,
+        "type": "circular",
+        "statistic": "mean"
+      },
+      "engine": "engine/resampling/blockbootstrap.mjs run, line 34",
+      "note": "Expected: throws (at least 2 values are needed). boot::tsboot does not refuse n = 1, so there is no outside number; the refusal is Tally's documented rule."
+    },
+    {
+      "id": "21.8.refuse.missing",
+      "method": "missing value in the series",
+      "data": {
+        "x": [1.2, null, 3.3999999999999999, 2.2000000000000002],
+        "blockLength": 2,
+        "type": "circular",
+        "statistic": "mean"
+      },
+      "engine": "engine/resampling/blockbootstrap.mjs run, line 44",
+      "note": "Expected: throws (every value must be a finite number). R: mean(x) is NA. Also try NaN and Infinity in the JavaScript test; JSON cannot carry them."
+    }
+  ]
+}

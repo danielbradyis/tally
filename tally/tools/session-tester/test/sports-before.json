@@ -1,0 +1,13 @@
+{
+ "o_cross": {
+  "tap": [
+   "[data-opt=before]"
+  ],
+  "note": "B3: each player measured before and again after, in that order."
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=beforeafter]"
+  ]
+ }
+}

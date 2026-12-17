@@ -1,0 +1,135 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C38 (paired by team), then row 5 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: One mean for each group in each team, then the paired t test across the teams
+Reason: The groups already differ (by sex); nothing was given on purpose and nobody was put into a group at random. Nothing was given on purpose, so whatever the result, it shows how things go together in these players, not what makes them so: other differences that go with them could be the reason (STROBE, Vandenbroucke and others 2007, PLoS Med 4:e297, item 20). Both groups share each team, so the players of one team are not independent. Tally takes one mean for each group in each team and compares the two inside every team, across the teams: each team is its own comparison, and a gap between the groups that differs from team to team is part of the error, as it should be (a model on the players with the team as a block gave 8% to 17% false alarms when that gap varies; both reviewers' simulations, 12 November 2026). A team that holds one group only drops out.
+Cautions: Other differences between the groups can make them differ in jump height (age, origin, housing, how and when each was measured): record them, and keep the order of measuring and who measures the same for every group. Whoever measures should not know the group where that can be arranged.
+Not asked in this tester, and what was used instead:
+- How the groups are spread over the teams: not asked; half of each in every team used.
+SEX AND GENDER (what the trialist chose, the wording with its source, and Tally's rules; nothing here is a test)
+- The study needs: sex.
+- Age of those who answer: 16 or 17 and over. The bands are practice read from large studies (sex only below about 11; an optional gender question with "not sure" from about 11 to 15; adult wording from 16 or 17), not a rule: no authority sets a minimum age.
+- Wording chosen for the form: The US National Academies two questions (2022). Sex: "What sex were you assigned at birth, on your original birth certificate?" Female; Male; (Don’t know); (Prefer not to answer). Gender: "What is your current gender? [Mark only one]" Female; Male; Transgender; "[If respondent is AIAN:] Two-Spirit"; "I use a different term: [free text]"; (Don’t know); (Prefer not to answer). The brackets are printed so in the source, which does not say in the pages read what they mean on a form people fill in themselves. Two-Spirit is offered only to American Indian or Alaska Native respondents, in automated collection where race is asked first. Source: NASEM 2022, Measuring Sex, Gender Identity, and Sexual Orientation, Recommendation 4 (Summary and chapter 6) (https://www.nationalacademies.org/read/26424/chapter/2; checked word for word on 11 November 2026). Who objects: The Sullivan review calls "sex assigned at birth" inaccurate, and since 2025 US federal agency forms that require sex "shall not request gender identity" (Executive Order 14168). Sources change: compare again with the source on the day the form is printed.
+- Tally takes no side between the wordings. Sex and gender are never one combined question; the definition is printed beside the question; a gender or trans question is voluntary.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy players take part.
+
+TALLY'S RESULTS ON THE DATASET
+Test: One mean for each group in each team, then the paired t test across the teams; two-sided.
+Assumptions of the test: One value per group per holder; the holders independent; the differences roughly bell-shaped (paired t) or symmetric (Wilcoxon).
+1. holders with both groups: 8
+2. mean in each holder, group A: 24.7367, 29.0367, 22.8533, 21.1233, 28.2667, 28.68, 25.7367, 26.5833
+3. mean in each holder, group B: 26.64, 37.1267, 32.8367, 24.47, 32.7967, 27.9933, 31, 28.7733
+4. mean difference across holders, group B minus group A: 4.3275
+5. 95% interval: 1.43815, 7.21685
+6. t: 3.5416
+7. df: 7
+8. p: 0.00944958
+
+POWER AND PRECISION BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3. Generator: Tally stats.js rng, sfc32-v2. Monte Carlo standard error at most 1.6 percentage points on a share. Each made-up study is drawn by the generator of the dataset and goes through the same analysis as the results above.
+What each power figure is: the share of made-up studies in which the test above gives p below 0.05 (two-sided) when the two groups differ by the stated amount. Assumptions: 8 holders of 6, both groups in each; SD 5; share of the variation between holders 0.2 (a default).
+Checking: the one-sample (or paired) t power from the noncentral t (statsmodels TTestPower, with the standardised difference = difference / SD of the values tested; with holders, the SD of the holder values is SD x sqrt(share + (1 - share) / per holder)), or a Wilcoxon simulation of your own; a share agrees within 3 x sqrt(SE1^2 + SE2^2).
+P1. Power at the smallest difference that would matter (6 cm): 96.8%, about 10 times in 10.
+P2. False-alarm rate when there is no difference (the null run): 3.8%
+P3. Power if the spread is 0.75 or 1.5 times the stated SD: SD 3.75: 100.0%; SD 7.5: 74.9%
+P4. Power if the share of the variation between holders is lower or higher: 0.05: 94.3%; 0.5: 100.0%
+P5. Power curve (size of the difference cm: power): 1.5: 16.8%; 3: 50.6%; 4.5: 85.2%; 6: 96.8%; 7.5: 99.9%; 9: 100.0%; 12: 100.0%; 18: 100.0%; 24: 100.0%
+P6. Smallest difference found in 80 of 100 studies like this one: about 4.2 cm
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Sports science
+- The study uses 48 players.
+- Half are female and half male, 24 of each.
+- They will take part in teams, 8 to a team.
+- All the players are treated the same.
+- You will measure jump height once, at the end of 8 days.
+- Do females and males differ in jump height?
+- Nothing is given on purpose, so a difference would show that the groups differ, not what makes them differ.
+- The result will apply to the 48 players of the set age (all that are available).
+Main result: Jump height (cm)
+Groups in the dataset:
+- group A: female
+- group B: male
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 48 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Each holder holds both groups, alternating (group A, group B, ...).
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value: 25 (typed on the numbers screen)
+- Smallest difference that would matter: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	holder	group	value
+S001	H01	group A	22.88
+S002	H01	group B	30.14
+S003	H01	group A	22.54
+S004	H01	group B	24.29
+S005	H01	group A	28.79
+S006	H01	group B	25.49
+S007	H02	group A	26.61
+S008	H02	group B	31.52
+S009	H02	group A	28.6
+S010	H02	group B	37.88
+S011	H02	group A	31.9
+S012	H02	group B	41.98
+S013	H03	group A	21.8
+S014	H03	group B	32.77
+S015	H03	group A	23.58
+S016	H03	group B	33.26
+S017	H03	group A	23.18
+S018	H03	group B	32.48
+S019	H04	group A	20.05
+S020	H04	group B	23.26
+S021	H04	group A	22.21
+S022	H04	group B	28.65
+S023	H04	group A	21.11
+S024	H04	group B	21.5
+S025	H05	group A	28.99
+S026	H05	group B	30.29
+S027	H05	group A	24.47
+S028	H05	group B	31.81
+S029	H05	group A	31.34
+S030	H05	group B	36.29
+S031	H06	group A	25.36
+S032	H06	group B	30.68
+S033	H06	group A	30.73
+S034	H06	group B	30.79
+S035	H06	group A	29.95
+S036	H06	group B	22.51
+S037	H07	group A	19.75
+S038	H07	group B	38.56
+S039	H07	group A	33.48
+S040	H07	group B	31.25
+S041	H07	group A	23.98
+S042	H07	group B	23.19
+S043	H08	group A	28.36
+S044	H08	group B	28.54
+S045	H08	group A	19.44
+S046	H08	group B	33.54
+S047	H08	group A	31.95
+S048	H08	group B	24.24
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P6; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

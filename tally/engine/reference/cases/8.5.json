@@ -1,0 +1,17 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"8.5","name":"VIF, events per predictor"},
+ "cases": [
+  {"id":"C8.5.vif.1","method":"collinearity; Four predictors, n = 40, x3 close to a linear mix of x1 and x2. vif_j = 1 / (1 - R_j^2) from regressing predictor j on the others with an intercept; tolerance = 1 / vif. Condition indices (Belsley, Kuh and Welsch 1980): the model matrix with its intercept column, each column scaled to unit length and not centred; index_k = largest singular value / singular value k (largest singular value first); varianceProportion.<term>.<k> = (v_jk^2 / d_k^2) / sum over k. The response y is stored but does not enter these values. R: car vif; base svd. The events-per-predictor part of the row is a warning and has no case. Worst agreement with R: 4.8e-12 relative (varianceProportion.x4.3).","data":{"storedIn":"engine/lm/test/vif-refs.json","at":"/cases/0/args"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy, patsy","version":"statsmodels 0.15.0, NumPy 2.5.5, SciPy 1.18.1, patsy 1.0.3","call":"statsmodels variance_inflation_factor; NumPy SVD (NumPy 2.5.5, SciPy 1.18.1, statsmodels 0.15.0, patsy 1.0.3)","storedIn":"engine/lm/test/vif-refs.json","at":"/cases/0"},"test":{"file":"engine/lm/test/vif.test.mjs","line":23},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"vif.x1","value":5.315508053280425,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"tolerance.x1","value":0.18812877150714835,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"vif.x2","value":6.766700237436043,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"tolerance.x2","value":0.14778251805327614,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"vif.x2 (2)","value":6.766700237436043,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"vif.x3","value":9.612424807967415,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"tolerance.x3","value":0.10403202313438475,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"vif.x3 (2)","value":9.612424807967415,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"vif.x4","value":1.1435747798216649,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"tolerance.x4","value":0.8744509039941798,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"vif.x4 (2)","value":1.1435747798216649,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

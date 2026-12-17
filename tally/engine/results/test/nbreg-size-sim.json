@@ -1,0 +1,3753 @@
+{
+ "note": "node test/nbreg-size-sim.mjs, seed 5151, 4,000 data sets a cell; run on commit 383fcb2b (a ratio whose limit could not be found was then a refusal, profile_failed; it now keeps its estimate and P)",
+ "cells": [
+  {
+   "id": 901,
+   "n": [
+    3,
+    3
+   ],
+   "theta": 0.2,
+   "ok": 2587,
+   "lim": 178,
+   "refused": {
+    "estimate-at-boundary": 1049,
+    "profile_failed": 364
+   },
+   "all": {
+    "f": 9,
+    "chi2": 195,
+    "ciOut": 9,
+    "sideHolm": 9,
+    "miss": 9
+   },
+   "onLim": {
+    "f": 8,
+    "chi2": 34,
+    "ciOut": 8,
+    "sideHolm": 8,
+    "miss": 8
+   },
+   "disagree": 0
+  },
+  {
+   "id": 902,
+   "n": [
+    3,
+    3
+   ],
+   "theta": 0.5,
+   "ok": 3629,
+   "lim": 337,
+   "refused": {
+    "estimate-at-boundary": 257,
+    "profile_failed": 114
+   },
+   "all": {
+    "f": 32,
+    "chi2": 424,
+    "ciOut": 32,
+    "sideHolm": 32,
+    "miss": 32
+   },
+   "onLim": {
+    "f": 32,
+    "chi2": 125,
+    "ciOut": 32,
+    "sideHolm": 32,
+    "miss": 32
+   },
+   "disagree": 0
+  },
+  {
+   "id": 903,
+   "n": [
+    3,
+    3
+   ],
+   "theta": 3,
+   "ok": 3985,
+   "lim": 1457,
+   "refused": {
+    "profile_failed": 11,
+    "estimate-at-boundary": 4
+   },
+   "all": {
+    "f": 37,
+    "chi2": 434,
+    "ciOut": 37,
+    "sideHolm": 37,
+    "miss": 37
+   },
+   "onLim": {
+    "f": 37,
+    "chi2": 290,
+    "ciOut": 37,
+    "sideHolm": 37,
+    "miss": 37
+   },
+   "disagree": 0
+  },
+  {
+   "id": 904,
+   "n": [
+    3,
+    3
+   ],
+   "theta": 20,
+   "ok": 3998,
+   "lim": 2913,
+   "refused": {
+    "profile_failed": 2
+   },
+   "all": {
+    "f": 17,
+    "chi2": 236,
+    "ciOut": 17,
+    "sideHolm": 17,
+    "miss": 17
+   },
+   "onLim": {
+    "f": 17,
+    "chi2": 217,
+    "ciOut": 17,
+    "sideHolm": 17,
+    "miss": 17
+   },
+   "disagree": 0
+  },
+  {
+   "id": 905,
+   "n": [
+    3,
+    3
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 3302,
+   "refused": {},
+   "all": {
+    "f": 12,
+    "chi2": 168,
+    "ciOut": 12,
+    "sideHolm": 12,
+    "miss": 12
+   },
+   "onLim": {
+    "f": 12,
+    "chi2": 160,
+    "ciOut": 12,
+    "sideHolm": 12,
+    "miss": 12
+   },
+   "disagree": 0
+  },
+  {
+   "id": 906,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 0.2,
+   "ok": 3382,
+   "lim": 76,
+   "refused": {
+    "estimate-at-boundary": 578,
+    "profile_failed": 40
+   },
+   "all": {
+    "f": 26,
+    "chi2": 268,
+    "ciOut": 26,
+    "sideHolm": 26,
+    "miss": 26
+   },
+   "onLim": {
+    "f": 6,
+    "chi2": 16,
+    "ciOut": 6,
+    "sideHolm": 6,
+    "miss": 6
+   },
+   "disagree": 0
+  },
+  {
+   "id": 907,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 0.5,
+   "ok": 3917,
+   "lim": 143,
+   "refused": {
+    "estimate-at-boundary": 80,
+    "profile_failed": 3
+   },
+   "all": {
+    "f": 72,
+    "chi2": 440,
+    "ciOut": 72,
+    "sideHolm": 72,
+    "miss": 72
+   },
+   "onLim": {
+    "f": 29,
+    "chi2": 63,
+    "ciOut": 29,
+    "sideHolm": 29,
+    "miss": 29
+   },
+   "disagree": 0
+  },
+  {
+   "id": 908,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 951,
+   "refused": {},
+   "all": {
+    "f": 84,
+    "chi2": 375,
+    "ciOut": 84,
+    "sideHolm": 84,
+    "miss": 84
+   },
+   "onLim": {
+    "f": 79,
+    "chi2": 202,
+    "ciOut": 79,
+    "sideHolm": 79,
+    "miss": 79
+   },
+   "disagree": 0
+  },
+  {
+   "id": 909,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 20,
+   "ok": 3999,
+   "lim": 2566,
+   "refused": {
+    "not-converged": 1
+   },
+   "all": {
+    "f": 59,
+    "chi2": 227,
+    "ciOut": 59,
+    "sideHolm": 59,
+    "miss": 59
+   },
+   "onLim": {
+    "f": 57,
+    "chi2": 199,
+    "ciOut": 57,
+    "sideHolm": 57,
+    "miss": 57
+   },
+   "disagree": 0
+  },
+  {
+   "id": 910,
+   "n": [
+    4,
+    4
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 3187,
+   "refused": {},
+   "all": {
+    "f": 37,
+    "chi2": 169,
+    "ciOut": 37,
+    "sideHolm": 37,
+    "miss": 37
+   },
+   "onLim": {
+    "f": 37,
+    "chi2": 159,
+    "ciOut": 37,
+    "sideHolm": 37,
+    "miss": 37
+   },
+   "disagree": 0
+  },
+  {
+   "id": 911,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 0.2,
+   "ok": 3829,
+   "lim": 11,
+   "refused": {
+    "estimate-at-boundary": 171
+   },
+   "all": {
+    "f": 125,
+    "chi2": 330,
+    "ciOut": 125,
+    "sideHolm": 125,
+    "miss": 125
+   },
+   "onLim": {
+    "f": 2,
+    "chi2": 3,
+    "ciOut": 2,
+    "sideHolm": 2,
+    "miss": 2
+   },
+   "disagree": 0
+  },
+  {
+   "id": 912,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 0.5,
+   "ok": 3997,
+   "lim": 10,
+   "refused": {
+    "estimate-at-boundary": 3
+   },
+   "all": {
+    "f": 130,
+    "chi2": 332,
+    "ciOut": 130,
+    "sideHolm": 130,
+    "miss": 130
+   },
+   "onLim": {
+    "f": 3,
+    "chi2": 4,
+    "ciOut": 3,
+    "sideHolm": 3,
+    "miss": 3
+   },
+   "disagree": 0
+  },
+  {
+   "id": 913,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 395,
+   "refused": {},
+   "all": {
+    "f": 83,
+    "chi2": 316,
+    "ciOut": 83,
+    "sideHolm": 83,
+    "miss": 83
+   },
+   "onLim": {
+    "f": 43,
+    "chi2": 82,
+    "ciOut": 43,
+    "sideHolm": 43,
+    "miss": 43
+   },
+   "disagree": 0
+  },
+  {
+   "id": 914,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 20,
+   "ok": 4000,
+   "lim": 2228,
+   "refused": {},
+   "all": {
+    "f": 99,
+    "chi2": 233,
+    "ciOut": 99,
+    "sideHolm": 99,
+    "miss": 99
+   },
+   "onLim": {
+    "f": 94,
+    "chi2": 184,
+    "ciOut": 94,
+    "sideHolm": 94,
+    "miss": 94
+   },
+   "disagree": 0
+  },
+  {
+   "id": 915,
+   "n": [
+    6,
+    6
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 2988,
+   "refused": {},
+   "all": {
+    "f": 79,
+    "chi2": 175,
+    "ciOut": 79,
+    "sideHolm": 79,
+    "miss": 79
+   },
+   "onLim": {
+    "f": 72,
+    "chi2": 151,
+    "ciOut": 72,
+    "sideHolm": 72,
+    "miss": 72
+   },
+   "disagree": 0
+  },
+  {
+   "id": 916,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 0.2,
+   "ok": 3984,
+   "lim": 2,
+   "refused": {
+    "estimate-at-boundary": 16
+   },
+   "all": {
+    "f": 206,
+    "chi2": 303,
+    "ciOut": 206,
+    "sideHolm": 206,
+    "miss": 206
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 917,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 0.5,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 161,
+    "chi2": 247,
+    "ciOut": 161,
+    "sideHolm": 161,
+    "miss": 161
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 918,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 102,
+   "refused": {},
+   "all": {
+    "f": 152,
+    "chi2": 289,
+    "ciOut": 152,
+    "sideHolm": 152,
+    "miss": 152
+   },
+   "onLim": {
+    "f": 19,
+    "chi2": 24,
+    "ciOut": 19,
+    "sideHolm": 19,
+    "miss": 19
+   },
+   "disagree": 0
+  },
+  {
+   "id": 919,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 20,
+   "ok": 3999,
+   "lim": 1612,
+   "refused": {
+    "not-converged": 1
+   },
+   "all": {
+    "f": 138,
+    "chi2": 243,
+    "ciOut": 138,
+    "sideHolm": 138,
+    "miss": 138
+   },
+   "onLim": {
+    "f": 97,
+    "chi2": 148,
+    "ciOut": 97,
+    "sideHolm": 97,
+    "miss": 97
+   },
+   "disagree": 0
+  },
+  {
+   "id": 920,
+   "n": [
+    10,
+    10
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 2715,
+   "refused": {},
+   "all": {
+    "f": 80,
+    "chi2": 148,
+    "ciOut": 80,
+    "sideHolm": 80,
+    "miss": 80
+   },
+   "onLim": {
+    "f": 67,
+    "chi2": 112,
+    "ciOut": 67,
+    "sideHolm": 67,
+    "miss": 67
+   },
+   "disagree": 0
+  },
+  {
+   "id": 921,
+   "n": [
+    14,
+    14
+   ],
+   "theta": 0.2,
+   "ok": 3998,
+   "lim": 0,
+   "refused": {
+    "estimate-at-boundary": 2
+   },
+   "all": {
+    "f": 247,
+    "chi2": 308,
+    "ciOut": 247,
+    "sideHolm": 247,
+    "miss": 247
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 922,
+   "n": [
+    14,
+    14
+   ],
+   "theta": 0.5,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 189,
+    "chi2": 264,
+    "ciOut": 189,
+    "sideHolm": 189,
+    "miss": 189
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 923,
+   "n": [
+    14,
+    14
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 27,
+   "refused": {},
+   "all": {
+    "f": 160,
+    "chi2": 249,
+    "ciOut": 160,
+    "sideHolm": 160,
+    "miss": 160
+   },
+   "onLim": {
+    "f": 5,
+    "chi2": 6,
+    "ciOut": 5,
+    "sideHolm": 5,
+    "miss": 5
+   },
+   "disagree": 0
+  },
+  {
+   "id": 924,
+   "n": [
+    14,
+    14
+   ],
+   "theta": 20,
+   "ok": 4000,
+   "lim": 1319,
+   "refused": {},
+   "all": {
+    "f": 153,
+    "chi2": 224,
+    "ciOut": 153,
+    "sideHolm": 153,
+    "miss": 153
+   },
+   "onLim": {
+    "f": 86,
+    "chi2": 105,
+    "ciOut": 86,
+    "sideHolm": 86,
+    "miss": 86
+   },
+   "disagree": 0
+  },
+  {
+   "id": 925,
+   "n": [
+    14,
+    14
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 2616,
+   "refused": {},
+   "all": {
+    "f": 122,
+    "chi2": 178,
+    "ciOut": 122,
+    "sideHolm": 122,
+    "miss": 122
+   },
+   "onLim": {
+    "f": 100,
+    "chi2": 130,
+    "ciOut": 100,
+    "sideHolm": 100,
+    "miss": 100
+   },
+   "disagree": 0
+  },
+  {
+   "id": 926,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 0.2,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 227,
+    "chi2": 284,
+    "ciOut": 227,
+    "sideHolm": 227,
+    "miss": 227
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 927,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 0.5,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 215,
+    "chi2": 278,
+    "ciOut": 215,
+    "sideHolm": 215,
+    "miss": 215
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 928,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 1,
+   "refused": {},
+   "all": {
+    "f": 171,
+    "chi2": 235,
+    "ciOut": 171,
+    "sideHolm": 171,
+    "miss": 171
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 929,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 20,
+   "ok": 4000,
+   "lim": 997,
+   "refused": {},
+   "all": {
+    "f": 166,
+    "chi2": 225,
+    "ciOut": 166,
+    "sideHolm": 166,
+    "miss": 166
+   },
+   "onLim": {
+    "f": 70,
+    "chi2": 82,
+    "ciOut": 70,
+    "sideHolm": 70,
+    "miss": 70
+   },
+   "disagree": 0
+  },
+  {
+   "id": 930,
+   "n": [
+    20,
+    20
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 2570,
+   "refused": {},
+   "all": {
+    "f": 138,
+    "chi2": 187,
+    "ciOut": 138,
+    "sideHolm": 138,
+    "miss": 138
+   },
+   "onLim": {
+    "f": 107,
+    "chi2": 142,
+    "ciOut": 107,
+    "sideHolm": 107,
+    "miss": 107
+   },
+   "disagree": 0
+  },
+  {
+   "id": 931,
+   "n": [
+    30,
+    30
+   ],
+   "theta": 0.2,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 185,
+    "chi2": 221,
+    "ciOut": 185,
+    "sideHolm": 185,
+    "miss": 185
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 932,
+   "n": [
+    30,
+    30
+   ],
+   "theta": 0.5,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 193,
+    "chi2": 242,
+    "ciOut": 193,
+    "sideHolm": 193,
+    "miss": 193
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 933,
+   "n": [
+    30,
+    30
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 173,
+    "chi2": 217,
+    "ciOut": 173,
+    "sideHolm": 173,
+    "miss": 173
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 934,
+   "n": [
+    30,
+    30
+   ],
+   "theta": 20,
+   "ok": 3999,
+   "lim": 646,
+   "refused": {
+    "not-converged": 1
+   },
+   "all": {
+    "f": 170,
+    "chi2": 211,
+    "ciOut": 170,
+    "sideHolm": 170,
+    "miss": 170
+   },
+   "onLim": {
+    "f": 52,
+    "chi2": 59,
+    "ciOut": 52,
+    "sideHolm": 52,
+    "miss": 52
+   },
+   "disagree": 0
+  },
+  {
+   "id": 935,
+   "n": [
+    30,
+    30
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 2434,
+   "refused": {},
+   "all": {
+    "f": 138,
+    "chi2": 157,
+    "ciOut": 138,
+    "sideHolm": 138,
+    "miss": 138
+   },
+   "onLim": {
+    "f": 95,
+    "chi2": 107,
+    "ciOut": 95,
+    "sideHolm": 95,
+    "miss": 95
+   },
+   "disagree": 0
+  },
+  {
+   "id": 936,
+   "n": [
+    3,
+    6
+   ],
+   "theta": 0.2,
+   "ok": 3341,
+   "lim": 54,
+   "refused": {
+    "estimate-at-boundary": 652,
+    "profile_failed": 7
+   },
+   "all": {
+    "f": 37,
+    "chi2": 190,
+    "ciOut": 37,
+    "sideHolm": 37,
+    "miss": 37
+   },
+   "onLim": {
+    "f": 8,
+    "chi2": 17,
+    "ciOut": 8,
+    "sideHolm": 8,
+    "miss": 8
+   },
+   "disagree": 0
+  },
+  {
+   "id": 937,
+   "n": [
+    3,
+    6
+   ],
+   "theta": 0.5,
+   "ok": 3856,
+   "lim": 68,
+   "refused": {
+    "estimate-at-boundary": 144
+   },
+   "all": {
+    "f": 45,
+    "chi2": 343,
+    "ciOut": 45,
+    "sideHolm": 45,
+    "miss": 45
+   },
+   "onLim": {
+    "f": 9,
+    "chi2": 25,
+    "ciOut": 9,
+    "sideHolm": 9,
+    "miss": 9
+   },
+   "disagree": 0
+  },
+  {
+   "id": 938,
+   "n": [
+    3,
+    6
+   ],
+   "theta": 3,
+   "ok": 3998,
+   "lim": 760,
+   "refused": {
+    "estimate-at-boundary": 2
+   },
+   "all": {
+    "f": 97,
+    "chi2": 389,
+    "ciOut": 97,
+    "sideHolm": 97,
+    "miss": 97
+   },
+   "onLim": {
+    "f": 74,
+    "chi2": 173,
+    "ciOut": 74,
+    "sideHolm": 74,
+    "miss": 74
+   },
+   "disagree": 0
+  },
+  {
+   "id": 939,
+   "n": [
+    3,
+    6
+   ],
+   "theta": 20,
+   "ok": 4000,
+   "lim": 2456,
+   "refused": {},
+   "all": {
+    "f": 63,
+    "chi2": 224,
+    "ciOut": 63,
+    "sideHolm": 63,
+    "miss": 63
+   },
+   "onLim": {
+    "f": 60,
+    "chi2": 179,
+    "ciOut": 60,
+    "sideHolm": 60,
+    "miss": 60
+   },
+   "disagree": 0
+  },
+  {
+   "id": 940,
+   "n": [
+    3,
+    6
+   ],
+   "theta": null,
+   "ok": 3999,
+   "lim": 3039,
+   "refused": {
+    "estimate-at-boundary": 1
+   },
+   "all": {
+    "f": 49,
+    "chi2": 158,
+    "ciOut": 49,
+    "sideHolm": 49,
+    "miss": 49
+   },
+   "onLim": {
+    "f": 46,
+    "chi2": 138,
+    "ciOut": 46,
+    "sideHolm": 46,
+    "miss": 46
+   },
+   "disagree": 0
+  },
+  {
+   "id": 941,
+   "n": [
+    4,
+    10
+   ],
+   "theta": 0.2,
+   "ok": 3664,
+   "lim": 4,
+   "refused": {
+    "estimate-at-boundary": 335,
+    "profile_failed": 1
+   },
+   "all": {
+    "f": 102,
+    "chi2": 242,
+    "ciOut": 102,
+    "sideHolm": 102,
+    "miss": 102
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 1,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 942,
+   "n": [
+    4,
+    10
+   ],
+   "theta": 0.5,
+   "ok": 3961,
+   "lim": 8,
+   "refused": {
+    "estimate-at-boundary": 39
+   },
+   "all": {
+    "f": 119,
+    "chi2": 273,
+    "ciOut": 119,
+    "sideHolm": 119,
+    "miss": 119
+   },
+   "onLim": {
+    "f": 3,
+    "chi2": 3,
+    "ciOut": 3,
+    "sideHolm": 3,
+    "miss": 3
+   },
+   "disagree": 0
+  },
+  {
+   "id": 943,
+   "n": [
+    4,
+    10
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 295,
+   "refused": {},
+   "all": {
+    "f": 102,
+    "chi2": 280,
+    "ciOut": 102,
+    "sideHolm": 102,
+    "miss": 102
+   },
+   "onLim": {
+    "f": 33,
+    "chi2": 60,
+    "ciOut": 33,
+    "sideHolm": 33,
+    "miss": 33
+   },
+   "disagree": 0
+  },
+  {
+   "id": 944,
+   "n": [
+    4,
+    10
+   ],
+   "theta": 20,
+   "ok": 4000,
+   "lim": 1978,
+   "refused": {},
+   "all": {
+    "f": 104,
+    "chi2": 231,
+    "ciOut": 104,
+    "sideHolm": 104,
+    "miss": 104
+   },
+   "onLim": {
+    "f": 85,
+    "chi2": 170,
+    "ciOut": 85,
+    "sideHolm": 85,
+    "miss": 85
+   },
+   "disagree": 0
+  },
+  {
+   "id": 945,
+   "n": [
+    4,
+    10
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 2855,
+   "refused": {},
+   "all": {
+    "f": 83,
+    "chi2": 167,
+    "ciOut": 83,
+    "sideHolm": 83,
+    "miss": 83
+   },
+   "onLim": {
+    "f": 79,
+    "chi2": 146,
+    "ciOut": 79,
+    "sideHolm": 79,
+    "miss": 79
+   },
+   "disagree": 0
+  },
+  {
+   "id": 946,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 0.2,
+   "ok": 3906,
+   "lim": 0,
+   "refused": {
+    "estimate-at-boundary": 94
+   },
+   "all": {
+    "f": 168,
+    "chi2": 261,
+    "ciOut": 168,
+    "sideHolm": 168,
+    "miss": 168
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 947,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 0.5,
+   "ok": 3999,
+   "lim": 0,
+   "refused": {
+    "estimate-at-boundary": 1
+   },
+   "all": {
+    "f": 178,
+    "chi2": 254,
+    "ciOut": 178,
+    "sideHolm": 178,
+    "miss": 178
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 948,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 23,
+   "refused": {},
+   "all": {
+    "f": 176,
+    "chi2": 258,
+    "ciOut": 176,
+    "sideHolm": 176,
+    "miss": 176
+   },
+   "onLim": {
+    "f": 4,
+    "chi2": 5,
+    "ciOut": 4,
+    "sideHolm": 4,
+    "miss": 4
+   },
+   "disagree": 0
+  },
+  {
+   "id": 949,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 20,
+   "ok": 3998,
+   "lim": 1385,
+   "refused": {
+    "not-converged": 2
+   },
+   "all": {
+    "f": 162,
+    "chi2": 256,
+    "ciOut": 162,
+    "sideHolm": 162,
+    "miss": 162
+   },
+   "onLim": {
+    "f": 91,
+    "chi2": 122,
+    "ciOut": 91,
+    "sideHolm": 91,
+    "miss": 91
+   },
+   "disagree": 0
+  },
+  {
+   "id": 950,
+   "n": [
+    6,
+    20
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 2682,
+   "refused": {},
+   "all": {
+    "f": 105,
+    "chi2": 151,
+    "ciOut": 105,
+    "sideHolm": 105,
+    "miss": 105
+   },
+   "onLim": {
+    "f": 89,
+    "chi2": 116,
+    "ciOut": 89,
+    "sideHolm": 89,
+    "miss": 89
+   },
+   "disagree": 0
+  },
+  {
+   "id": 951,
+   "n": [
+    10,
+    20
+   ],
+   "theta": 0.2,
+   "ok": 3992,
+   "lim": 0,
+   "refused": {
+    "estimate-at-boundary": 8
+   },
+   "all": {
+    "f": 213,
+    "chi2": 285,
+    "ciOut": 213,
+    "sideHolm": 213,
+    "miss": 213
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 952,
+   "n": [
+    10,
+    20
+   ],
+   "theta": 0.5,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 169,
+    "chi2": 243,
+    "ciOut": 169,
+    "sideHolm": 169,
+    "miss": 169
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 953,
+   "n": [
+    10,
+    20
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 18,
+   "refused": {},
+   "all": {
+    "f": 166,
+    "chi2": 241,
+    "ciOut": 166,
+    "sideHolm": 166,
+    "miss": 166
+   },
+   "onLim": {
+    "f": 7,
+    "chi2": 7,
+    "ciOut": 7,
+    "sideHolm": 7,
+    "miss": 7
+   },
+   "disagree": 0
+  },
+  {
+   "id": 954,
+   "n": [
+    10,
+    20
+   ],
+   "theta": 20,
+   "ok": 4000,
+   "lim": 1302,
+   "refused": {},
+   "all": {
+    "f": 153,
+    "chi2": 227,
+    "ciOut": 153,
+    "sideHolm": 153,
+    "miss": 153
+   },
+   "onLim": {
+    "f": 85,
+    "chi2": 111,
+    "ciOut": 85,
+    "sideHolm": 85,
+    "miss": 85
+   },
+   "disagree": 0
+  },
+  {
+   "id": 955,
+   "n": [
+    10,
+    20
+   ],
+   "theta": null,
+   "ok": 3999,
+   "lim": 2586,
+   "refused": {
+    "not-converged": 1
+   },
+   "all": {
+    "f": 127,
+    "chi2": 169,
+    "ciOut": 127,
+    "sideHolm": 127,
+    "miss": 127
+   },
+   "onLim": {
+    "f": 99,
+    "chi2": 127,
+    "ciOut": 99,
+    "sideHolm": 99,
+    "miss": 99
+   },
+   "disagree": 0
+  },
+  {
+   "id": 956,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 0.2,
+   "cov": 0.5,
+   "ok": 3090,
+   "lim": 246,
+   "refused": {
+    "estimate-at-boundary": 675,
+    "profile_failed": 229,
+    "not-converged": 6
+   },
+   "all": {
+    "f": 60,
+    "chi2": 389,
+    "ciOut": 60,
+    "sideHolm": 60,
+    "miss": 60
+   },
+   "onLim": {
+    "f": 47,
+    "chi2": 111,
+    "ciOut": 47,
+    "sideHolm": 47,
+    "miss": 47
+   },
+   "disagree": 0
+  },
+  {
+   "id": 957,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 0.5,
+   "cov": 0.5,
+   "ok": 3835,
+   "lim": 421,
+   "refused": {
+    "profile_failed": 80,
+    "estimate-at-boundary": 84,
+    "fit_failed": 1
+   },
+   "all": {
+    "f": 83,
+    "chi2": 558,
+    "ciOut": 83,
+    "sideHolm": 83,
+    "miss": 83
+   },
+   "onLim": {
+    "f": 64,
+    "chi2": 195,
+    "ciOut": 64,
+    "sideHolm": 64,
+    "miss": 64
+   },
+   "disagree": 0
+  },
+  {
+   "id": 958,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 3,
+   "cov": 0.5,
+   "ok": 3996,
+   "lim": 1626,
+   "refused": {
+    "not-converged": 1,
+    "profile_failed": 3
+   },
+   "all": {
+    "f": 88,
+    "chi2": 493,
+    "ciOut": 88,
+    "sideHolm": 88,
+    "miss": 88
+   },
+   "onLim": {
+    "f": 88,
+    "chi2": 342,
+    "ciOut": 88,
+    "sideHolm": 88,
+    "miss": 88
+   },
+   "disagree": 0
+  },
+  {
+   "id": 959,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 20,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 3115,
+   "refused": {},
+   "all": {
+    "f": 36,
+    "chi2": 277,
+    "ciOut": 36,
+    "sideHolm": 36,
+    "miss": 36
+   },
+   "onLim": {
+    "f": 36,
+    "chi2": 256,
+    "ciOut": 36,
+    "sideHolm": 36,
+    "miss": 36
+   },
+   "disagree": 0
+  },
+  {
+   "id": 960,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 0.2,
+   "cov": 0.5,
+   "ok": 3789,
+   "lim": 79,
+   "refused": {
+    "estimate-at-boundary": 183,
+    "profile_failed": 24,
+    "not-converged": 4
+   },
+   "all": {
+    "f": 164,
+    "chi2": 411,
+    "ciOut": 164,
+    "sideHolm": 164,
+    "miss": 164
+   },
+   "onLim": {
+    "f": 18,
+    "chi2": 35,
+    "ciOut": 18,
+    "sideHolm": 18,
+    "miss": 18
+   },
+   "disagree": 0
+  },
+  {
+   "id": 961,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 0.5,
+   "cov": 0.5,
+   "ok": 3992,
+   "lim": 75,
+   "refused": {
+    "estimate-at-boundary": 6,
+    "profile_failed": 2
+   },
+   "all": {
+    "f": 147,
+    "chi2": 408,
+    "ciOut": 147,
+    "sideHolm": 147,
+    "miss": 147
+   },
+   "onLim": {
+    "f": 21,
+    "chi2": 36,
+    "ciOut": 21,
+    "sideHolm": 21,
+    "miss": 21
+   },
+   "disagree": 0
+  },
+  {
+   "id": 962,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 3,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 758,
+   "refused": {},
+   "all": {
+    "f": 118,
+    "chi2": 399,
+    "ciOut": 118,
+    "sideHolm": 118,
+    "miss": 118
+   },
+   "onLim": {
+    "f": 89,
+    "chi2": 173,
+    "ciOut": 89,
+    "sideHolm": 89,
+    "miss": 89
+   },
+   "disagree": 0
+  },
+  {
+   "id": 963,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 20,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 2671,
+   "refused": {},
+   "all": {
+    "f": 117,
+    "chi2": 285,
+    "ciOut": 117,
+    "sideHolm": 117,
+    "miss": 117
+   },
+   "onLim": {
+    "f": 113,
+    "chi2": 254,
+    "ciOut": 113,
+    "sideHolm": 113,
+    "miss": 113
+   },
+   "disagree": 0
+  },
+  {
+   "id": 964,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 0.2,
+   "cov": 0.5,
+   "ok": 3985,
+   "lim": 3,
+   "refused": {
+    "estimate-at-boundary": 15
+   },
+   "all": {
+    "f": 231,
+    "chi2": 335,
+    "ciOut": 231,
+    "sideHolm": 231,
+    "miss": 231
+   },
+   "onLim": {
+    "f": 2,
+    "chi2": 2,
+    "ciOut": 2,
+    "sideHolm": 2,
+    "miss": 2
+   },
+   "disagree": 0
+  },
+  {
+   "id": 965,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 0.5,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 1,
+   "refused": {},
+   "all": {
+    "f": 164,
+    "chi2": 306,
+    "ciOut": 164,
+    "sideHolm": 164,
+    "miss": 164
+   },
+   "onLim": {
+    "f": 1,
+    "chi2": 1,
+    "ciOut": 1,
+    "sideHolm": 1,
+    "miss": 1
+   },
+   "disagree": 0
+  },
+  {
+   "id": 966,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 3,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 178,
+   "refused": {},
+   "all": {
+    "f": 144,
+    "chi2": 323,
+    "ciOut": 144,
+    "sideHolm": 144,
+    "miss": 144
+   },
+   "onLim": {
+    "f": 27,
+    "chi2": 41,
+    "ciOut": 27,
+    "sideHolm": 27,
+    "miss": 27
+   },
+   "disagree": 0
+  },
+  {
+   "id": 967,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 20,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 1988,
+   "refused": {},
+   "all": {
+    "f": 138,
+    "chi2": 250,
+    "ciOut": 138,
+    "sideHolm": 138,
+    "miss": 138
+   },
+   "onLim": {
+    "f": 104,
+    "chi2": 162,
+    "ciOut": 104,
+    "sideHolm": 104,
+    "miss": 104
+   },
+   "disagree": 0
+  },
+  {
+   "id": 968,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 0.2,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 230,
+    "chi2": 279,
+    "ciOut": 230,
+    "sideHolm": 230,
+    "miss": 230
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 969,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 0.5,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 188,
+    "chi2": 255,
+    "ciOut": 188,
+    "sideHolm": 188,
+    "miss": 188
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 970,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 3,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 4,
+   "refused": {},
+   "all": {
+    "f": 143,
+    "chi2": 226,
+    "ciOut": 143,
+    "sideHolm": 143,
+    "miss": 143
+   },
+   "onLim": {
+    "f": 1,
+    "chi2": 1,
+    "ciOut": 1,
+    "sideHolm": 1,
+    "miss": 1
+   },
+   "disagree": 0
+  },
+  {
+   "id": 971,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 20,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 1202,
+   "refused": {},
+   "all": {
+    "f": 186,
+    "chi2": 247,
+    "ciOut": 186,
+    "sideHolm": 186,
+    "miss": 186
+   },
+   "onLim": {
+    "f": 87,
+    "chi2": 112,
+    "ciOut": 87,
+    "sideHolm": 87,
+    "miss": 87
+   },
+   "disagree": 0
+  },
+  {
+   "id": 972,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 0.2,
+   "cov": 0.5,
+   "ok": 3912,
+   "lim": 0,
+   "refused": {
+    "estimate-at-boundary": 88
+   },
+   "all": {
+    "f": 209,
+    "chi2": 294,
+    "ciOut": 209,
+    "sideHolm": 209,
+    "miss": 209
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 973,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 0.5,
+   "cov": 0.5,
+   "ok": 3994,
+   "lim": 1,
+   "refused": {
+    "estimate-at-boundary": 6
+   },
+   "all": {
+    "f": 179,
+    "chi2": 264,
+    "ciOut": 179,
+    "sideHolm": 179,
+    "miss": 179
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 974,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 3,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 54,
+   "refused": {},
+   "all": {
+    "f": 158,
+    "chi2": 276,
+    "ciOut": 158,
+    "sideHolm": 158,
+    "miss": 158
+   },
+   "onLim": {
+    "f": 11,
+    "chi2": 12,
+    "ciOut": 11,
+    "sideHolm": 11,
+    "miss": 11
+   },
+   "disagree": 0
+  },
+  {
+   "id": 975,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 20,
+   "cov": 0.5,
+   "ok": 4000,
+   "lim": 1611,
+   "refused": {},
+   "all": {
+    "f": 153,
+    "chi2": 253,
+    "ciOut": 153,
+    "sideHolm": 153,
+    "miss": 153
+   },
+   "onLim": {
+    "f": 102,
+    "chi2": 141,
+    "ciOut": 102,
+    "sideHolm": 102,
+    "miss": 102
+   },
+   "disagree": 0
+  },
+  {
+   "id": 976,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 0.2,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 3560,
+   "lim": 98,
+   "refused": {
+    "estimate-at-boundary": 380,
+    "profile_failed": 57,
+    "sides_not_separable_from_covariates": 1,
+    "not-converged": 2
+   },
+   "all": {
+    "f": 177,
+    "chi2": 441,
+    "ciOut": 177,
+    "sideHolm": 177,
+    "miss": 177
+   },
+   "onLim": {
+    "f": 28,
+    "chi2": 48,
+    "ciOut": 28,
+    "sideHolm": 28,
+    "miss": 28
+   },
+   "disagree": 0
+  },
+  {
+   "id": 977,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 0.5,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 3927,
+   "lim": 100,
+   "refused": {
+    "estimate-at-boundary": 65,
+    "not-converged": 1,
+    "profile_failed": 5,
+    "sides_not_separable_from_covariates": 2
+   },
+   "all": {
+    "f": 131,
+    "chi2": 506,
+    "ciOut": 131,
+    "sideHolm": 131,
+    "miss": 131
+   },
+   "onLim": {
+    "f": 23,
+    "chi2": 61,
+    "ciOut": 23,
+    "sideHolm": 23,
+    "miss": 23
+   },
+   "disagree": 0
+  },
+  {
+   "id": 978,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 3,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 3995,
+   "lim": 785,
+   "refused": {
+    "estimate-at-boundary": 1,
+    "not-converged": 2,
+    "sides_not_separable_from_covariates": 2
+   },
+   "all": {
+    "f": 123,
+    "chi2": 505,
+    "ciOut": 123,
+    "sideHolm": 123,
+    "miss": 123
+   },
+   "onLim": {
+    "f": 101,
+    "chi2": 235,
+    "ciOut": 101,
+    "sideHolm": 101,
+    "miss": 101
+   },
+   "disagree": 0
+  },
+  {
+   "id": 979,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 0.2,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 3961,
+   "lim": 1,
+   "refused": {
+    "estimate-at-boundary": 38,
+    "not-converged": 1
+   },
+   "all": {
+    "f": 264,
+    "chi2": 398,
+    "ciOut": 264,
+    "sideHolm": 264,
+    "miss": 264
+   },
+   "onLim": {
+    "f": 1,
+    "chi2": 1,
+    "ciOut": 1,
+    "sideHolm": 1,
+    "miss": 1
+   },
+   "disagree": 0
+  },
+  {
+   "id": 980,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 0.5,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 3999,
+   "lim": 2,
+   "refused": {
+    "estimate-at-boundary": 1
+   },
+   "all": {
+    "f": 205,
+    "chi2": 369,
+    "ciOut": 205,
+    "sideHolm": 205,
+    "miss": 205
+   },
+   "onLim": {
+    "f": 1,
+    "chi2": 2,
+    "ciOut": 1,
+    "sideHolm": 1,
+    "miss": 1
+   },
+   "disagree": 0
+  },
+  {
+   "id": 981,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 3,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 4000,
+   "lim": 122,
+   "refused": {},
+   "all": {
+    "f": 137,
+    "chi2": 348,
+    "ciOut": 137,
+    "sideHolm": 137,
+    "miss": 137
+   },
+   "onLim": {
+    "f": 21,
+    "chi2": 31,
+    "ciOut": 21,
+    "sideHolm": 21,
+    "miss": 21
+   },
+   "disagree": 0
+  },
+  {
+   "id": 982,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 0.2,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 217,
+    "chi2": 272,
+    "ciOut": 217,
+    "sideHolm": 217,
+    "miss": 217
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 983,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 0.5,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 192,
+    "chi2": 265,
+    "ciOut": 192,
+    "sideHolm": 192,
+    "miss": 192
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 984,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 3,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 4000,
+   "lim": 1,
+   "refused": {},
+   "all": {
+    "f": 191,
+    "chi2": 272,
+    "ciOut": 191,
+    "sideHolm": 191,
+    "miss": 191
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 1,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 985,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 0.2,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 3937,
+   "lim": 0,
+   "refused": {
+    "estimate-at-boundary": 63
+   },
+   "all": {
+    "f": 230,
+    "chi2": 326,
+    "ciOut": 230,
+    "sideHolm": 230,
+    "miss": 230
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 986,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 0.5,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 206,
+    "chi2": 304,
+    "ciOut": 206,
+    "sideHolm": 206,
+    "miss": 206
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 987,
+   "n": [
+    6,
+    20
+   ],
+   "theta": 3,
+   "cov": 0.5,
+   "cov2": 0.7,
+   "ok": 4000,
+   "lim": 31,
+   "refused": {},
+   "all": {
+    "f": 163,
+    "chi2": 313,
+    "ciOut": 163,
+    "sideHolm": 163,
+    "miss": 163
+   },
+   "onLim": {
+    "f": 9,
+    "chi2": 13,
+    "ciOut": 9,
+    "sideHolm": 9,
+    "miss": 9
+   },
+   "disagree": 0
+  },
+  {
+   "id": 988,
+   "n": [
+    4,
+    10
+   ],
+   "thetaBySide": [
+    0.5,
+    3
+   ],
+   "ok": 3966,
+   "lim": 119,
+   "refused": {
+    "estimate-at-boundary": 34
+   },
+   "all": {
+    "f": 497,
+    "chi2": 892,
+    "ciOut": 497,
+    "sideHolm": 497,
+    "miss": 497
+   },
+   "onLim": {
+    "f": 65,
+    "chi2": 80,
+    "ciOut": 65,
+    "sideHolm": 65,
+    "miss": 65
+   },
+   "disagree": 0
+  },
+  {
+   "id": 989,
+   "n": [
+    4,
+    10
+   ],
+   "thetaBySide": [
+    3,
+    0.5
+   ],
+   "ok": 4000,
+   "lim": 34,
+   "refused": {},
+   "all": {
+    "f": 76,
+    "chi2": 191,
+    "ciOut": 76,
+    "sideHolm": 76,
+    "miss": 76
+   },
+   "onLim": {
+    "f": 21,
+    "chi2": 25,
+    "ciOut": 21,
+    "sideHolm": 21,
+    "miss": 21
+   },
+   "disagree": 0
+  },
+  {
+   "id": 990,
+   "n": [
+    10,
+    4
+   ],
+   "thetaBySide": [
+    0.5,
+    3
+   ],
+   "ok": 4000,
+   "lim": 19,
+   "refused": {},
+   "all": {
+    "f": 66,
+    "chi2": 167,
+    "ciOut": 66,
+    "sideHolm": 66,
+    "miss": 66
+   },
+   "onLim": {
+    "f": 11,
+    "chi2": 16,
+    "ciOut": 11,
+    "sideHolm": 11,
+    "miss": 11
+   },
+   "disagree": 0
+  },
+  {
+   "id": 991,
+   "n": [
+    10,
+    4
+   ],
+   "thetaBySide": [
+    3,
+    0.5
+   ],
+   "ok": 3959,
+   "lim": 117,
+   "refused": {
+    "estimate-at-boundary": 41
+   },
+   "all": {
+    "f": 459,
+    "chi2": 817,
+    "ciOut": 459,
+    "sideHolm": 459,
+    "miss": 459
+   },
+   "onLim": {
+    "f": 60,
+    "chi2": 68,
+    "ciOut": 60,
+    "sideHolm": 60,
+    "miss": 60
+   },
+   "disagree": 0
+  },
+  {
+   "id": 992,
+   "n": [
+    6,
+    20
+   ],
+   "thetaBySide": [
+    0.5,
+    3
+   ],
+   "ok": 3999,
+   "lim": 10,
+   "refused": {
+    "estimate-at-boundary": 1
+   },
+   "all": {
+    "f": 717,
+    "chi2": 923,
+    "ciOut": 717,
+    "sideHolm": 717,
+    "miss": 717
+   },
+   "onLim": {
+    "f": 7,
+    "chi2": 8,
+    "ciOut": 7,
+    "sideHolm": 7,
+    "miss": 7
+   },
+   "disagree": 0
+  },
+  {
+   "id": 993,
+   "n": [
+    6,
+    20
+   ],
+   "thetaBySide": [
+    3,
+    0.5
+   ],
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 36,
+    "chi2": 68,
+    "ciOut": 36,
+    "sideHolm": 36,
+    "miss": 36
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 994,
+   "n": [
+    20,
+    6
+   ],
+   "thetaBySide": [
+    0.5,
+    3
+   ],
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 50,
+    "chi2": 85,
+    "ciOut": 50,
+    "sideHolm": 50,
+    "miss": 50
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 995,
+   "n": [
+    20,
+    6
+   ],
+   "thetaBySide": [
+    3,
+    0.5
+   ],
+   "ok": 3997,
+   "lim": 9,
+   "refused": {
+    "estimate-at-boundary": 3
+   },
+   "all": {
+    "f": 692,
+    "chi2": 915,
+    "ciOut": 692,
+    "sideHolm": 692,
+    "miss": 692
+   },
+   "onLim": {
+    "f": 5,
+    "chi2": 7,
+    "ciOut": 5,
+    "sideHolm": 5,
+    "miss": 5
+   },
+   "disagree": 0
+  },
+  {
+   "id": 996,
+   "n": [
+    10,
+    10
+   ],
+   "thetaBySide": [
+    0.5,
+    3
+   ],
+   "ok": 4000,
+   "lim": 9,
+   "refused": {},
+   "all": {
+    "f": 218,
+    "chi2": 383,
+    "ciOut": 218,
+    "sideHolm": 218,
+    "miss": 218
+   },
+   "onLim": {
+    "f": 6,
+    "chi2": 7,
+    "ciOut": 6,
+    "sideHolm": 6,
+    "miss": 6
+   },
+   "disagree": 0
+  },
+  {
+   "id": 997,
+   "n": [
+    10,
+    10
+   ],
+   "thetaBySide": [
+    3,
+    0.5
+   ],
+   "ok": 4000,
+   "lim": 13,
+   "refused": {},
+   "all": {
+    "f": 241,
+    "chi2": 402,
+    "ciOut": 241,
+    "sideHolm": 241,
+    "miss": 241
+   },
+   "onLim": {
+    "f": 13,
+    "chi2": 13,
+    "ciOut": 13,
+    "sideHolm": 13,
+    "miss": 13
+   },
+   "disagree": 0
+  },
+  {
+   "id": 998,
+   "n": [
+    3,
+    3,
+    3
+   ],
+   "theta": 0.5,
+   "ok": 3621,
+   "lim": 157,
+   "refused": {
+    "estimate-at-boundary": 379
+   },
+   "all": {
+    "f": 27,
+    "chi2": 414,
+    "ciOut": 103,
+    "sideHolm": 30,
+    "miss": 70
+   },
+   "onLim": {
+    "f": 22,
+    "chi2": 73,
+    "ciOut": 45,
+    "sideHolm": 23,
+    "miss": 34
+   },
+   "disagree": 0
+  },
+  {
+   "id": 999,
+   "n": [
+    3,
+    3,
+    3
+   ],
+   "theta": 3,
+   "ok": 3996,
+   "lim": 1211,
+   "refused": {
+    "estimate-at-boundary": 4
+   },
+   "all": {
+    "f": 50,
+    "chi2": 525,
+    "ciOut": 172,
+    "sideHolm": 57,
+    "miss": 101
+   },
+   "onLim": {
+    "f": 50,
+    "chi2": 307,
+    "ciOut": 163,
+    "sideHolm": 57,
+    "miss": 96
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1000,
+   "n": [
+    3,
+    3,
+    3
+   ],
+   "theta": null,
+   "ok": 3999,
+   "lim": 3414,
+   "refused": {
+    "estimate-at-boundary": 1
+   },
+   "all": {
+    "f": 8,
+    "chi2": 141,
+    "ciOut": 65,
+    "sideHolm": 6,
+    "miss": 34
+   },
+   "onLim": {
+    "f": 8,
+    "chi2": 137,
+    "ciOut": 65,
+    "sideHolm": 6,
+    "miss": 34
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1001,
+   "n": [
+    6,
+    6,
+    6
+   ],
+   "theta": 0.5,
+   "ok": 3987,
+   "lim": 2,
+   "refused": {
+    "estimate-at-boundary": 13
+   },
+   "all": {
+    "f": 161,
+    "chi2": 384,
+    "ciOut": 345,
+    "sideHolm": 150,
+    "miss": 191
+   },
+   "onLim": {
+    "f": 2,
+    "chi2": 2,
+    "ciOut": 2,
+    "sideHolm": 2,
+    "miss": 2
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1002,
+   "n": [
+    6,
+    6,
+    6
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 216,
+   "refused": {},
+   "all": {
+    "f": 124,
+    "chi2": 370,
+    "ciOut": 282,
+    "sideHolm": 116,
+    "miss": 163
+   },
+   "onLim": {
+    "f": 37,
+    "chi2": 74,
+    "ciOut": 60,
+    "sideHolm": 37,
+    "miss": 34
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1003,
+   "n": [
+    6,
+    6,
+    6
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 3040,
+   "refused": {},
+   "all": {
+    "f": 58,
+    "chi2": 139,
+    "ciOut": 172,
+    "sideHolm": 58,
+    "miss": 92
+   },
+   "onLim": {
+    "f": 52,
+    "chi2": 114,
+    "ciOut": 154,
+    "sideHolm": 52,
+    "miss": 83
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1004,
+   "n": [
+    3,
+    6,
+    10
+   ],
+   "theta": 0.5,
+   "ok": 3855,
+   "lim": 2,
+   "refused": {
+    "estimate-at-boundary": 145
+   },
+   "all": {
+    "f": 103,
+    "chi2": 312,
+    "ciOut": 257,
+    "sideHolm": 93,
+    "miss": 148
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 2,
+    "ciOut": 1,
+    "sideHolm": 0,
+    "miss": 1
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1005,
+   "n": [
+    3,
+    6,
+    10
+   ],
+   "theta": 3,
+   "ok": 3999,
+   "lim": 162,
+   "refused": {
+    "estimate-at-boundary": 1
+   },
+   "all": {
+    "f": 105,
+    "chi2": 349,
+    "ciOut": 228,
+    "sideHolm": 96,
+    "miss": 132
+   },
+   "onLim": {
+    "f": 24,
+    "chi2": 52,
+    "ciOut": 45,
+    "sideHolm": 26,
+    "miss": 25
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1006,
+   "n": [
+    3,
+    6,
+    10
+   ],
+   "theta": null,
+   "ok": 3999,
+   "lim": 3018,
+   "refused": {
+    "not-converged": 1
+   },
+   "all": {
+    "f": 80,
+    "chi2": 167,
+    "ciOut": 188,
+    "sideHolm": 72,
+    "miss": 119
+   },
+   "onLim": {
+    "f": 75,
+    "chi2": 147,
+    "ciOut": 167,
+    "sideHolm": 66,
+    "miss": 108
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1007,
+   "n": [
+    10,
+    10,
+    10
+   ],
+   "theta": 0.5,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 204,
+    "chi2": 308,
+    "ciOut": 363,
+    "sideHolm": 195,
+    "miss": 219
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1008,
+   "n": [
+    10,
+    10,
+    10
+   ],
+   "theta": 3,
+   "ok": 4000,
+   "lim": 20,
+   "refused": {},
+   "all": {
+    "f": 129,
+    "chi2": 264,
+    "ciOut": 293,
+    "sideHolm": 127,
+    "miss": 179
+   },
+   "onLim": {
+    "f": 2,
+    "chi2": 4,
+    "ciOut": 6,
+    "sideHolm": 0,
+    "miss": 4
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1009,
+   "n": [
+    10,
+    10,
+    10
+   ],
+   "theta": null,
+   "ok": 4000,
+   "lim": 2829,
+   "refused": {},
+   "all": {
+    "f": 101,
+    "chi2": 179,
+    "ciOut": 230,
+    "sideHolm": 98,
+    "miss": 129
+   },
+   "onLim": {
+    "f": 90,
+    "chi2": 147,
+    "ciOut": 196,
+    "sideHolm": 86,
+    "miss": 115
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1010,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 0.5,
+   "rr": 4,
+   "ok": 3959,
+   "lim": 37,
+   "refused": {
+    "estimate-at-boundary": 40,
+    "profile_failed": 1
+   },
+   "all": {
+    "f": 248,
+    "chi2": 1128,
+    "ciOut": 248,
+    "sideHolm": 248,
+    "miss": 69
+   },
+   "onLim": {
+    "f": 13,
+    "chi2": 20,
+    "ciOut": 13,
+    "sideHolm": 13,
+    "miss": 11
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1011,
+   "n": [
+    4,
+    4
+   ],
+   "theta": 3,
+   "rr": 2.5,
+   "ok": 4000,
+   "lim": 528,
+   "refused": {},
+   "all": {
+    "f": 523,
+    "chi2": 1972,
+    "ciOut": 523,
+    "sideHolm": 523,
+    "miss": 64
+   },
+   "onLim": {
+    "f": 241,
+    "chi2": 373,
+    "ciOut": 241,
+    "sideHolm": 241,
+    "miss": 53
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1012,
+   "n": [
+    4,
+    4
+   ],
+   "theta": null,
+   "rr": 2,
+   "ok": 4000,
+   "lim": 3149,
+   "refused": {},
+   "all": {
+    "f": 1516,
+    "chi2": 2744,
+    "ciOut": 1516,
+    "sideHolm": 1516,
+    "miss": 27
+   },
+   "onLim": {
+    "f": 1486,
+    "chi2": 2315,
+    "ciOut": 1486,
+    "sideHolm": 1486,
+    "miss": 27
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1013,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 0.5,
+   "rr": 4,
+   "ok": 3998,
+   "lim": 4,
+   "refused": {
+    "estimate-at-boundary": 2
+   },
+   "all": {
+    "f": 782,
+    "chi2": 1414,
+    "ciOut": 782,
+    "sideHolm": 782,
+    "miss": 159
+   },
+   "onLim": {
+    "f": 2,
+    "chi2": 2,
+    "ciOut": 2,
+    "sideHolm": 2,
+    "miss": 2
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1014,
+   "n": [
+    6,
+    6
+   ],
+   "theta": 3,
+   "rr": 2.5,
+   "ok": 4000,
+   "lim": 165,
+   "refused": {},
+   "all": {
+    "f": 1564,
+    "chi2": 2585,
+    "ciOut": 1564,
+    "sideHolm": 1564,
+    "miss": 114
+   },
+   "onLim": {
+    "f": 127,
+    "chi2": 137,
+    "ciOut": 127,
+    "sideHolm": 127,
+    "miss": 31
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1015,
+   "n": [
+    6,
+    6
+   ],
+   "theta": null,
+   "rr": 2,
+   "ok": 4000,
+   "lim": 2982,
+   "refused": {},
+   "all": {
+    "f": 2861,
+    "chi2": 3435,
+    "ciOut": 2861,
+    "sideHolm": 2861,
+    "miss": 60
+   },
+   "onLim": {
+    "f": 2400,
+    "chi2": 2652,
+    "ciOut": 2400,
+    "sideHolm": 2400,
+    "miss": 56
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1016,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 0.5,
+   "rr": 4,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 1736,
+    "chi2": 2156,
+    "ciOut": 1736,
+    "sideHolm": 1736,
+    "miss": 188
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1017,
+   "n": [
+    10,
+    10
+   ],
+   "theta": 3,
+   "rr": 2.5,
+   "ok": 4000,
+   "lim": 17,
+   "refused": {},
+   "all": {
+    "f": 2960,
+    "chi2": 3320,
+    "ciOut": 2960,
+    "sideHolm": 2960,
+    "miss": 134
+   },
+   "onLim": {
+    "f": 17,
+    "chi2": 17,
+    "ciOut": 17,
+    "sideHolm": 17,
+    "miss": 2
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1018,
+   "n": [
+    10,
+    10
+   ],
+   "theta": null,
+   "rr": 2,
+   "ok": 4000,
+   "lim": 2747,
+   "refused": {},
+   "all": {
+    "f": 3831,
+    "chi2": 3918,
+    "ciOut": 3831,
+    "sideHolm": 3831,
+    "miss": 100
+   },
+   "onLim": {
+    "f": 2682,
+    "chi2": 2703,
+    "ciOut": 2682,
+    "sideHolm": 2682,
+    "miss": 91
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1019,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 0.5,
+   "rr": 4,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 3154,
+    "chi2": 3330,
+    "ciOut": 3154,
+    "sideHolm": 3154,
+    "miss": 192
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1020,
+   "n": [
+    20,
+    20
+   ],
+   "theta": 3,
+   "rr": 2.5,
+   "ok": 4000,
+   "lim": 0,
+   "refused": {},
+   "all": {
+    "f": 3915,
+    "chi2": 3948,
+    "ciOut": 3915,
+    "sideHolm": 3915,
+    "miss": 188
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1021,
+   "n": [
+    20,
+    20
+   ],
+   "theta": null,
+   "rr": 2,
+   "ok": 3999,
+   "lim": 2479,
+   "refused": {
+    "not-converged": 1
+   },
+   "all": {
+    "f": 3999,
+    "chi2": 3999,
+    "ciOut": 3999,
+    "sideHolm": 3999,
+    "miss": 137
+   },
+   "onLim": {
+    "f": 2479,
+    "chi2": 2479,
+    "ciOut": 2479,
+    "sideHolm": 2479,
+    "miss": 101
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1022,
+   "n": [
+    4,
+    10
+   ],
+   "theta": 0.5,
+   "rr": 4,
+   "ok": 3958,
+   "lim": 0,
+   "refused": {
+    "estimate-at-boundary": 42
+   },
+   "all": {
+    "f": 752,
+    "chi2": 1257,
+    "ciOut": 752,
+    "sideHolm": 752,
+    "miss": 116
+   },
+   "onLim": {
+    "f": 0,
+    "chi2": 0,
+    "ciOut": 0,
+    "sideHolm": 0,
+    "miss": 0
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1023,
+   "n": [
+    4,
+    10
+   ],
+   "theta": 3,
+   "rr": 2.5,
+   "ok": 3999,
+   "lim": 40,
+   "refused": {
+    "estimate-at-boundary": 1
+   },
+   "all": {
+    "f": 1552,
+    "chi2": 2368,
+    "ciOut": 1552,
+    "sideHolm": 1552,
+    "miss": 116
+   },
+   "onLim": {
+    "f": 30,
+    "chi2": 35,
+    "ciOut": 30,
+    "sideHolm": 30,
+    "miss": 6
+   },
+   "disagree": 0
+  },
+  {
+   "id": 1024,
+   "n": [
+    4,
+    10
+   ],
+   "theta": null,
+   "rr": 2,
+   "ok": 4000,
+   "lim": 2841,
+   "refused": {},
+   "all": {
+    "f": 2871,
+    "chi2": 3354,
+    "ciOut": 2871,
+    "sideHolm": 2871,
+    "miss": 88
+   },
+   "onLim": {
+    "f": 2261,
+    "chi2": 2472,
+    "ciOut": 2261,
+    "sideHolm": 2261,
+    "miss": 80
+   },
+   "disagree": 0
+  }
+ ],
+ "thetaRule": {
+  "note": "seed 7171, 4,000 data sets a cell, on the final code (fitted theta under NB_THETA_MIN withheld: held, counted in ok as not rejected)",
+  "cells": [
+   {
+    "id": 2001,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.2,
+    "ok": 3823,
+    "lim": 20,
+    "refused": {
+     "estimate-at-boundary": 177
+    },
+    "all": {
+     "f": 119,
+     "chi2": 256,
+     "ciOut": 119,
+     "sideHolm": 119,
+     "miss": 119
+    },
+    "onLim": {
+     "f": 2,
+     "chi2": 4,
+     "ciOut": 2,
+     "sideHolm": 2,
+     "miss": 2
+    },
+    "disagree": 0,
+    "held": 2044
+   },
+   {
+    "id": 2003,
+    "n": [
+     14,
+     14
+    ],
+    "theta": 0.2,
+    "ok": 3998,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 2
+    },
+    "all": {
+     "f": 95,
+     "chi2": 127,
+     "ciOut": 95,
+     "sideHolm": 95,
+     "miss": 95
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "held": 3104
+   },
+   {
+    "id": 2005,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.2,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 32,
+     "chi2": 34,
+     "ciOut": 32,
+     "sideHolm": 32,
+     "miss": 32
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "held": 3723
+   },
+   {
+    "id": 2007,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3957,
+    "lim": 2,
+    "refused": {
+     "estimate-at-boundary": 43
+    },
+    "all": {
+     "f": 188,
+     "chi2": 276,
+     "ciOut": 188,
+     "sideHolm": 188,
+     "miss": 188
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 2,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1
+    },
+    "disagree": 0,
+    "held": 2125
+   },
+   {
+    "id": 2009,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 1,
+    "refused": {},
+    "all": {
+     "f": 170,
+     "chi2": 276,
+     "ciOut": 170,
+     "sideHolm": 170,
+     "miss": 170
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "held": 185
+   },
+   {
+    "id": 2002,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "ok": 3987,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 13
+    },
+    "all": {
+     "f": 145,
+     "chi2": 198,
+     "ciOut": 145,
+     "sideHolm": 145,
+     "miss": 145
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "held": 2720
+   },
+   {
+    "id": 2004,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.2,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 55,
+     "chi2": 69,
+     "ciOut": 55,
+     "sideHolm": 55,
+     "miss": 55
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "held": 3400
+   },
+   {
+    "id": 2006,
+    "n": [
+     10,
+     20
+    ],
+    "theta": 0.2,
+    "ok": 3995,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 5
+    },
+    "all": {
+     "f": 101,
+     "chi2": 128,
+     "ciOut": 101,
+     "sideHolm": 101,
+     "miss": 101
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "held": 3138
+   },
+   {
+    "id": 2008,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 88,
+     "chi2": 108,
+     "ciOut": 88,
+     "sideHolm": 88,
+     "miss": 88
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "held": 3203
+   },
+   {
+    "id": 2010,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 176,
+     "chi2": 235,
+     "ciOut": 176,
+     "sideHolm": 176,
+     "miss": 176
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "held": 68
+   }
+  ],
+  "superseded": "2026-11-20: the rule tested here (withhold when fitted theta is under 0.3) is replaced by the test at the lower limit of theta; results in nbreg-low-sim.json. Kept as the record of why withholding on fitted theta fails given release."
+ }
+}

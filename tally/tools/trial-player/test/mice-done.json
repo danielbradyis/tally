@@ -1,0 +1,223 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=seen]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=male]"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=buy]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=bw]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=pill]"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "drug A"
+  }
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=u0]"
+  ]
+ },
+ "o_summary": {
+  "note": "finished study comment",
+  "tap": "[data-opt=right]"
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_bw]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=startend]"
+  ]
+ },
+ "o_length_done": {
+  "fill": {
+   "#n-in": 4
+  },
+  "tap": "[data-unit=weeks]"
+ },
+ "q_summary": {
+  "tap": "[data-opt=right]"
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ]
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 4
+  }
+ },
+ "s_place_done": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_runs_done": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_delivery_done": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_start_done": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_who_done": {
+  "tap": [
+   "[data-opt=part]"
+  ]
+ },
+ "s_meas_split": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=n]": 20
+  }
+ },
+ "s_picture": {
+  "tap": "[data-opt=right]"
+ },
+ "r_number": {
+  "tap": "[data-opt=right]"
+ },
+ "s_prep_done": {
+  "tap": [
+   "[data-opt=ready]"
+  ]
+ },
+ "s_lot_done": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_giver_done": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_mday_done": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_mtime_done": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_mplace_done": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_morder_done": {
+  "tap": [
+   "[data-opt=random]"
+  ]
+ },
+ "r_pick_done": {
+  "tap": [
+   "[data-opt=random]"
+  ]
+ },
+ "r_conceal_done": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_look2": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_codes_done": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_carers_done": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "s_settle_done": {
+  "fill": {
+   "#n-in": 7
+  },
+  "tap": "[data-unit=days]"
+ },
+ "r_posthoc": {
+  "tap": [
+   "[data-opt=ok]"
+  ]
+ },
+ "r_check": {
+  "tap": "[data-opt=right]"
+ },
+ "__visit": [
+  "o_length_done",
+  "s_place_done",
+  "s_meas_split",
+  "r_pick_done",
+  "r_conceal_done",
+  "r_posthoc"
+ ],
+ "__never": [
+  "o_length",
+  "o_earlier",
+  "s_interim",
+  "r_smallest",
+  "o_limit",
+  "o_split",
+  "s_drop",
+  "r_register",
+  "r_ordered",
+  "r_pick",
+  "s_holders",
+  "o_units",
+  "s_live"
+ ]
+}

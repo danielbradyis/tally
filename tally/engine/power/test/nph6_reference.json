@@ -1,0 +1,183 @@
+{
+ "seed": 20261119,
+ "weights": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "limits": [
+  {
+   "id": "delay3",
+   "fh": [
+    0.9114849999196507,
+    0.9416344410697411,
+    0.7751466993934559,
+    0.9555626218609052
+   ],
+   "maxcomboCritical": 2.2375262199323758,
+   "maxcomboPower": 0.9400695566303177
+  },
+  {
+   "id": "ph",
+   "fh": [
+    0.9171222376657044,
+    0.8266391632817962,
+    0.8874467282198691,
+    0.8803375002894536
+   ],
+   "maxcomboCritical": 2.2339248718937252,
+   "maxcomboPower": 0.901229666892784
+  },
+  {
+   "id": "pw2",
+   "fh": [
+    0.6393375753762013,
+    0.7981942377728121,
+    0.4153813665705663,
+    0.7445980422536523
+   ],
+   "maxcomboCritical": 2.2350546060007734,
+   "maxcomboPower": 0.7444105617271739
+  },
+  {
+   "id": "cross",
+   "fh": [
+    0.42080512943952425,
+    0.8565936003351761,
+    0.132549653235183,
+    0.7674789957460114
+   ],
+   "maxcomboCritical": 2.2230755752509617,
+   "maxcomboPower": 0.7943287745738059
+  },
+  {
+   "id": "delay6",
+   "fh": [
+    0.8125498804481666,
+    0.8940995807729946,
+    0.6837230899994409,
+    0.9050256472659131
+   ],
+   "maxcomboCritical": 2.206068026703034,
+   "maxcomboPower": 0.8787202773862631
+  }
+ ],
+ "small": [
+  {
+   "id": "s_ph20",
+   "controlHazards": [
+    0.1
+   ],
+   "cuts": [],
+   "hazardRatios": [
+    0.4
+   ],
+   "accrual": 6,
+   "duration": 18,
+   "dropoutHazard": 0,
+   "n": 30,
+   "ratio": 1,
+   "simPower": 0.487825,
+   "simSe": 0.0024992587369808274,
+   "simEvents": 18.35825,
+   "reps": 40000
+  },
+  {
+   "id": "s_ph40",
+   "controlHazards": [
+    0.1
+   ],
+   "cuts": [],
+   "hazardRatios": [
+    0.5
+   ],
+   "accrual": 6,
+   "duration": 18,
+   "dropoutHazard": 0,
+   "n": 60,
+   "ratio": 1,
+   "simPower": 0.570325,
+   "simSe": 0.0024751484519872744,
+   "simEvents": 38.9705,
+   "reps": 40000
+  },
+  {
+   "id": "s_delay",
+   "controlHazards": [
+    0.08,
+    0.08
+   ],
+   "cuts": [
+    3
+   ],
+   "hazardRatios": [
+    1,
+    0.4
+   ],
+   "accrual": 6,
+   "duration": 24,
+   "dropoutHazard": 0.01,
+   "n": 50,
+   "ratio": 1,
+   "simPower": 0.38735,
+   "simSe": 0.002435723596285096,
+   "simEvents": 31.79075,
+   "reps": 40000
+  },
+  {
+   "id": "s_ratio2",
+   "controlHazards": [
+    0.15
+   ],
+   "cuts": [],
+   "hazardRatios": [
+    0.45
+   ],
+   "accrual": 4,
+   "duration": 12,
+   "dropoutHazard": 0,
+   "n": 45,
+   "ratio": 2,
+   "simPower": 0.546825,
+   "simSe": 0.0024890129538383283,
+   "simEvents": 26.30585,
+   "reps": 40000
+  },
+  {
+   "id": "s_cross",
+   "controlHazards": [
+    0.1,
+    0.1
+   ],
+   "cuts": [
+    4
+   ],
+   "hazardRatios": [
+    1.4,
+    0.35
+   ],
+   "accrual": 6,
+   "duration": 24,
+   "dropoutHazard": 0,
+   "n": 80,
+   "ratio": 1,
+   "simPower": 0.273675,
+   "simSe": 0.0022292206843143635,
+   "simEvents": 62.381025,
+   "reps": 40000
+  }
+ ]
+}

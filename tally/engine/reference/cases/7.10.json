@@ -1,0 +1,80 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"7.10","name":"Fallback ladder to 7.1"},
+ "cases": [
+  {"id":"cages.mixed","method":"cages.mixed","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/mixed"},"reference":{"kind":"R","tool":"R, lme4","version":"R 4.3.3, lme4 1.1.35.1","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"lme4\":\"1.1.35.1\",\"command\":\"Rscript make-ladder-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/mixed"},"test":{"file":"engine/mixed/test/fallback.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"remlCrit","value":211.21802515328744,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"fixef.0","value":20.15343571008525,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"fixef.1","value":1.781193773028497,"tolerance":{"rel":0.000001,"abs":0}}
+   ]},
+  {"id":"slopes.reml.int","method":"slopes.reml.int","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/slopes/reml/int"},"reference":{"kind":"R","tool":"R, lme4","version":"R 4.3.3, lme4 1.1.35.1","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"lme4\":\"1.1.35.1\",\"command\":\"Rscript make-ladder-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/slopes/reml/int"},"test":{"file":"engine/mixed/test/fallback.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":728.352381879333,"tolerance":{"rel":1e-8,"abs":0}}
+   ]},
+  {"id":"slopes.reml.diag","method":"slopes.reml.diag","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/slopes/reml/diag"},"reference":{"kind":"R","tool":"R, lme4","version":"R 4.3.3, lme4 1.1.35.1","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"lme4\":\"1.1.35.1\",\"command\":\"Rscript make-ladder-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/slopes/reml/diag"},"test":{"file":"engine/mixed/test/fallback.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":621.8479606935099,"tolerance":{"rel":1e-8,"abs":0}}
+   ]},
+  {"id":"cages.unweighted","method":"cages.unweighted","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/unweighted"},"reference":{"kind":"R","tool":"R, lme4","version":"R 4.3.3, lme4 1.1.35.1","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"lme4\":\"1.1.35.1\",\"command\":\"Rscript make-ladder-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/unweighted"},"test":{"file":"engine/mixed/test/fallback.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef.0","value":20.091232499999997,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"se.0","value":0.4713454601411979,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"t.0","value":42.62528060412716,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"p.0","value":1.211999049963789e-12,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"coef.1","value":1.8568025,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"se.1","value":0.6665831422946692,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"t.1","value":2.785552742315201,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"p.1","value":0.01926622097815127,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"coef.1 (2)","value":1.8568025,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"se.1 (2)","value":0.6665831422946692,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"t.1 (2)","value":2.785552742315201,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"se.0 (2)","value":0.4713454601411979,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"sigma","value":1.154555869923281,"tolerance":{"rel":0.000001,"abs":0}}
+   ]},
+  {"id":"cages.weighted","method":"cages.weighted","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/weighted"},"reference":{"kind":"R","tool":"R, lme4","version":"R 4.3.3, lme4 1.1.35.1","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"lme4\":\"1.1.35.1\",\"command\":\"Rscript make-ladder-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/weighted"},"test":{"file":"engine/mixed/test/fallback.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef.0","value":20.19898888888889,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"se.0","value":0.4389254918672814,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"t.0","value":46.01917469627508,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"p.0","value":5.653729745432202e-13,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"coef.1","value":1.721071825396827,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"se.1","value":0.6151671464964803,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"t.1","value":2.797730397663027,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"p.1","value":0.01886786961603078,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"sigma","value":2.280723757953874,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"coef.0 (2)","value":20.19898888888889,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"coef.1 (2)","value":1.721071825396827,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"se.1 (2)","value":0.6151671464964803,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"t.1 (2)","value":2.797730397663027,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"se.0 (2)","value":0.4389254918672814,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"sigma (2)","value":2.280723757953874,"tolerance":{"rel":0.000001,"abs":0}}
+   ]},
+  {"id":"cages.ttest","method":"cages.ttest","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/ttest"},"reference":{"kind":"R","tool":"R, lme4","version":"R 4.3.3, lme4 1.1.35.1","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"lme4\":\"1.1.35.1\",\"command\":\"Rscript make-ladder-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/ttest"},"test":{"file":"engine/mixed/test/fallback.test.mjs","line":66},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.01926622097815118,"tolerance":{"rel":1e-8,"abs":0}}
+   ]},
+  {"id":"cages.three.weighted","method":"cages.three.weighted","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/three/weighted"},"reference":{"kind":"R","tool":"R, lme4","version":"R 4.3.3, lme4 1.1.35.1","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"lme4\":\"1.1.35.1\",\"command\":\"Rscript make-ladder-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/three/weighted"},"test":{"file":"engine/mixed/test/fallback.test.mjs","line":76},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":0.8220564379669403,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"p","value":0.470000880114811,"tolerance":{"rel":1e-8,"abs":0}}
+   ]},
+  {"id":"cages.three.unweighted","method":"cages.three.unweighted","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/three/unweighted"},"reference":{"kind":"R","tool":"R, lme4","version":"R 4.3.3, lme4 1.1.35.1","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"lme4\":\"1.1.35.1\",\"command\":\"Rscript make-ladder-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/three/unweighted"},"test":{"file":"engine/mixed/test/fallback.test.mjs","line":76},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":0.7247489680031576,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"p","value":0.5106953248144147,"tolerance":{"rel":1e-8,"abs":0}}
+   ]},
+  {"id":"cages.means.y","method":"cages.means.y","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/means/y"},"reference":{"kind":"R","tool":"R, lme4","version":"R 4.3.3, lme4 1.1.35.1","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"lme4\":\"1.1.35.1\",\"command\":\"Rscript make-ladder-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ladder.json","at":"/cages/means/y"},"test":{"file":"engine/mixed/test/fallback.test.mjs","line":86},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":20.7557,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"1","value":19.78646666666667,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"2","value":20.309425,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"3","value":22.27262,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"4","value":19.838816666666666,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"5","value":17.584366666666668,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"6","value":21.790925,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"7","value":22.915775,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"8","value":22.012583333333335,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"9","value":21.12726,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"10","value":21.9423,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"11","value":21.899366666666666,"tolerance":{"rel":1e-12,"abs":0}}
+   ]}
+ ]}

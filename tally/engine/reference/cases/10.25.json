@@ -1,0 +1,809 @@
+{
+ "format": "tally-reference-cases/1",
+ "statistic": {
+  "id": "10.25",
+  "name": "Test parameter against stated value"
+ },
+ "cases": [
+  {
+   "id": "ryegrass_e_against_3.5",
+   "method": "LL4 curve, parameter e against the stated value 3.5: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": -3.24058981789656,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.004097950950548623,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 6.80328055191738,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 7.106031098830813,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.014849352662228964,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": -2.913127858169992,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 0.008598178618680079,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "ryegrass_e_against_2.5",
+   "method": "LL4 curve, parameter e against the stated value 2.5: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": 1.660028697695997,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.11250747790470592,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 5.8059437545174815,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 3.132383085930479,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.09199653954443733,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": 1.7677308925210702,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 0.09236022156483993,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "ryegrass_b_against_1.0",
+   "method": "LL4 curve, parameter b against the stated value 1.0: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": 4.011874784162947,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.0006842580445065895,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 12.938153452957197,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 31.548953064777564,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 1.6940712879108867e-05,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": 5.892105933291936,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 9.185603892121874e-06,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "ryegrass_b_against_3.0",
+   "method": "LL4 curve, parameter b against the stated value 3.0: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": -2.246062578402159,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.03615555240401884,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 5.908573835039734,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 3.5412878978197457,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.07449420937303074,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": -1.952912449301862,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 0.06496635044600663,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "ryegrass_c_against_0.0",
+   "method": "LL4 curve, parameter c against the stated value 0.0: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": 1.8221530979188632,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.08342097608541217,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 5.689048895920415,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 2.6666437050177634,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.11811692204822234,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "ryegrass_d_against_8.0",
+   "method": "LL4 curve, parameter d against the stated value 8.0: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": -1.093782179180168,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.28704975825518053,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 5.324688142248367,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 1.2149361288184417,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.283444614690665,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": -1.079164060045166,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 0.2933579862220939,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "ryegrass_d_against_7.0",
+   "method": "LL4 curve, parameter d against the stated value 7.0: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/ryegrass"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": 4.0670496439796056,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.0006014294214768326,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 9.494660471966533,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 17.829185502783883,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.0004181718278555416,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": 4.287846165920848,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 0.0003589129157624951,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "puromycin_K_against_0.05",
+   "method": "MM curve, parameter K against the stated value 0.05: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/puromycin"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/puromycin"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": 1.7052732426771866,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.11895747242362857,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 1577.061012759892,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 3.192208597400313,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.10428943428101868,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": 1.9261536392060064,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 0.08296059035623339,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "puromycin_K_against_0.1",
+   "method": "MM curve, parameter K against the stated value 0.1: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/puromycin"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/puromycin"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": -4.332681734993351,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.0014832994374325199,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 2566.1772977351393,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 11.46622479138619,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.006930187425734295,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": -3.441043170160221,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 0.006320349830736277,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "puromycin_Vm_against_200.0",
+   "method": "MM curve, parameter Vm against the stated value 200.0: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/puromycin"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/puromycin"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": 1.825746329014848,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.09785389925437435,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 1593.8681815490631,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 3.3328015578530223,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.09787790918890281,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": 1.882453123937936,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 0.08916305842916504,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  },
+  {
+   "id": "puromycin_Vm_against_230.0",
+   "method": "MM curve, parameter Vm against the stated value 230.0: Wald t and extra sum-of-squares F",
+   "data": {
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/puromycin"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/nls/test/make_refs_paramtest.py: scipy.optimize.least_squares fit (numerical 3-point Jacobian), SE from s^2 (J'J)^-1, t = (estimate - value)/SE with scipy.stats.t; a second least_squares fit with the parameter held at the value, F = (RSS0 - RSS)/(RSS/df) with scipy.stats.f",
+    "storedIn": "engine/nls/test/refs-paramtest-py.json",
+    "at": "/puromycin"
+   },
+   "test": {
+    "file": "engine/nls/test/paramtest.test.mjs",
+    "line": 50
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "wald_t",
+     "value": -2.492568054956811,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "wald_p",
+     "value": 0.031849786562411254,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "rss0",
+     "value": 1838.627407281375,
+     "tolerance": {
+      "rel": 1e-08
+     }
+    },
+    {
+     "name": "F",
+     "value": 5.3802269496888,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "profile_p",
+     "value": 0.04280689935913235,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    },
+    {
+     "name": "log_t",
+     "value": -2.396290103225937,
+     "tolerance": {
+      "rel": 1e-06
+     }
+    },
+    {
+     "name": "log_p",
+     "value": 0.03755292173867523,
+     "tolerance": {
+      "rel": 1e-05
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "o_measures": { "tap": ["[data-opt=jump]"], "note": "Jump height: a number." },
+ "o_cross": { "tap": ["[data-opt=both]"], "note": "Each team has both programmes, one after the other." },
+ "o_together": { "tap": ["[data-opt=together]"] },
+ "o_per_holder": { "fill": { "#n-in": 3 } },
+ "o_reach": { "tap": ["[data-opt=shared]"], "note": "The whole team gets it: the team is the unit; one value per team under each programme, then the paired test." },
+ "s_holders": { "fill": { "#n-in": 8 } },
+ "__visit": ["o_reach", "s_holders"]
+}

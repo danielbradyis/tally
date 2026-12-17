@@ -1,0 +1,242 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C38, then row 17 with C35 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: One value per cage, then Two-way ANOVA with the start value as a further term (two-way analysis of covariance)
+Reason: The mice in a cage share what was given, so each cage, not each mouse, is one independent unit. Tally takes one value per cage (the mean of its mice) and compares those. Two things were varied together, with different individuals in every combination. Two-way ANOVA reports, fixed before any data are seen: the effect of what was given averaged over the 3 levels of the second thing, each weighted equally (the result), with its 95% interval; the effect within each level, with its 95% interval; one F test of whether the effect differs among the levels (the interaction); and the difference between the effects of each pair of levels, with a 95% interval and no p value, labelled exploratory. No interaction p value decides what is reported (ICH E9, section 5.7; Gelman and Stern 2006, Am Stat 60:328). The words "differs by the second thing" are used only because the second thing was asked about before the data, only when that F test gives p below 0.05, and then as exploratory: a study sized for the effect is not sized for differences between its levels. If two of the effects point opposite ways, a warning says so. For room temperature itself, varied on purpose: one F test over its 3 versions, their means averaged over the sides with equal weight, and each pair of versions compared with a 95% interval and a p value adjusted by Holm's method for the 3 pairs (Statistics policy, section 8 point 10). Each was measured at the start and at the end, so the start value is one more term, with one slope for every combination (the two-way analysis of covariance; Vickers and Altman 2001, BMJ 323:1123); every effect above is read at the average start value. The 1 result shown as well is tested too, Holm among themselves, and labelled secondary: supporting only, never a finding on its own.
+Cautions: To be allowed for: sex. Two things are varied on purpose, and two things within blocks is coverage row 33, which is not built in this tester. The test below ignores it. More than one person prepares or gives what is given: each should do it for both sides in about equal numbers, so that the person does not go with the side, and the person who gives it should not be the one who measures (blinding; ARRIVE 2.0, item 5). What is given comes from more than one lot or batch, and only one side has it. Use one lot for the whole study if you can; otherwise record the lot of each mouse. Lots add spread on that side, and mice that share a lot are not independent of each other, so the result covers these lots, and with one or two lots it says nothing about how lots differ (Lazic, Clarke-Williams and Munafò 2018, PLoS Biol 16:e2005282). A term for the start day does not take it out: a lot on one side only is not removed by it.
+Not asked in this tester, and what was used instead:
+- Whether the value grows or shrinks by percentages: not asked in the tester; taken as no.
+- Whether averages or a tendency to be larger matter: not asked; averages.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy mice take part.
+- The mice come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Several results, each by its own test; two-sided, 5% level, 95% intervals not adjusted.
+Assumptions of the test: 
+1. result 1: test: One value per cage, then Two-way ANOVA with the start value as a further term (two-way analysis of covariance)
+2. result 1: one value per holder (mean), number of holders by side: side A: 6; side B: 6
+3. result 1: n by side: side A: 6; side B: 6
+4. result 1: mean by side: side A: 25.3125; side B: 30.6892
+5. result 1: mean start by side: side A: 24.9296; side B: 23.4496
+6. result 1: common slope of end on start: 1.2994
+7. result 1: levels of second: level 1, level 2, level 3
+8. result 1: side: F, df, p: 22.4671, 1, 0.00515034
+9. result 1: second: F, df, p: 1.408, 2, 0.327314
+10. result 1: interaction: F, df, p: 0.736807, 2, 0.524274
+11. result 1: residual df: 5
+12. result 1: effect, side B minus side A, averaged over the 3 levels of second with equal weight (the result): estimate, 95% interval: 7.29977, 3.34094, 11.2586
+13. result 1: effect, side B minus side A, within second level 1: estimate, 95% interval: 6.09687, -1.54603, 13.7398
+14. result 1: effect, side B minus side A, within second level 2: estimate, 95% interval: 6.10616, -0.228979, 12.4413
+15. result 1: effect, side B minus side A, within second level 3: estimate, 95% interval: 9.69629, 3.22576, 16.1668
+16. result 1: whether the effect differs among the levels of second (the interaction): F, df, p: 0.736807, 2, 5, 0.524274
+17. result 1: difference between the effects within second level 1 and level 2 (exploratory, no p value): estimate, 95% interval: -0.00928547, -10.4743, 10.4557
+18. result 1: difference between the effects within second level 1 and level 3 (exploratory, no p value): estimate, 95% interval: -3.59941, -12.7772, 5.57833
+19. result 1: difference between the effects within second level 2 and level 3 (exploratory, no p value): estimate, 95% interval: -3.59013, -12.8879, 5.7076
+20. result 1: reading of the differences (fixed before the data; no p value switches what is printed): no claim of a difference by second: the F test of the interaction gives p of 0.05 or more, which does not show the effect is the same in every level (the study was not sized for that)
+21. result 1: mean of each level of second, averaged over the sides with equal weight, at the average start value: level 1: 29.6497; level 2: 27.8924; level 3: 26.4604
+22. result 1: second level 1 minus level 2, averaged over the sides: estimate, 95% interval (not adjusted), p (Holm, family of 3): 1.75728, -3.19825, 6.7128, 0.807622
+23. result 1: second level 1 minus level 3, averaged over the sides: estimate, 95% interval (not adjusted), p (Holm, family of 3): 3.18922, -1.70879, 8.08722, 0.465093
+24. result 1: second level 2 minus level 3, averaged over the sides: estimate, 95% interval (not adjusted), p (Holm, family of 3): 1.43194, -2.96392, 5.8278, 0.807622
+25. also 1 (secondary): test: One value per cage, then Two-way ANOVA with the start value as a further term (two-way analysis of covariance)
+26. also 1 (secondary): one value per holder (mean), number of holders by side: side A: 6; side B: 6
+27. also 1 (secondary): n by side: side A: 6; side B: 6
+28. also 1 (secondary): mean by side: side A: 10.2338; side B: 12.1396
+29. also 1 (secondary): mean start by side: side A: 9.9525; side B: 10.1704
+30. also 1 (secondary): common slope of end on start: 0.988819
+31. also 1 (secondary): levels of second: level 1, level 2, level 3
+32. also 1 (secondary): side: F, df, p: 7.38301, 1, 0.0419162
+33. also 1 (secondary): second: F, df, p: 0.385499, 2, 0.698711
+34. also 1 (secondary): interaction: F, df, p: 0.0677615, 2, 0.935327
+35. also 1 (secondary): residual df: 5
+36. also 1 (secondary): effect, side B minus side A, averaged over the 3 levels of second with equal weight (the result): estimate, 95% interval: 1.69035, 0.0911923, 3.28951
+37. also 1 (secondary): effect, side B minus side A, within second level 1: estimate, 95% interval: 1.88504, -0.869789, 4.63987
+38. also 1 (secondary): effect, side B minus side A, within second level 2: estimate, 95% interval: 1.36977, -1.40418, 4.14371
+39. also 1 (secondary): effect, side B minus side A, within second level 3: estimate, 95% interval: 1.81625, -0.943858, 4.57636
+40. also 1 (secondary): whether the effect differs among the levels of second (the interaction): F, df, p: 0.0677615, 2, 5, 0.935327
+41. also 1 (secondary): difference between the effects within second level 1 and level 2 (exploratory, no p value): estimate, 95% interval: 0.515276, -3.39394, 4.4245
+42. also 1 (secondary): difference between the effects within second level 1 and level 3 (exploratory, no p value): estimate, 95% interval: 0.0687902, -3.83074, 3.96832
+43. also 1 (secondary): difference between the effects within second level 2 and level 3 (exploratory, no p value): estimate, 95% interval: -0.446486, -4.34546, 3.45249
+44. also 1 (secondary): reading of the differences (fixed before the data; no p value switches what is printed): no claim of a difference by second: the F test of the interaction gives p of 0.05 or more, which does not show the effect is the same in every level (the study was not sized for that)
+45. also 1 (secondary): mean of each level of second, averaged over the sides with equal weight, at the average start value: level 1: 10.9065; level 2: 11.5869; level 3: 11.0666
+46. also 1 (secondary): second level 1 minus level 2, averaged over the sides: estimate, 95% interval (not adjusted), p (Holm, family of 3): -0.680432, -2.72661, 1.36574, 1
+47. also 1 (secondary): second level 1 minus level 3, averaged over the sides: estimate, 95% interval (not adjusted), p (Holm, family of 3): -0.160058, -2.11195, 1.79184, 1
+48. also 1 (secondary): second level 2 minus level 3, averaged over the sides: estimate, 95% interval (not adjusted), p (Holm, family of 3): 0.520374, -1.56707, 2.60782, 1
+49. secondary results (also 1), Holm-adjusted p among themselves (1); supporting only, never a finding on their own: 0.0419162
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1).
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above, one value per holder first. 
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 0.5 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A 6 holders of 4, side B 6 holders of 4; the smallest difference that would matter +6; SD 5; share of the variation between holders 0.2 (a default); how closely two readings of one follow each other 0.5 (a default); share of the variation that lies between the levels of what is allowed for (sex) 0.2 in all (a default, not the trialist's; see THE DATASET). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET.
+P1. Power at the smallest difference that would matter (+6): 97.6%. In plain words: a study like this would find it about 10 times in 10.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): 4.6%
+P3. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 3.75: 99.9%; SD 7.5: 76.9%
+P4. Power if the share of the variation between holders is lower or higher (the cautious range around the default): 0.05: 96.5%; 0.5: 99.6%
+P5. Power if two readings of one follow each other less or more closely (the cautious range around the default): 0.2: 90.4%; 0.9: 100.0%
+P6. Power if what is allowed for matters not at all, or twice as much as assumed (its share of the variation; the total spread stays the same): 0: 94.2%; 0.4: 99.9%
+P7. Power curve (size of the difference: power): +1.5: 17.3%; +3: 54.3%; +4.5: 86.2%; +6: 97.6%; +7.5: 99.9%; +9: 100.0%; +12: 100.0%
+P8. Smallest difference found in 80 of 100 studies like this one (8 times in 10): about +4.12 (where the curve crosses 80%, by a straight line between the two nearest points on the probit scale, between +3 and +4.5)
+Checking the power: for a plain two-sided test a formula gives it (noncentral t or F: for example statsmodels TTestIndPower, TTestPower, FTestAnovaPower, with the holder means when there are holders; with further terms in the model, the noncentral t on the residual degrees of freedom); otherwise simulate the same test yourself. If you simulate, both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Mice
+- You will buy 48 mice from a supplier.
+- Half are female and half male, 24 of each.
+- They will live together, 4 to a cage.
+- Half the cages will get high-fat diet (a different food).
+- The others will get the usual food.
+- The mice in a cage share one portion.
+- You will measure body weight and blood glucose at the start and at the end for 8 weeks.
+- Does high-fat diet change body weight in mice,
+- either way?
+- Body weight comes first. Also shown: blood glucose.
+- Sex is taken into account.
+- Room temperature also differs on purpose, in 3 versions, in every combination with high-fat diet.
+- The last reading counts, allowing for where each started.
+- You will have 6 cages with high-fat diet and 6 without.
+- Tally picks at random which cages get high-fat diet.
+- The person measuring sees only a code for each, until the end.
+- The result will apply to the 48 C57BL/6J mice of the set age (all that are available).
+- It can show a change of about +4.12 g in body weight, 8 times in 10 (P8 above, from the same simulation).
+Main result: Body weight (g)
+Sides in the dataset:
+- side A: without high-fat diet
+- side B: high-fat diet
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Body weight
+- also 1: Blood glucose
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 48 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+- How closely the end reading of one follows its start reading: 0.5 (a default), within holders when there are holders.
+- Several results for each one: 2, each in its own column.
+- The made-up effect: side B +6 against side A.
+- Sex has a made-up effect as well: 0.2 of the variation lies between the sexes, so males are 0.894 SDs above females on every side (4.47 in the unit of the main result; A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source for its size: sex changes more than half of the numeric traits of mice (Karp and others 2017, Nat Commun 8:15475), so an effect of sex is the realistic case, and a clear one shows whether sex is handled).
+- second has 3 levels, crossed with the sides in equal shares; it has no made-up effect of its own, and no interaction is made up.
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the effect of what was given is the same at every level.
+- Here a holder is a cage: every line that says "holder" means one cage.
+- Several results: result 1, also 1. Only the main result's numbers come from the trialist; each of the others is made with the tester's illustrative numbers for its kind and the same standardised effect as the main result (1.2 SDs; for a yes or no, SDs of the hidden bell-shaped value), in the direction of the question; a time takes its illustrative smallest difference instead, as it has no spread; two results of one mouse are linked with correlation 0.5 between readings taken at the same time (when one result is allowed for its start value and another is not, the values the analysis uses correlate somewhat less, about 0.75 x r / sqrt(1 - rho + rho^2); for a count less again, as its own noise is not bell-shaped; times are made independently): A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, ILLUSTRATION ONLY.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	holder	sex	second	result 1 start	result 1 end	also 1 start	also 1 end
+S001	side A	H01	female	level 2	24.84	23.79	10.28	11.47
+S002	side A	H01	female	level 2	22.34	13.37	10.85	8.56
+S003	side A	H01	female	level 2	27.06	27.55	13.29	14.27
+S004	side A	H01	female	level 2	19.86	21.12	9.66	11.05
+S005	side A	H02	male	level 3	27.49	29.24	9.29	12.22
+S006	side A	H02	male	level 3	28.31	26.17	9.15	8.37
+S007	side A	H02	male	level 3	25.27	25.27	10.16	9.51
+S008	side A	H02	male	level 3	22.89	22.66	9.63	9.99
+S009	side A	H03	female	level 1	18.99	23.25	7.76	7.03
+S010	side A	H03	female	level 1	24.63	28.1	9.46	9.77
+S011	side A	H03	female	level 1	32.67	28.16	10.36	9.82
+S012	side A	H03	female	level 1	13.08	17.34	5.85	6.01
+S013	side A	H04	male	level 2	20.65	29.26	7.78	9.66
+S014	side A	H04	male	level 2	22.25	30.47	7.84	12.05
+S015	side A	H04	male	level 2	27.47	26.4	11.77	12.62
+S016	side A	H04	male	level 2	30.39	28.5	12.13	10.61
+S017	side A	H05	female	level 3	23.88	14.92	9.49	7.79
+S018	side A	H05	female	level 3	23.34	16.02	10.43	8.84
+S019	side A	H05	female	level 3	25.64	25.83	10.27	10.79
+S020	side A	H05	female	level 3	27.88	27.32	8.12	9.85
+S021	side A	H06	male	level 1	20.37	30.57	10.04	11.25
+S022	side A	H06	male	level 1	26.04	33.51	9.76	9.99
+S023	side A	H06	male	level 1	30	34.34	12.76	14.06
+S024	side A	H06	male	level 1	32.97	24.34	12.73	10.03
+S025	side B	H07	female	level 2	21.83	32.18	8.28	14.46
+S026	side B	H07	female	level 2	21.59	34.15	9.05	11.95
+S027	side B	H07	female	level 2	21.31	21.54	11.54	13.43
+S028	side B	H07	female	level 2	27.8	34.72	10.44	12.94
+S029	side B	H08	male	level 3	25.62	32.37	12.01	13.84
+S030	side B	H08	male	level 3	19.83	31.13	9.54	12.83
+S031	side B	H08	male	level 3	24.2	34.19	11.17	13.87
+S032	side B	H08	male	level 3	24.4	31.44	10.06	13.97
+S033	side B	H09	female	level 1	23.73	31.67	9.3	11.74
+S034	side B	H09	female	level 1	17.2	22.49	7.87	9.85
+S035	side B	H09	female	level 1	18.5	21.91	7.55	7.32
+S036	side B	H09	female	level 1	18.01	28.19	8.88	10.81
+S037	side B	H10	male	level 2	23.91	32.36	11.4	12.72
+S038	side B	H10	male	level 2	27.33	33.48	11.04	11.9
+S039	side B	H10	male	level 2	29.97	33.73	12.25	13.42
+S040	side B	H10	male	level 2	29.84	38.48	13.01	13.8
+S041	side B	H11	female	level 3	18.09	24.39	6.52	8.23
+S042	side B	H11	female	level 3	23.8	32.41	8.29	11.5
+S043	side B	H11	female	level 3	23.6	31.94	8.02	8.69
+S044	side B	H11	female	level 3	32.4	30.55	12.72	10.73
+S045	side B	H12	male	level 1	22.71	32.84	12.38	13.31
+S046	side B	H12	male	level 1	17	29.3	10.56	11.82
+S047	side B	H12	male	level 1	24.67	36.28	10.97	15.46
+S048	side B	H12	male	level 1	25.45	24.8	11.24	12.76
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+11. <agree or disagree>; your value; how you computed it (function and options)
+12. <agree or disagree>; your value; how you computed it (function and options)
+13. <agree or disagree>; your value; how you computed it (function and options)
+14. <agree or disagree>; your value; how you computed it (function and options)
+15. <agree or disagree>; your value; how you computed it (function and options)
+16. <agree or disagree>; your value; how you computed it (function and options)
+17. <agree or disagree>; your value; how you computed it (function and options)
+18. <agree or disagree>; your value; how you computed it (function and options)
+19. <agree or disagree>; your value; how you computed it (function and options)
+20. <agree or disagree>; your value; how you computed it (function and options)
+21. <agree or disagree>; your value; how you computed it (function and options)
+22. <agree or disagree>; your value; how you computed it (function and options)
+23. <agree or disagree>; your value; how you computed it (function and options)
+24. <agree or disagree>; your value; how you computed it (function and options)
+25. <agree or disagree>; your value; how you computed it (function and options)
+26. <agree or disagree>; your value; how you computed it (function and options)
+27. <agree or disagree>; your value; how you computed it (function and options)
+28. <agree or disagree>; your value; how you computed it (function and options)
+29. <agree or disagree>; your value; how you computed it (function and options)
+30. <agree or disagree>; your value; how you computed it (function and options)
+31. <agree or disagree>; your value; how you computed it (function and options)
+32. <agree or disagree>; your value; how you computed it (function and options)
+33. <agree or disagree>; your value; how you computed it (function and options)
+34. <agree or disagree>; your value; how you computed it (function and options)
+35. <agree or disagree>; your value; how you computed it (function and options)
+36. <agree or disagree>; your value; how you computed it (function and options)
+37. <agree or disagree>; your value; how you computed it (function and options)
+38. <agree or disagree>; your value; how you computed it (function and options)
+39. <agree or disagree>; your value; how you computed it (function and options)
+40. <agree or disagree>; your value; how you computed it (function and options)
+41. <agree or disagree>; your value; how you computed it (function and options)
+42. <agree or disagree>; your value; how you computed it (function and options)
+43. <agree or disagree>; your value; how you computed it (function and options)
+44. <agree or disagree>; your value; how you computed it (function and options)
+45. <agree or disagree>; your value; how you computed it (function and options)
+46. <agree or disagree>; your value; how you computed it (function and options)
+47. <agree or disagree>; your value; how you computed it (function and options)
+48. <agree or disagree>; your value; how you computed it (function and options)
+49. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P8; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

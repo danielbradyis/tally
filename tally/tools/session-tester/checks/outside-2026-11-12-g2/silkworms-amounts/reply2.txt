@@ -1,0 +1,31 @@
+Choice: agree, larvae in a box share one portion so the box mean is the unit, and an additive model (side + egg batch, no interaction) with each dose against no programme, Holm-adjusted, fits the 3-side, 2-batch layout; it matches my own choice in prompt 1 with egg batch entered as a block. Caveat: with 6 boxes the residual df is 2, so the test is very weak (see power), and the study read-back (two arms, 4 boxes each) does not match the dataset (three sides, 2 boxes each), a fault in the tester set-up rather than the program.
+1. agree; box means then OLS y ~ side + egg batch; statsmodels ols on 6 box means (pandas groupby holder mean)
+2. agree; 2, 2, 2 holders by side; pandas groupby(holder).mean then count by side
+3. agree; n by side 2, 2, 2; count of box means by side
+4. agree; side A 22.8767, side B 31.79, side C 30.36; mean of box means by side
+5. agree; egg batch 1: 3, egg batch 2: 3 boxes; count of box means by batch
+6. agree; 2.81333; OLS coefficient C(batch)[T.egg batch 2], smf.ols('y ~ C(side, Treatment("side A")) + C(batch)')
+7. agree; 8.91333; same OLS, coefficient side B
+8. agree; 7.48333; same OLS, coefficient side C
+9. agree; 4.62860; statsmodels anova_lm(typ=2) on the OLS, F for side
+10. agree; 2, 2; anova_lm df for side and residual
+11. agree; 0.177664; anova_lm PR(>F) for side
+12. agree; 8.91333, -4.62579, 22.4525, t 2.83260, df 2, p 0.105309, Holm 0.210618; OLS params, conf_int(0.05), tvalues, df_resid, pvalues; multipletests(method='holm') on the two follow-up p
+13. agree; 7.48333, -6.05579, 21.0225, t 2.37816, df 2, p 0.140492, Holm 0.210618; as for 12
+14. agree; same test on cocoon weight box means; as for 1
+15. agree; 2, 2, 2 holders by side; as for 2
+16. agree; 2, 2, 2; as for 3
+17. agree; side A 10.02, side B 13.5567, side C 13.4183; mean of box means by side
+18. agree; 3, 3; as for 5
+19. agree; 0.403333; OLS coefficient for egg batch 2
+20. agree; 3.53667; OLS coefficient side B
+21. agree; 3.39833; OLS coefficient side C
+22. agree; 57.8722; anova_lm(typ=2) F for side
+23. agree; 2, 2; anova_lm df
+24. agree; 0.0169859; anova_lm PR(>F) for side
+25. agree; 3.53667, 1.93441, 5.13892, t 9.49728, df 2, p 0.0109056, Holm 0.0218113; as for 12
+26. agree; 3.39833, 1.79608, 5.00059, t 9.12581, df 2, p 0.0117956, Holm 0.0218113; as for 12
+27. agree; 0.0218113; with one secondary result Holm leaves it unchanged; Tally's value is the smallest Holm-adjusted follow-up p (items 25 and 26), not the overall F p (0.0169859), which is consistent with its rule that the follow-ups decide and the overall test is not a gate; the label "p among themselves" is ambiguous about which p is meant
+Power: own vectorised simulation in NumPy (D/power.py), 40,000 runs per figure, common seed per figure: 6 boxes of 3 larvae, total SD split as egg batch share (fixed shift 2 x sqrt(share) x SD, level 2 above level 1), then of the rest holder share and larva residual; values rounded to 2 dp; box means; OLS side + batch (df 2); Holm over B-A and C-A; my SE about 0.16 to 0.25 points, Tally's about 0.5 to 1.6. P1 agree; 12.4% (Tally 11.2%, limit about 3.0). P2 agree; 3.9% any false alarm in the family (Tally 3.2%); both within 3 SEs of 5% (at or below 5%). P3 agree; B-A 12.4%, C-A 12.5%, at least one 13.9%, all 11.0% (Tally 11.3, 11.2, 12.3, 10.2). P4 agree; SD 3.75: 19.2%, SD 7.5: 7.2% (Tally 17.1, 6.2). P5 agree; 0.05: 14.8%, 0.5: 9.6% (Tally 13.7, 7.9). P6 agree; 0: 11.5%, 0.2: 13.5% (Tally 10.1, 12.6). P7 agree; +1.5: 3.5; +3: 5.3; +4.5: 8.3; +6: 12.4; +7.5: 17.3; +9: 22.8; +12: 35.0; +18: 59.7; +24: 78.7; +36: 96.4 (lowest of the two comparisons, %), each within the Monte Carlo limit of Tally's. P8 agree; about +24.5 by the same probit interpolation between +24 and +36 (direct check: 78.7% at +24, 81.1% at +25), Tally +25.1, the difference explained by Tally's 77.2% versus my 78.7% at +24.
+Largest difference found: numbered results none beyond rounding (all match to 6 significant figures); power 2.1 percentage points (P4 at SD 3.75: 19.2% vs 17.1%; P7 at +7.5: 17.3% vs 15.2%), within the 3 x combined SE limit (about 3.4 points); my figures run 1 to 2 points above Tally's throughout, consistent with its shared noise across figures.
+Verdict: pass

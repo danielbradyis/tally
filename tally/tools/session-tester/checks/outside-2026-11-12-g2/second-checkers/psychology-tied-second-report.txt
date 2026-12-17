@@ -1,0 +1,75 @@
+SECOND BLIND CHECK OF TALLY POWER FIGURES P2 TO P6 (prompt2.txt), 12 November 2026
+
+Method
+- Own vectorised NumPy simulation, 100,000 runs per figure per reading (sim2.py; outputs out_main.txt,
+  out_total.txt, out_inturn.txt, out_noclip.txt; reference noncentral t in nct.py). NumPy default_rng,
+  seed 20261112 (Tally's sfc32 stream is not reproduced; agreement is statistical only).
+- Data as the prompt says: SD 5, side A mean 25, effect +6 on side B; sex share 0.2, so males 4.472 above
+  females (+/-2.236 about the mean); sexes alternate F, M through all subjects, side A first; site share
+  (0.01, 0.05, 0.2) of what is left after sex (20), so site variance 0.05 x 20 = 1, residual 19;
+  each value rounded to a whole number and clipped to 15..35; site value = mean of its participants'
+  rounded values; Mann-Whitney on the site values (4 v 4 or 6 v 6). Participants go to sites in
+  consecutive blocks (j = 0,1,2 -> site 1, ...), so with 3 a site the sex mix differs between sites.
+- P6: 12 a side, individual Mann-Whitney ignoring sex and site; site level floor(j/2) mod 2 + 1 (s = 1);
+  run with no site effect (the dataset makes none) and with site share 0.05.
+- Two-sided p with ties: (a) exact permutation of the mid-rank sum, conditional on the ties (full
+  enumeration for 4 v 4 and 6 v 6, exact DP for 12 v 12), p = P(|S-E| >= |s-E|); 2 x smaller tail gave
+  identical figures; (b) normal, tie-corrected, no continuity correction; (c) normal, tie-corrected,
+  continuity-corrected (SciPy 'asymptotic', use_continuity=True); (d1) exact no-ties U distribution
+  applied regardless of ties (SciPy method='exact'); (d2) SciPy default 'auto' (exact if n <= 8 and no
+  ties, else c); (d3) R wilcox.test default (exact if no ties, else c). For the site designs d2 = d3.
+- Agreement: |diff| <= 3 x sqrt(SE_T^2 + SE_mine^2), SE_T = sqrt(p(1-p)/1000).
+
+Does the prompt say how ties are handled?  No. It names "row 3: Mann-Whitney U test" and "p below 0.05
+(two-sided)" only; nothing on exact versus normal, ties or continuity correction. It also does not say
+which participants go to which site (consecutive or in turn), and its suggested check (noncentral t)
+is for a t test, not the rank test actually used.
+
+Main reading (site share of what is left, consecutive sites, clipped), power %, 100,000 runs (SE <= 0.16)
+Fig  Tally (SE)    (a) exact  (b) z noCC  (c) z CC  (d1) exact-noTies  (d2/d3) auto  ties seen
+P2   52.8 (1.58)   50.1 ok    68.1 FAIL   54.7 ok   50.1 ok            54.7 ok       49% of runs
+P3   79.2 (1.28)   77.1 ok    77.3 ok     73.9 FAIL 73.9 FAIL          73.9 FAIL     92%
+P4   56.0 (1.57)   52.4 ok    70.5 FAIL   57.2 ok   52.4 ok            57.2 ok       50%
+P5   45.5 (1.57)   41.3 ok    59.0 FAIL   45.4 ok   41.3 ok            45.4 ok       47%
+P6   77.1 (1.33)   78.9 ok    78.9 ok     77.7 ok   76.6 ok            77.7 ok       100%   (no site effect)
+P6   77.1 (1.33)   79.9 ok    80.0 ok     78.8 ok   77.6 ok            78.8 ok       100%   (site share 0.05)
+Limits (3 x combined SE): P2 4.76, P3 3.87, P4 4.73, P5 4.75, P6 4.01 pp.
+Only (a) exact permutation agrees with all of P2 to P6. (c), the SciPy default with ties, agrees with
+P2, P4, P5, P6 but fails P3 by 5.3 pp (limit 3.9). (b) fails P2, P4, P5 by 13 to 15 pp (with 4 sites a
+side a normal p without continuity correction reaches p < 0.05 at U = 15, which exact methods do not).
+
+Other readings (same structure)
+- Site share of the total spread (site var 1.25, residual 18.75): (a) P2 49.4, P3 76.6, P4 52.3, P5 39.1
+  (P5 FAILS, -6.45 pp, limit 4.75); (c) P2 53.8, P3 73.5 (FAIL), P4 57.0, P5 43.0. No single method
+  agrees with all four site figures under this reading. P6 agrees under every method.
+- No clipping: (a) 51.2, 78.0, 53.8, 41.8, P6 79.3, all agree; (c) fails P3 (75.0, -4.2 pp).
+- Sites filled in turn (j mod k, so a site of 3 holds one sex only at 4 sites): every method is 6 to 28 pp
+  below Tally for P2 to P5 (for example (a) P2 26.7, P3 59.0). Tally clearly does not do this; the
+  consecutive reading is the one its figures fit.
+- Reference only, not the stated test: Student t on site values gives P2 70.4, P3 81.4, P4 73.1, P5 61.1
+  (simulation) and the noncentral t the prompt suggests gives 64.9, 73.4, 68.1, 54.9, P6 80.2. A checker
+  who used the prompt's own suggested check would wrongly call P2, P4 and P5 faults (t is not the test).
+
+Is any figure wrong under every reasonable reading?  No.
+- Under the main reading, method (a) (exact permutation with mid-ranks) agrees with every figure,
+  and each of P2, P4, P5 and P6 also agrees under (c). P3 agrees under (a) and (b) only.
+- So there is no proven fault in the program. But the readings do not all hold together: Tally's P2 to P5
+  agree with exact permutation only if the site share is of the variance left after sex; if it were of the
+  total, P5 (exact) and P3 (normal+CC) would each fail, and no single method would fit all four.
+
+Points to raise (strict)
+1. The prompt must state the tie method. Figures move by up to 15 pp between reasonable methods at 4 sites
+   a side, far more than the 1.6 pp Monte Carlo error it quotes.
+2. The prompt must state how participants are spread over sites (consecutive blocks), since in-turn
+   filling changes power by 20 to 28 pp, and whether the site share is of the total or of what is left.
+3. Tally's site figures sit consistently above the exact-permutation values (by 2.7, 2.1, 3.6 and 4.2 pp
+   for P2 to P5), each within limits, and Tally's P2, P4, P5 share seeds so are correlated; I cannot tell
+   from 1,000 runs whether this is chance or a small systematic difference (for example a different tie
+   rule). Rerunning Tally with 50,000 runs and printing the method would settle it.
+4. The prompt's suggested check (noncentral t) does not fit a rank test on 4 v 4 values and should say so,
+   or name the rank test's p value method so a checker can reproduce it.
+
+Largest difference within agreement under the best-fitting reading (a, main): P5, 4.21 pp (limit 4.75).
+Verdict: pass for P2 to P6 under the main reading with exact permutation (a); no figure fails under every
+reasonable reading. Not a clean pass: the tie method, the site filling order and the base of the site
+share are unstated, and the result depends on them.

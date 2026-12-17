@@ -1,0 +1,49 @@
+BLIND CHECK OF POWER FIGURES P1 TO P6 (prompt2.txt, "A BETTER SET-UP, AND WHAT IT BUYS")
+Scripts: sim.py (main, 20,000 runs per figure per reading), sens.py, sens2.py, sens3.py (sensitivity), all in this folder.
+
+RESULT TABLE (my base reading; tolerance = 3 x sqrt(SE_mine^2 + SE_Tally^2), SE_Tally from 1000 runs)
+Figure | Mine (20,000 runs) | Tally | Gap    | Tolerance | Agree?
+P1     | 0.0%               | none (0%) | 0.0 | n/a       | AGREE (4 site means, 2 v 2: smallest exact two-sided MWU p is 1/3, so 0% is certain)
+P2     | 53.7%              | 35.0% | 18.7 pts | 4.7 pts   | DISAGREE
+P3     | 74.2%              | 79.2% |  5.0 pts | 4.0 pts   | DISAGREE (borderline; agrees under some readings, see below)
+P4     | 57.1%              | 36.0% | 21.1 pts | 4.7 pts   | DISAGREE
+P5     | 45.1%              | 30.1% | 15.0 pts | 4.5 pts   | DISAGREE
+P6     | 77.9%              | 77.1% |  0.8 pts | 4.1 pts   | AGREE (exact-p variant 76.4%, also agrees)
+
+Noncentral t check (t test on site means, df = 2k - 2; variance of a site mean SD^2 x (share + (1 - share)/m); P6 is 12 v 12 individuals, df 22):
+           SD^2 = 25 (total)   SD^2 = 20 (sex variance removed)
+P1          32.2%               37.7%   (a t test could reach p < 0.05; the Mann-Whitney test on 2 v 2 cannot)
+P2          64.9%               74.3%
+P3          73.4%               82.3%
+P4          68.1%               77.3%
+P5          54.9%               64.1%
+P6          80.2%               88.1%
+The t figures are upper references: the rank test on 4 v 4 site means can only reject when the two sides separate completely (U = 0, exact p 0.0286; U = 1 gives 0.057), so it loses power against t; on 6 v 6 it rejects at U <= 5. Tally's P2/P4/P5 lie far below even that rank-test ceiling.
+
+MY ASSUMPTIONS (where the file is not explicit)
+1. Value = 25 + 6 (side B) + sex term + site effect + residual. Total SD 5. Sex takes 0.2 of the variance: females -2.236, males +2.236 (gap 4.47, as stated). The remaining variance 20 is split: site share x 20 between sites, (1 - share) x 20 within ("shares come out of the stated spread first ... apply to what is left").
+2. Sex balanced 6 F / 6 M per side, alternating in participant order (as in the dataset), so sites of 3 are 2F1M or 1F2M, sites of 2 are 1F1M, sites of 6 are 3F3M.
+3. Rounded to whole numbers and clipped to 15..35 ("Scores: whole numbers from 15 to 35").
+4. Analysis for P1-P5: one value per site = mean of its participants (C38), then two-sided Mann-Whitney U on site means (row 3), scipy.stats.mannwhitneyu method 'auto' (exact when no ties, else normal approximation with tie and continuity correction). Site effects are normal, sites independent.
+5. P6: one shared site (or sites as blocks ignored by the test), so each participant's variance is 25; Mann-Whitney U on 12 v 12 individuals, p < 0.05.
+
+SENSITIVITY (20,000 runs each; P2 / P3 / P4 / P5)
+- base (above)                                   53.7 / 74.2 / 57.1 / 45.1
+- no clipping                                    55.1 / 75.0 / 58.6 / 46.2
+- no rounding, no clipping                       53.7 / 76.4 / 56.5 / 44.2
+- sex random within side (6/6 per side)          49.4 / 64.7 / 51.8 / 41.9
+- sex independent coin per participant           49.2 / 64.5 / 51.9 / 43.0
+- no sex effect at all                           49.8 / 63.4 / 52.3 / 40.9
+- site share taken from total 25, not 20         53.3 / 73.1 / 57.2 / 43.4
+- site median instead of site mean               42.5 / 73.7 / 44.4 / 37.2
+- sites entirely single-sex (F sites, M sites)   30.2 / 54.8 / 31.6 / 26.4
+- ties at the A/B boundary counted as not sig.   50.0 / 68.4 / 52.2 / 41.8
+- exact vs asymptotic MWU (P6)                   76.4 vs 77.9 (Tally 77.1: both agree)
+- cluster sizes swapped (4x2, 6x3)               44.2 / 85.6 / 45.5 / 39.5
+Only P3 moves into agreement under some readings (no rounding/clipping: gap 2.8 pts, inside tolerance). No reasonable reading reproduces P2, P4 and P5 together with P3: P2/P4/P5 at 30-36% need a site-value SD of about 3.6 (e.g. single-sex sites, which then pull P3 down to about 55%), while P3 at 79% needs a site-value SD of about 3.1. Tally's pattern (P3 - P2 = 44 pts) is about twice the spread between them under any reading I tried (about 20 pts).
+
+JUDGEMENT
+- P1 and P6: agree. Tally's statement that P1 cannot reach p < 0.05 is correct (exact MWU minimum p = 1/3 for 2 v 2).
+- P2, P4, P5: disagree by 15 to 21 points, three to four times the tolerance, and no reading of the open assumptions (sex layout, rounding, clipping, base of the site share, exact vs approximate p, mean vs median) brings them into range while keeping P3 near 79%. The three are consistent with each other (all 4 sites x 3), so this looks like a fault in Tally's 4 x 3 set-up (most likely in how participants or sexes are laid out across the 3-per-site clusters, or in how the site value or p is formed for 4 v 4), not an ambiguity in the prompt.
+- P3: a small disagreement (5.0 pts vs tolerance 4.0) under my base reading that disappears if values are not rounded/clipped; I count it as an ambiguity, not clearly Tally's fault, but it should be rechecked once the P2/P4/P5 fault is found.
+Verdict on the power section: FAIL for P2, P4, P5 (P3 borderline); P1 and P6 pass.

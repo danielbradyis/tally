@@ -1,0 +1,15 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"5.20","name":"Tukey HSD"},
+ "cases": [
+  {"id":"G1.tukey.1","method":"tukeyHSD; Tukey-Kramer (unequal n), 95% family-wise; diff = mean of first named minus second","data":{"storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/10/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/10"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":93},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"B-A.p","value":0.00026433080870291725,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"B-A.lwr","value":0.900283458301229,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"B-A.upr","value":2.7818593988416263,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"C-A.p","value":0.25974322248165416,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"C-A.lwr","value":-0.3660785851375017,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"C-A.upr","value":1.6565547756136911,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"C-B.p","value":0.015896333672221097,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"C-B.lwr","value":-2.1775440651711664,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"C-B.upr","value":-0.2141226014954991,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]}
+ ]}

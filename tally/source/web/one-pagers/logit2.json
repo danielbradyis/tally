@@ -1,0 +1,311 @@
+{
+ "id": "logit2",
+ "test": "Logistic model with both questions and their interaction (odds ratios)",
+ "family": "counts",
+ "for": "Does the chance of a yes (for example survived, mated) differ with a treatment, and does its effect depend on a second factor (for example sex)?",
+ "plain": "Compares the chance of a yes as odds ratios: above 1, a yes is more likely. It first asks whether the effect of the treatment depends on the second factor, then gives that effect where it is read: in each combination when it depends on them, otherwise averaged over them.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "yes-no",
+   "title": "Each individual counted once",
+   "plain": "Every individual adds one to exactly one box of the table. If the same individual is counted twice, the test thinks it has more evidence than it does."
+  },
+  {
+   "id": "enough-events",
+   "title": "Enough yes and no answers in every combination",
+   "plain": "Every combination of the factors needs several yes and several no answers. With very few, the odds ratios become unstable or cannot be estimated."
+  }
+ ],
+ "notFor": "Not for a measurement or a count, or for combinations with no yes or no answer. Not for animals sharing a cage or tank that received the treatment. Read the interaction first.",
+ "example": {
+  "title": "Mating on the first night by adult and juvenile noise in female field crickets",
+  "question": "Does traffic noise heard as an adult change the chance that a female cricket mates on the first night, and does that depend on the noise she heard as a juvenile?",
+  "source": "Welsh et al., Consistent traffic noise impacts few fitness-related traits in a field cricket, BMC Ecology and Evolution; Zenodo 10426209 (Dryad doi:10.5061/dryad.9w0vt4bnx). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "The 63 females of those crickets. Yes when she mated on the first night. Crickets were reared in shared boxes, so they are not fully independent and the P values are optimistic.",
+  "dataSha": "3719559378a37558b88f55cf410f27c5a3888dcfa5dc19ba74e796c6bbde4d16"
+ },
+ "result": {
+  "words": "There was no significant interaction between adult noise and juvenile noise for mated on the first night (logistic model, LR χ²(1) = 0.20, P = 0.66). Across all juvenile noise groups, the odds ratio for 70 dBA against silent (above 1: a yes more likely) was 0.99 (95% CI 0.36 to 2.74; Holm-adjusted P = 0.98).",
+  "head": [
+   "Adult noise",
+   "Juvenile noise",
+   "n",
+   "Yes (%)"
+  ],
+  "rows": [
+   [
+    "silent",
+    "70 dBA",
+    "16",
+    "9 (56)"
+   ],
+   [
+    "silent",
+    "silent",
+    "15",
+    "8 (53)"
+   ],
+   [
+    "70 dBA",
+    "70 dBA",
+    "13",
+    "8 (62)"
+   ],
+   [
+    "70 dBA",
+    "silent",
+    "19",
+    "9 (47)"
+   ],
+   [
+    "Term",
+    "df",
+    "LR χ²",
+    "P"
+   ],
+   [
+    "Adult noise × Juvenile noise",
+    "1",
+    "0.20",
+    "0.656"
+   ],
+   [
+    "Adult noise",
+    "1",
+    "0.00",
+    "0.9843"
+   ],
+   [
+    "Juvenile noise",
+    "1",
+    "0.46",
+    "0.4993"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "logit_two_way",
+   "scale": "log",
+   "factors": {
+    "factor": "factor",
+    "by": [
+     "by"
+    ]
+   },
+   "levels": {
+    "factor": [
+     "silent",
+     "70 dBA"
+    ],
+    "by": [
+     "70 dBA",
+     "silent"
+    ]
+   },
+   "cells": [
+    {
+     "levels": {
+      "factor": "silent",
+      "by": "70 dBA"
+     },
+     "n": 16,
+     "yes": 9,
+     "no": 7,
+     "share": 0.5625
+    },
+    {
+     "levels": {
+      "factor": "silent",
+      "by": "silent"
+     },
+     "n": 15,
+     "yes": 8,
+     "no": 7,
+     "share": 0.5333333333333333
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "by": "70 dBA"
+     },
+     "n": 13,
+     "yes": 8,
+     "no": 5,
+     "share": 0.6153846153846154
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "by": "silent"
+     },
+     "n": 19,
+     "yes": 9,
+     "no": 10,
+     "share": 0.47368421052631576
+    }
+   ],
+   "model": {
+    "family": "binomial",
+    "link": "logit",
+    "method": "ml",
+    "fallback": null,
+    "logLik": -43.133965185717315,
+    "deviance": 86.26793037143463,
+    "dfResidual": 59
+   },
+   "test": {
+    "type": 3,
+    "coding": "sum_to_zero",
+    "statistic": "LR",
+    "method": "likelihood_ratio",
+    "rows": [
+     {
+      "term": "factor:by",
+      "df": 1,
+      "statistic": "LR",
+      "value": 0.19842524550450946,
+      "p": 0.6559949562303761,
+      "shown": "0.66",
+      "belowFloor": false
+     },
+     {
+      "term": "factor",
+      "df": 1,
+      "statistic": "LR",
+      "value": 0.0003857758248244636,
+      "p": 0.9843296158500014,
+      "shown": "0.98",
+      "belowFloor": false
+     },
+     {
+      "term": "by",
+      "df": 1,
+      "statistic": "LR",
+      "value": 0.45632900782656804,
+      "p": 0.49934463231325166,
+      "shown": "0.50",
+      "belowFloor": false
+     }
+    ],
+    "alpha": 0.05
+   },
+   "interaction": {
+    "term": "factor:by",
+    "statistic": "LR",
+    "value": 0.19842524550450946,
+    "df": 1,
+    "p": 0.6559949562303761,
+    "shown": "0.66",
+    "belowFloor": false,
+    "present": false
+   },
+   "effect": {
+    "kind": "ratio",
+    "measure": "odds_ratio",
+    "level": 0.95,
+    "interval": "profile",
+    "report": "main_effect",
+    "at": [],
+    "reason": "no_interaction",
+    "family": {
+     "adjustment": "holm",
+     "size": 1,
+     "rule": "each_against_control",
+     "control": "silent"
+    },
+    "contrasts": [
+     {
+      "estimate": 0.9899494936611665,
+      "logEstimate": -0.010101353658759832,
+      "se": 0.5142802027923369,
+      "interval": "profile",
+      "z": -0.01964173149950844,
+      "statistic": "LR",
+      "value": 0.00038577582486709616,
+      "df": 1,
+      "p": 0.9843296158491357,
+      "shown": "0.98",
+      "belowFloor": false,
+      "pHolm": 0.9843296158491357,
+      "pHolmShown": "0.98",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "cautions": [
+    {
+     "id": "few_events_per_coefficient",
+     "on": "model",
+     "value": 9.666666666666666
+    }
+   ],
+   "checks": [
+    {
+     "id": "events_per_coefficient",
+     "statistic": "ratio",
+     "value": 9.666666666666666,
+     "events": 29,
+     "coefficients": 3,
+     "refuseBelow": 5,
+     "cautionBelow": 10,
+     "outcome": "few",
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_cell",
+     "statistic": "smallest_n",
+     "value": 13,
+     "outcome": "unequal_cells",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "total": 63,
+    "byCell": [
+     16,
+     15,
+     13,
+     19
+    ],
+    "yes": 34,
+    "no": 29
+   },
+   "sensitivity": {
+    "id": "type_2",
+    "basis": "catalogue_3_4",
+    "result": {
+     "type": 2,
+     "rows": [
+      null,
+      null,
+      null
+     ]
+    },
+    "sameClass": true
+   },
+   "units": {
+    "stated": true,
+    "n": 63,
+    "rows": 63
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "Mated on the first night was analysed with a logistic model (binomial, logit link) with adult noise, juvenile noise and their interaction (Type III likelihood-ratio tests in the sum-to-zero coding, the highest interaction first); odds ratios of adult noise are given with profile-likelihood 95% confidence intervals, not adjusted, and P values adjusted by Holm's correction (α = 0.05).",
+  "results": "There was no significant interaction between adult noise and juvenile noise for mated on the first night (logistic model, LR χ²(1) = 0.20, P = 0.66). Across all juvenile noise groups, the odds ratio for 70 dBA against silent (above 1: a yes more likely) was 0.99 (95% CI 0.36 to 2.74; Holm-adjusted P = 0.98)."
+ },
+ "figure": {
+  "file": "logit2.svg",
+  "legend": "Share of crickets with a yes for mated on the first night by adult noise within each level of juvenile noise (n = 13 to 19 crickets per group).",
+  "svgSha": "f7d09c4b820531fab01fd8a5bed0f83f2bf4fd2dd97334640d2feebb5d650993"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

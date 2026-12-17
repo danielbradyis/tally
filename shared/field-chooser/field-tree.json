@@ -1,0 +1,215 @@
+{
+ "v": 1,
+ "domains": [
+  {
+   "id": "LS",
+   "name": "Life Sciences",
+   "panels": [
+    {
+     "id": "LS9",
+     "name": "Biotechnology and Biosystems Engineering",
+     "studies": [
+      { "id": "plants", "name": "Plants", "erc": "LS9_8" },
+      { "id": "silkworms", "name": "Silkworms", "erc": "LS9_10" }
+     ],
+     "words": ["Applied genetics, gene editing and transgenic organisms", "Applied plant sciences, plant breeding, agroecology and soil biology", "Bioengineering for synthetic and chemical biology", "Bioengineering of cells, tissues, organs and organisms", "Biomass production and utilisation, biofuels", "Ecotoxicology, biohazards and biosafety", "Environmental biotechnology and bioengineering", "Food biotechnology and bioengineering", "Marine biotechnology and bioengineering", "Microbial biotechnology and bioengineering", "Plant pathology and pest resistance", "Veterinary and applied animal sciences"]
+    },
+    {
+     "id": "LS3",
+     "name": "Cell Biology, Development, Stem Cells and Regeneration",
+     "studies": [
+      { "id": "cells", "name": "Cells in culture", "erc": "LS3_1" }
+     ],
+     "words": ["Cell behaviour, including control of cell shape, cell migration", "Cell cycle, cell division and growth", "Cell differentiation, formation of tissues and organs", "Cell junctions, cell adhesion, the extracellular matrix, cell communication", "Cell senescence, cell death, autophagy, cell ageing", "Cell signalling and signal transduction, exosome biology", "Development of cell-based therapeutic approaches for tissue regeneration", "Developmental genetics", "Embryogenesis, pattern formation, morphogenesis", "Evolution of developmental strategies", "Functional imaging of cells and tissues", "Mechanobiology of cells, tissues and organs", "Organelle biology and trafficking", "Organoids", "Regeneration", "Stem cells", "Theoretical modelling in cellular, developmental and regenerative biology"]
+    },
+    {
+     "id": "LS8",
+     "name": "Environmental Biology, Ecology and Evolution",
+     "studies": [],
+     "words": ["Behavioural ecology and evolution", "Biodiversity", "Biological aspects of environmental change, including climate change", "Conservation biology", "Ecology and evolution of species interactions", "Ecophysiology, from organisms to ecosystems", "Ecosystem and community ecology, macroecology", "Evolutionary ecology", "Evolutionary genetics", "Macroevolution and paleobiology", "Marine biology and ecology", "Microbial ecology and evolution", "Phylogenetics, systematics, comparative biology", "Population biology, population dynamics, population genetics", "Theoretical developments and modelling in environmental biology, ecology, and evolution"]
+    },
+    {
+     "id": "LS6",
+     "name": "Immunity, Infection and Immunotherapy",
+     "studies": [],
+     "words": ["Adaptive immunity", "Antimicrobials, antimicrobial resistance", "Biological basis of prevention and treatment of infection", "Biology of pathogens (e.g. bacteria, viruses, parasites, fungi)", "Immune-related diseases", "Infectious diseases", "Innate immunity", "Innovative immunological tools and approaches, including therapies", "Mechanisms of infection", "Regulation of the immune response", "Vaccine development"]
+    },
+    {
+     "id": "LS2",
+     "name": "Integrative Biology",
+     "studies": [
+      { "id": "flies", "name": "Fruit flies", "erc": "LS2_1" }
+     ],
+     "words": ["Bioinformatics and computational biology", "Biostatistics", "Epigenetics", "Gene editing", "Gene regulation", "Genetic diseases", "Genetics", "Genomics", "Glycomics/Lipidomics", "Innovative methods and modelling in integrative biology", "Integrative biology for personalised medicine", "Metabolomics", "Metagenomics", "Proteomics", "Systems biology", "Transcriptomics"]
+    },
+    {
+     "id": "LS1",
+     "name": "Molecules of Life",
+     "studies": [
+      { "id": "biochemistry", "name": "Biochemistry", "erc": "LS1_2" }
+     ],
+     "words": ["Biochemistry", "Chemical biology", "DNA and RNA biology", "Early translational research and drug design", "Glycobiology", "Innovative methods and modelling in molecular, structural and synthetic biology", "Lipid biology", "Macromolecular complexes including interactions involving nucleic acids, proteins, lipids and carbohydrates", "Molecular biophysics, biomechanics, bioenergetics", "Molecular mechanisms of signalling processes", "Protein biology", "Protein design", "Structural biology", "Synthetic biology"]
+    },
+    {
+     "id": "LS5",
+     "name": "Neuroscience and Disorders of the Nervous System",
+     "studies": [],
+     "words": ["Ageing of the nervous system", "Glial cells and neuronal-glial communication", "Imaging in neuroscience", "Innovative methods and tools for neuroscience", "Mental disorders", "Nervous system injuries and trauma, stroke", "Neural basis of behaviour (e.g. sleep, consciousness, addiction)", "Neural basis of cognition (e.g. learning, memory, attention, emotions, speech)", "Neural development and related disorders", "Neural networks and plasticity", "Neural stem cells", "Neuroimmunology, neuroinflammation", "Neurological and neurodegenerative disorders", "Neuronal cells", "Neurovascular biology and blood-brain barrier", "Repair and regeneration of the nervous system", "Sensory systems, sensation and perception, including pain", "Systems and computational neuroscience (e.g. modelling, simulation, brain oscillations, connectomics)"]
+    },
+    {
+     "id": "LS4",
+     "name": "Physiology in Health, Disease and Ageing",
+     "studies": [
+      { "id": "mice", "name": "Mice", "erc": "LS4_2" },
+      { "id": "sports", "name": "Sports science", "erc": "LS4_7" }
+     ],
+     "words": ["Cancer", "Comparative physiology", "Endocrinology", "Haematopoiesis and blood diseases", "Impact of stress (including environmental stress) on physiology", "Metabolism and metabolic disorders, including diabetes and obesity", "Microbiome and host physiology", "Non-hormonal mechanisms of inter-organ and tissue communication", "Nutrition and exercise physiology", "Organ and tissue physiology and pathophysiology", "Other non-communicable diseases (except disorders of the nervous system and immunity-related diseases)", "Physiology of ageing", "The cardiovascular system and cardiovascular diseases"]
+    },
+    {
+     "id": "LS7",
+     "name": "Prevention, Diagnosis and Treatment of Human Diseases",
+     "studies": [
+      { "id": "medicine", "name": "Patients and clinics", "erc": "LS7_12" }
+     ],
+     "words": ["Applied gene, cell and immune therapies", "Digital medicine, e-medicine, medical applications of artificial intelligence", "Effectiveness of interventions, including resistance to therapies", "Environmental health, occupational medicine", "Health care, including care for the ageing population", "Medical ethics", "Medical imaging for prevention, diagnosis and monitoring of diseases", "Medical technologies and tools (including genetic tools and biomarkers) for prevention, diagnosis, monitoring and treatment of diseases", "Nanomedicine", "Other medical therapeutic interventions, including transplantation", "Palliative medicine", "Pharmacology and toxicology", "Preventative and prognostic medicine", "Public health and epidemiology", "Regenerative medicine"]
+    }
+   ]
+  },
+  {
+   "id": "PE",
+   "name": "Physical Sciences and Engineering",
+   "panels": [
+    {
+     "id": "PE6",
+     "name": "Computer Science and Informatics",
+     "studies": [],
+     "words": ["Algorithms and complexity, distributed, parallel and network algorithms, algorithmic game theory", "Artificial intelligence, intelligent systems, natural language processing", "Bioinformatics, bio-inspired computing, and natural computing", "Computer architecture, embedded systems, operating systems", "Computer graphics, computer vision, multimedia, computer games", "Distributed systems, parallel computing, sensor networks, cyber-physical systems", "Human computer interaction and interface, visualisation", "Machine learning, statistical data processing and applications using signal processing (e.g. speech, image, video)", "Quantum computing (formal methods, algorithms and other computer science aspects)", "Scientific computing, simulation and modelling tools", "Security, privacy, cryptology, quantum cryptography", "Software engineering, programming languages and systems", "Theoretical computer science, formal methods, automata", "Web and information systems, data management systems, information retrieval and digital libraries, data fusion"]
+    },
+    {
+     "id": "PE3",
+     "name": "Condensed Matter Physics",
+     "studies": [
+      { "id": "physics", "name": "Physics experiments", "erc": "PE3_1" }
+     ],
+     "words": ["Condensed matter – beam interactions (photons, electrons, etc.)", "Electronic properties of materials, surfaces, interfaces, nanostructures", "Fluid dynamics (physics)", "Macroscopic quantum phenomena, e.g. superconductivity, superfluidity, quantum Hall effect", "Magnetism and strongly correlated systems", "Mechanical and acoustical properties of condensed matter, lattice dynamics", "Mesoscopic quantum physics and solid-state quantum technologies", "Molecular electronics", "Nanophysics, e.g. nanoelectronics, nanophotonics, nanomagnetism, nanoelectromechanics", "Physical properties of semiconductors and insulators", "Physics of biological systems", "Spintronics", "Statistical physics: phase transitions, condensed matter systems, models of complex systems, interdisciplinary applications", "Structure and dynamics of disordered systems, e.g. soft matter (gels, colloids, liquid crystals), granular matter, liquids, glasses, defects", "Structure of solids, material growth and characterisation", "Transport properties of condensed matter"]
+    },
+    {
+     "id": "PE10",
+     "name": "Earth System Science",
+     "studies": [],
+     "words": ["Atmospheric chemistry, atmospheric composition, air pollution", "Biogeochemistry, biogeochemical cycles, environmental chemistry", "Climatology and climate change", "Cryosphere, dynamics of snow and ice cover, sea ice, permafrosts and ice sheets", "Earth observations from space/remote sensing", "Earth system modelling and interactions", "Geochemistry, cosmochemistry, crystal chemistry, isotope geochemistry, thermodynamics", "Geohazards", "Geology, tectonics, volcanology", "Geomagnetism, palaeomagnetism", "Hydrology, hydrogeology, engineering and environmental geology, water and soil pollution", "Meteorology, atmospheric physics and dynamics", "Mineralogy, petrology, igneous petrology, metamorphic petrology", "Oceanography (physical, chemical, biological, geological)", "Ozone, upper atmosphere, ionosphere", "Palaeoclimatology, palaeoecology", "Physical geography, geomorphology", "Physics of earth’s interior, seismology, geodynamics", "Planetary geology and geophysics", "Sedimentology, soil science, palaeontology, earth evolution", "Terrestrial ecology, land cover change"]
+    },
+    {
+     "id": "PE2",
+     "name": "Fundamental Constituents of Matter",
+     "studies": [],
+     "words": ["Atomic, molecular physics", "Classical and quantum physics of gravitational interactions", "Electromagnetism", "Equilibrium and non-equilibrium statistical mechanics: steady states and dynamics", "Experimental particle physics with accelerators", "Experimental particle physics without accelerators", "Gas and plasma physics", "Lasers, ultra-short lasers and laser physics", "Metrology and measurement", "Non-linear physics", "Nuclear and particle astrophysics", "Nuclear, hadron and heavy ion physics", "Optics, non-linear optics and nano-optics", "Phenomenology of fundamental interactions", "Quantum optics and quantum information", "Theory of fundamental interactions", "Thermodynamics", "Ultra-cold atoms and molecules"]
+    },
+    {
+     "id": "PE11",
+     "name": "Materials Engineering",
+     "studies": [
+      { "id": "silk-materials", "name": "Silk materials", "erc": "PE11_1" }
+     ],
+     "words": ["Computational methods for materials engineering", "Engineering of alternative established or emergent materials", "Engineering of biomaterials, biomimetic, bioinspired and bio-enabled materials", "Engineering of carbon materials", "Engineering of ceramics and glasses", "Engineering of composites and hybrid materials", "Engineering of metal oxides", "Engineering of metals and alloys", "Engineering of polymers and plastics", "Metamaterials engineering", "Nanomaterials engineering, e.g. nanoparticles, nanoporous materials, 1D & 2D nanomaterials", "Porous materials engineering, e.g. covalent-organic, metal-organic, porous aromatic frameworks", "Semi-conducting and magnetic materials engineering", "Soft materials engineering, e.g. gels, foams, colloids"]
+    },
+    {
+     "id": "PE1",
+     "name": "Mathematics",
+     "studies": [],
+     "words": ["Algebra", "Algebraic and complex geometry", "Analysis", "Application of mathematics in industry and society", "Application of mathematics in sciences", "Control theory, optimisation and operational research", "Discrete mathematics and combinatorics", "Generic statistical methodology and modelling", "Geometry and global analysis", "Lie groups, Lie algebras", "Logic and foundations", "Mathematical aspects of computer science", "Mathematical physics", "Mathematical statistics", "Number theory", "Numerical analysis", "ODE and dynamical systems", "Operator algebras and functional analysis", "Probability", "Scientific computing and data processing", "Theoretical aspects of partial differential equations", "Topology"]
+    },
+    {
+     "id": "PE4",
+     "name": "Physical and Analytical Chemical Sciences",
+     "studies": [
+      { "id": "chemistry", "name": "Chemistry in the lab", "erc": "PE4_5" }
+     ],
+     "words": ["Analytical chemistry", "Characterisation methods of materials", "Chemical instrumentation", "Chemical physics", "Chemical reactions: mechanisms, dynamics, kinetics and catalytic reactions", "Corrosion", "Electrochemistry, electrodialysis, microfluidics, sensors", "Environment chemistry", "Heterogeneous catalysis", "Method development in chemistry", "Molecular architecture and Structure", "Photochemistry", "Physical chemistry", "Physical chemistry of biological systems", "Radiation and Nuclear chemistry", "Spectroscopic and spectrometric techniques", "Surface science and nanostructures", "Theoretical and computational chemistry"]
+    },
+    {
+     "id": "PE8",
+     "name": "Products and Processes Engineering",
+     "studies": [],
+     "words": ["Aerospace engineering", "Automotive and rail engineering; multi-/inter-modal transport engineering", "Chemical engineering, technical chemistry", "Civil engineering, architecture, offshore construction, lightweight construction, geotechnics", "Computational engineering", "Energy processes engineering", "Environmental engineering, e.g. sustainable design, waste and water treatment, recycling, regeneration or recovery of compounds, carbon capture & storage", "Fluid mechanics", "Industrial bioengineering", "Manufacturing engineering and industrial design", "Mechanical engineering", "Naval/marine engineering", "Production technology, process engineering", "Propulsion engineering, e.g. hydraulic, turbo, piston, hybrid engines"]
+    },
+    {
+     "id": "PE5",
+     "name": "Synthetic Chemistry and Materials",
+     "studies": [],
+     "words": ["Biological chemistry and chemical biology", "Biomaterials synthesis", "Chemistry of condensed matter", "Colloid chemistry", "Coordination chemistry", "Homogeneous catalysis", "Intelligent materials synthesis – self assembled materials", "Ionic liquids", "Macromolecular chemistry", "Medicinal chemistry", "New materials: oxides, alloys, composite, organic-inorganic hybrid, nanoparticles", "Organic chemistry", "Polymer chemistry", "Solid state materials chemistry", "Structural properties of materials", "Supramolecular chemistry", "Surface modification", "Thin films"]
+    },
+    {
+     "id": "PE7",
+     "name": "Systems and Communication Engineering",
+     "studies": [],
+     "words": ["(Micro- and nano-) electronic, optoelectronic and photonic components", "(Micro- and nano-) systems engineering", "Communication systems, wireless technology, high-frequency technology", "Components and systems for applications (in e.g. medicine, biology, environment)", "Control engineering", "Electrical energy production, distribution, applications", "Electrical engineering: power components and/or systems", "Man-machine interfaces", "Networks, e.g. communication networks and nodes, Internet of Things, sensor networks, networks of robots", "Robotics", "Signal processing", "Simulation engineering and modelling"]
+    },
+    {
+     "id": "PE9",
+     "name": "Universe Sciences",
+     "studies": [],
+     "words": ["Astrobiology", "Astronomical instrumentation and data, e.g. telescopes, detectors, techniques, archives, analyses", "Cosmology and large-scale structure, dark matter, dark energy", "Exoplanetary science, formation and characterization of extrasolar planets", "Galaxies – formation, evolution, clusters", "Gravitational wave astronomy", "High-energy and particle astronomy", "Interstellar medium and star formation", "Relativistic astrophysics and compact objects", "Solar physics – the Sun and the heliosphere", "Solar system science", "Stars – stellar physics, stellar systems", "The Milky Way"]
+    }
+   ]
+  },
+  {
+   "id": "SH",
+   "name": "Social Sciences and Humanities",
+   "panels": [
+    {
+     "id": "SH7",
+     "name": "Human Mobility, Environment, and Space",
+     "studies": [],
+     "words": ["Cities; urban, regional and rural studies", "Energy, transportation and mobility", "Environmental and climate change, societal impact and policy", "GIS, spatial analysis; digital geography", "Human, economic and social geography", "Land use and planning", "Migration", "Population dynamics: households, family and fertility", "Social aspects of health, ageing and society", "Sustainability sciences, environment and resources, ecosystem services"]
+    },
+    {
+     "id": "SH1",
+     "name": "Individuals, Markets and Organisations",
+     "studies": [],
+     "words": ["Accounting, asset prices, auditing", "Banking, insurance", "Behavioural economics; experimental economics; neuro-economics", "Corporate finance; international finance", "Development economics; political economics", "Econometrics, game theory, decision theory", "Finance; financial markets", "Human resource management; organisational behaviour", "Innovation, research & development, entrepreneurship", "International trade; international business; spatial economics", "Macroeconomics; monetary economics; economic growth, labour economics", "Management; operations management, international management", "Marketing, consumer behaviour", "Microeconomics, industrial organisation, applied microeconomics", "Quantitative economic history, economic systems, institutional economics", "Strategy, operation research"]
+    },
+    {
+     "id": "SH2",
+     "name": "Institutions, Governance and Legal Systems",
+     "studies": [],
+     "words": ["Conflict resolution, war, peace building", "Constitutions, human rights, international law", "Democratisation and social movements", "Digital approaches to political science and law", "Humanitarian assistance and development", "International relations, global and transnational governance", "Legal studies, comparative law, law and economics", "Political and legal philosophy", "Political systems, governance"]
+    },
+    {
+     "id": "SH8",
+     "name": "Studies of Cultures and Arts",
+     "studies": [],
+     "words": ["Architecture, design, craft, creative industries", "Cultural studies and theory, cultural identities and memories, cultural heritage", "Digital approaches to anthropology, cultural studies and art", "History of art and of architecture", "Kinship; diversity and identities, gender, interethnic relations", "Museums, exhibitions, conservation and restoration", "Music and musicology; history of music", "Religious studies, ritual; symbolic representation", "Visual and performing arts, screen, arts-based research"]
+    },
+    {
+     "id": "SH5",
+     "name": "Texts and Concepts",
+     "studies": [],
+     "words": ["Book studies", "Classics, ancient literature", "Digital humanities; digital approaches to literary studies and philosophy", "Ethics and its applications; social philosophy", "History of philosophy", "Metaphysics, philosophical anthropology; aesthetics", "Palaeography and codicology", "Philology; text and image studies", "Philosophy of mind, philosophy of language", "Philosophy of science, epistemology, logic", "Theory and history of literature, comparative literature"]
+    },
+    {
+     "id": "SH4",
+     "name": "The Human Mind and Its Complexity",
+     "studies": [
+      { "id": "psychology", "name": "Psychology experiment", "erc": "SH4_2" }
+     ],
+     "words": ["Attention, perception, action, consciousness", "Clinical and health psychology", "Cognitive basis of human development, developmental disorders; comparative cognition", "Language learning and processing (first and second languages)", "Language typology; historical linguistics", "Learning, memory; cognition in ageing", "Neurocognitive psychology", "Personality and social cognition; emotion", "Pragmatics, sociolinguistics, linguistic anthropology, discourse analysis", "Reasoning, decision-making; intelligence", "Theoretical linguistics; computational linguistics"]
+    },
+    {
+     "id": "SH3",
+     "name": "The Social World and Its Interactions",
+     "studies": [
+      { "id": "education", "name": "School classes", "erc": "SH3_9" }
+     ],
+     "words": ["Aggression and violence, antisocial behaviour, crime", "Communication and information, networks, media", "Digital social research", "Inequalities, discrimination, prejudice", "Poverty and poverty alleviation", "Social aspects of teaching and learning, curriculum studies, education and educational policies", "Social attitudes and beliefs", "Social influence; power and group behaviour", "Social integration, exclusion, prosocial behaviour", "Social policies, welfare, work and employment", "Social structure, social mobility, social innovation", "Social studies of science and technology"]
+    },
+    {
+     "id": "SH6",
+     "name": "The Study of the Human Past",
+     "studies": [],
+     "words": ["Ancient history, medieval history", "Archaeological methods and theory, history of archaeology", "Archaeological science, bioarchaeology, environmental archaeology, geoarchaeology", "Archaeology of early literate societies and early civilizations", "Colonial and post-colonial history", "Cultural history, intellectual history", "Digital, computational, virtual and geospatial archaeologies", "Early modern, modern, and contemporary history", "Global, transnational, and comparative history", "Historiography, theory and methods of history, including the analysis of digital data", "History of science and technologies, environmental history", "Medieval and post-medieval archaeologies", "Prehistoric archaeology, archaeology of non-literate societies", "Social and economic history"]
+    }
+   ]
+  }
+ ]
+}

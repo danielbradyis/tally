@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "version": 1,
+  "id": "flies",
+  "name": "Fruit flies",
+  "field": "Insects: Drosophila",
+  "words": {
+    "falls_ill": "dies",
+    "lost_item": "vial",
+    "repeat_eg": "in duplicate wells",
+    "line_one": "genotype",
+    "line_each": "in each genotype or stock",
+    "line_all": "the genotypes or stocks",
+    "subject": "fly",
+    "subjects": "flies",
+    "holder": "vial",
+    "holders": "vials",
+    "place": "incubator",
+    "places": "incubators",
+    "origin": "stock",
+    "origins": "stocks",
+    "line": "Genotype or stock",
+    "line_examples": "w1118, Canton-S, Oregon-R",
+    "leave": "lost, escaped or stuck in the food before the end",
+    "people": "the people who score or handle the flies",
+    "pick_bias": "the flies that are easiest to catch",
+    "line_q": "Which genotype or stock of flies?",
+    "sample_eg": "whole flies, heads or guts",
+    "same_conditions": "temperature, humidity, light, food batch and number of flies",
+    "line_name_q": "What is the mutant or transgenic line called?",
+    "age_eg": "Days after eclosion",
+    "line_name_eg": "For example lipX[1] or Cg>lipX-RNAi",
+    "end_eg": "For example 120 hours after infection"
+  },
+  "features": {
+    "sexes": true,
+    "sexes_apart": true,
+    "housing": "choice",
+    "social": true,
+    "origin": true,
+    "age": true,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": false,
+    "length": true,
+    "settle": true,
+    "mating": true,
+    "sleep_rule": true,
+    "monitors": true,
+    "holder_unit": true
+  },
+  "source_options": [
+    { "id": "have", "label": "From our own stocks" },
+    { "id": "buy", "label": "From a stock centre or another lab" },
+    { "id": "breed", "label": "We will set up crosses to make them" },
+    { "id": "nd", "label": "Not decided yet" }
+  ],
+  "related_options": [
+    { "id": "one", "label": "All from one stock, the same set of parents" },
+    { "id": "several", "label": "From several stocks" },
+    { "id": "dk", "label": "Don't know" }
+  ],
+  "related_known_options": [
+    { "id": "known", "label": "Yes, I know which stock each is from" },
+    { "id": "unknown", "label": "No, I don't know" }
+  ],
+  "measures": [
+    { "id": "climb", "label": "Climbing", "kind": "yesno" },
+    { "id": "life", "label": "Lifespan", "kind": "time", "event": "dies", "all_reach": true },
+    { "id": "surv", "label": "Survival", "kind": "time", "event": "dies" },
+    { "id": "bw", "label": "Body weight", "kind": "number", "unit": "mg per fly" },
+    { "id": "fat", "label": "Fat stores", "kind": "number", "unit": "µg per fly", "sample": true, "sample_of": "homogenate" },
+    { "id": "sleep", "label": "Sleep", "kind": "number", "unit": "minutes a day", "auto": true },
+    { "id": "act", "label": "Activity", "kind": "ask", "auto": true },
+    { "id": "eat", "label": "Food eaten", "kind": "number", "unit": "µl per fly" },
+    { "id": "eggs", "label": "Eggs laid", "kind": "count" },
+    { "id": "dev", "label": "Time to reach adulthood", "kind": "time" },
+    { "id": "adult", "label": "Reaching adulthood", "kind": "yesno" }
+  ],
+  "given_forms": [
+    { "id": "food", "label": "A different food that replaces an ingredient", "reach": true, "made": true, "food": true, "replaces": true, "replaces_eg": "yeast or sugar", "usual_name": "the usual fly food", "give_q": "Who will make the food and move the {subjects} onto it?", "usual": ["The usual food", "Something else (type it)", "Don't know yet"] },
+    { "id": "mixed", "label": "Something added to the food", "reach": true, "made": true, "food": true, "vehicle_is": "food", "give_q": "Who will make the food and move the {subjects} onto it?", "usual": ["The same food with only the solvent added", "Something else (type it)", "Don't know yet"] },
+    { "id": "inj", "label": "An injection or a prick", "usual": ["The same injection or prick with the liquid only", "Nothing at all", "Something else (type it)", "Don't know yet"], "vehicle": true },
+    { "id": "live", "label": "Live bacteria, yeast or other microbes", "live": true, "usual": ["The same liquid without the microbes", "Nothing at all", "Something else (type it)", "Don't know yet"] },
+    { "id": "proc", "label": "A procedure, such as heat, cold or going without food", "usual": ["The same handling without the key step", "Nothing at all", "Something else (type it)", "Don't know yet"] },
+    { "id": "env", "label": "A change to where they live", "reach": true, "usual": ["Their usual conditions", "Something else (type it)", "Don't know yet"] }
+  ],
+  "age_units": ["days", "weeks"],
+  "length_units": ["days", "weeks"],
+  "social_why": "Flies kept alone sleep less than flies kept in a group, and they can behave differently in other ways, so housing can change what you measure. Comparing {given} across your {your_n} does not need them alone.",
+  "social_more": "Flies kept in groups slept more than flies kept alone (Ganguly-Fitzgerald and others 2006, Science 313: 1775); in males, a week alone cut sleep and raised feeding (Li and others 2021, Nature 597: 239).",
+  "records_options": [
+    { "id": "birth", "label": "Date they emerged as adults" },
+    { "id": "parents", "label": "Parents or stock" },
+    { "id": "mated", "label": "Whether they have mated" },
+    { "id": "food", "label": "Food batch they grew up on" },
+    { "id": "crowd", "label": "How crowded the vials or bottles were" },
+    { "id": "treat", "label": "Earlier treatments" }
+  ],
+  "records_more": "Flies knocked out with carbon dioxide for sorting climb and fly less well afterwards, and the effect can last a day or more (Bartholomew and others 2015, Scientific Reports 5: 15298). Leaving time between sorting and testing keeps it out of what you measure.",
+  "default_per_origin": 20,
+  "default_per_origin_note": "Offspring measured from each {origin} when the number of parents is not given: a default of the session tester with no measured source (18 November 2026).",
+  "default_per_holder": 10,
+  "default_per_holder_note": "Flies in each {holder} when the number is not given: a default of the session tester with no measured source (18 November 2026).",
+  "max_one_origin": 200,
+  "max_one_origin_note": "Provisional: no sourced number of adults from one culture yet; the warning states no number.",
+  "large_n": 1000,
+  "large_n_note": "The number above which Tally asks whether so many are planned: a default of the session tester with no measured source (18 November 2026).",
+  "line_options": [
+    { "id": "l0", "label": "w1118" },
+    { "id": "l1", "label": "Canton-S" },
+    { "id": "l2", "label": "Oregon-R" },
+    { "id": "l3", "label": "A mutant or transgenic line", "made": true }
+  ],
+  "overrides": {
+    "o_vehicle": { "options": { "food": "The fly food", "water": "Water or sugar water" } },
+    "o_alone_why": { "options": { "licence": "The equipment holds one fly at a time" } },
+    "o_together": { "text": "Will the flies be kept one to a vial, or several to a vial?", "text_done": "Were the flies kept one to a vial, or several to a vial?", "options": { "alone": "One to a vial", "together": "Several to a vial" } },
+    "s_live_grow": { "text": "Is each culture grown to a set OD600, or for a set time?", "options": { "density": "To a set OD600" } },
+    "s_live_check": { "text": "Will you check each dose, by its OD600 or by counting colonies?", "text_done": "Did you check each dose, by its OD600 or by counting colonies?" }
+  },
+  "holder_diff_options": [
+    {"id": "none", "label": "Nothing"},
+    {"id": "place", "label": "Incubator"},
+    {"id": "shelf", "label": "Shelf or tray"},
+    {"id": "food", "label": "Batch of food"},
+    {"id": "light", "label": "Light"},
+    {"id": "temp", "label": "Temperature or humidity"}
+  ]
+}

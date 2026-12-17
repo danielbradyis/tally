@@ -1,0 +1,517 @@
+{
+ "version": "0.2",
+ "note": "The opening of a Tally session: 'Let's start light'. Not design, not the register. The user volunteers what is on their mind, one question at a time, every answer optional, so the full session asks less. Data, not code; the walker refuses design and statistics words here. Ids never change.",
+ "title": "Let's start light.",
+ "intro": [
+  "Tell me what you have in mind.",
+  "Don't worry: skip any question here. It just speeds things up later."
+ ],
+ "organisms": [
+  {
+   "id": "mice",
+   "name": "Mice",
+   "match": [
+    "mice",
+    "mouse",
+    "mus"
+   ],
+   "art": "mouse-c57bl6",
+   "one": "mouse",
+   "many": "mice",
+   "strains": [
+    "C57BL/6J",
+    "C57BL/6N",
+    "BALB/c",
+    "FVB/N",
+    "129S1/SvImJ",
+    "CD-1",
+    "DBA/2J",
+    "NOD"
+   ]
+  },
+  {
+   "id": "rats",
+   "name": "Rats",
+   "match": [
+    "rat",
+    "rats",
+    "rattus"
+   ],
+   "art": "rat-wistar",
+   "one": "rat",
+   "many": "rats",
+   "strains": [
+    "Wistar",
+    "Sprague Dawley",
+    "Long-Evans",
+    "Lewis",
+    "Fischer 344"
+   ]
+  },
+  {
+   "id": "flies",
+   "name": "Fruit flies",
+   "match": [
+    "fly",
+    "flies",
+    "fruit",
+    "drosophila",
+    "dgrp"
+   ],
+   "art": "fly",
+   "one": "fly",
+   "many": "flies",
+   "strains": [
+    "w1118",
+    "Canton-S",
+    "Oregon-R",
+    "DGRP line"
+   ]
+  },
+  {
+   "id": "zebrafish",
+   "name": "Zebrafish",
+   "match": [
+    "zebra",
+    "fish",
+    "danio"
+   ],
+   "art": "zebrafish",
+   "one": "fish",
+   "many": "fish",
+   "strains": [
+    "AB",
+    "TU",
+    "WIK",
+    "casper",
+    "nacre"
+   ]
+  },
+  {
+   "id": "ecoli",
+   "name": "E. coli",
+   "match": [
+    "e. coli",
+    "e.coli",
+    "ecoli",
+    "escherichia",
+    "coli",
+    "bact"
+   ],
+   "art": "bacteria",
+   "one": "culture",
+   "many": "cultures",
+   "strains": [
+    "K-12 MG1655",
+    "K-12 W3110",
+    "DH5α",
+    "BL21(DE3)",
+    "BW25113"
+   ]
+  },
+  {
+   "id": "bsubtilis",
+   "name": "B. subtilis",
+   "match": [
+    "subtilis",
+    "bacillus",
+    "bact"
+   ],
+   "art": "bacteria",
+   "one": "culture",
+   "many": "cultures",
+   "strains": [
+    "168",
+    "PY79",
+    "NCIB 3610"
+   ]
+  },
+  {
+   "id": "yeast",
+   "name": "Yeast (S. cerevisiae)",
+   "match": [
+    "yeast",
+    "cerevisiae",
+    "saccharomyces"
+   ],
+   "art": "fungi",
+   "one": "culture",
+   "many": "cultures",
+   "strains": [
+    "BY4741",
+    "BY4742",
+    "W303",
+    "S288C"
+   ]
+  },
+  {
+   "id": "cells",
+   "name": "Cell cultures",
+   "match": [
+    "cell",
+    "cells",
+    "culture",
+    "hela",
+    "hek",
+    "line"
+   ],
+   "art": "cells",
+   "one": "culture",
+   "many": "cultures",
+   "strains": [
+    "HeLa",
+    "HEK293",
+    "HEK293T",
+    "A549",
+    "MCF-7",
+    "CHO",
+    "Jurkat",
+    "primary cells"
+   ]
+  },
+  {
+   "id": "people",
+   "name": "People",
+   "match": [
+    "people",
+    "human",
+    "patient",
+    "participant",
+    "volunteer"
+   ],
+   "art": "human",
+   "one": "person",
+   "many": "people",
+   "strains": []
+  },
+  {
+   "id": "worms",
+   "name": "C. elegans",
+   "match": [
+    "worm",
+    "elegans",
+    "nematode"
+   ],
+   "art": "nematode",
+   "one": "worm",
+   "many": "worms",
+   "strains": [
+    "N2",
+    "CB4856"
+   ]
+  },
+  {
+   "id": "arabidopsis",
+   "name": "Arabidopsis",
+   "match": [
+    "arabidopsis",
+    "plant",
+    "thaliana"
+   ],
+   "art": "arabidopsis",
+   "one": "plant",
+   "many": "plants",
+   "strains": [
+    "Col-0",
+    "Ler",
+    "Ws"
+   ]
+  }
+ ],
+ "details": {
+  "title": "Your {many}",
+  "fields": [
+   {
+    "id": "strain",
+    "label": "Strain or line",
+    "type": "select-type",
+    "from": "strains"
+   },
+   {
+    "id": "total",
+    "label": "How many in total",
+    "type": "number"
+   },
+   {
+    "id": "female",
+    "label": "Female",
+    "type": "number",
+    "animals": true
+   },
+   {
+    "id": "male",
+    "label": "Male",
+    "type": "number",
+    "animals": true
+   },
+   {
+    "id": "age",
+    "label": "Age at the start",
+    "type": "age",
+    "units": [
+     "weeks",
+     "days",
+     "months",
+     "years"
+    ],
+    "animals": true
+   },
+   {
+    "id": "related",
+    "label": "Related?",
+    "type": "select",
+    "options": [
+     "all from one litter",
+     "from several litters",
+     "unrelated",
+     "I don't know"
+    ],
+    "animals": true
+   }
+  ]
+ },
+ "steps": [
+  {
+   "id": "source",
+   "text": "Where will your {many} come from?",
+   "options": [
+    {
+     "id": "buy",
+     "label": "We will buy them for this experiment"
+    },
+    {
+     "id": "have",
+     "label": "We already have them"
+    },
+    {
+     "id": "used",
+     "label": "They were used in an earlier experiment"
+    },
+    {
+     "id": "unknown",
+     "label": "I don't know",
+     "last": true
+    },
+    {
+     "id": "undecided",
+     "label": "I haven't decided yet",
+     "last": true
+    }
+   ]
+  },
+  {
+   "id": "measure",
+   "text": "What will you measure?",
+   "type": "measure",
+   "library": [
+    "body weight",
+    "weight",
+    "tissue weight",
+    "organ weight",
+    "muscle mass",
+    "length",
+    "tail length",
+    "blood glucose",
+    "cholesterol",
+    "plasma cholesterol",
+    "triglycerides",
+    "heart rate",
+    "blood pressure",
+    "survival",
+    "lifespan",
+    "wheel running",
+    "distance moved",
+    "activity",
+    "food intake",
+    "water intake",
+    "tumour volume",
+    "tumour size",
+    "colony count",
+    "cell count",
+    "cell viability",
+    "optical density",
+    "growth rate",
+    "gene expression",
+    "protein level",
+    "egg count",
+    "score",
+    "behaviour"
+   ],
+   "clarify": {
+    "weight": {
+     "text": "Weight of what?",
+     "options": [
+      {
+       "id": "whole",
+       "label": "The whole {one}"
+      },
+      {
+       "id": "tissue",
+       "label": "A tissue or organ",
+       "type": "type",
+       "ask": "Which one?"
+      },
+      {
+       "id": "other",
+       "label": "Something else",
+       "type": "type",
+       "ask": "What?"
+      }
+     ]
+    },
+    "length": {
+     "text": "Length of what?",
+     "options": [
+      {
+       "id": "whole",
+       "label": "The whole {one}"
+      },
+      {
+       "id": "part",
+       "label": "A part",
+       "type": "type",
+       "ask": "Which part?"
+      },
+      {
+       "id": "other",
+       "label": "Something else",
+       "type": "type",
+       "ask": "What?"
+      }
+     ]
+    },
+    "score": {
+     "text": "A score of what?",
+     "options": [
+      {
+       "id": "what",
+       "label": "Say what is scored",
+       "type": "type",
+       "ask": "What is scored, and from what to what?"
+      }
+     ]
+    },
+    "behaviour": {
+     "text": "Which behaviour?",
+     "options": [
+      {
+       "id": "what",
+       "label": "Say which",
+       "type": "type",
+       "ask": "Which behaviour, and how is it measured?"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "differ",
+   "text": "Will some of your {many} be treated differently to the others?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No, they will all be kept the same"
+    },
+    {
+     "id": "undecided",
+     "label": "I haven't decided yet",
+     "last": true
+    }
+   ]
+  },
+  {
+   "id": "what",
+   "when": {
+    "differ": [
+     "yes"
+    ]
+   },
+   "text": "What will those {many} get?",
+   "type": "text",
+   "example": "protein added to the chow"
+  },
+  {
+   "id": "others",
+   "when": {
+    "differ": [
+     "yes"
+    ]
+   },
+   "text": "And the others?",
+   "options": [
+    {
+     "id": "same_without",
+     "label": "The same, without {what}"
+    },
+    {
+     "id": "something",
+     "label": "Something else",
+     "type": "type",
+     "ask": "What?"
+    },
+    {
+     "id": "unknown",
+     "label": "I don't know yet",
+     "last": true
+    }
+   ],
+   "help_unknown": "They have to be given something, or you are setting {what} against nothing at all. Usually it is the same food, water or handling without {what}. If you are not sure, find out before the full session; Tally will ask again then."
+  },
+  {
+   "id": "duration",
+   "text": "How long will the study run?",
+   "type": "duration",
+   "units": [
+    "days",
+    "weeks",
+    "months"
+   ]
+  },
+  {
+   "id": "more",
+   "text": "Anything else you already know?",
+   "type": "more",
+   "items": [
+    {
+     "id": "supplier",
+     "label": "The supplier",
+     "ask": "Who supplies them?"
+    },
+    {
+     "id": "room",
+     "label": "Where they will be kept",
+     "ask": "Which room or facility?"
+    },
+    {
+     "id": "who",
+     "label": "Who will measure",
+     "ask": "Who will do the measuring?"
+    },
+    {
+     "id": "when",
+     "label": "When you measure",
+     "options": [
+      "once, at the end",
+      "at the start and the end",
+      "several times"
+     ]
+    },
+    {
+     "id": "unit",
+     "label": "The unit you record in",
+     "ask": "Which unit? (mg/dL, g, mm …)"
+    }
+   ]
+  },
+  {
+   "id": "done",
+   "type": "done",
+   "text": "Good. That was the light part.",
+   "note": "Everything you said is on the chart; the full session will not ask it again."
+  }
+ ]
+}

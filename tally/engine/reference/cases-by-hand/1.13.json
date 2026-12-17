@@ -1,0 +1,842 @@
+{
+ "format": "tally-reference-cases/1",
+ "statistic": {
+  "id": "1.13",
+  "name": "Grubbs, ROUT, Dixon flags"
+ },
+ "cases": [
+  {
+   "id": "grubbs.n9",
+   "method": "Grubbs test for one outlier, two-sided: G and P",
+   "data": {
+    "values": [
+     2.1,
+     2.3,
+     2.2,
+     2.5,
+     2.4,
+     2.2,
+     2.6,
+     2.3,
+     3.9
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, outliers",
+    "version": "R version 4.3.3 (2024-02-29), outliers 0.15",
+    "call": "outliers::grubbs.test(x, type = 10, two.sided = TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "outliers",
+    "args": [
+     [
+      2.1,
+      2.3,
+      2.2,
+      2.5,
+      2.4,
+      2.2,
+      2.6,
+      2.3,
+      3.9
+     ],
+     {
+      "method": "grubbs"
+     }
+    ],
+    "read": {
+     "G": "groups.0.G",
+     "p": "groups.0.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "G",
+     "value": 2.556038601690775,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.0004137801749037884,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "grubbs.n12.low",
+   "method": "Grubbs test for one outlier, two-sided: G and P",
+   "data": {
+    "values": [
+     15.2,
+     15.6,
+     15.4,
+     15.9,
+     15.1,
+     15.5,
+     15.3,
+     15.8,
+     15.7,
+     15.4,
+     13.6,
+     15.6
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, outliers",
+    "version": "R version 4.3.3 (2024-02-29), outliers 0.15",
+    "call": "outliers::grubbs.test(x, type = 10, two.sided = TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "outliers",
+    "args": [
+     [
+      15.2,
+      15.6,
+      15.4,
+      15.9,
+      15.1,
+      15.5,
+      15.3,
+      15.8,
+      15.7,
+      15.4,
+      13.6,
+      15.6
+     ],
+     {
+      "method": "grubbs"
+     }
+    ],
+    "read": {
+     "G": "groups.0.G",
+     "p": "groups.0.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "G",
+     "value": 2.914144998894986,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.0003100673809601773,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "grubbs.n20.none",
+   "method": "Grubbs test for one outlier, two-sided: G and P",
+   "data": {
+    "values": [
+     5.1,
+     4.8,
+     5.6,
+     5,
+     4.4,
+     5.3,
+     4.9,
+     5.7,
+     5.2,
+     4.6,
+     5,
+     5.4,
+     4.7,
+     5.5,
+     5.1,
+     4.9,
+     5.8,
+     4.5,
+     5.2,
+     5
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, outliers",
+    "version": "R version 4.3.3 (2024-02-29), outliers 0.15",
+    "call": "outliers::grubbs.test(x, type = 10, two.sided = TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "outliers",
+    "args": [
+     [
+      5.1,
+      4.8,
+      5.6,
+      5,
+      4.4,
+      5.3,
+      4.9,
+      5.7,
+      5.2,
+      4.6,
+      5,
+      5.4,
+      4.7,
+      5.5,
+      5.1,
+      4.9,
+      5.8,
+      4.5,
+      5.2,
+      5
+     ],
+     {
+      "method": "grubbs"
+     }
+    ],
+    "read": {
+     "G": "groups.0.G"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "G",
+     "value": 1.841122289797308,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "dixon.n6.r10",
+   "method": "Dixon ratio r10 at the high and the low end (ratio chosen by n)",
+   "data": {
+    "values": [
+     0.41,
+     0.44,
+     0.45,
+     0.43,
+     0.42,
+     0.56
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, outliers",
+    "version": "R version 4.3.3 (2024-02-29), outliers 0.15",
+    "call": "outliers::dixon.test(x, type = 10, opposite = FALSE / TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "dixon_ratio",
+    "args": [
+     [
+      0.41,
+      0.44,
+      0.45,
+      0.43,
+      0.42,
+      0.56
+     ],
+     {}
+    ],
+    "read": {
+     "high ratio": "high.ratio",
+     "low ratio": "low.ratio"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "high ratio",
+     "value": 0.7333333333333333,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "low ratio",
+     "value": 0.0666666666666667,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "dixon.n9.r11",
+   "method": "Dixon ratio r11 at the high and the low end (ratio chosen by n)",
+   "data": {
+    "values": [
+     2.1,
+     2.3,
+     2.2,
+     2.5,
+     2.4,
+     2.2,
+     2.6,
+     2.3,
+     3.9
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, outliers",
+    "version": "R version 4.3.3 (2024-02-29), outliers 0.15",
+    "call": "outliers::dixon.test(x, type = 11, opposite = FALSE / TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "dixon_ratio",
+    "args": [
+     [
+      2.1,
+      2.3,
+      2.2,
+      2.5,
+      2.4,
+      2.2,
+      2.6,
+      2.3,
+      3.9
+     ],
+     {}
+    ],
+    "read": {
+     "high ratio": "high.ratio",
+     "low ratio": "low.ratio"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "high ratio",
+     "value": 0.7647058823529412,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "low ratio",
+     "value": 0.20000000000000018,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "dixon.n12.r21",
+   "method": "Dixon ratio r21 at the high and the low end (ratio chosen by n)",
+   "data": {
+    "values": [
+     15.2,
+     15.6,
+     15.4,
+     15.9,
+     15.1,
+     15.5,
+     15.3,
+     15.8,
+     15.7,
+     15.4,
+     13.6,
+     15.6
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, outliers",
+    "version": "R version 4.3.3 (2024-02-29), outliers 0.15",
+    "call": "outliers::dixon.test(x, type = 21, opposite = FALSE / TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "dixon_ratio",
+    "args": [
+     [
+      15.2,
+      15.6,
+      15.4,
+      15.9,
+      15.1,
+      15.5,
+      15.3,
+      15.8,
+      15.7,
+      15.4,
+      13.6,
+      15.6
+     ],
+     {}
+    ],
+    "read": {
+     "high ratio": "high.ratio",
+     "low ratio": "low.ratio"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "high ratio",
+     "value": 0.2500000000000011,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "low ratio",
+     "value": 0.7272727272727267,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "dixon.n16.r22",
+   "method": "Dixon ratio r22 at the high and the low end (ratio chosen by n)",
+   "data": {
+    "values": [
+     20.4,
+     20.9,
+     21.2,
+     20.7,
+     21,
+     20.8,
+     20.6,
+     21.1,
+     20.5,
+     20.9,
+     21.3,
+     20.7,
+     19.2,
+     20.8,
+     21,
+     22.9
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, outliers",
+    "version": "R version 4.3.3 (2024-02-29), outliers 0.15",
+    "call": "outliers::dixon.test(x, type = 22, opposite = FALSE / TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "dixon_ratio",
+    "args": [
+     [
+      20.4,
+      20.9,
+      21.2,
+      20.7,
+      21,
+      20.8,
+      20.6,
+      21.1,
+      20.5,
+      20.9,
+      21.3,
+      20.7,
+      19.2,
+      20.8,
+      21,
+      22.9
+     ],
+     {}
+    ],
+    "read": {
+     "high ratio": "high.ratio",
+     "low ratio": "low.ratio"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "high ratio",
+     "value": 0.7083333333333335,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "low ratio",
+     "value": 0.6500000000000004,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "esd.n18.k3",
+   "method": "Generalised ESD (Rosner 1983): R_i and lambda_i per step, number of outliers",
+   "data": {
+    "values": [
+     9.8,
+     10.1,
+     10.4,
+     9.9,
+     10,
+     10.2,
+     9.7,
+     10.3,
+     10.1,
+     9.9,
+     10,
+     10.6,
+     9.6,
+     10.2,
+     13.1,
+     12.4,
+     10,
+     9.8
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, EnvStats",
+    "version": "R version 4.3.3 (2024-02-29), EnvStats 4.0.0",
+    "call": "EnvStats::rosnerTest(x, k = 3, alpha = 0.05)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "generalised_esd",
+    "args": [
+     [
+      9.8,
+      10.1,
+      10.4,
+      9.9,
+      10,
+      10.2,
+      9.7,
+      10.3,
+      10.1,
+      9.9,
+      10,
+      10.6,
+      9.6,
+      10.2,
+      13.1,
+      12.4,
+      10,
+      9.8
+     ],
+     {
+      "maxOutliers": 3
+     }
+    ],
+    "read": {
+     "outliers": "outliers",
+     "R1": "steps.0.statisticValue",
+     "lambda1": "steps.0.critical",
+     "R2": "steps.1.statisticValue",
+     "lambda2": "steps.1.critical",
+     "R3": "steps.2.statisticValue",
+     "lambda3": "steps.2.critical"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "outliers",
+     "value": 2,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "R1",
+     "value": 3.003925266198178,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "lambda1",
+     "value": 2.651599120129792,
+     "tolerance": {
+      "rel": 1e-7,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "R2",
+     "value": 3.546151131276119,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "lambda2",
+     "value": 2.6199636398344386,
+     "tolerance": {
+      "rel": 1e-7,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "R3",
+     "value": 2.1388193455201137,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "lambda3",
+     "value": 2.5856763406719616,
+     "tolerance": {
+      "rel": 1e-7,
+      "abs": 1e-10
+     }
+    }
+   ]
+  },
+  {
+   "id": "esd.n26.k4",
+   "method": "Generalised ESD (Rosner 1983): R_i and lambda_i per step, number of outliers",
+   "data": {
+    "values": [
+     51,
+     48,
+     50,
+     53,
+     47,
+     49,
+     52,
+     50,
+     46,
+     54,
+     50,
+     51,
+     49,
+     48,
+     52,
+     50,
+     47,
+     53,
+     49,
+     51,
+     50,
+     31,
+     48,
+     52,
+     70,
+     50
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, EnvStats",
+    "version": "R version 4.3.3 (2024-02-29), EnvStats 4.0.0",
+    "call": "EnvStats::rosnerTest(x, k = 4, alpha = 0.05)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "generalised_esd",
+    "args": [
+     [
+      51,
+      48,
+      50,
+      53,
+      47,
+      49,
+      52,
+      50,
+      46,
+      54,
+      50,
+      51,
+      49,
+      48,
+      52,
+      50,
+      47,
+      53,
+      49,
+      51,
+      50,
+      31,
+      48,
+      52,
+      70,
+      50
+     ],
+     {
+      "maxOutliers": 4
+     }
+    ],
+    "read": {
+     "outliers": "outliers",
+     "R1": "steps.0.statisticValue",
+     "lambda1": "steps.0.critical",
+     "R2": "steps.1.statisticValue",
+     "lambda2": "steps.1.critical",
+     "R3": "steps.2.statisticValue",
+     "lambda3": "steps.2.critical",
+     "R4": "steps.3.statisticValue",
+     "lambda4": "steps.3.critical"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "outliers",
+     "value": 2,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "R1",
+     "value": 3.4054707563470834,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "lambda1",
+     "value": 2.840774076470642,
+     "tolerance": {
+      "rel": 1e-7,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "R2",
+     "value": 4.238042064427822,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "lambda2",
+     "value": 2.821681237805195,
+     "tolerance": {
+      "rel": 1e-7,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "R3",
+     "value": 1.9378085666072196,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "lambda3",
+     "value": 2.8015511615503152,
+     "tolerance": {
+      "rel": 1e-7,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "R4",
+     "value": 1.9902576013403641,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "lambda4",
+     "value": 2.7802768214498634,
+     "tolerance": {
+      "rel": 1e-7,
+      "abs": 1e-10
+     }
+    }
+   ]
+  }
+ ]
+}

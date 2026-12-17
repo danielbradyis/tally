@@ -1,0 +1,75 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "13.5", "name": "Wilson, Clopper-Pearson, Poisson rate"},
+ "cases": [
+  {"id": "share.7.of.30", "method": "Clopper-Pearson and Wilson intervals of a share at level 0.95; exact two-sided P against 0.5 (as or less likely)", "data": {"successes": 7, "trials": 30, "level": 0.95}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "binom.test(k, n, conf.level)$conf.int; prop.test(k, n, conf.level, correct = FALSE)$conf.int; binom.test(k, n, p = 0.5)$p.value", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "share.7.of.30"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "binomial", "args": [{"successes": 7, "trials": 30}, {"p0": 0.5}], "read": {"Clopper-Pearson lower": "proportion.ci.0", "Clopper-Pearson upper": "proportion.ci.1", "Wilson lower": "proportion.wilson.ci.0", "Wilson upper": "proportion.wilson.ci.1", "P (as or less likely)": "test.pMinlike"}, "load": true},
+   "expected": [
+    {"name": "Clopper-Pearson lower", "value": 0.0993378649580198, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Clopper-Pearson upper", "value": 0.422836522978219, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Wilson lower", "value": 0.117923881444895, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "Wilson upper", "value": 0.409283261581222, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "P (as or less likely)", "value": 0.0052228793501854, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "share.0.of.12", "method": "Clopper-Pearson and Wilson intervals of a share at level 0.95; exact two-sided P against 0.5 (as or less likely)", "data": {"successes": 0, "trials": 12, "level": 0.95}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "binom.test(k, n, conf.level)$conf.int; prop.test(k, n, conf.level, correct = FALSE)$conf.int; binom.test(k, n, p = 0.5)$p.value", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "share.0.of.12"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "binomial", "args": [{"successes": 0, "trials": 12}, {"p0": 0.5}], "read": {"Clopper-Pearson lower": "proportion.ci.0", "Clopper-Pearson upper": "proportion.ci.1", "Wilson lower": "proportion.wilson.ci.0", "Wilson upper": "proportion.wilson.ci.1", "P (as or less likely)": "test.pMinlike"}, "load": true},
+   "expected": [
+    {"name": "Clopper-Pearson lower", "value": 0.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Clopper-Pearson upper", "value": 0.264648469397051, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Wilson lower", "value": 0.0, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "Wilson upper", "value": 0.242494006655241, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "P (as or less likely)", "value": 0.00048828125, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "share.25.of.25", "method": "Clopper-Pearson and Wilson intervals of a share at level 0.95; exact two-sided P against 0.5 (as or less likely)", "data": {"successes": 25, "trials": 25, "level": 0.95}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "binom.test(k, n, conf.level)$conf.int; prop.test(k, n, conf.level, correct = FALSE)$conf.int; binom.test(k, n, p = 0.5)$p.value", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "share.25.of.25"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "binomial", "args": [{"successes": 25, "trials": 25}, {"p0": 0.5}], "read": {"Clopper-Pearson lower": "proportion.ci.0", "Clopper-Pearson upper": "proportion.ci.1", "Wilson lower": "proportion.wilson.ci.0", "Wilson upper": "proportion.wilson.ci.1", "P (as or less likely)": "test.pMinlike"}, "load": true},
+   "expected": [
+    {"name": "Clopper-Pearson lower", "value": 0.862814828469287, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Clopper-Pearson upper", "value": 1.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Wilson lower", "value": 0.866807749060952, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "Wilson upper", "value": 1.0, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "P (as or less likely)", "value": 5.96046447753906e-08, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "share.3.of.1000", "method": "Clopper-Pearson and Wilson intervals of a share at level 0.95; exact two-sided P against 0.5 (as or less likely)", "data": {"successes": 3, "trials": 1000, "level": 0.95}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "binom.test(k, n, conf.level)$conf.int; prop.test(k, n, conf.level, correct = FALSE)$conf.int; binom.test(k, n, p = 0.5)$p.value", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "share.3.of.1000"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "binomial", "args": [{"successes": 3, "trials": 1000}, {"p0": 0.5}], "read": {"Clopper-Pearson lower": "proportion.ci.0", "Clopper-Pearson upper": "proportion.ci.1", "Wilson lower": "proportion.wilson.ci.0", "Wilson upper": "proportion.wilson.ci.1", "P (as or less likely)": "test.pMinlike"}, "load": true},
+   "expected": [
+    {"name": "Clopper-Pearson lower", "value": 0.000619099931649572, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Clopper-Pearson upper", "value": 0.00874202323847828, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Wilson lower", "value": 0.00102078388113862, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "Wilson upper", "value": 0.00878301405350317, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "P (as or less likely)", "value": 3.11089430140333e-293, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "share.1.of.2", "method": "Clopper-Pearson and Wilson intervals of a share at level 0.95; exact two-sided P against 0.5 (as or less likely)", "data": {"successes": 1, "trials": 2, "level": 0.95}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "binom.test(k, n, conf.level)$conf.int; prop.test(k, n, conf.level, correct = FALSE)$conf.int; binom.test(k, n, p = 0.5)$p.value", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "share.1.of.2"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "binomial", "args": [{"successes": 1, "trials": 2}, {"p0": 0.5}], "read": {"Clopper-Pearson lower": "proportion.ci.0", "Clopper-Pearson upper": "proportion.ci.1", "Wilson lower": "proportion.wilson.ci.0", "Wilson upper": "proportion.wilson.ci.1", "P (as or less likely)": "test.pMinlike"}, "load": true},
+   "expected": [
+    {"name": "Clopper-Pearson lower", "value": 0.0125791170934251, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Clopper-Pearson upper", "value": 0.987420882906575, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Wilson lower", "value": 0.0945312057342307, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "Wilson upper", "value": 0.905468794265769, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "P (as or less likely)", "value": 1.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "poisson.rate.12.in.340.5", "method": "Poisson rate with its exact (Garwood) interval at level 0.95, and the interval of the count", "data": {"events": 12, "time": 340.5, "level": 0.95}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "poisson.test(x, T, conf.level)$conf.int; poisson.test(x, 1, conf.level)$conf.int", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "poisson.rate.12.in.340.5"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "poissonrate", "args": [{"events": 12, "time": 340.5}, {"level": 0.95}], "read": {"rate": "rate.estimate", "rate lower": "rate.ci.0", "rate upper": "rate.ci.1", "count lower": "count.ci.0", "count upper": "count.ci.1"}, "load": true},
+   "expected": [
+    {"name": "rate", "value": 0.0352422907488987, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "rate lower", "value": 0.018210205899331, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "rate upper", "value": 0.0615611895688016, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "count lower", "value": 6.20057510872222, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "count upper", "value": 20.961585048177, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "poisson.rate.0.in.50", "method": "Poisson rate with its exact (Garwood) interval at level 0.95, and the interval of the count", "data": {"events": 0, "time": 50, "level": 0.95}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "poisson.test(x, T, conf.level)$conf.int; poisson.test(x, 1, conf.level)$conf.int", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "poisson.rate.0.in.50"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "poissonrate", "args": [{"events": 0, "time": 50}, {"level": 0.95}], "read": {"rate": "rate.estimate", "rate lower": "rate.ci.0", "rate upper": "rate.ci.1", "count lower": "count.ci.0", "count upper": "count.ci.1"}, "load": true},
+   "expected": [
+    {"name": "rate", "value": 0.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "rate lower", "value": 0.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "rate upper", "value": 0.0737775890822787, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "count lower", "value": 0.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "count upper", "value": 3.68887945411394, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "poisson.rate.1.in.0.75", "method": "Poisson rate with its exact (Garwood) interval at level 0.9, and the interval of the count", "data": {"events": 1, "time": 0.75, "level": 0.9}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "poisson.test(x, T, conf.level)$conf.int; poisson.test(x, 1, conf.level)$conf.int", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "poisson.rate.1.in.0.75"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "poissonrate", "args": [{"events": 1, "time": 0.75}, {"level": 0.9}], "read": {"rate": "rate.estimate", "rate lower": "rate.ci.0", "rate upper": "rate.ci.1", "count lower": "count.ci.0", "count upper": "count.ci.1"}, "load": true},
+   "expected": [
+    {"name": "rate", "value": 1.33333333333333, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "rate lower", "value": 0.0683910591834007, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "rate upper", "value": 6.32515269118744, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "count lower", "value": 0.0512932943875505, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "count upper", "value": 4.74386451839058, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "poisson.rate.250.in.1200", "method": "Poisson rate with its exact (Garwood) interval at level 0.99, and the interval of the count", "data": {"events": 250, "time": 1200, "level": 0.99}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "poisson.test(x, T, conf.level)$conf.int; poisson.test(x, 1, conf.level)$conf.int", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "poisson.rate.250.in.1200"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "poissonrate", "args": [{"events": 250, "time": 1200}, {"level": 0.99}], "read": {"rate": "rate.estimate", "rate lower": "rate.ci.0", "rate upper": "rate.ci.1", "count lower": "count.ci.0", "count upper": "count.ci.1"}, "load": true},
+   "expected": [
+    {"name": "rate", "value": 0.208333333333333, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "rate lower", "value": 0.175959735359303, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "rate upper", "value": 0.244737240272858, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "count lower", "value": 211.151682431164, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "count upper", "value": 293.68468832743, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]}
+ ]}

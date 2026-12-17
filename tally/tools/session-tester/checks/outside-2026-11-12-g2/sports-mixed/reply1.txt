@@ -1,0 +1,5 @@
+Test: Linear mixed model for jump height with programme and sex as fixed effects and a random intercept for team (REML, small-sample df such as Kenward-Roger or Satterthwaite, about 6 df); equivalent fallback: two-sample t-test on the 8 team means of sex-adjusted jump height.
+Reason: Teams, not players, were randomised (4 v 4, 3 players each), so players in a team are correlated and the programme effect must be tested against between-team variation, while sex is adjusted at the player level.
+Assumptions: Independent teams; normally distributed team effects and residuals with equal variance in both arms; sex effect the same in both arms (no programme by sex interaction); one measurement per player.
+Would you first ask the trialist anything? Is jump height measured once per player at the end, or on each of the 8 days (which would need repeated measures within player)?
+Confidence: medium

@@ -1,0 +1,5 @@
+group,dose,weight,ratio,label,when
+control,0,12.5,=C2/2,=A2&"-"&B2,2024-03-05
+treated,10,14.75,=C3/2,=A3&"-"&B3,2024-03-06
+treated,20,,=SUM(C2:C4),=IF(B4>10;"high";"low"),1900-02-28
+,,,=1/0,=TRUE(),

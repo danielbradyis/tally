@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-trust-list-fetch"
+description = "Enables the trust_list_fetch command without any pre-configured scope."
+commands.allow = ["trust_list_fetch"]
+
+[[permission]]
+identifier = "deny-trust-list-fetch"
+description = "Denies the trust_list_fetch command without any pre-configured scope."
+commands.deny = ["trust_list_fetch"]

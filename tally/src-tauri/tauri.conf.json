@@ -1,0 +1,59 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Tally",
+  "version": "1.0.0-beta.1",
+  "identifier": "io.github.danielbradyis.oscail.tally",
+  "build": {
+    "frontendDist": "../web",
+    "beforeDevCommand": "npm run prepare-web",
+    "beforeBuildCommand": "npm run prepare-web && node ../tools/third-party-licences.mjs tally"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data: blob:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'",
+      "dangerousDisableAssetCspModification": ["style-src"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "Daniel Brady",
+    "copyright": "Copyright (c) 2026 Daniel Brady. MIT License.",
+    "resources": {
+      "../THIRD_PARTY_NOTICES.txt": "THIRD_PARTY_NOTICES.txt",
+      "../THIRD_PARTY_LICENSES.md": "THIRD_PARTY_LICENSES.md",
+      "../../LICENSE": "LICENSE"
+    },
+    "category": "Education",
+    "shortDescription": "Tables, statistics and graphs that explain themselves",
+    "longDescription": "Tally: tables, statistics and graphs with an Analyse wizard that explains why each test fits, and interactive lessons on how statistics work. Part of Oscail Office, free software for scientists.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "displayLanguageSelector": false,
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico"
+      }
+    },
+    "linux": {
+      "deb": {
+        "section": "science",
+        "depends": ["polkitd | policykit-1"],
+        "files": { "/usr/share/polkit-1/actions/io.github.danielbradyis.oscail.tally.sign.policy": "polkit/io.github.danielbradyis.oscail.tally.sign.policy" }
+      },
+      "rpm": {
+        "depends": ["polkit"],
+        "files": { "/usr/share/polkit-1/actions/io.github.danielbradyis.oscail.tally.sign.policy": "polkit/io.github.danielbradyis.oscail.tally.sign.policy" }
+      }
+    }
+  }
+}

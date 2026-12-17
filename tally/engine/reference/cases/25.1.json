@@ -1,0 +1,11 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"25.1","name":"Keyness"},
+ "cases": [
+  {"id":"G10.keyness.mw.1","method":"mannwhitneyu, two-sided, method=PermutationMethod(n_resamples=inf): exact over every split, ties allowed for","data":{"storedIn":"emmi/stats/test/refs.json","at":"/G10.keyness.mw.1"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"emmi/stats/test/refs.json","at":"/G10.keyness.mw.1"},"test":{"file":"emmi/stats/test/keyness.test.js","line":125},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0337995337995338,"tolerance":{"rel":1e-10}}
+   ]},
+  {"id":"G10.keyness.mw.2","method":"mannwhitneyu, two-sided, method='asymptotic', use_continuity=True","data":{"storedIn":"emmi/stats/test/refs.json","at":"/G10.keyness.mw.2"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"emmi/stats/test/refs.json","at":"/G10.keyness.mw.2"},"test":{"file":"emmi/stats/test/keyness.test.js","line":134},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.002359835818379886,"tolerance":{"rel":1e-10}}
+   ]}
+ ]}

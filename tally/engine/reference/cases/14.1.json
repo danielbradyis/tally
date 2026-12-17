@@ -1,0 +1,41 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"14.1","name":"Jonckheere-Terpstra"},
+ "cases": [
+  {"id":"jt.brute.1","method":"jonckheere","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/47/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, every allocation to the groups, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/47"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.9980952380952381,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.004285714285714286,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.008571428571428572,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.008571428571428572,"tolerance":{"rel":1e-14,"abs":1e-300}},
+    {"name":"pGreater (2)","value":0.004285714285714286,"tolerance":{"rel":1e-13,"abs":1e-300}}
+   ]},
+  {"id":"jt.brute.2","method":"jonckheere","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/48/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, every allocation to the groups, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/48"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.9812698412698413,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.030515873015873017,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.061031746031746034,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"variance","value":28.916666666666668,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]},
+  {"id":"jt.brute.3","method":"jonckheere","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/49/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, every allocation to the groups, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/49"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.29365079365079366,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.7777777777777778,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.5873015873015873,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"variance","value":19.666666666666668,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]},
+  {"id":"jt.ties.moments.2","method":"jonckheere","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/52/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force permutation mean and variance with ties (checks the tie-corrected variance formula)","storedIn":"engine/ranks/test/reference.json","at":"/cases/52"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"variance","value":24.933333333333334,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]},
+  {"id":"jt.3g","method":"jonckheere","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/20/args"},"reference":{"kind":"R","tool":"R, clinfun","version":"R 4.6.2, clinfun 1.1.6","call":"R clinfun::jonckheere.test (exact permutation distribution, no ties); two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/20"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.999285714285714,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.00190476190476196,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"p","value":0.00380952380952393,"tolerance":{"rel":1e-9,"relFloor":1e-12}}
+   ]},
+  {"id":"jt.4g","method":"jonckheere","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/21/args"},"reference":{"kind":"R","tool":"R, clinfun","version":"R 4.6.2, clinfun 1.1.6","call":"R clinfun::jonckheere.test (exact permutation distribution, no ties); two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/21"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.997063492063492,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.00587301587301581,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"p","value":0.0117460317460316,"tolerance":{"rel":1e-9,"relFloor":1e-12}}
+   ]}
+ ]}

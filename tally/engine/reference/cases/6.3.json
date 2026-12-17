@@ -1,0 +1,60 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"6.3","name":"Eta, omega squared with intervals"},
+ "cases": [
+  {"id":"worked.0","method":"worked.0","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/worked/0"},"reference":{"kind":"SciPy","tool":"SciPy","version":"not recorded","call":"lambda against both references; the limit on eta squared against SciPy (comment at line 15)","storedIn":"engine/results/test/refs-effectci.json","at":"/worked/0"},"test":{"file":"engine/results/test/effectci.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lambda.1","value":24.17603169239195,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.1","value":24.17603169239194,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.1","value":0.6171128276141092,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"worked.1","method":"worked.1","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/worked/1"},"reference":{"kind":"SciPy","tool":"SciPy","version":"not recorded","call":"lambda against both references; the limit on eta squared against SciPy (comment at line 15)","storedIn":"engine/results/test/refs-effectci.json","at":"/worked/1"},"test":{"file":"engine/results/test/effectci.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lambda.0","value":1.3280496199282992,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.0","value":1.3280496199283034,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda.1","value":40.69914909310831,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.1","value":40.699149093108325,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.0","value":0.08133547183170128,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"ci.1","value":0.730696065483414,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"worked.2","method":"worked.2","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/worked/2"},"reference":{"kind":"SciPy","tool":"SciPy","version":"not recorded","call":"lambda against both references; the limit on eta squared against SciPy (comment at line 15)","storedIn":"engine/results/test/refs-effectci.json","at":"/worked/2"},"test":{"file":"engine/results/test/effectci.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lambda.1","value":23.104707755393147,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.1","value":23.10470775539315,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.1","value":0.49049678591303486,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"anova","method":"anova","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/anova/data"},"reference":{"kind":"SciPy","tool":"SciPy, mpmath, R","version":"SciPy 1.18.1, mpmath 1.4.1","call":"Intervals on overall effect sizes (effectci.mjs; anova, twoway, chisq). References: test/make_refs_effectci.py, output in test/refs-effectci.json: SciPy 1.18.1 ncf / ncx2 with brentq, and an mpmath 1.4.1 Poisson-mixture series (50 digits, independent of Boost). R is not installed here. Worked examples: the table in tally/docs/research/2026-11-22 effect-size intervals.md (k = 3: 0 to 0.62, 0.08 to ","storedIn":"engine/results/test/refs-effectci.json","at":"/anova"},"test":{"file":"engine/results/test/effectci.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":11.94361677744671,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lambda.0","value":3.5550769636214716,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.0","value":3.555076963621471,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda.1","value":56.48431289934479,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.1","value":56.48431289934481,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.0","value":0.19159591580199045,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"ci.1","value":0.7901637521350858,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"twoway.terms.genotype","method":"twoway.terms.genotype","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/twoway/terms/genotype"},"reference":{"kind":"SciPy","tool":"SciPy, mpmath, R","version":"SciPy 1.18.1, mpmath 1.4.1","call":"Intervals on overall effect sizes (effectci.mjs; anova, twoway, chisq). References: test/make_refs_effectci.py, output in test/refs-effectci.json: SciPy 1.18.1 ncf / ncx2 with brentq, and an mpmath 1.4.1 Poisson-mixture series (50 digits, independent of Boost). R is not installed here. Worked examples: the table in tally/docs/research/2026-11-22 effect-size intervals.md (k = 3: 0 to 0.62, 0.08 to ","storedIn":"engine/results/test/refs-effectci.json","at":"/twoway/terms/genotype"},"test":{"file":"engine/results/test/effectci.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":6.6874279599504005,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"partial_omega2_raw","value":0.32155200704299286,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"lambda.0","value":1.0818657586506437,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.0","value":1.0818657586506386,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda.1","value":33.74965319817174,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.1","value":33.749653198171764,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.0","value":0.04313338445635816,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"ci.1","value":0.584413088722067,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"twoway.terms.sex","method":"twoway.terms.sex","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/twoway/terms/sex"},"reference":{"kind":"SciPy","tool":"SciPy, mpmath, R","version":"SciPy 1.18.1, mpmath 1.4.1","call":"Intervals on overall effect sizes (effectci.mjs; anova, twoway, chisq). References: test/make_refs_effectci.py, output in test/refs-effectci.json: SciPy 1.18.1 ncf / ncx2 with brentq, and an mpmath 1.4.1 Poisson-mixture series (50 digits, independent of Boost). R is not installed here. Worked examples: the table in tally/docs/research/2026-11-22 effect-size intervals.md (k = 3: 0 to 0.62, 0.08 to ","storedIn":"engine/results/test/refs-effectci.json","at":"/twoway/terms/sex"},"test":{"file":"engine/results/test/effectci.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":4.220384919720121,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"partial_omega2_raw","value":0.11830783911461427,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"lambda.1","value":16.802028837579073,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.1","value":16.80202883757908,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.1","value":0.4117939552580346,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"twoway.terms.genotype:sex","method":"twoway.terms.genotype:sex","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/twoway/terms/genotype:sex"},"reference":{"kind":"SciPy","tool":"SciPy, mpmath, R","version":"SciPy 1.18.1, mpmath 1.4.1","call":"Intervals on overall effect sizes (effectci.mjs; anova, twoway, chisq). References: test/make_refs_effectci.py, output in test/refs-effectci.json: SciPy 1.18.1 ncf / ncx2 with brentq, and an mpmath 1.4.1 Poisson-mixture series (50 digits, independent of Boost). R is not installed here. Worked examples: the table in tally/docs/research/2026-11-22 effect-size intervals.md (k = 3: 0 to 0.62, 0.08 to ","storedIn":"engine/results/test/refs-effectci.json","at":"/twoway/terms/genotype:sex"},"test":{"file":"engine/results/test/effectci.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":2.281296533977977,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"partial_omega2_raw","value":0.0964737539516563,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"lambda.1","value":16.188743490495888,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.1","value":0.402817856057737,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]}
+ ]}

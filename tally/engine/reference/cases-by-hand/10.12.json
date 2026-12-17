@@ -1,0 +1,47 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "10.12", "name": "Weighted fit, reduced chi-square"},
+ "cases": [
+  {"id": "weighted.michaelis.menten.inverse.variance", "method": "weighted least-squares curve fit: estimates, standard errors, weighted residual sum of squares, residual SD", "data": {"x": [0.02, 0.02, 0.06, 0.06, 0.11, 0.11, 0.22, 0.22, 0.56, 0.56, 1.1, 1.1], "y": [76, 47, 97, 107, 123, 139, 159, 152, 191, 201, 207, 200], "weights": [0.0625, 0.0625, 0.04, 0.04, 0.027778, 0.027778, 0.015625, 0.015625, 0.01, 0.01, 0.008264, 0.008264]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "nls(y ~ Vm * x / (K + x), weights = w); coef(summary(m)); deviance(m); summary(m)$sigma", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "weighted.michaelis.menten.inverse.variance"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["MM", [0.02, 0.02, 0.06, 0.06, 0.11, 0.11, 0.22, 0.22, 0.56, 0.56, 1.1, 1.1], [76, 47, 97, 107, 123, 139, 159, 152, 191, 201, 207, 200], {"weights": [0.0625, 0.0625, 0.04, 0.04, 0.027778, 0.027778, 0.015625, 0.015625, 0.01, 0.01, 0.008264, 0.008264]}], "read": {"Vm": "estimates.Vm", "se Vm": "se.Vm", "K": "estimates.K", "se K": "se.K", "weighted residual sum of squares": "rss", "residual SD (its square is the reduced chi-square when the weights are 1 / variance)": "sigma", "df": "df"}, "load": true},
+   "expected": [
+    {"name": "Vm", "value": 203.5224935066, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se Vm", "value": 11.7965811273388, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "K", "value": 0.0545147268943028, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se K", "value": 0.00892268890014224, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "weighted residual sum of squares", "value": 47.5279506325892, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "residual SD (its square is the reduced chi-square when the weights are 1 / variance)", "value": 2.18009060895618, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "df", "value": 10.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "weighted.michaelis.menten.counts", "method": "weighted least-squares curve fit: estimates, standard errors, weighted residual sum of squares, residual SD", "data": {"x": [0.02, 0.02, 0.06, 0.06, 0.11, 0.11, 0.22, 0.22, 0.56, 0.56, 1.1, 1.1], "y": [76, 47, 97, 107, 123, 139, 159, 152, 191, 201, 207, 200], "weights": [1, 1, 2, 2, 1, 1, 3, 3, 1, 1, 2, 2]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "nls(y ~ Vm * x / (K + x), weights = w); coef(summary(m)); deviance(m); summary(m)$sigma", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "weighted.michaelis.menten.counts"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["MM", [0.02, 0.02, 0.06, 0.06, 0.11, 0.11, 0.22, 0.22, 0.56, 0.56, 1.1, 1.1], [76, 47, 97, 107, 123, 139, 159, 152, 191, 201, 207, 200], {"weights": [1, 1, 2, 2, 1, 1, 3, 3, 1, 1, 2, 2]}], "read": {"Vm": "estimates.Vm", "se Vm": "se.Vm", "K": "estimates.K", "se K": "se.K", "weighted residual sum of squares": "rss", "residual SD (its square is the reduced chi-square when the weights are 1 / variance)": "sigma", "df": "df"}, "load": true},
+   "expected": [
+    {"name": "Vm", "value": 212.033212484676, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se Vm", "value": 6.33902991301114, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "K", "value": 0.0667585064539268, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se K", "value": 0.00804909323734765, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "weighted residual sum of squares", "value": 1598.28556807574, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "residual SD (its square is the reduced chi-square when the weights are 1 / variance)", "value": 12.6423319370903, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "df", "value": 10.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "weighted.4pl.one.over.y.squared", "method": "weighted least-squares curve fit: estimates, standard errors, weighted residual sum of squares, residual SD", "data": {"x": [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], "y": [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621], "weights": [0.00010069, 9.416e-05, 9.53e-05, 9.517e-05, 0.00010367, 9.698e-05, 0.0001186, 0.0001298, 0.00011345, 0.00024673, 0.00027225, 0.00024893, 0.00141034, 0.00131275, 0.00096988, 0.0055262, 0.0026694, 0.00599066, 0.00775305, 0.01111541, 0.0762681]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "nls(y ~ c + (d - c) / (1 + exp(b * (log(x) - log(e)))), weights = w); coef(summary(m)); deviance(m); summary(m)$sigma", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "weighted.4pl.one.over.y.squared"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["LL4", [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621], {"weights": [0.00010069, 9.416e-05, 9.53e-05, 9.517e-05, 0.00010367, 9.698e-05, 0.0001186, 0.0001298, 0.00011345, 0.00024673, 0.00027225, 0.00024893, 0.00141034, 0.00131275, 0.00096988, 0.0055262, 0.0026694, 0.00599066, 0.00775305, 0.01111541, 0.0762681]}], "read": {"b": "estimates.b", "se b": "se.b", "c": "estimates.c", "se c": "se.c", "d": "estimates.d", "se d": "se.d", "e": "estimates.e", "se e": "se.e", "weighted residual sum of squares": "rss", "residual SD (its square is the reduced chi-square when the weights are 1 / variance)": "sigma", "df": "df"}, "load": true},
+   "expected": [
+    {"name": "b", "value": 0.982692111195016, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se b", "value": 0.226605395329052, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "c", "value": 0.864349526037692, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se c", "value": 2.72985050155272, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "d", "value": 108.696293552188, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se d", "value": 12.7017178949792, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "e", "value": 3.78266162315666, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se e", "value": 1.28395864517356, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "weighted residual sum of squares", "value": 0.842635691587119, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "residual SD (its square is the reduced chi-square when the weights are 1 / variance)", "value": 0.222636037935186, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "df", "value": 17.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "weighted.rise.one.heavy.point", "method": "weighted least-squares curve fit: estimates, standard errors, weighted residual sum of squares, residual SD", "data": {"x": [1, 2, 3, 4, 5, 7, 9, 12], "y": [8.3, 10.3, 19.0, 16.0, 15.6, 19.8, 21.1, 22.9], "weights": [1, 1, 1, 1, 50, 1, 1, 1]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "nls(y ~ A * (1 - exp(-k * x)), weights = w); coef(summary(m)); deviance(m); summary(m)$sigma", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "weighted.rise.one.heavy.point"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["RISE", [1, 2, 3, 4, 5, 7, 9, 12], [8.3, 10.3, 19.0, 16.0, 15.6, 19.8, 21.1, 22.9], {"weights": [1, 1, 1, 1, 50, 1, 1, 1]}], "read": {"A": "estimates.A", "se A": "se.A", "k": "estimates.k", "se k": "se.k", "weighted residual sum of squares": "rss", "residual SD (its square is the reduced chi-square when the weights are 1 / variance)": "sigma", "df": "df"}, "load": true},
+   "expected": [
+    {"name": "A", "value": 21.4639305587151, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se A", "value": 3.83252652620928, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "k", "value": 0.270251985490232, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se k", "value": 0.103890493223848, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "weighted residual sum of squares", "value": 80.1926201301283, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "residual SD (its square is the reduced chi-square when the weights are 1 / variance)", "value": 3.65587700673241, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "df", "value": 6.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]}
+ ]}

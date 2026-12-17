@@ -1,0 +1,5 @@
+Test: ANCOVA (linear regression of end total on group, adjusted for start total and sex), two-sided; but only if site is not one-to-one with group. As the dataset stands (all side A at site 1, all side B at site 2) the group effect cannot be separated from site, so no valid comparison is possible and the readings should only be described per side.
+Reason: Randomised two-group parallel design with a baseline and a stratifying factor (sex); ANCOVA on the end score allowing for the start score is the most powerful unbiased analysis, but a site wholly confounded with group makes any group test uninterpretable.
+Assumptions: Independent participants; linear relation of end on start with a common slope in both groups; roughly normal residuals with equal variance; no group by baseline interaction; group not confounded with site.
+Would you first ask the trialist anything? Yes: were participants really randomised individually at one place, or did each site get only one condition (the dataset puts all side A at site 1 and all side B at site 2)?
+Confidence: medium

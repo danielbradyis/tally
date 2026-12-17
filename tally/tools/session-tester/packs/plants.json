@@ -1,0 +1,231 @@
+{
+  "format": 1,
+  "version": 1,
+  "id": "plants",
+  "name": "Plants",
+  "field": "Plant science: growth and yield",
+  "words": {
+    "line_one": "stage",
+    "line_each": "at each stage",
+    "line_all": "the stages",
+    "subject": "plant",
+    "subjects": "plants",
+    "holder": "pot",
+    "holders": "pots",
+    "place": "greenhouse",
+    "places": "greenhouses",
+    "origin": "seed batch",
+    "origins": "seed batches",
+    "line": "Species or cultivar",
+    "line_examples": "a named cultivar, a wild type",
+    "leave": "taken out of the study early",
+    "line_q": "Which growth stages does this study cover?",
+    "sample_eg": "a leaf or the sap",
+    "same_conditions": "light, temperature, water and soil",
+    "pick_bias": "the tallest-looking plants",
+    "falls_ill": "becomes diseased"
+  },
+  "features": {
+    "sexes": false,
+    "housing": "choice",
+    "social": false,
+    "origin": true,
+    "age": false,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": false,
+    "length": true,
+    "settle": true
+  },
+  "source_options": [
+    {
+      "id": "buy",
+      "label": "We will buy the seed or the plants"
+    },
+    {
+      "id": "have",
+      "label": "We grow our own"
+    },
+    {
+      "id": "nd",
+      "label": "Not decided yet"
+    }
+  ],
+  "related_options": [
+    {
+      "id": "one",
+      "label": "All from one seed batch"
+    },
+    {
+      "id": "several",
+      "label": "From several seed batches"
+    },
+    {
+      "id": "dk",
+      "label": "Don't know"
+    }
+  ],
+  "measures": [
+    {
+      "id": "ht",
+      "label": "Height",
+      "kind": "number",
+      "unit": "cm"
+    },
+    {
+      "id": "fw",
+      "label": "Shoot fresh weight",
+      "kind": "number",
+      "unit": "g"
+    },
+    {
+      "id": "dw",
+      "label": "Shoot dry weight",
+      "kind": "number",
+      "unit": "g"
+    },
+    {
+      "id": "ln",
+      "label": "Number of leaves",
+      "kind": "count"
+    },
+    {
+      "id": "yld",
+      "label": "Yield",
+      "kind": "number",
+      "unit": "g"
+    },
+    {
+      "id": "surv",
+      "label": "Survival to harvest",
+      "kind": "yesno"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "feed",
+      "label": "A feed or fertiliser",
+      "reach": true,
+      "made": true,
+      "usual": [
+        "The usual feed",
+        "Water only",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "water",
+      "label": "Something in the water",
+      "reach": true,
+      "made": true,
+      "usual": [
+        "The same water with nothing added",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "spray",
+      "label": "A spray on the leaves",
+      "made": true,
+      "usual": [
+        "A spray of the carrier only",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "soil",
+      "label": "A different soil or compost",
+      "reach": true,
+      "usual": [
+        "The usual soil or compost",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "env",
+      "label": "A change to the growing conditions",
+      "reach": true,
+      "usual": [
+        "The usual conditions",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "live",
+      "label": "Live bacteria, fungi or other microbes",
+      "live": true,
+      "usual": [
+        "The same liquid without the live cells",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "length_units": [
+    "days",
+    "weeks"
+  ],
+  "default_per_origin": 25,
+  "default_per_origin_note": "Plants measured from each {origin} when the number of parents is not given: a default of the session tester with no measured source (26 November 2026, as the silkworm pack's).",
+  "default_per_holder": 1,
+  "related_known_options": [
+    {
+      "id": "known",
+      "label": "Yes, I know which batch each is from"
+    },
+    {
+      "id": "unknown",
+      "label": "No, I don't know"
+    }
+  ],
+  "max_one_origin": 800,
+  "large_n": 1000,
+  "line_options": [
+    {
+      "id": "l0",
+      "label": "Seedlings"
+    },
+    {
+      "id": "l1",
+      "label": "Vegetative growth"
+    },
+    {
+      "id": "l2",
+      "label": "Flowering"
+    },
+    {
+      "id": "l3",
+      "label": "Fruit or seed set"
+    }
+  ],
+  "holder_diff_options": [
+    {
+      "id": "none",
+      "label": "Nothing"
+    },
+    {
+      "id": "place",
+      "label": "Place on the bench"
+    },
+    {
+      "id": "light",
+      "label": "Light"
+    },
+    {
+      "id": "temp",
+      "label": "Temperature"
+    },
+    {
+      "id": "water",
+      "label": "Watering"
+    }
+  ]
+}

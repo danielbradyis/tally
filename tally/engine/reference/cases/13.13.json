@@ -1,0 +1,304 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"13.13","name":"Correlated proportions, paired difference"},
+ "cases": [
+  {"id":"cases.0","method":"cases.0","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/0/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/0"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"difference","value":-0.285714285714286,"tolerance":{"abs":1e-12}},
+    {"name":"newcombe.0","value":-0.506920226686,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":-0.025559124165,"tolerance":{"abs":1e-10}},
+    {"name":"difference (2)","value":-0.285714285714286,"tolerance":{"abs":1e-14}},
+    {"name":"tango.0","value":-0.517232276421,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":-0.026003032481,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.508359306666,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":-0.013379823768,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":-0.260869565217,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.4","method":"cases.4","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/4/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/4"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"difference","value":0.0526315789473684,"tolerance":{"abs":1e-12}},
+    {"name":"newcombe.0","value":-0.097884577866,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.199303758802,"tolerance":{"abs":1e-10}},
+    {"name":"difference (2)","value":0.0526315789473684,"tolerance":{"abs":1e-14}},
+    {"name":"tango.0","value":-0.106100228337,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.214125483305,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.104172067681,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.204172067681,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.8","method":"cases.8","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/8/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/8"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"difference","value":-0.384615384615385,"tolerance":{"abs":1e-12}},
+    {"name":"newcombe.0","value":-0.746385926886,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.152613136389,"tolerance":{"abs":1e-10}},
+    {"name":"difference (2)","value":-0.384615384615385,"tolerance":{"abs":1e-14}},
+    {"name":"newcombe.0 (2)","value":-0.746385926886,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1 (2)","value":0.152613136389,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.0 (3)","value":-0.746385926886,"tolerance":{"abs":1e-7}},
+    {"name":"newcombe.1 (3)","value":0.152613136389,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.810451771658,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.143785104991,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":-0.333333333333,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.12","method":"cases.12","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/12/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/12"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.341479788404,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":-0.040984370554,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.0 (2)","value":-0.341479788404,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1 (2)","value":-0.040984370554,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.373056964132,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":-0.063783928191,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.348095903834,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":-0.026904096166,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.16","method":"cases.16","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/16/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/16"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.072218271297,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.072218271297,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.113513393174,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.113513393174,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.086618989022,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.086618989022,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.20","method":"cases.20","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/20/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/20"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.242494006655,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.242494006655,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.0 (2)","value":-0.242494006655,"tolerance":{"abs":1e-7}},
+    {"name":"newcombe.1 (2)","value":0.242494006655,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.197986260621,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.197986260621,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.24","method":"cases.24","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/24/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/24"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":0.475964379829,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.92952450653,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":0.433010058135,"tolerance":{"abs":1e-7}},
+    {"name":"newcombe.1 (2)","value":0.92952450653,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":0.434776661037,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.976988044845,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":0.705882352941,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.28","method":"cases.28","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/28/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/28"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"difference","value":0.0930232558139535,"tolerance":{"abs":1e-12}},
+    {"name":"newcombe.0","value":-0.020104076888,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.20391583525,"tolerance":{"abs":1e-10}},
+    {"name":"difference (2)","value":0.0930232558139535,"tolerance":{"abs":1e-14}},
+    {"name":"newcombe.0 (2)","value":-0.020104076888,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1 (2)","value":0.20391583525,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.019658922719,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.206910770622,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.021058278333,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.202876460151,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":0.090909090909,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.32","method":"cases.32","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/32/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/32"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":0.00598870128,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.05392345082,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.0 (2)","value":0.00598870128,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1 (2)","value":0.05392345082,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":0.006064749917,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.054344128217,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":0.005895651162,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.053984588359,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":0.02994011976,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.36","method":"cases.36","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/36/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/36"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.441777256036,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.441777256036,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.481337026946,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.481337026946,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.489990996135,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.489990996135,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.40","method":"cases.40","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/40/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/40"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":0.498901093167,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":0.291339129867,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":0.3671396076,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":0.777777777778,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.44","method":"cases.44","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/44/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/44"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.317604282812,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":-0.134084672704,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.327293657252,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":-0.141998520471,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.319259694032,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":-0.131720698125,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":-0.225490196078,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.48","method":"cases.48","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/48/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/48"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.793450685623,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.793450685623,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.0 (2)","value":-0.793450685623,"tolerance":{"abs":1e-7}},
+    {"name":"newcombe.1 (2)","value":0.793450685623,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.9239358829,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.9239358829,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.52","method":"cases.52","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/52/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/52"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.230609799546,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.230609799546,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.354330435067,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.354330435067,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.307978627633,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.307978627633,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.1","method":"cases.1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/1/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/1"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.474798322102,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":-0.068870034765,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.481622491844,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":-0.074630768476,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.468569503618,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":-0.053169626817,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":-0.260869565217,"tolerance":{"abs":1e-10}},
+    {"name":"difference","value":-0.285714285714286,"tolerance":{"abs":1e-14}}
+   ]},
+  {"id":"cases.2","method":"cases.2","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/2/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/2"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.366933827693,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":-0.199813838196,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.366588589562,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":-0.204662888353,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.346039137313,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":-0.175699993122,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":-0.260869565217,"tolerance":{"abs":1e-10}},
+    {"name":"difference","value":-0.285714285714286,"tolerance":{"abs":1e-14}}
+   ]},
+  {"id":"cases.3","method":"cases.3","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/3/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/3"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.622478599051,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.147962528229,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.649205784925,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.195913264387,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.676372919581,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.154633789146,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":-0.260869565217,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.5","method":"cases.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/5/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/5"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.074718172153,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.177211718963,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.077167601286,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.185391720864,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.079385277842,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.179385277842,"tolerance":{"abs":1e-10}},
+    {"name":"difference","value":0.0526315789473684,"tolerance":{"abs":1e-14}}
+   ]},
+  {"id":"cases.6","method":"cases.6","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/6/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/6"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.00032816315,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.10510350568,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":0.002484392855,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.103775005325,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.00305581135,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.10305581135,"tolerance":{"abs":1e-10}},
+    {"name":"difference","value":0.0526315789473684,"tolerance":{"abs":1e-14}}
+   ]},
+  {"id":"cases.7","method":"cases.7","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/7/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/7"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.187382922569,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.283140174919,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.240790937103,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.341491165394,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.208835016335,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.308835016335,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.9","method":"cases.9","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/9/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/9"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.707169229393,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.070451370554,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.0 (2)","value":-0.707169229393,"tolerance":{"abs":1e-7}},
+    {"name":"newcombe.1 (2)","value":0.070451370554,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.733743749011,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.067077082345,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":-0.333333333333,"tolerance":{"abs":1e-10}},
+    {"name":"difference","value":-0.384615384615385,"tolerance":{"abs":1e-14}}
+   ]},
+  {"id":"cases.10","method":"cases.10","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/10/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/10"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.541843675345,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":-0.201377971011,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.0 (2)","value":-0.541843675345,"tolerance":{"abs":1e-7}},
+    {"name":"newcombe.1 (2)","value":-0.201377971011,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.497525889328,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":-0.169140777338,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":-0.333333333333,"tolerance":{"abs":1e-10}},
+    {"name":"difference","value":-0.384615384615385,"tolerance":{"abs":1e-14}}
+   ]},
+  {"id":"cases.11","method":"cases.11","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/11/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/11"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.85616799546,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.436486021717,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.0 (2)","value":-0.85616799546,"tolerance":{"abs":1e-7}},
+    {"name":"newcombe.1 (2)","value":0.436486021717,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.1","value":0.467686985294,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price_centre","value":-0.333333333333,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.13","method":"cases.13","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/13/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/13"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.321413559696,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":-0.065857644222,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.342510908679,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":-0.10073083025,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.322276331085,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":-0.052723668915,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.14","method":"cases.14","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/14/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/14"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.252702473463,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":-0.145019456211,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.253574847864,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":-0.155387963619,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.242766470157,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":-0.132233529843,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.15","method":"cases.15","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/15/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/15"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.413004229364,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.054752519222,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.500382531575,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.118242810519,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.457119808682,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.082119808682,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.17","method":"cases.17","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/17/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/17"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.059311422539,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.059311422539,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.082724308125,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.082724308125,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.072692947105,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.072692947105,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.18","method":"cases.18","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/18/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/18"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.022863241136,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.022863241136,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.014938019138,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.014938019138,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.029808517263,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.029808517263,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.19","method":"cases.19","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/19/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/19"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.129053384684,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.129053384684,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.265202342099,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.265202342099,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.145422110345,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.145422110345,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"cases.21","method":"cases.21","data":{"storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/21/table"},"reference":{"kind":"R","tool":"R, ratesci","version":"R 4.3.3","call":"13.13 | R version 4.3.3 (2024-02-29) | Rscript make_refs_13.13.R | newcombe: ratesci pairbinci(method='MOVER_newc', moverbase='wilson'); tango: pairbinci(method='Score', bcf=FALSE, skew=FALSE) and PropCIs scoreci.mp(b, c, n); bonett_price: pairbinci(method='BP'). x = c(a, b, c, d), difference (b - c) / n.","storedIn":"docs/jobs/partly-finish/b/refs-13.13.json","at":"/cases/21"},"test":{"file":"engine/results/test/pairedprop.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe.0","value":-0.183981194747,"tolerance":{"abs":1e-10}},
+    {"name":"newcombe.1","value":0.183981194747,"tolerance":{"abs":1e-10}},
+    {"name":"tango.0","value":-0.183981194748,"tolerance":{"abs":1e-7}},
+    {"name":"tango.1","value":0.183981194748,"tolerance":{"abs":1e-7}},
+    {"name":"bonett_price.0","value":-0.166155307668,"tolerance":{"abs":1e-10}},
+    {"name":"bonett_price.1","value":0.166155307668,"tolerance":{"abs":1e-10}}
+   ]}
+ ]}

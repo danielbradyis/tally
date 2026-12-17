@@ -1,0 +1,68 @@
+[
+  {
+    "canonical": "{\"format\":\"tally-keys\",\"listId\":\"ed25519:83cd629b1eeff2d963ba66c54b6c21b1\",\"owner\":\"Aoife Ní Bhriain\",\"version\":1}",
+    "sha256": "1a820415c3d71f1a56f54414673cf46cad82622aa5a6f480317c8c7583c1026f",
+    "what": "key list header"
+  },
+  {
+    "canonical": "{\"alg\":\"Ed25519\",\"by\":\"ed25519:83cd629b1eeff2d963ba66c54b6c21b1\",\"date\":\"2026-01-10\",\"domain\":\"oscail-tally-keylist-v1\",\"expires\":\"2028-01-10\",\"key\":\"uwPhPDOlG8i/TKhqdtvR07BFdvig1bRebRlzh20qTtI=\",\"keyId\":\"ed25519:83cd629b1eeff2d963ba66c54b6c21b1\",\"label\":\"lab PC\",\"prev\":\"1a820415c3d71f1a56f54414673cf46cad82622aa5a6f480317c8c7583c1026f\",\"proof\":null,\"type\":\"add\"}",
+    "sha256": "df7a39686f78bb8c3f6823e798848c3160f0b55d9bc9a2c1b21cee8b41a344b2",
+    "what": "event 0 core"
+  },
+  {
+    "canonical": "{\"alg\":\"Ed25519\",\"by\":\"ed25519:83cd629b1eeff2d963ba66c54b6c21b1\",\"date\":\"2026-02-01\",\"domain\":\"oscail-tally-keylist-v1\",\"expires\":\"2028-02-01\",\"key\":\"guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=\",\"keyId\":\"ed25519:66e59e9e9f8075a1b84fe97b9edf5f91\",\"label\":\"laptop\",\"prev\":\"df7a39686f78bb8c3f6823e798848c3160f0b55d9bc9a2c1b21cee8b41a344b2\",\"proof\":{\"alg\":\"Ed25519\",\"date\":\"2026-02-01\",\"domain\":\"oscail-tally-join-v1\",\"key\":\"guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=\",\"keyId\":\"ed25519:66e59e9e9f8075a1b84fe97b9edf5f91\",\"label\":\"laptop\",\"owner\":\"Aoife Ní Bhriain\",\"sig\":\"G8IwxZzec/5p8fBzA6wAJMLN1XcAQtFR10Ylzt4V8HZTwqWoqaD55j/eIDxKeifvWJ2lgGVDka6Cf6fU3ZHNBg==\"},\"type\":\"add\"}",
+    "sha256": "2e142cc26369fd7eb5fb457ee3de9d80aaa5df9cc12c3bdacad92a7368f12151",
+    "what": "event 1 core"
+  },
+  {
+    "canonical": "{\"alg\":\"Ed25519\",\"by\":\"ed25519:83cd629b1eeff2d963ba66c54b6c21b1\",\"date\":\"2027-12-20\",\"domain\":\"oscail-tally-keylist-v1\",\"expires\":\"2029-12-20\",\"key\":\"q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=\",\"keyId\":\"ed25519:71e459af0f2e9c6e284155c3a23e7e13\",\"label\":\"lab PC\",\"prev\":\"2e142cc26369fd7eb5fb457ee3de9d80aaa5df9cc12c3bdacad92a7368f12151\",\"proof\":{\"alg\":\"Ed25519\",\"date\":\"2027-12-20\",\"domain\":\"oscail-tally-join-v1\",\"key\":\"q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=\",\"keyId\":\"ed25519:71e459af0f2e9c6e284155c3a23e7e13\",\"label\":\"lab PC\",\"owner\":\"Aoife Ní Bhriain\",\"sig\":\"iH06m/I9K49D+N83TMK8/FpiY9w3l+XPQlcBoWbEM1UOMFUCKr4toNX+OP9cvFn5utcRatq+H1Mxg1qhzKL9DQ==\"},\"type\":\"add\"}",
+    "sha256": "9d92babafad5d92a548baf4e4930806e1cbb3944ec291bec3bbcadab89be2ca3",
+    "what": "event 2 core"
+  },
+  {
+    "canonical": "{\"alg\":\"Ed25519\",\"by\":\"ed25519:71e459af0f2e9c6e284155c3a23e7e13\",\"date\":\"2028-03-01\",\"domain\":\"oscail-tally-keylist-v1\",\"key\":\"guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=\",\"keyId\":\"ed25519:66e59e9e9f8075a1b84fe97b9edf5f91\",\"note\":{\"alg\":\"Ed25519\",\"domain\":\"oscail-tally-revoke-v1\",\"format\":\"tally-key-revocation\",\"key\":\"guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=\",\"keyId\":\"ed25519:66e59e9e9f8075a1b84fe97b9edf5f91\",\"made\":\"2026-02-01\",\"reason\":\"unspecified\",\"sig\":\"DcbYYnQhGyVQhHnYXU2cX5xVDc6HQaKvApe/3ijy+AQqO1FTjNosxMBq0fNdlTyISekwwZ6YlYv/Kve+oN1rDA==\",\"version\":1},\"prev\":\"9d92babafad5d92a548baf4e4930806e1cbb3944ec291bec3bbcadab89be2ca3\",\"reason\":\"lost\",\"type\":\"revoke\"}",
+    "sha256": "f28702ba243b96787d41c064a6eeeb35138c24b340771c4154ab8852f599388b",
+    "what": "event 3 core"
+  },
+  {
+    "canonical": "{\"alg\":\"Ed25519\",\"date\":\"2026-02-01\",\"domain\":\"oscail-tally-join-v1\",\"key\":\"guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=\",\"keyId\":\"ed25519:66e59e9e9f8075a1b84fe97b9edf5f91\",\"label\":\"laptop\",\"owner\":\"Aoife Ní Bhriain\"}",
+    "sha256": "c58ef16874828118e6545c66b9cfd0c37f623f2354d7147a56b64d03393e3c08",
+    "what": "join request B without sig"
+  },
+  {
+    "canonical": "{\"alg\":\"Ed25519\",\"date\":\"2027-12-20\",\"domain\":\"oscail-tally-join-v1\",\"key\":\"q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=\",\"keyId\":\"ed25519:71e459af0f2e9c6e284155c3a23e7e13\",\"label\":\"lab PC\",\"owner\":\"Aoife Ní Bhriain\"}",
+    "sha256": "6dc13e0307ec71258201244bf95a7edf4522529dee097723d61492543c1f2eba",
+    "what": "join request A2 without sig"
+  },
+  {
+    "canonical": "{\"alg\":\"Ed25519\",\"domain\":\"oscail-tally-revoke-v1\",\"format\":\"tally-key-revocation\",\"key\":\"uwPhPDOlG8i/TKhqdtvR07BFdvig1bRebRlzh20qTtI=\",\"keyId\":\"ed25519:83cd629b1eeff2d963ba66c54b6c21b1\",\"made\":\"2026-01-10\",\"reason\":\"unspecified\",\"version\":1}",
+    "sha256": "4086a1f2047d3f73c9ba39da553f435535b21b1568cb2c7b3121cc051ee76664",
+    "what": "note A without sig"
+  },
+  {
+    "canonical": "{\"alg\":\"Ed25519\",\"domain\":\"oscail-tally-revoke-v1\",\"format\":\"tally-key-revocation\",\"key\":\"guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=\",\"keyId\":\"ed25519:66e59e9e9f8075a1b84fe97b9edf5f91\",\"made\":\"2026-02-01\",\"reason\":\"unspecified\",\"version\":1}",
+    "sha256": "09eb54bad6f0fa10fd658aea1f4a6ee1a81afd1cd7c514cc86faeb3a7b2b27d2",
+    "what": "note B without sig"
+  },
+  {
+    "canonical": "{\"alg\":\"Ed25519\",\"domain\":\"oscail-tally-revoke-v1\",\"format\":\"tally-key-revocation\",\"key\":\"q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=\",\"keyId\":\"ed25519:71e459af0f2e9c6e284155c3a23e7e13\",\"made\":\"2027-12-20\",\"reason\":\"unspecified\",\"version\":1}",
+    "sha256": "5cf31d4134abef8264bd3f48760e2e67f0984a3a53520e0383d69f1a26317da7",
+    "what": "note A2 without sig"
+  },
+  {
+    "sha256": "5dbce91a79f304547f97ff9c8d4687c9fa28322c6f72640b9b70ff0c4e48c7ce",
+    "what": "keys hash of list first (stamps null)"
+  },
+  {
+    "sha256": "03d4d9f14f66caf4abe6bf51f5af2f728490e7edfd544f759157441892433213",
+    "what": "keys hash of list afterJoin (stamps null)"
+  },
+  {
+    "sha256": "c84afa5d86e36f1d2f29db2eb227a28f6be309a6a2f45427d890582b0fe609fe",
+    "what": "keys hash of list afterRotation (stamps null)"
+  },
+  {
+    "sha256": "6ef712999a32867bcdb3069d1cd867fd464442a69adf28079bebf1eccb9c1c86",
+    "what": "keys hash of list final (stamps null)"
+  }
+]

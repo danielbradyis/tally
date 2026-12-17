@@ -1,0 +1,36 @@
+{
+ "o_measures": {
+  "tap": [
+   "[data-opt=surv]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "note": "Job K: nothing given on purpose (silkworms-share)."
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_surv]"
+  ]
+ },
+ "n_share": {
+  "tap": [
+   "[data-opt=yes]"
+  ],
+  "fill2": {
+   "[data-typein=yes]": "3 to 1"
+  }
+ },
+ "n_share_nod": {
+  "tap": [
+   "[data-opt=right]"
+  ]
+ },
+ "__visit": [
+  "q_aim",
+  "n_share",
+  "n_share_nod"
+ ]
+}

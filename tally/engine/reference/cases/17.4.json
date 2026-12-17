@@ -1,0 +1,18 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"17.4","name":"Hotelling T2"},
+ "cases": [
+  {"id":"MV.hotelling.one","method":"hotellingOne","data":{"storedIn":"engine/multivariate/test/refs.json","at":"/cases/3/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels test_mvmean","storedIn":"engine/multivariate/test/refs.json","at":"/cases/3"},"test":{"file":"engine/multivariate/test/multivariate.test.mjs","line":49},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"T2","value":9.798374709110586,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"F","value":2.922322281664561,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"p","value":0.06389217319389574,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"MV.hotelling.two","method":"hotellingTwo","data":{"storedIn":"engine/multivariate/test/refs.json","at":"/cases/4/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels test_mvmean_2indep","storedIn":"engine/multivariate/test/refs.json","at":"/cases/4"},"test":{"file":"engine/multivariate/test/multivariate.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"T2","value":12.175581618662344,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"F","value":2.6090532039990735,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"p","value":0.07020725765287777,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"F (2)","value":2.6090532039990735,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p (2)","value":0.07020725765287777,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"F (3)","value":2.6090532039990735,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

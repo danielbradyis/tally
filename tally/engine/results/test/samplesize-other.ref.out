@@ -1,0 +1,28 @@
+rank2_d05 {'perGroup': 74, 'total': 148}
+rank2_holders {'perGroup': 17, 'total': 34}
+rank2_k3 {'perGroup': 37, 'total': 111}
+spearman_r03 {'perGroup': 87, 'total': 87}
+spearman_r05_p90 {'perGroup': 40, 'total': 40}
+counts_rr15 {'perGroup': 20, 'total': 40}
+counts_over {'perGroup': 25, 'total': 50}
+chisq_3x3_w03 {'perGroup': 45, 'total': 135}
+chisq_2x4_w02 {'perGroup': 178, 'total': 356}
+chisq_probs {'perGroup': 20, 'total': 40}
+survival_k3 {'perGroup': 68, 'total': 204, 'events': 91}
+survival_k4 {'perGroup': 127, 'total': 508, 'events': 155}
+survival_nph_delay {'perGroup': 502, 'total': 1004, 'nTotalExact': 1004, 'events': 282.1511015956505}
+survival_accrual {'perGroup': 133, 'total': 266}
+survival_k3_share {'perGroup': 61, 'total': 183, 'events': 91}
+survival_nph_share {'perGroup': 84, 'total': 168, 'nTotalExact': 167, 'events': 67.69387825294926}
+survival_accrual_median {'perGroup': 63, 'total': 126}
+cluster_prop_classroom {'perGroup': 16, 'total': 32}
+cluster_prop_m1 {'perGroup': 32, 'total': 64}
+equivalence_parallel {'perGroup': 70, 'total': 140}
+equivalence_paired {'perGroup': 40, 'total': 40}
+noninferiority_parallel {'perGroup': 64, 'total': 128}
+noninferiority_diff {'perGroup': 60, 'total': 120}
+kappa_06 {'perGroup': 85, 'total': 85}
+cluster_prop {'perGroup': 24, 'total': 48}
+cluster_prop_cv {'perGroup': 26, 'total': 52}
+cluster_counts {'perGroup': 16, 'total': 32}
+scipy 1.18.1 statsmodels 0.15.0

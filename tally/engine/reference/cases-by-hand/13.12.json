@@ -1,0 +1,1073 @@
+{
+ "format": "tally-reference-cases/1",
+ "statistic": {
+  "id": "13.12",
+  "name": "Sensitivity, specificity, ROC, DeLong"
+ },
+ "cases": [
+  {
+   "id": "delong.paired.no.ties",
+   "method": "DeLong comparison of two AUCs on the same units (z, two-sided normal P)",
+   "data": {
+    "score1": [
+     1.2,
+     2.3,
+     3.1,
+     4.4,
+     5,
+     6.2,
+     7.7,
+     8.1,
+     2.9,
+     6.6,
+     3.5,
+     4.9
+    ],
+    "score2": [
+     2,
+     1.1,
+     4.2,
+     3.3,
+     6.1,
+     5.4,
+     8,
+     7.2,
+     3.8,
+     5.5,
+     4.4,
+     6.9
+    ],
+    "outcome": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, pROC",
+    "version": "R version 4.3.3 (2024-02-29), pROC 1.18.5",
+    "call": "pROC::roc.test(roc(o, s1, levels = c(0, 1), direction = '<'), roc(o, s2, ...), method = 'delong', paired = TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/13.12.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "auc_difference",
+    "args": [
+     {
+      "score1": [
+       1.2,
+       2.3,
+       3.1,
+       4.4,
+       5,
+       6.2,
+       7.7,
+       8.1,
+       2.9,
+       6.6,
+       3.5,
+       4.9
+      ],
+      "score2": [
+       2,
+       1.1,
+       4.2,
+       3.3,
+       6.1,
+       5.4,
+       8,
+       7.2,
+       3.8,
+       5.5,
+       4.4,
+       6.9
+      ],
+      "outcome": [
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "positive": 1
+     }
+    ],
+    "read": {
+     "auc1": "auc.0",
+     "auc2": "auc.1",
+     "var1": "variance.0",
+     "var2": "variance.1",
+     "z": "z",
+     "p": "p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "auc1",
+     "value": 0.8611111111111112,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "auc2",
+     "value": 0.9444444444444444,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "var1",
+     "value": 0.012654320987654321,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "var2",
+     "value": 0.004320987654320987,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "z",
+     "value": -1.2247448713915894,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.22067136191984668,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "delong.paired.ties",
+   "method": "DeLong comparison of two AUCs on the same units (z, two-sided normal P)",
+   "data": {
+    "score1": [
+     1,
+     2,
+     2,
+     3,
+     3,
+     4,
+     2,
+     3,
+     4,
+     4,
+     5,
+     5,
+     3,
+     1,
+     4
+    ],
+    "score2": [
+     2,
+     1,
+     3,
+     2,
+     4,
+     3,
+     3,
+     3,
+     5,
+     4,
+     4,
+     5,
+     2,
+     2,
+     5
+    ],
+    "outcome": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, pROC",
+    "version": "R version 4.3.3 (2024-02-29), pROC 1.18.5",
+    "call": "pROC::roc.test(roc(o, s1, levels = c(0, 1), direction = '<'), roc(o, s2, ...), method = 'delong', paired = TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/13.12.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "auc_difference",
+    "args": [
+     {
+      "score1": [
+       1,
+       2,
+       2,
+       3,
+       3,
+       4,
+       2,
+       3,
+       4,
+       4,
+       5,
+       5,
+       3,
+       1,
+       4
+      ],
+      "score2": [
+       2,
+       1,
+       3,
+       2,
+       4,
+       3,
+       3,
+       3,
+       5,
+       4,
+       4,
+       5,
+       2,
+       2,
+       5
+      ],
+      "outcome": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "positive": 1
+     }
+    ],
+    "read": {
+     "auc1": "auc.0",
+     "auc2": "auc.1",
+     "var1": "variance.0",
+     "var2": "variance.1",
+     "z": "z",
+     "p": "p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "auc1",
+     "value": 0.8303571428571428,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "auc2",
+     "value": 0.8303571428571428,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "var1",
+     "value": 0.010807671282798834,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "var2",
+     "value": 0.010777301992225461,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "z",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "p",
+     "value": 1,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "delong.independent",
+   "method": "DeLong comparison of two AUCs from independent samples: D statistic and AUCs (pROC's t-based P not compared)",
+   "data": {
+    "sampleA": {
+     "score": [
+      1.1,
+      2.2,
+      3.4,
+      4,
+      5.3,
+      6.1,
+      2.8,
+      4.6
+     ],
+     "outcome": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    "sampleB": {
+     "score": [
+      1.5,
+      3.2,
+      2.1,
+      4.4,
+      6,
+      5.2,
+      7.1,
+      3.9,
+      2.6
+     ],
+     "outcome": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ]
+    }
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, pROC",
+    "version": "R version 4.3.3 (2024-02-29), pROC 1.18.5",
+    "call": "pROC::roc.test(rocA, rocB, method = 'delong', paired = FALSE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/13.12.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "auc_difference",
+    "args": [
+     {
+      "sampleA": {
+       "score": [
+        1.1,
+        2.2,
+        3.4,
+        4,
+        5.3,
+        6.1,
+        2.8,
+        4.6
+       ],
+       "outcome": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+       ]
+      },
+      "sampleB": {
+       "score": [
+        1.5,
+        3.2,
+        2.1,
+        4.4,
+        6,
+        5.2,
+        7.1,
+        3.9,
+        2.6
+       ],
+       "outcome": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+       ]
+      }
+     },
+     {
+      "positive": 1
+     }
+    ],
+    "read": {
+     "auc1": "auc.0",
+     "auc2": "auc.1",
+     "D": "z"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "auc1",
+     "value": 0.9375,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "auc2",
+     "value": 0.7,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "D",
+     "value": 1.050167283735749,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "partial.auc.specificity.1.0.8",
+   "method": "Partial AUC over specificity 1 to 0.8, raw and McClish standardised",
+   "data": {
+    "score": [
+     1.2,
+     2.3,
+     3.1,
+     4.4,
+     5,
+     6.2,
+     7.7,
+     8.1,
+     2.9,
+     6.6,
+     3.5,
+     4.9
+    ],
+    "outcome": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, pROC",
+    "version": "R version 4.3.3 (2024-02-29), pROC 1.18.5",
+    "call": "pROC::auc(r, partial.auc = c(1, 0.8), partial.auc.focus = 'specificity', partial.auc.correct = FALSE / TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/13.12.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "partial_auc",
+    "args": [
+     {
+      "score": [
+       1.2,
+       2.3,
+       3.1,
+       4.4,
+       5,
+       6.2,
+       7.7,
+       8.1,
+       2.9,
+       6.6,
+       3.5,
+       4.9
+      ],
+      "outcome": [
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "positive": 1,
+      "focus": "specificity",
+      "range": [
+       0.8,
+       1
+      ]
+     }
+    ],
+    "read": {
+     "partial": "partial",
+     "standardised": "standardised"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "partial",
+     "value": 0.11111111111111109,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "standardised",
+     "value": 0.7530864197530864,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "partial.auc.specificity.0.9.0.5",
+   "method": "Partial AUC over specificity 0.9 to 0.5, raw and McClish standardised",
+   "data": {
+    "score": [
+     1.2,
+     2.3,
+     3.1,
+     4.4,
+     5,
+     6.2,
+     7.7,
+     8.1,
+     2.9,
+     6.6,
+     3.5,
+     4.9
+    ],
+    "outcome": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, pROC",
+    "version": "R version 4.3.3 (2024-02-29), pROC 1.18.5",
+    "call": "pROC::auc(r, partial.auc = c(0.9, 0.5), partial.auc.focus = 'specificity', partial.auc.correct = FALSE / TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/13.12.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "partial_auc",
+    "args": [
+     {
+      "score": [
+       1.2,
+       2.3,
+       3.1,
+       4.4,
+       5,
+       6.2,
+       7.7,
+       8.1,
+       2.9,
+       6.6,
+       3.5,
+       4.9
+      ],
+      "outcome": [
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "positive": 1,
+      "focus": "specificity",
+      "range": [
+       0.5,
+       0.9
+      ]
+     }
+    ],
+    "read": {
+     "partial": "partial",
+     "standardised": "standardised"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "partial",
+     "value": 0.3111111111111111,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "standardised",
+     "value": 0.8412698412698413,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "partial.auc.sensitivity.1.0.75",
+   "method": "Partial AUC over sensitivity 1 to 0.75, raw and McClish standardised",
+   "data": {
+    "score": [
+     1.2,
+     2.3,
+     3.1,
+     4.4,
+     5,
+     6.2,
+     7.7,
+     8.1,
+     2.9,
+     6.6,
+     3.5,
+     4.9
+    ],
+    "outcome": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, pROC",
+    "version": "R version 4.3.3 (2024-02-29), pROC 1.18.5",
+    "call": "pROC::auc(r, partial.auc = c(1, 0.75), partial.auc.focus = 'sensitivity', partial.auc.correct = FALSE / TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/13.12.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "partial_auc",
+    "args": [
+     {
+      "score": [
+       1.2,
+       2.3,
+       3.1,
+       4.4,
+       5,
+       6.2,
+       7.7,
+       8.1,
+       2.9,
+       6.6,
+       3.5,
+       4.9
+      ],
+      "outcome": [
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "positive": 1,
+      "focus": "sensitivity",
+      "range": [
+       0.75,
+       1
+      ]
+     }
+    ],
+    "read": {
+     "partial": "partial",
+     "standardised": "standardised"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "partial",
+     "value": 0.1527777777777778,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "standardised",
+     "value": 0.7777777777777778,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "average.precision.no.ties",
+   "method": "Average precision (step-wise area under the precision-recall points)",
+   "data": {
+    "score": [
+     1.2,
+     2.3,
+     3.1,
+     4.4,
+     5,
+     6.2,
+     7.7,
+     8.1,
+     2.9,
+     6.6,
+     3.5,
+     4.9
+    ],
+    "outcome": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   "reference": {
+    "kind": "Python",
+    "tool": "Python, scikit-learn",
+    "version": "Python 3.11.18, scikit-learn 1.9.1",
+    "call": "sklearn.metrics.average_precision_score(outcome, score)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/13.12.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "precision_recall",
+    "args": [
+     {
+      "score": [
+       1.2,
+       2.3,
+       3.1,
+       4.4,
+       5,
+       6.2,
+       7.7,
+       8.1,
+       2.9,
+       6.6,
+       3.5,
+       4.9
+      ],
+      "outcome": [
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "positive": 1
+     }
+    ],
+    "read": {
+     "AP": "averagePrecision"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "AP",
+     "value": 0.8833333333333333,
+     "tolerance": {
+      "rel": 1e-12,
+      "abs": 1e-14
+     }
+    }
+   ]
+  },
+  {
+   "id": "average.precision.ties",
+   "method": "Average precision (step-wise area under the precision-recall points)",
+   "data": {
+    "score": [
+     1,
+     2,
+     2,
+     3,
+     3,
+     4,
+     2,
+     3,
+     4,
+     4,
+     5,
+     5,
+     3,
+     1,
+     4
+    ],
+    "outcome": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "reference": {
+    "kind": "Python",
+    "tool": "Python, scikit-learn",
+    "version": "Python 3.11.18, scikit-learn 1.9.1",
+    "call": "sklearn.metrics.average_precision_score(outcome, score)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/13.12.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "precision_recall",
+    "args": [
+     {
+      "score": [
+       1,
+       2,
+       2,
+       3,
+       3,
+       4,
+       2,
+       3,
+       4,
+       4,
+       5,
+       5,
+       3,
+       1,
+       4
+      ],
+      "outcome": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "positive": 1
+     }
+    ],
+    "read": {
+     "AP": "averagePrecision"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "AP",
+     "value": 0.8144230769230769,
+     "tolerance": {
+      "rel": 1e-12,
+      "abs": 1e-14
+     }
+    }
+   ]
+  }
+ ]
+}

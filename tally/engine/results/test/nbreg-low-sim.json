@@ -1,0 +1,7852 @@
+{
+ "note": "Complete (2026-11-20): node test/nbreg-size-sim.mjs, the 125 cells of --low-grid, 4,000 data sets a cell, seeds 8181 and 9292, nbreg with the small-theta rule (test at the lower limit of theta, no floor; rule as of commit de273e2c, P unchanged since). Cells first run with an earlier floor of 0.1 are kept only where nothing was withheld (identical under the final code); all others were rerun on the final code. Table: NOTES.md, nbreg small theta step 3.",
+ "seeds": {
+  "8181": [
+   {
+    "id": 3001,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.2,
+    "ok": 2922,
+    "lim": 167,
+    "refused": {
+     "estimate-at-boundary": 1078
+    },
+    "all": {
+     "f": 2,
+     "chi2": 148,
+     "ciOut": 2,
+     "sideHolm": 2,
+     "miss": 2,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 2,
+     "chi2": 23,
+     "ciOut": 2,
+     "sideHolm": 2,
+     "miss": 2,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2247
+   },
+   {
+    "id": 3002,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 2782,
+    "lim": 626,
+    "refused": {
+     "estimate-at-boundary": 1200,
+     "not-converged": 14,
+     "fit_failed": 4
+    },
+    "all": {
+     "f": 49,
+     "chi2": 407,
+     "ciOut": 50,
+     "sideHolm": 49,
+     "miss": 50,
+     "estOut": 1
+    },
+    "onLim": {
+     "f": 49,
+     "chi2": 242,
+     "ciOut": 49,
+     "sideHolm": 49,
+     "miss": 49,
+     "estOut": 0
+    },
+    "disagree": 1,
+    "low": 1578
+   },
+   {
+    "id": 3003,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 1679,
+    "lim": 689,
+    "refused": {
+     "estimate-at-boundary": 2213,
+     "not-converged": 18,
+     "sides_not_separable_from_covariates": 81,
+     "fit_failed": 7,
+     "no-valid-step": 2
+    },
+    "all": {
+     "f": 20,
+     "chi2": 438,
+     "ciOut": 19,
+     "sideHolm": 20,
+     "miss": 19,
+     "estOut": 1
+    },
+    "onLim": {
+     "f": 20,
+     "chi2": 351,
+     "ciOut": 18,
+     "sideHolm": 20,
+     "miss": 18,
+     "estOut": 0
+    },
+    "disagree": 3,
+    "low": 620
+   },
+   {
+    "id": 3004,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.2,
+    "ok": 3836,
+    "lim": 13,
+    "refused": {
+     "estimate-at-boundary": 164
+    },
+    "all": {
+     "f": 81,
+     "chi2": 183,
+     "ciOut": 81,
+     "sideHolm": 81,
+     "miss": 81,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3704,
+    "lowF": 60
+   },
+   {
+    "id": 3005,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 3825,
+    "lim": 72,
+    "refused": {
+     "estimate-at-boundary": 175
+    },
+    "all": {
+     "f": 102,
+     "chi2": 262,
+     "ciOut": 102,
+     "sideHolm": 102,
+     "miss": 102,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 12,
+     "chi2": 25,
+     "ciOut": 12,
+     "sideHolm": 12,
+     "miss": 12,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3495,
+    "lowF": 58
+   },
+   {
+    "id": 3006,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3594,
+    "lim": 113,
+    "refused": {
+     "estimate-at-boundary": 394,
+     "sides_not_separable_from_covariates": 4,
+     "no-valid-step": 1,
+     "not-converged": 6,
+     "fit_failed": 1
+    },
+    "all": {
+     "f": 141,
+     "chi2": 335,
+     "ciOut": 141,
+     "sideHolm": 141,
+     "miss": 141,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 30,
+     "chi2": 67,
+     "ciOut": 30,
+     "sideHolm": 30,
+     "miss": 30,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3169,
+    "lowF": 64
+   },
+   {
+    "id": 3007,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "ok": 3985,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 15
+    },
+    "all": {
+     "f": 143,
+     "chi2": 194,
+     "ciOut": 143,
+     "sideHolm": 143,
+     "miss": 143,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3973,
+    "lowF": 139
+   },
+   {
+    "id": 3008,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 3988,
+    "lim": 3,
+    "refused": {
+     "estimate-at-boundary": 12
+    },
+    "all": {
+     "f": 163,
+     "chi2": 225,
+     "ciOut": 163,
+     "sideHolm": 163,
+     "miss": 163,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 1,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3949,
+    "lowF": 152
+   },
+   {
+    "id": 3009,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3970,
+    "lim": 3,
+    "refused": {
+     "estimate-at-boundary": 29,
+     "not-converged": 1
+    },
+    "all": {
+     "f": 167,
+     "chi2": 251,
+     "ciOut": 167,
+     "sideHolm": 167,
+     "miss": 167,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 2,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3939,
+    "lowF": 160
+   },
+   {
+    "id": 3010,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.2,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 133,
+     "chi2": 162,
+     "ciOut": 133,
+     "sideHolm": 133,
+     "miss": 133,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 133
+   },
+   {
+    "id": 3011,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 166,
+     "chi2": 199,
+     "ciOut": 166,
+     "sideHolm": 166,
+     "miss": 166,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 166
+   },
+   {
+    "id": 3012,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3999,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 172,
+     "chi2": 207,
+     "ciOut": 172,
+     "sideHolm": 172,
+     "miss": 172,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3999,
+    "lowF": 172
+   },
+   {
+    "id": 3013,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.2,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 139,
+     "chi2": 161,
+     "ciOut": 139,
+     "sideHolm": 139,
+     "miss": 139,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 139
+   },
+   {
+    "id": 3014,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 149,
+     "chi2": 166,
+     "ciOut": 149,
+     "sideHolm": 149,
+     "miss": 149,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 149
+   },
+   {
+    "id": 3015,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 170,
+     "chi2": 186,
+     "ciOut": 170,
+     "sideHolm": 170,
+     "miss": 170,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 170
+   },
+   {
+    "id": 3016,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.2,
+    "ok": 3910,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 90
+    },
+    "all": {
+     "f": 97,
+     "chi2": 142,
+     "ciOut": 97,
+     "sideHolm": 97,
+     "miss": 97,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3898,
+    "lowF": 95
+   },
+   {
+    "id": 3017,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 3907,
+    "lim": 5,
+    "refused": {
+     "estimate-at-boundary": 92,
+     "not-converged": 1
+    },
+    "all": {
+     "f": 118,
+     "chi2": 193,
+     "ciOut": 118,
+     "sideHolm": 118,
+     "miss": 118,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 2,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3873,
+    "lowF": 107
+   },
+   {
+    "id": 3018,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3887,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 113
+    },
+    "all": {
+     "f": 144,
+     "chi2": 212,
+     "ciOut": 144,
+     "sideHolm": 144,
+     "miss": 144,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3853,
+    "lowF": 137
+   },
+   {
+    "id": 3019,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.2,
+    "ok": 3994,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 6
+    },
+    "all": {
+     "f": 132,
+     "chi2": 162,
+     "ciOut": 132,
+     "sideHolm": 132,
+     "miss": 132,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3994,
+    "lowF": 132
+   },
+   {
+    "id": 3020,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 3991,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 9
+    },
+    "all": {
+     "f": 167,
+     "chi2": 196,
+     "ciOut": 167,
+     "sideHolm": 167,
+     "miss": 167,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3991,
+    "lowF": 167
+   },
+   {
+    "id": 3021,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3997,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 3
+    },
+    "all": {
+     "f": 174,
+     "chi2": 204,
+     "ciOut": 174,
+     "sideHolm": 174,
+     "miss": 174,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3997,
+    "lowF": 174
+   },
+   {
+    "id": 3022,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.3,
+    "ok": 3347,
+    "lim": 224,
+    "refused": {
+     "estimate-at-boundary": 653
+    },
+    "all": {
+     "f": 18,
+     "chi2": 315,
+     "ciOut": 18,
+     "sideHolm": 18,
+     "miss": 18,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 17,
+     "chi2": 67,
+     "ciOut": 17,
+     "sideHolm": 17,
+     "miss": 17,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2186
+   },
+   {
+    "id": 3023,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 3283,
+    "lim": 798,
+    "refused": {
+     "estimate-at-boundary": 701,
+     "not-converged": 8,
+     "no-valid-step": 1,
+     "fit_failed": 7
+    },
+    "all": {
+     "f": 67,
+     "chi2": 555,
+     "ciOut": 68,
+     "sideHolm": 67,
+     "miss": 68,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 67,
+     "chi2": 341,
+     "ciOut": 67,
+     "sideHolm": 67,
+     "miss": 67,
+     "estOut": 0
+    },
+    "disagree": 1,
+    "low": 1528
+   },
+   {
+    "id": 3024,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 2293,
+    "lim": 1027,
+    "refused": {
+     "estimate-at-boundary": 1587,
+     "sides_not_separable_from_covariates": 97,
+     "not-converged": 16,
+     "fit_failed": 7
+    },
+    "all": {
+     "f": 25,
+     "chi2": 659,
+     "ciOut": 24,
+     "sideHolm": 25,
+     "miss": 24,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 25,
+     "chi2": 532,
+     "ciOut": 24,
+     "sideHolm": 25,
+     "miss": 24,
+     "estOut": 0
+    },
+    "disagree": 1,
+    "low": 608,
+    "held": 1
+   },
+   {
+    "id": 3025,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.3,
+    "ok": 3955,
+    "lim": 16,
+    "refused": {
+     "estimate-at-boundary": 45
+    },
+    "all": {
+     "f": 127,
+     "chi2": 239,
+     "ciOut": 127,
+     "sideHolm": 127,
+     "miss": 127,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3595,
+    "lowF": 63
+   },
+   {
+    "id": 3026,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 3941,
+    "lim": 62,
+    "refused": {
+     "estimate-at-boundary": 57,
+     "not-converged": 2
+    },
+    "all": {
+     "f": 143,
+     "chi2": 332,
+     "ciOut": 143,
+     "sideHolm": 143,
+     "miss": 143,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 12,
+     "chi2": 23,
+     "ciOut": 12,
+     "sideHolm": 12,
+     "miss": 12,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3361,
+    "lowF": 58
+   },
+   {
+    "id": 3027,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3859,
+    "lim": 92,
+    "refused": {
+     "sides_not_separable_from_covariates": 2,
+     "estimate-at-boundary": 138,
+     "no-valid-step": 1
+    },
+    "all": {
+     "f": 146,
+     "chi2": 398,
+     "ciOut": 146,
+     "sideHolm": 146,
+     "miss": 146,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 22,
+     "chi2": 57,
+     "ciOut": 22,
+     "sideHolm": 22,
+     "miss": 22,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3071,
+    "lowF": 45
+   },
+   {
+    "id": 3028,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.3,
+    "ok": 3999,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 130,
+     "chi2": 182,
+     "ciOut": 130,
+     "sideHolm": 130,
+     "miss": 130,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3944,
+    "lowF": 115
+   },
+   {
+    "id": 3029,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 3997,
+    "lim": 2,
+    "refused": {
+     "not-converged": 2,
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 132,
+     "chi2": 186,
+     "ciOut": 132,
+     "sideHolm": 132,
+     "miss": 132,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 2,
+     "chi2": 2,
+     "ciOut": 2,
+     "sideHolm": 2,
+     "miss": 2,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3887,
+    "lowF": 104
+   },
+   {
+    "id": 3030,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3992,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 8
+    },
+    "all": {
+     "f": 165,
+     "chi2": 249,
+     "ciOut": 165,
+     "sideHolm": 165,
+     "miss": 165,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3851,
+    "lowF": 137
+   },
+   {
+    "id": 3031,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.3,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 127,
+     "chi2": 154,
+     "ciOut": 127,
+     "sideHolm": 127,
+     "miss": 127,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3999,
+    "lowF": 126
+   },
+   {
+    "id": 3032,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 154,
+     "chi2": 194,
+     "ciOut": 154,
+     "sideHolm": 154,
+     "miss": 154,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3996,
+    "lowF": 153
+   },
+   {
+    "id": 3033,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 152,
+     "chi2": 180,
+     "ciOut": 152,
+     "sideHolm": 152,
+     "miss": 152
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3995
+   },
+   {
+    "id": 3034,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.3,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 138,
+     "chi2": 165,
+     "ciOut": 138,
+     "sideHolm": 138,
+     "miss": 138,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 138
+   },
+   {
+    "id": 3035,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 144,
+     "chi2": 162,
+     "ciOut": 144,
+     "sideHolm": 144,
+     "miss": 144
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3036,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 146,
+     "chi2": 168,
+     "ciOut": 146,
+     "sideHolm": 146,
+     "miss": 146
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3037,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.3,
+    "ok": 3969,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 31
+    },
+    "all": {
+     "f": 111,
+     "chi2": 160,
+     "ciOut": 111,
+     "sideHolm": 111,
+     "miss": 111,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3915,
+    "lowF": 96
+   },
+   {
+    "id": 3038,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 3964,
+    "lim": 2,
+    "refused": {
+     "estimate-at-boundary": 36
+    },
+    "all": {
+     "f": 138,
+     "chi2": 200,
+     "ciOut": 138,
+     "sideHolm": 138,
+     "miss": 138,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3860,
+    "lowF": 122
+   },
+   {
+    "id": 3039,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3982,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 18
+    },
+    "all": {
+     "f": 157,
+     "chi2": 227,
+     "ciOut": 157,
+     "sideHolm": 157,
+     "miss": 157,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3858,
+    "lowF": 127
+   },
+   {
+    "id": 3040,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.3,
+    "ok": 3999,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 136,
+     "chi2": 171,
+     "ciOut": 136,
+     "sideHolm": 136,
+     "miss": 136,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3999,
+    "lowF": 136
+   },
+   {
+    "id": 3041,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 3999,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 127,
+     "chi2": 150,
+     "ciOut": 127,
+     "sideHolm": 127,
+     "miss": 127,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3996,
+    "lowF": 127
+   },
+   {
+    "id": 3042,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 145,
+     "chi2": 177,
+     "ciOut": 145,
+     "sideHolm": 145,
+     "miss": 145,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3998,
+    "lowF": 144
+   },
+   {
+    "id": 3043,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.35,
+    "ok": 3520,
+    "lim": 258,
+    "refused": {
+     "estimate-at-boundary": 480
+    },
+    "all": {
+     "f": 22,
+     "chi2": 315,
+     "ciOut": 22,
+     "sideHolm": 22,
+     "miss": 22,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 20,
+     "chi2": 78,
+     "ciOut": 20,
+     "sideHolm": 20,
+     "miss": 20,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2164
+   },
+   {
+    "id": 3044,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 3423,
+    "lim": 948,
+    "refused": {
+     "estimate-at-boundary": 563,
+     "fit_failed": 6,
+     "not-converged": 8
+    },
+    "all": {
+     "f": 72,
+     "chi2": 642,
+     "ciOut": 73,
+     "sideHolm": 72,
+     "miss": 73,
+     "estOut": 1
+    },
+    "onLim": {
+     "f": 72,
+     "chi2": 428,
+     "ciOut": 72,
+     "sideHolm": 72,
+     "miss": 72,
+     "estOut": 0
+    },
+    "disagree": 1,
+    "low": 1418
+   },
+   {
+    "id": 3045,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 2544,
+    "lim": 1137,
+    "refused": {
+     "estimate-at-boundary": 1321,
+     "sides_not_separable_from_covariates": 114,
+     "not-converged": 11,
+     "fit_failed": 10
+    },
+    "all": {
+     "f": 19,
+     "chi2": 726,
+     "ciOut": 17,
+     "sideHolm": 19,
+     "miss": 17,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 19,
+     "chi2": 592,
+     "ciOut": 17,
+     "sideHolm": 19,
+     "miss": 17,
+     "estOut": 0
+    },
+    "disagree": 2,
+    "low": 633
+   },
+   {
+    "id": 3046,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.35,
+    "ok": 3968,
+    "lim": 11,
+    "refused": {
+     "estimate-at-boundary": 32
+    },
+    "all": {
+     "f": 120,
+     "chi2": 235,
+     "ciOut": 120,
+     "sideHolm": 120,
+     "miss": 120,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3493,
+    "lowF": 47
+   },
+   {
+    "id": 3047,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 3958,
+    "lim": 50,
+    "refused": {
+     "estimate-at-boundary": 40,
+     "not-converged": 2
+    },
+    "all": {
+     "f": 135,
+     "chi2": 344,
+     "ciOut": 135,
+     "sideHolm": 135,
+     "miss": 135,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 12,
+     "chi2": 25,
+     "ciOut": 12,
+     "sideHolm": 12,
+     "miss": 12,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3140,
+    "lowF": 43
+   },
+   {
+    "id": 3048,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3886,
+    "lim": 88,
+    "refused": {
+     "estimate-at-boundary": 107,
+     "sides_not_separable_from_covariates": 4,
+     "not-converged": 3
+    },
+    "all": {
+     "f": 136,
+     "chi2": 401,
+     "ciOut": 136,
+     "sideHolm": 136,
+     "miss": 136,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 18,
+     "chi2": 46,
+     "ciOut": 18,
+     "sideHolm": 18,
+     "miss": 18,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2869,
+    "lowF": 39
+   },
+   {
+    "id": 3049,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.35,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 109,
+     "chi2": 161,
+     "ciOut": 109,
+     "sideHolm": 109,
+     "miss": 109,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3891,
+    "lowF": 87
+   },
+   {
+    "id": 3050,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 151,
+     "chi2": 216,
+     "ciOut": 151,
+     "sideHolm": 151,
+     "miss": 151,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3803,
+    "lowF": 118
+   },
+   {
+    "id": 3051,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3998,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 2
+    },
+    "all": {
+     "f": 145,
+     "chi2": 230,
+     "ciOut": 145,
+     "sideHolm": 145,
+     "miss": 145,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3745,
+    "lowF": 105
+   },
+   {
+    "id": 3052,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.35,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 122,
+     "chi2": 151,
+     "ciOut": 122,
+     "sideHolm": 122,
+     "miss": 122,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3997,
+    "lowF": 121
+   },
+   {
+    "id": 3053,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 126,
+     "chi2": 156,
+     "ciOut": 126,
+     "sideHolm": 126,
+     "miss": 126,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3992,
+    "lowF": 124
+   },
+   {
+    "id": 3054,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 141,
+     "chi2": 169,
+     "ciOut": 141,
+     "sideHolm": 141,
+     "miss": 141
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3994
+   },
+   {
+    "id": 3055,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.35,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 119,
+     "chi2": 140,
+     "ciOut": 119,
+     "sideHolm": 119,
+     "miss": 119
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3056,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 151,
+     "chi2": 172,
+     "ciOut": 151,
+     "sideHolm": 151,
+     "miss": 151
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3057,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 152,
+     "chi2": 172,
+     "ciOut": 152,
+     "sideHolm": 152,
+     "miss": 152
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3998
+   },
+   {
+    "id": 3058,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.35,
+    "ok": 3990,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 10
+    },
+    "all": {
+     "f": 134,
+     "chi2": 195,
+     "ciOut": 134,
+     "sideHolm": 134,
+     "miss": 134,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3864,
+    "lowF": 112
+   },
+   {
+    "id": 3059,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 3980,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 20
+    },
+    "all": {
+     "f": 150,
+     "chi2": 224,
+     "ciOut": 150,
+     "sideHolm": 150,
+     "miss": 150,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3769,
+    "lowF": 113
+   },
+   {
+    "id": 3060,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3981,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 19
+    },
+    "all": {
+     "f": 166,
+     "chi2": 249,
+     "ciOut": 166,
+     "sideHolm": 166,
+     "miss": 166,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3732,
+    "lowF": 133
+   },
+   {
+    "id": 3061,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.35,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 126,
+     "chi2": 155,
+     "ciOut": 126,
+     "sideHolm": 126,
+     "miss": 126,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3994,
+    "lowF": 125
+   },
+   {
+    "id": 3062,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 160,
+     "chi2": 193,
+     "ciOut": 160,
+     "sideHolm": 160,
+     "miss": 160
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3993
+   },
+   {
+    "id": 3063,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 157,
+     "chi2": 190,
+     "ciOut": 157,
+     "sideHolm": 157,
+     "miss": 157
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3994
+   },
+   {
+    "id": 3064,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.4,
+    "ok": 3651,
+    "lim": 318,
+    "refused": {
+     "estimate-at-boundary": 349
+    },
+    "all": {
+     "f": 23,
+     "chi2": 364,
+     "ciOut": 23,
+     "sideHolm": 23,
+     "miss": 23,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 22,
+     "chi2": 99,
+     "ciOut": 22,
+     "sideHolm": 22,
+     "miss": 22,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2041
+   },
+   {
+    "id": 3065,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 3540,
+    "lim": 966,
+    "refused": {
+     "estimate-at-boundary": 452,
+     "not-converged": 4,
+     "fit_failed": 4
+    },
+    "all": {
+     "f": 73,
+     "chi2": 629,
+     "ciOut": 72,
+     "sideHolm": 73,
+     "miss": 72,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 73,
+     "chi2": 421,
+     "ciOut": 71,
+     "sideHolm": 73,
+     "miss": 71,
+     "estOut": 0
+    },
+    "disagree": 3,
+    "low": 1353
+   },
+   {
+    "id": 3066,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 2727,
+    "lim": 1182,
+    "refused": {
+     "estimate-at-boundary": 1135,
+     "sides_not_separable_from_covariates": 117,
+     "no-valid-step": 1,
+     "not-converged": 15,
+     "fit_failed": 5
+    },
+    "all": {
+     "f": 12,
+     "chi2": 774,
+     "ciOut": 18,
+     "sideHolm": 12,
+     "miss": 18,
+     "estOut": 2
+    },
+    "onLim": {
+     "f": 12,
+     "chi2": 625,
+     "ciOut": 12,
+     "sideHolm": 12,
+     "miss": 12,
+     "estOut": 0
+    },
+    "disagree": 6,
+    "low": 623
+   },
+   {
+    "id": 3067,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.4,
+    "ok": 3981,
+    "lim": 15,
+    "refused": {
+     "estimate-at-boundary": 19
+    },
+    "all": {
+     "f": 137,
+     "chi2": 259,
+     "ciOut": 137,
+     "sideHolm": 137,
+     "miss": 137,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 3,
+     "chi2": 5,
+     "ciOut": 3,
+     "sideHolm": 3,
+     "miss": 3,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3372,
+    "lowF": 51
+   },
+   {
+    "id": 3068,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 3977,
+    "lim": 54,
+    "refused": {
+     "estimate-at-boundary": 23
+    },
+    "all": {
+     "f": 132,
+     "chi2": 337,
+     "ciOut": 132,
+     "sideHolm": 132,
+     "miss": 132,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 10,
+     "chi2": 15,
+     "ciOut": 10,
+     "sideHolm": 10,
+     "miss": 10,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2987,
+    "lowF": 42
+   },
+   {
+    "id": 3069,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3906,
+    "lim": 104,
+    "refused": {
+     "estimate-at-boundary": 92,
+     "sides_not_separable_from_covariates": 1,
+     "not-converged": 1
+    },
+    "all": {
+     "f": 146,
+     "chi2": 452,
+     "ciOut": 146,
+     "sideHolm": 146,
+     "miss": 146,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 29,
+     "chi2": 61,
+     "ciOut": 29,
+     "sideHolm": 29,
+     "miss": 29,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2667,
+    "lowF": 29
+   },
+   {
+    "id": 3070,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.4,
+    "ok": 4000,
+    "lim": 1,
+    "refused": {},
+    "all": {
+     "f": 127,
+     "chi2": 190,
+     "ciOut": 127,
+     "sideHolm": 127,
+     "miss": 127,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3779,
+    "lowF": 83
+   },
+   {
+    "id": 3071,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 3999,
+    "lim": 1,
+    "refused": {
+     "not-converged": 1
+    },
+    "all": {
+     "f": 122,
+     "chi2": 190,
+     "ciOut": 122,
+     "sideHolm": 122,
+     "miss": 122,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3666,
+    "lowF": 80
+   },
+   {
+    "id": 3072,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3998,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 2
+    },
+    "all": {
+     "f": 154,
+     "chi2": 233,
+     "ciOut": 154,
+     "sideHolm": 154,
+     "miss": 154,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3663,
+    "lowF": 104
+   },
+   {
+    "id": 3073,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.4,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 131,
+     "chi2": 148,
+     "ciOut": 131,
+     "sideHolm": 131,
+     "miss": 131
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3991
+   },
+   {
+    "id": 3074,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 144,
+     "chi2": 171,
+     "ciOut": 144,
+     "sideHolm": 144,
+     "miss": 144,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3976,
+    "lowF": 140
+   },
+   {
+    "id": 3075,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 152,
+     "chi2": 177,
+     "ciOut": 152,
+     "sideHolm": 152,
+     "miss": 152
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3985
+   },
+   {
+    "id": 3076,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.4,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 133,
+     "chi2": 158,
+     "ciOut": 133,
+     "sideHolm": 133,
+     "miss": 133
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3077,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 154,
+     "chi2": 176,
+     "ciOut": 154,
+     "sideHolm": 154,
+     "miss": 154
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3995
+   },
+   {
+    "id": 3078,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 157,
+     "chi2": 175,
+     "ciOut": 157,
+     "sideHolm": 157,
+     "miss": 157
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3998
+   },
+   {
+    "id": 3079,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.4,
+    "ok": 3988,
+    "lim": 2,
+    "refused": {
+     "estimate-at-boundary": 12
+    },
+    "all": {
+     "f": 123,
+     "chi2": 184,
+     "ciOut": 123,
+     "sideHolm": 123,
+     "miss": 123,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3758,
+    "lowF": 86
+   },
+   {
+    "id": 3080,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 3989,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 11
+    },
+    "all": {
+     "f": 154,
+     "chi2": 239,
+     "ciOut": 154,
+     "sideHolm": 154,
+     "miss": 154,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 1,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3668,
+    "lowF": 103
+   },
+   {
+    "id": 3081,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3992,
+    "lim": 2,
+    "refused": {
+     "estimate-at-boundary": 8
+    },
+    "all": {
+     "f": 166,
+     "chi2": 271,
+     "ciOut": 166,
+     "sideHolm": 166,
+     "miss": 166,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3614,
+    "lowF": 116
+   },
+   {
+    "id": 3082,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.4,
+    "ok": 3999,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 151,
+     "chi2": 177,
+     "ciOut": 151,
+     "sideHolm": 151,
+     "miss": 151
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3985
+   },
+   {
+    "id": 3083,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 129,
+     "chi2": 158,
+     "ciOut": 129,
+     "sideHolm": 129,
+     "miss": 129
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3978
+   },
+   {
+    "id": 3084,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 142,
+     "chi2": 173,
+     "ciOut": 142,
+     "sideHolm": 142,
+     "miss": 142
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3977
+   },
+   {
+    "id": 3085,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.5,
+    "ok": 3767,
+    "lim": 346,
+    "refused": {
+     "estimate-at-boundary": 233
+    },
+    "all": {
+     "f": 34,
+     "chi2": 413,
+     "ciOut": 34,
+     "sideHolm": 34,
+     "miss": 34,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 34,
+     "chi2": 115,
+     "ciOut": 34,
+     "sideHolm": 34,
+     "miss": 34,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 1742
+   },
+   {
+    "id": 3086,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 3695,
+    "lim": 1049,
+    "refused": {
+     "estimate-at-boundary": 291,
+     "fit_failed": 8,
+     "not-converged": 6
+    },
+    "all": {
+     "f": 77,
+     "chi2": 733,
+     "ciOut": 76,
+     "sideHolm": 77,
+     "miss": 76,
+     "estOut": 1
+    },
+    "onLim": {
+     "f": 77,
+     "chi2": 487,
+     "ciOut": 75,
+     "sideHolm": 77,
+     "miss": 75,
+     "estOut": 0
+    },
+    "disagree": 3,
+    "low": 1113
+   },
+   {
+    "id": 3087,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 2999,
+    "lim": 1362,
+    "refused": {
+     "estimate-at-boundary": 853,
+     "sides_not_separable_from_covariates": 125,
+     "not-converged": 10,
+     "fit_failed": 12,
+     "no-valid-step": 1
+    },
+    "all": {
+     "f": 13,
+     "chi2": 831,
+     "ciOut": 12,
+     "sideHolm": 13,
+     "miss": 12,
+     "estOut": 1
+    },
+    "onLim": {
+     "f": 13,
+     "chi2": 680,
+     "ciOut": 11,
+     "sideHolm": 13,
+     "miss": 11,
+     "estOut": 0
+    },
+    "disagree": 3,
+    "low": 560
+   },
+   {
+    "id": 3088,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.5,
+    "ok": 3992,
+    "lim": 17,
+    "refused": {
+     "estimate-at-boundary": 8
+    },
+    "all": {
+     "f": 118,
+     "chi2": 284,
+     "ciOut": 118,
+     "sideHolm": 118,
+     "miss": 118,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 4,
+     "chi2": 8,
+     "ciOut": 4,
+     "sideHolm": 4,
+     "miss": 4,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2961,
+    "lowF": 24
+   },
+   {
+    "id": 3089,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 3994,
+    "lim": 65,
+    "refused": {
+     "estimate-at-boundary": 6
+    },
+    "all": {
+     "f": 119,
+     "chi2": 326,
+     "ciOut": 119,
+     "sideHolm": 119,
+     "miss": 119,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 10,
+     "chi2": 26,
+     "ciOut": 10,
+     "sideHolm": 10,
+     "miss": 10,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2541,
+    "lowF": 18
+   },
+   {
+    "id": 3090,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3942,
+    "lim": 97,
+    "refused": {
+     "estimate-at-boundary": 56,
+     "sides_not_separable_from_covariates": 2
+    },
+    "all": {
+     "f": 132,
+     "chi2": 465,
+     "ciOut": 132,
+     "sideHolm": 132,
+     "miss": 132,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 23,
+     "chi2": 49,
+     "ciOut": 23,
+     "sideHolm": 23,
+     "miss": 23,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2147,
+    "lowF": 21
+   },
+   {
+    "id": 3091,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 140,
+     "chi2": 206,
+     "ciOut": 140,
+     "sideHolm": 140,
+     "miss": 140,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3524,
+    "lowF": 84
+   },
+   {
+    "id": 3092,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 1,
+    "refused": {},
+    "all": {
+     "f": 147,
+     "chi2": 208,
+     "ciOut": 147,
+     "sideHolm": 147,
+     "miss": 147,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3346,
+    "lowF": 70
+   },
+   {
+    "id": 3093,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3998,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 2
+    },
+    "all": {
+     "f": 153,
+     "chi2": 245,
+     "ciOut": 153,
+     "sideHolm": 153,
+     "miss": 153,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 1,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3247,
+    "lowF": 68
+   },
+   {
+    "id": 3094,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 132,
+     "chi2": 153,
+     "ciOut": 132,
+     "sideHolm": 132,
+     "miss": 132
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3920
+   },
+   {
+    "id": 3095,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 129,
+     "chi2": 158,
+     "ciOut": 129,
+     "sideHolm": 129,
+     "miss": 129
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3859
+   },
+   {
+    "id": 3096,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 156,
+     "chi2": 171,
+     "ciOut": 156,
+     "sideHolm": 156,
+     "miss": 156
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3882
+   },
+   {
+    "id": 3097,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 147,
+     "chi2": 162,
+     "ciOut": 147,
+     "sideHolm": 147,
+     "miss": 147
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3982
+   },
+   {
+    "id": 3098,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 151,
+     "chi2": 166,
+     "ciOut": 151,
+     "sideHolm": 151,
+     "miss": 151
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3971
+   },
+   {
+    "id": 3099,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 151,
+     "chi2": 170,
+     "ciOut": 151,
+     "sideHolm": 151,
+     "miss": 151
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3979
+   },
+   {
+    "id": 3100,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.5,
+    "ok": 3999,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 135,
+     "chi2": 202,
+     "ciOut": 135,
+     "sideHolm": 135,
+     "miss": 135,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3547,
+    "lowF": 76
+   },
+   {
+    "id": 3101,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 3996,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 4
+    },
+    "all": {
+     "f": 176,
+     "chi2": 271,
+     "ciOut": 176,
+     "sideHolm": 176,
+     "miss": 176
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3354
+   },
+   {
+    "id": 3102,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3997,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 3
+    },
+    "all": {
+     "f": 163,
+     "chi2": 277,
+     "ciOut": 163,
+     "sideHolm": 163,
+     "miss": 163,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3210,
+    "lowF": 78
+   },
+   {
+    "id": 3103,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 117,
+     "chi2": 143,
+     "ciOut": 117,
+     "sideHolm": 117,
+     "miss": 117
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3929
+   },
+   {
+    "id": 3104,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 152,
+     "chi2": 178,
+     "ciOut": 152,
+     "sideHolm": 152,
+     "miss": 152
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3877
+   },
+   {
+    "id": 3105,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 153,
+     "chi2": 186,
+     "ciOut": 153,
+     "sideHolm": 153,
+     "miss": 153
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3871
+   },
+   {
+    "id": 3106,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.1,
+    "ok": 3841,
+    "lim": 8,
+    "refused": {
+     "estimate-at-boundary": 159
+    },
+    "all": {
+     "f": 113,
+     "chi2": 166,
+     "ciOut": 113,
+     "sideHolm": 113,
+     "miss": 113,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3825,
+    "lowF": 111,
+    "held": 1
+   },
+   {
+    "id": 3107,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.1,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 148,
+     "chi2": 172,
+     "ciOut": 148,
+     "sideHolm": 148,
+     "miss": 148,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 148
+   },
+   {
+    "id": 3108,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 1,
+    "ok": 4000,
+    "lim": 5,
+    "refused": {},
+    "all": {
+     "f": 161,
+     "chi2": 252,
+     "ciOut": 161,
+     "sideHolm": 161,
+     "miss": 161
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 2,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1
+    },
+    "disagree": 0,
+    "low": 1368
+   },
+   {
+    "id": 3109,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 1,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 171,
+     "chi2": 208,
+     "ciOut": 171,
+     "sideHolm": 171,
+     "miss": 171
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 1657
+   },
+   {
+    "id": 3110,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 3,
+    "ok": 4000,
+    "lim": 93,
+    "refused": {},
+    "all": {
+     "f": 135,
+     "chi2": 263,
+     "ciOut": 135,
+     "sideHolm": 135,
+     "miss": 135
+    },
+    "onLim": {
+     "f": 17,
+     "chi2": 19,
+     "ciOut": 17,
+     "sideHolm": 17,
+     "miss": 17
+    },
+    "disagree": 0,
+    "low": 7
+   },
+   {
+    "id": 3111,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 3,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 191,
+     "chi2": 232,
+     "ciOut": 191,
+     "sideHolm": 191,
+     "miss": 191
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0
+   },
+   {
+    "id": 3112,
+    "n": [
+     10,
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "ok": 3975,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 25
+    },
+    "all": {
+     "f": 149,
+     "chi2": 209,
+     "ciOut": 274,
+     "sideHolm": 135,
+     "miss": 158,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3973,
+    "lowF": 147
+   },
+   {
+    "id": 3113,
+    "n": [
+     10,
+     10,
+     10
+    ],
+    "theta": 0.3,
+    "ok": 3998,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 2
+    },
+    "all": {
+     "f": 132,
+     "chi2": 197,
+     "ciOut": 256,
+     "sideHolm": 131,
+     "miss": 164,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3990,
+    "lowF": 129
+   },
+   {
+    "id": 3114,
+    "n": [
+     10,
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 151,
+     "chi2": 220,
+     "ciOut": 273,
+     "sideHolm": 125,
+     "miss": 161
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3692
+   },
+   {
+    "id": 3115,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.5,
+    "rr": 2.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 1497,
+     "chi2": 1632,
+     "ciOut": 1497,
+     "sideHolm": 1497,
+     "miss": 120
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3950
+   },
+   {
+    "id": 3116,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 1,
+    "rr": 2.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 1387,
+     "chi2": 1767,
+     "ciOut": 1387,
+     "sideHolm": 1387,
+     "miss": 153
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 1363
+   },
+   {
+    "id": 3117,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 3,
+    "rr": 1.8,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 2815,
+     "chi2": 2999,
+     "ciOut": 2815,
+     "sideHolm": 2815,
+     "miss": 179
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0
+   },
+   {
+    "id": 3118,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.7,
+    "ok": 3999,
+    "lim": 31,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 122,
+     "chi2": 302,
+     "ciOut": 122,
+     "sideHolm": 122,
+     "miss": 122,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 5,
+     "chi2": 12,
+     "ciOut": 5,
+     "sideHolm": 5,
+     "miss": 5,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2162,
+    "lowF": 11
+   },
+   {
+    "id": 3119,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 137,
+     "chi2": 224,
+     "ciOut": 137,
+     "sideHolm": 137,
+     "miss": 137,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2648
+   },
+   {
+    "id": 3120,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.7,
+    "ok": 3999,
+    "lim": 2,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 149,
+     "chi2": 236,
+     "ciOut": 149,
+     "sideHolm": 149,
+     "miss": 149,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2658
+   },
+   {
+    "id": 3121,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 143,
+     "chi2": 172,
+     "ciOut": 143,
+     "sideHolm": 143,
+     "miss": 143,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3289
+   },
+   {
+    "id": 3122,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "rate": 50,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 134,
+     "chi2": 192,
+     "ciOut": 134,
+     "sideHolm": 134,
+     "miss": 134,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3997,
+    "lowF": 134,
+    "held": 3
+   },
+   {
+    "id": 3123,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "rate": 50,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 103,
+     "chi2": 166,
+     "ciOut": 103,
+     "sideHolm": 103,
+     "miss": 103,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3832
+   },
+   {
+    "id": 3124,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.05,
+    "ok": 3217,
+    "lim": 10,
+    "refused": {
+     "estimate-at-boundary": 783
+    },
+    "all": {
+     "f": 47,
+     "chi2": 68,
+     "ciOut": 47,
+     "sideHolm": 47,
+     "miss": 47,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3166,
+    "held": 37
+   },
+   {
+    "id": 3125,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.05,
+    "ok": 3986,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 14
+    },
+    "all": {
+     "f": 176,
+     "chi2": 192,
+     "ciOut": 176,
+     "sideHolm": 176,
+     "miss": 176,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3985,
+    "held": 1
+   }
+  ],
+  "9292": [
+   {
+    "id": 3001,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.2,
+    "ok": 2937,
+    "lim": 161,
+    "refused": {
+     "estimate-at-boundary": 1063
+    },
+    "all": {
+     "f": 7,
+     "chi2": 173,
+     "ciOut": 7,
+     "sideHolm": 7,
+     "miss": 7,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 7,
+     "chi2": 32,
+     "ciOut": 7,
+     "sideHolm": 7,
+     "miss": 7,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2293
+   },
+   {
+    "id": 3002,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 2769,
+    "lim": 627,
+    "refused": {
+     "estimate-at-boundary": 1218,
+     "fit_failed": 4,
+     "no-valid-step": 1,
+     "not-converged": 8
+    },
+    "all": {
+     "f": 62,
+     "chi2": 426,
+     "ciOut": 63,
+     "sideHolm": 62,
+     "miss": 63,
+     "estOut": 2
+    },
+    "onLim": {
+     "f": 62,
+     "chi2": 258,
+     "ciOut": 61,
+     "sideHolm": 62,
+     "miss": 61,
+     "estOut": 0
+    },
+    "disagree": 3,
+    "low": 1559
+   },
+   {
+    "id": 3003,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 1777,
+    "lim": 717,
+    "refused": {
+     "estimate-at-boundary": 2121,
+     "sides_not_separable_from_covariates": 83,
+     "not-converged": 14,
+     "fit_failed": 5
+    },
+    "all": {
+     "f": 24,
+     "chi2": 451,
+     "ciOut": 22,
+     "sideHolm": 24,
+     "miss": 22,
+     "estOut": 2
+    },
+    "onLim": {
+     "f": 24,
+     "chi2": 388,
+     "ciOut": 20,
+     "sideHolm": 24,
+     "miss": 20,
+     "estOut": 0
+    },
+    "disagree": 6,
+    "low": 700
+   },
+   {
+    "id": 3004,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.2,
+    "ok": 3803,
+    "lim": 19,
+    "refused": {
+     "estimate-at-boundary": 197
+    },
+    "all": {
+     "f": 81,
+     "chi2": 167,
+     "ciOut": 81,
+     "sideHolm": 81,
+     "miss": 81,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3660,
+    "lowF": 64
+   },
+   {
+    "id": 3005,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 3817,
+    "lim": 73,
+    "refused": {
+     "estimate-at-boundary": 181,
+     "no-valid-step": 1,
+     "not-converged": 1
+    },
+    "all": {
+     "f": 129,
+     "chi2": 276,
+     "ciOut": 129,
+     "sideHolm": 129,
+     "miss": 129,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 16,
+     "chi2": 25,
+     "ciOut": 16,
+     "sideHolm": 16,
+     "miss": 16,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3472,
+    "lowF": 68
+   },
+   {
+    "id": 3006,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3637,
+    "lim": 115,
+    "refused": {
+     "estimate-at-boundary": 355,
+     "not-converged": 6,
+     "sides_not_separable_from_covariates": 2
+    },
+    "all": {
+     "f": 159,
+     "chi2": 363,
+     "ciOut": 159,
+     "sideHolm": 159,
+     "miss": 159,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 36,
+     "chi2": 62,
+     "ciOut": 36,
+     "sideHolm": 36,
+     "miss": 36,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3209,
+    "lowF": 76
+   },
+   {
+    "id": 3007,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "ok": 3988,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 12
+    },
+    "all": {
+     "f": 122,
+     "chi2": 186,
+     "ciOut": 122,
+     "sideHolm": 122,
+     "miss": 122,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3976,
+    "lowF": 121
+   },
+   {
+    "id": 3008,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 3991,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 9
+    },
+    "all": {
+     "f": 165,
+     "chi2": 238,
+     "ciOut": 165,
+     "sideHolm": 165,
+     "miss": 165,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3957,
+    "lowF": 157
+   },
+   {
+    "id": 3009,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3966,
+    "lim": 2,
+    "refused": {
+     "estimate-at-boundary": 34
+    },
+    "all": {
+     "f": 172,
+     "chi2": 228,
+     "ciOut": 172,
+     "sideHolm": 172,
+     "miss": 172,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3918,
+    "lowF": 162
+   },
+   {
+    "id": 3010,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.2,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 150,
+     "chi2": 175,
+     "ciOut": 150,
+     "sideHolm": 150,
+     "miss": 150,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 150
+   },
+   {
+    "id": 3011,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 156,
+     "chi2": 184,
+     "ciOut": 156,
+     "sideHolm": 156,
+     "miss": 156,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 156
+   },
+   {
+    "id": 3012,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3999,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 175,
+     "chi2": 198,
+     "ciOut": 175,
+     "sideHolm": 175,
+     "miss": 175,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3999,
+    "lowF": 175
+   },
+   {
+    "id": 3013,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.2,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 144,
+     "chi2": 161,
+     "ciOut": 144,
+     "sideHolm": 144,
+     "miss": 144,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 144
+   },
+   {
+    "id": 3014,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 157,
+     "chi2": 170,
+     "ciOut": 157,
+     "sideHolm": 157,
+     "miss": 157,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 157
+   },
+   {
+    "id": 3015,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 158,
+     "chi2": 179,
+     "ciOut": 158,
+     "sideHolm": 158,
+     "miss": 158,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 158
+   },
+   {
+    "id": 3016,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.2,
+    "ok": 3908,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 92
+    },
+    "all": {
+     "f": 94,
+     "chi2": 141,
+     "ciOut": 94,
+     "sideHolm": 94,
+     "miss": 94,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3889,
+    "lowF": 88
+   },
+   {
+    "id": 3017,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 3925,
+    "lim": 2,
+    "refused": {
+     "estimate-at-boundary": 75
+    },
+    "all": {
+     "f": 116,
+     "chi2": 174,
+     "ciOut": 116,
+     "sideHolm": 116,
+     "miss": 116,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3894,
+    "lowF": 110
+   },
+   {
+    "id": 3018,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3921,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 79
+    },
+    "all": {
+     "f": 137,
+     "chi2": 221,
+     "ciOut": 137,
+     "sideHolm": 137,
+     "miss": 137,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3878,
+    "lowF": 123
+   },
+   {
+    "id": 3019,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.2,
+    "ok": 3990,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 10
+    },
+    "all": {
+     "f": 133,
+     "chi2": 167,
+     "ciOut": 133,
+     "sideHolm": 133,
+     "miss": 133,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3990,
+    "lowF": 133
+   },
+   {
+    "id": 3020,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "ok": 3997,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 3
+    },
+    "all": {
+     "f": 146,
+     "chi2": 176,
+     "ciOut": 146,
+     "sideHolm": 146,
+     "miss": 146,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3997,
+    "lowF": 146
+   },
+   {
+    "id": 3021,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.2,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3995,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 5
+    },
+    "all": {
+     "f": 182,
+     "chi2": 213,
+     "ciOut": 182,
+     "sideHolm": 182,
+     "miss": 182,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3995,
+    "lowF": 182
+   },
+   {
+    "id": 3022,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.3,
+    "ok": 3329,
+    "lim": 209,
+    "refused": {
+     "estimate-at-boundary": 671
+    },
+    "all": {
+     "f": 14,
+     "chi2": 267,
+     "ciOut": 14,
+     "sideHolm": 14,
+     "miss": 14,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 14,
+     "chi2": 54,
+     "ciOut": 14,
+     "sideHolm": 14,
+     "miss": 14,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2189
+   },
+   {
+    "id": 3023,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 3259,
+    "lim": 826,
+    "refused": {
+     "estimate-at-boundary": 729,
+     "not-converged": 7,
+     "no-valid-step": 1,
+     "fit_failed": 4
+    },
+    "all": {
+     "f": 73,
+     "chi2": 594,
+     "ciOut": 72,
+     "sideHolm": 73,
+     "miss": 72,
+     "estOut": 1
+    },
+    "onLim": {
+     "f": 73,
+     "chi2": 369,
+     "ciOut": 71,
+     "sideHolm": 73,
+     "miss": 71,
+     "estOut": 0
+    },
+    "disagree": 3,
+    "low": 1456
+   },
+   {
+    "id": 3024,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 2356,
+    "lim": 999,
+    "refused": {
+     "estimate-at-boundary": 1510,
+     "sides_not_separable_from_covariates": 117,
+     "not-converged": 11,
+     "fit_failed": 3,
+     "no-valid-step": 3
+    },
+    "all": {
+     "f": 23,
+     "chi2": 659,
+     "ciOut": 22,
+     "sideHolm": 23,
+     "miss": 22,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 23,
+     "chi2": 530,
+     "ciOut": 22,
+     "sideHolm": 23,
+     "miss": 22,
+     "estOut": 0
+    },
+    "disagree": 1,
+    "low": 668
+   },
+   {
+    "id": 3025,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.3,
+    "ok": 3953,
+    "lim": 11,
+    "refused": {
+     "estimate-at-boundary": 47
+    },
+    "all": {
+     "f": 113,
+     "chi2": 238,
+     "ciOut": 113,
+     "sideHolm": 113,
+     "miss": 113,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 1,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3642,
+    "lowF": 55
+   },
+   {
+    "id": 3026,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 3940,
+    "lim": 69,
+    "refused": {
+     "estimate-at-boundary": 58,
+     "fit_failed": 1,
+     "not-converged": 1
+    },
+    "all": {
+     "f": 153,
+     "chi2": 334,
+     "ciOut": 153,
+     "sideHolm": 153,
+     "miss": 153,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 18,
+     "chi2": 36,
+     "ciOut": 18,
+     "sideHolm": 18,
+     "miss": 18,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3334,
+    "lowF": 55
+   },
+   {
+    "id": 3027,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3839,
+    "lim": 97,
+    "refused": {
+     "estimate-at-boundary": 159,
+     "not-converged": 2
+    },
+    "all": {
+     "f": 146,
+     "chi2": 392,
+     "ciOut": 146,
+     "sideHolm": 146,
+     "miss": 146,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 14,
+     "chi2": 58,
+     "ciOut": 14,
+     "sideHolm": 14,
+     "miss": 14,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3055,
+    "lowF": 69
+   },
+   {
+    "id": 3028,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.3,
+    "ok": 3993,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 7
+    },
+    "all": {
+     "f": 116,
+     "chi2": 188,
+     "ciOut": 116,
+     "sideHolm": 116,
+     "miss": 116,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3944,
+    "lowF": 104
+   },
+   {
+    "id": 3029,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 1,
+    "refused": {},
+    "all": {
+     "f": 147,
+     "chi2": 225,
+     "ciOut": 147,
+     "sideHolm": 147,
+     "miss": 147,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 1,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3899,
+    "lowF": 128
+   },
+   {
+    "id": 3030,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3990,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 10
+    },
+    "all": {
+     "f": 154,
+     "chi2": 238,
+     "ciOut": 154,
+     "sideHolm": 154,
+     "miss": 154,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3848,
+    "lowF": 125
+   },
+   {
+    "id": 3031,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.3,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 127,
+     "chi2": 148,
+     "ciOut": 127,
+     "sideHolm": 127,
+     "miss": 127,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 127
+   },
+   {
+    "id": 3032,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 153,
+     "chi2": 186,
+     "ciOut": 153,
+     "sideHolm": 153,
+     "miss": 153,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 153
+   },
+   {
+    "id": 3033,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 143,
+     "chi2": 173,
+     "ciOut": 143,
+     "sideHolm": 143,
+     "miss": 143,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3999,
+    "lowF": 142
+   },
+   {
+    "id": 3034,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.3,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 133,
+     "chi2": 146,
+     "ciOut": 133,
+     "sideHolm": 133,
+     "miss": 133,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 133
+   },
+   {
+    "id": 3035,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 143,
+     "chi2": 164,
+     "ciOut": 143,
+     "sideHolm": 143,
+     "miss": 143
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3036,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 164,
+     "chi2": 189,
+     "ciOut": 164,
+     "sideHolm": 164,
+     "miss": 164
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3037,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.3,
+    "ok": 3965,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 35
+    },
+    "all": {
+     "f": 105,
+     "chi2": 158,
+     "ciOut": 105,
+     "sideHolm": 105,
+     "miss": 105,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3930,
+    "lowF": 95
+   },
+   {
+    "id": 3038,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 3976,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 24
+    },
+    "all": {
+     "f": 158,
+     "chi2": 225,
+     "ciOut": 158,
+     "sideHolm": 158,
+     "miss": 158,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3863,
+    "lowF": 133
+   },
+   {
+    "id": 3039,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3977,
+    "lim": 4,
+    "refused": {
+     "estimate-at-boundary": 23
+    },
+    "all": {
+     "f": 167,
+     "chi2": 241,
+     "ciOut": 167,
+     "sideHolm": 167,
+     "miss": 167,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 3,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3856,
+    "lowF": 145
+   },
+   {
+    "id": 3040,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.3,
+    "ok": 3999,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 123,
+     "chi2": 144,
+     "ciOut": 123,
+     "sideHolm": 123,
+     "miss": 123,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3999,
+    "lowF": 123
+   },
+   {
+    "id": 3041,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 153,
+     "chi2": 182,
+     "ciOut": 153,
+     "sideHolm": 153,
+     "miss": 153,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3998,
+    "lowF": 152
+   },
+   {
+    "id": 3042,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.3,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3999,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 172,
+     "chi2": 200,
+     "ciOut": 172,
+     "sideHolm": 172,
+     "miss": 172,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3997,
+    "lowF": 172
+   },
+   {
+    "id": 3043,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.35,
+    "ok": 3525,
+    "lim": 236,
+    "refused": {
+     "estimate-at-boundary": 475
+    },
+    "all": {
+     "f": 27,
+     "chi2": 331,
+     "ciOut": 27,
+     "sideHolm": 27,
+     "miss": 27,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 26,
+     "chi2": 82,
+     "ciOut": 26,
+     "sideHolm": 26,
+     "miss": 26,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2194
+   },
+   {
+    "id": 3044,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 3453,
+    "lim": 902,
+    "refused": {
+     "estimate-at-boundary": 536,
+     "fit_failed": 4,
+     "not-converged": 7
+    },
+    "all": {
+     "f": 70,
+     "chi2": 620,
+     "ciOut": 70,
+     "sideHolm": 70,
+     "miss": 70,
+     "estOut": 2
+    },
+    "onLim": {
+     "f": 70,
+     "chi2": 405,
+     "ciOut": 68,
+     "sideHolm": 70,
+     "miss": 68,
+     "estOut": 0
+    },
+    "disagree": 4,
+    "low": 1418
+   },
+   {
+    "id": 3045,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 2534,
+    "lim": 1134,
+    "refused": {
+     "estimate-at-boundary": 1321,
+     "sides_not_separable_from_covariates": 120,
+     "no-valid-step": 1,
+     "fit_failed": 10,
+     "not-converged": 14
+    },
+    "all": {
+     "f": 10,
+     "chi2": 716,
+     "ciOut": 10,
+     "sideHolm": 10,
+     "miss": 10,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 10,
+     "chi2": 571,
+     "ciOut": 9,
+     "sideHolm": 10,
+     "miss": 9,
+     "estOut": 0
+    },
+    "disagree": 2,
+    "low": 632
+   },
+   {
+    "id": 3046,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.35,
+    "ok": 3981,
+    "lim": 18,
+    "refused": {
+     "estimate-at-boundary": 19
+    },
+    "all": {
+     "f": 116,
+     "chi2": 232,
+     "ciOut": 116,
+     "sideHolm": 116,
+     "miss": 116,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 3,
+     "chi2": 7,
+     "ciOut": 3,
+     "sideHolm": 3,
+     "miss": 3,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3526,
+    "lowF": 43
+   },
+   {
+    "id": 3047,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 3969,
+    "lim": 56,
+    "refused": {
+     "estimate-at-boundary": 31
+    },
+    "all": {
+     "f": 112,
+     "chi2": 315,
+     "ciOut": 112,
+     "sideHolm": 112,
+     "miss": 112,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 8,
+     "chi2": 21,
+     "ciOut": 8,
+     "sideHolm": 8,
+     "miss": 8,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3226,
+    "lowF": 40
+   },
+   {
+    "id": 3048,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3849,
+    "lim": 91,
+    "refused": {
+     "estimate-at-boundary": 144,
+     "sides_not_separable_from_covariates": 5,
+     "not-converged": 2
+    },
+    "all": {
+     "f": 142,
+     "chi2": 432,
+     "ciOut": 142,
+     "sideHolm": 142,
+     "miss": 142,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 27,
+     "chi2": 55,
+     "ciOut": 27,
+     "sideHolm": 27,
+     "miss": 27,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2799,
+    "lowF": 37
+   },
+   {
+    "id": 3049,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.35,
+    "ok": 4000,
+    "lim": 1,
+    "refused": {},
+    "all": {
+     "f": 128,
+     "chi2": 178,
+     "ciOut": 128,
+     "sideHolm": 128,
+     "miss": 128,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3873,
+    "lowF": 101
+   },
+   {
+    "id": 3050,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 3999,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 148,
+     "chi2": 226,
+     "ciOut": 148,
+     "sideHolm": 148,
+     "miss": 148,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3808,
+    "lowF": 114
+   },
+   {
+    "id": 3051,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3996,
+    "lim": 3,
+    "refused": {
+     "estimate-at-boundary": 4
+    },
+    "all": {
+     "f": 193,
+     "chi2": 283,
+     "ciOut": 193,
+     "sideHolm": 193,
+     "miss": 193,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 2,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3750,
+    "lowF": 139
+   },
+   {
+    "id": 3052,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.35,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 112,
+     "chi2": 132,
+     "ciOut": 112,
+     "sideHolm": 112,
+     "miss": 112,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3998,
+    "lowF": 111
+   },
+   {
+    "id": 3053,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 145,
+     "chi2": 168,
+     "ciOut": 145,
+     "sideHolm": 145,
+     "miss": 145
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3992
+   },
+   {
+    "id": 3054,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 161,
+     "chi2": 186,
+     "ciOut": 161,
+     "sideHolm": 161,
+     "miss": 161
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3994
+   },
+   {
+    "id": 3055,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.35,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 141,
+     "chi2": 155,
+     "ciOut": 141,
+     "sideHolm": 141,
+     "miss": 141
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3999
+   },
+   {
+    "id": 3056,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 144,
+     "chi2": 169,
+     "ciOut": 144,
+     "sideHolm": 144,
+     "miss": 144
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3057,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 158,
+     "chi2": 184,
+     "ciOut": 158,
+     "sideHolm": 158,
+     "miss": 158
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3058,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.35,
+    "ok": 3986,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 14
+    },
+    "all": {
+     "f": 118,
+     "chi2": 182,
+     "ciOut": 118,
+     "sideHolm": 118,
+     "miss": 118,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3852,
+    "lowF": 101
+   },
+   {
+    "id": 3059,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 3989,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 11
+    },
+    "all": {
+     "f": 148,
+     "chi2": 219,
+     "ciOut": 148,
+     "sideHolm": 148,
+     "miss": 148,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3785,
+    "lowF": 111
+   },
+   {
+    "id": 3060,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3986,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 14
+    },
+    "all": {
+     "f": 208,
+     "chi2": 287,
+     "ciOut": 208,
+     "sideHolm": 208,
+     "miss": 208,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 1,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3739,
+    "lowF": 152
+   },
+   {
+    "id": 3061,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.35,
+    "ok": 3998,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 2
+    },
+    "all": {
+     "f": 118,
+     "chi2": 153,
+     "ciOut": 118,
+     "sideHolm": 118,
+     "miss": 118,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3994,
+    "lowF": 117
+   },
+   {
+    "id": 3062,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 150,
+     "chi2": 180,
+     "ciOut": 150,
+     "sideHolm": 150,
+     "miss": 150,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3992,
+    "lowF": 148
+   },
+   {
+    "id": 3063,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.35,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 166,
+     "chi2": 190,
+     "ciOut": 166,
+     "sideHolm": 166,
+     "miss": 166
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3995
+   },
+   {
+    "id": 3064,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.4,
+    "ok": 3641,
+    "lim": 304,
+    "refused": {
+     "estimate-at-boundary": 359
+    },
+    "all": {
+     "f": 30,
+     "chi2": 379,
+     "ciOut": 30,
+     "sideHolm": 30,
+     "miss": 30,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 30,
+     "chi2": 114,
+     "ciOut": 30,
+     "sideHolm": 30,
+     "miss": 30,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2038
+   },
+   {
+    "id": 3065,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 3553,
+    "lim": 973,
+    "refused": {
+     "estimate-at-boundary": 440,
+     "not-converged": 3,
+     "fit_failed": 4
+    },
+    "all": {
+     "f": 65,
+     "chi2": 687,
+     "ciOut": 65,
+     "sideHolm": 65,
+     "miss": 65,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 65,
+     "chi2": 435,
+     "ciOut": 65,
+     "sideHolm": 65,
+     "miss": 65,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 1255
+   },
+   {
+    "id": 3066,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 2739,
+    "lim": 1253,
+    "refused": {
+     "estimate-at-boundary": 1126,
+     "sides_not_separable_from_covariates": 113,
+     "fit_failed": 9,
+     "no-valid-step": 2,
+     "not-converged": 11
+    },
+    "all": {
+     "f": 21,
+     "chi2": 771,
+     "ciOut": 21,
+     "sideHolm": 21,
+     "miss": 21,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 21,
+     "chi2": 625,
+     "ciOut": 21,
+     "sideHolm": 21,
+     "miss": 21,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 588
+   },
+   {
+    "id": 3067,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.4,
+    "ok": 3982,
+    "lim": 19,
+    "refused": {
+     "estimate-at-boundary": 18
+    },
+    "all": {
+     "f": 111,
+     "chi2": 238,
+     "ciOut": 111,
+     "sideHolm": 111,
+     "miss": 111,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 5,
+     "chi2": 7,
+     "ciOut": 5,
+     "sideHolm": 5,
+     "miss": 5,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3319,
+    "lowF": 37
+   },
+   {
+    "id": 3068,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 3986,
+    "lim": 68,
+    "refused": {
+     "estimate-at-boundary": 14
+    },
+    "all": {
+     "f": 139,
+     "chi2": 343,
+     "ciOut": 139,
+     "sideHolm": 139,
+     "miss": 139,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 19,
+     "chi2": 34,
+     "ciOut": 19,
+     "sideHolm": 19,
+     "miss": 19,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2972,
+    "lowF": 30
+   },
+   {
+    "id": 3069,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3910,
+    "lim": 93,
+    "refused": {
+     "estimate-at-boundary": 85,
+     "sides_not_separable_from_covariates": 4,
+     "not-converged": 1
+    },
+    "all": {
+     "f": 141,
+     "chi2": 433,
+     "ciOut": 141,
+     "sideHolm": 141,
+     "miss": 141,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 30,
+     "chi2": 65,
+     "ciOut": 30,
+     "sideHolm": 30,
+     "miss": 30,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2680,
+    "lowF": 30
+   },
+   {
+    "id": 3070,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.4,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 122,
+     "chi2": 174,
+     "ciOut": 122,
+     "sideHolm": 122,
+     "miss": 122,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3797,
+    "lowF": 92
+   },
+   {
+    "id": 3071,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 3,
+    "refused": {},
+    "all": {
+     "f": 144,
+     "chi2": 219,
+     "ciOut": 144,
+     "sideHolm": 144,
+     "miss": 144,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3650,
+    "lowF": 83
+   },
+   {
+    "id": 3072,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 170,
+     "chi2": 247,
+     "ciOut": 170,
+     "sideHolm": 170,
+     "miss": 170,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3630,
+    "lowF": 111
+   },
+   {
+    "id": 3073,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.4,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 136,
+     "chi2": 165,
+     "ciOut": 136,
+     "sideHolm": 136,
+     "miss": 136
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3984
+   },
+   {
+    "id": 3074,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 134,
+     "chi2": 161,
+     "ciOut": 134,
+     "sideHolm": 134,
+     "miss": 134
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3975
+   },
+   {
+    "id": 3075,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 166,
+     "chi2": 206,
+     "ciOut": 166,
+     "sideHolm": 166,
+     "miss": 166
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3981
+   },
+   {
+    "id": 3076,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.4,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 139,
+     "chi2": 153,
+     "ciOut": 139,
+     "sideHolm": 139,
+     "miss": 139
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 4000
+   },
+   {
+    "id": 3077,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 149,
+     "chi2": 167,
+     "ciOut": 149,
+     "sideHolm": 149,
+     "miss": 149
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3998
+   },
+   {
+    "id": 3078,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 148,
+     "chi2": 167,
+     "ciOut": 148,
+     "sideHolm": 148,
+     "miss": 148
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3999
+   },
+   {
+    "id": 3079,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.4,
+    "ok": 3988,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 12
+    },
+    "all": {
+     "f": 141,
+     "chi2": 182,
+     "ciOut": 141,
+     "sideHolm": 141,
+     "miss": 141,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3809,
+    "lowF": 90
+   },
+   {
+    "id": 3080,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 3993,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 7
+    },
+    "all": {
+     "f": 123,
+     "chi2": 196,
+     "ciOut": 123,
+     "sideHolm": 123,
+     "miss": 123,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3684,
+    "lowF": 86
+   },
+   {
+    "id": 3081,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3994,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 6
+    },
+    "all": {
+     "f": 192,
+     "chi2": 310,
+     "ciOut": 192,
+     "sideHolm": 192,
+     "miss": 192,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3603,
+    "lowF": 126
+   },
+   {
+    "id": 3082,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.4,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 118,
+     "chi2": 141,
+     "ciOut": 118,
+     "sideHolm": 118,
+     "miss": 118
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3993
+   },
+   {
+    "id": 3083,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "ok": 3998,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 2
+    },
+    "all": {
+     "f": 159,
+     "chi2": 182,
+     "ciOut": 159,
+     "sideHolm": 159,
+     "miss": 159
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3969
+   },
+   {
+    "id": 3084,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.4,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 163,
+     "chi2": 201,
+     "ciOut": 163,
+     "sideHolm": 163,
+     "miss": 163
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3979
+   },
+   {
+    "id": 3085,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.5,
+    "ok": 3729,
+    "lim": 341,
+    "refused": {
+     "estimate-at-boundary": 271
+    },
+    "all": {
+     "f": 33,
+     "chi2": 414,
+     "ciOut": 33,
+     "sideHolm": 33,
+     "miss": 33,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 32,
+     "chi2": 112,
+     "ciOut": 32,
+     "sideHolm": 32,
+     "miss": 32,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 1766
+   },
+   {
+    "id": 3086,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 3683,
+    "lim": 1041,
+    "refused": {
+     "estimate-at-boundary": 307,
+     "not-converged": 4,
+     "fit_failed": 6
+    },
+    "all": {
+     "f": 73,
+     "chi2": 713,
+     "ciOut": 72,
+     "sideHolm": 73,
+     "miss": 72,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 73,
+     "chi2": 445,
+     "ciOut": 72,
+     "sideHolm": 73,
+     "miss": 72,
+     "estOut": 0
+    },
+    "disagree": 1,
+    "low": 1108
+   },
+   {
+    "id": 3087,
+    "n": [
+     3,
+     3
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3036,
+    "lim": 1391,
+    "refused": {
+     "estimate-at-boundary": 835,
+     "sides_not_separable_from_covariates": 111,
+     "not-converged": 7,
+     "fit_failed": 9,
+     "no-valid-step": 2
+    },
+    "all": {
+     "f": 17,
+     "chi2": 866,
+     "ciOut": 19,
+     "sideHolm": 17,
+     "miss": 19,
+     "estOut": 2
+    },
+    "onLim": {
+     "f": 17,
+     "chi2": 686,
+     "ciOut": 17,
+     "sideHolm": 17,
+     "miss": 17,
+     "estOut": 0
+    },
+    "disagree": 2,
+    "low": 533
+   },
+   {
+    "id": 3088,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.5,
+    "ok": 3997,
+    "lim": 17,
+    "refused": {
+     "estimate-at-boundary": 3
+    },
+    "all": {
+     "f": 122,
+     "chi2": 272,
+     "ciOut": 122,
+     "sideHolm": 122,
+     "miss": 122,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 7,
+     "chi2": 10,
+     "ciOut": 7,
+     "sideHolm": 7,
+     "miss": 7,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2894,
+    "lowF": 23
+   },
+   {
+    "id": 3089,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 3992,
+    "lim": 71,
+    "refused": {
+     "estimate-at-boundary": 8
+    },
+    "all": {
+     "f": 137,
+     "chi2": 349,
+     "ciOut": 137,
+     "sideHolm": 137,
+     "miss": 137,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 17,
+     "chi2": 28,
+     "ciOut": 17,
+     "sideHolm": 17,
+     "miss": 17,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2555,
+    "lowF": 21
+   },
+   {
+    "id": 3090,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3943,
+    "lim": 93,
+    "refused": {
+     "estimate-at-boundary": 55,
+     "sides_not_separable_from_covariates": 1,
+     "not-converged": 1
+    },
+    "all": {
+     "f": 121,
+     "chi2": 430,
+     "ciOut": 121,
+     "sideHolm": 121,
+     "miss": 121,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 23,
+     "chi2": 52,
+     "ciOut": 23,
+     "sideHolm": 23,
+     "miss": 23,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2195,
+    "lowF": 19
+   },
+   {
+    "id": 3091,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 2,
+    "refused": {},
+    "all": {
+     "f": 128,
+     "chi2": 196,
+     "ciOut": 128,
+     "sideHolm": 128,
+     "miss": 128,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 2,
+     "chi2": 2,
+     "ciOut": 2,
+     "sideHolm": 2,
+     "miss": 2,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3527,
+    "lowF": 66
+   },
+   {
+    "id": 3092,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 5,
+    "refused": {},
+    "all": {
+     "f": 169,
+     "chi2": 261,
+     "ciOut": 169,
+     "sideHolm": 169,
+     "miss": 169,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 2,
+     "chi2": 3,
+     "ciOut": 2,
+     "sideHolm": 2,
+     "miss": 2,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3300,
+    "lowF": 81
+   },
+   {
+    "id": 3093,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3999,
+    "lim": 2,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 149,
+     "chi2": 243,
+     "ciOut": 149,
+     "sideHolm": 149,
+     "miss": 149,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 1,
+     "chi2": 2,
+     "ciOut": 1,
+     "sideHolm": 1,
+     "miss": 1,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3210,
+    "lowF": 71
+   },
+   {
+    "id": 3094,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 140,
+     "chi2": 168,
+     "ciOut": 140,
+     "sideHolm": 140,
+     "miss": 140
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3917
+   },
+   {
+    "id": 3095,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 135,
+     "chi2": 158,
+     "ciOut": 135,
+     "sideHolm": 135,
+     "miss": 135
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3858
+   },
+   {
+    "id": 3096,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 156,
+     "chi2": 186,
+     "ciOut": 156,
+     "sideHolm": 156,
+     "miss": 156
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3897
+   },
+   {
+    "id": 3097,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 161,
+     "chi2": 181,
+     "ciOut": 161,
+     "sideHolm": 161,
+     "miss": 161
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3969
+   },
+   {
+    "id": 3098,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 138,
+     "chi2": 162,
+     "ciOut": 138,
+     "sideHolm": 138,
+     "miss": 138
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3974
+   },
+   {
+    "id": 3099,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 153,
+     "chi2": 174,
+     "ciOut": 153,
+     "sideHolm": 153,
+     "miss": 153
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3982
+   },
+   {
+    "id": 3100,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.5,
+    "ok": 3998,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 2
+    },
+    "all": {
+     "f": 131,
+     "chi2": 191,
+     "ciOut": 131,
+     "sideHolm": 131,
+     "miss": 131,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3531,
+    "lowF": 73
+   },
+   {
+    "id": 3101,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 3994,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 6
+    },
+    "all": {
+     "f": 159,
+     "chi2": 244,
+     "ciOut": 159,
+     "sideHolm": 159,
+     "miss": 159,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 1,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3300,
+    "lowF": 77
+   },
+   {
+    "id": 3102,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 3996,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 4
+    },
+    "all": {
+     "f": 161,
+     "chi2": 276,
+     "ciOut": 161,
+     "sideHolm": 161,
+     "miss": 161
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 1,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3217
+   },
+   {
+    "id": 3103,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 142,
+     "chi2": 173,
+     "ciOut": 142,
+     "sideHolm": 142,
+     "miss": 142
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3923
+   },
+   {
+    "id": 3104,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 146,
+     "chi2": 172,
+     "ciOut": 146,
+     "sideHolm": 146,
+     "miss": 146
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3868
+   },
+   {
+    "id": 3105,
+    "n": [
+     10,
+     30
+    ],
+    "theta": 0.5,
+    "cov": 0.5,
+    "cov2": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 153,
+     "chi2": 191,
+     "ciOut": 153,
+     "sideHolm": 153,
+     "miss": 153
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3877
+   },
+   {
+    "id": 3106,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.1,
+    "ok": 3856,
+    "lim": 5,
+    "refused": {
+     "estimate-at-boundary": 144
+    },
+    "all": {
+     "f": 115,
+     "chi2": 165,
+     "ciOut": 115,
+     "sideHolm": 115,
+     "miss": 115,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3844,
+    "lowF": 115,
+    "held": 1
+   },
+   {
+    "id": 3107,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.1,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 168,
+     "chi2": 181,
+     "ciOut": 168,
+     "sideHolm": 168,
+     "miss": 168,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 4000,
+    "lowF": 168
+   },
+   {
+    "id": 3108,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 1,
+    "ok": 4000,
+    "lim": 5,
+    "refused": {},
+    "all": {
+     "f": 162,
+     "chi2": 263,
+     "ciOut": 162,
+     "sideHolm": 162,
+     "miss": 162
+    },
+    "onLim": {
+     "f": 2,
+     "chi2": 3,
+     "ciOut": 2,
+     "sideHolm": 2,
+     "miss": 2
+    },
+    "disagree": 0,
+    "low": 1345
+   },
+   {
+    "id": 3109,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 1,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 170,
+     "chi2": 206,
+     "ciOut": 170,
+     "sideHolm": 170,
+     "miss": 170
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 1636
+   },
+   {
+    "id": 3110,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 3,
+    "ok": 4000,
+    "lim": 85,
+    "refused": {},
+    "all": {
+     "f": 146,
+     "chi2": 261,
+     "ciOut": 146,
+     "sideHolm": 146,
+     "miss": 146
+    },
+    "onLim": {
+     "f": 17,
+     "chi2": 22,
+     "ciOut": 17,
+     "sideHolm": 17,
+     "miss": 17
+    },
+    "disagree": 0,
+    "low": 7
+   },
+   {
+    "id": 3111,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 3,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 175,
+     "chi2": 215,
+     "ciOut": 175,
+     "sideHolm": 175,
+     "miss": 175
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0
+   },
+   {
+    "id": 3112,
+    "n": [
+     10,
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "ok": 3980,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 20
+    },
+    "all": {
+     "f": 145,
+     "chi2": 206,
+     "ciOut": 283,
+     "sideHolm": 138,
+     "miss": 158,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3976,
+    "lowF": 143
+   },
+   {
+    "id": 3113,
+    "n": [
+     10,
+     10,
+     10
+    ],
+    "theta": 0.3,
+    "ok": 3995,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 5
+    },
+    "all": {
+     "f": 151,
+     "chi2": 223,
+     "ciOut": 294,
+     "sideHolm": 144,
+     "miss": 187,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3978,
+    "lowF": 147
+   },
+   {
+    "id": 3114,
+    "n": [
+     10,
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 135,
+     "chi2": 209,
+     "ciOut": 258,
+     "sideHolm": 125,
+     "miss": 138
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3730
+   },
+   {
+    "id": 3115,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.5,
+    "rr": 2.5,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 1566,
+     "chi2": 1690,
+     "ciOut": 1566,
+     "sideHolm": 1566,
+     "miss": 142
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 3955
+   },
+   {
+    "id": 3116,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 1,
+    "rr": 2.5,
+    "ok": 4000,
+    "lim": 1,
+    "refused": {},
+    "all": {
+     "f": 1355,
+     "chi2": 1753,
+     "ciOut": 1355,
+     "sideHolm": 1355,
+     "miss": 134
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 1,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0,
+    "low": 1418
+   },
+   {
+    "id": 3117,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 3,
+    "rr": 1.8,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 2767,
+     "chi2": 2958,
+     "ciOut": 2767,
+     "sideHolm": 2767,
+     "miss": 181
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0
+    },
+    "disagree": 0
+   },
+   {
+    "id": 3118,
+    "n": [
+     6,
+     6
+    ],
+    "theta": 0.7,
+    "ok": 3999,
+    "lim": 19,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 140,
+     "chi2": 336,
+     "ciOut": 140,
+     "sideHolm": 140,
+     "miss": 140,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 7,
+     "chi2": 10,
+     "ciOut": 7,
+     "sideHolm": 7,
+     "miss": 7,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2088,
+    "lowF": 13
+   },
+   {
+    "id": 3119,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 134,
+     "chi2": 233,
+     "ciOut": 134,
+     "sideHolm": 134,
+     "miss": 134,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2693,
+    "lowF": 30
+   },
+   {
+    "id": 3120,
+    "n": [
+     6,
+     14
+    ],
+    "theta": 0.7,
+    "ok": 3999,
+    "lim": 1,
+    "refused": {
+     "estimate-at-boundary": 1
+    },
+    "all": {
+     "f": 168,
+     "chi2": 247,
+     "ciOut": 168,
+     "sideHolm": 168,
+     "miss": 168,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 2671
+   },
+   {
+    "id": 3121,
+    "n": [
+     20,
+     20
+    ],
+    "theta": 0.7,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 145,
+     "chi2": 174,
+     "ciOut": 145,
+     "sideHolm": 145,
+     "miss": 145,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3319
+   },
+   {
+    "id": 3122,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.2,
+    "rate": 50,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 149,
+     "chi2": 197,
+     "ciOut": 149,
+     "sideHolm": 149,
+     "miss": 149,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3997,
+    "lowF": 149,
+    "held": 3
+   },
+   {
+    "id": 3123,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.5,
+    "rate": 50,
+    "ok": 4000,
+    "lim": 0,
+    "refused": {},
+    "all": {
+     "f": 145,
+     "chi2": 195,
+     "ciOut": 145,
+     "sideHolm": 145,
+     "miss": 145,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3846
+   },
+   {
+    "id": 3124,
+    "n": [
+     10,
+     10
+    ],
+    "theta": 0.05,
+    "ok": 3205,
+    "lim": 18,
+    "refused": {
+     "estimate-at-boundary": 795
+    },
+    "all": {
+     "f": 54,
+     "chi2": 81,
+     "ciOut": 54,
+     "sideHolm": 54,
+     "miss": 54,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3156,
+    "held": 26
+   },
+   {
+    "id": 3125,
+    "n": [
+     30,
+     30
+    ],
+    "theta": 0.05,
+    "ok": 3992,
+    "lim": 0,
+    "refused": {
+     "estimate-at-boundary": 8
+    },
+    "all": {
+     "f": 173,
+     "chi2": 190,
+     "ciOut": 173,
+     "sideHolm": 173,
+     "miss": 173,
+     "estOut": 0
+    },
+    "onLim": {
+     "f": 0,
+     "chi2": 0,
+     "ciOut": 0,
+     "sideHolm": 0,
+     "miss": 0,
+     "estOut": 0
+    },
+    "disagree": 0,
+    "low": 3989,
+    "held": 3
+   }
+  ]
+ }
+}

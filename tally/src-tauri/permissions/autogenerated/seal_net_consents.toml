@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-seal-net-consents"
+description = "Enables the seal_net_consents command without any pre-configured scope."
+commands.allow = ["seal_net_consents"]
+
+[[permission]]
+identifier = "deny-seal-net-consents"
+description = "Denies the seal_net_consents command without any pre-configured scope."
+commands.deny = ["seal_net_consents"]

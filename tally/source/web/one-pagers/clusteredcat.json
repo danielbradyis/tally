@@ -1,0 +1,233 @@
+{
+ "id": "clusteredcat",
+ "test": "Multinomial model with a robust variance by holder (relative risk ratios)",
+ "family": "counts",
+ "for": "Do the shares of each category (for example wing shape or behaviour) differ between groups when several animals share each vial or cage?",
+ "plain": "Compares how often each category turns up in each group, as relative risk ratios (above 1, more often than the first category), counting the vials or cages rather than the animals in them.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "enough-clusters",
+   "title": "Enough vials, cages or animals",
+   "plain": "The vials, cages or animals are what is counted, so a few of them give little information however many readings each holds. More vials help more than more animals in each."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not when each unit was given its treatment on its own (use Fisher's exact test or the chi-squared test), or when units in one vial, cage or school received different treatments. The vials, cages or schools are what count: few of them give little power however many units each holds.",
+ "example": {
+  "title": "Tobacco use after a school prevention programme in Ghana",
+  "question": "Do fewer students use tobacco at the end of the study in schools given the prevention programme than in control schools?",
+  "source": "Logo DD, Dataset for \"School-Based Tobacco Prevention in the Upper East Region of Ghana: A Cluster Randomized Controlled Trial\" (ClinicalTrials.gov NCT04891939); Zenodo 24159292, doi:10.5281/zenodo.24159292. CC BY 4.0.",
+  "licence": "CC BY 4.0",
+  "rows": "Every student with an answer at the end of the study: 1241 students in 12 schools, each school given one arm by lot. Current use of any tobacco product (cigarettes, shisha, smokeless tobacco or e-cigarettes).",
+  "dataSha": "671b122c845e8d95244c58e63527fc6e0ba04fb41f8227cea144d567c775a33a"
+ },
+ "result": {
+  "words": "The share with tobacco use differed by arm (t(7.3) = −2.57, P = 0.036). Relative to control, the relative risk ratio (above 1: more often than no) for programme was 0.33 (95% CI 0.12 to 0.91; P = 0.036) for yes versus no.",
+  "head": [
+   "Arm",
+   "n",
+   "Schools",
+   "no (%)",
+   "yes (%)"
+  ],
+  "rows": [
+   [
+    "control",
+    "635",
+    "6",
+    "551 (87)",
+    "84 (13)"
+   ],
+   [
+    "programme",
+    "606",
+    "6",
+    "577 (95)",
+    "29 (5)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "clustered_categorical",
+   "design": "between_holders",
+   "scale": "log",
+   "groups": [
+    {
+     "name": "control",
+     "n": 635,
+     "holders": 6,
+     "counts": [
+      551,
+      84
+     ],
+     "holdersWith": [
+      6,
+      6
+     ]
+    },
+    {
+     "name": "programme",
+     "n": 606,
+     "holders": 6,
+     "counts": [
+      577,
+      29
+     ],
+     "holdersWith": [
+      6,
+      6
+     ]
+    }
+   ],
+   "levels": [
+    "no",
+    "yes"
+   ],
+   "control": "control",
+   "reference": "no",
+   "model": {
+    "kind": "multinomial_baseline_logit",
+    "terms": [
+     "group"
+    ],
+    "estimand": "population_averaged",
+    "variance": "cluster_robust_cr2",
+    "holders": 12,
+    "n": 1241,
+    "logLik": -364.5400880639944
+   },
+   "test": {
+    "statistic": "t",
+    "value": -2.5690117567565,
+    "df": 7.342452818538804,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "multinomial_cluster_cr2_t",
+    "p": 0.035600112366877316,
+    "shown": "0.036",
+    "belowFloor": false
+   },
+   "effect": {
+    "kind": "ratio",
+    "measure": "relative_risk_ratio",
+    "level": 0.95,
+    "interval": "wald_t",
+    "intervalsAdjusted": false,
+    "contrasts": [
+     {
+      "estimate": 0.32968143930015653,
+      "logEstimate": -1.1096284262120255,
+      "se": 0.43192812305887784,
+      "seScale": "log",
+      "df": 7.342452818538804,
+      "designDf": 9.08433665812993,
+      "t": -2.5690117567565,
+      "interval": "wald_t",
+      "method": "multinomial_cluster_cr2_t",
+      "seModel": 0.22346253558739868,
+      "seHc0": 0.3978244608168148,
+      "p": 0.035600112366877316,
+      "shown": "0.036",
+      "belowFloor": false,
+      "resultClass": "C0_difference"
+     }
+    ]
+   },
+   "resultClass": "C0_difference",
+   "joint": {
+    "ok": true,
+    "basis": "HTZ",
+    "statistic": "F",
+    "value": 6.599821406353117,
+    "df": [
+     1,
+     7.342452818538804
+    ],
+    "eta": 7.342452818538804,
+    "information": true,
+    "p": 0.035600112366877344,
+    "shown": "0.036",
+    "belowFloor": false
+   },
+   "wald": {
+    "ok": true,
+    "statistic": "F",
+    "value": 7.779867169170806,
+    "df": [
+     1,
+     11
+    ],
+    "variance": "cluster_robust_hc0",
+    "information": true,
+    "p": 0.01761041775388335,
+    "shown": "0.018",
+    "belowFloor": false
+   },
+   "checks": [
+    {
+     "id": "design_effect",
+     "statistic": "largest_variance_ratio",
+     "value": 3.7360572241078103,
+     "values": [
+      3.7360572241078103
+     ],
+     "switchesTest": false
+    },
+    {
+     "id": "holders_per_group",
+     "statistic": "smallest",
+     "value": 6,
+     "switchesTest": false
+    },
+    {
+     "id": "holder_size",
+     "min": 46,
+     "max": 145,
+     "switchesTest": false
+    }
+   ],
+   "cautions": [
+    "ratio_population_averaged"
+   ],
+   "warnings": [
+    "few_effective_clusters",
+    "holder_sizes_unequal"
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_fixed_in_advance"
+   },
+   "counts": {
+    "total": 1241,
+    "holders": 12,
+    "byGroup": [
+     635,
+     606
+    ],
+    "holdersByGroup": [
+     6,
+     6
+    ]
+   }
+  }
+ },
+ "report": {
+  "methods": "Tobacco use (no or yes) was compared between control and programme with a baseline-category multinomial logistic model with a robust variance by school (CR2, t on the Bell-McCaffrey degrees of freedom), each school given one arm; the relative risk ratio against control is given with its 95% confidence interval (two-sided, α = 0.05).",
+  "results": "The share with tobacco use differed by arm (t(7.3) = −2.57, P = 0.036). Relative to control, the relative risk ratio (above 1: more often than no) for programme was 0.33 (95% CI 0.12 to 0.91; P = 0.036) for yes versus no."
+ },
+ "figure": {
+  "file": "clusteredcat.svg",
+  "legend": "Share of people in each category of tobacco use, by arm (control: 635 in 6 schools; programme: 606 in 6 schools).",
+  "svgSha": "d73ba2c96d385a396f3166b3d3cd4af4c8ef6ff2ff40e6e714d6e85cf3d31398"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

@@ -1,0 +1,18 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"5.12","name":"Nemenyi after Friedman"},
+ "cases": [
+  {"id":"posthoc.12x4.nemenyi","method":"friedmanPosthoc","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/15/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R formula","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/15"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p.0","value":0.534803779944304,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"p.1","value":0.0449407470240416,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"p.2","value":0.0141715840599013,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"p.3","value":0.585369171235051,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"p.4","value":0.344967542229987,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"p.5","value":0.979071001224796,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"posthoc.ties.9x3.nemenyi","method":"friedmanPosthoc","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/18/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R formula","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/18"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p.0","value":0.759287358770717,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"p.1","value":0.538595155416452,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"p.2","value":0.180508937206692,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]}
+ ]}

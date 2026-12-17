@@ -1,0 +1,59 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"7.11","name":"Donor proportions (logit LMM, binomial)"},
+ "cases": [
+  {"id":"two-groups-binary","method":"two-groups-binary","data":{"storedIn":"engine/results/test/refs-clusteredcat-between.json","at":"/cases/2/data"},"reference":{"kind":"R","tool":"R, nnet, sandwich, clubSandwich","version":"R 4.3.3, nnet 7.3-19, sandwich 3.1-0, clubSandwich 0.5.10","call":"make_refs_clusteredcat_between.R; R 4.3.3, nnet 7.3-19, sandwich 3.1-0, clubSandwich 0.5.10","storedIn":"engine/results/test/refs-clusteredcat-between.json","at":"/cases/2"},"test":{"file":"engine/results/test/clusteredcat.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef.0.0","value":1.88919391961346,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seCr2.0.0","value":1.41254228535296,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"df.0.0","value":4.88010732304821,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seHc0.0.0","value":1.30776003955843,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"waldF.F","value":2.08687748116596,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"waldF.p","value":0.191799233374406,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.F","value":1.78875212671368,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.p","value":0.240022097105976,"tolerance":{"rel":1e-7,"abs":1e-7}}
+   ]},
+  {"id":"three-groups-binary","method":"three-groups-binary","data":{"storedIn":"engine/results/test/refs-clusteredcat-between.json","at":"/cases/4/data"},"reference":{"kind":"R","tool":"R, nnet, sandwich, clubSandwich","version":"R 4.3.3, nnet 7.3-19, sandwich 3.1-0, clubSandwich 0.5.10","call":"make_refs_clusteredcat_between.R; R 4.3.3, nnet 7.3-19, sandwich 3.1-0, clubSandwich 0.5.10","storedIn":"engine/results/test/refs-clusteredcat-between.json","at":"/cases/4"},"test":{"file":"engine/results/test/clusteredcat.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef.0.0","value":2.22230426173324,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seCr2.0.0","value":0.544027528984151,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"df.0.0","value":3.95031484516518,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seHc0.0.0","value":0.471141660458349,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"coef.0.1","value":1.77460639000181,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seCr2.0.1","value":0.754619977164491,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"df.0.1","value":3.99999999999999,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seHc0.0.1","value":0.653520070427683,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"waldF.F","value":13.6764080549036,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"waldF.p","value":0.00262218839512517,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.F","value":7.97198465624919,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.df2","value":3.48834291265279,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.p","value":0.0500049791485754,"tolerance":{"rel":1e-7,"abs":1e-7}}
+   ]},
+  {"id":"two-conditions-binary","method":"two-conditions-binary","data":{"storedIn":"engine/results/test/refs-clusteredcat.json","at":"/turn/cases/0/data"},"reference":{"kind":"R","tool":"R, nnet, sandwich","version":"not recorded","call":"Tests for results/clusteredcat.mjs. References: test/refs-clusteredcat.json, made from tally/engine (R 4.x, nnet, sandwich, jsonlite): `Rscript ordinal/test/r-cluster.R > results/test/refs-clusteredcat.json` (the same script and numbers as the engine's test/r-cluster.json; here its data and the refusal cases), and, for the CR2 rule between holders, test/refs-clusteredcat-between.json (make_refs_cl","storedIn":"engine/results/test/refs-clusteredcat.json","at":"/turn/cases/0"},"test":{"file":"engine/results/test/clusteredcat.test.mjs","line":152},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef.0.0","value":0.972021188973679,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seCr2.0.0","value":0.363511673097449,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"df.0.0","value":6.01022269771233,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seHc0.0.0","value":0.339260700918598,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"waldF.F","value":8.20888845371429,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"waldF.p","value":0.0241601515269853,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.F","value":7.15014322604708,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.p","value":0.0367699977423002,"tolerance":{"rel":1e-7,"abs":1e-7}}
+   ]},
+  {"id":"three-conditions-binary","method":"three-conditions-binary","data":{"storedIn":"engine/results/test/refs-clusteredcat.json","at":"/turn/cases/2/data"},"reference":{"kind":"R","tool":"R, nnet, sandwich","version":"not recorded","call":"Tests for results/clusteredcat.mjs. References: test/refs-clusteredcat.json, made from tally/engine (R 4.x, nnet, sandwich, jsonlite): `Rscript ordinal/test/r-cluster.R > results/test/refs-clusteredcat.json` (the same script and numbers as the engine's test/r-cluster.json; here its data and the refusal cases), and, for the CR2 rule between holders, test/refs-clusteredcat-between.json (make_refs_cl","storedIn":"engine/results/test/refs-clusteredcat.json","at":"/turn/cases/2"},"test":{"file":"engine/results/test/clusteredcat.test.mjs","line":152},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef.0.0","value":1.09739334238134,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seCr2.0.0","value":0.332503791231037,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"df.0.0","value":7.33824538039088,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"designDf.0","value":7.53846153846154,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seHc0.0.0","value":0.305376247410521,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"coef.0.1","value":1.5253973042839,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seCr2.0.1","value":0.28050314470182,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"df.0.1","value":7.41598210704783,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"designDf.0 (2)","value":7.53846153846154,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"seHc0.0.1","value":0.258637824295037,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"waldF.F","value":17.4471335751446,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"waldF.p","value":0.00120993750452975,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.F","value":12.8469573493079,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.df2","value":6.59568261964042,"tolerance":{"rel":1e-7,"abs":1e-7}},
+    {"name":"htz.p","value":0.00531055080890752,"tolerance":{"rel":1e-7,"abs":1e-7}}
+   ]}
+ ]}

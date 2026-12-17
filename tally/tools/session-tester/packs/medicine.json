@@ -1,0 +1,166 @@
+{
+  "format": 1,
+  "version": 1,
+  "id": "medicine",
+  "name": "Patients and clinics",
+  "field": "Medicine and health",
+  "words": {
+    "subject": "patient",
+    "subjects": "patients",
+    "holder": "ward",
+    "holders": "wards",
+    "place": "hospital",
+    "places": "hospitals",
+    "line_one": "condition",
+    "line_each": "in each condition",
+    "line_all": "the conditions",
+    "line": "Condition or diagnosis",
+    "line_examples": "type 2 diabetes, asthma, heart failure",
+    "line_q": "Which condition do the patients have?",
+    "sample_eg": "a blood sample",
+    "same_conditions": "ward routine, staffing, meal times and ward rounds",
+    "pick_bias": "the patients who look most able to take part",
+    "lost_item": "sample",
+    "falls_ill": "falls ill",
+    "leave": "left the study early",
+    "people": "the staff who look after them",
+    "drop_word": "leave the study",
+    "shared_say": "the patients on a ward are cared for together",
+    "welfare_check": "Checking a patient's comfort and wellbeing"
+  },
+  "features": {
+    "sexes": true,
+    "housing": "none",
+    "social": false,
+    "origin": false,
+    "age": true,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": true,
+    "length": true,
+    "sexes_apart": false
+  },
+  "measures": [
+    {
+      "id": "sbp",
+      "label": "Systolic blood pressure",
+      "kind": "number",
+      "unit": "mmHg"
+    },
+    {
+      "id": "hba1c",
+      "label": "HbA1c",
+      "kind": "number",
+      "unit": "mmol/mol",
+      "sample": true,
+      "sample_of": "blood"
+    },
+    {
+      "id": "wt",
+      "label": "Weight",
+      "kind": "number",
+      "unit": "kg"
+    },
+    {
+      "id": "pain",
+      "label": "Pain score (0 to 10)",
+      "kind": "score"
+    },
+    {
+      "id": "los",
+      "label": "Length of stay",
+      "kind": "number",
+      "unit": "days"
+    },
+    {
+      "id": "recov",
+      "label": "Time to recovery",
+      "kind": "time"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "dose",
+      "label": "A new drug or a higher dose",
+      "usual": [
+        "The usual treatment",
+        "A placebo that looks the same",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "proc",
+      "label": "A different procedure or operation",
+      "usual": [
+        "The usual procedure",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "diet",
+      "label": "A different diet",
+      "reach": true,
+      "food": true,
+      "usual_name": "the usual diet",
+      "give_q": "Who will give the {subjects} their meals each day?",
+      "usual": [
+        "The usual diet",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "exercise",
+      "label": "An exercise programme",
+      "usual": [
+        "No set exercise programme",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "device",
+      "label": "A device or implant",
+      "usual": [
+        "The usual device, or none",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "age_units": [
+    "years"
+  ],
+  "length_units": [
+    "days",
+    "weeks",
+    "months",
+    "years"
+  ],
+  "overrides": {
+    "o_differs": {
+      "text": "Will some of the {subjects} be given something the others are not?",
+      "text_done": "Were some of the {subjects} given something the others were not?",
+      "options": {
+        "no": "No, all receive the same"
+      }
+    }
+  },
+  "default_per_holder": 10,
+  "large_n": 500,
+  "line_options": [
+    {"id": "l0", "label": "Type 2 diabetes"},
+    {"id": "l1", "label": "Asthma"},
+    {"id": "l2", "label": "Heart failure"}
+  ],
+  "holder_diff_options": [
+    {"id": "none", "label": "Nothing"},
+    {"id": "place", "label": "Hospital"},
+    {"id": "ward", "label": "Ward"},
+    {"id": "time", "label": "Time of day"},
+    {"id": "staff", "label": "Member of staff"}
+  ]
+}

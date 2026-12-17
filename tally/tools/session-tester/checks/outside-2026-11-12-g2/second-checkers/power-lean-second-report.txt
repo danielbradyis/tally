@@ -1,0 +1,118 @@
+SECOND INDEPENDENT CHECK OF TALLY'S POWER FIGURES (second-welch), 12 November 2026
+Only the four prompt files in this folder were read. Scripts: sim.py (generators and tests), main.py (main table),
+variants.py and mice_variants.py (other readings), dataset_spread.py, rngtry.py (failed attempt to rebuild Tally's
+generator). Raw outputs: main-out.txt, variants-out.txt, mice-variants-out.txt.
+
+1. MY READING OF THE PROMPTS (the "main reading")
+Sex designs (education, education-places, sports-mixed):
+- Total variance SD^2. Sex share taken first: var(sex) = 0.2 SD^2, males +2*sqrt(0.2)*SD above females (4.47 at SD 5,
+  as the prompt says). Holder share applied to what is left: var(holder) = h*(0.8 SD^2), residual = (1-h)*(0.8 SD^2).
+- Sexes alternate F, M, F, ... in making order across holders (holders of 3: FMF, MFM, ...; holders of 4: FMFM).
+- Holder value = (mean of its females + mean of its males)/2, so the sex effect cancels exactly.
+- Effect added to side B; values rounded to 2 dp; Welch t on holder values (Satterthwaite df), two-sided, p < 0.05.
+Mice-m: 6 v 6 cages of 4, SD 2.45403, cage share 0.2 (var 0.2 SD^2), one cage effect shared by start and end,
+within-cage parts of start and end correlated 0.5, effect +delta on the end on side B only, 2 dp rounding, cage
+means of start and end, ANCOVA end ~ side + start on the 12 cage means (df 9), two-sided.
+Sanity: my holder-value code reproduces the education dataset's results 4 and 5 (24.14875, SD 0.896562; 30.95,
+SD 3.459826).
+
+2. (a) TALLY v MINE. P1 at 200,000 runs (my MC SE about 0.1 point); curve points at 50,000 runs (SE <= 0.22).
+z = (Tally - mine) / sqrt(pT(1-pT)/1000), pT = Tally's value.
+
+education (4 v 4 classes of 3, holder share 0.25)
+  P1 +6:     Tally 56.7  mine 53.92  z +1.78
+  curve +1.5:  7.1 / 7.03 (+0.08); +3: 17.1 / 16.99 (+0.09); +4.5: 35.8 / 34.14 (+1.09); +6: as P1;
+        +7.5: 75.9 / 72.99 (+2.15); +9: 88.5 / 86.98 (+1.51); +12: 98.5 / 98.32 (+0.47)
+education-places (3 v 3 schools of 4, holder share 0.05)
+  P1 +6:     Tally 55.3  mine 52.80  z +1.59
+  curve +1.5: 6.6 / 6.71 (-0.14); +3: 16.4 / 16.61 (-0.18); +4.5: 34.0 / 32.81 (+0.80);
+        +7.5: 74.1 / 71.20 (+2.09); +9: 86.6 / 84.60 (+1.85); +12: 96.9 / 97.08 (-0.32)
+sports-mixed (4 v 4 teams of 3, holder share 0.2)
+  P1 +6:     Tally 60.3  mine 56.37  z +2.54
+  curve +1.5: 7.3 / 7.23 (+0.09); +3: 17.2 / 17.90 (-0.58); +4.5: 37.1 / 35.88 (+0.80);
+        +7.5: 78.6 / 75.60 (+2.31); +9: 89.8 / 88.74 (+1.11); +12: 98.9 / 98.74 (+0.49)
+mice-m (6 v 6 cages of 4, ANCOVA on cage means)
+  P1 +2:     Tally 82.7  mine 81.21 (a second run of 500,000 with another seed: 81.05)  z +1.24 (+1.38 on 81.05)
+  curve +0.5: 11.1 / 11.19 (-0.09); +1: 30.8 / 30.22 (+0.40); +1.5: 58.3 / 57.50 (+0.51);
+        +2.5: 94.4 / 93.90 (+0.69); +3: 98.9 / 98.46 (+1.32); +4: 100.0 / 99.93 (Tally SE is 0 at 100.0; the
+        difference is 0.07 point, equal to under one study in 1000)
+  P4, SD 0.776031: Tally 100.0  mine 100.00 (200,000 runs, no misses). Agrees exactly.
+  Also checked (not asked): P3 SD 1.89737: 95.5 / 95.11 (+0.59); Tally's own 10,000-run figures in P7, same
+  configuration as P1: 6 cages 81.2 / mine 81.05 (+0.4 of Tally's SE 0.39); 5 cages 70.6 / 69.74 (+1.9 of SE 0.46).
+
+Every figure passes the prompt's own agreement rule (3 x combined SE: about 4.7 points near 55%). None fails it.
+But by the stricter 1-Tally-SE yardstick asked here, all four P1 values are outside (1.24 to 2.54 SE), and all
+four lie on the same side: Tally is higher.
+
+3. (b) CHANCE OR SYSTEMATIC?
+For a systematic difference:
+- Tally is above me on P1 in 4 of 4 files, and above me at every mid-range curve point (+4.5 to +9) in all four
+  files; the gap is largest where binomial noise is largest (50 to 80%) and vanishes at +1.5, +3 and at the
+  null, which is also what a slight under-statement of the noise variance would do. In size it is like Tally's
+  noise having about 4 to 8% less variance (in education Tally's 56.7 is my power at about +6.25, not +6).
+- Treated as four independent tests the P1 z values combine (Stouffer) to about 3.5 (p about 0.0005).
+Against (why the four files are NOT four independent tests):
+- All four files use the same power seed (4239404935) and the same per-study seeds, so their Monte Carlo errors
+  are correlated. Education and sports-mixed are the same design (4 v 4 of 3) and in effect the same draw: their
+  P4 figure at holder share 0.05, where the two configurations coincide, is 68.3% in both, to the decimal. So
+  those two files are one observation, not two. Education-places and mice-m use the same study seeds with a
+  different layout, so they are partly correlated with it and with each other.
+- Within a file all figures share the same 1000 studies, so one lucky set of 1000 lifts the whole curve together,
+  exactly the pattern seen. The many curve points add almost no independent evidence.
+- In mice-m, Tally's 10,000-run figure at the P1 configuration (81.2) matches mine (81.05 to 81.21), while its
+  1000-run P1 is 82.7: so Tally's generator and analysis there are right and this seed set's first 1000 studies
+  simply ran about 1.5 points high. That is direct evidence that this very seed set is "lucky" in the upward
+  direction, which plausibly carries over to the other files that use the same seeds. (Against that, the
+  5-cage 10,000-run figure is 1.9 of its SEs high, so a small upward bias of under a point is not excluded.)
+- Allowing for the correlation, the effective evidence is roughly two to three correlated observations of about
+  +1.2 to +2.5 SE each. That is suggestive, not conclusive.
+My judgement: the differences are consistent with chance in one shared, slightly lucky set of seeds, and the
+mice-m 10,000-run figure supports that; a small systematic upward bias (about 2 to 4 points near 55% in the
+sex designs) cannot be ruled out from these outputs. The decisive test is cheap: have Tally rerun P1 of
+education (or sports-mixed) and education-places with 10,000 or more studies, or with a different seed. If
+education stays above about 55.4 (my 53.9 + 3 x 0.5) or places above about 54.3, the difference is
+systematic; if it falls to about 54 and 53, it was the seeds.
+
+4. (c) OTHER READINGS (variants.py, mice_variants.py; 60,000 runs each, every reported figure P1 to P6 checked)
+Sex designs, mean z over the 14 figures per file / largest |z| (main reading first):
+  main reading:                                  +1.38/2.29, +1.05/3.02, +1.32/2.69  (best of those tried)
+  plain holder mean (sexes not balanced):        +1.68/5.23, same as main for places (holders of 4), +1.53/5.25
+  Student t instead of Welch:                    -1.36/2.08, -4.84/5.98 (places, 3 v 3: power 63.7 v 55.3), -1.44/2.72
+  sex and holder shares both of the total:       +2.95/7.42, +1.82/4.44, +2.72/6.82
+  holder share first, sex share of the rest:     +3.83/10.1, +2.05/5.19, +3.51/9.32
+  sexes placed at random (holder value as above): +3.68/9.67, +5.56/11.5, +3.77/10.3
+  no rounding:                                   identical to main (rounding is immaterial)
+Student t overshoots in education-places by 5 SE, so the excess is not a pooled-variance or wrong-df test;
+P5 at sex share 0.4 rules out the plain mean and the other variance splits. Every alternative that changes
+the model makes the fit worse; none moves the curve up uniformly by the needed amount without breaking P2,
+P5 or the 3 v 3 file.
+Mice-m: the shared-cage-effect reading fits every figure (P1 +1.4, P5 0.05 -0.1, P5 0.5 +1.9, P6 0.2 0.0, P6 0.9
+-0.6 SE, P7 5 cages +1.5 of its SE). Independent cage effects for start and end, cage effects correlated 0.5, or
+reading 0.5 as the total start-end correlation all fail badly (P1 50 to 74%, P5 at 0.5 33 to 71% against 94.1).
+Answer to (c): no single reading reproduces Tally's figures within 1 Tally SE in all four files. The main
+reading is the closest in every file; its misses are all upward, mid-curve, and of the size and shape that a
+shared lucky seed set would give.
+A bounded attempt to rebuild Tally's generator (sfc32 with guessed seedings, Box-Muller or polar normals) and so
+regenerate its exact 1000 studies did not reproduce the dataset; the hits found were chance coincidences with
+implausible draw orders. Tally's code (stats.js sfc32-v2 seeding, normal transform, draw order) would settle it.
+
+5. WHERE THE PROMPTS ARE AMBIGUOUS
+- Mice-m: "how closely the end reading follows its start reading: 0.5, within holders" does not say whether the
+  cage effect is shared by start and end. Only the shared reading fits Tally, but the text should say so.
+- Mice-m: whether the effect is added to the end only (I assumed so; the start is before anything is given).
+- Sex designs: "the share between holders ... apply to what is left" is clear enough (sex first), but the phrase
+  "0.2 in all" and the parallel phrase in Assumptions could be read as both shares of the total; Tally's figures
+  rule that reading out.
+- Whether the female/male alternation restarts on each side is not said; it makes no difference here (12 per side).
+- The Welch df formula is not stated (I used Satterthwaite with sample variances, as Tally's results 9 show).
+- The prompt says every file is a separate run but does not flag that all use the same seeds; anyone combining
+  files as independent evidence would overstate it.
+- P4 in mice-m ("SD 0.776031, the same factor applied as to the SE reading") is clear once read twice: 0.6 as an
+  SD times 1.293.
+
+6. BOTTOM LINE
+All checked figures agree with mine under the prompt's own rule. Tally is higher than me in all four P1 values
+(by 1.5 to 3.9 points, 1.2 to 2.5 of its SEs) and at mid-curve; because all files share the same seeds this is
+weak evidence of bias, and the mice-m 10,000-run figure points to seed luck. No alternative reading of the
+prompts explains the gap; the stated reading is the best. Recommended: a 10,000-run (or new-seed) rerun of P1
+in education and education-places to settle it.

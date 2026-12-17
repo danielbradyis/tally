@@ -1,0 +1,23 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"8.7","name":"Firth logistic"},
+ "cases": [
+  {"id":"glm.firth.logit.separated","method":"se from (X'WX)^-1 at the estimate (Heinze and Schemper 2002); profile and tests on the penalised likelihood","data":{"storedIn":"engine/glm/test/refs.json","at":"/cases/16/data"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1: root of the complex-step gradient of l + 0.5 log det(X'WX); brentq for the penalised profile","storedIn":"engine/glm/test/refs.json","at":"/cases/16"},"test":{"file":"engine/glm/test/glm.test.mjs","line":21},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coefficients.0","value":-2.883067944295388,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"coefficients.1","value":-1.7032334908319327,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"coefficients.2","value":0.8299299310469677,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"se.0","value":2.7791302192569027,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"se.1","value":2.0925505839372645,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"se.2","value":0.5594105894935678,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"penalizedLogLik","value":-1.4710776851435456,"tolerance":{"rel":1e-7,"abs":1e-9}}
+   ]},
+  {"id":"glm.firth.logit.binary","method":"se from (X'WX)^-1 at the estimate (Heinze and Schemper 2002); profile and tests on the penalised likelihood","data":{"storedIn":"engine/glm/test/refs.json","at":"/cases/17/data"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1: root of the complex-step gradient of l + 0.5 log det(X'WX); brentq for the penalised profile","storedIn":"engine/glm/test/refs.json","at":"/cases/17"},"test":{"file":"engine/glm/test/glm.test.mjs","line":21},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coefficients.0","value":0.2735179557997463,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"coefficients.1","value":0.38830270774084596,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"coefficients.2","value":-0.07478652354711489,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"coefficients.3","value":-0.011925824963618846,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"se.0","value":0.7038122273541675,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"se.1","value":0.2546545575966111,"tolerance":{"rel":1e-7,"abs":1e-9}},
+    {"name":"se.2","value":0.25346416232548785,"tolerance":{"rel":1e-7,"abs":1e-9}}
+   ]}
+ ]}

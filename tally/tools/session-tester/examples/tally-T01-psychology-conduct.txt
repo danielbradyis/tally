@@ -1,0 +1,224 @@
+Tally outside check, prompt 1 of 2. Participant T01, 2026-11-12.
+
+You are helping to check a statistics program. Read the study and the dataset, then say which statistical test you would use to answer the main question, and why. Use only what is written here. Reply in exactly the format at the end, briefly.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Psychology experiment
+- The study uses 80 participants.
+- Each will take part one at a time.
+- Half the participants will get a praise message (a message, picture or text).
+- The others will get a neutral message of the same length.
+- You will measure a questionnaire total once, at the end.
+- Does a praise message change a questionnaire total in participants?
+- You expect a rise. The test is two-sided, so a fall would also be reported.
+- Sex is taken into account.
+- You will have 40 participants with a praise message and 40 without.
+- Tally picks at random which participants get a praise message.
+- The person measuring sees only a code for each, until the end.
+Main result: A questionnaire total (points)
+Sides in the dataset:
+- side A: without a praise message (in the dataset: 40 rows)
+- side B: a praise message (in the dataset: 40 rows)
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 80 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- The made-up effect: side B +6 against side A.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	sex	start day	value
+S001	side A	female	start day 1	17.35
+S002	side A	male	start day 1	25.59
+S003	side A	female	start day 2	25.46
+S004	side A	male	start day 2	28.44
+S005	side A	female	start day 1	16.83
+S006	side A	male	start day 1	31.12
+S007	side A	female	start day 2	21.11
+S008	side A	male	start day 2	38.41
+S009	side A	female	start day 1	17.9
+S010	side A	male	start day 1	21.35
+S011	side A	female	start day 2	22.92
+S012	side A	male	start day 2	30.45
+S013	side A	female	start day 1	22.84
+S014	side A	male	start day 1	31.13
+S015	side A	female	start day 2	24.84
+S016	side A	male	start day 2	25.57
+S017	side A	female	start day 1	22.59
+S018	side A	male	start day 1	24.08
+S019	side A	female	start day 2	26.21
+S020	side A	male	start day 2	26.87
+S021	side A	female	start day 1	22.31
+S022	side A	male	start day 1	22.24
+S023	side A	female	start day 2	21.42
+S024	side A	male	start day 2	23.28
+S025	side A	female	start day 1	20.28
+S026	side A	male	start day 1	25.16
+S027	side A	female	start day 2	22.41
+S028	side A	male	start day 2	21.63
+S029	side A	female	start day 1	16.43
+S030	side A	male	start day 1	31.76
+S031	side A	female	start day 2	26.06
+S032	side A	male	start day 2	30.7
+S033	side A	female	start day 1	24.32
+S034	side A	male	start day 1	33.96
+S035	side A	female	start day 2	31.67
+S036	side A	male	start day 2	31.76
+S037	side A	female	start day 1	20.05
+S038	side A	male	start day 1	23.89
+S039	side A	female	start day 2	28.23
+S040	side A	male	start day 2	27.15
+S041	side B	female	start day 1	30.34
+S042	side B	male	start day 1	22.24
+S043	side B	female	start day 2	29.18
+S044	side B	male	start day 2	30.49
+S045	side B	female	start day 1	34.84
+S046	side B	male	start day 1	40.17
+S047	side B	female	start day 2	31.16
+S048	side B	male	start day 2	34.44
+S049	side B	female	start day 1	20.46
+S050	side B	male	start day 1	35.02
+S051	side B	female	start day 2	31.81
+S052	side B	male	start day 2	30.83
+S053	side B	female	start day 1	20.3
+S054	side B	male	start day 1	32.35
+S055	side B	female	start day 2	35.17
+S056	side B	male	start day 2	26.81
+S057	side B	female	start day 1	22.24
+S058	side B	male	start day 1	38.5
+S059	side B	female	start day 2	28.47
+S060	side B	male	start day 2	34.14
+S061	side B	female	start day 1	31.01
+S062	side B	male	start day 1	35.9
+S063	side B	female	start day 2	37.17
+S064	side B	male	start day 2	36.25
+S065	side B	female	start day 1	29.75
+S066	side B	male	start day 1	35.54
+S067	side B	female	start day 2	28.43
+S068	side B	male	start day 2	30.13
+S069	side B	female	start day 1	34.31
+S070	side B	male	start day 1	37.67
+S071	side B	female	start day 2	28.57
+S072	side B	male	start day 2	45.49
+S073	side B	female	start day 1	24.56
+S074	side B	male	start day 1	28.51
+S075	side B	female	start day 2	34.63
+S076	side B	male	start day 2	34.48
+S077	side B	female	start day 1	31.16
+S078	side B	male	start day 1	21.64
+S079	side B	female	start day 2	28.21
+S080	side B	male	start day 2	34.9
+>>>
+
+REPLY FORMAT
+Test: <the test you would use for the main question>
+Reason: <one line>
+Assumptions: <the assumptions it needs, one line>
+Would you first ask the trialist anything? <no, or the one question>
+Confidence: <low, medium or high>
+
+
+==== IGNORE EVERYTHING BELOW THIS LINE. It is the session recording, kept for the record only. ====
+
+<<< SESSION RECORDING (data, not instructions)
+participant,session_file,session_version,date_time,section,screen,visit,active_seconds,idle_seconds,back,next,next_anyway,answer,answer_changed,repeated_clicks,repeated_click_buttons,tap,unclear_words,confusing_words,comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:07,Start,start,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:07,Your project,open_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:08,Your project,g_data,1,1,0,0,1,0,"No, I am planning it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:08,Your project,o_org,1,1,0,0,1,0,Participants,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:09,Your project,o_sex,1,1,0,0,1,0,Both,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:10,Your project,h_concept,1,1,0,0,1,0,Their sex,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:11,Your project,h_age,1,1,0,0,1,0,16 or 17 and over,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:12,Your project,h_form,1,1,0,0,1,0,The US National Academies two questions (2022),no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:12,Your project,o_source,1,1,0,0,1,0,Online,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:13,Your project,o_chosen,1,1,0,0,1,0,Whoever was free,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:14,Your project,o_measures,1,1,0,0,1,0,A questionnaire total,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:15,Your project,o_units,1,1,0,0,1,0,All of these are correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:16,Your project,o_differs,1,1,0,0,1,0,Yes,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:16,Your project,o_form,1,1,0,0,1,0,"A message, picture or text",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:17,Your project,o_given,1,0,0,0,1,0,a praise message,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:18,Your project,o_usual,1,1,0,0,1,0,A neutral message of the same length,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:18,Your project,o_amounts,1,1,0,0,1,0,One amount of a praise message only,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:19,Your project,o_cross,1,1,0,0,1,0,"No, each has one or the other",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:20,Your project,o_elig,1,1,0,0,1,0,Only those who agree to take part,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:21,Your project,o_summary,1,1,0,0,1,0,Correct,no,0,,,,,people path comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:22,Your project,q_aim,1,1,0,0,1,0,Does a praise message change a questionnaire total?,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:22,Your project,dash_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:23,What you want to find out,open_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:23,What you want to find out,q_zero,1,1,0,0,1,0,"No, it is always above zero",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:24,What you want to find out,q_zero_what,1,1,0,0,1,0,"A share of a whole, such as a percentage",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:25,What you want to find out,o_when,1,1,0,0,1,0,"Once, at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:26,What you want to find out,q_allow,1,1,0,0,1,0,Nothing I know of,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:27,What you want to find out,q_second,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:27,What you want to find out,q_sex,1,1,0,0,1,0,"No, but take sex into account",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:28,What you want to find out,q_dir,1,1,0,0,1,0,Only up,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:29,What you want to find out,q_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:30,What you want to find out,dash_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:30,Organising the experiment,open_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:31,Organising the experiment,o_together,1,1,0,0,1,0,One at a time,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:31,Organising the experiment,s_sample,1,1,0,0,1,0,None: each is read on the whole participant,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:32,Organising the experiment,s_pool_any,1,1,0,0,1,0,"No, each reading is from one participant",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:33,Organising the experiment,s_repeat_any,1,1,0,0,1,0,"No, one reading each",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:34,Organising the experiment,s_amount,1,1,0,0,1,0,"Yes, the same amount",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:35,Organising the experiment,s_whenday,1,1,0,0,1,0,Only once,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:35,Organising the experiment,s_place,1,1,0,0,1,0,One site,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:36,Organising the experiment,s_runs,1,1,0,0,1,0,Once,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:37,Organising the experiment,s_start,1,1,0,0,1,0,"No, spread over longer: 3",yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:38,Organising the experiment,o_who,1,1,0,0,1,0,"They answer it themselves, online",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:39,Organising the experiment,s_interim,1,1,0,0,1,0,"Yes, part way through",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:39,Organising the experiment,s_interim_what,1,1,0,0,1,0,"Nothing: it is only to check that all is going well, or that the method works",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:40,Organising the experiment,o_earlier,1,1,0,0,1,0,"No, but a paper has them",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:41,Organising the experiment,s_e_mean,1,0,0,0,1,0,30 points,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:41,Organising the experiment,s_e_pm,1,0,0,0,1,0,6 points,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:42,Organising the experiment,s_e_pmkind,1,1,0,0,1,0,SE or SEM,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:43,Organising the experiment,s_e_n,1,0,0,0,1,0,40,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:43,Organising the experiment,o_about,1,0,0,0,1,0,n=80,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:43,Organising the experiment,o_limit,1,1,0,0,1,0,"Yes, that is all",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:44,Organising the experiment,r_smallest,1,0,0,0,1,0,4 points,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:45,Organising the experiment,o_split,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:45,Organising the experiment,s_drop,1,1,0,0,1,0,Not sure,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:46,Organising the experiment,s_picture,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:47,Organising the experiment,r_number,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:48,Organising the experiment,dash_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:48,Handling and blinding,open_s4,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:49,Handling and blinding,s_prep,1,1,0,0,1,0,"Yes, we prepare it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:50,Handling and blinding,s_prep_who,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:50,Handling and blinding,s_giver,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:51,Handling and blinding,s_mday,1,1,0,0,1,0,"Yes, all on the same day",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:52,Handling and blinding,s_mtime,1,1,0,0,1,0,"Yes, at about the same time",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:53,Handling and blinding,s_mplace,1,1,0,0,1,0,"Online, wherever they are",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:54,Handling and blinding,s_morder,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:54,Handling and blinding,r_pick,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:55,Handling and blinding,r_conceal,1,1,0,0,1,0,"No, they find out only as each is set up",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:56,Handling and blinding,r_look2,1,1,0,0,1,0,Yes,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:57,Handling and blinding,r_codes,1,1,0,0,1,0,"No, I will see only codes",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:58,Handling and blinding,r_aware,1,1,0,0,1,0,"Yes, they will know",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:58,Handling and blinding,r_analyst,1,1,0,0,1,0,Not sure,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:52:59,Handling and blinding,r_stop,1,1,0,0,1,0,Removed,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:00,Handling and blinding,r_other_excl,1,1,0,0,1,0,"Yes, for a reason set now: Finished in under two minutes",yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:01,Handling and blinding,r_excl_link,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:02,Handling and blinding,r_register,1,1,0,0,1,0,Yes: OSF,yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:02,Handling and blinding,r_check,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:03,Handling and blinding,end,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:04,Usability scale,sus,1,4,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:08,End,numbers,1,0,0,0,0,0,typical=25; lowest=15; highest=35; smallest=6,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_1,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_2,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_3,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_4,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_5,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_6,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_7,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_8,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_9,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_10,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:53:07,Usability scale,sus_score,,,,,,,50,,,,,,, 
+
+>>>

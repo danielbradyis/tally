@@ -1,0 +1,1062 @@
+{
+ "note": "node test/nbwrappers-size-sim.mjs; seed 2000 (ids 201-220, 301-302; 4,000 data sets), seed 2001 (ids 321-326; 1,000), seed 2002 (ids 241-244; 4,000). Run on the code before the withholding; the same numbers are now under unadjusted.",
+ "cells": [
+  {
+   "id": 201,
+   "way": 2,
+   "n": 3,
+   "theta": 0.5,
+   "ok": 3506,
+   "pois": 60,
+   "refused": {
+    "all_zero_cell": 489,
+    "contrasts_not_computed": 3,
+    "model_not_fitted": 1,
+    "theta_at_boundary": 1
+   },
+   "rej": {
+    "int": 392,
+    "intF": 187,
+    "intQ": 112,
+    "con": 568,
+    "conF": 265,
+    "conQ": 177,
+    "con1": 517,
+    "con1Q": 191,
+    "qpInt": 176
+   },
+   "rejPois": {
+    "int": 25,
+    "intF": 20,
+    "intQ": 15,
+    "con": 32,
+    "conF": 28,
+    "conQ": 23,
+    "con1": 24,
+    "con1Q": 18,
+    "qpInt": 15
+   }
+  },
+  {
+   "id": 202,
+   "way": 2,
+   "n": 3,
+   "theta": 3,
+   "ok": 3980,
+   "pois": 1011,
+   "refused": {
+    "contrasts_not_computed": 7,
+    "theta_at_boundary": 8,
+    "all_zero_cell": 5
+   },
+   "rej": {
+    "int": 471,
+    "intF": 266,
+    "intQ": 168,
+    "con": 693,
+    "conF": 377,
+    "conQ": 235,
+    "con1": 612,
+    "con1Q": 242,
+    "qpInt": 224
+   },
+   "rejPois": {
+    "int": 223,
+    "intF": 152,
+    "intQ": 121,
+    "con": 346,
+    "conF": 231,
+    "conQ": 182,
+    "con1": 284,
+    "con1Q": 165,
+    "qpInt": 141
+   }
+  },
+  {
+   "id": 203,
+   "way": 2,
+   "n": 3,
+   "theta": 20,
+   "ok": 3984,
+   "pois": 2922,
+   "refused": {
+    "theta_at_boundary": 11,
+    "contrasts_not_computed": 5
+   },
+   "rej": {
+    "int": 282,
+    "intF": 158,
+    "intQ": 123,
+    "con": 400,
+    "conF": 192,
+    "conQ": 147,
+    "con1": 380,
+    "con1Q": 148,
+    "qpInt": 231
+   },
+   "rejPois": {
+    "int": 247,
+    "intF": 147,
+    "intQ": 119,
+    "con": 356,
+    "conF": 176,
+    "conQ": 142,
+    "con1": 336,
+    "con1Q": 143,
+    "qpInt": 220
+   }
+  },
+  {
+   "id": 204,
+   "way": 2,
+   "n": 3,
+   "theta": null,
+   "ok": 3991,
+   "pois": 3497,
+   "refused": {
+    "theta_at_boundary": 7,
+    "contrasts_not_computed": 2
+   },
+   "rej": {
+    "int": 201,
+    "intF": 79,
+    "intQ": 66,
+    "con": 270,
+    "conF": 118,
+    "conQ": 96,
+    "con1": 257,
+    "con1Q": 114,
+    "qpInt": 206
+   },
+   "rejPois": {
+    "int": 193,
+    "intF": 76,
+    "intQ": 66,
+    "con": 251,
+    "conF": 112,
+    "conQ": 95,
+    "con1": 238,
+    "con1Q": 113,
+    "qpInt": 206
+   }
+  },
+  {
+   "id": 205,
+   "way": 2,
+   "n": 4,
+   "theta": 0.5,
+   "ok": 3854,
+   "pois": 7,
+   "refused": {
+    "all_zero_cell": 145,
+    "contrasts_not_computed": 1
+   },
+   "rej": {
+    "int": 432,
+    "intF": 292,
+    "intQ": 252,
+    "con": 570,
+    "conF": 355,
+    "conQ": 296,
+    "con1": 521,
+    "con1Q": 296,
+    "qpInt": 278
+   },
+   "rejPois": {
+    "int": 2,
+    "intF": 1,
+    "intQ": 1,
+    "con": 4,
+    "conF": 4,
+    "conQ": 3,
+    "con1": 3,
+    "con1Q": 2,
+    "qpInt": 1
+   }
+  },
+  {
+   "id": 206,
+   "way": 2,
+   "n": 4,
+   "theta": 3,
+   "ok": 3993,
+   "pois": 480,
+   "refused": {
+    "contrasts_not_computed": 3,
+    "theta_at_boundary": 2,
+    "all_zero_cell": 1,
+    "model_not_fitted": 1
+   },
+   "rej": {
+    "int": 397,
+    "intF": 278,
+    "intQ": 183,
+    "con": 585,
+    "conF": 401,
+    "conQ": 267,
+    "con1": 517,
+    "con1Q": 245,
+    "qpInt": 241
+   },
+   "rejPois": {
+    "int": 119,
+    "intF": 103,
+    "intQ": 84,
+    "con": 190,
+    "conF": 159,
+    "conQ": 128,
+    "con1": 153,
+    "con1Q": 103,
+    "qpInt": 90
+   }
+  },
+  {
+   "id": 207,
+   "way": 2,
+   "n": 4,
+   "theta": 20,
+   "ok": 3993,
+   "pois": 2560,
+   "refused": {
+    "theta_at_boundary": 6,
+    "model_not_fitted": 1
+   },
+   "rej": {
+    "int": 251,
+    "intF": 166,
+    "intQ": 127,
+    "con": 371,
+    "conF": 223,
+    "conQ": 178,
+    "con1": 337,
+    "con1Q": 193,
+    "qpInt": 194
+   },
+   "rejPois": {
+    "int": 200,
+    "intF": 135,
+    "intQ": 116,
+    "con": 300,
+    "conF": 187,
+    "conQ": 161,
+    "con1": 268,
+    "con1Q": 170,
+    "qpInt": 174
+   }
+  },
+  {
+   "id": 208,
+   "way": 2,
+   "n": 4,
+   "theta": null,
+   "ok": 3991,
+   "pois": 3311,
+   "refused": {
+    "theta_at_boundary": 4,
+    "contrasts_not_computed": 5
+   },
+   "rej": {
+    "int": 214,
+    "intF": 132,
+    "intQ": 104,
+    "con": 263,
+    "conF": 158,
+    "conQ": 131,
+    "con1": 238,
+    "con1Q": 132,
+    "qpInt": 223
+   },
+   "rejPois": {
+    "int": 189,
+    "intF": 119,
+    "intQ": 99,
+    "con": 236,
+    "conF": 144,
+    "conQ": 126,
+    "con1": 213,
+    "con1Q": 123,
+    "qpInt": 216
+   }
+  },
+  {
+   "id": 209,
+   "way": 2,
+   "n": 6,
+   "theta": 0.5,
+   "ok": 3991,
+   "pois": 1,
+   "refused": {
+    "all_zero_cell": 9
+   },
+   "rej": {
+    "int": 382,
+    "intF": 298,
+    "intQ": 275,
+    "con": 527,
+    "conF": 404,
+    "conQ": 364,
+    "con1": 464,
+    "con1Q": 345,
+    "qpInt": 323
+   },
+   "rejPois": {
+    "int": 1,
+    "intF": 1,
+    "intQ": 1,
+    "con": 1,
+    "conF": 1,
+    "conQ": 1,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 1
+   }
+  },
+  {
+   "id": 210,
+   "way": 2,
+   "n": 6,
+   "theta": 3,
+   "ok": 3998,
+   "pois": 98,
+   "refused": {
+    "model_not_fitted": 1,
+    "theta_at_boundary": 1
+   },
+   "rej": {
+    "int": 338,
+    "intF": 266,
+    "intQ": 189,
+    "con": 485,
+    "conF": 370,
+    "conQ": 276,
+    "con1": 417,
+    "con1Q": 246,
+    "qpInt": 266
+   },
+   "rejPois": {
+    "int": 23,
+    "intF": 20,
+    "intQ": 18,
+    "con": 34,
+    "conF": 32,
+    "conQ": 28,
+    "con1": 31,
+    "con1Q": 25,
+    "qpInt": 18
+   }
+  },
+  {
+   "id": 211,
+   "way": 2,
+   "n": 6,
+   "theta": 20,
+   "ok": 3992,
+   "pois": 2052,
+   "refused": {
+    "theta_at_boundary": 8
+   },
+   "rej": {
+    "int": 267,
+    "intF": 199,
+    "intQ": 158,
+    "con": 365,
+    "conF": 267,
+    "conQ": 215,
+    "con1": 334,
+    "con1Q": 205,
+    "qpInt": 227
+   },
+   "rejPois": {
+    "int": 171,
+    "intF": 129,
+    "intQ": 119,
+    "con": 251,
+    "conF": 194,
+    "conQ": 174,
+    "con1": 229,
+    "con1Q": 161,
+    "qpInt": 166
+   }
+  },
+  {
+   "id": 212,
+   "way": 2,
+   "n": 6,
+   "theta": null,
+   "ok": 3992,
+   "pois": 3122,
+   "refused": {
+    "contrasts_not_computed": 5,
+    "theta_at_boundary": 3
+   },
+   "rej": {
+    "int": 202,
+    "intF": 143,
+    "intQ": 128,
+    "con": 266,
+    "conF": 192,
+    "conQ": 175,
+    "con1": 261,
+    "con1Q": 182,
+    "qpInt": 211
+   },
+   "rejPois": {
+    "int": 176,
+    "intF": 128,
+    "intQ": 120,
+    "con": 246,
+    "conF": 178,
+    "conQ": 166,
+    "con1": 239,
+    "con1Q": 171,
+    "qpInt": 201
+   }
+  },
+  {
+   "id": 213,
+   "way": 2,
+   "n": 10,
+   "theta": 0.5,
+   "ok": 4000,
+   "pois": 0,
+   "refused": {},
+   "rej": {
+    "int": 314,
+    "intF": 275,
+    "intQ": 265,
+    "con": 419,
+    "conF": 373,
+    "conQ": 350,
+    "con1": 392,
+    "con1Q": 337,
+    "qpInt": 310
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 214,
+   "way": 2,
+   "n": 10,
+   "theta": 3,
+   "ok": 4000,
+   "pois": 7,
+   "refused": {},
+   "rej": {
+    "int": 270,
+    "intF": 235,
+    "intQ": 188,
+    "con": 384,
+    "conF": 332,
+    "conQ": 269,
+    "con1": 351,
+    "con1Q": 257,
+    "qpInt": 256
+   },
+   "rejPois": {
+    "int": 1,
+    "intF": 1,
+    "intQ": 1,
+    "con": 4,
+    "conF": 3,
+    "conQ": 3,
+    "con1": 4,
+    "con1Q": 3,
+    "qpInt": 1
+   }
+  },
+  {
+   "id": 215,
+   "way": 2,
+   "n": 10,
+   "theta": 20,
+   "ok": 3990,
+   "pois": 1359,
+   "refused": {
+    "contrasts_not_computed": 5,
+    "theta_at_boundary": 5
+   },
+   "rej": {
+    "int": 236,
+    "intF": 203,
+    "intQ": 183,
+    "con": 331,
+    "conF": 283,
+    "conQ": 240,
+    "con1": 301,
+    "con1Q": 225,
+    "qpInt": 220
+   },
+   "rejPois": {
+    "int": 107,
+    "intF": 97,
+    "intQ": 94,
+    "con": 157,
+    "conF": 138,
+    "conQ": 132,
+    "con1": 142,
+    "con1Q": 113,
+    "qpInt": 112
+   }
+  },
+  {
+   "id": 216,
+   "way": 2,
+   "n": 10,
+   "theta": null,
+   "ok": 3994,
+   "pois": 2886,
+   "refused": {
+    "theta_at_boundary": 4,
+    "contrasts_not_computed": 2
+   },
+   "rej": {
+    "int": 198,
+    "intF": 165,
+    "intQ": 148,
+    "con": 246,
+    "conF": 204,
+    "conQ": 178,
+    "con1": 235,
+    "con1Q": 178,
+    "qpInt": 223
+   },
+   "rejPois": {
+    "int": 159,
+    "intF": 132,
+    "intQ": 124,
+    "con": 197,
+    "conF": 168,
+    "conQ": 153,
+    "con1": 183,
+    "con1Q": 149,
+    "qpInt": 192
+   }
+  },
+  {
+   "id": 217,
+   "way": 2,
+   "n": 20,
+   "theta": 0.5,
+   "ok": 4000,
+   "pois": 0,
+   "refused": {},
+   "rej": {
+    "int": 239,
+    "intF": 228,
+    "intQ": 208,
+    "con": 292,
+    "conF": 278,
+    "conQ": 255,
+    "con1": 271,
+    "con1Q": 238,
+    "qpInt": 292
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 218,
+   "way": 2,
+   "n": 20,
+   "theta": 3,
+   "ok": 4000,
+   "pois": 0,
+   "refused": {},
+   "rej": {
+    "int": 238,
+    "intF": 221,
+    "intQ": 206,
+    "con": 342,
+    "conF": 320,
+    "conQ": 286,
+    "con1": 316,
+    "con1Q": 272,
+    "qpInt": 257
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 219,
+   "way": 2,
+   "n": 20,
+   "theta": 20,
+   "ok": 3998,
+   "pois": 645,
+   "refused": {
+    "model_not_fitted": 1,
+    "theta_at_boundary": 1
+   },
+   "rej": {
+    "int": 225,
+    "intF": 212,
+    "intQ": 195,
+    "con": 315,
+    "conF": 293,
+    "conQ": 262,
+    "con1": 284,
+    "con1Q": 240,
+    "qpInt": 226
+   },
+   "rejPois": {
+    "int": 54,
+    "intF": 51,
+    "intQ": 51,
+    "con": 78,
+    "conF": 77,
+    "conQ": 73,
+    "con1": 68,
+    "con1Q": 63,
+    "qpInt": 55
+   }
+  },
+  {
+   "id": 220,
+   "way": 2,
+   "n": 20,
+   "theta": null,
+   "ok": 3996,
+   "pois": 2625,
+   "refused": {
+    "theta_at_boundary": 3,
+    "contrasts_not_computed": 1
+   },
+   "rej": {
+    "int": 177,
+    "intF": 162,
+    "intQ": 151,
+    "con": 246,
+    "conF": 229,
+    "conQ": 221,
+    "con1": 212,
+    "con1Q": 195,
+    "qpInt": 190
+   },
+   "rejPois": {
+    "int": 121,
+    "intF": 112,
+    "intQ": 108,
+    "con": 170,
+    "conF": 159,
+    "conQ": 157,
+    "con1": 146,
+    "con1Q": 140,
+    "qpInt": 146
+   }
+  },
+  {
+   "id": 241,
+   "way": 2,
+   "n": 30,
+   "theta": 0.5,
+   "ok": 4000,
+   "pois": 0,
+   "refused": {},
+   "rej": {
+    "int": 247,
+    "intF": 238,
+    "intQ": 214,
+    "con": 345,
+    "conF": 332,
+    "conQ": 306,
+    "con1": 341,
+    "con1Q": 294,
+    "qpInt": 293
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 242,
+   "way": 2,
+   "n": 30,
+   "theta": 3,
+   "ok": 4000,
+   "pois": 0,
+   "refused": {},
+   "rej": {
+    "int": 231,
+    "intF": 217,
+    "intQ": 199,
+    "con": 320,
+    "conF": 306,
+    "conQ": 281,
+    "con1": 290,
+    "con1Q": 260,
+    "qpInt": 261
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 243,
+   "way": 2,
+   "n": 50,
+   "theta": 0.5,
+   "ok": 4000,
+   "pois": 0,
+   "refused": {},
+   "rej": {
+    "int": 227,
+    "intF": 219,
+    "intQ": 204,
+    "con": 307,
+    "conF": 300,
+    "conQ": 285,
+    "con1": 293,
+    "con1Q": 274,
+    "qpInt": 293
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 244,
+   "way": 2,
+   "n": 50,
+   "theta": 3,
+   "ok": 4000,
+   "pois": 0,
+   "refused": {},
+   "rej": {
+    "int": 213,
+    "intF": 205,
+    "intQ": 192,
+    "con": 311,
+    "conF": 304,
+    "conQ": 288,
+    "con1": 297,
+    "con1Q": 276,
+    "qpInt": 265
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 301,
+   "way": 3,
+   "n": 3,
+   "theta": 0.5,
+   "ok": 3093,
+   "pois": 3,
+   "refused": {
+    "all_zero_cell": 907
+   },
+   "rej": {
+    "int": 394,
+    "intF": 304,
+    "intQ": 270,
+    "con": 753,
+    "conF": 515,
+    "conQ": 405,
+    "con1": 645,
+    "con1Q": 455,
+    "qpInt": 178
+   },
+   "rejPois": {
+    "int": 2,
+    "intF": 2,
+    "intQ": 2,
+    "con": 3,
+    "conF": 3,
+    "conQ": 2,
+    "con1": 1,
+    "con1Q": 0,
+    "qpInt": 2
+   }
+  },
+  {
+   "id": 302,
+   "way": 3,
+   "n": 3,
+   "theta": 3,
+   "ok": 3979,
+   "pois": 566,
+   "refused": {
+    "all_zero_cell": 16,
+    "contrasts_not_computed": 2,
+    "theta_at_boundary": 2,
+    "interaction_not_tested": 1
+   },
+   "rej": {
+    "int": 518,
+    "intF": 387,
+    "intQ": 219,
+    "con": 1078,
+    "conF": 789,
+    "conQ": 379,
+    "con1": 794,
+    "con1Q": 361,
+    "qpInt": 240
+   },
+   "rejPois": {
+    "int": 125,
+    "intF": 104,
+    "intQ": 70,
+    "con": 267,
+    "conF": 218,
+    "conQ": 141,
+    "con1": 171,
+    "con1Q": 101,
+    "qpInt": 70
+   }
+  },
+  {
+   "id": 321,
+   "way": 3,
+   "n": 4,
+   "theta": 0.5,
+   "ok": 926,
+   "pois": 0,
+   "refused": {
+    "all_zero_cell": 74
+   },
+   "rej": {
+    "int": 109,
+    "intF": 82,
+    "intQ": 78,
+    "con": 224,
+    "conF": 179,
+    "conQ": 172,
+    "con1": 172,
+    "con1Q": 148,
+    "qpInt": 67
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 322,
+   "way": 3,
+   "n": 4,
+   "theta": 3,
+   "ok": 998,
+   "pois": 26,
+   "refused": {
+    "all_zero_cell": 1,
+    "contrasts_not_computed": 1
+   },
+   "rej": {
+    "int": 106,
+    "intF": 86,
+    "intQ": 55,
+    "con": 203,
+    "conF": 167,
+    "conQ": 95,
+    "con1": 165,
+    "con1Q": 90,
+    "qpInt": 64
+   },
+   "rejPois": {
+    "int": 8,
+    "intF": 6,
+    "intQ": 4,
+    "con": 15,
+    "conF": 14,
+    "conQ": 11,
+    "con1": 13,
+    "con1Q": 8,
+    "qpInt": 5
+   }
+  },
+  {
+   "id": 323,
+   "way": 3,
+   "n": 6,
+   "theta": 0.5,
+   "ok": 994,
+   "pois": 0,
+   "refused": {
+    "all_zero_cell": 6
+   },
+   "rej": {
+    "int": 109,
+    "intF": 95,
+    "intQ": 90,
+    "con": 185,
+    "conF": 163,
+    "conQ": 154,
+    "con1": 160,
+    "con1Q": 144,
+    "qpInt": 87
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 324,
+   "way": 3,
+   "n": 6,
+   "theta": 3,
+   "ok": 1000,
+   "pois": 5,
+   "refused": {},
+   "rej": {
+    "int": 91,
+    "intF": 81,
+    "intQ": 63,
+    "con": 181,
+    "conF": 163,
+    "conQ": 126,
+    "con1": 150,
+    "con1Q": 117,
+    "qpInt": 78
+   },
+   "rejPois": {
+    "int": 1,
+    "intF": 1,
+    "intQ": 1,
+    "con": 3,
+    "conF": 3,
+    "conQ": 2,
+    "con1": 3,
+    "con1Q": 3,
+    "qpInt": 1
+   }
+  },
+  {
+   "id": 325,
+   "way": 3,
+   "n": 10,
+   "theta": 0.5,
+   "ok": 1000,
+   "pois": 0,
+   "refused": {},
+   "rej": {
+    "int": 67,
+    "intF": 64,
+    "intQ": 60,
+    "con": 139,
+    "conF": 126,
+    "conQ": 122,
+    "con1": 120,
+    "con1Q": 109,
+    "qpInt": 63
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  },
+  {
+   "id": 326,
+   "way": 3,
+   "n": 10,
+   "theta": 3,
+   "ok": 1000,
+   "pois": 0,
+   "refused": {},
+   "rej": {
+    "int": 77,
+    "intF": 69,
+    "intQ": 53,
+    "con": 140,
+    "conF": 127,
+    "conQ": 108,
+    "con1": 111,
+    "con1Q": 84,
+    "qpInt": 74
+   },
+   "rejPois": {
+    "int": 0,
+    "intF": 0,
+    "intQ": 0,
+    "con": 0,
+    "conF": 0,
+    "conQ": 0,
+    "con1": 0,
+    "con1Q": 0,
+    "qpInt": 0
+   }
+  }
+ ]
+}

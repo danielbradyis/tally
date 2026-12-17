@@ -1,0 +1,19 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"26.2","name":"Power for regression, interaction, equivalence"},
+ "cases": [
+  {"id":"C26.2.regression.1","method":"powerRegression; F test of u predictors (or of a set of u added predictors), v = error df, Cohen's f2 = R2 / (1 - R2). Noncentral F with lambda = f2 (u + v + 1). R: pwr.f2.test. Worst agreement with R: 1.2e-10 relative.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/4/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy","storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/4"},"test":{"file":"engine/power/test/power.test.mjs","line":268},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"power","value":0.904962945443793,"tolerance":{"rel":1e-8}},
+    {"name":"power (2)","value":0.904962945443793,"tolerance":{"asTested":1e-8}}
+   ]},
+  {"id":"C26.2.equivalence.1","method":"powerTost; Equivalence by two one-sided t tests (TOST), two groups, limits -margin and +margin, each test at alpha. Exact power: the probability that both tests reject, integrated over the pooled SD (Phillips 1990; the Owen's Q form). R: PowerTOST power.TOST(method = 'exact', design = 'parallel', logscale = FALSE). Worst agreement with R: 1.4e-13 relative.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/6/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"own SciPy code (numerical integration, Phillips 1990)","storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/6"},"test":{"file":"engine/power/test/power.test.mjs","line":288},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"power","value":0.5425179439160974,"tolerance":{"rel":1e-7}},
+    {"name":"power (2)","value":0.5425179439160974,"tolerance":{"asTested":1e-7}},
+    {"name":"power (3)","value":0.5425179439160974,"tolerance":{"asTested":1e-7}},
+    {"name":"power (4)","value":0.5425179439160974,"tolerance":{"asTested":1e-7}}
+   ]},
+  {"id":"C26.2.equivalence.2","method":"powerTost; Tiny unequal groups (6 and 9). Same method as C26.2.equivalence.1. Worst agreement with R: 1.0e-12 relative.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/7/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"own SciPy code (numerical integration, Phillips 1990)","storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/7"},"test":{"file":"engine/power/test/power.test.mjs","line":288},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"power","value":0.0554966506961007,"tolerance":{"rel":1e-7}}
+   ]}
+ ]}

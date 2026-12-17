@@ -1,0 +1,721 @@
+{
+  "format": "tally-reference-cases/1",
+  "statistic": {
+    "id": "26.4",
+    "name": "Power by simulation, seeded"
+  },
+  "cases": [
+    {
+      "id": "26.4.wilson.k1.n3",
+      "method": "wilson(k, n, z): Wilson score interval, no continuity correction. Tiny n with k = 1.",
+      "data": {
+        "k": 1,
+        "n": 3,
+        "level": 0.95,
+        "z": 1.95996398454005
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "prop.test(1, 3, correct = FALSE, conf.level = 0.95)$conf.int; z = qnorm((1 + 0.95)/2)"
+      },
+      "expected": [
+        {
+          "name": "lower",
+          "value": 0.0614919447203963,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "upper",
+          "value": 0.792340399197952,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/resampling/power.mjs",
+        "fn": "wilson",
+        "args": [
+          1,
+          3,
+          1.95996398454005
+        ],
+        "read": {
+          "lower": "lower",
+          "upper": "upper"
+        }
+      }
+    },
+    {
+      "id": "26.4.wilson.k1.n1e6",
+      "method": "wilson(k, n, z): Wilson score interval, no continuity correction. One rejection in a million, level 0.99.",
+      "data": {
+        "k": 1,
+        "n": 1000000,
+        "level": 0.99,
+        "z": 2.5758293035489
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "prop.test(1, 1000000, correct = FALSE, conf.level = 0.99)$conf.int; z = qnorm((1 + 0.99)/2)"
+      },
+      "expected": [
+        {
+          "name": "lower",
+          "value": 1.17405474999632e-07,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "upper",
+          "value": 8.51743383475559e-06,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/resampling/power.mjs",
+        "fn": "wilson",
+        "args": [
+          1,
+          1000000,
+          2.5758293035489
+        ],
+        "read": {
+          "lower": "lower",
+          "upper": "upper"
+        }
+      }
+    },
+    {
+      "id": "26.4.simsFor.se0.01",
+      "method": "simsFor(se): worst-case number of simulations, ceiling(0.25 / se^2). Floating-point rounding beside an exact integer.",
+      "data": {
+        "se": 0.01,
+        "seAsFraction": "1/100"
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R, exact whole-number arithmetic",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "a <- den^2; b <- 4 * num^2; a %/% b + (a %% b > 0), with se = num/den"
+      },
+      "expected": [
+        {
+          "name": "sims",
+          "value": 2500,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/resampling/test/power.test.mjs"
+      },
+      "obtain": {
+        "by": "test-run"
+      },
+      "note": "No library routine exists for this count; the answer is exact arithmetic in R, not floating point."
+    },
+    {
+      "id": "26.4.simsFor.se1e-5",
+      "method": "simsFor(se): worst-case number of simulations, ceiling(0.25 / se^2). Result so large that the 1e-9 guard is below the spacing of doubles.",
+      "data": {
+        "se": 1e-05,
+        "seAsFraction": "1/100000"
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R, exact whole-number arithmetic",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "a <- den^2; b <- 4 * num^2; a %/% b + (a %% b > 0), with se = num/den"
+      },
+      "expected": [
+        {
+          "name": "sims",
+          "value": 2500000000,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/resampling/test/power.test.mjs"
+      },
+      "obtain": {
+        "by": "test-run"
+      },
+      "note": "No library routine exists for this count; the answer is exact arithmetic in R, not floating point."
+    },
+    {
+      "id": "26.4.run.scripted.fixed",
+      "method": "run, fixed sims; analyse scripted by simulation number so the counts are known in advance",
+      "data": {
+        "run": {
+          "sims": 1000,
+          "alpha": 0.05,
+          "seed": 1
+        },
+        "generate": "returns null",
+        "analyse": "i = 1, 2, ...: i %% 10 == 3 returns NaN; i %% 50 == 7 throws; i %% 8 == 0 returns the number 0.05 (P equal to alpha); i %% 8 == 2 returns { p: 0.01 }; i %% 8 == 4 returns { reject: true }; other even i return { reject: false }; other odd i return 0.9"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "k and failed counted from the script with sum(); prop.test(k, 1000, correct = FALSE)$conf.int; mcSe = sqrt(p(1-p)/N), asserted equal to the SE from glm(cbind(k, N-k) ~ 1, binomial(link = 'identity'))"
+      },
+      "expected": [
+        {
+          "name": "power",
+          "value": 0.375,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "mcSe",
+          "value": 0.0153093108923949,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "interval.lower",
+          "value": 0.345526294232981,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "interval.upper",
+          "value": 0.405430395388408,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "achievedHalfWidth",
+          "value": 0.0299520505777134,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "sims",
+          "value": 1000,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "rejections",
+          "value": 375,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "failed",
+          "value": 120,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/resampling/test/power.test.mjs"
+      },
+      "obtain": {
+        "by": "test-run"
+      },
+      "note": "Failed analyses stay in the denominator and are not rejections. P equal to alpha counts as a rejection (line 77)."
+    },
+    {
+      "id": "26.4.run.sims1.reject",
+      "method": "run, sims = 1, the single analysis rejects",
+      "data": {
+        "run": {
+          "sims": 1,
+          "alpha": 0.05,
+          "seed": 1
+        },
+        "generate": "returns null",
+        "analyse": "returns { reject: true }"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "prop.test(1, 1, correct = FALSE)$conf.int"
+      },
+      "expected": [
+        {
+          "name": "power",
+          "value": 1,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "mcSe",
+          "value": 0,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "interval.lower",
+          "value": 0.206549314377238,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "interval.upper",
+          "value": 1,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "achievedHalfWidth",
+          "value": 0.396725342811381,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "sims",
+          "value": 1,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "rejections",
+          "value": 1,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "failed",
+          "value": 0,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/resampling/test/power.test.mjs"
+      },
+      "obtain": {
+        "by": "test-run"
+      },
+      "note": "mcSe is 0 by its formula; the Wilson interval still has width. stoppedBy must be 'fixed'."
+    },
+    {
+      "id": "26.4.run.sims3.allFailed",
+      "method": "run, sims = 3, level 0.90, every analysis returns NaN",
+      "data": {
+        "run": {
+          "sims": 3,
+          "alpha": 0.05,
+          "seed": 1,
+          "level": 0.9
+        },
+        "generate": "returns null",
+        "analyse": "returns NaN"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "prop.test(0, 3, correct = FALSE, conf.level = 0.9)$conf.int"
+      },
+      "expected": [
+        {
+          "name": "power",
+          "value": 0,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "mcSe",
+          "value": 0,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "interval.lower",
+          "value": 0,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "interval.upper",
+          "value": 0.474195574157513,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "achievedHalfWidth",
+          "value": 0.237097787078756,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "sims",
+          "value": 3,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "rejections",
+          "value": 0,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "failed",
+          "value": 3,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/resampling/test/power.test.mjs"
+      },
+      "obtain": {
+        "by": "test-run"
+      },
+      "note": "Documented: a failed analysis is not a rejection and power is over all sims."
+    },
+    {
+      "id": "26.4.run.stop.se.allReject",
+      "method": "run, target { se: 0.01 }, minSims 1, batch 1, every analysis rejects",
+      "data": {
+        "run": {
+          "target": {
+            "se": 0.01
+          },
+          "minSims": 1,
+          "batch": 1,
+          "alpha": 0.05,
+          "seed": 1
+        },
+        "generate": "returns null",
+        "analyse": "returns { reject: true }"
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R: the documented stopping rule written again; interval by stats::prop.test",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "first N with sqrt(p'(1-p')/N) <= 0.01, p' = (N + 2)/(N + 4); then prop.test(N, N, correct = FALSE)$conf.int"
+      },
+      "expected": [
+        {
+          "name": "power",
+          "value": 1,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "mcSe",
+          "value": 0,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "interval.lower",
+          "value": 0.973106835701558,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "interval.upper",
+          "value": 1,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "achievedHalfWidth",
+          "value": 0.0134465821492212,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "sims",
+          "value": 139,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "rejections",
+          "value": 139,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "failed",
+          "value": 0,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/resampling/test/power.test.mjs"
+      },
+      "obtain": {
+        "by": "test-run"
+      },
+      "note": "stoppedBy must be 'precision'. A rule on the raw rate would stop at N = 1."
+    },
+    {
+      "id": "26.4.run.stop.halfWidth.half",
+      "method": "run, target { halfWidth: 0.05 }, default minSims and batch, reject on even simulation numbers",
+      "data": {
+        "run": {
+          "target": {
+            "halfWidth": 0.05
+          },
+          "alpha": 0.05,
+          "seed": 1
+        },
+        "generate": "returns null",
+        "analyse": "i = 1, 2, ...: returns { reject: i %% 2 == 0 }"
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R: the documented stopping rule written again; interval by stats::prop.test",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "first N in 200, 300, ... whose prop.test(N %/% 2, N, correct = FALSE) half width <= 0.05"
+      },
+      "expected": [
+        {
+          "name": "power",
+          "value": 0.5,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "mcSe",
+          "value": 0.025,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-15
+          }
+        },
+        {
+          "name": "interval.lower",
+          "value": 0.451234504169709,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "interval.upper",
+          "value": 0.548765495830291,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "achievedHalfWidth",
+          "value": 0.048765495830291,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "sims",
+          "value": 400,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "rejections",
+          "value": 200,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "failed",
+          "value": 0,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/resampling/test/power.test.mjs"
+      },
+      "obtain": {
+        "by": "test-run"
+      },
+      "note": "stoppedBy must be 'precision'."
+    },
+    {
+      "id": "26.4.run.z.power",
+      "method": "run, fixed sims; seeded normal data; two-sided z test with known sd",
+      "data": {
+        "run": {
+          "sims": 10000,
+          "alpha": 0.05,
+          "seed": 20264
+        },
+        "generate": "tools.normals(20, 0.5, 1)",
+        "analyse": "returns { reject: |mean(x)| * sqrt(20) / 1 > dist.normInv(0.975) }"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pwr",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "pnorm(0.5*sqrt(20) - qnorm(0.975)) + pnorm(-0.5*sqrt(20) - qnorm(0.975)); asserted equal to pwr::pwr.norm.test(d = 0.5, n = 20, sig.level = 0.05)$power"
+      },
+      "expected": [
+        {
+          "name": "power",
+          "value": 0.608779484645457,
+          "tolerance": {
+            "abs": 0.0195209435722874
+          }
+        },
+        {
+          "name": "sims",
+          "value": 10000,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "failed",
+          "value": 0,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/resampling/test/power.test.mjs"
+      },
+      "obtain": {
+        "by": "test-run"
+      },
+      "note": "Statistical tolerance: 4 Monte Carlo SE at the exact power. A sound engine misses it by chance about 6 times in 100,000. Do not cure a failure by changing the seed."
+    },
+    {
+      "id": "26.4.run.null.uniform",
+      "method": "run, fixed sims; the P value is one seeded uniform, so the rejection rate is alpha",
+      "data": {
+        "run": {
+          "sims": 10000,
+          "alpha": 0.05,
+          "seed": 4
+        },
+        "generate": "tools.uniform()",
+        "analyse": "returns the uniform as the P value"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats",
+        "version": "R version 4.3.3 (2024-02-29); stats 4.3.3; pwr 1.3.0; jsonlite 1.8.8",
+        "call": "punif(0.05)"
+      },
+      "expected": [
+        {
+          "name": "power",
+          "value": 0.05,
+          "tolerance": {
+            "abs": 0.00871779788708135
+          }
+        },
+        {
+          "name": "sims",
+          "value": 10000,
+          "tolerance": {
+            "abs": 0
+          }
+        },
+        {
+          "name": "failed",
+          "value": 0,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/resampling/test/power.test.mjs"
+      },
+      "obtain": {
+        "by": "test-run"
+      },
+      "note": "Statistical tolerance: 4 Monte Carlo SE."
+    }
+  ]
+}

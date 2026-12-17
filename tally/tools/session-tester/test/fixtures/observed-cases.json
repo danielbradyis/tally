@@ -1,0 +1,4809 @@
+{
+ "made_by": "test/make-observed-fixtures.mjs",
+ "date": "2026-11-12",
+ "cases": [
+  {
+   "name": "fixed-number",
+   "choice": {
+    "id": "onesample",
+    "route": "fixed",
+    "label": "row 21",
+    "fixed": 10,
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     13.53
+    ],
+    [
+     "S002",
+     11.92
+    ],
+    [
+     "S003",
+     10.57
+    ],
+    [
+     "S004",
+     9.63
+    ],
+    [
+     "S005",
+     10.72
+    ],
+    [
+     "S006",
+     11.56
+    ],
+    [
+     "S007",
+     11.27
+    ],
+    [
+     "S008",
+     11.13
+    ],
+    [
+     "S009",
+     12.06
+    ],
+    [
+     "S010",
+     13.43
+    ],
+    [
+     "S011",
+     13.22
+    ],
+    [
+     "S012",
+     12.73
+    ],
+    [
+     "S013",
+     11.44
+    ],
+    [
+     "S014",
+     15.99
+    ],
+    [
+     "S015",
+     11.5
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "the one-sample t test against the fixed value",
+    "two": "two-sided",
+    "assumptions": "Independent values; roughly bell-shaped, or enough of them.",
+    "lines": [
+     [
+      "n",
+      15
+     ],
+     [
+      "fixed value",
+      10
+     ],
+     [
+      "mean",
+      12.046666666666667
+     ],
+     [
+      "SD",
+      1.5503855127339257
+     ],
+     [
+      "difference from the fixed value (mean minus value)",
+      2.046666666666667
+     ],
+     [
+      "95% interval",
+      [
+       1.1880917874050363,
+       2.9052415459282974
+      ]
+     ],
+     [
+      "t",
+      5.112732188305873
+     ],
+     [
+      "df",
+      14
+     ],
+     [
+      "p",
+      0.00015794869852036962
+     ]
+    ]
+   }
+  },
+  {
+   "name": "fixed-score",
+   "choice": {
+    "id": "wilcoxon1",
+    "route": "fixed",
+    "label": "row 23",
+    "fixed": 4,
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     4
+    ],
+    [
+     "S002",
+     5
+    ],
+    [
+     "S003",
+     7
+    ],
+    [
+     "S004",
+     5
+    ],
+    [
+     "S005",
+     5
+    ],
+    [
+     "S006",
+     6
+    ],
+    [
+     "S007",
+     4
+    ],
+    [
+     "S008",
+     6
+    ],
+    [
+     "S009",
+     3
+    ],
+    [
+     "S010",
+     6
+    ],
+    [
+     "S011",
+     6
+    ],
+    [
+     "S012",
+     3
+    ],
+    [
+     "S013",
+     4
+    ],
+    [
+     "S014",
+     7
+    ],
+    [
+     "S015",
+     6
+    ],
+    [
+     "S016",
+     5
+    ],
+    [
+     "S017",
+     5
+    ],
+    [
+     "S018",
+     7
+    ],
+    [
+     "S019",
+     5
+    ],
+    [
+     "S020",
+     4
+    ],
+    [
+     "S021",
+     3
+    ],
+    [
+     "S022",
+     7
+    ],
+    [
+     "S023",
+     6
+    ],
+    [
+     "S024",
+     6
+    ],
+    [
+     "S025",
+     5
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "the Wilcoxon signed-rank test against the fixed value",
+    "two": "two-sided",
+    "assumptions": "Independent values; the distances from the value roughly symmetric; only their ranked sizes are used.",
+    "lines": [
+     [
+      "n",
+      25
+     ],
+     [
+      "fixed value",
+      4
+     ],
+     [
+      "median",
+      5
+     ],
+     [
+      "values equal to the fixed value (left out)",
+      4
+     ],
+     [
+      "W+ (above the value, ranked)",
+      214.5
+     ],
+     [
+      "method",
+      "wilcoxon/asymptotic (normal approximation with continuity correction)"
+     ],
+     [
+      "p",
+      0.0004922251182751655
+     ]
+    ]
+   }
+  },
+  {
+   "name": "fixed-count-large",
+   "choice": {
+    "id": "wilcoxon1",
+    "route": "fixed",
+    "label": "row 23",
+    "fixed": 20,
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     19
+    ],
+    [
+     "S002",
+     14
+    ],
+    [
+     "S003",
+     21
+    ],
+    [
+     "S004",
+     20
+    ],
+    [
+     "S005",
+     16
+    ],
+    [
+     "S006",
+     19
+    ],
+    [
+     "S007",
+     23
+    ],
+    [
+     "S008",
+     15
+    ],
+    [
+     "S009",
+     22
+    ],
+    [
+     "S010",
+     20
+    ],
+    [
+     "S011",
+     32
+    ],
+    [
+     "S012",
+     22
+    ],
+    [
+     "S013",
+     17
+    ],
+    [
+     "S014",
+     22
+    ],
+    [
+     "S015",
+     25
+    ],
+    [
+     "S016",
+     23
+    ],
+    [
+     "S017",
+     29
+    ],
+    [
+     "S018",
+     14
+    ],
+    [
+     "S019",
+     18
+    ],
+    [
+     "S020",
+     28
+    ],
+    [
+     "S021",
+     27
+    ],
+    [
+     "S022",
+     27
+    ],
+    [
+     "S023",
+     20
+    ],
+    [
+     "S024",
+     28
+    ],
+    [
+     "S025",
+     27
+    ],
+    [
+     "S026",
+     22
+    ],
+    [
+     "S027",
+     21
+    ],
+    [
+     "S028",
+     22
+    ],
+    [
+     "S029",
+     26
+    ],
+    [
+     "S030",
+     15
+    ],
+    [
+     "S031",
+     19
+    ],
+    [
+     "S032",
+     19
+    ],
+    [
+     "S033",
+     24
+    ],
+    [
+     "S034",
+     23
+    ],
+    [
+     "S035",
+     16
+    ],
+    [
+     "S036",
+     11
+    ],
+    [
+     "S037",
+     7
+    ],
+    [
+     "S038",
+     21
+    ],
+    [
+     "S039",
+     12
+    ],
+    [
+     "S040",
+     30
+    ],
+    [
+     "S041",
+     24
+    ],
+    [
+     "S042",
+     19
+    ],
+    [
+     "S043",
+     16
+    ],
+    [
+     "S044",
+     14
+    ],
+    [
+     "S045",
+     26
+    ],
+    [
+     "S046",
+     20
+    ],
+    [
+     "S047",
+     17
+    ],
+    [
+     "S048",
+     25
+    ],
+    [
+     "S049",
+     24
+    ],
+    [
+     "S050",
+     26
+    ],
+    [
+     "S051",
+     37
+    ],
+    [
+     "S052",
+     15
+    ],
+    [
+     "S053",
+     13
+    ],
+    [
+     "S054",
+     27
+    ],
+    [
+     "S055",
+     17
+    ],
+    [
+     "S056",
+     24
+    ],
+    [
+     "S057",
+     17
+    ],
+    [
+     "S058",
+     24
+    ],
+    [
+     "S059",
+     17
+    ],
+    [
+     "S060",
+     24
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "the Wilcoxon signed-rank test against the fixed value",
+    "two": "two-sided",
+    "assumptions": "Independent values; the distances from the value roughly symmetric; only their ranked sizes are used.",
+    "lines": [
+     [
+      "n",
+      60
+     ],
+     [
+      "fixed value",
+      20
+     ],
+     [
+      "median",
+      21
+     ],
+     [
+      "values equal to the fixed value (left out)",
+      4
+     ],
+     [
+      "W+ (above the value, ranked)",
+      967.5
+     ],
+     [
+      "method",
+      "wilcoxon/asymptotic (normal approximation with continuity correction)"
+     ],
+     [
+      "p",
+      0.1673209536706639
+     ]
+    ]
+   }
+  },
+  {
+   "name": "fixed-holders",
+   "choice": {
+    "id": "onesample",
+    "route": "fixed",
+    "label": "C38, then row 21",
+    "fixed": 50,
+    "summary": "mean",
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "holder",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     "H01",
+     48.17
+    ],
+    [
+     "S002",
+     "H01",
+     49.6
+    ],
+    [
+     "S003",
+     "H01",
+     52.08
+    ],
+    [
+     "S004",
+     "H01",
+     50.39
+    ],
+    [
+     "S005",
+     "H02",
+     52.87
+    ],
+    [
+     "S006",
+     "H02",
+     50.16
+    ],
+    [
+     "S007",
+     "H02",
+     50.45
+    ],
+    [
+     "S008",
+     "H02",
+     42.21
+    ],
+    [
+     "S009",
+     "H03",
+     54.4
+    ],
+    [
+     "S010",
+     "H03",
+     56.1
+    ],
+    [
+     "S011",
+     "H03",
+     55.66
+    ],
+    [
+     "S012",
+     "H03",
+     59.39
+    ],
+    [
+     "S013",
+     "H04",
+     47.43
+    ],
+    [
+     "S014",
+     "H04",
+     50.32
+    ],
+    [
+     "S015",
+     "H04",
+     48.46
+    ],
+    [
+     "S016",
+     "H04",
+     55.04
+    ],
+    [
+     "S017",
+     "H05",
+     46.68
+    ],
+    [
+     "S018",
+     "H05",
+     51.75
+    ],
+    [
+     "S019",
+     "H05",
+     50.21
+    ],
+    [
+     "S020",
+     "H05",
+     52.31
+    ],
+    [
+     "S021",
+     "H06",
+     59.51
+    ],
+    [
+     "S022",
+     "H06",
+     50.56
+    ],
+    [
+     "S023",
+     "H06",
+     51.82
+    ],
+    [
+     "S024",
+     "H06",
+     48.56
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "One mean per cage, then the one-sample t test against the fixed value",
+    "two": "two-sided",
+    "assumptions": "Independent values; roughly bell-shaped, or enough of them.",
+    "lines": [
+     [
+      "mean in each holder",
+      [
+       50.06,
+       48.9225,
+       56.3875,
+       50.3125,
+       50.2375,
+       52.6125
+      ]
+     ],
+     [
+      "n (holders)",
+      6
+     ],
+     [
+      "fixed value",
+      50
+     ],
+     [
+      "mean",
+      51.42208333333333
+     ],
+     [
+      "SD",
+      2.7133026078317677
+     ],
+     [
+      "difference from the fixed value (mean minus value)",
+      1.4220833333333331
+     ],
+     [
+      "95% interval",
+      [
+       -1.4253531251480438,
+       4.2695197918147105
+      ]
+     ],
+     [
+      "t",
+      1.2838149819074252
+     ],
+     [
+      "df",
+      5
+     ],
+     [
+      "p",
+      0.25547913797228083
+     ]
+    ]
+   }
+  },
+  {
+   "name": "share-yesno",
+   "choice": {
+    "id": "binomial",
+    "route": "share",
+    "label": "row 28",
+    "probs": [
+     0.75,
+     0.25
+    ],
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     "no"
+    ],
+    [
+     "S002",
+     "yes"
+    ],
+    [
+     "S003",
+     "yes"
+    ],
+    [
+     "S004",
+     "yes"
+    ],
+    [
+     "S005",
+     "yes"
+    ],
+    [
+     "S006",
+     "no"
+    ],
+    [
+     "S007",
+     "yes"
+    ],
+    [
+     "S008",
+     "yes"
+    ],
+    [
+     "S009",
+     "no"
+    ],
+    [
+     "S010",
+     "no"
+    ],
+    [
+     "S011",
+     "yes"
+    ],
+    [
+     "S012",
+     "yes"
+    ],
+    [
+     "S013",
+     "yes"
+    ],
+    [
+     "S014",
+     "no"
+    ],
+    [
+     "S015",
+     "no"
+    ],
+    [
+     "S016",
+     "yes"
+    ],
+    [
+     "S017",
+     "no"
+    ],
+    [
+     "S018",
+     "yes"
+    ],
+    [
+     "S019",
+     "yes"
+    ],
+    [
+     "S020",
+     "yes"
+    ],
+    [
+     "S021",
+     "yes"
+    ],
+    [
+     "S022",
+     "no"
+    ],
+    [
+     "S023",
+     "no"
+    ],
+    [
+     "S024",
+     "no"
+    ],
+    [
+     "S025",
+     "yes"
+    ],
+    [
+     "S026",
+     "yes"
+    ],
+    [
+     "S027",
+     "yes"
+    ],
+    [
+     "S028",
+     "yes"
+    ],
+    [
+     "S029",
+     "yes"
+    ],
+    [
+     "S030",
+     "no"
+    ],
+    [
+     "S031",
+     "no"
+    ],
+    [
+     "S032",
+     "yes"
+    ],
+    [
+     "S033",
+     "yes"
+    ],
+    [
+     "S034",
+     "yes"
+    ],
+    [
+     "S035",
+     "yes"
+    ],
+    [
+     "S036",
+     "no"
+    ],
+    [
+     "S037",
+     "yes"
+    ],
+    [
+     "S038",
+     "yes"
+    ],
+    [
+     "S039",
+     "yes"
+    ],
+    [
+     "S040",
+     "no"
+    ],
+    [
+     "S041",
+     "no"
+    ],
+    [
+     "S042",
+     "yes"
+    ],
+    [
+     "S043",
+     "no"
+    ],
+    [
+     "S044",
+     "yes"
+    ],
+    [
+     "S045",
+     "yes"
+    ],
+    [
+     "S046",
+     "yes"
+    ],
+    [
+     "S047",
+     "yes"
+    ],
+    [
+     "S048",
+     "yes"
+    ],
+    [
+     "S049",
+     "yes"
+    ],
+    [
+     "S050",
+     "yes"
+    ],
+    [
+     "S051",
+     "yes"
+    ],
+    [
+     "S052",
+     "no"
+    ],
+    [
+     "S053",
+     "yes"
+    ],
+    [
+     "S054",
+     "yes"
+    ],
+    [
+     "S055",
+     "yes"
+    ],
+    [
+     "S056",
+     "no"
+    ],
+    [
+     "S057",
+     "yes"
+    ],
+    [
+     "S058",
+     "no"
+    ],
+    [
+     "S059",
+     "no"
+    ],
+    [
+     "S060",
+     "yes"
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "The exact binomial test against the expected share",
+    "two": "two-sided",
+    "assumptions": "Independent individuals, each counted once.",
+    "lines": [
+     [
+      "yes",
+      40
+     ],
+     [
+      "n",
+      60
+     ],
+     [
+      "share with a yes",
+      0.6666666666666666
+     ],
+     [
+      "95% interval (Wilson)",
+      [
+       0.5405686645211968,
+       0.7727073847647731
+      ]
+     ],
+     [
+      "expected share",
+      0.75
+     ],
+     [
+      "p (exact, two-sided)",
+      0.13765175205376357
+     ]
+    ]
+   }
+  },
+  {
+   "name": "share-cat",
+   "choice": {
+    "id": "chisqgof",
+    "route": "share",
+    "label": "row 29",
+    "probs": [
+     0.5625,
+     0.1875,
+     0.1875,
+     0.0625
+    ],
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     "type 1"
+    ],
+    [
+     "S002",
+     "type 1"
+    ],
+    [
+     "S003",
+     "type 2"
+    ],
+    [
+     "S004",
+     "type 2"
+    ],
+    [
+     "S005",
+     "type 4"
+    ],
+    [
+     "S006",
+     "type 2"
+    ],
+    [
+     "S007",
+     "type 1"
+    ],
+    [
+     "S008",
+     "type 2"
+    ],
+    [
+     "S009",
+     "type 1"
+    ],
+    [
+     "S010",
+     "type 1"
+    ],
+    [
+     "S011",
+     "type 1"
+    ],
+    [
+     "S012",
+     "type 3"
+    ],
+    [
+     "S013",
+     "type 4"
+    ],
+    [
+     "S014",
+     "type 2"
+    ],
+    [
+     "S015",
+     "type 2"
+    ],
+    [
+     "S016",
+     "type 1"
+    ],
+    [
+     "S017",
+     "type 2"
+    ],
+    [
+     "S018",
+     "type 2"
+    ],
+    [
+     "S019",
+     "type 1"
+    ],
+    [
+     "S020",
+     "type 1"
+    ],
+    [
+     "S021",
+     "type 3"
+    ],
+    [
+     "S022",
+     "type 1"
+    ],
+    [
+     "S023",
+     "type 4"
+    ],
+    [
+     "S024",
+     "type 2"
+    ],
+    [
+     "S025",
+     "type 1"
+    ],
+    [
+     "S026",
+     "type 1"
+    ],
+    [
+     "S027",
+     "type 3"
+    ],
+    [
+     "S028",
+     "type 2"
+    ],
+    [
+     "S029",
+     "type 1"
+    ],
+    [
+     "S030",
+     "type 1"
+    ],
+    [
+     "S031",
+     "type 2"
+    ],
+    [
+     "S032",
+     "type 1"
+    ],
+    [
+     "S033",
+     "type 1"
+    ],
+    [
+     "S034",
+     "type 1"
+    ],
+    [
+     "S035",
+     "type 2"
+    ],
+    [
+     "S036",
+     "type 2"
+    ],
+    [
+     "S037",
+     "type 2"
+    ],
+    [
+     "S038",
+     "type 2"
+    ],
+    [
+     "S039",
+     "type 1"
+    ],
+    [
+     "S040",
+     "type 1"
+    ],
+    [
+     "S041",
+     "type 1"
+    ],
+    [
+     "S042",
+     "type 2"
+    ],
+    [
+     "S043",
+     "type 3"
+    ],
+    [
+     "S044",
+     "type 3"
+    ],
+    [
+     "S045",
+     "type 1"
+    ],
+    [
+     "S046",
+     "type 2"
+    ],
+    [
+     "S047",
+     "type 3"
+    ],
+    [
+     "S048",
+     "type 2"
+    ],
+    [
+     "S049",
+     "type 1"
+    ],
+    [
+     "S050",
+     "type 2"
+    ],
+    [
+     "S051",
+     "type 3"
+    ],
+    [
+     "S052",
+     "type 1"
+    ],
+    [
+     "S053",
+     "type 1"
+    ],
+    [
+     "S054",
+     "type 1"
+    ],
+    [
+     "S055",
+     "type 1"
+    ],
+    [
+     "S056",
+     "type 1"
+    ],
+    [
+     "S057",
+     "type 1"
+    ],
+    [
+     "S058",
+     "type 1"
+    ],
+    [
+     "S059",
+     "type 3"
+    ],
+    [
+     "S060",
+     "type 2"
+    ],
+    [
+     "S061",
+     "type 1"
+    ],
+    [
+     "S062",
+     "type 1"
+    ],
+    [
+     "S063",
+     "type 3"
+    ],
+    [
+     "S064",
+     "type 1"
+    ],
+    [
+     "S065",
+     "type 2"
+    ],
+    [
+     "S066",
+     "type 3"
+    ],
+    [
+     "S067",
+     "type 3"
+    ],
+    [
+     "S068",
+     "type 4"
+    ],
+    [
+     "S069",
+     "type 1"
+    ],
+    [
+     "S070",
+     "type 1"
+    ],
+    [
+     "S071",
+     "type 1"
+    ],
+    [
+     "S072",
+     "type 2"
+    ],
+    [
+     "S073",
+     "type 1"
+    ],
+    [
+     "S074",
+     "type 1"
+    ],
+    [
+     "S075",
+     "type 3"
+    ],
+    [
+     "S076",
+     "type 4"
+    ],
+    [
+     "S077",
+     "type 1"
+    ],
+    [
+     "S078",
+     "type 1"
+    ],
+    [
+     "S079",
+     "type 3"
+    ],
+    [
+     "S080",
+     "type 1"
+    ],
+    [
+     "S081",
+     "type 2"
+    ],
+    [
+     "S082",
+     "type 2"
+    ],
+    [
+     "S083",
+     "type 1"
+    ],
+    [
+     "S084",
+     "type 4"
+    ],
+    [
+     "S085",
+     "type 1"
+    ],
+    [
+     "S086",
+     "type 2"
+    ],
+    [
+     "S087",
+     "type 1"
+    ],
+    [
+     "S088",
+     "type 1"
+    ],
+    [
+     "S089",
+     "type 1"
+    ],
+    [
+     "S090",
+     "type 1"
+    ],
+    [
+     "S091",
+     "type 1"
+    ],
+    [
+     "S092",
+     "type 1"
+    ],
+    [
+     "S093",
+     "type 3"
+    ],
+    [
+     "S094",
+     "type 3"
+    ],
+    [
+     "S095",
+     "type 2"
+    ],
+    [
+     "S096",
+     "type 1"
+    ],
+    [
+     "S097",
+     "type 1"
+    ],
+    [
+     "S098",
+     "type 2"
+    ],
+    [
+     "S099",
+     "type 3"
+    ],
+    [
+     "S100",
+     "type 2"
+    ],
+    [
+     "S101",
+     "type 2"
+    ],
+    [
+     "S102",
+     "type 1"
+    ],
+    [
+     "S103",
+     "type 2"
+    ],
+    [
+     "S104",
+     "type 1"
+    ],
+    [
+     "S105",
+     "type 3"
+    ],
+    [
+     "S106",
+     "type 1"
+    ],
+    [
+     "S107",
+     "type 1"
+    ],
+    [
+     "S108",
+     "type 1"
+    ],
+    [
+     "S109",
+     "type 4"
+    ],
+    [
+     "S110",
+     "type 2"
+    ],
+    [
+     "S111",
+     "type 4"
+    ],
+    [
+     "S112",
+     "type 1"
+    ],
+    [
+     "S113",
+     "type 1"
+    ],
+    [
+     "S114",
+     "type 2"
+    ],
+    [
+     "S115",
+     "type 1"
+    ],
+    [
+     "S116",
+     "type 3"
+    ],
+    [
+     "S117",
+     "type 1"
+    ],
+    [
+     "S118",
+     "type 1"
+    ],
+    [
+     "S119",
+     "type 2"
+    ],
+    [
+     "S120",
+     "type 3"
+    ],
+    [
+     "S121",
+     "type 1"
+    ],
+    [
+     "S122",
+     "type 3"
+    ],
+    [
+     "S123",
+     "type 2"
+    ],
+    [
+     "S124",
+     "type 3"
+    ],
+    [
+     "S125",
+     "type 4"
+    ],
+    [
+     "S126",
+     "type 2"
+    ],
+    [
+     "S127",
+     "type 3"
+    ],
+    [
+     "S128",
+     "type 1"
+    ],
+    [
+     "S129",
+     "type 4"
+    ],
+    [
+     "S130",
+     "type 2"
+    ],
+    [
+     "S131",
+     "type 1"
+    ],
+    [
+     "S132",
+     "type 3"
+    ],
+    [
+     "S133",
+     "type 3"
+    ],
+    [
+     "S134",
+     "type 1"
+    ],
+    [
+     "S135",
+     "type 1"
+    ],
+    [
+     "S136",
+     "type 1"
+    ],
+    [
+     "S137",
+     "type 1"
+    ],
+    [
+     "S138",
+     "type 1"
+    ],
+    [
+     "S139",
+     "type 1"
+    ],
+    [
+     "S140",
+     "type 1"
+    ],
+    [
+     "S141",
+     "type 4"
+    ],
+    [
+     "S142",
+     "type 1"
+    ],
+    [
+     "S143",
+     "type 1"
+    ],
+    [
+     "S144",
+     "type 1"
+    ],
+    [
+     "S145",
+     "type 3"
+    ],
+    [
+     "S146",
+     "type 2"
+    ],
+    [
+     "S147",
+     "type 1"
+    ],
+    [
+     "S148",
+     "type 3"
+    ],
+    [
+     "S149",
+     "type 2"
+    ],
+    [
+     "S150",
+     "type 1"
+    ],
+    [
+     "S151",
+     "type 2"
+    ],
+    [
+     "S152",
+     "type 3"
+    ],
+    [
+     "S153",
+     "type 4"
+    ],
+    [
+     "S154",
+     "type 1"
+    ],
+    [
+     "S155",
+     "type 4"
+    ],
+    [
+     "S156",
+     "type 3"
+    ],
+    [
+     "S157",
+     "type 1"
+    ],
+    [
+     "S158",
+     "type 3"
+    ],
+    [
+     "S159",
+     "type 1"
+    ],
+    [
+     "S160",
+     "type 1"
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "The chi-square goodness-of-fit test against the expected shares",
+    "two": "two-sided",
+    "assumptions": "Independent individuals, each counted once; expected counts about 5 or more.",
+    "lines": [
+     [
+      "counts, type 1 to type 4",
+      [
+       79,
+       39,
+       29,
+       13
+      ]
+     ],
+     [
+      "expected counts",
+      [
+       90,
+       30,
+       30,
+       10
+      ]
+     ],
+     [
+      "chi-square",
+      4.977777777777778
+     ],
+     [
+      "df",
+      3
+     ],
+     [
+      "p",
+      0.17343161544518249
+     ],
+     [
+      "smallest expected count",
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "name": "relate-pearson-set",
+   "choice": {
+    "id": "pearson",
+    "route": "relate",
+    "label": "row 30",
+    "set": "a",
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "measure A",
+    "measure B"
+   ],
+   "rows": [
+    [
+     "S001",
+     19.09,
+     -1.75
+    ],
+    [
+     "S002",
+     18.53,
+     -0.37
+    ],
+    [
+     "S003",
+     20.4,
+     -0.5
+    ],
+    [
+     "S004",
+     18.96,
+     1.29
+    ],
+    [
+     "S005",
+     19.39,
+     -0.3
+    ],
+    [
+     "S006",
+     25.01,
+     1.01
+    ],
+    [
+     "S007",
+     18.27,
+     0.65
+    ],
+    [
+     "S008",
+     19.92,
+     -0.5
+    ],
+    [
+     "S009",
+     23.3,
+     1.74
+    ],
+    [
+     "S010",
+     21.99,
+     1.87
+    ],
+    [
+     "S011",
+     23.5,
+     0.25
+    ],
+    [
+     "S012",
+     18.2,
+     0.53
+    ],
+    [
+     "S013",
+     19.55,
+     -0.39
+    ],
+    [
+     "S014",
+     15.64,
+     0.56
+    ],
+    [
+     "S015",
+     22.76,
+     1.47
+    ],
+    [
+     "S016",
+     13.19,
+     -2.8
+    ],
+    [
+     "S017",
+     26.61,
+     1.8
+    ],
+    [
+     "S018",
+     23.02,
+     -0.32
+    ],
+    [
+     "S019",
+     18.49,
+     0.51
+    ],
+    [
+     "S020",
+     22.03,
+     0.3
+    ],
+    [
+     "S021",
+     20.95,
+     -0.01
+    ],
+    [
+     "S022",
+     16.86,
+     -1.1
+    ],
+    [
+     "S023",
+     18.29,
+     -0.29
+    ],
+    [
+     "S024",
+     14.93,
+     -0.97
+    ],
+    [
+     "S025",
+     18.8,
+     -1.35
+    ],
+    [
+     "S026",
+     22.21,
+     0.2
+    ],
+    [
+     "S027",
+     20.11,
+     -0.03
+    ],
+    [
+     "S028",
+     24.81,
+     0.23
+    ],
+    [
+     "S029",
+     23.81,
+     0.71
+    ],
+    [
+     "S030",
+     17.88,
+     -0.49
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "The straight line (least squares), with Pearson's correlation",
+    "two": "two-sided",
+    "assumptions": "Independent pairs; a straight-line relation; for the interval and p, roughly bell-shaped values.",
+    "lines": [
+     [
+      "n",
+      30
+     ],
+     [
+      "slope of measure B on measure A",
+      0.21676528161184
+     ],
+     [
+      "95% interval of the slope",
+      [
+       0.11509998252991673,
+       0.3184305806937633
+      ]
+     ],
+     [
+      "intercept",
+      -4.3172714432526975
+     ],
+     [
+      "Pearson's r",
+      0.6365575853513915
+     ],
+     [
+      "95% interval of r (Fisher z)",
+      [
+       0.3585050902658718,
+       0.8108686031608413
+      ]
+     ],
+     [
+      "t",
+      4.367503513555307
+     ],
+     [
+      "df",
+      28
+     ],
+     [
+      "p",
+      0.0001557906694954354
+     ]
+    ]
+   }
+  },
+  {
+   "name": "relate-pearson",
+   "choice": {
+    "id": "pearson",
+    "route": "relate",
+    "label": "row 30",
+    "set": null,
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "measure A",
+    "measure B"
+   ],
+   "rows": [
+    [
+     "S001",
+     4.71,
+     0.04
+    ],
+    [
+     "S002",
+     4.78,
+     -1.19
+    ],
+    [
+     "S003",
+     5.08,
+     -1.16
+    ],
+    [
+     "S004",
+     4.4,
+     -0.81
+    ],
+    [
+     "S005",
+     4.48,
+     -1.38
+    ],
+    [
+     "S006",
+     4.03,
+     -0.92
+    ],
+    [
+     "S007",
+     4.66,
+     -0.46
+    ],
+    [
+     "S008",
+     4.17,
+     -0.95
+    ],
+    [
+     "S009",
+     3.85,
+     0.06
+    ],
+    [
+     "S010",
+     4.19,
+     0.29
+    ],
+    [
+     "S011",
+     5.59,
+     0.86
+    ],
+    [
+     "S012",
+     3.6,
+     -1.43
+    ],
+    [
+     "S013",
+     5.76,
+     2.14
+    ],
+    [
+     "S014",
+     6.16,
+     0.39
+    ],
+    [
+     "S015",
+     5.61,
+     1.36
+    ],
+    [
+     "S016",
+     5.37,
+     0.44
+    ],
+    [
+     "S017",
+     4.61,
+     0.46
+    ],
+    [
+     "S018",
+     5.86,
+     -0.03
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "Pearson's correlation",
+    "two": "two-sided",
+    "assumptions": "Independent pairs; a straight-line relation; for the interval and p, roughly bell-shaped values.",
+    "lines": [
+     [
+      "n",
+      18
+     ],
+     [
+      "Pearson's r",
+      0.6194287171904211
+     ],
+     [
+      "95% interval of r (Fisher z)",
+      [
+       0.21462729792813603,
+       0.842619388768514
+      ]
+     ],
+     [
+      "t",
+      3.156111965999425
+     ],
+     [
+      "df",
+      16
+     ],
+     [
+      "p",
+      0.00611624739498851
+     ]
+    ]
+   }
+  },
+  {
+   "name": "relate-spearman",
+   "choice": {
+    "id": "spearman",
+    "route": "relate",
+    "label": "row 31",
+    "set": null,
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "measure A",
+    "measure B"
+   ],
+   "rows": [
+    [
+     "S001",
+     21.74,
+     3
+    ],
+    [
+     "S002",
+     12.18,
+     2
+    ],
+    [
+     "S003",
+     25.45,
+     4
+    ],
+    [
+     "S004",
+     20.09,
+     4
+    ],
+    [
+     "S005",
+     21.46,
+     3
+    ],
+    [
+     "S006",
+     21.96,
+     3
+    ],
+    [
+     "S007",
+     21.79,
+     4
+    ],
+    [
+     "S008",
+     14.9,
+     3
+    ],
+    [
+     "S009",
+     20.08,
+     2
+    ],
+    [
+     "S010",
+     18.19,
+     2
+    ],
+    [
+     "S011",
+     20.5,
+     4
+    ],
+    [
+     "S012",
+     17.69,
+     2
+    ],
+    [
+     "S013",
+     24.07,
+     2
+    ],
+    [
+     "S014",
+     24.43,
+     4
+    ],
+    [
+     "S015",
+     23,
+     2
+    ],
+    [
+     "S016",
+     21.33,
+     4
+    ],
+    [
+     "S017",
+     16.49,
+     3
+    ],
+    [
+     "S018",
+     21.07,
+     2
+    ],
+    [
+     "S019",
+     22.17,
+     4
+    ],
+    [
+     "S020",
+     20.88,
+     3
+    ],
+    [
+     "S021",
+     20.74,
+     3
+    ],
+    [
+     "S022",
+     19.73,
+     3
+    ],
+    [
+     "S023",
+     23.56,
+     4
+    ],
+    [
+     "S024",
+     24.46,
+     5
+    ],
+    [
+     "S025",
+     22.5,
+     4
+    ],
+    [
+     "S026",
+     19.99,
+     3
+    ],
+    [
+     "S027",
+     18.41,
+     1
+    ],
+    [
+     "S028",
+     18.64,
+     2
+    ],
+    [
+     "S029",
+     20.64,
+     4
+    ],
+    [
+     "S030",
+     22.97,
+     3
+    ],
+    [
+     "S031",
+     23.36,
+     3
+    ],
+    [
+     "S032",
+     17.33,
+     3
+    ],
+    [
+     "S033",
+     22.52,
+     2
+    ],
+    [
+     "S034",
+     18.22,
+     2
+    ],
+    [
+     "S035",
+     20.23,
+     2
+    ],
+    [
+     "S036",
+     17.15,
+     2
+    ],
+    [
+     "S037",
+     23.49,
+     3
+    ],
+    [
+     "S038",
+     20.61,
+     3
+    ],
+    [
+     "S039",
+     20.37,
+     3
+    ],
+    [
+     "S040",
+     24.6,
+     4
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "Spearman's rank correlation",
+    "two": "two-sided",
+    "assumptions": "Independent pairs; only the order of each measure is used (p by the t approximation, as SciPy).",
+    "lines": [
+     [
+      "n",
+      40
+     ],
+     [
+      "Spearman's rho",
+      0.48630648945303595
+     ],
+     [
+      "p",
+      0.0014645310884777753
+     ]
+    ]
+   }
+  },
+  {
+   "name": "agree-ba",
+   "choice": {
+    "id": "blandaltman",
+    "route": "agree",
+    "label": "row 32",
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "method 1",
+    "method 2"
+   ],
+   "rows": [
+    [
+     "S001",
+     24.45,
+     26.43
+    ],
+    [
+     "S002",
+     35.42,
+     35.67
+    ],
+    [
+     "S003",
+     27.07,
+     23.21
+    ],
+    [
+     "S004",
+     30.8,
+     28.47
+    ],
+    [
+     "S005",
+     34.78,
+     32.72
+    ],
+    [
+     "S006",
+     28.77,
+     29.19
+    ],
+    [
+     "S007",
+     21.57,
+     20.63
+    ],
+    [
+     "S008",
+     33.3,
+     37.61
+    ],
+    [
+     "S009",
+     32.02,
+     31.08
+    ],
+    [
+     "S010",
+     30.46,
+     28.76
+    ],
+    [
+     "S011",
+     33.15,
+     33.68
+    ],
+    [
+     "S012",
+     26.57,
+     28.85
+    ],
+    [
+     "S013",
+     29.37,
+     28.87
+    ],
+    [
+     "S014",
+     33.87,
+     35.45
+    ],
+    [
+     "S015",
+     25.53,
+     27.02
+    ],
+    [
+     "S016",
+     34.45,
+     30.17
+    ],
+    [
+     "S017",
+     31.16,
+     31.8
+    ],
+    [
+     "S018",
+     29.32,
+     32.19
+    ],
+    [
+     "S019",
+     21.39,
+     20.12
+    ],
+    [
+     "S020",
+     28.57,
+     26.96
+    ],
+    [
+     "S021",
+     25.94,
+     25.47
+    ],
+    [
+     "S022",
+     26.91,
+     27.67
+    ],
+    [
+     "S023",
+     34.63,
+     35.82
+    ],
+    [
+     "S024",
+     27.32,
+     26.17
+    ],
+    [
+     "S025",
+     34.88,
+     36.55
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "Bland-Altman limits of agreement",
+    "two": "two-sided",
+    "assumptions": "Independent individuals; differences roughly bell-shaped, with no trend across the range; the intervals are the approximate ones of Bland and Altman 1999.",
+    "lines": [
+     [
+      "n",
+      25
+     ],
+     [
+      "bias (second minus first)",
+      -0.04560000000000031
+     ],
+     [
+      "95% interval of the bias",
+      [
+       -0.8875695030234722,
+       0.7963695030234715
+      ]
+     ],
+     [
+      "SD of the differences",
+      2.0397550506535502
+     ],
+     [
+      "limits of agreement",
+      [
+       -4.043446436564633,
+       3.952246436564632
+      ]
+     ],
+     [
+      "95% interval of the lower limit",
+      [
+       -5.501965056817694,
+       -2.5849278163115716
+      ]
+     ],
+     [
+      "95% interval of the upper limit",
+      [
+       2.493727816311571,
+       5.410765056817693
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "agree-kappa",
+   "choice": {
+    "id": "kappa",
+    "route": "agree",
+    "label": "row 33",
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "person 1",
+    "person 2"
+   ],
+   "rows": [
+    [
+     "S001",
+     "no",
+     "no"
+    ],
+    [
+     "S002",
+     "no",
+     "no"
+    ],
+    [
+     "S003",
+     "no",
+     "no"
+    ],
+    [
+     "S004",
+     "no",
+     "yes"
+    ],
+    [
+     "S005",
+     "no",
+     "no"
+    ],
+    [
+     "S006",
+     "yes",
+     "yes"
+    ],
+    [
+     "S007",
+     "yes",
+     "yes"
+    ],
+    [
+     "S008",
+     "no",
+     "no"
+    ],
+    [
+     "S009",
+     "yes",
+     "yes"
+    ],
+    [
+     "S010",
+     "no",
+     "no"
+    ],
+    [
+     "S011",
+     "yes",
+     "yes"
+    ],
+    [
+     "S012",
+     "no",
+     "no"
+    ],
+    [
+     "S013",
+     "yes",
+     "yes"
+    ],
+    [
+     "S014",
+     "no",
+     "no"
+    ],
+    [
+     "S015",
+     "no",
+     "yes"
+    ],
+    [
+     "S016",
+     "no",
+     "no"
+    ],
+    [
+     "S017",
+     "no",
+     "yes"
+    ],
+    [
+     "S018",
+     "no",
+     "no"
+    ],
+    [
+     "S019",
+     "no",
+     "no"
+    ],
+    [
+     "S020",
+     "yes",
+     "yes"
+    ],
+    [
+     "S021",
+     "no",
+     "yes"
+    ],
+    [
+     "S022",
+     "no",
+     "no"
+    ],
+    [
+     "S023",
+     "no",
+     "yes"
+    ],
+    [
+     "S024",
+     "no",
+     "no"
+    ],
+    [
+     "S025",
+     "no",
+     "no"
+    ],
+    [
+     "S026",
+     "yes",
+     "yes"
+    ],
+    [
+     "S027",
+     "no",
+     "no"
+    ],
+    [
+     "S028",
+     "yes",
+     "yes"
+    ],
+    [
+     "S029",
+     "no",
+     "no"
+    ],
+    [
+     "S030",
+     "yes",
+     "yes"
+    ],
+    [
+     "S031",
+     "yes",
+     "no"
+    ],
+    [
+     "S032",
+     "no",
+     "no"
+    ],
+    [
+     "S033",
+     "yes",
+     "yes"
+    ],
+    [
+     "S034",
+     "yes",
+     "yes"
+    ],
+    [
+     "S035",
+     "no",
+     "no"
+    ],
+    [
+     "S036",
+     "no",
+     "no"
+    ],
+    [
+     "S037",
+     "no",
+     "no"
+    ],
+    [
+     "S038",
+     "yes",
+     "yes"
+    ],
+    [
+     "S039",
+     "no",
+     "no"
+    ],
+    [
+     "S040",
+     "yes",
+     "yes"
+    ],
+    [
+     "S041",
+     "yes",
+     "no"
+    ],
+    [
+     "S042",
+     "no",
+     "no"
+    ],
+    [
+     "S043",
+     "yes",
+     "yes"
+    ],
+    [
+     "S044",
+     "no",
+     "no"
+    ],
+    [
+     "S045",
+     "yes",
+     "yes"
+    ],
+    [
+     "S046",
+     "yes",
+     "yes"
+    ],
+    [
+     "S047",
+     "no",
+     "yes"
+    ],
+    [
+     "S048",
+     "no",
+     "no"
+    ],
+    [
+     "S049",
+     "no",
+     "no"
+    ],
+    [
+     "S050",
+     "yes",
+     "yes"
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "Cohen's kappa",
+    "two": "two-sided",
+    "assumptions": "Independent individuals; the two readings taken independently; the interval from the large-sample standard error (Fleiss, Cohen and Everitt 1969).",
+    "lines": [
+     [
+      "table (rows first, columns second; no, yes)",
+      "25 6 / 2 17"
+     ],
+     [
+      "share that agree",
+      0.8400000000000001
+     ],
+     [
+      "agreement expected by chance",
+      0.5096
+     ],
+     [
+      "kappa",
+      0.6737357259380099
+     ],
+     [
+      "95% interval",
+      [
+       0.4694924524677423,
+       0.8779789994082775
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "agree-kappa-cat",
+   "choice": {
+    "id": "kappa",
+    "route": "agree",
+    "label": "row 33",
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "method 1",
+    "method 2"
+   ],
+   "rows": [
+    [
+     "S001",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S002",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S003",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S004",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S005",
+     "type 1",
+     "type 3"
+    ],
+    [
+     "S006",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S007",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S008",
+     "type 1",
+     "type 2"
+    ],
+    [
+     "S009",
+     "type 3",
+     "type 3"
+    ],
+    [
+     "S010",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S011",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S012",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S013",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S014",
+     "type 1",
+     "type 2"
+    ],
+    [
+     "S015",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S016",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S017",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S018",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S019",
+     "type 3",
+     "type 3"
+    ],
+    [
+     "S020",
+     "type 3",
+     "type 3"
+    ],
+    [
+     "S021",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S022",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S023",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S024",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S025",
+     "type 3",
+     "type 3"
+    ],
+    [
+     "S026",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S027",
+     "type 2",
+     "type 1"
+    ],
+    [
+     "S028",
+     "type 3",
+     "type 2"
+    ],
+    [
+     "S029",
+     "type 2",
+     "type 1"
+    ],
+    [
+     "S030",
+     "type 3",
+     "type 3"
+    ],
+    [
+     "S031",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S032",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S033",
+     "type 3",
+     "type 3"
+    ],
+    [
+     "S034",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S035",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S036",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S037",
+     "type 1",
+     "type 3"
+    ],
+    [
+     "S038",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S039",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S040",
+     "type 2",
+     "type 3"
+    ],
+    [
+     "S041",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S042",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S043",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S044",
+     "type 3",
+     "type 1"
+    ],
+    [
+     "S045",
+     "type 1",
+     "type 2"
+    ],
+    [
+     "S046",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S047",
+     "type 3",
+     "type 2"
+    ],
+    [
+     "S048",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S049",
+     "type 2",
+     "type 1"
+    ],
+    [
+     "S050",
+     "type 2",
+     "type 2"
+    ],
+    [
+     "S051",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S052",
+     "type 1",
+     "type 2"
+    ],
+    [
+     "S053",
+     "type 3",
+     "type 3"
+    ],
+    [
+     "S054",
+     "type 1",
+     "type 1"
+    ],
+    [
+     "S055",
+     "type 3",
+     "type 3"
+    ],
+    [
+     "S056",
+     "type 3",
+     "type 3"
+    ],
+    [
+     "S057",
+     "type 3",
+     "type 1"
+    ],
+    [
+     "S058",
+     "type 1",
+     "type 3"
+    ],
+    [
+     "S059",
+     "type 1",
+     "type 2"
+    ],
+    [
+     "S060",
+     "type 2",
+     "type 1"
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "Cohen's kappa",
+    "two": "two-sided",
+    "assumptions": "Independent individuals; the two readings taken independently; the interval from the large-sample standard error (Fleiss, Cohen and Everitt 1969).",
+    "lines": [
+     [
+      "table (rows first, columns second; type 1, type 2, type 3)",
+      "20 5 3 / 4 14 1 / 2 2 9"
+     ],
+     [
+      "share that agree",
+      0.7166666666666667
+     ],
+     [
+      "agreement expected by chance",
+      0.36
+     ],
+     [
+      "kappa",
+      0.5572916666666667
+     ],
+     [
+      "95% interval",
+      [
+       0.37864209494020457,
+       0.735941238393129
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "agree-wkappa",
+   "choice": {
+    "id": "wkappa",
+    "route": "agree",
+    "label": "row 39",
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "person 1",
+    "person 2"
+   ],
+   "rows": [
+    [
+     "S001",
+     5,
+     3
+    ],
+    [
+     "S002",
+     4,
+     4
+    ],
+    [
+     "S003",
+     2,
+     5
+    ],
+    [
+     "S004",
+     5,
+     4
+    ],
+    [
+     "S005",
+     4,
+     4
+    ],
+    [
+     "S006",
+     2,
+     2
+    ],
+    [
+     "S007",
+     5,
+     5
+    ],
+    [
+     "S008",
+     3,
+     3
+    ],
+    [
+     "S009",
+     5,
+     3
+    ],
+    [
+     "S010",
+     5,
+     5
+    ],
+    [
+     "S011",
+     4,
+     4
+    ],
+    [
+     "S012",
+     2,
+     3
+    ],
+    [
+     "S013",
+     1,
+     1
+    ],
+    [
+     "S014",
+     4,
+     4
+    ],
+    [
+     "S015",
+     2,
+     1
+    ],
+    [
+     "S016",
+     5,
+     5
+    ],
+    [
+     "S017",
+     2,
+     2
+    ],
+    [
+     "S018",
+     4,
+     4
+    ],
+    [
+     "S019",
+     4,
+     4
+    ],
+    [
+     "S020",
+     4,
+     4
+    ],
+    [
+     "S021",
+     4,
+     4
+    ],
+    [
+     "S022",
+     2,
+     2
+    ],
+    [
+     "S023",
+     3,
+     3
+    ],
+    [
+     "S024",
+     3,
+     3
+    ],
+    [
+     "S025",
+     4,
+     1
+    ],
+    [
+     "S026",
+     4,
+     4
+    ],
+    [
+     "S027",
+     4,
+     4
+    ],
+    [
+     "S028",
+     2,
+     2
+    ],
+    [
+     "S029",
+     1,
+     1
+    ],
+    [
+     "S030",
+     2,
+     2
+    ],
+    [
+     "S031",
+     2,
+     2
+    ],
+    [
+     "S032",
+     2,
+     2
+    ],
+    [
+     "S033",
+     1,
+     1
+    ],
+    [
+     "S034",
+     5,
+     5
+    ],
+    [
+     "S035",
+     3,
+     3
+    ],
+    [
+     "S036",
+     2,
+     2
+    ],
+    [
+     "S037",
+     4,
+     4
+    ],
+    [
+     "S038",
+     5,
+     5
+    ],
+    [
+     "S039",
+     4,
+     4
+    ],
+    [
+     "S040",
+     1,
+     1
+    ],
+    [
+     "S041",
+     1,
+     1
+    ],
+    [
+     "S042",
+     3,
+     3
+    ],
+    [
+     "S043",
+     1,
+     1
+    ],
+    [
+     "S044",
+     4,
+     4
+    ],
+    [
+     "S045",
+     3,
+     1
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "Weighted kappa (linear weights)",
+    "two": "two-sided",
+    "assumptions": "Independent individuals; the two readings taken independently; the interval from the large-sample standard error (Fleiss, Cohen and Everitt 1969).",
+    "lines": [
+     [
+      "table (rows first, columns second; 1, 2, 3, 4, 5)",
+      "6 0 0 0 0 / 1 8 1 0 1 / 1 0 5 0 0 / 1 0 0 13 0 / 0 0 2 1 5"
+     ],
+     [
+      "share that agree (weighted)",
+      0.9166666666666667
+     ],
+     [
+      "agreement expected by chance",
+      0.6218518518518518
+     ],
+     [
+      "weighted kappa (linear)",
+      0.7796278158667975
+     ],
+     [
+      "95% interval",
+      [
+       0.628747651224227,
+       0.930507980509368
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "groups-mixed",
+   "choice": {
+    "id": "pairedt",
+    "route": "groups",
+    "label": "C38 (paired by cage), then row 5",
+    "summary": "mean",
+    "mixed": true,
+    "groupNames": [
+     "girls",
+     "boys"
+    ]
+   },
+   "columns": [
+    "id",
+    "holder",
+    "group",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     "H01",
+     "girls",
+     26.38
+    ],
+    [
+     "S002",
+     "H01",
+     "boys",
+     31.48
+    ],
+    [
+     "S003",
+     "H01",
+     "girls",
+     36.26
+    ],
+    [
+     "S004",
+     "H01",
+     "boys",
+     29.32
+    ],
+    [
+     "S005",
+     "H01",
+     "girls",
+     29.55
+    ],
+    [
+     "S006",
+     "H01",
+     "boys",
+     32.56
+    ],
+    [
+     "S007",
+     "H02",
+     "girls",
+     38.79
+    ],
+    [
+     "S008",
+     "H02",
+     "boys",
+     29.75
+    ],
+    [
+     "S009",
+     "H02",
+     "girls",
+     30.51
+    ],
+    [
+     "S010",
+     "H02",
+     "boys",
+     31.24
+    ],
+    [
+     "S011",
+     "H02",
+     "girls",
+     31.2
+    ],
+    [
+     "S012",
+     "H02",
+     "boys",
+     29.01
+    ],
+    [
+     "S013",
+     "H03",
+     "girls",
+     31.46
+    ],
+    [
+     "S014",
+     "H03",
+     "boys",
+     32.51
+    ],
+    [
+     "S015",
+     "H03",
+     "girls",
+     24.85
+    ],
+    [
+     "S016",
+     "H03",
+     "boys",
+     36.62
+    ],
+    [
+     "S017",
+     "H03",
+     "girls",
+     25.48
+    ],
+    [
+     "S018",
+     "H03",
+     "boys",
+     39.16
+    ],
+    [
+     "S019",
+     "H04",
+     "girls",
+     29.64
+    ],
+    [
+     "S020",
+     "H04",
+     "boys",
+     30.98
+    ],
+    [
+     "S021",
+     "H04",
+     "girls",
+     27.59
+    ],
+    [
+     "S022",
+     "H04",
+     "boys",
+     29.94
+    ],
+    [
+     "S023",
+     "H04",
+     "girls",
+     28.71
+    ],
+    [
+     "S024",
+     "H04",
+     "boys",
+     28.09
+    ],
+    [
+     "S025",
+     "H05",
+     "girls",
+     31.84
+    ],
+    [
+     "S026",
+     "H05",
+     "boys",
+     29.99
+    ],
+    [
+     "S027",
+     "H05",
+     "girls",
+     32.26
+    ],
+    [
+     "S028",
+     "H05",
+     "boys",
+     33.33
+    ],
+    [
+     "S029",
+     "H05",
+     "girls",
+     39.11
+    ],
+    [
+     "S030",
+     "H05",
+     "boys",
+     26.5
+    ],
+    [
+     "S031",
+     "H06",
+     "girls",
+     26.65
+    ],
+    [
+     "S032",
+     "H06",
+     "boys",
+     23.48
+    ],
+    [
+     "S033",
+     "H06",
+     "girls",
+     27.67
+    ],
+    [
+     "S034",
+     "H06",
+     "boys",
+     31.81
+    ],
+    [
+     "S035",
+     "H06",
+     "girls",
+     25.03
+    ],
+    [
+     "S036",
+     "H06",
+     "boys",
+     30.58
+    ],
+    [
+     "S037",
+     "H07",
+     "girls",
+     24
+    ],
+    [
+     "S038",
+     "H07",
+     "boys",
+     32.92
+    ],
+    [
+     "S039",
+     "H07",
+     "girls",
+     33.12
+    ],
+    [
+     "S040",
+     "H07",
+     "boys",
+     32.54
+    ],
+    [
+     "S041",
+     "H07",
+     "girls",
+     38.12
+    ],
+    [
+     "S042",
+     "H07",
+     "boys",
+     30.24
+    ],
+    [
+     "S043",
+     "H08",
+     "girls",
+     28.65
+    ],
+    [
+     "S044",
+     "H08",
+     "boys",
+     28.97
+    ],
+    [
+     "S045",
+     "H08",
+     "girls",
+     26.53
+    ],
+    [
+     "S046",
+     "H08",
+     "boys",
+     25.62
+    ],
+    [
+     "S047",
+     "H08",
+     "girls",
+     27.64
+    ],
+    [
+     "S048",
+     "H08",
+     "boys",
+     30.68
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "One mean for each group in each cage, then the paired t test across the cages",
+    "two": "two-sided",
+    "assumptions": "One value per group per holder; the holders independent; the differences roughly bell-shaped (paired t) or symmetric (Wilcoxon).",
+    "lines": [
+     [
+      "holders with both groups",
+      8
+     ],
+     [
+      "mean in each holder, girls",
+      [
+       30.73,
+       33.5,
+       27.263333333333335,
+       28.64666666666667,
+       34.403333333333336,
+       26.45,
+       31.746666666666666,
+       27.606666666666666
+      ]
+     ],
+     [
+      "mean in each holder, boys",
+      [
+       31.12,
+       30,
+       36.096666666666664,
+       29.67,
+       29.939999999999998,
+       28.62333333333333,
+       31.9,
+       28.423333333333332
+      ]
+     ],
+     [
+      "mean difference across holders, boys minus girls",
+      0.678333333333332
+     ],
+     [
+      "95% interval",
+      [
+       -2.6825952184522674,
+       4.039261885118932
+      ]
+     ],
+     [
+      "t",
+      0.4772500890599397
+     ],
+     [
+      "df",
+      7
+     ],
+     [
+      "p",
+      0.647724732355295
+     ]
+    ]
+   }
+  },
+  {
+   "name": "groups-mixed-score",
+   "choice": {
+    "id": "wilcoxon",
+    "route": "groups",
+    "label": "C38 (paired by cage), then row 7",
+    "summary": "median",
+    "mixed": true,
+    "groupNames": [
+     "girls",
+     "boys"
+    ]
+   },
+   "columns": [
+    "id",
+    "holder",
+    "group",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     "H01",
+     "girls",
+     3
+    ],
+    [
+     "S002",
+     "H01",
+     "boys",
+     4
+    ],
+    [
+     "S003",
+     "H01",
+     "girls",
+     3
+    ],
+    [
+     "S004",
+     "H01",
+     "boys",
+     3
+    ],
+    [
+     "S005",
+     "H02",
+     "girls",
+     1
+    ],
+    [
+     "S006",
+     "H02",
+     "boys",
+     4
+    ],
+    [
+     "S007",
+     "H02",
+     "girls",
+     3
+    ],
+    [
+     "S008",
+     "H02",
+     "boys",
+     3
+    ],
+    [
+     "S009",
+     "H03",
+     "girls",
+     5
+    ],
+    [
+     "S010",
+     "H03",
+     "boys",
+     5
+    ],
+    [
+     "S011",
+     "H03",
+     "girls",
+     2
+    ],
+    [
+     "S012",
+     "H03",
+     "boys",
+     2
+    ],
+    [
+     "S013",
+     "H04",
+     "girls",
+     4
+    ],
+    [
+     "S014",
+     "H04",
+     "boys",
+     1
+    ],
+    [
+     "S015",
+     "H04",
+     "girls",
+     3
+    ],
+    [
+     "S016",
+     "H04",
+     "boys",
+     1
+    ],
+    [
+     "S017",
+     "H05",
+     "girls",
+     4
+    ],
+    [
+     "S018",
+     "H05",
+     "boys",
+     4
+    ],
+    [
+     "S019",
+     "H05",
+     "girls",
+     4
+    ],
+    [
+     "S020",
+     "H05",
+     "boys",
+     5
+    ],
+    [
+     "S021",
+     "H06",
+     "girls",
+     3
+    ],
+    [
+     "S022",
+     "H06",
+     "boys",
+     5
+    ],
+    [
+     "S023",
+     "H06",
+     "girls",
+     4
+    ],
+    [
+     "S024",
+     "H06",
+     "boys",
+     5
+    ],
+    [
+     "S025",
+     "H07",
+     "girls",
+     4
+    ],
+    [
+     "S026",
+     "H07",
+     "boys",
+     4
+    ],
+    [
+     "S027",
+     "H07",
+     "girls",
+     2
+    ],
+    [
+     "S028",
+     "H07",
+     "boys",
+     3
+    ],
+    [
+     "S029",
+     "H08",
+     "girls",
+     2
+    ],
+    [
+     "S030",
+     "H08",
+     "boys",
+     4
+    ],
+    [
+     "S031",
+     "H08",
+     "girls",
+     4
+    ],
+    [
+     "S032",
+     "H08",
+     "boys",
+     4
+    ],
+    [
+     "S033",
+     "H09",
+     "girls",
+     2
+    ],
+    [
+     "S034",
+     "H09",
+     "boys",
+     3
+    ],
+    [
+     "S035",
+     "H09",
+     "girls",
+     4
+    ],
+    [
+     "S036",
+     "H09",
+     "boys",
+     5
+    ],
+    [
+     "S037",
+     "H10",
+     "girls",
+     2
+    ],
+    [
+     "S038",
+     "H10",
+     "boys",
+     3
+    ],
+    [
+     "S039",
+     "H10",
+     "girls",
+     3
+    ],
+    [
+     "S040",
+     "H10",
+     "boys",
+     3
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "One median for each group in each cage, then the Wilcoxon signed-rank test across the cages",
+    "two": "two-sided",
+    "assumptions": "One value per group per holder; the holders independent; the differences roughly bell-shaped (paired t) or symmetric (Wilcoxon).",
+    "lines": [
+     [
+      "holders with both groups",
+      10
+     ],
+     [
+      "median in each holder, girls",
+      [
+       3,
+       2,
+       3.5,
+       3.5,
+       4,
+       3.5,
+       3,
+       3,
+       3,
+       2.5
+      ]
+     ],
+     [
+      "median in each holder, boys",
+      [
+       3.5,
+       3.5,
+       3.5,
+       1,
+       4.5,
+       5,
+       3.5,
+       4,
+       4,
+       3
+      ]
+     ],
+     [
+      "W+ (boys minus girls, ranked)",
+      36
+     ],
+     [
+      "method",
+      "wilcoxon/permutation"
+     ],
+     [
+      "p",
+      0.109375
+     ]
+    ]
+   }
+  },
+  {
+   "name": "describe-number",
+   "choice": {
+    "id": null,
+    "route": "describe",
+    "label": "no test (described)",
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     6.61
+    ],
+    [
+     "S002",
+     8.25
+    ],
+    [
+     "S003",
+     5.87
+    ],
+    [
+     "S004",
+     7.17
+    ],
+    [
+     "S005",
+     7.57
+    ],
+    [
+     "S006",
+     7.19
+    ],
+    [
+     "S007",
+     7.71
+    ],
+    [
+     "S008",
+     8.24
+    ],
+    [
+     "S009",
+     8.46
+    ],
+    [
+     "S010",
+     7.34
+    ],
+    [
+     "S011",
+     6.8
+    ],
+    [
+     "S012",
+     6.95
+    ],
+    [
+     "S013",
+     8.18
+    ],
+    [
+     "S014",
+     8.63
+    ],
+    [
+     "S015",
+     7.64
+    ],
+    [
+     "S016",
+     9.62
+    ],
+    [
+     "S017",
+     6.97
+    ],
+    [
+     "S018",
+     8.53
+    ],
+    [
+     "S019",
+     9.28
+    ],
+    [
+     "S020",
+     8.29
+    ],
+    [
+     "S021",
+     10.77
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "No test",
+    "two": "described only",
+    "assumptions": "",
+    "lines": [
+     [
+      "n",
+      21
+     ],
+     [
+      "mean",
+      7.908095238095238
+     ],
+     [
+      "SD",
+      1.121069217522357
+     ],
+     [
+      "median",
+      7.71
+     ],
+     [
+      "lower and upper quartile",
+      [
+       7.17,
+       8.46
+      ]
+     ],
+     [
+      "lowest and highest",
+      [
+       5.87,
+       10.77
+      ]
+     ],
+     [
+      "95% interval of the mean",
+      [
+       7.397790648433874,
+       8.418399827756602
+      ]
+     ]
+    ],
+    "describeOnly": true
+   }
+  },
+  {
+   "name": "describe-holders",
+   "choice": {
+    "id": null,
+    "route": "describe",
+    "label": "no test (described)",
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "holder",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     "H01",
+     8.01
+    ],
+    [
+     "S002",
+     "H01",
+     6.36
+    ],
+    [
+     "S003",
+     "H01",
+     7.37
+    ],
+    [
+     "S004",
+     "H01",
+     6.1
+    ],
+    [
+     "S005",
+     "H02",
+     7.63
+    ],
+    [
+     "S006",
+     "H02",
+     7.68
+    ],
+    [
+     "S007",
+     "H02",
+     7.16
+    ],
+    [
+     "S008",
+     "H02",
+     6.74
+    ],
+    [
+     "S009",
+     "H03",
+     7.51
+    ],
+    [
+     "S010",
+     "H03",
+     9.12
+    ],
+    [
+     "S011",
+     "H03",
+     6.78
+    ],
+    [
+     "S012",
+     "H03",
+     7.68
+    ],
+    [
+     "S013",
+     "H04",
+     6.01
+    ],
+    [
+     "S014",
+     "H04",
+     6.16
+    ],
+    [
+     "S015",
+     "H04",
+     7.97
+    ],
+    [
+     "S016",
+     "H04",
+     7.31
+    ],
+    [
+     "S017",
+     "H05",
+     5.95
+    ],
+    [
+     "S018",
+     "H05",
+     7.46
+    ],
+    [
+     "S019",
+     "H05",
+     8.01
+    ],
+    [
+     "S020",
+     "H05",
+     7.19
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "No test",
+    "two": "described only",
+    "assumptions": "",
+    "lines": [
+     [
+      "n",
+      20
+     ],
+     [
+      "mean",
+      7.21
+     ],
+     [
+      "SD",
+      0.8209557972586778
+     ],
+     [
+      "median",
+      7.34
+     ],
+     [
+      "lower and upper quartile",
+      [
+       6.6450000000000005,
+       7.68
+      ]
+     ],
+     [
+      "lowest and highest",
+      [
+       5.95,
+       9.12
+      ]
+     ],
+     [
+      "mean in each holder",
+      [
+       6.96,
+       7.3025,
+       7.7725,
+       6.8625,
+       7.1525
+      ]
+     ],
+     [
+      "95% interval of the mean, from the holder means",
+      [
+       6.765974895268916,
+       7.654025104731084
+      ]
+     ]
+    ],
+    "describeOnly": true
+   }
+  },
+  {
+   "name": "describe-yesno",
+   "choice": {
+    "id": null,
+    "route": "describe",
+    "label": "no test (described)",
+    "summary": null,
+    "mixed": false
+   },
+   "columns": [
+    "id",
+    "value"
+   ],
+   "rows": [
+    [
+     "S001",
+     "no"
+    ],
+    [
+     "S002",
+     "no"
+    ],
+    [
+     "S003",
+     "no"
+    ],
+    [
+     "S004",
+     "no"
+    ],
+    [
+     "S005",
+     "yes"
+    ],
+    [
+     "S006",
+     "no"
+    ],
+    [
+     "S007",
+     "no"
+    ],
+    [
+     "S008",
+     "yes"
+    ],
+    [
+     "S009",
+     "yes"
+    ],
+    [
+     "S010",
+     "no"
+    ],
+    [
+     "S011",
+     "no"
+    ],
+    [
+     "S012",
+     "no"
+    ],
+    [
+     "S013",
+     "yes"
+    ],
+    [
+     "S014",
+     "no"
+    ],
+    [
+     "S015",
+     "no"
+    ],
+    [
+     "S016",
+     "yes"
+    ],
+    [
+     "S017",
+     "no"
+    ],
+    [
+     "S018",
+     "yes"
+    ],
+    [
+     "S019",
+     "yes"
+    ],
+    [
+     "S020",
+     "no"
+    ],
+    [
+     "S021",
+     "no"
+    ],
+    [
+     "S022",
+     "yes"
+    ],
+    [
+     "S023",
+     "no"
+    ],
+    [
+     "S024",
+     "yes"
+    ],
+    [
+     "S025",
+     "no"
+    ],
+    [
+     "S026",
+     "yes"
+    ],
+    [
+     "S027",
+     "no"
+    ],
+    [
+     "S028",
+     "no"
+    ],
+    [
+     "S029",
+     "no"
+    ],
+    [
+     "S030",
+     "yes"
+    ],
+    [
+     "S031",
+     "no"
+    ],
+    [
+     "S032",
+     "no"
+    ],
+    [
+     "S033",
+     "no"
+    ],
+    [
+     "S034",
+     "no"
+    ],
+    [
+     "S035",
+     "no"
+    ],
+    [
+     "S036",
+     "no"
+    ],
+    [
+     "S037",
+     "no"
+    ],
+    [
+     "S038",
+     "yes"
+    ],
+    [
+     "S039",
+     "no"
+    ],
+    [
+     "S040",
+     "yes"
+    ],
+    [
+     "S041",
+     "no"
+    ],
+    [
+     "S042",
+     "no"
+    ],
+    [
+     "S043",
+     "yes"
+    ],
+    [
+     "S044",
+     "no"
+    ],
+    [
+     "S045",
+     "yes"
+    ],
+    [
+     "S046",
+     "no"
+    ],
+    [
+     "S047",
+     "no"
+    ],
+    [
+     "S048",
+     "no"
+    ],
+    [
+     "S049",
+     "yes"
+    ],
+    [
+     "S050",
+     "no"
+    ],
+    [
+     "S051",
+     "no"
+    ],
+    [
+     "S052",
+     "no"
+    ],
+    [
+     "S053",
+     "no"
+    ],
+    [
+     "S054",
+     "yes"
+    ],
+    [
+     "S055",
+     "no"
+    ],
+    [
+     "S056",
+     "no"
+    ],
+    [
+     "S057",
+     "no"
+    ],
+    [
+     "S058",
+     "yes"
+    ],
+    [
+     "S059",
+     "yes"
+    ],
+    [
+     "S060",
+     "no"
+    ],
+    [
+     "S061",
+     "yes"
+    ],
+    [
+     "S062",
+     "no"
+    ],
+    [
+     "S063",
+     "no"
+    ],
+    [
+     "S064",
+     "no"
+    ],
+    [
+     "S065",
+     "no"
+    ],
+    [
+     "S066",
+     "no"
+    ],
+    [
+     "S067",
+     "no"
+    ],
+    [
+     "S068",
+     "yes"
+    ],
+    [
+     "S069",
+     "yes"
+    ],
+    [
+     "S070",
+     "no"
+    ]
+   ],
+   "tally": {
+    "ok": true,
+    "test": "No test",
+    "two": "described only",
+    "assumptions": "",
+    "lines": [
+     [
+      "n",
+      70
+     ],
+     [
+      "yes",
+      22
+     ],
+     [
+      "share with a yes",
+      0.3142857142857143
+     ],
+     [
+      "95% interval (Wilson)",
+      [
+       0.21762290046582755,
+       0.4302713798579859
+      ]
+     ]
+    ],
+    "describeOnly": true
+   }
+  }
+ ]
+}

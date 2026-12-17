@@ -1,0 +1,49 @@
+{
+ "o_sex": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l0]",
+   "[data-opt=l1]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=bw]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "note": "Job K: two strains compared, nothing given."
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=groups]"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ]
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=nf]": 24,
+   "[data-f=nm]": 24
+  }
+ },
+ "__visit": [
+  "q_aim",
+  "n_groups"
+ ],
+ "n_groups": {
+  "tap": [
+   "[data-opt=lines]"
+  ]
+ }
+}

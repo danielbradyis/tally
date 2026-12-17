@@ -1,0 +1,149 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C38, then C32 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: One value per cage, then the additive model: the sides compared, allowing for sex (no interaction)
+Reason: The groups already differ (by strain or line); nothing was given on purpose and nobody was put into a group at random. Nothing was given on purpose, so whatever the result, it shows how things go together in these mice, not what makes them so: other differences that go with them could be the reason (STROBE, Vandenbroucke and others 2007, PLoS Med 4:e297, item 20). Both sexes are in the study, so the groups are compared with sex allowed for as a further term and no interaction (the additive model); the groups are not tested for differing by sex. One value per cage (the mean) is compared, as the cage counts as one.
+Cautions: Other differences between the groups can make them differ in body weight (age, origin, housing, how and when each was measured): record them, and keep the order of measuring and who measures the same for every group. Whoever measures should not know the group where that can be arranged. Each cage holds one group, so group and cage go together: one value per cage is compared, and with few cages a group the comparison is weak.
+Not asked in this tester, and what was used instead:
+- Whether averages or a tendency to be larger matter: not asked; averages.
+- Each cage holds one group only (one strain or line to a cage): the cage is then what counts as one.
+- Both sexes are in the study: sex is allowed for without being tested (the default of Karp and Reavey 2019, Br J Pharmacol 176:4107).
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy mice take part.
+- The mice come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+Test: One value per cage, then the additive model: the sides compared, allowing for sex (no interaction); two-sided, 5% level, 95% intervals.
+Assumptions of the test: Independent values; the difference between the groups is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.
+1. one value per holder (mean), number of holders by side: side A: 4; side B: 4
+2. n by side: side A: 4; side B: 4
+3. mean by side: side A: 24.4221; side B: 31.6512
+4. n by sex: female: 4; male: 4
+5. difference between the levels of sex that the model allows for, male minus female (an estimate, not tested): 4.35
+6. adjusted difference, side B minus side A: 7.22917
+7. 95% interval: 1.54076, 12.9176
+8. t: 3.26685
+9. df: 5
+10. p: 0.022276
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each answer alters in the analysis)
+- Wording of the result: how the sides were formed was not asked here, so "higher" or "lower" only.
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the difference put in upwards, the direction of the question, and goes through the same analysis as the results above, one value per holder first. 
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 1.3 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption that differs.
+Assumptions: side A 4 holders of 6, side B 4 holders of 6; the smallest difference that would matter +6; SD 5; share of the variation between holders 0.2 (a default); share of the variation that lies between the levels of what is allowed for (sex) 0.2 in all (a default, not the trialist's; see THE DATASET). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET.
+Direction: with two sides, a made-up study counts as found only when its estimate goes the way of the question; a result the other way is not power. So each power figure is also that of a one-sided test at 0.025 (Tally's Statistics policy 4.5). The run with no difference counts both directions: it is the false-alarm rate of the two-sided test that is run. A formula for the two-sided test counts the other way too: the difference is the chance of a significant result the wrong way, at most 2.5 points, and below 0.1 point wherever the power is 50% or more (for t, z and F tests; for exact tests of tables the one-sided figure is close, not equal).
+P1. Power at the smallest difference that would matter (+6): 77.2%. In plain words: a study like this would find it about 8 times in 10.
+P2. False-alarm rate when nothing makes a difference (the null run; it should be at or below 5% within the Monte Carlo error): 4.4%
+P3. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 3.75: 94.7%; SD 7.5: 45.0%
+P4. Power if the share of the variation between holders is lower or higher (the cautious range around the default): 0.05: 92.9%; 0.5: 55.0%
+P5. Power if what is allowed for matters not at all, or twice as much as assumed (its share of the variation; the total spread stays the same): 0: 68.5%; 0.4: 87.9%
+P6. Power curve (size of the difference: power): +1.5: 10.5%; +3: 28.8%; +4.5: 53.7%; +6: 77.2%; +7.5: 92.0%; +9: 97.7%; +12: 100.0%
+P7. Smallest difference found in 80 of 100 studies like this one (8 times in 10): about +6.22 (where the curve crosses 80%, by a straight line between the two nearest points on the probit scale, between +6 and +7.5)
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Mice
+- You will buy 48 mice from a supplier.
+- Half are female and half male, 24 of each.
+- They will live together, 8 to a cage.
+- All the mice are treated the same.
+- You will measure body weight once, at the end of 8 days.
+- Do C57BL/6J and BALB/c differ in body weight?
+- Nothing is given on purpose, so a difference would show that the groups differ, not what makes them differ.
+- The result will apply to the 48 mice of the set age (all that are available).
+Main result: Body weight (g)
+Sides in the dataset:
+- side A: C57BL/6J (in the dataset: 24 rows, 4 values of the column "holder", 6 rows each)
+- side B: BALB/c (in the dataset: 24 rows, 4 values of the column "holder", 6 rows each)
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 48 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+- The made-up difference: side B +6 against side A.
+- Sex has a made-up difference as well: 0.2 of the variation lies between the sexes, so males are 0.894 SDs above females on every side (4.47 in the unit of the main result; A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source for its size: the sexes differ in more than half of the numeric traits of mice (Karp and others 2017, Nat Commun 8:15475), so a difference of sex is the realistic case, and a clear one shows whether sex is handled).
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the difference between the groups is the same at every level.
+- Here a holder is a cage: every line that says "holder" means one cage.
+- How the sexes are spread: each holder holds one sex, the holders alternating female, male.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value: 25 (typed on the numbers screen)
+- Smallest difference that would matter: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	holder	sex	value
+S001	side A	H01	female	20.87
+S002	side A	H01	female	22
+S003	side A	H01	female	20.57
+S004	side A	H01	female	16.77
+S005	side A	H01	female	26.16
+S006	side A	H01	female	17.83
+S007	side A	H02	male	28.68
+S008	side A	H02	male	27.7
+S009	side A	H02	male	30.46
+S010	side A	H02	male	33.39
+S011	side A	H02	male	33.41
+S012	side A	H02	male	37.06
+S013	side A	H03	female	19.9
+S014	side A	H03	female	24.35
+S015	side A	H03	female	21.49
+S016	side A	H03	female	24.78
+S017	side A	H03	female	21.14
+S018	side A	H03	female	24.08
+S019	side A	H04	male	22.81
+S020	side A	H04	male	20.31
+S021	side A	H04	male	24.74
+S022	side A	H04	male	25.13
+S023	side A	H04	male	23.76
+S024	side A	H04	male	18.74
+S025	side B	H05	female	32.33
+S026	side B	H05	female	28.13
+S027	side B	H05	female	28.29
+S028	side B	H05	female	29.49
+S029	side B	H05	female	34.43
+S030	side B	H05	female	33.5
+S031	side B	H06	male	33.56
+S032	side B	H06	male	32.95
+S033	side B	H06	male	38.36
+S034	side B	H06	male	33.04
+S035	side B	H06	male	37.66
+S036	side B	H06	male	25.64
+S037	side B	H07	female	24.07
+S038	side B	H07	female	35.53
+S039	side B	H07	female	36.35
+S040	side B	H07	female	28.99
+S041	side B	H07	female	27.85
+S042	side B	H07	female	21.78
+S043	side B	H08	male	36.24
+S044	side B	H08	male	31.03
+S045	side B	H08	male	28.26
+S046	side B	H08	male	35.51
+S047	side B	H08	male	39.45
+S048	side B	H08	male	27.19
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P7; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

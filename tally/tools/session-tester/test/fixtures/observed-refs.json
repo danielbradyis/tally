@@ -1,0 +1,183 @@
+{
+ "made_by": "test/make_observed_refs.py",
+ "scipy": "1.18.1",
+ "statsmodels": "0.15.0",
+ "refs": {
+  "fixed-number": {
+   "mean": 12.046666666666669,
+   "SD": 1.5503855127339257,
+   "difference from the fixed value (mean minus value)": 2.0466666666666686,
+   "95% interval": [
+    1.1880917874050372,
+    2.9052415459283
+   ],
+   "t": 5.112732188305878,
+   "df": 14.0,
+   "p": 0.00015794869852036914
+  },
+  "fixed-score": {
+   "median": 5.0,
+   "p": 0.0004922251182751652
+  },
+  "fixed-count-large": {
+   "median": 21.0,
+   "p": 0.16732095367066402
+  },
+  "fixed-holders": {
+   "mean": 51.42208333333334,
+   "SD": 2.713302607831766,
+   "difference from the fixed value (mean minus value)": 1.4220833333333402,
+   "95% interval": [
+    -1.4253531251480354,
+    4.269519791814716
+   ],
+   "t": 1.2838149819074325,
+   "df": 5.0,
+   "p": 0.25547913797227884
+  },
+  "share-yesno": {
+   "yes": 40.0,
+   "n": 60.0,
+   "share with a yes": 0.6666666666666666,
+   "95% interval (Wilson)": [
+    0.5405686645211968,
+    0.7727073847647731
+   ],
+   "p (exact, two-sided)": 0.1376517520537586
+  },
+  "share-cat": {
+   "counts, type 1 to type 4": [
+    79.0,
+    39.0,
+    29.0,
+    13.0
+   ],
+   "chi-square": 4.977777777777778,
+   "p": 0.17343161544518468
+  },
+  "relate-pearson-set": {
+   "Pearson's r": 0.6365575853513915,
+   "95% interval of r (Fisher z)": [
+    0.3585050902658719,
+    0.8108686031608412
+   ],
+   "p": 0.00015579066949543424,
+   "slope of measure B on measure A": 0.21676528161183997,
+   "95% interval of the slope": [
+    0.1150999825299168,
+    0.3184305806937632
+   ],
+   "intercept": -4.317271443252697
+  },
+  "relate-pearson": {
+   "Pearson's r": 0.619428717190421,
+   "95% interval of r (Fisher z)": [
+    0.21462729792813592,
+    0.8426193887685138
+   ],
+   "p": 0.006116247394988547
+  },
+  "relate-spearman": {
+   "Spearman's rho": 0.486306489453036,
+   "p": 0.0014645310884777718
+  },
+  "agree-ba": {
+   "bias (second minus first)": -0.04560000000000031,
+   "95% interval of the bias": [
+    -0.8875695030234724,
+    0.7963695030234718
+   ],
+   "SD of the differences": 2.0397550506535502,
+   "limits of agreement": [
+    -4.043446436564633,
+    3.9522464365646317
+   ],
+   "95% interval of the lower limit": [
+    -5.501965056817695,
+    -2.5849278163115708
+   ],
+   "95% interval of the upper limit": [
+    2.4937278163115697,
+    5.410765056817693
+   ]
+  },
+  "agree-kappa": {
+   "kappa": 0.6737357259380097,
+   "95% interval": [
+    0.46949245246774196,
+    0.8779789994082774
+   ]
+  },
+  "agree-kappa-cat": {
+   "kappa": 0.5572916666666667,
+   "95% interval": [
+    0.37864209494020457,
+    0.735941238393129
+   ]
+  },
+  "agree-wkappa": {
+   "weighted kappa (linear)": 0.7796278158667973,
+   "95% interval": [
+    0.6287476512242263,
+    0.9305079805093683
+   ]
+  },
+  "groups-mixed": {
+   "mean difference across holders, boys minus girls": 0.6783333333333346,
+   "95% interval": [
+    -2.6825952184522586,
+    4.039261885118927
+   ],
+   "t": 0.4772500890599416,
+   "df": 7.0,
+   "p": 0.6477247323552953
+  },
+  "groups-mixed-score": {
+   "p": 0.109375
+  },
+  "describe-number": {
+   "n": 21.0,
+   "mean": 7.908095238095239,
+   "SD": 1.121069217522357,
+   "median": 7.71,
+   "lower and upper quartile": [
+    7.17,
+    8.46
+   ],
+   "lowest and highest": [
+    5.87,
+    10.77
+   ],
+   "95% interval of the mean": [
+    7.397790648433875,
+    8.418399827756604
+   ]
+  },
+  "describe-holders": {
+   "n": 20.0,
+   "mean": 7.209999999999999,
+   "SD": 0.8209557972586776,
+   "median": 7.34,
+   "lower and upper quartile": [
+    6.6450000000000005,
+    7.68
+   ],
+   "lowest and highest": [
+    5.95,
+    9.12
+   ],
+   "95% interval of the mean, from the holder means": [
+    6.7659748952689185,
+    7.654025104731083
+   ]
+  },
+  "describe-yesno": {
+   "yes": 22.0,
+   "share with a yes": 0.3142857142857143,
+   "95% interval (Wilson)": [
+    0.21762290046582755,
+    0.4302713798579859
+   ]
+  }
+ }
+}

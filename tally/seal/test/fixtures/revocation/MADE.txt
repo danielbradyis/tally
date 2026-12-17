@@ -1,0 +1,1 @@
+Made by tools/make-revocation-fixtures.mjs with OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024) on 2026-11-18T21:14:03.639Z. Made-up authority; private keys not kept.

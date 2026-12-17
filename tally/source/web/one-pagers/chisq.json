@@ -1,0 +1,217 @@
+{
+ "id": "chisq",
+ "test": "Pearson chi-square test",
+ "family": "counts",
+ "for": "Do the outcomes differ between three or more groups, or across three or more outcome categories? With yes-or-no outcomes, pairs of groups are then compared with Fisher's exact test.",
+ "plain": "Works out how many individuals would fall in each box of the table if group made no difference, and adds up how far the real counts are from that. A large total means the groups differ. It is an approximation that needs enough individuals in every box.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "yes-no",
+   "title": "Each individual counted once",
+   "plain": "Every individual adds one to exactly one box of the table. If the same individual is counted twice, the test thinks it has more evidence than it does."
+  },
+  {
+   "id": "expected-counts",
+   "title": "Enough expected in every box",
+   "plain": "The chi-square shortcut works only when every box would hold a fair number of individuals if nothing were going on. With very few, its p value can be misleading."
+  }
+ ],
+ "notFor": "Not for the same people counted in several rows, or when expected counts in the boxes are small (use Fisher's exact test for 2 by 2). Percentages are not counts: give the test the counts.",
+ "example": {
+  "title": "Sex and having smoked 100 cigarettes",
+  "question": "Is having smoked at least 100 cigarettes in a lifetime linked to sex?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 5,000-person sample. Patel et al. 2016, Zenodo 4998455.",
+  "licence": "CC0",
+  "rows": "All adults (20 years or older) in the 5,000-person sample who answered the smoking question.",
+  "dataSha": "c135b5e9a8da666b46eb76ad1f2e9764f3fcbb4568f4e8d312ace0eafb91087b"
+ },
+ "result": {
+  "words": "The proportion with smoked 100 cigarettes was higher in the male group (700/1197, 58%) than in the female group (511/1276, 40%; difference 18 percentage points, 95% CI 15 to 22; odds ratio 2.11, 95% CI 1.80 to 2.48; Pearson chi-square test without continuity correction, χ²(1) = 83.97, P < 0.001).",
+  "head": [
+   "Sex",
+   "Smoked 100 cigarettes: yes",
+   "Smoked 100 cigarettes: no",
+   "Smoked 100 cigarettes: yes (%)"
+  ],
+  "rows": [
+   [
+    "female",
+    "511",
+    "765",
+    "40"
+   ],
+   [
+    "male",
+    "700",
+    "497",
+    "58"
+   ],
+   [
+    "Estimate",
+    "Value"
+   ],
+   [
+    "Odds ratio, male against female",
+    "2.11 (95% CI 1.80 to 2.48)"
+   ],
+   [
+    "Difference in share, male minus female (percentage points)",
+    "18 (95% CI 15 to 22)"
+   ],
+   [
+    "Risk ratio, male against female",
+    "1.46 (95% CI 1.34 to 1.59)"
+   ],
+   [
+    "Phi, size (bias-corrected)",
+    "0.18 (95% CI 0.14 to 0.22)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "chisq",
+   "scale": "raw",
+   "outcomes": [
+    "yes",
+    "no"
+   ],
+   "groups": [
+    {
+     "name": "female",
+     "n": 1276,
+     "yes": 511,
+     "share": 0.4004702194357367,
+     "ci": [
+      0.3739224769707239,
+      0.4276154414570418
+     ],
+     "ciMethod": "wilson"
+    },
+    {
+     "name": "male",
+     "n": 1197,
+     "yes": 700,
+     "share": 0.5847953216374269,
+     "ci": [
+      0.5566526570913405,
+      0.6123954703770094
+     ],
+     "ciMethod": "wilson"
+    }
+   ],
+   "standardised": {
+    "kind": "cramers_v",
+    "estimate": 0.18320633161099031,
+    "uncorrected": 0.18427021677491975,
+    "correction": "bergsma_2013",
+    "of": "population_cramers_v",
+    "ci": [
+     0.144857530818831,
+     0.22368290273098806
+    ],
+    "level": 0.95,
+    "lambda": [
+     51.892700572978356,
+     123.73418332909932
+    ],
+    "truncatedAtZero": false,
+    "method": "noncentral_chi2_inversion",
+    "conversion": "lambda"
+   },
+   "test": {
+    "statistic": "chi2",
+    "value": 83.97198313035233,
+    "df": 1,
+    "sided": null,
+    "alpha": 0.05,
+    "correction": "none",
+    "p": 5.0183636841951806e-20,
+    "shown": "1e-15",
+    "belowFloor": true
+   },
+   "checks": [
+    {
+     "id": "expected_counts",
+     "method": "cochran_rule",
+     "on": "pearson_chi_square",
+     "value": 586.1572988273352,
+     "shareBelow5": 0,
+     "threshold": {
+      "anyBelow": 1,
+      "shareBelow5": 0.2
+     },
+     "provisional": true,
+     "outcome": "ok",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     1276,
+     1197
+    ],
+    "total": 2473,
+    "leftOut": 0
+   },
+   "effect": {
+    "kind": "ratio",
+    "measure": "odds_ratio",
+    "estimate": 2.108541660924451,
+    "ci": [
+     1.795905518077116,
+     2.475602358310218
+    ],
+    "level": 0.95,
+    "of": [
+     "male",
+     "female"
+    ],
+    "method": "woolf_logit"
+   },
+   "other": {
+    "riskDifference": {
+     "kind": "difference",
+     "measure": "risk_difference",
+     "estimate": 0.18432510220169018,
+     "ci": [
+      0.14522430110581117,
+      0.22262067427517826
+     ],
+     "level": 0.95,
+     "method": "newcombe_hybrid_score"
+    },
+    "riskRatio": {
+     "kind": "ratio",
+     "measure": "risk_ratio",
+     "estimate": 1.460271683775649,
+     "ci": [
+      1.3448037489528764,
+      1.585653960362131
+     ],
+     "level": 0.95,
+     "method": "katz_log"
+    }
+   },
+   "resultClass": "C0_difference",
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   }
+  }
+ },
+ "report": {
+  "methods": "The outcome (smoked 100 cigarettes) was compared between female and male with Pearson's chi-square test without continuity correction (α = 0.05).",
+  "results": "The proportion with smoked 100 cigarettes was higher in the male group (700/1197, 58%) than in the female group (511/1276, 40%; difference 18 percentage points, 95% CI 15 to 22; odds ratio 2.11, 95% CI 1.80 to 2.48; Pearson chi-square test without continuity correction, χ²(1) = 83.97, P < 0.001)."
+ },
+ "figure": {
+  "file": "chisq.svg",
+  "legend": "Share of people with a yes for Smoked 100 cigarettes (%) after female or male (female n = 1276, male n = 1197). Bars are the 95% CI (Wilson).",
+  "svgSha": "0ddd8ee0dcabe18f8ded12d429cea5718e2316084a3bab889b7059bfdc214efb"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

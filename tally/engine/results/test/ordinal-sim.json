@@ -1,0 +1,4187 @@
+{
+ "reps": 4000,
+ "alpha": 0.05,
+ "rows": [
+  {
+   "index": 0,
+   "design": "nested",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0375
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3850,
+    "reject": 0.0353
+   },
+   "family": {
+    "n": 3850,
+    "reject": 0.0353
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0457
+   },
+   "probit": {
+    "interaction": 0.04,
+    "interactionN": 4000,
+    "contrast": 0.0379,
+    "contrastN": 3850
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4487,
+     "min": 0.3529,
+     "max": 0.5
+    },
+    "contrast": {
+     "mean": 0.4488,
+     "min": 0.3529,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0958
+   }
+  },
+  {
+   "index": 1,
+   "design": "nested",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.041
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3836,
+    "reject": 0.0334
+   },
+   "family": {
+    "n": 3836,
+    "reject": 0.0334
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0473
+   },
+   "probit": {
+    "interaction": 0.0465,
+    "interactionN": 4000,
+    "contrast": 0.0357,
+    "contrastN": 3836
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.2818,
+     "min": 0.2222,
+     "max": 0.3333
+    },
+    "contrast": {
+     "mean": 0.2818,
+     "min": 0.2222,
+     "max": 0.3333
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.073
+   }
+  },
+  {
+   "index": 2,
+   "design": "nested",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0367
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3853,
+    "reject": 0.0483
+   },
+   "family": {
+    "n": 3853,
+    "reject": 0.0483
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0617
+   },
+   "probit": {
+    "interaction": 0.041,
+    "interactionN": 4000,
+    "contrast": 0.0485,
+    "contrastN": 3853
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.179,
+     "min": 0.1471,
+     "max": 0.2222
+    },
+    "contrast": {
+     "mean": 0.179,
+     "min": 0.1471,
+     "max": 0.2222
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0757
+   }
+  },
+  {
+   "index": 3,
+   "design": "nested",
+   "h": 20,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0452
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3819,
+    "reject": 0.0479
+   },
+   "family": {
+    "n": 3819,
+    "reject": 0.0479
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.068
+   },
+   "probit": {
+    "interaction": 0.0465,
+    "interactionN": 4000,
+    "contrast": 0.0492,
+    "contrastN": 3819
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.0707,
+     "min": 0.0625,
+     "max": 0.0845
+    },
+    "contrast": {
+     "mean": 0.0707,
+     "min": 0.0625,
+     "max": 0.0845
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.069
+   }
+  },
+  {
+   "index": 4,
+   "design": "within",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 132,
+   "reasons": {
+    "separation": 126,
+    "empty_cell": 6
+   },
+   "interaction": {
+    "answered": 0.4353,
+    "n": 1741,
+    "reject": 0.0264
+   },
+   "contrast": {
+    "answered": 0.977,
+    "n": 1656,
+    "reject": 0.0344
+   },
+   "family": {
+    "n": 1656,
+    "reject": 0.0344
+   },
+   "flow": {
+    "n": 1910,
+    "reject": 0.0325
+   },
+   "probit": {
+    "interaction": 0.0336,
+    "interactionN": 1902,
+    "contrast": 0.0358,
+    "contrastN": 1647
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5349,
+     "min": 0.375,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5345,
+     "min": 0.375,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0776
+   }
+  },
+  {
+   "index": 5,
+   "design": "within",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 9,
+   "reasons": {
+    "separation": 9
+   },
+   "interaction": {
+    "answered": 0.985,
+    "n": 3940,
+    "reject": 0.0322
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3813,
+    "reject": 0.0325
+   },
+   "family": {
+    "n": 3813,
+    "reject": 0.0325
+   },
+   "flow": {
+    "n": 3963,
+    "reject": 0.0368
+   },
+   "probit": {
+    "interaction": 0.035,
+    "interactionN": 3941,
+    "contrast": 0.0378,
+    "contrastN": 3812
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4019,
+     "min": 0.25,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.402,
+     "min": 0.25,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.065
+   }
+  },
+  {
+   "index": 6,
+   "design": "within",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.036
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3856,
+    "reject": 0.0381
+   },
+   "family": {
+    "n": 3856,
+    "reject": 0.0381
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.047
+   },
+   "probit": {
+    "interaction": 0.0403,
+    "interactionN": 4000,
+    "contrast": 0.041,
+    "contrastN": 3856
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.2701,
+     "min": 0.1765,
+     "max": 0.5
+    },
+    "contrast": {
+     "mean": 0.27,
+     "min": 0.1765,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.066
+   }
+  },
+  {
+   "index": 7,
+   "design": "within",
+   "h": 20,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.049
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3804,
+    "reject": 0.0402
+   },
+   "family": {
+    "n": 3804,
+    "reject": 0.0402
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0522
+   },
+   "probit": {
+    "interaction": 0.052,
+    "interactionN": 4000,
+    "contrast": 0.0413,
+    "contrastN": 3804
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.1182,
+     "min": 0.0851,
+     "max": 0.1818
+    },
+    "contrast": {
+     "mean": 0.1182,
+     "min": 0.0851,
+     "max": 0.1818
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0537
+   }
+  },
+  {
+   "index": 8,
+   "design": "nested",
+   "h": 2,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 9,
+   "reasons": {
+    "separation": 9
+   },
+   "interaction": {
+    "answered": 0.2965,
+    "n": 1186,
+    "reject": 0.0295
+   },
+   "contrast": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": 0.0308,
+    "interactionN": 1203,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5816,
+     "min": 0.5,
+     "max": 0.6
+    },
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.1963
+   }
+  },
+  {
+   "index": 9,
+   "design": "nested",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0352
+   },
+   "contrast": {
+    "answered": 0.8895,
+    "n": 7116,
+    "reject": 0.0393
+   },
+   "family": {
+    "n": 3950,
+    "reject": 0.0294
+   },
+   "flow": {
+    "n": 3950,
+    "reject": 0.0294
+   },
+   "probit": {
+    "interaction": 0.038,
+    "interactionN": 4000,
+    "contrast": 0.0379,
+    "contrastN": 7593
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4486,
+     "min": 0.3636,
+     "max": 0.5
+    },
+    "contrast": {
+     "mean": 0.4223,
+     "min": 0.3333,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1187
+   }
+  },
+  {
+   "index": 10,
+   "design": "nested",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0452
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 8000,
+    "reject": 0.0431
+   },
+   "family": {
+    "n": 4000,
+    "reject": 0.0372
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0372
+   },
+   "probit": {
+    "interaction": 0.049,
+    "interactionN": 4000,
+    "contrast": 0.0419,
+    "contrastN": 8000
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.2816,
+     "min": 0.2273,
+     "max": 0.3333
+    },
+    "contrast": {
+     "mean": 0.2698,
+     "min": 0.2105,
+     "max": 0.3333
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0848
+   }
+  },
+  {
+   "index": 11,
+   "design": "nested",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0408
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 8000,
+    "reject": 0.042
+   },
+   "family": {
+    "n": 4000,
+    "reject": 0.038
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.038
+   },
+   "probit": {
+    "interaction": 0.044,
+    "interactionN": 4000,
+    "contrast": 0.0424,
+    "contrastN": 8000
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.1789,
+     "min": 0.15,
+     "max": 0.2222
+    },
+    "contrast": {
+     "mean": 0.1723,
+     "min": 0.1379,
+     "max": 0.2222
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0643
+   }
+  },
+  {
+   "index": 12,
+   "design": "nested",
+   "h": 20,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0465
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 8000,
+    "reject": 0.0464
+   },
+   "family": {
+    "n": 4000,
+    "reject": 0.0432
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0432
+   },
+   "probit": {
+    "interaction": 0.0465,
+    "interactionN": 4000,
+    "contrast": 0.0464,
+    "contrastN": 8000
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.0708,
+     "min": 0.0619,
+     "max": 0.0833
+    },
+    "contrast": {
+     "mean": 0.069,
+     "min": 0.0588,
+     "max": 0.0833
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0597
+   }
+  },
+  {
+   "index": 13,
+   "design": "nested3",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0248
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 7802,
+    "reject": 0.0368
+   },
+   "family": {
+    "n": 3901,
+    "reject": 0.031
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0367
+   },
+   "probit": {
+    "interaction": 0.0295,
+    "interactionN": 4000,
+    "contrast": 0.0392,
+    "contrastN": 7802
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4591,
+     "min": 0.375,
+     "max": 0.5
+    },
+    "contrast": {
+     "mean": 0.4486,
+     "min": 0.3529,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": null
+   }
+  },
+  {
+   "index": 14,
+   "design": "nested3",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0403
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 7678,
+    "reject": 0.0404
+   },
+   "family": {
+    "n": 3839,
+    "reject": 0.0331
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0442
+   },
+   "probit": {
+    "interaction": 0.0423,
+    "interactionN": 4000,
+    "contrast": 0.0423,
+    "contrastN": 7678
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.2883,
+     "min": 0.2381,
+     "max": 0.3333
+    },
+    "contrast": {
+     "mean": 0.282,
+     "min": 0.2222,
+     "max": 0.3333
+    }
+   },
+   "plainSandwich": {
+    "reject": null
+   }
+  },
+  {
+   "index": 15,
+   "design": "nested3",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.033
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 7736,
+    "reject": 0.0446
+   },
+   "family": {
+    "n": 3868,
+    "reject": 0.0427
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0517
+   },
+   "probit": {
+    "interaction": 0.0367,
+    "interactionN": 4000,
+    "contrast": 0.0465,
+    "contrastN": 7736
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.1824,
+     "min": 0.1538,
+     "max": 0.2143
+    },
+    "contrast": {
+     "mean": 0.1788,
+     "min": 0.1538,
+     "max": 0.2143
+    }
+   },
+   "plainSandwich": {
+    "reject": null
+   }
+  },
+  {
+   "index": 16,
+   "design": "nested",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": true,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 1,
+   "reasons": {
+    "separation": 1
+   },
+   "interaction": {
+    "answered": 0.9978,
+    "n": 3991,
+    "reject": 0.0336
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3857,
+    "reject": 0.0337
+   },
+   "family": {
+    "n": 3857,
+    "reject": 0.0337
+   },
+   "flow": {
+    "n": 3999,
+    "reject": 0.042
+   },
+   "probit": {
+    "interaction": 0.0393,
+    "interactionN": 3991,
+    "contrast": 0.0402,
+    "contrastN": 3857
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4695,
+     "min": 0.3787,
+     "max": 0.5941
+    },
+    "contrast": {
+     "mean": 0.4694,
+     "min": 0.3787,
+     "max": 0.5941
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0975
+   }
+  },
+  {
+   "index": 17,
+   "design": "nested",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": true,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0352
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3859,
+    "reject": 0.036
+   },
+   "family": {
+    "n": 3859,
+    "reject": 0.036
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0465
+   },
+   "probit": {
+    "interaction": 0.0377,
+    "interactionN": 4000,
+    "contrast": 0.0399,
+    "contrastN": 3859
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.3008,
+     "min": 0.2412,
+     "max": 0.4456
+    },
+    "contrast": {
+     "mean": 0.3007,
+     "min": 0.2412,
+     "max": 0.4096
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0722
+   }
+  },
+  {
+   "index": 18,
+   "design": "nested",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": true,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.049
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3804,
+    "reject": 0.0481
+   },
+   "family": {
+    "n": 3804,
+    "reject": 0.0481
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0665
+   },
+   "probit": {
+    "interaction": 0.0527,
+    "interactionN": 4000,
+    "contrast": 0.0515,
+    "contrastN": 3804
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.1956,
+     "min": 0.1611,
+     "max": 0.2705
+    },
+    "contrast": {
+     "mean": 0.1956,
+     "min": 0.1611,
+     "max": 0.2705
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0828
+   }
+  },
+  {
+   "index": 19,
+   "design": "nested",
+   "h": 3,
+   "sd": 2,
+   "m": [
+    2,
+    12
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 16,
+   "reasons": {
+    "separation": 16
+   },
+   "interaction": {
+    "answered": 0.727,
+    "n": 2908,
+    "reject": 0.0316
+   },
+   "contrast": {
+    "answered": 0.9993,
+    "n": 2814,
+    "reject": 0.0299
+   },
+   "family": {
+    "n": 2814,
+    "reject": 0.0299
+   },
+   "flow": {
+    "n": 3133,
+    "reject": 0.0319
+   },
+   "probit": {
+    "interaction": 0.0384,
+    "interactionN": 2919,
+    "contrast": 0.0348,
+    "contrastN": 2816
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5265,
+     "min": 0.3889,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5265,
+     "min": 0.3889,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.118
+   }
+  },
+  {
+   "index": 20,
+   "design": "nested",
+   "h": 5,
+   "sd": 2,
+   "m": [
+    2,
+    12
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0343
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3863,
+    "reject": 0.0342
+   },
+   "family": {
+    "n": 3863,
+    "reject": 0.0342
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0423
+   },
+   "probit": {
+    "interaction": 0.0377,
+    "interactionN": 4000,
+    "contrast": 0.0404,
+    "contrastN": 3863
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.3655,
+     "min": 0.25,
+     "max": 0.5714
+    },
+    "contrast": {
+     "mean": 0.3655,
+     "min": 0.25,
+     "max": 0.5714
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0865
+   }
+  },
+  {
+   "index": 21,
+   "design": "nested",
+   "h": 8,
+   "sd": 2,
+   "m": [
+    2,
+    12
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0432
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3827,
+    "reject": 0.0452
+   },
+   "family": {
+    "n": 3827,
+    "reject": 0.0452
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0602
+   },
+   "probit": {
+    "interaction": 0.0485,
+    "interactionN": 4000,
+    "contrast": 0.0494,
+    "contrastN": 3827
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.235,
+     "min": 0.1719,
+     "max": 0.3636
+    },
+    "contrast": {
+     "mean": 0.2351,
+     "min": 0.1719,
+     "max": 0.3636
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0835
+   }
+  },
+  {
+   "index": 22,
+   "design": "nested",
+   "h": 3,
+   "sd": 0,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.039
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3844,
+    "reject": 0.033
+   },
+   "family": {
+    "n": 3844,
+    "reject": 0.033
+   },
+   "flow": {
+    "n": 3999,
+    "reject": 0.0438
+   },
+   "probit": {
+    "interaction": 0.047,
+    "interactionN": 4000,
+    "contrast": 0.0369,
+    "contrastN": 3844
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.448,
+     "min": 0.3571,
+     "max": 0.5
+    },
+    "contrast": {
+     "mean": 0.448,
+     "min": 0.3571,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1015
+   }
+  },
+  {
+   "index": 23,
+   "design": "within",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 130,
+   "reasons": {
+    "separation": 129,
+    "empty_cell": 1
+   },
+   "interaction": {
+    "answered": 0.4345,
+    "n": 1738,
+    "reject": 0.0276
+   },
+   "contrast": {
+    "answered": 0.2526,
+    "n": 1955,
+    "reject": 0.0394
+   },
+   "family": {
+    "n": 1532,
+    "reject": 0.0228
+   },
+   "flow": {
+    "n": 1532,
+    "reject": 0.0228
+   },
+   "probit": {
+    "interaction": 0.0329,
+    "interactionN": 1917,
+    "contrast": 0.0316,
+    "contrastN": 2503
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5339,
+     "min": 0.4,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5219,
+     "min": 0.4,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0773
+   }
+  },
+  {
+   "index": 24,
+   "design": "within",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 2,
+   "reasons": {
+    "separation": 2
+   },
+   "interaction": {
+    "answered": 0.9858,
+    "n": 3943,
+    "reject": 0.0309
+   },
+   "contrast": {
+    "answered": 0.9624,
+    "n": 7695,
+    "reject": 0.0348
+   },
+   "family": {
+    "n": 3961,
+    "reject": 0.0288
+   },
+   "flow": {
+    "n": 3961,
+    "reject": 0.0288
+   },
+   "probit": {
+    "interaction": 0.0355,
+    "interactionN": 3946,
+    "contrast": 0.0373,
+    "contrastN": 7782
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4034,
+     "min": 0.25,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.396,
+     "min": 0.25,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0651
+   }
+  },
+  {
+   "index": 25,
+   "design": "within",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0377
+   },
+   "contrast": {
+    "answered": 0.9998,
+    "n": 7998,
+    "reject": 0.0394
+   },
+   "family": {
+    "n": 4000,
+    "reject": 0.0315
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0315
+   },
+   "probit": {
+    "interaction": 0.0428,
+    "interactionN": 4000,
+    "contrast": 0.0403,
+    "contrastN": 8000
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.269,
+     "min": 0.1667,
+     "max": 0.5
+    },
+    "contrast": {
+     "mean": 0.2647,
+     "min": 0.1667,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0563
+   }
+  },
+  {
+   "index": 26,
+   "design": "nested3",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0255
+   },
+   "contrast": {
+    "answered": 0.8855,
+    "n": 14168,
+    "reject": 0.037
+   },
+   "family": {
+    "n": 3995,
+    "reject": 0.0238
+   },
+   "flow": {
+    "n": 3995,
+    "reject": 0.0238
+   },
+   "probit": {
+    "interaction": 0.029,
+    "interactionN": 4000,
+    "contrast": 0.0367,
+    "contrastN": 15206
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4591,
+     "min": 0.375,
+     "max": 0.5
+    },
+    "contrast": {
+     "mean": 0.4224,
+     "min": 0.3333,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": null
+   }
+  },
+  {
+   "index": 27,
+   "design": "nested3",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0367
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 16000,
+    "reject": 0.0408
+   },
+   "family": {
+    "n": 4000,
+    "reject": 0.0333
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0333
+   },
+   "probit": {
+    "interaction": 0.0418,
+    "interactionN": 4000,
+    "contrast": 0.0419,
+    "contrastN": 16000
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.2881,
+     "min": 0.24,
+     "max": 0.3333
+    },
+    "contrast": {
+     "mean": 0.2697,
+     "min": 0.2083,
+     "max": 0.3333
+    }
+   },
+   "plainSandwich": {
+    "reject": null
+   }
+  },
+  {
+   "index": 28,
+   "design": "nested",
+   "h": 3,
+   "sd": 2,
+   "m": [
+    2,
+    12
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 11,
+   "reasons": {
+    "separation": 11
+   },
+   "interaction": {
+    "answered": 0.7345,
+    "n": 2938,
+    "reject": 0.0317
+   },
+   "contrast": {
+    "answered": 0.2345,
+    "n": 1871,
+    "reject": 0.0422
+   },
+   "family": {
+    "n": 1640,
+    "reject": 0.0171
+   },
+   "flow": {
+    "n": 1640,
+    "reject": 0.0171
+   },
+   "probit": {
+    "interaction": 0.0407,
+    "interactionN": 2948,
+    "contrast": 0.0379,
+    "contrastN": 2111
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5289,
+     "min": 0.3871,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.4368,
+     "min": 0.3333,
+     "max": 0.5882
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1489
+   }
+  },
+  {
+   "index": 29,
+   "design": "nested",
+   "h": 5,
+   "sd": 2,
+   "m": [
+    2,
+    12
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0395
+   },
+   "contrast": {
+    "answered": 0.9862,
+    "n": 7890,
+    "reject": 0.0369
+   },
+   "family": {
+    "n": 3999,
+    "reject": 0.0333
+   },
+   "flow": {
+    "n": 3999,
+    "reject": 0.0333
+   },
+   "probit": {
+    "interaction": 0.0428,
+    "interactionN": 4000,
+    "contrast": 0.0397,
+    "contrastN": 7943
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.3654,
+     "min": 0.25,
+     "max": 0.55
+    },
+    "contrast": {
+     "mean": 0.3365,
+     "min": 0.22,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1035
+   }
+  },
+  {
+   "index": 30,
+   "design": "nested",
+   "h": 5,
+   "sd": 0,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": false,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0535
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3786,
+    "reject": 0.0658
+   },
+   "family": {
+    "n": 3786,
+    "reject": 0.0658
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.086
+   },
+   "probit": {
+    "interaction": 0.0558,
+    "interactionN": 4000,
+    "contrast": 0.0626,
+    "contrastN": 3786
+   },
+   "plainSandwich": {
+    "reject": null
+   }
+  },
+  {
+   "index": 31,
+   "design": "nested",
+   "h": 20,
+   "sd": 0,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": false,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.063
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3748,
+    "reject": 0.0512
+   },
+   "family": {
+    "n": 3748,
+    "reject": 0.0512
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.075
+   },
+   "probit": {
+    "interaction": 0.0617,
+    "interactionN": 4000,
+    "contrast": 0.0515,
+    "contrastN": 3748
+   },
+   "plainSandwich": {
+    "reject": null
+   }
+  },
+  {
+   "index": 32,
+   "design": "nested",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.1123,
+    "n": 449,
+    "reject": 0.0468
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 428,
+    "reject": 0.028
+   },
+   "family": {
+    "n": 428,
+    "reject": 0.028
+   },
+   "flow": {
+    "n": 1337,
+    "reject": 0.0239
+   },
+   "probit": {
+    "interaction": 0.0468,
+    "interactionN": 449,
+    "contrast": 0.0327,
+    "contrastN": 428
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4622,
+     "min": 0.375,
+     "max": 0.5
+    },
+    "contrast": {
+     "mean": 0.4618,
+     "min": 0.375,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.2355
+   }
+  },
+  {
+   "index": 33,
+   "design": "nested",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.2492,
+    "n": 997,
+    "reject": 0.0421
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 955,
+    "reject": 0.0398
+   },
+   "family": {
+    "n": 955,
+    "reject": 0.0398
+   },
+   "flow": {
+    "n": 2135,
+    "reject": 0.0286
+   },
+   "probit": {
+    "interaction": 0.0441,
+    "interactionN": 997,
+    "contrast": 0.0471,
+    "contrastN": 955
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4904,
+     "min": 0.25,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.4898,
+     "min": 0.25,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1847
+   }
+  },
+  {
+   "index": 34,
+   "design": "nested",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.04
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3840,
+    "reject": 0.0375
+   },
+   "family": {
+    "n": 3840,
+    "reject": 0.0375
+   },
+   "flow": {
+    "n": 3985,
+    "reject": 0.0427
+   },
+   "probit": {
+    "interaction": 0.0432,
+    "interactionN": 4000,
+    "contrast": 0.0411,
+    "contrastN": 3840
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.452,
+     "min": 0.2083,
+     "max": 0.5769
+    },
+    "contrast": {
+     "mean": 0.4525,
+     "min": 0.2083,
+     "max": 0.5769
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.142
+   }
+  },
+  {
+   "index": 35,
+   "design": "nested",
+   "h": 20,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0493
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3803,
+    "reject": 0.0436
+   },
+   "family": {
+    "n": 3803,
+    "reject": 0.0436
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0545
+   },
+   "probit": {
+    "interaction": 0.0508,
+    "interactionN": 4000,
+    "contrast": 0.0458,
+    "contrastN": 3803
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.1839,
+     "min": 0.102,
+     "max": 0.2913
+    },
+    "contrast": {
+     "mean": 0.1839,
+     "min": 0.102,
+     "max": 0.2913
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0877
+   }
+  },
+  {
+   "index": 36,
+   "design": "nested",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.1158,
+    "n": 463,
+    "reject": 0.0432
+   },
+   "contrast": {
+    "answered": 0.1703,
+    "n": 1362,
+    "reject": 0.0477
+   },
+   "family": {
+    "n": 1258,
+    "reject": 0.0175
+   },
+   "flow": {
+    "n": 1258,
+    "reject": 0.0175
+   },
+   "probit": {
+    "interaction": 0.0431,
+    "interactionN": 464,
+    "contrast": 0.0438,
+    "contrastN": 1439
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4621,
+     "min": 0.3636,
+     "max": 0.5
+    },
+    "contrast": {
+     "mean": 0.4226,
+     "min": 0.3333,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.2263
+   }
+  },
+  {
+   "index": 37,
+   "design": "nested",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.2487,
+    "n": 995,
+    "reject": 0.0362
+   },
+   "contrast": {
+    "answered": 0.2894,
+    "n": 2315,
+    "reject": 0.0376
+   },
+   "family": {
+    "n": 1980,
+    "reject": 0.0187
+   },
+   "flow": {
+    "n": 1980,
+    "reject": 0.0187
+   },
+   "probit": {
+    "interaction": 0.0372,
+    "interactionN": 995,
+    "contrast": 0.0387,
+    "contrastN": 2354
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4914,
+     "min": 0.24,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.3582,
+     "min": 0.2143,
+     "max": 0.5882
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1777
+   }
+  },
+  {
+   "index": 38,
+   "design": "nested",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.034
+   },
+   "contrast": {
+    "answered": 0.586,
+    "n": 4688,
+    "reject": 0.0388
+   },
+   "family": {
+    "n": 3286,
+    "reject": 0.0247
+   },
+   "flow": {
+    "n": 3286,
+    "reject": 0.0247
+   },
+   "probit": {
+    "interaction": 0.0367,
+    "interactionN": 4000,
+    "contrast": 0.0377,
+    "contrastN": 4723
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4502,
+     "min": 0.2143,
+     "max": 0.5769
+    },
+    "contrast": {
+     "mean": 0.3287,
+     "min": 0.1538,
+     "max": 0.5
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.141
+   }
+  },
+  {
+   "index": 39,
+   "design": "within",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 45,
+   "reasons": {
+    "separation": 44,
+    "empty_cell": 1
+   },
+   "interaction": {
+    "answered": 0.0695,
+    "n": 278,
+    "reject": 0.0324
+   },
+   "contrast": {
+    "answered": 0.9814,
+    "n": 264,
+    "reject": 0.0227
+   },
+   "family": {
+    "n": 264,
+    "reject": 0.0227
+   },
+   "flow": {
+    "n": 322,
+    "reject": 0.0248
+   },
+   "probit": {
+    "interaction": 0.0415,
+    "interactionN": 313,
+    "contrast": 0.0152,
+    "contrastN": 264
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5375,
+     "min": 0.4,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5367,
+     "min": 0.4,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1522
+   }
+  },
+  {
+   "index": 40,
+   "design": "within",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.2702,
+    "n": 1081,
+    "reject": 0.0231
+   },
+   "contrast": {
+    "answered": 0.9754,
+    "n": 1030,
+    "reject": 0.0233
+   },
+   "family": {
+    "n": 1030,
+    "reject": 0.0233
+   },
+   "flow": {
+    "n": 1122,
+    "reject": 0.0241
+   },
+   "probit": {
+    "interaction": 0.0284,
+    "interactionN": 1125,
+    "contrast": 0.0276,
+    "contrastN": 1051
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4388,
+     "min": 0.2727,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.4378,
+     "min": 0.2727,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1413
+   }
+  },
+  {
+   "index": 41,
+   "design": "within",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.577,
+    "n": 2308,
+    "reject": 0.0247
+   },
+   "contrast": {
+    "answered": 0.996,
+    "n": 2242,
+    "reject": 0.0321
+   },
+   "family": {
+    "n": 2242,
+    "reject": 0.0321
+   },
+   "flow": {
+    "n": 2590,
+    "reject": 0.0305
+   },
+   "probit": {
+    "interaction": 0.0251,
+    "interactionN": 2348,
+    "contrast": 0.0364,
+    "contrastN": 2228
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.3846,
+     "min": 0.1875,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.3848,
+     "min": 0.1875,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1148
+   }
+  },
+  {
+   "index": 42,
+   "design": "nested",
+   "h": 5,
+   "sd": 2,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 1,
+   "reasons": {
+    "separation": 1
+   },
+   "interaction": {
+    "answered": 0.2525,
+    "n": 1010,
+    "reject": 0.0337
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 976,
+    "reject": 0.0451
+   },
+   "family": {
+    "n": 976,
+    "reject": 0.0451
+   },
+   "flow": {
+    "n": 2077,
+    "reject": 0.0332
+   },
+   "probit": {
+    "interaction": 0.0446,
+    "interactionN": 1010,
+    "contrast": 0.0512,
+    "contrastN": 976
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4924,
+     "min": 0.2609,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.4934,
+     "min": 0.2609,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1813
+   }
+  },
+  {
+   "index": 43,
+   "design": "nested3",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.116,
+    "n": 464,
+    "reject": 0.0129
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 916,
+    "reject": 0.0317
+   },
+   "family": {
+    "n": 458,
+    "reject": 0.0306
+   },
+   "flow": {
+    "n": 2781,
+    "reject": 0.0129
+   },
+   "probit": {
+    "interaction": 0.0151,
+    "interactionN": 464,
+    "contrast": 0.0317,
+    "contrastN": 916
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.521,
+     "min": 0.2857,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.4932,
+     "min": 0.2632,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": null
+   }
+  },
+  {
+   "index": 44,
+   "design": "nested",
+   "h": 3,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": true,
+   "one": 0,
+   "reps": 4000,
+   "refused": 1,
+   "reasons": {
+    "separation": 1
+   },
+   "interaction": {
+    "answered": 0.2023,
+    "n": 809,
+    "reject": 0.0247
+   },
+   "contrast": {
+    "answered": 0.7376,
+    "n": 582,
+    "reject": 0.0326
+   },
+   "family": {
+    "n": 582,
+    "reject": 0.0326
+   },
+   "flow": {
+    "n": 1411,
+    "reject": 0.0283
+   },
+   "probit": {
+    "interaction": 0.0284,
+    "interactionN": 809,
+    "contrast": 0.0326,
+    "contrastN": 582
+   },
+   "adjusted": {
+    "n": 1112,
+    "reject": 0.0225
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5654,
+     "min": 0.4572,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.57,
+     "min": 0.4399,
+     "max": 0.5999
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1363
+   }
+  },
+  {
+   "index": 45,
+   "design": "nested",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": true,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.9483,
+    "n": 3793,
+    "reject": 0.0406
+   },
+   "contrast": {
+    "answered": 0.9893,
+    "n": 3600,
+    "reject": 0.0364
+   },
+   "family": {
+    "n": 3600,
+    "reject": 0.0364
+   },
+   "flow": {
+    "n": 3867,
+    "reject": 0.0489
+   },
+   "probit": {
+    "interaction": 0.0438,
+    "interactionN": 3793,
+    "contrast": 0.0428,
+    "contrastN": 3600
+   },
+   "adjusted": {
+    "n": 7495,
+    "reject": 0.036
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4553,
+     "min": 0.2978,
+     "max": 0.5999
+    },
+    "contrast": {
+     "mean": 0.4553,
+     "min": 0.2827,
+     "max": 0.5999
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.101
+   }
+  },
+  {
+   "index": 46,
+   "design": "nested",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": true,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.041
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3836,
+    "reject": 0.0428
+   },
+   "family": {
+    "n": 3836,
+    "reject": 0.0428
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0545
+   },
+   "probit": {
+    "interaction": 0.0423,
+    "interactionN": 4000,
+    "contrast": 0.0451,
+    "contrastN": 3836
+   },
+   "adjusted": {
+    "n": 8000,
+    "reject": 0.0372
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.3236,
+     "min": 0.2042,
+     "max": 0.5972
+    },
+    "contrast": {
+     "mean": 0.3233,
+     "min": 0.2031,
+     "max": 0.5972
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.079
+   }
+  },
+  {
+   "index": 47,
+   "design": "nested",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": true,
+   "adj": true,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.088,
+    "n": 352,
+    "reject": 0.0256
+   },
+   "contrast": {
+    "answered": 0.8426,
+    "n": 289,
+    "reject": 0.0346
+   },
+   "family": {
+    "n": 289,
+    "reject": 0.0346
+   },
+   "flow": {
+    "n": 1258,
+    "reject": 0.0191
+   },
+   "probit": {
+    "interaction": 0.0284,
+    "interactionN": 352,
+    "contrast": 0.0379,
+    "contrastN": 290
+   },
+   "adjusted": {
+    "n": 686,
+    "reject": 0.0117
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5256,
+     "min": 0.3413,
+     "max": 0.5992
+    },
+    "contrast": {
+     "mean": 0.5272,
+     "min": 0.3581,
+     "max": 0.5992
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1812
+   }
+  },
+  {
+   "index": 48,
+   "design": "nested",
+   "h": 3,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 15,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.018,
+    "n": 72,
+    "reject": 0.0139
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 71,
+    "reject": 0.0141
+   },
+   "family": {
+    "n": 71,
+    "reject": 0.0141
+   },
+   "flow": {
+    "n": 71,
+    "reject": 0.0141
+   },
+   "probit": {
+    "interaction": 0.0139,
+    "interactionN": 72,
+    "contrast": 0.0141,
+    "contrastN": 71
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5981,
+     "min": 0.5769,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.598,
+     "min": 0.5769,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.213
+   }
+  },
+  {
+   "index": 49,
+   "design": "nested",
+   "h": 3,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 30,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": null,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.4255
+   }
+  },
+  {
+   "index": 50,
+   "design": "nested",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 30,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.0047,
+    "n": 19,
+    "reject": 0.0526
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 18,
+    "reject": 0
+   },
+   "family": {
+    "n": 18,
+    "reject": 0
+   },
+   "flow": {
+    "n": 18,
+    "reject": 0
+   },
+   "probit": {
+    "interaction": 0.0526,
+    "interactionN": 19,
+    "contrast": 0,
+    "contrastN": 18
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5994,
+     "min": 0.5882,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5993,
+     "min": 0.5882,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.2787
+   }
+  },
+  {
+   "index": 51,
+   "design": "nested",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 45,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": null,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.4355
+   }
+  },
+  {
+   "index": 52,
+   "design": "nested",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 60,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": null,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.5503
+   }
+  },
+  {
+   "index": 53,
+   "design": "nested",
+   "h": 8,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 60,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": null,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.4123
+   }
+  },
+  {
+   "index": 54,
+   "design": "nested",
+   "h": 8,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 120,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": null,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.658
+   }
+  },
+  {
+   "index": 55,
+   "design": "nested",
+   "h": 20,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 60,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 1,
+    "n": 4000,
+    "reject": 0.0232
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3907,
+    "reject": 0.0182
+   },
+   "family": {
+    "n": 3907,
+    "reject": 0.0182
+   },
+   "flow": {
+    "n": 3907,
+    "reject": 0.0182
+   },
+   "probit": {
+    "interaction": 0.0253,
+    "interactionN": 4000,
+    "contrast": 0.0235,
+    "contrastN": 3907
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4274,
+     "min": 0.3974,
+     "max": 0.4687
+    },
+    "contrast": {
+     "mean": 0.4274,
+     "min": 0.3974,
+     "max": 0.4687
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1975
+   }
+  },
+  {
+   "index": 56,
+   "design": "nested",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 60,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.537
+   }
+  },
+  {
+   "index": 57,
+   "design": "nested",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 60,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": null,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.5205
+   }
+  },
+  {
+   "index": 58,
+   "design": "within",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 40,
+   "reps": 4000,
+   "refused": 1,
+   "reasons": {
+    "separation": 1
+   },
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": null,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.2808
+   }
+  },
+  {
+   "index": 59,
+   "design": "within",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 40,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "family": {
+    "n": 0,
+    "reject": null
+   },
+   "flow": {
+    "n": 0,
+    "reject": null
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": null,
+    "contrastN": 0
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": null
+   },
+   "plainSandwich": {
+    "reject": 0.2787
+   }
+  },
+  {
+   "index": 60,
+   "design": "nested",
+   "h": 8,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 38,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.9213,
+    "n": 3685,
+    "reject": 0.0369
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3549,
+    "reject": 0.0324
+   },
+   "family": {
+    "n": 3549,
+    "reject": 0.0324
+   },
+   "flow": {
+    "n": 3549,
+    "reject": 0.0324
+   },
+   "probit": {
+    "interaction": 0.0442,
+    "interactionN": 3685,
+    "contrast": 0.0394,
+    "contrastN": 3549
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5692,
+     "min": 0.5205,
+     "max": 0.5938
+    },
+    "contrast": {
+     "mean": 0.5692,
+     "min": 0.5205,
+     "max": 0.5938
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.2517
+   }
+  },
+  {
+   "index": 61,
+   "design": "nested",
+   "h": 8,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 42,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.686,
+    "n": 2744,
+    "reject": 0.0423
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 2628,
+    "reject": 0.0316
+   },
+   "family": {
+    "n": 2628,
+    "reject": 0.0316
+   },
+   "flow": {
+    "n": 2628,
+    "reject": 0.0316
+   },
+   "probit": {
+    "interaction": 0.0437,
+    "interactionN": 2744,
+    "contrast": 0.0354,
+    "contrastN": 2628
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5871,
+     "min": 0.5455,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5871,
+     "min": 0.5455,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.262
+   }
+  },
+  {
+   "index": 62,
+   "design": "nested",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 20,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.9125,
+    "n": 3650,
+    "reject": 0.0334
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3528,
+    "reject": 0.0278
+   },
+   "family": {
+    "n": 3528,
+    "reject": 0.0278
+   },
+   "flow": {
+    "n": 3528,
+    "reject": 0.0278
+   },
+   "probit": {
+    "interaction": 0.04,
+    "interactionN": 3650,
+    "contrast": 0.0326,
+    "contrastN": 3528
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5569,
+     "min": 0.4762,
+     "max": 0.5882
+    },
+    "contrast": {
+     "mean": 0.5568,
+     "min": 0.4762,
+     "max": 0.5882
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1678
+   }
+  },
+  {
+   "index": 63,
+   "design": "nested",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 24,
+   "reps": 20000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.5576,
+    "n": 11152,
+    "reject": 0.0276
+   },
+   "contrast": {
+    "answered": 0.9999,
+    "n": 10843,
+    "reject": 0.0314
+   },
+   "family": {
+    "n": 10843,
+    "reject": 0.0314
+   },
+   "flow": {
+    "n": 10843,
+    "reject": 0.0314
+   },
+   "probit": {
+    "interaction": 0.0359,
+    "interactionN": 11152,
+    "contrast": 0.0399,
+    "contrastN": 10844
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5882,
+     "min": 0.5333,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5882,
+     "min": 0.5333,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.2083
+   }
+  },
+  {
+   "index": 64,
+   "design": "nested",
+   "h": 5,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 22,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.7937,
+    "n": 3175,
+    "reject": 0.0302
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3079,
+    "reject": 0.0335
+   },
+   "family": {
+    "n": 3079,
+    "reject": 0.0335
+   },
+   "flow": {
+    "n": 3079,
+    "reject": 0.0335
+   },
+   "probit": {
+    "interaction": 0.0369,
+    "interactionN": 3175,
+    "contrast": 0.0377,
+    "contrastN": 3079
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5756,
+     "min": 0.5116,
+     "max": 0.5946
+    },
+    "contrast": {
+     "mean": 0.5756,
+     "min": 0.5116,
+     "max": 0.5946
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.184
+   }
+  },
+  {
+   "index": 65,
+   "design": "nested",
+   "h": 8,
+   "sd": 2.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 36,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.9925,
+    "n": 3970,
+    "reject": 0.0222
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3882,
+    "reject": 0.0219
+   },
+   "family": {
+    "n": 3882,
+    "reject": 0.0219
+   },
+   "flow": {
+    "n": 3882,
+    "reject": 0.0219
+   },
+   "probit": {
+    "interaction": 0.0378,
+    "interactionN": 3972,
+    "contrast": 0.0353,
+    "contrastN": 3881
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5584,
+     "min": 0.507,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5584,
+     "min": 0.507,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.2273
+   }
+  },
+  {
+   "index": 66,
+   "design": "nested",
+   "h": 3,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 10,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.78,
+    "n": 3120,
+    "reject": 0.0298
+   },
+   "contrast": {
+    "answered": 0.9997,
+    "n": 3026,
+    "reject": 0.0324
+   },
+   "family": {
+    "n": 3026,
+    "reject": 0.0324
+   },
+   "flow": {
+    "n": 3044,
+    "reject": 0.0322
+   },
+   "probit": {
+    "interaction": 0.0351,
+    "interactionN": 3132,
+    "contrast": 0.0367,
+    "contrastN": 3027
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5631,
+     "min": 0.4762,
+     "max": 0.5882
+    },
+    "contrast": {
+     "mean": 0.563,
+     "min": 0.4762,
+     "max": 0.5882
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1333
+   }
+  },
+  {
+   "index": 67,
+   "design": "within",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 12,
+   "reps": 4000,
+   "refused": 1,
+   "reasons": {
+    "separation": 1
+   },
+   "interaction": {
+    "answered": 0.7335,
+    "n": 2934,
+    "reject": 0.0174
+   },
+   "contrast": {
+    "answered": 0.9858,
+    "n": 2842,
+    "reject": 0.026
+   },
+   "family": {
+    "n": 2842,
+    "reject": 0.026
+   },
+   "flow": {
+    "n": 3244,
+    "reject": 0.0253
+   },
+   "probit": {
+    "interaction": 0.0185,
+    "interactionN": 3290,
+    "contrast": 0.0314,
+    "contrastN": 2837
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.4931,
+     "min": 0.375,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.4927,
+     "min": 0.375,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.0806
+   }
+  },
+  {
+   "index": 68,
+   "design": "nested",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": true,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 60,
+   "oneCell": true,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0,
+    "n": 0,
+    "reject": null
+   },
+   "contrast": {
+    "answered": 0.5,
+    "n": 4000,
+    "reject": 0.037
+   },
+   "family": {
+    "n": 4000,
+    "reject": 0.0152
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0152
+   },
+   "probit": {
+    "interaction": null,
+    "interactionN": 0,
+    "contrast": 0.0418,
+    "contrastN": 4000
+   },
+   "leverage": {
+    "interaction": null,
+    "contrast": {
+     "mean": 0.2701,
+     "min": 0.2143,
+     "max": 0.3333
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.2395
+   }
+  },
+  {
+   "index": 69,
+   "design": "nested",
+   "h": 5,
+   "sd": 1.5,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 22,
+   "oneCell": true,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.9403,
+    "n": 3761,
+    "reject": 0.0277
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 3657,
+    "reject": 0.0243
+   },
+   "family": {
+    "n": 3657,
+    "reject": 0.0243
+   },
+   "flow": {
+    "n": 4000,
+    "reject": 0.0323
+   },
+   "probit": {
+    "interaction": 0.034,
+    "interactionN": 3763,
+    "contrast": 0.0301,
+    "contrastN": 3657
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5478,
+     "min": 0.4783,
+     "max": 0.5946
+    },
+    "contrast": {
+     "mean": 0.548,
+     "min": 0.4783,
+     "max": 0.5946
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1042
+   }
+  },
+  {
+   "index": 70,
+   "design": "nested",
+   "h": 2,
+   "sd": 1.5,
+   "m": [
+    20,
+    30
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 0,
+   "reasons": {},
+   "interaction": {
+    "answered": 0.9948,
+    "n": 3979,
+    "reject": 0.0478
+   },
+   "contrast": {
+    "answered": 0.9992,
+    "n": 3786,
+    "reject": 0.0404
+   },
+   "family": {
+    "n": 3786,
+    "reject": 0.0404
+   },
+   "flow": {
+    "n": 3786,
+    "reject": 0.0404
+   },
+   "probit": {
+    "interaction": 0.0513,
+    "interactionN": 3995,
+    "contrast": 0.0414,
+    "contrastN": 3789
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5651,
+     "min": 0.5088,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5653,
+     "min": 0.5088,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1495
+   }
+  },
+  {
+   "index": 71,
+   "design": "nested",
+   "h": 2,
+   "sd": 1,
+   "m": [
+    3,
+    6
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 19,
+   "reasons": {
+    "separation": 19
+   },
+   "interaction": {
+    "answered": 0.3145,
+    "n": 1258,
+    "reject": 0.027
+   },
+   "contrast": {
+    "answered": 1,
+    "n": 1224,
+    "reject": 0.0433
+   },
+   "family": {
+    "n": 1224,
+    "reject": 0.0433
+   },
+   "flow": {
+    "n": 1224,
+    "reject": 0.0433
+   },
+   "probit": {
+    "interaction": 0.0314,
+    "interactionN": 1272,
+    "contrast": 0.0441,
+    "contrastN": 1224
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5812,
+     "min": 0.5,
+     "max": 0.6
+    },
+    "contrast": {
+     "mean": 0.5812,
+     "min": 0.5,
+     "max": 0.6
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1811
+   }
+  },
+  {
+   "index": 72,
+   "design": "nested",
+   "h": 2,
+   "sd": 2,
+   "m": [
+    8,
+    10
+   ],
+   "start": false,
+   "each": false,
+   "holder": true,
+   "big": false,
+   "adj": false,
+   "one": 0,
+   "reps": 4000,
+   "refused": 52,
+   "reasons": {
+    "separation": 52
+   },
+   "interaction": {
+    "answered": 0.9473,
+    "n": 3789,
+    "reject": 0.0393
+   },
+   "contrast": {
+    "answered": 0.9953,
+    "n": 3623,
+    "reject": 0.0306
+   },
+   "family": {
+    "n": 3623,
+    "reject": 0.0306
+   },
+   "flow": {
+    "n": 3623,
+    "reject": 0.0306
+   },
+   "probit": {
+    "interaction": 0.0444,
+    "interactionN": 3870,
+    "contrast": 0.0327,
+    "contrastN": 3640
+   },
+   "leverage": {
+    "interaction": {
+     "mean": 0.5452,
+     "min": 0.5,
+     "max": 0.5556
+    },
+    "contrast": {
+     "mean": 0.5451,
+     "min": 0.5,
+     "max": 0.5556
+    }
+   },
+   "plainSandwich": {
+    "reject": 0.1437
+   }
+  }
+ ]
+}

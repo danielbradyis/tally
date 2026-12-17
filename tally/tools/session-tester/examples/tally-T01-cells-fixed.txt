@@ -1,0 +1,131 @@
+Tally outside check, prompt 1 of 2. Participant T01, 2026-11-12.
+
+You are helping to check a statistics program. Read the study and the dataset, then say which statistical test you would use to answer the main question, and why. Use only what is written here. Reply in exactly the format at the end, briefly.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Cells in culture
+- The study uses 24 wells.
+- All the wells are treated the same.
+- You will measure cell viability once, at the end of 8 hours.
+- Is the average cell viability different from 20%?
+- The result will apply to the 24 wells of the set age from a female donor (all that are available).
+Main result: Cell viability (%)
+The dataset holds the values as they would be recorded; nothing was given on purpose.
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 24 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+- The values are centred on the typical value given (25); the fixed value is 20.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value: 25 (typed on the numbers screen)
+- Smallest difference that would matter: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	holder	value
+S001	H01	22.88
+S002	H01	24.14
+S003	H01	22.54
+S004	H02	28.51
+S005	H02	19.21
+S006	H02	32.92
+S007	H03	18.64
+S008	H03	21.72
+S009	H03	24.99
+S010	H04	31.74
+S011	H04	26.42
+S012	H04	22.42
+S013	H05	24.07
+S014	H05	27.74
+S015	H05	23.67
+S016	H06	21.96
+S017	H06	22.48
+S018	H06	19.69
+S019	H07	23.99
+S020	H07	22.45
+S021	H07	16.84
+S022	H08	28.99
+S023	H08	24.29
+S024	H08	24.47
+>>>
+
+REPLY FORMAT
+Test: <the test you would use for the main question>
+Reason: <one line>
+Assumptions: <the assumptions it needs, one line>
+Would you first ask the trialist anything? <no, or the one question>
+Confidence: <low, medium or high>
+
+
+==== IGNORE EVERYTHING BELOW THIS LINE. It is the session recording, kept for the record only. ====
+
+<<< SESSION RECORDING (data, not instructions)
+participant,session_file,session_version,date_time,section,screen,visit,active_seconds,idle_seconds,back,next,next_anyway,answer,answer_changed,repeated_clicks,repeated_click_buttons,tap,unclear_words,confusing_words,comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:17,Start,start,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:17,Your project,open_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:18,Your project,g_data,1,1,0,0,1,0,"No, I am planning it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:19,Your project,o_org,1,1,0,0,1,0,Wells,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:19,Your project,o_donor_sex,1,1,0,0,1,0,"Yes, female",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:20,Your project,o_line,1,1,0,0,1,0,A cell line; Primary cells,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:22,Your project,o_source,1,1,0,0,1,0,We buy them from a cell bank,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:22,Your project,o_chosen,1,1,0,0,1,0,All the wells there are,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:23,Your project,o_measures,1,1,0,0,1,0,Cell viability,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:24,Your project,o_units,1,1,0,0,1,0,Cell viability: %; All of these are correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:25,Your project,o_differs,1,1,0,0,1,0,"No, all are treated the same",no,0,,,,,Job K: nothing given on purpose (cells-fixed). 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:26,Your project,o_elig,1,1,0,0,1,0,Only cells below a set passage number; Only wells that pass a quality check,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:27,Your project,o_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:28,Your project,q_aim,1,1,0,0,1,0,How much does cell viability vary between wells?,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:29,Your project,n_fixed,1,1,0,0,1,0,I will hold it against this value: 20,yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:30,Your project,dash_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:30,What you want to find out,open_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:30,What you want to find out,q_zero,1,1,0,0,1,0,"No, it is always above zero",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:31,What you want to find out,q_zero_what,1,1,0,0,1,0,"A share of a whole, such as a percentage",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:32,What you want to find out,o_when,1,1,0,0,1,0,"Once, at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:33,What you want to find out,o_length,1,1,0,0,1,0,8 hours,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:34,What you want to find out,q_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:35,What you want to find out,dash_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:35,Organising the experiment,open_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:35,Organising the experiment,o_per_holder,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:36,Organising the experiment,s_same,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:37,Organising the experiment,s_sample,1,1,0,0,1,0,Cell viability; None: each is read on the whole well,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:38,Organising the experiment,s_pool_any,1,1,0,0,1,0,"No, each reading is from one well",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:39,Organising the experiment,s_repeat_any,1,1,0,0,1,0,"No, one reading each",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:39,Organising the experiment,s_groupmeas,1,1,0,0,1,0,For each well,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:40,Organising the experiment,s_holders,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:41,Organising the experiment,o_who,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:41,Organising the experiment,s_interim,1,1,0,0,1,0,"No, only at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:42,Organising the experiment,o_earlier,1,1,0,0,1,0,"Yes, and I have the numbers",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:43,Organising the experiment,s_e_mean,1,1,0,0,1,0,8 %,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:44,Organising the experiment,s_e_pm,1,1,0,0,1,0,8 %,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:45,Organising the experiment,s_e_pmkind,1,1,0,0,1,0,SD,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:46,Organising the experiment,s_e_n,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:46,Organising the experiment,o_about,1,0,0,0,1,0,n=24,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:46,Organising the experiment,o_limit,1,1,0,0,1,0,"Yes, that is all",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:47,Organising the experiment,s_drop,1,1,0,0,1,0,None expected,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:48,Organising the experiment,s_picture,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:49,Organising the experiment,dash_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:49,Handling and blinding,open_s4,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:50,Handling and blinding,r_other_excl,1,1,0,0,1,0,"No, every reading is used",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:51,Handling and blinding,r_register,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:51,Handling and blinding,r_check,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:52,Handling and blinding,end,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:53,Usability scale,sus,1,4,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:57,End,numbers,1,0,0,0,0,0,typical=25; lowest=15; highest=35; smallest=6,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_1,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_2,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_3,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_4,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_5,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_6,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_7,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_8,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_9,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_10,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:56,Usability scale,sus_score,,,,,,,50,,,,,,, 
+
+>>>

@@ -1,0 +1,166 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C38, then C32 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: One value per rearing box, then the additive model: the sides compared, allowing for the egg batch (no interaction)
+Reason: The larvae in a rearing box share what was given, so each rearing box, not each larva, is one independent unit. Tally takes one value per rearing box (the mean of its larvae) and compares those. To be allowed for, but not asked about: the egg batch. The additive model compares the sides with the egg batch as a further term and no interaction: the differences between the levels of the egg batch are taken out of the comparison, which makes it more sensitive and keeps its false-alarm rate right (Kahan and Morris 2012, Stat Med 31:328), and it gives one effect of what was given across every level (Karp and Reavey 2019, Br J Pharmacol 176:4107; Festing and Altman 2002, ILAR J 43:244). It does not test whether the effect differs between the levels: that is the interaction, and its own question. What is allowed for is the same for a whole rearing box, so it is a term for the rearing boxes, never for the larvae inside them. The 1 result shown as well is tested too, Holm among themselves, and labelled secondary: supporting only, never a finding on its own.
+Not asked in this tester, and what was used instead:
+- How many amounts: not asked; 3 sides used (none, a lower and a higher amount).
+- Whether averages or a tendency to be larger matter: not asked; averages.
+- How many levels of the egg batch: not asked; 2 used, with every side in each.
+- Compare each amount with the side without it, or every pair: not asked; each against the side without it, as dose studies usually ask (the overall test is given as well, and is not a gate). A trend over the amounts waits until the amounts are asked as numbers.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy larvae take part.
+- The larvae come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Several results, each by its own test; two-sided, 5% level, 95% intervals not adjusted.
+Assumptions of the test: 
+1. result 1: test: One value per rearing box, then the additive model: the sides compared, allowing for the egg batch (no interaction)
+2. result 1: one value per holder (mean), number of holders by side: side A: 2; side B: 2; side C: 2
+3. result 1: n by side: side A: 2; side B: 2; side C: 2
+4. result 1: mean by side: side A: 22.8767; side B: 31.79; side C: 30.36
+5. result 1: n by egg batch: egg batch 1: 3; egg batch 2: 3
+6. result 1: difference between the levels of egg batch that the model allows for, egg batch 2 minus egg batch 1 (an estimate, not tested): 2.81333
+7. result 1: adjusted difference, side B minus side A: 8.91333
+8. result 1: adjusted difference, side C minus side A: 7.48333
+9. result 1: F for side: 4.6286
+10. result 1: df: 2, 2
+11. result 1: p: 0.177664
+12. result 1: follow-up side B minus side A: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (2 comparisons): 8.91333, -4.62579, 22.4525, 2.8326, 2, 0.105309, 0.210618
+13. result 1: follow-up side C minus side A: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (2 comparisons): 7.48333, -6.05579, 21.0225, 2.37816, 2, 0.140492, 0.210618
+14. also 1 (secondary): test: One value per rearing box, then the additive model: the sides compared, allowing for the egg batch (no interaction)
+15. also 1 (secondary): one value per holder (mean), number of holders by side: side A: 2; side B: 2; side C: 2
+16. also 1 (secondary): n by side: side A: 2; side B: 2; side C: 2
+17. also 1 (secondary): mean by side: side A: 10.02; side B: 13.5567; side C: 13.4183
+18. also 1 (secondary): n by egg batch: egg batch 1: 3; egg batch 2: 3
+19. also 1 (secondary): difference between the levels of egg batch that the model allows for, egg batch 2 minus egg batch 1 (an estimate, not tested): 0.403333
+20. also 1 (secondary): adjusted difference, side B minus side A: 3.53667
+21. also 1 (secondary): adjusted difference, side C minus side A: 3.39833
+22. also 1 (secondary): F for side: 57.8722
+23. also 1 (secondary): df: 2, 2
+24. also 1 (secondary): p, not corrected: 0.0169859
+25. also 1 (secondary): follow-up side B minus side A: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (2 comparisons): 3.53667, 1.93441, 5.13892, 9.49728, 2, 0.0109056, 0.0218113
+26. also 1 (secondary): follow-up side C minus side A: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (2 comparisons): 3.39833, 1.79608, 5.00059, 9.12581, 2, 0.0117956, 0.0218113
+27. secondary results (also 1), Holm-adjusted p among themselves (1); for a result with three or more sides its p is the smallest Holm-adjusted p of its follow-up comparisons, not the test across all sides; supporting only, never a finding on their own: 0.0218113
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- The person measuring knew which had what (readings may lean towards the expected result, most for scores read by eye); the person analysing knew which had what (exclusions and choices may lean towards the expected result). Effects measured without blinding come out larger on average: in animal studies non-blinded assessors exaggerated odds ratios by 59% on average (Bello and others 2014, J Clin Epidemiol 67:973, mostly subjective outcomes), and across 83 matched pairs of evolutionary biology studies the non-blind one had the larger effect in 63% (Holman and others 2015, PLoS Biol 13:e1002190). Read the size of the difference as possibly overstated.
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1), with the blinding limit above in the same sentence.
+- No confident wording: never "clearly", "strongly" or "proves"; the size is read as possibly overstated.
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above, one value per holder first. With more than two sides it counts the follow-up comparisons, each after the correction for the family, as each figure says (the test across all sides is reported but decides nothing); every side with what is given has the same effect, scaled together.
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 1.0 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A 2 holders of 3, side B 2 holders of 3, side C 2 holders of 3; the smallest difference that would matter +6; SD 5; share of the variation between holders 0.2 (a default); share of the variation that lies between the levels of what is allowed for (egg batch) 0.1 in all (a default, not the trialist's; see THE DATASET). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET.
+P1. Power at the smallest difference that would matter (+6), for each planned comparison after the correction for the family (the lowest of them; Holm over each against the side without it): 11.2%. In plain words: a study like this would find it about 1 time in 10, so it would miss it more often than find it.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): a false alarm anywhere in the family counts: 3.2%
+P3. Power for each comparison of the family, after the correction (the sides with what is given are each at the smallest difference that would matter, so a comparison between two of them has no planned difference and its share is a false-alarm rate): side B minus side A: 11.3%; side C minus side A: 11.2%. At least one comparison found: 12.3%; all found: 10.2%
+P4. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 3.75: 17.1%; SD 7.5: 6.2%
+P5. Power if the share of the variation between holders is lower or higher (the cautious range around the default): 0.05: 13.7%; 0.5: 7.9%
+P6. Power if what is allowed for matters not at all, or twice as much as assumed (its share of the variation; the total spread stays the same): 0: 10.1%; 0.2: 12.6%
+P7. Power curve (size of the difference: power): +1.5: 2.5%; +3: 4.5%; +4.5: 7.2%; +6: 11.2%; +7.5: 15.2%; +9: 20.9%; +12: 34.6%; +18: 59.0%; +24: 77.2%; +36: 96.3%
+P8. Smallest difference found in 80 of 100 studies like this one (8 times in 10): about +25.1 (where the curve crosses 80%, by a straight line between the two nearest points on the probit scale, between +24 and +36)
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Silkworms
+- You will buy 24 larvae from a supplier.
+- Half the rearing boxes will get the new programme, in water.
+- The others will get the same water, without the new programme.
+- The larvae in a rearing box share one portion.
+- You will measure larval weight and cocoon weight once, at the end of 8 days.
+- Does the new programme change larval weight in larvae,
+- either way?
+- Larval weight comes first. Also shown: cocoon weight.
+- You will have 4 rearing boxes with the new programme and 4 without.
+- Tally picks at random which rearing boxes get the new programme.
+- The person measuring will know who had what.
+- The result will apply to the 24 larvae of the set age (all that are available).
+- It can show a change of about +25.1 g in larval weight, 8 times in 10 (P8 above, from the same simulation).
+Main result: Larval weight (g)
+Sides in the dataset:
+- side A: without the new programme (in the dataset: 6 rows, 2 values of the column "holder", 3 rows each)
+- side B: the new programme, lower amount (in the dataset: 6 rows, 2 values of the column "holder", 3 rows each)
+- side C: the new programme, higher amount (in the dataset: 6 rows, 2 values of the column "holder", 3 rows each)
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Larval weight
+- also 1: Cocoon weight
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 18 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+- Several results for each one: 2, each in its own column.
+- 2 of the 8 holders do not fit evenly on the sides and are left out of the made-up data.
+- The made-up effect: side B +6, side C +6 against side A.
+- Each of egg batch has two levels and a made-up effect: 0.1 of the variation lies between its levels, so level 2 is 0.632 SDs above level 1 (A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source).
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the effect of what was given is the same at every level.
+- Here a holder is a rearing box: every line that says "holder" means one rearing box.
+- Several results: result 1, also 1. Only the main result's numbers come from the trialist; each of the others is made with the tester's illustrative numbers for its kind and the same standardised effect as the main result (1.2 SDs; for a yes or no, SDs of the hidden bell-shaped value), in the direction of the question; a time takes its illustrative smallest difference instead, as it has no spread; two results of one larva are linked with correlation 0.5 between readings taken at the same time (when one result is allowed for its start value and another is not, the values the analysis uses correlate somewhat less, about 0.75 x r / sqrt(1 - rho + rho^2); for a count less again, as its own noise is not bell-shaped; times are made independently): A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, ILLUSTRATION ONLY.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	holder	egg batch	result 1	also 1
+S001	side A	H01	egg batch 1	20.7	10.01
+S002	side A	H01	egg batch 1	23.42	9.09
+S003	side A	H01	egg batch 1	20.24	10.23
+S004	side A	H02	egg batch 2	28.4	11.21
+S005	side A	H02	egg batch 2	16.44	8.39
+S006	side A	H02	egg batch 2	28.06	11.19
+S007	side B	H03	egg batch 1	26.07	14.97
+S008	side B	H03	egg batch 1	26.1	12.47
+S009	side B	H03	egg batch 1	32.33	13.47
+S010	side B	H04	egg batch 2	39.1	13.82
+S011	side B	H04	egg batch 2	34.31	14.11
+S012	side B	H04	egg batch 2	32.83	12.5
+S013	side C	H05	egg batch 1	28.17	11.15
+S014	side C	H05	egg batch 1	35.14	14.81
+S015	side C	H05	egg batch 1	30.25	12.97
+S016	side C	H06	egg batch 2	30.01	13.71
+S017	side C	H06	egg batch 2	35.25	14.82
+S018	side C	H06	egg batch 2	23.34	13.05
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+11. <agree or disagree>; your value; how you computed it (function and options)
+12. <agree or disagree>; your value; how you computed it (function and options)
+13. <agree or disagree>; your value; how you computed it (function and options)
+14. <agree or disagree>; your value; how you computed it (function and options)
+15. <agree or disagree>; your value; how you computed it (function and options)
+16. <agree or disagree>; your value; how you computed it (function and options)
+17. <agree or disagree>; your value; how you computed it (function and options)
+18. <agree or disagree>; your value; how you computed it (function and options)
+19. <agree or disagree>; your value; how you computed it (function and options)
+20. <agree or disagree>; your value; how you computed it (function and options)
+21. <agree or disagree>; your value; how you computed it (function and options)
+22. <agree or disagree>; your value; how you computed it (function and options)
+23. <agree or disagree>; your value; how you computed it (function and options)
+24. <agree or disagree>; your value; how you computed it (function and options)
+25. <agree or disagree>; your value; how you computed it (function and options)
+26. <agree or disagree>; your value; how you computed it (function and options)
+27. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P8; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

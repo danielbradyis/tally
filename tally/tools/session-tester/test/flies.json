@@ -1,0 +1,137 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=male]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l0]"
+  ],
+  "expect": [
+   "Which genotype or stock of flies?",
+   "w1118"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=have]"
+  ],
+  "expect": [
+   "Where do the flies come from?",
+   "From our own stocks"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=climb]"
+  ],
+  "expect": [
+   "Climbing",
+   "Lifespan",
+   "Fat stores",
+   "Sleep",
+   "Eggs laid"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=mixed]"
+  ],
+  "expect": [
+   "Something added to the food",
+   "An injection or a prick"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "rotenone"
+  }
+ },
+ "o_vehicle": {
+  "tap": [
+   "[data-opt=food]"
+  ],
+  "expect": [
+   "What is rotenone mixed or dissolved in?",
+   "The fly food"
+  ]
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=u0]"
+  ],
+  "expect": [
+   "The same food with only the solvent added"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ],
+  "expect": [
+   "Will the flies be kept one to a vial, or several to a vial?"
+  ],
+  "note": "test comment on the housing question"
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 10
+  },
+  "expect": [
+   "How many flies are in each vial?"
+  ]
+ },
+ "o_reach": {
+  "tap": [
+   "[data-opt=shared]"
+  ],
+  "expect": [
+   "The flies in a vial share it"
+  ]
+ },
+ "s_place": {
+  "tap": [
+   "[data-opt=one]"
+  ],
+  "expect": [
+   "How many incubators will the flies be kept in?"
+  ]
+ },
+ "o_amounts": {
+  "tap": [
+   "[data-opt=amounts]"
+  ]
+ },
+ "__visit": [
+  "o_per_holder",
+  "o_reach",
+  "s_holders"
+ ],
+ "__never": [
+  "o_alone_why",
+  "r_leave",
+  "r3_one",
+  "h_concept"
+ ],
+ "o_age_set": {
+  "tap": [
+   "[data-opt=nd]"
+  ]
+ }
+}

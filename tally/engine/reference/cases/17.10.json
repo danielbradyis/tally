@@ -1,0 +1,31 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"17.10","name":"Procrustes"},
+ "cases": [
+  {"id":"procrustes.scaleTRUE","method":"procrustes","data":{"storedIn":"engine/multivariate/test/r_distance.json","at":"/cases/10"},"reference":{"kind":"R","tool":"R, vegan, ca","version":"R 4.3.3, vegan 2.6.4, ca 0.71.1","call":"R 4.3.3 vegan 2.6.4 ca 0.71.1","storedIn":"engine/multivariate/test/r_distance.json","at":"/cases/10"},"test":{"file":"engine/multivariate/test/distance.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":0.919887387771105,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"scale","value":0.462613064286524,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rotation.0.0","value":0.543588051109687,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rotation.0.1","value":0.839352149393073,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rotation.1.0","value":-0.839352149393073,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rotation.0.0 (2)","value":0.543588051109687,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"translation.0","value":-0.0215995860400763,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"translation.1","value":0.0368921869878041,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rmse","value":0.247640517386406,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"procrustes.scaleFALSE","method":"procrustes","data":{"storedIn":"engine/multivariate/test/r_distance.json","at":"/cases/11"},"reference":{"kind":"R","tool":"R, vegan, ca","version":"R 4.3.3, vegan 2.6.4, ca 0.71.1","call":"R 4.3.3 vegan 2.6.4 ca 0.71.1","storedIn":"engine/multivariate/test/r_distance.json","at":"/cases/11"},"test":{"file":"engine/multivariate/test/distance.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":22.785146888504,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rotation.0.0","value":0.543588051109687,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rotation.0.1","value":0.839352149393073,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rotation.1.0","value":-0.839352149393073,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rotation.0.0 (2)","value":0.543588051109687,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"translation.0","value":-0.119977489405263,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"translation.1","value":0.243920644394894,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"rmse","value":1.23248115302707,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"protest","method":"protest","data":{"storedIn":"engine/multivariate/test/r_distance.json","at":"/cases/12"},"reference":{"kind":"R","tool":"R, vegan, ca","version":"R 4.3.3, vegan 2.6.4, ca 0.71.1","call":"R 4.3.3 vegan 2.6.4 ca 0.71.1","storedIn":"engine/multivariate/test/r_distance.json","at":"/cases/12"},"test":{"file":"engine/multivariate/test/distance.test.mjs","line":59},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":0.972769116127797,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ss","value":0.053720246707945,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]}
+ ]}

@@ -1,0 +1,168 @@
+{
+ "id": "xoverrank",
+ "test": "Crossover analysis on ranks with the period as a term",
+ "family": "nonparametric",
+ "for": "Each individual had both conditions in turn and the values are scores or counts: does one condition tend to give higher values?",
+ "plain": "Each individual's change from the first to the second time is ranked, and the ranks of the two orders are compared, so a few extreme values cannot dominate and the period is allowed for.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "ordered",
+   "title": "Values that can be put in order",
+   "plain": "You can say which of two values is larger, even if the gaps between values are not equal (scores, ratings, counts, measurements)."
+  },
+  {
+   "id": "min-p",
+   "title": "Enough individuals for a small p value",
+   "plain": "Rank tests count arrangements, so with few individuals there are few arrangements, and the p value cannot go below a floor whatever the data. With 3 against 3, Mann-Whitney's smallest possible p is 0.1."
+  },
+  {
+   "id": "no-carry-over",
+   "title": "No carry-over between periods",
+   "plain": "The effect of the first condition must have worn off before the second starts; otherwise part of it is counted under the wrong condition."
+  }
+ ],
+ "notFor": "Not when the effect may last into the next period, or for groups of different units. With very few in each order no P below 0.05 can be reached.",
+ "example": {
+  "title": "Perceived exertion after hydrogen-rich water and placebo in finswimmers",
+  "question": "Does drinking hydrogen-rich water change how hard finswimmers rate the afternoon session (Borg scale 1 to 10), compared with placebo?",
+  "source": "Sládečková B, Krejčí J, Bajgar R, Botek M. Dataset for \"Hydrogen-rich water as a performance enhancing aid in national-level finswimmers: A randomized, double-blind, placebo-controlled crossover study\". Zenodo, doi:10.5281/zenodo.18184954. CC BY 4.0; the RPE of the afternoon session, from the RPE sheet (labels filled down).",
+  "licence": "CC BY 4.0",
+  "rows": "All 12 finswimmers, each rating the afternoon session after each water (Borg scale 1 to 10), in an order drawn by lot.",
+  "dataSha": "8ccd8b26a70da15786dcde3ad061a41c64d9083aaccb3af04a94b2acd61c7c62"
+ },
+ "result": {
+  "words": "Exertion did not differ significantly between placebo and hydrogen water (Hodges-Lehmann estimate of the median difference, hydrogen water minus placebo: 0.0, 95% CI −0.5 to 1.0; U = 18, P = 1.0).",
+  "head": [
+   "Water",
+   "Swimmers",
+   "Exertion, median"
+  ],
+  "rows": [
+   [
+    "placebo",
+    "12",
+    "9"
+   ],
+   [
+    "hydrogen water",
+    "12",
+    "8"
+   ],
+   [
+    "Crossover analysis on ranks with the period as a term, pair of waters",
+    "P"
+   ],
+   [
+    "placebo and hydrogen water",
+    "1.0"
+   ],
+   [
+    "Pair of waters",
+    "Exertion, typical difference (95% CI)"
+   ],
+   [
+    "hydrogen water against placebo",
+    "0 (−1 to 1)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "xoverrank",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "placebo",
+     "n": 12,
+     "mean": 8.25,
+     "sd": 1.2880570286640687,
+     "median": 9
+    },
+    {
+     "name": "hydrogen water",
+     "n": 12,
+     "mean": 8.333333333333334,
+     "sd": 0.8876253645985944,
+     "median": 8
+    }
+   ],
+   "effect": {
+    "kind": "shift",
+    "estimate": 0,
+    "ci": [
+     -0.5,
+     1
+    ],
+    "level": 0.95,
+    "achievedLevel": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "hodges_lehmann_period_differences_halved_normal"
+   },
+   "test": {
+    "statistic": "U",
+    "value": 18,
+    "method": "exact",
+    "ties": true,
+    "of": "group_2_first_larger",
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 1,
+    "shown": "1.0",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "smallest_possible_p",
+     "statistic": "p_min_two_sided_no_ties",
+     "value": 0.0021645021645021784,
+     "threshold": 0.05,
+     "outcome": "can_reach_alpha",
+     "switchesTest": false
+    },
+    {
+     "id": "carry_over",
+     "outcome": "assumed_not_tested",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "counts_only"
+   },
+   "counts": {
+    "byGroup": [
+     12,
+     12
+    ],
+    "total": 12,
+    "unit": "unit_with_every_reading",
+    "byOrder": [
+     6,
+     6
+    ],
+    "orderMeaning": [
+     "group_2_first",
+     "group_1_first"
+    ]
+   }
+  }
+ },
+ "report": {
+  "methods": "Both water conditions (placebo and hydrogen water) were given to each swimmer in turn, and exertion was compared by the Mann-Whitney test on the period differences of the two orders (Koch 1972; exact P value, two-sided, α = 0.05), with half the Hodges-Lehmann shift as the effect. Carry-over was assumed absent, not tested.",
+  "results": "Exertion did not differ significantly between placebo and hydrogen water (Hodges-Lehmann estimate of the median difference, hydrogen water minus placebo: 0.0, 95% CI −0.5 to 1.0; U = 18, P = 1.0)."
+ },
+ "figure": {
+  "file": "xoverrank.svg",
+  "legend": "Exertion of swimmers under each condition, each had in turn (n = 12 swimmers). Each dot is one swimmer; tied values sit side by side. Grey lines join the readings of each swimmer. Bold mark: median.",
+  "svgSha": "61aeed8918b31a2c2ef2151bf3819cfa12417d7bca39f7aceb678c49b0434f5c"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

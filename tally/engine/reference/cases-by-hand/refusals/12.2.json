@@ -1,0 +1,84 @@
+{
+ "format": "tally-reference-refusals/1",
+ "statistic": {
+  "id": "12.2",
+  "name": "Log-rank"
+ },
+ "refusals": [
+  {
+   "id": "q88e.logrank.all-die-together",
+   "method": "Log-rank: one event time at which every animal dies",
+   "data": {
+    "time": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "event": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "group": [
+     "a",
+     "a",
+     "a",
+     "b",
+     "b",
+     "b"
+    ]
+   },
+   "source": {
+    "tool": "R, survival",
+    "version": "survival 3.5.8, R version 4.3.3 (2024-02-29)",
+    "call": "see note",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q88-survival-ties.R",
+    "says": "Expected outcome: refusal. Tally returns { ok: false, reason: 'variance-singular' } (the hypergeometric variance is zero). R (survival 3.5.8, R version 4.3.3 (2024-02-29)) gives the error 'Lapack routine dgesv: system is exactly singular: U[1,1] = 0'. No number is compared."
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "survival",
+    "args": [
+     "logrank",
+     {
+      "time": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "event": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "group": [
+       "a",
+       "a",
+       "a",
+       "b",
+       "b",
+       "b"
+      ]
+     }
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  }
+ ]
+}

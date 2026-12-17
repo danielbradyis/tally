@@ -1,0 +1,5 @@
+Test: ANCOVA (linear model): end score ~ side + start score + sex, two-sided test of the side coefficient.
+Reason: Randomised two-group design, end reading adjusted for start (and the stated stratifier sex) is the most powerful unbiased comparison; but site is perfectly confounded with side, so the side effect cannot be separated from a site effect.
+Assumptions: Independent participants; linear, parallel start-end slopes in both sides; roughly normal residuals with equal variance; no site effect (untestable here, since every side-A person is site 1 and every side-B person is site 2).
+Would you first ask the trialist anything? Yes: are the two sides really run at different sites (as the dataset says), and if so can each site run both sides? If they are, no test can separate treatment from site, and only per-side descriptions are defensible.
+Confidence: medium

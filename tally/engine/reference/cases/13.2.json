@@ -1,0 +1,132 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"13.2","name":"r x c chi-square, G2, Fisher MC, residuals"},
+ "cases": [
+  {"id":"ffh.scipy.1","method":"fisherFreemanHalton","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/24/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 fisher_exact","storedIn":"engine/ranks/test/reference.json","at":"/cases/24"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.034965034965034975,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p (2)","value":0.034965034965034975,"tolerance":{"rel":1e-7,"abs":1e-300}}
+   ]},
+  {"id":"ffh.scipy.2","method":"fisherFreemanHalton","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/25/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 fisher_exact","storedIn":"engine/ranks/test/reference.json","at":"/cases/25"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.04885311168621127,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p (2)","value":0.04885311168621127,"tolerance":{"rel":1e-7,"abs":1e-300}}
+   ]},
+  {"id":"ffh.scipy.3","method":"fisherFreemanHalton","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/26/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 fisher_exact","storedIn":"engine/ranks/test/reference.json","at":"/cases/26"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.028571428571428567,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]},
+  {"id":"ffh.net.1","method":"ffh.net.1","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/0/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/0"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.00631196170350758,"tolerance":{"abs":6.3119617035075805e-12}},
+    {"name":"p (2)","value":0.00631196170350758,"tolerance":{"abs":6.3119617035075805e-12}}
+   ]},
+  {"id":"ffh.net.2","method":"ffh.net.2","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/1"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":4.35982891449406e-14,"tolerance":{"abs":8.719657828988119e-21}},
+    {"name":"p (2)","value":4.35982891449406e-14,"tolerance":{"abs":8.719657828988119e-21}}
+   ]},
+  {"id":"ffh.net.3","method":"ffh.net.3","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/2/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/2"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0334727849639459,"tolerance":{"abs":3.3472784963945905e-11}},
+    {"name":"p (2)","value":0.0334727849639459,"tolerance":{"abs":3.3472784963945905e-11}}
+   ]},
+  {"id":"ffh.net.4","method":"ffh.net.4","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/3/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/3"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.00341117050468337,"tolerance":{"abs":3.4111705046833704e-12}},
+    {"name":"p (2)","value":0.00341117050468337,"tolerance":{"abs":3.4111705046833704e-12}}
+   ]},
+  {"id":"ffh.net.6","method":"ffh.net.6","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/5"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.00000398389645077524,"tolerance":{"abs":3.98389645077524e-15}},
+    {"name":"p (2)","value":0.00000398389645077524,"tolerance":{"abs":3.98389645077524e-15}}
+   ]},
+  {"id":"ffh.net.7","method":"ffh.net.7","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/6/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/6"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.00365842930138194,"tolerance":{"abs":3.658429301381941e-12}}
+   ]},
+  {"id":"ffh.net.8","method":"ffh.net.8","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/7/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/7"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":6.88921968299716e-7,"tolerance":{"abs":6.88921968299716e-16}}
+   ]},
+  {"id":"ffh.net.9","method":"ffh.net.9","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/8/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/8"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.101108092690997,"tolerance":{"abs":1.01108092690997e-10}}
+   ]},
+  {"id":"ffh.net.10","method":"ffh.net.10","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/9/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/9"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.00711406350891889,"tolerance":{"abs":7.11406350891889e-12}}
+   ]},
+  {"id":"ffh.net.11","method":"ffh.net.11","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/10/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/10"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.92100492636109,"tolerance":{"abs":9.210049263610901e-10}}
+   ]},
+  {"id":"ffh.net.12","method":"ffh.net.12","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/11/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/11"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.000293897937701538,"tolerance":{"abs":2.93897937701538e-13}}
+   ]},
+  {"id":"ffh.net.13","method":"ffh.net.13","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/12/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/12"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.986676782874689,"tolerance":{"abs":9.86676782874689e-10}}
+   ]},
+  {"id":"ffh.net.14","method":"ffh.net.14","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/13/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/13"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.273551761770367,"tolerance":{"abs":2.7355176177036703e-10}}
+   ]},
+  {"id":"ffh.net.15","method":"ffh.net.15","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/14/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/14"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.830117450177682,"tolerance":{"abs":8.301174501776821e-10}}
+   ]},
+  {"id":"ffh.net.16","method":"ffh.net.16","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/15/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/15"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.764235746199539,"tolerance":{"abs":7.642357461995391e-10}}
+   ]},
+  {"id":"ffh.net.17","method":"ffh.net.17","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/16/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/16"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.541351373035853,"tolerance":{"abs":5.41351373035853e-10}}
+   ]},
+  {"id":"ffh.net.18","method":"ffh.net.18","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/17/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/17"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.038891781730951,"tolerance":{"abs":3.8891781730951003e-11}}
+   ]},
+  {"id":"ffh.net.19","method":"ffh.net.19","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/18/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/18"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.463700879316846,"tolerance":{"abs":4.63700879316846e-10}}
+   ]},
+  {"id":"ffh.net.20","method":"ffh.net.20","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/19/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/19"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.624401206164713,"tolerance":{"abs":6.24401206164713e-10}}
+   ]},
+  {"id":"ffh.net.21","method":"ffh.net.21","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/20/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/20"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.999994634142247,"tolerance":{"abs":9.99994634142247e-10}}
+   ]},
+  {"id":"ffh.net.22","method":"ffh.net.22","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/21/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/21"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.610325613560242,"tolerance":{"abs":6.10325613560242e-10}}
+   ]},
+  {"id":"ffh.net.23","method":"ffh.net.23","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/22/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/22"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.999340388757853,"tolerance":{"abs":9.993403887578531e-10}}
+   ]},
+  {"id":"ffh.net.24","method":"ffh.net.24","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/23/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/23"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.955135386320929,"tolerance":{"abs":9.55135386320929e-10}}
+   ]},
+  {"id":"ffh.net.25","method":"ffh.net.25","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/24/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/24"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.980261549884339,"tolerance":{"abs":9.80261549884339e-10}}
+   ]},
+  {"id":"ffh.net.26","method":"ffh.net.26","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/25/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/25"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.907942600067501,"tolerance":{"abs":9.079426000675011e-10}}
+   ]},
+  {"id":"ffh.net.27","method":"ffh.net.27","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/26/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/26"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":5.74740275384596e-24,"tolerance":{"abs":1.149480550769192e-30}},
+    {"name":"p (2)","value":5.74740275384596e-24,"tolerance":{"abs":1.149480550769192e-30}}
+   ]},
+  {"id":"ffh.net.28","method":"ffh.net.28","data":{"storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/27/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29) stats::fisher.test(workspace = 2e8)","storedIn":"engine/ranks/test/r_ffh.json","at":"/cases/27"},"test":{"file":"engine/ranks/test/r_ffh.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":2.40324884381361e-23,"tolerance":{"abs":4.80649768762722e-30}},
+    {"name":"p (2)","value":2.40324884381361e-23,"tolerance":{"abs":4.80649768762722e-30}}
+   ]}
+ ]}

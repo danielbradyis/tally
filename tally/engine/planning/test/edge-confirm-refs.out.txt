@@ -1,0 +1,16 @@
+delta 0.002 sd 1 power 0.8 two-sample n per side: 3924431.21503  whole n: 3924432 
+delta 0.002 sd 1 power 0.9 two-sample n per side: 5253710.66521  whole n: 5253711 
+power at n 5e6, delta 0.002 (strict): 0.885379082 
+power at whole n 3924442 and 3924441 (strict): 0.800001077724 0.800000977796 
+delta 0.0005 sd 1 power 0.8 n per side: 62790885.035  whole n: 62790886 
+paired, delta 0.002, sd (of differences) 1, power 0.8 pairs: 1962217.04806  whole n: 1962218 
+smallest change at 80% for n 5e6 per side: 0.00177187607 
+default strict = FALSE n: 3924440.82754 
+power at n 3924431 delta 0.002 : 0.79999997851256 
+power at n 3924432 delta 0.002 : 0.80000007844109 
+power at n 5253710 delta 0.002 : 0.89999996398504 
+power at n 5253711 delta 0.002 : 0.90000001812575 
+power at n 62790885 delta 5e-04 : 0.79999999978157 
+power at n 62790886 delta 5e-04 : 0.8000000060271 
+paired power at n 1962217 : 0.79999999039449 
+paired power at n 1962218 : 0.80000019025148 

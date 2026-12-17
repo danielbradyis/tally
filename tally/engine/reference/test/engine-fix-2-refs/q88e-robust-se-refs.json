@@ -1,0 +1,2180 @@
+{
+  "format": "tally-reference-cases/1",
+  "statistic": {
+    "id": "8.2",
+    "name": "HC and clustered errors"
+  },
+  "cases": [
+    {
+      "id": "Q88e.se.base.HC0.cov",
+      "method": "HC0 sandwich, no offset (exact answer): covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovHC(fit, type = \"HC0\"); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.047591138336652697,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.007120758342910539,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0022083117559293522,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.HC0.se",
+      "method": "HC0 sandwich, no offset (exact answer): standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovHC(fit, type = \"HC0\"); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.21815393266373334,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.046992677684181312,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.HC1.cov",
+      "method": "HC1 sandwich, no offset (exact answer): covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovHC(fit, type = \"HC1\"); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.05710936600398326,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.0085449100114926482,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0026499741071152193,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC1"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.HC1.se",
+      "method": "HC1 sandwich, no offset (exact answer): standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovHC(fit, type = \"HC1\"); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.23897565985677968,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.051477899210391434,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC1"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.HC2.cov",
+      "method": "HC2 sandwich, no offset (exact answer): covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovHC(fit, type = \"HC2\"); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.055954012770816144,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.009134160235560275,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0030865222046312824,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.HC2.se",
+      "method": "HC2 sandwich, no offset (exact answer): standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovHC(fit, type = \"HC2\"); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.23654600561162759,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.055556477611807632,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.HC3.cov",
+      "method": "HC3 sandwich, no offset (exact answer): covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovHC(fit, type = \"HC3\"); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.068129914807974201,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.0128829359660695,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0048917277638213762,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.HC3.se",
+      "method": "HC3 sandwich, no offset (exact answer): standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovHC(fit, type = \"HC3\"); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.26101707761748888,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.069940887639644497,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.CR0.cov",
+      "method": "cluster-robust CR0 (sandwich vcovCL type HC0, cadjust FALSE), no offset (exact answer): covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC0\", cadjust = FALSE); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.080519188264504479,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.012498073628577225,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0021259614855479274,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "sandwichDefaultHC0": {
+        "call": "sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC0\")  [cadjust = TRUE, the default; = G/(G-1) = 1.5 x this case; no Tally type gives it]",
+        "note": "exact (centred) answer",
+        "values": {
+          "var((Intercept))": 0.12077878239675673,
+          "cov((Intercept),x)": -0.018747110442865839,
+          "var(x)": 0.0031889422283218902,
+          "se((Intercept))": 0.34753241920252093,
+          "se(x)": 0.056470720097426506
+        }
+      },
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR0",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.CR0.se",
+      "method": "cluster-robust CR0 (sandwich vcovCL type HC0, cadjust FALSE), no offset (exact answer): standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC0\", cadjust = FALSE); sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.28375903204039954,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.046108149882075372,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR0",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.CR1.cov",
+      "method": "cluster-robust CR1 (sandwich vcovCL type HC1, cadjust TRUE), no offset (exact answer): covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC1\")  [cadjust = TRUE, the default]; sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.13285666063643242,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.020621821487152425,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0035078364511540788,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR1",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.base.CR1.se",
+      "method": "cluster-robust CR1 (sandwich vcovCL type HC1, cadjust TRUE), no offset (exact answer): standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x); sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC1\")  [cadjust = TRUE, the default]; sqrt(diag(.))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.36449507628558225,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.059226990900720922,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored column keeps x (default tol 1e-7). Unshifted: these are R's direct values. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR1",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.HC0.cov",
+      "method": "HC0 sandwich, x on offset 2460000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovHC(fit, type = \"HC0\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 13363854456.360708,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -5432.4540403445499,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0022083117559293522,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 8.4e-05 relative (digits lost by R itself), which is why the exact answer is the reference.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.HC0.se",
+      "method": "HC0 sandwich, x on offset 2460000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovHC(fit, type = \"HC0\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 115602.13863229654,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.046992677684181312,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 8.4e-05 relative (digits lost by R itself), which is why the exact answer is the reference.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.HC1.cov",
+      "method": "HC1 sandwich, x on offset 2460000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovHC(fit, type = \"HC1\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 16036625347.632828,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -6518.9448484134509,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0026499741071152193,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 1.9e-04 relative (digits lost by R itself), which is why the exact answer is the reference.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC1"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.HC1.se",
+      "method": "HC1 sandwich, x on offset 2460000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovHC(fit, type = \"HC1\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 126635.79804949637,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.051477899210391434,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 1.9e-04 relative (digits lost by R itself), which is why the exact answer is the reference.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC1"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.HC2.cov",
+      "method": "HC2 sandwich, x on offset 2460000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovHC(fit, type = \"HC2\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 18678442713.670982,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -7592.85375755319,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0030865222046312824,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 9.6e-04 relative (digits lost by R itself), which is why the exact answer is the reference.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.HC2.se",
+      "method": "HC2 sandwich, x on offset 2460000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovHC(fit, type = \"HC2\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 136669.09933730809,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.055556477611807632,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 9.6e-04 relative (digits lost by R itself), which is why the exact answer is the reference.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.HC3.cov",
+      "method": "HC3 sandwich, x on offset 2460000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovHC(fit, type = \"HC3\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 29602843119.654522,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -12033.66318193655,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0048917277638213762,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 1.6e-04 relative (digits lost by R itself), which is why the exact answer is the reference.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.HC3.se",
+      "method": "HC3 sandwich, x on offset 2460000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovHC(fit, type = \"HC3\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 172054.76779111507,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.069940887639644497,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 1.6e-04 relative (digits lost by R itself), which is why the exact answer is the reference.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.CR0.cov",
+      "method": "cluster-robust CR0 (sandwich vcovCL type HC0, cadjust FALSE), x on offset 2460000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC0\", cadjust = FALSE); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 12865530016.544607,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -5229.8777525215291,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0021259614855479274,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 5.9e-04 relative (digits lost by R itself), which is why the exact answer is the reference. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "sandwichDefaultHC0": {
+        "call": "sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC0\")  [cadjust = TRUE, the default; = G/(G-1) = 1.5 x this case; no Tally type gives it]",
+        "note": "exact (centred) answer",
+        "values": {
+          "var((Intercept))": 19298295024.816906,
+          "cov((Intercept),x)": -7844.8166287822924,
+          "var(x)": 0.0031889422283218902,
+          "se((Intercept))": 138918.30341901281,
+          "se(x)": 0.056470720097426506
+        }
+      },
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR0",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.CR0.se",
+      "method": "cluster-robust CR0 (sandwich vcovCL type HC0, cadjust FALSE), x on offset 2460000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC0\", cadjust = FALSE); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 113426.31976990441,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.046108149882075372,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 5.9e-04 relative (digits lost by R itself), which is why the exact answer is the reference. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR0",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.CR1.cov",
+      "method": "cluster-robust CR1 (sandwich vcovCL type HC1, cadjust TRUE), x on offset 2460000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC1\")  [cadjust = TRUE, the default]; sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 21228124527.298599,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -8629.2982916605215,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0035078364511540788,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 5.9e-04 relative (digits lost by R itself), which is why the exact answer is the reference. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR1",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.jd.CR1.se",
+      "method": "cluster-robust CR1 (sandwich vcovCL type HC1, cadjust TRUE), x on offset 2460000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 2460000]; sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC1\")  [cadjust = TRUE, the default]; sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 2460000)) (the subtraction is exact, asserted), A = rbind(c(1, -2460000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 145698.74579864647,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "se(x)",
+          "value": 0.059226990900720922,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored column keeps x (default tol 1e-7). Values are the exact answer from the unshifted fit; sandwich called directly on the stored offset column differs from it by up to 5.9e-04 relative (digits lost by R itself), which is why the exact answer is the reference. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR1",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se",
+          "se(x)": "rows.1.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.HC0.cov",
+      "method": "HC0 sandwich, x on offset 100000000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovHC(fit, type = \"HC0\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.12068006727430554,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "rank",
+          "value": 1,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only.",
+      "exactIfKept": {
+        "var((Intercept))": 22083118983445.242,
+        "cov((Intercept),x)": -220831.18271369359,
+        "var(x)": 0.0022083117559293522,
+        "se((Intercept))": 4699267.9199472377,
+        "se(x)": 0.046992677684181312
+      },
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "rank": "P.k"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.HC0.se",
+      "method": "HC0 sandwich, x on offset 100000000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovHC(fit, type = \"HC0\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.34739036727333927,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.HC1.cov",
+      "method": "HC1 sandwich, x on offset 100000000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovHC(fit, type = \"HC1\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.13165098248106061,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "rank",
+          "value": 1,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only.",
+      "exactIfKept": {
+        "var((Intercept))": 26499742780134.25,
+        "cov((Intercept),x)": -264997.41925643192,
+        "var(x)": 0.0026499741071152193,
+        "se((Intercept))": 5147790.087030963,
+        "se(x)": 0.051477899210391434
+      },
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC1"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "rank": "P.k"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.HC1.se",
+      "method": "HC1 sandwich, x on offset 100000000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovHC(fit, type = \"HC1\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.36283740501919121,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC1"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.HC2.cov",
+      "method": "HC2 sandwich, x on offset 100000000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovHC(fit, type = \"HC2\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.13165098248106064,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "rank",
+          "value": 1,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only.",
+      "exactIfKept": {
+        "var((Intercept))": 30865223873144.926,
+        "cov((Intercept),x)": -308652.22959728847,
+        "var(x)": 0.0030865222046312824,
+        "se((Intercept))": 5555647.9255929207,
+        "se(x)": 0.055556477611807632
+      },
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "rank": "P.k"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.HC2.se",
+      "method": "HC2 sandwich, x on offset 100000000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovHC(fit, type = \"HC2\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.36283740501919126,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.HC3.cov",
+      "method": "HC3 sandwich, x on offset 100000000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovHC(fit, type = \"HC3\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.14361925361570249,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "rank",
+          "value": 1,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only.",
+      "exactIfKept": {
+        "var((Intercept))": 48917280214801.023,
+        "cov((Intercept),x)": -489172.7892650736,
+        "var(x)": 0.0048917277638213762,
+        "se((Intercept))": 6994088.948161942,
+        "se(x)": 0.069940887639644497
+      },
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "rank": "P.k"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.HC3.se",
+      "method": "HC3 sandwich, x on offset 100000000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovHC(fit, type = \"HC3\"); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.3789713097527338,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only.",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.CR0.cov",
+      "method": "cluster-robust CR0 (sandwich vcovCL type HC0, cadjust FALSE), x on offset 100000000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC0\", cadjust = FALSE); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.37232801649305541,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "rank",
+          "value": 1,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "sandwichDefaultHC0": {
+        "call": "sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC0\")  [cadjust = TRUE, the default; = G/(G-1) = 1.5 x this case; no Tally type gives it]",
+        "note": "x aliased in R here; value for the intercept-only fit R keeps",
+        "values": {
+          "var((Intercept))": 0.55849202473958326
+        }
+      },
+      "exactIfKept": {
+        "var((Intercept))": 21259617355094.082,
+        "cov((Intercept),x)": -212596.16105286637,
+        "var(x)": 0.0021259614855479274,
+        "se((Intercept))": 4610815.2592675062,
+        "se(x)": 0.046108149882075372
+      },
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR0",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "rank": "P.k"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.CR0.se",
+      "method": "cluster-robust CR0 (sandwich vcovCL type HC0, cadjust FALSE), x on offset 100000000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC0\", cadjust = FALSE); sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.61018687014147999,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR0",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.CR1.cov",
+      "method": "cluster-robust CR1 (sandwich vcovCL type HC1, cadjust TRUE), x on offset 100000000: covariance",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC1\")  [cadjust = TRUE, the default]; sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.55849202473958326,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "rank",
+          "value": 1,
+          "tolerance": {
+            "abs": 0
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "exactIfKept": {
+        "var((Intercept))": 35078368635905.215,
+        "cov((Intercept),x)": -350783.66573722934,
+        "var(x)": 0.0035078364511540788,
+        "se((Intercept))": 5922699.4382549264,
+        "se(x)": 0.059226990900720922
+      },
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR1",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "rank": "P.k"
+        }
+      }
+    },
+    {
+      "id": "Q88e.se.e8.CR1.se",
+      "method": "cluster-robust CR1 (sandwich vcovCL type HC1, cadjust TRUE), x on offset 100000000: standard errors",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009],
+        "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ x)  [x as stored, offset 100000000]; sandwich::vcovCL(fit, cluster = ~cluster, type = \"HC1\")  [cadjust = TRUE, the default]; sqrt(diag(.)); exact answer: A %*% V0 %*% t(A), V0 the same call on lm(y ~ I(x - 100000000)) (the subtraction is exact, asserted), A = rbind(c(1, -100000000), c(0, 1))"
+      },
+      "expected": [
+        {
+          "name": "se((Intercept))",
+          "value": 0.74732323979626325,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: x aliased. R's lm (default tol 1e-7) drops x on the stored column (rank 1, coefficient NA; condition number of the column-scaled design 8.2e+07), so sandwich gives only the intercept's variance, of the intercept-only fit. Tally should report x aliased (rank 1; cov and se NaN for x, pReason 'aliased') and match the intercept here. The exact full-rank values, from the unshifted fit, are kept under exactIfKept for information only. Clusters: the data have no cluster column; the stated clustering is consecutive blocks of 4 rows (column 'cluster', G = 3).",
+      "test": {
+        "file": "engine/reference/test/engine-fix-2-refs.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustCoefficients",
+        "args": [
+          {
+            "response": "y",
+            "terms": ["x"]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009],
+            "cluster": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]
+          },
+          {
+            "type": "CR1",
+            "cluster": "cluster"
+          }
+        ],
+        "read": {
+          "se((Intercept))": "rows.0.se"
+        }
+      }
+    }
+  ]
+}

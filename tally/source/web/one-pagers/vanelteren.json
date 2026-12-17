@@ -1,0 +1,161 @@
+{
+ "id": "vanelteren",
+ "test": "van Elteren's stratified rank test",
+ "family": "nonparametric",
+ "for": "Do the values (scores or counts) of one group tend to be higher than the other's, once something known, such as sex, batch or day, is taken into account?",
+ "plain": "Ranks the values batch by batch, so a batch whose values are all higher does not look like an effect of the groups, then adds the batches up, giving a little more weight to the smaller ones.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "ordered",
+   "title": "Values that can be put in order",
+   "plain": "You can say which of two values is larger, even if the gaps between values are not equal (scores, ratings, counts, measurements)."
+  },
+  {
+   "id": "no-interaction",
+   "title": "The same effect at every level of what is allowed for",
+   "plain": "The groups differ by about the same amount in each batch, each sex or each day. If one batch shows the opposite, the average difference can mislead."
+  }
+ ],
+ "notFor": "Not for measurements where the mean makes sense and the spread is similar (use the additive model), and not when the effect may go opposite ways in different strata.",
+ "example": {
+  "title": "Chronic diseases in women and men, by age band",
+  "question": "Do men have more chronic diseases than women, once age is taken into account?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 5,000-person sample. Patel et al. 2016, Zenodo 4998455.",
+  "licence": "CC0",
+  "rows": "Every 10th adult (20 years or older) in the 5,000-person sample with the value, at most 400. These are survey data: the groups were not given anything, so the result describes them and says nothing of cause.",
+  "dataSha": "3993897c61852a9dfd26f1ff190152f289c2d32f842baf03592860903e3a9fec"
+ },
+ "result": {
+  "words": "Chronic disease count did not differ significantly between the female and male groups, in a stratified analysis with 3 strata (probability of a higher value in male: 0.45, 95% CI 0.38 to 0.53; van Elteren's test: χ²(1) = 2.60, P = 0.11).",
+  "head": [
+   "Sex",
+   "n",
+   "Median"
+  ],
+  "rows": [
+   [
+    "female",
+    "129",
+    "0"
+   ],
+   [
+    "male",
+    "119",
+    "0"
+   ],
+   [
+    "Estimate",
+    "Value"
+   ],
+   [
+    "Probability that a value in male is higher than one in female, inside a stratum",
+    "0.45 (95% CI 0.38 to 0.53)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "vanelteren3",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "female",
+     "n": 129,
+     "median": 0
+    },
+    {
+     "name": "male",
+     "n": 119,
+     "median": 0
+    }
+   ],
+   "strata": [
+    {
+     "key": "60 or over",
+     "n": 76,
+     "used": true
+    },
+    {
+     "key": "20 to 39",
+     "n": 92,
+     "used": true
+    },
+    {
+     "key": "40 to 59",
+     "n": 80,
+     "used": true
+    }
+   ],
+   "effect": {
+    "kind": "probability_of_superiority",
+    "measure": "van_elteren_weighted",
+    "estimate": 0.4511392348320974,
+    "ci": [
+     0.37966386142976266,
+     0.5251296925307916
+    ],
+    "level": 0.95,
+    "of": [
+     "male",
+     "female"
+    ],
+    "method": "weights_1_over_n_plus_1",
+    "interval": {
+     "method": "strat_n5_bm",
+     "se": 0.03004159947717869,
+     "kappa": 1,
+     "df": 182.83544515452806
+    }
+   },
+   "test": {
+    "statistic": "chi2",
+    "value": 2.595029527189568,
+    "df": 1,
+    "sided": null,
+    "alpha": 0.05,
+    "p": 0.10719944166060585,
+    "shown": "0.11",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "resultClassBasis": "p",
+   "checks": [
+    {
+     "id": "strata_used",
+     "method": "count",
+     "on": "strata",
+     "value": 3,
+     "of": 3,
+     "outcome": "ok",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   },
+   "counts": {
+    "byGroup": [
+     129,
+     119
+    ],
+    "total": 248,
+    "strata": 3
+   }
+  }
+ },
+ "report": {
+  "methods": "Chronic disease count was compared between the sex groups female and male inside each age band with van Elteren's stratified rank test (two-sided, α = 0.05), with the weighted probability of a higher value and its 95% interval.",
+  "results": "Chronic disease count did not differ significantly between the female and male groups, in a stratified analysis with 3 strata (probability of a higher value in male: 0.45, 95% CI 0.38 to 0.53; van Elteren's test: χ²(1) = 2.60, P = 0.11)."
+ },
+ "figure": {
+  "file": "vanelteren.svg",
+  "legend": "chronic disease count of each person by group (female n = 129, male n = 119), over all 3 strata; the line is the median. The test compares the groups inside each stratum.",
+  "svgSha": "a23dce3e81412294fb218933027be74850201ccb736911df0ff92528ba6d6f21"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

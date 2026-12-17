@@ -1,0 +1,125 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C16 (individual, period and condition) ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: Linear model with the individual, the period and the condition (F test for the condition)
+Reason: Each one had every condition, one after the other. The model with the individual, the period and the condition compares the conditions within each one, and allows for the period, so a drift over the periods is not taken for an effect (Jones and Kenward 2014, Design and Analysis of Cross-Over Trials; Senn 2002, Cross-over Trials in Clinical Research). The F test for the condition is adjusted for the individual and the period. Checked against statsmodels OLS, which fits the same least squares as R lm (the fact register, A1, named R; agreed by two independent subagents, 12 November 2026).
+Cautions: To be allowed for: sex. Each one is set against itself, so anything that stays the same for one participant (its sex, where it came from) cancels out and needs no term; anything that changes between its readings (the day, the person measuring) is not allowed for. No carry-over is assumed: what one condition does is gone before the next begins (a washout long enough). It is not tested (Senn 2002: design it out).
+Not asked in this tester, and what was used instead:
+- How many amounts: not asked; 3 conditions in turn used. The order: not asked; taken as drawn by lot for each one from the six orders of a Williams square, so every condition comes equally often in each period and after each other condition.
+- Whether averages or a tendency to be larger matter: not asked; averages.
+- Follow-up comparisons between the conditions given in turn: not built in this tester (job N); the overall test only.
+SEX AND GENDER (what the trialist chose, the wording with its source, and Tally's rules; nothing here is a test)
+- The study needs: sex.
+- Age of those who answer: 16 or 17 and over. The bands are practice read from large studies (sex only below about 11; an optional gender question with "not sure" from about 11 to 15; adult wording from 16 or 17), not a rule: no authority sets a minimum age.
+- Wording chosen for the form: The US National Academies two questions (2022). Sex: "What sex were you assigned at birth, on your original birth certificate?" Female; Male; (Don’t know); (Prefer not to answer). Gender: "What is your current gender? [Mark only one]" Female; Male; Transgender; "[If respondent is AIAN:] Two-Spirit"; "I use a different term: [free text]"; (Don’t know); (Prefer not to answer). The brackets are printed so in the source, which does not say in the pages read what they mean on a form people fill in themselves. Two-Spirit is offered only to American Indian or Alaska Native respondents, in automated collection where race is asked first. Source: NASEM 2022, Measuring Sex, Gender Identity, and Sexual Orientation, Recommendation 4 (Summary and chapter 6) (https://www.nationalacademies.org/read/26424/chapter/2; checked word for word on 11 November 2026). Who objects: The Sullivan review calls "sex assigned at birth" inaccurate, and since 2025 US federal agency forms that require sex "shall not request gender identity" (Executive Order 14168). Sources change: compare again with the source on the day the form is printed.
+- Tally takes no side between the wordings. Sex and gender are never one combined question; the definition is printed beside the question; a gender or trans question is voluntary.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy participants take part.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Linear model with the individual, the period and the condition (F test for the condition); two-sided, 5% level, 95% intervals.
+Assumptions of the test: Every one had every condition once; no carry-over from one period to the next; the readings roughly bell-shaped around the model, equally spread.
+1. individuals: 24
+2. periods: 3
+3. mean by condition: side A: 25.795; side B: 28.1042; side C: 26.3917
+4. F for condition (adjusted for individual and period): 2.98185
+5. df: 2, 44
+6. p: 0.0610319
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- The person measuring knew which had what (readings may lean towards the expected result, most for scores read by eye); the person analysing knew which had what (exclusions and choices may lean towards the expected result); the participants themselves knew which had what (expectations may change what they do or report). Effects measured without blinding come out larger on average: in animal studies non-blinded assessors exaggerated odds ratios by 59% on average (Bello and others 2014, J Clin Epidemiol 67:973, mostly subjective outcomes), and across 83 matched pairs of evolutionary biology studies the non-blind one had the larger effect in 63% (Holman and others 2015, PLoS Biol 13:e1002190). Read the size of the difference as possibly overstated.
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1), with the blinding limit above in the same sentence.
+- No confident wording: never "clearly", "strongly" or "proves"; the size is read as possibly overstated.
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above. With more than two sides it is the p value of the test across all sides, and every side's effect is scaled together; sizes below are those of the last side.
+Runs: 300 made-up studies per figure (fewer than 1000: the test is slow at this size, and the first studies were timed to aim the whole job at about 20 seconds; a slow case can take up to about 40). Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 2.9 percentage points on P1, and at most 2.9 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A n 24, side B n 24, side C n 24 (the same ones under all); the smallest difference that would matter +2; SD 5; how closely two readings of one follow each other 0.5 (a default). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET.
+P1. Power at the smallest difference that would matter (+2): 49.0%. In plain words: a study like this would find it about 5 times in 10, so it would miss it more often than find it.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): 6.3%
+P3. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 3.75: 73.7%; SD 7.5: 22.7%
+P4. Power if two readings of one follow each other less or more closely (the cautious range around the default): 0.2: 32.3%; 0.9: 100.0%
+P5. Power if the second reading of each is half an SD higher than the first would be (a period effect; the analysis has the period as a term): 49.0%
+P6. Power curve (size of the difference: power): +0.5: 9.3%; +1: 16.7%; +1.5: 30.0%; +2: 49.0%; +2.5: 68.0%; +3: 83.7%; +4: 97.3%
+P7. Smallest difference found in 80 of 100 studies like this one (8 times in 10): about +2.86 (where the curve crosses 80%, by a straight line between the two nearest points on the probit scale, between +2.5 and +3)
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 300 studies each: about 5.3 percentage points near 5%, at most 12.2 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (3.8 points with 300 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Psychology experiment
+- The study uses 24 participants.
+- Half are female and half male, 12 of each.
+- Each will take part one at a time.
+- Each participant will have the new programme at one time and go without it at another.
+- You will measure reaction time once, at the end.
+- Does the new programme change reaction time in participants,
+- either way?
+- Sex is taken into account.
+- Each participant is set against itself: 24 participants, each with and without the new programme.
+- The person measuring will know who had what.
+- The result will apply to the 24 participants of the set age (all that are available).
+- It can show a change of about +2.86 ms in reaction time, 8 times in 10 (P7 above, from the same simulation).
+Main result: Reaction time (ms)
+Sides in the dataset:
+- side A: without the new programme
+- side B: the new programme, lower amount
+- side C: the new programme, higher amount
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 24 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Each one has every condition, one after the other, in one of the six orders of a Williams square (column order); one reading under each. How closely the readings of one follow each other: 0.5 (a default). No period effect and no carry-over are made up.
+- The made-up effect: side B +2, side C +2 against side A. Nothing else has an effect.
+- Yes or no: drawn from a hidden bell-shaped value below a cut-off.
+- No period effect is made up in the dataset (the second reading is no higher or lower than the first would be); the power is also given with one of half an SD.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 2 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	order	sex	side A	side B	side C
+S001	side A, side B, side C	female	21.71	24.7	23.44
+S002	side B, side C, side A	male	25.94	20.58	31.42
+S003	side C, side A, side B	male	18.58	23.02	25.61
+S004	side A, side C, side B	female	31.03	28.82	25.66
+S005	side B, side A, side C	female	24.86	29.76	26.54
+S006	side C, side B, side A	male	23.07	25.49	23.28
+S007	side A, side B, side C	male	23.82	24.61	20.17
+S008	side B, side C, side A	female	26.14	24.43	24.57
+S009	side C, side A, side B	female	34.67	35.84	32.13
+S010	side A, side C, side B	male	22.55	29.33	24.63
+S011	side B, side A, side C	male	19.72	28.69	26.01
+S012	side C, side B, side A	female	38.66	34.16	33.15
+S013	side A, side B, side C	female	22.16	22.55	17.95
+S014	side B, side C, side A	male	19.77	25.26	14.42
+S015	side C, side A, side B	male	26.61	21.24	22.25
+S016	side A, side C, side B	female	31.81	36	31.44
+S017	side B, side A, side C	female	30.45	27.55	25.21
+S018	side C, side B, side A	male	36.11	31.52	42.04
+S019	side A, side B, side C	male	20.13	28.4	24.5
+S020	side B, side C, side A	female	19.9	28.56	30.43
+S021	side C, side A, side B	female	23.8	30.12	26.33
+S022	side A, side C, side B	male	23.76	33.04	25.31
+S023	side B, side A, side C	male	30.19	37.09	33.96
+S024	side C, side B, side A	female	23.64	23.74	22.95
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P7; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

@@ -1,0 +1,11 @@
+{
+  "kind": "plan",
+  "recordId": "TLY-20261118-0001",
+  "title": "Sample plan for the seal tests (not a real study)",
+  "question": "Does treatment A change wing length?",
+  "groups": ["control", "treatment A"],
+  "unit": "one fly",
+  "perGroup": 12,
+  "alpha": 0.05,
+  "notes": "Zażółć gęślą jaźń; µm; \"quoted\"\ttab"
+}

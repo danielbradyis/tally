@@ -1,0 +1,5 @@
+Test: One-way analysis of variance on the rearing-box means of larval weight (3 sides x 2 boxes), equivalent to a linear mixed model with rearing box as a random effect; if the question is strictly programme vs none, a Welch/Student t-test on box means (side A vs sides B and C pooled, or each dose vs A with a multiplicity adjustment).
+Reason: Larvae in a box share one portion, so the box is the experimental unit and the 3 larvae per box are subsamples; analysing larvae as independent would be pseudoreplication.
+Assumptions: Box means independent, roughly normal, equal variance across sides; random allocation of boxes; egg batch (1 vs 2, balanced across sides) ignored or entered as a block.
+Would you first ask the trialist anything? Yes: the study describes two arms of 4 boxes each, but the dataset has three sides (no programme, lower and higher amount) with 2 boxes each; which comparison is the main question?
+Confidence: medium

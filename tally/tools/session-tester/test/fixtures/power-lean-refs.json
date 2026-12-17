@@ -1,0 +1,10 @@
+{
+  "about": "Job Y (12 November 2026): an independent NumPy/SciPy simulation of the power model stated in the education, education-places, sports-mixed and mice-m prompts, written from the prompt text only (test/make_lean_refs.py, python make_lean_refs.py 200000; NumPy default_rng seeds 20261112 and 987654321, 200,000 runs each, pooled here: 400,000 runs). power: p below 0.05 two-sided with the estimate in the effect's direction; null: p below 0.05 in either direction.",
+  "runs": 400000,
+  "cases": [
+    { "pack": "education", "H": 4, "per": 3, "icc": 0.25, "power": 0.53695, "null": 0.04095, "published": 0.567 },
+    { "pack": "education-places", "H": 3, "per": 4, "icc": 0.05, "power": 0.52725, "null": 0.0349, "published": 0.553 },
+    { "pack": "sports-mixed", "H": 4, "per": 3, "icc": 0.2, "power": 0.5621, "null": 0.041, "published": 0.603 },
+    { "pack": "mice-m", "H": 6, "per": 4, "icc": 0.2, "power": 0.8106, "null": 0.0493, "published": 0.827 }
+  ]
+}

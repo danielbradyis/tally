@@ -1,0 +1,347 @@
+{
+"meta": {
+"made": "2026-11-19",
+"statsmodels": "0.15.0"
+},
+"cases": [
+{
+"id": "pois.p.1",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 2,
+"rate2": 3,
+"n1": 40
+}
+],
+"expect": {
+"power": 0.8021105462217898
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), two-sided"
+},
+{
+"id": "pois.p.1.one",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 2,
+"rate2": 3,
+"n1": 40,
+"sides": 1
+}
+],
+"expect": {
+"power": 0.8778469577727934
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), one-sided in the direction of the effect"
+},
+{
+"id": "pois.p.2",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 1,
+"rate2": 1.5,
+"n1": 40,
+"exposure": 2
+}
+],
+"expect": {
+"power": 0.8021105462217898
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), two-sided"
+},
+{
+"id": "pois.p.2.one",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 1,
+"rate2": 1.5,
+"n1": 40,
+"exposure": 2,
+"sides": 1
+}
+],
+"expect": {
+"power": 0.8778469577727934
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), one-sided in the direction of the effect"
+},
+{
+"id": "pois.p.3",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 1,
+"rate2": 0.6,
+"n1": 30,
+"n2": 60,
+"exposure": 1.5
+}
+],
+"expect": {
+"power": 0.7159489107335039
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), two-sided"
+},
+{
+"id": "pois.p.3.one",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 1,
+"rate2": 0.6,
+"n1": 30,
+"n2": 60,
+"exposure": 1.5,
+"sides": 1
+}
+],
+"expect": {
+"power": 0.8121773959533571
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), one-sided in the direction of the effect"
+},
+{
+"id": "pois.p.4",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 0.5,
+"rate2": 0.8,
+"n1": 50,
+"dispersion": 1.5
+}
+],
+"expect": {
+"power": 0.3249103123987034
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), two-sided"
+},
+{
+"id": "pois.p.4.one",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 0.5,
+"rate2": 0.8,
+"n1": 50,
+"dispersion": 1.5,
+"sides": 1
+}
+],
+"expect": {
+"power": 0.44447326106446916
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), one-sided in the direction of the effect"
+},
+{
+"id": "pois.p.5",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 4,
+"rate2": 2.5,
+"n1": 12,
+"n2": 18
+}
+],
+"expect": {
+"power": 0.6198791389109679
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), two-sided"
+},
+{
+"id": "pois.p.5.one",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 4,
+"rate2": 2.5,
+"n1": 12,
+"n2": 18,
+"sides": 1
+}
+],
+"expect": {
+"power": 0.7324508851933627
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), one-sided in the direction of the effect"
+},
+{
+"id": "pois.p.6",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 0.1,
+"rate2": 0.05,
+"n1": 400,
+"exposure": 3
+}
+],
+"expect": {
+"power": 0.9923222391114969
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), two-sided"
+},
+{
+"id": "pois.p.6.one",
+"fn": "poissonRatesPower",
+"args": [
+{
+"rate1": 0.1,
+"rate2": 0.05,
+"n1": 400,
+"exposure": 3,
+"sides": 1
+}
+],
+"expect": {
+"power": 0.9969186256714847
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep(method_var=alt), one-sided in the direction of the effect"
+},
+{
+"id": "pois.n.1",
+"fn": "poissonRatesN",
+"args": [
+{
+"rate1": 2,
+"rate2": 3
+}
+],
+"expect": {
+"n1": 40,
+"n2": 40,
+"power": 0.8021105462217898
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep, smallest whole n1 reaching the target"
+},
+{
+"id": "pois.n.2",
+"fn": "poissonRatesN",
+"args": [
+{
+"rate1": 1,
+"rate2": 0.6,
+"allocation": 2,
+"exposure": 1.5
+}
+],
+"expect": {
+"n1": 37,
+"n2": 74,
+"power": 0.8025140627284039
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep, smallest whole n1 reaching the target"
+},
+{
+"id": "pois.n.3",
+"fn": "poissonRatesN",
+"args": [
+{
+"rate1": 0.5,
+"rate2": 0.8,
+"dispersion": 1.5,
+"power": 0.9
+}
+],
+"expect": {
+"n1": 232,
+"n2": 232,
+"power": 0.9001438474280875
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep, smallest whole n1 reaching the target"
+},
+{
+"id": "pois.n.4",
+"fn": "poissonRatesN",
+"args": [
+{
+"rate1": 1,
+"rate2": 0.633,
+"allocation": 1.5
+}
+],
+"expect": {
+"n1": 77,
+"n2": 116,
+"power": 0.800533212965143
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep, smallest whole n1 reaching the target"
+},
+{
+"id": "pois.n.5",
+"fn": "poissonRatesN",
+"args": [
+{
+"rate1": 2,
+"rate2": 2.9,
+"allocation": 0.7,
+"exposure": 1.3
+}
+],
+"expect": {
+"n1": 43,
+"n2": 31,
+"power": 0.801978880596177
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep, smallest whole n1 reaching the target"
+},
+{
+"id": "pois.n.6",
+"fn": "poissonRatesN",
+"args": [
+{
+"rate1": 1,
+"rate2": 0.3,
+"allocation": 0.05
+}
+],
+"expect": {
+"n1": 361,
+"n2": 19,
+"power": 0.8138187369109343
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep, smallest whole n1 reaching the target"
+},
+{
+"id": "pois.n.7",
+"fn": "poissonRatesN",
+"args": [
+{
+"rate1": 1,
+"rate2": 0.3,
+"allocation": 0.05,
+"power": 0.9
+}
+],
+"expect": {
+"n1": 481,
+"n2": 25,
+"power": 0.9052133847271927
+},
+"tol": 1e-09,
+"source": "statsmodels power_poisson_ratio_2indep, smallest whole n1 reaching the target"
+}
+]
+}

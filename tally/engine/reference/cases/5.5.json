@@ -1,0 +1,61 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"5.5","name":"Benjamini-Hochberg, only for a family sealed as screening"},
+ "cases": [
+  {"id":"bh1995.fdr_bh","method":"fdr_bh","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/5"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/5"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.3","value":0.035625,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.06385714285714286,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.07650000000000001,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.9","value":0.48600000000000004,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.10","value":0.5811818181818182,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.7148749999999999,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.12","value":0.7532307692307693,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.13","value":0.8132142857142857,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"uniform20.fdr_bh","method":"fdr_bh","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/16"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/16"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.9453515789473684,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.23137999999999997,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.2","value":0.8096285714285715,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.9440033333333333,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.88215875,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"mixed30.fdr_bh","method":"fdr_bh","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/27"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/27"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.1254157125,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.04227468,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.4","value":0.0023443500000000003,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.13315836,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.053695071428571425,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.2596602923076923,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.9430312392857143,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.12","value":0.8822172782608696,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.13","value":0.9411761076923078,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.14","value":0.9195251519999998,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.16","value":0.5771361166666666,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.17","value":0.45776950588235293,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.20","value":0.8180687454545456,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.23","value":0.7663523684210527,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.24","value":0.2997076928571429,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.25","value":0.40338982,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.27","value":0.047925499999999996,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"ties.fdr_bh","method":"fdr_bh","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/38"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/38"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.5","value":0.060000000000000005,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"zeros_ones.fdr_bh","method":"fdr_bh","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/49"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/49"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.3","value":0.30000000000000004,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"small_many.fdr_bh","method":"fdr_bh","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/82"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/82"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.02778020232,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.0034626997714285713,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.00196806648,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.0197291524,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.6","value":0.000904246,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.06525415778181819,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.9","value":1.2600000000000002e-8,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.018003234450000002,"tolerance":{"abs":1e-12}}
+   ]}
+ ]}

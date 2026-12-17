@@ -1,0 +1,163 @@
+{
+ "id": "pearson",
+ "test": "Pearson's correlation",
+ "family": "parametric",
+ "for": "How strongly do two measurements rise or fall together in a straight line? Gives r with a 95% confidence interval and the fitted line.",
+ "plain": "Measures how closely the points follow a straight line, from −1 (perfect downhill) through 0 (no line) to +1 (perfect uphill).",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "linear",
+   "title": "A straight-line relationship",
+   "plain": "The points follow a straight line rather than a curve."
+  },
+  {
+   "id": "normal-pairs",
+   "title": "Cloud of points roughly oval",
+   "plain": "The cloud of points is roughly oval, with no long tails or isolated points. Each measurement on its own looking bell-shaped is a partial check only."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  }
+ ],
+ "notFor": "Not for curved relationships, a few extreme points, or the same unit counted several times. A correlation does not show that one measurement causes the other.",
+ "example": {
+  "title": "Tibia length and calf muscle weight in mice",
+  "question": "Do mice with a longer tibia have a heavier gastrocnemius muscle?",
+  "source": "Parker et al. 2016, outbred CFW male mice, 40 of 1,219. Dryad 10.5061/dryad.2rs41 (Zenodo 4940972), CC0.",
+  "licence": "CC0",
+  "rows": "Males not flagged discard or mixup with both values, every 25th, the first 40 (tools/build-field-examples.mjs).",
+  "dataSha": "239f09c1c4d9e2202a7e32bfb040c574088664eab86b257efe05ce0bf2795f16"
+ },
+ "result": {
+  "words": "Tibia length and gastrocnemius weight were not significantly correlated (Pearson r = 0.29, 95% CI −0.02 to 0.55, t(38) = 1.90, two-sided P = 0.066). Forty complete pairs were analysed.",
+  "head": [
+   "Measurement",
+   "Mean",
+   "SD"
+  ],
+  "rows": [
+   [
+    "Tibia length (mm)",
+    "18.29",
+    "0.47"
+   ],
+   [
+    "Gastrocnemius weight (mg)",
+    "146.07",
+    "18.54"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "pearson",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "Tibia length (mm)",
+     "n": 40,
+     "mean": 18.2865,
+     "sd": 0.47431759348265745,
+     "median": 18.25
+    },
+    {
+     "name": "Gastrocnemius weight (mg)",
+     "n": 40,
+     "mean": 146.075,
+     "sd": 18.535451133380835,
+     "median": 146.9
+    }
+   ],
+   "effect": {
+    "kind": "correlation",
+    "estimate": 0.2940086791131578,
+    "ci": [
+     -0.01926509122016895,
+     0.5547137625757005
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "pearson_fisher_z"
+   },
+   "standardised": {
+    "kind": "r_squared",
+    "estimate": 0.0864411033938638
+   },
+   "test": {
+    "statistic": "t",
+    "value": 1.8961979538336327,
+    "df": 38,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "exact_t",
+    "p": 0.06555634869628,
+    "shown": "0.066",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "residuals_of_line_of_second_on_first",
+     "statistic": "W",
+     "value": 0.9464313328173515,
+     "p": 0.057194099360876716,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 40,
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "pairs": 40,
+    "lostPairs": 0,
+    "total": 40
+   },
+   "sensitivity": {
+    "id": "spearman",
+    "basis": "ranks_fixed_in_advance",
+    "result": {
+     "effect": {
+      "kind": "correlation",
+      "estimate": 0.2841122422414011,
+      "level": 0.95,
+      "method": "spearman_bonett_wright"
+     },
+     "test": {
+      "statistic": "rho",
+      "value": 0.2841122422414011,
+      "df": 38,
+      "sided": "two",
+      "alpha": 0.05,
+      "method": "t_approximation",
+      "p": 0.07561424614921733,
+      "shown": "0.076",
+      "belowFloor": false
+     },
+     "resultClass": "C0_inconclusive"
+    },
+    "sameClass": true
+   }
+  }
+ },
+ "report": {
+  "methods": "The association between Tibia length and Gastrocnemius weight was assessed with Pearson's correlation (two-sided, α = 0.05), with a 95% confidence interval from Fisher's z.",
+  "results": "Tibia length and gastrocnemius weight were not significantly correlated (Pearson r = 0.29, 95% CI −0.02 to 0.55, t(38) = 1.90, two-sided P = 0.066). Forty complete pairs were analysed."
+ },
+ "figure": {
+  "file": "pearson.svg",
+  "legend": "Gastrocnemius weight (mg) against tibia length (mm) (n = 40 mice). Each dot is one mouse.",
+  "svgSha": "ee45f84ea21234c6f46d1f04b8a91db6cc3de157c22063f244b352c6dc0b9394"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

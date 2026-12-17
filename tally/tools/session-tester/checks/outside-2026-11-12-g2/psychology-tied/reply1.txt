@@ -1,0 +1,5 @@
+Test: Linear regression (ANCOVA-style) of the rating on group (new programme vs not) plus sex, two-sided test of the group coefficient; equivalently a two-sample t-test stratified/adjusted for sex.
+Reason: Randomised two-arm between-participants comparison of one continuous rating, with sex balanced 6:6 per arm and stated to be taken into account, so adjusting for sex is the pre-specified analysis.
+Assumptions: Independent participants, roughly normal residuals with similar spread in both groups (Welch or robust SEs if not), additive effects of group and sex.
+Would you first ask the trialist anything? Yes: the dataset has every side A participant at site 1 and every side B participant at site 2, but the study describes a single randomised experiment with no sites; is the site column real (which would fully confound site with the programme and rule out a comparison) or an artefact to be ignored?
+Confidence: medium

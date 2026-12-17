@@ -1,0 +1,5 @@
+Test: Two-way ANOVA (linear model) of body weight on food (new vs usual) and sex, with the food x sex interaction; the main question is the food term, two-sided, and the interaction answers the second question.
+Reason: Sex is a known large source of body-weight variation and is balanced 6/6 within each food group, so including it removes that variation and lets the study test whether the food acts differently in females and males.
+Assumptions: Mice independent (housed singly, one measurement each), residuals roughly normal with similar spread across the four food x sex groups, random allocation.
+Would you first ask the trialist anything? Yes: "measured once, at the end for 8 days" is unclear; is body weight one measurement at day 8, or several over the 8 days?
+Confidence: medium

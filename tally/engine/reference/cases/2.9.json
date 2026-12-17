@@ -1,0 +1,34 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.9","name":"Nested t, nested one-way"},
+ "cases": [
+  {"id":"G1.nested.kr.1","method":"nestedT; Unequal cells per animal: the aggregated route (Welch on animal means) and the mixed route differ. mix.seAdj is the Kenward-Roger adjusted SE. kr.F is a 1-df F (t squared).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-mixed.json","at":"/cases/2/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"Oscail NumPy/SciPy code from the published formulas (REML by Newton on the exact score; Kenward-Roger 1997 with expected information; Satterthwaite with observed REML information)","storedIn":"docs/research/2026-11-16 R reference values/refs-mixed.json","at":"/cases/2"},"test":{"file":"engine/mixed/test/mixed.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mix.diff","value":1.2846241045078823,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"mix.varAnimal","value":0.11344481516895312,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"mix.varResid","value":0.032671674810244584,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"mix.se","value":0.2484536978699634,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"mix.seAdj","value":0.24855933101481184,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"kr.F","value":26.711113384783413,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"kr.ddf","value":5.987999102713155,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"kr.p","value":0.002090462268495733,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"sat.t","value":5.170476895780531,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"sat.ddf","value":6.005952453176967,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"sat.p","value":0.0020672719230143363,"tolerance":{"rel":0.000001,"abs":0}}
+   ]},
+  {"id":"G1.nested.mixed.kr","method":"nestedT; the inputs of G1.nested.mixed (balanced); adds the Kenward-Roger adjusted SE the spec asks for (TA-E-6). Balanced, so KR and Satterthwaite df equal 4.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/0/args"},"reference":{"kind":"independent code","tool":"code written for the check (NumPy); no library routine is named","version":"NumPy 2.5.5","call":"NumPy 2.5.5 (formula coded here): REML by Fisher scoring; Kenward-Roger and Satterthwaite from their papers","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/0"},"test":{"file":"engine/mixed/test/mixed.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"b0","value":5.316666666666665,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"btrt","value":1.2750000000000001,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"se.b0","value":0.34500402574140804,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"se.btrt","value":0.48790937227681563,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"krSE.b0","value":0.3450040257414081,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"krSE.btrt","value":0.4879093722768157,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"var.animal","value":0.3405208333333345,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"var.resid","value":0.06624999999999996,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"trt.krF","value":6.828763127187844,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"trt.krDdf","value":4.000000000000007,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"trt.krP","value":0.0592211838494753,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"trt.satT","value":2.6131902202457145,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"trt.satDf","value":4.0000000000000115,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"trt.satP","value":0.05922118384947523,"tolerance":{"rel":0.000001,"abs":0}}
+   ]}
+ ]}

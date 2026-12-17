@@ -1,0 +1,471 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l0]",
+   "[data-opt=l1]",
+   "[data-opt=l2]"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=buy]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=avail]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=bw]",
+   "[data-opt=glu]"
+  ]
+ },
+ "q_main": {
+  "tap": [
+   "[data-opt=bw]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=food]"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "high-fat diet"
+  }
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=u0]"
+  ]
+ },
+ "o_amounts": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=age]",
+   "[data-opt=healthy]"
+  ]
+ },
+ "o_summary": {
+  "note": "test comment on the read-back",
+  "tap": "[data-opt=right]"
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_bw]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=weekly]"
+  ]
+ },
+ "o_length": {
+  "fill": {
+   "#n-in": 8
+  },
+  "tap": "[data-unit=weeks]"
+ },
+ "q_allow": {
+  "tap": [
+   "[data-opt=age]",
+   "[data-opt=sex]"
+  ]
+ },
+ "q_allow_age": {
+  "tap": [
+   "[data-opt=rec]"
+  ]
+ },
+ "q_second": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "q_sex": {
+  "tap": [
+   "[data-opt=allow]"
+  ]
+ },
+ "q_line": {
+  "tap": [
+   "[data-opt=allow]"
+  ]
+ },
+ "q_dir": {
+  "tap": [
+   "[data-opt=either]"
+  ]
+ },
+ "q_summary": {
+  "tap": "[data-opt=right]"
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ]
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 4
+  }
+ },
+ "o_reach": {
+  "tap": [
+   "[data-opt=shared]"
+  ]
+ },
+ "s_sample": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_parent": {
+  "tap": [
+   "[data-opt=self]"
+  ]
+ },
+ "s_groupmeas": {
+  "tap": [
+   "[data-opt=each]"
+  ]
+ },
+ "s_holders": {
+  "fill": {
+   "#n-in": 12
+  }
+ },
+ "s_amount": {
+  "tap": [
+   "[data-opt=differs]"
+  ],
+  "fill2": {
+   "[data-typein=differs]": "each eats what it eats"
+  }
+ },
+ "s_amount_who": {
+  "tap": [
+   "[data-opt=self]"
+  ]
+ },
+ "s_whenday": {
+  "tap": [
+   "[data-opt=all]"
+  ]
+ },
+ "s_place": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_runs": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_delivery": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_start": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "s_e_mean": {
+  "fill": {
+   "#n-in": 25
+  }
+ },
+ "s_e_pm": {
+  "fill": {
+   "#n-in": 2
+  }
+ },
+ "s_e_pmkind": {
+  "tap": [
+   "[data-opt=sd]"
+  ]
+ },
+ "s_e_n": {
+  "fill": {
+   "#n-in": 10
+  }
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=nf]": 16,
+   "[data-f=nm]": 32
+  }
+ },
+ "o_limit": {
+  "tap": [
+   "[data-opt=all]"
+  ]
+ },
+ "r_smallest": {
+  "fill": {
+   "#n-in": 2
+  },
+  "tap": [
+   ".numrow .pills .pill:first-child"
+  ]
+ },
+ "o_split": {
+  "tap": [
+   "[data-opt=half]"
+  ]
+ },
+ "s_drop": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_picture": {
+  "tap": "[data-opt=right]"
+ },
+ "r_number": {
+  "expect": [
+   "6 cages on each side"
+  ],
+  "tap": "[data-opt=right]"
+ },
+ "s_prep": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_prep_who": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "s_lot": {
+  "tap": [
+   "[data-opt=week]"
+  ]
+ },
+ "s_lot2": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_live": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_giver": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_mday": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_mtime": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_mplace": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_morder": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_pick": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_conceal": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_look": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_look_no": {
+  "tap": [
+   "[data-opt=ok]"
+  ]
+ },
+ "r_best": {
+  "tap": [
+   "[data-opt=cant]"
+  ]
+ },
+ "r_cant": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_carers": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "s_settle": {
+  "fill": {
+   "#n-in": 7
+  },
+  "tap": "[data-unit=days]"
+ },
+ "r_leave": {
+  "tap": "[data-opt=weight]",
+  "fill2": {
+   "[data-typein=weight]": "20%"
+  }
+ },
+ "r_removed": {
+  "tap": [
+   "[data-opt=cull]"
+  ]
+ },
+ "r_removed_data": {
+  "tap": [
+   "[data-opt=keep]"
+  ]
+ },
+ "s_checks": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_ordered": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "r_check": {
+  "expect": [
+   "You will have 6 cages with high-fat diet and 6 without"
+  ],
+  "tap": "[data-opt=right]"
+ },
+ "r3_one": {
+  "tap": [
+   "[data-opt=replace]",
+   "[data-opt=refine]"
+  ]
+ },
+ "r3_replace": {
+  "tap": [
+   "[data-opt=whole]"
+  ]
+ },
+ "r3_reduce": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r3_refine": {
+  "tap": [
+   "[data-opt=end]",
+   "[data-opt=checks]"
+  ]
+ },
+ "__visit": [
+  "q_sex",
+  "r_cant",
+  "s_lot2",
+  "r3_one",
+  "r3_refine",
+  "q_line",
+  "q_allow_age",
+  "s_amount_who"
+ ],
+ "__never": [
+  "o_length_done",
+  "r_posthoc",
+  "s_place_done"
+ ],
+ "s_differ": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ }
+}

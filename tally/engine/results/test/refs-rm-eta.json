@@ -1,0 +1,2376 @@
+{
+ "format": "tally-reference-cases/1",
+ "statistic": {
+  "id": "7.3",
+  "name": "RM ANOVA, GG, Huynh-Feldt, Mauchly"
+ },
+ "madeBy": "docs/jobs/rm-eta-ci/make_refs_rm_eta.R",
+ "cases": [
+  {
+   "id": "rmeta.ordinary.points",
+   "method": "partial and generalised eta squared (points)",
+   "data": {
+    "groups": [
+     [
+      11.49,
+      8.9,
+      8.3,
+      10.14,
+      9.35,
+      12.44,
+      10.01,
+      6.7,
+      11.59,
+      10.62,
+      10.65,
+      6.21
+     ],
+     [
+      11.46,
+      9.99,
+      10.35,
+      11.25,
+      12.32,
+      14.1,
+      13.58,
+      11.19,
+      14.35,
+      7.44,
+      13.84,
+      8.32
+     ],
+     [
+      12.1,
+      14.99,
+      8.64,
+      13.6,
+      13.85,
+      15.99,
+      10.26,
+      11.59,
+      12.68,
+      12.66,
+      14.41,
+      9.85
+     ],
+     [
+      10.91,
+      10.88,
+      8.92,
+      12.02,
+      13.49,
+      12.25,
+      14.36,
+      10.2,
+      14.08,
+      13.25,
+      14.81,
+      9.77
+     ]
+    ],
+    "log": false,
+    "units": 12
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, afex, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "afex::aov_ez(within =) for F, epsilons and ges; effectsize::eta_squared(aov(y ~ cond + Error(id/cond)), partial = TRUE | generalized = TRUE)"
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 8.67094848853913,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "huynhFeldtEpsilon",
+     "value": 1,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "greenhouseGeisserEpsilon",
+     "value": 0.873502353914566,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "partialEtaSquared",
+     "value": 0.440799715051414,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquared",
+     "value": 0.227340003056839,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquaredAfex",
+     "value": 0.22734000305684,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        11.49,
+        8.9,
+        8.3,
+        10.14,
+        9.35,
+        12.44,
+        10.01,
+        6.7,
+        11.59,
+        10.62,
+        10.65,
+        6.21
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        11.46,
+        9.99,
+        10.35,
+        11.25,
+        12.32,
+        14.1,
+        13.58,
+        11.19,
+        14.35,
+        7.44,
+        13.84,
+        8.32
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        12.1,
+        14.99,
+        8.64,
+        13.6,
+        13.85,
+        15.99,
+        10.26,
+        11.59,
+        12.68,
+        12.66,
+        14.41,
+        9.85
+       ]
+      },
+      {
+       "name": "c4",
+       "values": [
+        10.91,
+        10.88,
+        8.92,
+        12.02,
+        13.49,
+        12.25,
+        14.36,
+        10.2,
+        14.08,
+        13.25,
+        14.81,
+        9.77
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "F": "test.value",
+     "huynhFeldtEpsilon": "test.epsilon",
+     "greenhouseGeisserEpsilon": "sensitivity.result.epsilon",
+     "partialEtaSquared": "variance.partialEtaSquared",
+     "generalisedEtaSquared": "variance.generalisedEtaSquared.estimate",
+     "generalisedEtaSquaredAfex": "variance.generalisedEtaSquared.estimate"
+    }
+   }
+  },
+  {
+   "id": "rmeta.ordinary.interval",
+   "method": "95% interval on partial eta squared, noncentral F inversion at the Greenhouse-Geisser df (the interval given) and the Huynh-Feldt df (sensitivity)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rm-eta.json",
+    "at": "/cases/0/data"
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "uniroot on pf(F, e df1, e df2, ncp = lambda) = 0.975, 0.025 (tol 1e-13), ci = lambda / (lambda + e n (k - 1)); effectsize::F_to_eta2(F, e df1, e df2, ci = 0.95, alternative = 'two.sided') limits c turned back to lambda = c e df2 / (1 - c)",
+    "truncatedAtZero": {
+     "huynhFeldt": false,
+     "greenhouseGeisser": false
+    }
+   },
+   "expected": [
+    {
+     "name": "lambdaLow",
+     "value": 4.62651498041969,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "lambdaHigh",
+     "value": 47.8145113395961,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "ciLow",
+     "value": 0.128255657095937,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "ciHigh",
+     "value": 0.603257024348159,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "lambdaLowEffectsize",
+     "value": 4.62651444209348,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "lambdaHighEffectsize",
+     "value": 47.8145126823967,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaLow",
+     "value": 6.03287537348004,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfLambdaHigh",
+     "value": 52.24158645215,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfCiLow",
+     "value": 0.143527544091984,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfCiHigh",
+     "value": 0.592029093679981,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfLambdaLowEffectsize",
+     "value": 6.03287641864907,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaHighEffectsize",
+     "value": 52.2415877421993,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        11.49,
+        8.9,
+        8.3,
+        10.14,
+        9.35,
+        12.44,
+        10.01,
+        6.7,
+        11.59,
+        10.62,
+        10.65,
+        6.21
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        11.46,
+        9.99,
+        10.35,
+        11.25,
+        12.32,
+        14.1,
+        13.58,
+        11.19,
+        14.35,
+        7.44,
+        13.84,
+        8.32
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        12.1,
+        14.99,
+        8.64,
+        13.6,
+        13.85,
+        15.99,
+        10.26,
+        11.59,
+        12.68,
+        12.66,
+        14.41,
+        9.85
+       ]
+      },
+      {
+       "name": "c4",
+       "values": [
+        10.91,
+        10.88,
+        8.92,
+        12.02,
+        13.49,
+        12.25,
+        14.36,
+        10.2,
+        14.08,
+        13.25,
+        14.81,
+        9.77
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "lambdaLow": "variance.lambda.0",
+     "lambdaHigh": "variance.lambda.1",
+     "ciLow": "variance.ci.0",
+     "ciHigh": "variance.ci.1",
+     "lambdaLowEffectsize": "variance.lambda.0",
+     "lambdaHighEffectsize": "variance.lambda.1",
+     "hfLambdaLow": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHigh": "sensitivity.result.variance.lambda.1",
+     "hfCiLow": "sensitivity.result.variance.ci.0",
+     "hfCiHigh": "sensitivity.result.variance.ci.1",
+     "hfLambdaLowEffectsize": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHighEffectsize": "sensitivity.result.variance.lambda.1"
+    }
+   }
+  },
+  {
+   "id": "rmeta.sphericity.points",
+   "method": "partial and generalised eta squared (points)",
+   "data": {
+    "groups": [
+     [
+      17.68,
+      19.59,
+      19.02,
+      18.26,
+      20.38,
+      17.04,
+      19.24,
+      15.91,
+      21.01,
+      21.52
+     ],
+     [
+      18.91,
+      20.56,
+      20.78,
+      19.68,
+      20.89,
+      18.27,
+      19.74,
+      17.34,
+      21.3,
+      23.31
+     ],
+     [
+      27.81,
+      25.89,
+      19.18,
+      15.66,
+      21.27,
+      22.12,
+      18.01,
+      21.18,
+      16.63,
+      20.98
+     ],
+     [
+      24.33,
+      22.61,
+      21.06,
+      21.6,
+      24.42,
+      19.97,
+      25.08,
+      15.33,
+      23.26,
+      21.28
+     ]
+    ],
+    "log": false,
+    "units": 10
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, afex, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "afex::aov_ez(within =) for F, epsilons and ges; effectsize::eta_squared(aov(y ~ cond + Error(id/cond)), partial = TRUE | generalized = TRUE)"
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 2.46771931196373,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "huynhFeldtEpsilon",
+     "value": 0.58830236562108,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "greenhouseGeisserEpsilon",
+     "value": 0.506709309999211,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "partialEtaSquared",
+     "value": 0.215188325144065,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquared",
+     "value": 0.151411134068047,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquaredAfex",
+     "value": 0.151411134068047,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        17.68,
+        19.59,
+        19.02,
+        18.26,
+        20.38,
+        17.04,
+        19.24,
+        15.91,
+        21.01,
+        21.52
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        18.91,
+        20.56,
+        20.78,
+        19.68,
+        20.89,
+        18.27,
+        19.74,
+        17.34,
+        21.3,
+        23.31
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        27.81,
+        25.89,
+        19.18,
+        15.66,
+        21.27,
+        22.12,
+        18.01,
+        21.18,
+        16.63,
+        20.98
+       ]
+      },
+      {
+       "name": "c4",
+       "values": [
+        24.33,
+        22.61,
+        21.06,
+        21.6,
+        24.42,
+        19.97,
+        25.08,
+        15.33,
+        23.26,
+        21.28
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "F": "test.value",
+     "huynhFeldtEpsilon": "test.epsilon",
+     "greenhouseGeisserEpsilon": "sensitivity.result.epsilon",
+     "partialEtaSquared": "variance.partialEtaSquared",
+     "generalisedEtaSquared": "variance.generalisedEtaSquared.estimate",
+     "generalisedEtaSquaredAfex": "variance.generalisedEtaSquared.estimate"
+    }
+   }
+  },
+  {
+   "id": "rmeta.sphericity.interval",
+   "method": "95% interval on partial eta squared, noncentral F inversion at the Greenhouse-Geisser df (the interval given) and the Huynh-Feldt df (sensitivity)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rm-eta.json",
+    "at": "/cases/2/data"
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "uniroot on pf(F, e df1, e df2, ncp = lambda) = 0.975, 0.025 (tol 1e-13), ci = lambda / (lambda + e n (k - 1)); effectsize::F_to_eta2(F, e df1, e df2, ci = 0.95, alternative = 'two.sided') limits c turned back to lambda = c e df2 / (1 - c)",
+    "truncatedAtZero": {
+     "huynhFeldt": true,
+     "greenhouseGeisser": true
+    }
+   },
+   "expected": [
+    {
+     "name": "lambdaLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "lambdaHigh",
+     "value": 15.2294840849692,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "ciLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "ciHigh",
+     "value": 0.500463425524955,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "lambdaLowEffectsize",
+     "value": 0,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "lambdaHighEffectsize",
+     "value": 15.2294832142151,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfLambdaHigh",
+     "value": 16.1511734566938,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfCiLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfCiHigh",
+     "value": 0.477841913018589,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfLambdaLowEffectsize",
+     "value": 0,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaHighEffectsize",
+     "value": 16.1511755323707,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        17.68,
+        19.59,
+        19.02,
+        18.26,
+        20.38,
+        17.04,
+        19.24,
+        15.91,
+        21.01,
+        21.52
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        18.91,
+        20.56,
+        20.78,
+        19.68,
+        20.89,
+        18.27,
+        19.74,
+        17.34,
+        21.3,
+        23.31
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        27.81,
+        25.89,
+        19.18,
+        15.66,
+        21.27,
+        22.12,
+        18.01,
+        21.18,
+        16.63,
+        20.98
+       ]
+      },
+      {
+       "name": "c4",
+       "values": [
+        24.33,
+        22.61,
+        21.06,
+        21.6,
+        24.42,
+        19.97,
+        25.08,
+        15.33,
+        23.26,
+        21.28
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "lambdaLow": "variance.lambda.0",
+     "lambdaHigh": "variance.lambda.1",
+     "ciLow": "variance.ci.0",
+     "ciHigh": "variance.ci.1",
+     "lambdaLowEffectsize": "variance.lambda.0",
+     "lambdaHighEffectsize": "variance.lambda.1",
+     "hfLambdaLow": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHigh": "sensitivity.result.variance.lambda.1",
+     "hfCiLow": "sensitivity.result.variance.ci.0",
+     "hfCiHigh": "sensitivity.result.variance.ci.1",
+     "hfLambdaLowEffectsize": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHighEffectsize": "sensitivity.result.variance.lambda.1"
+    }
+   }
+  },
+  {
+   "id": "rmeta.small_n6.points",
+   "method": "partial and generalised eta squared (points)",
+   "data": {
+    "groups": [
+     [
+      3.49,
+      4.7,
+      5.2,
+      5.55,
+      5.24,
+      7.07
+     ],
+     [
+      6.06,
+      6.76,
+      5.6,
+      5.08,
+      5.84,
+      6.72
+     ],
+     [
+      5.54,
+      7.12,
+      7.24,
+      6.76,
+      5.03,
+      7.17
+     ]
+    ],
+    "log": false,
+    "units": 6
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, afex, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "afex::aov_ez(within =) for F, epsilons and ges; effectsize::eta_squared(aov(y ~ cond + Error(id/cond)), partial = TRUE | generalized = TRUE)"
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 3.81694277690464,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "huynhFeldtEpsilon",
+     "value": 1,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "greenhouseGeisserEpsilon",
+     "value": 0.953229437373577,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "partialEtaSquared",
+     "value": 0.432910009000268,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquared",
+     "value": 0.268504094702396,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquaredAfex",
+     "value": 0.268504094702397,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        3.49,
+        4.7,
+        5.2,
+        5.55,
+        5.24,
+        7.07
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        6.06,
+        6.76,
+        5.6,
+        5.08,
+        5.84,
+        6.72
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        5.54,
+        7.12,
+        7.24,
+        6.76,
+        5.03,
+        7.17
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "F": "test.value",
+     "huynhFeldtEpsilon": "test.epsilon",
+     "greenhouseGeisserEpsilon": "sensitivity.result.epsilon",
+     "partialEtaSquared": "variance.partialEtaSquared",
+     "generalisedEtaSquared": "variance.generalisedEtaSquared.estimate",
+     "generalisedEtaSquaredAfex": "variance.generalisedEtaSquared.estimate"
+    }
+   }
+  },
+  {
+   "id": "rmeta.small_n6.interval",
+   "method": "95% interval on partial eta squared, noncentral F inversion at the Greenhouse-Geisser df (the interval given) and the Huynh-Feldt df (sensitivity)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rm-eta.json",
+    "at": "/cases/4/data"
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "uniroot on pf(F, e df1, e df2, ncp = lambda) = 0.975, 0.025 (tol 1e-13), ci = lambda / (lambda + e n (k - 1)); effectsize::F_to_eta2(F, e df1, e df2, ci = 0.95, alternative = 'two.sided') limits c turned back to lambda = c e df2 / (1 - c)",
+    "truncatedAtZero": {
+     "huynhFeldt": true,
+     "greenhouseGeisser": true
+    }
+   },
+   "expected": [
+    {
+     "name": "lambdaLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "lambdaHigh",
+     "value": 23.2966646737764,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "ciLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "ciHigh",
+     "value": 0.670689056510453,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "lambdaLowEffectsize",
+     "value": 0,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "lambdaHighEffectsize",
+     "value": 23.2966682676156,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfLambdaHigh",
+     "value": 23.8512456485562,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfCiLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfCiHigh",
+     "value": 0.665283596624954,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfLambdaLowEffectsize",
+     "value": 0,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaHighEffectsize",
+     "value": 23.8512411240381,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        3.49,
+        4.7,
+        5.2,
+        5.55,
+        5.24,
+        7.07
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        6.06,
+        6.76,
+        5.6,
+        5.08,
+        5.84,
+        6.72
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        5.54,
+        7.12,
+        7.24,
+        6.76,
+        5.03,
+        7.17
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "lambdaLow": "variance.lambda.0",
+     "lambdaHigh": "variance.lambda.1",
+     "ciLow": "variance.ci.0",
+     "ciHigh": "variance.ci.1",
+     "lambdaLowEffectsize": "variance.lambda.0",
+     "lambdaHighEffectsize": "variance.lambda.1",
+     "hfLambdaLow": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHigh": "sensitivity.result.variance.lambda.1",
+     "hfCiLow": "sensitivity.result.variance.ci.0",
+     "hfCiHigh": "sensitivity.result.variance.ci.1",
+     "hfLambdaLowEffectsize": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHighEffectsize": "sensitivity.result.variance.lambda.1"
+    }
+   }
+  },
+  {
+   "id": "rmeta.large.points",
+   "method": "partial and generalised eta squared (points)",
+   "data": {
+    "groups": [
+     [
+      11.3,
+      11.76,
+      9.16,
+      8.1,
+      7.12,
+      12.09,
+      7.05,
+      10.17
+     ],
+     [
+      15.71,
+      15.38,
+      14.52,
+      12.26,
+      13.3,
+      15.76,
+      11.41,
+      15.85
+     ],
+     [
+      21.44,
+      17.98,
+      18.51,
+      17.99,
+      17.29,
+      21.11,
+      18.79,
+      18.35
+     ]
+    ],
+    "log": false,
+    "units": 8
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, afex, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "afex::aov_ez(within =) for F, epsilons and ges; effectsize::eta_squared(aov(y ~ cond + Error(id/cond)), partial = TRUE | generalized = TRUE)"
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 163.351971342549,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "huynhFeldtEpsilon",
+     "value": 0.904910609977027,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "greenhouseGeisserEpsilon",
+     "value": 0.74765626257494,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "partialEtaSquared",
+     "value": 0.95890860584217,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquared",
+     "value": 0.839929252604582,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquaredAfex",
+     "value": 0.839929252604582,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        11.3,
+        11.76,
+        9.16,
+        8.1,
+        7.12,
+        12.09,
+        7.05,
+        10.17
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        15.71,
+        15.38,
+        14.52,
+        12.26,
+        13.3,
+        15.76,
+        11.41,
+        15.85
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        21.44,
+        17.98,
+        18.51,
+        17.99,
+        17.29,
+        21.11,
+        18.79,
+        18.35
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "F": "test.value",
+     "huynhFeldtEpsilon": "test.epsilon",
+     "greenhouseGeisserEpsilon": "sensitivity.result.epsilon",
+     "partialEtaSquared": "variance.partialEtaSquared",
+     "generalisedEtaSquared": "variance.generalisedEtaSquared.estimate",
+     "generalisedEtaSquaredAfex": "variance.generalisedEtaSquared.estimate"
+    }
+   }
+  },
+  {
+   "id": "rmeta.large.interval",
+   "method": "95% interval on partial eta squared, noncentral F inversion at the Greenhouse-Geisser df (the interval given) and the Huynh-Feldt df (sensitivity)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rm-eta.json",
+    "at": "/cases/6/data"
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "uniroot on pf(F, e df1, e df2, ncp = lambda) = 0.975, 0.025 (tol 1e-13), ci = lambda / (lambda + e n (k - 1)); effectsize::F_to_eta2(F, e df1, e df2, ci = 0.95, alternative = 'two.sided') limits c turned back to lambda = c e df2 / (1 - c)",
+    "truncatedAtZero": {
+     "huynhFeldt": false,
+     "greenhouseGeisser": false
+    }
+   },
+   "expected": [
+    {
+     "name": "lambdaLow",
+     "value": 75.7455470107482,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "lambdaHigh",
+     "value": 504.793854688938,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "ciLow",
+     "value": 0.863610004082162,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "ciHigh",
+     "value": 0.976850792277644,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "lambdaLowEffectsize",
+     "value": 75.7455377137045,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "lambdaHighEffectsize",
+     "value": 504.793808975084,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaLow",
+     "value": 104.803816422562,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfLambdaHigh",
+     "value": 578.108299036686,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfCiLow",
+     "value": 0.878619381930224,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfCiHigh",
+     "value": 0.97556717753628,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfLambdaLowEffectsize",
+     "value": 104.80382350629,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaHighEffectsize",
+     "value": 578.108344090366,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        11.3,
+        11.76,
+        9.16,
+        8.1,
+        7.12,
+        12.09,
+        7.05,
+        10.17
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        15.71,
+        15.38,
+        14.52,
+        12.26,
+        13.3,
+        15.76,
+        11.41,
+        15.85
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        21.44,
+        17.98,
+        18.51,
+        17.99,
+        17.29,
+        21.11,
+        18.79,
+        18.35
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "lambdaLow": "variance.lambda.0",
+     "lambdaHigh": "variance.lambda.1",
+     "ciLow": "variance.ci.0",
+     "ciHigh": "variance.ci.1",
+     "lambdaLowEffectsize": "variance.lambda.0",
+     "lambdaHighEffectsize": "variance.lambda.1",
+     "hfLambdaLow": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHigh": "sensitivity.result.variance.lambda.1",
+     "hfCiLow": "sensitivity.result.variance.ci.0",
+     "hfCiHigh": "sensitivity.result.variance.ci.1",
+     "hfLambdaLowEffectsize": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHighEffectsize": "sensitivity.result.variance.lambda.1"
+    }
+   }
+  },
+  {
+   "id": "rmeta.weak.points",
+   "method": "partial and generalised eta squared (points)",
+   "data": {
+    "groups": [
+     [
+      5.89,
+      3.87,
+      4.7,
+      6.11,
+      7.03,
+      7.86,
+      6.99,
+      8.64,
+      10.21
+     ],
+     [
+      7.24,
+      5.34,
+      2.97,
+      6.3,
+      8.37,
+      7.99,
+      7.73,
+      8.9,
+      8.55
+     ],
+     [
+      6.73,
+      6.41,
+      6.61,
+      5.78,
+      9.08,
+      7.45,
+      6.46,
+      9.56,
+      8.07
+     ],
+     [
+      7.08,
+      5.6,
+      4.21,
+      7.41,
+      6.11,
+      7.06,
+      8.32,
+      8.65,
+      7.37
+     ],
+     [
+      6.61,
+      5.92,
+      4.18,
+      5.82,
+      7.99,
+      5.59,
+      5.92,
+      6.4,
+      8.12
+     ]
+    ],
+    "log": false,
+    "units": 9
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, afex, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "afex::aov_ez(within =) for F, epsilons and ges; effectsize::eta_squared(aov(y ~ cond + Error(id/cond)), partial = TRUE | generalized = TRUE)"
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 1.40497161971705,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "huynhFeldtEpsilon",
+     "value": 1,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "greenhouseGeisserEpsilon",
+     "value": 0.835949103235727,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "partialEtaSquared",
+     "value": 0.14938605628236,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquared",
+     "value": 0.0519471424810838,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquaredAfex",
+     "value": 0.0519471424810839,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        5.89,
+        3.87,
+        4.7,
+        6.11,
+        7.03,
+        7.86,
+        6.99,
+        8.64,
+        10.21
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        7.24,
+        5.34,
+        2.97,
+        6.3,
+        8.37,
+        7.99,
+        7.73,
+        8.9,
+        8.55
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        6.73,
+        6.41,
+        6.61,
+        5.78,
+        9.08,
+        7.45,
+        6.46,
+        9.56,
+        8.07
+       ]
+      },
+      {
+       "name": "c4",
+       "values": [
+        7.08,
+        5.6,
+        4.21,
+        7.41,
+        6.11,
+        7.06,
+        8.32,
+        8.65,
+        7.37
+       ]
+      },
+      {
+       "name": "c5",
+       "values": [
+        6.61,
+        5.92,
+        4.18,
+        5.82,
+        7.99,
+        5.59,
+        5.92,
+        6.4,
+        8.12
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "F": "test.value",
+     "huynhFeldtEpsilon": "test.epsilon",
+     "greenhouseGeisserEpsilon": "sensitivity.result.epsilon",
+     "partialEtaSquared": "variance.partialEtaSquared",
+     "generalisedEtaSquared": "variance.generalisedEtaSquared.estimate",
+     "generalisedEtaSquaredAfex": "variance.generalisedEtaSquared.estimate"
+    }
+   }
+  },
+  {
+   "id": "rmeta.weak.interval",
+   "method": "95% interval on partial eta squared, noncentral F inversion at the Greenhouse-Geisser df (the interval given) and the Huynh-Feldt df (sensitivity)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rm-eta.json",
+    "at": "/cases/8/data"
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "uniroot on pf(F, e df1, e df2, ncp = lambda) = 0.975, 0.025 (tol 1e-13), ci = lambda / (lambda + e n (k - 1)); effectsize::F_to_eta2(F, e df1, e df2, ci = 0.95, alternative = 'two.sided') limits c turned back to lambda = c e df2 / (1 - c)",
+    "truncatedAtZero": {
+     "huynhFeldt": true,
+     "greenhouseGeisser": true
+    }
+   },
+   "expected": [
+    {
+     "name": "lambdaLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "lambdaHigh",
+     "value": 14.3666829193365,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "ciLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "ciHigh",
+     "value": 0.323131085300493,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "lambdaLowEffectsize",
+     "value": 0,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "lambdaHighEffectsize",
+     "value": 14.3666844807216,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfLambdaHigh",
+     "value": 15.3071512651375,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfCiLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfCiHigh",
+     "value": 0.298343425578931,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfLambdaLowEffectsize",
+     "value": 0,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaHighEffectsize",
+     "value": 15.3071497415296,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        5.89,
+        3.87,
+        4.7,
+        6.11,
+        7.03,
+        7.86,
+        6.99,
+        8.64,
+        10.21
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        7.24,
+        5.34,
+        2.97,
+        6.3,
+        8.37,
+        7.99,
+        7.73,
+        8.9,
+        8.55
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        6.73,
+        6.41,
+        6.61,
+        5.78,
+        9.08,
+        7.45,
+        6.46,
+        9.56,
+        8.07
+       ]
+      },
+      {
+       "name": "c4",
+       "values": [
+        7.08,
+        5.6,
+        4.21,
+        7.41,
+        6.11,
+        7.06,
+        8.32,
+        8.65,
+        7.37
+       ]
+      },
+      {
+       "name": "c5",
+       "values": [
+        6.61,
+        5.92,
+        4.18,
+        5.82,
+        7.99,
+        5.59,
+        5.92,
+        6.4,
+        8.12
+       ]
+      }
+     ],
+     {
+
+     }
+    ],
+    "read": {
+     "lambdaLow": "variance.lambda.0",
+     "lambdaHigh": "variance.lambda.1",
+     "ciLow": "variance.ci.0",
+     "ciHigh": "variance.ci.1",
+     "lambdaLowEffectsize": "variance.lambda.0",
+     "lambdaHighEffectsize": "variance.lambda.1",
+     "hfLambdaLow": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHigh": "sensitivity.result.variance.lambda.1",
+     "hfCiLow": "sensitivity.result.variance.ci.0",
+     "hfCiHigh": "sensitivity.result.variance.ci.1",
+     "hfLambdaLowEffectsize": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHighEffectsize": "sensitivity.result.variance.lambda.1"
+    }
+   }
+  },
+  {
+   "id": "rmeta.log_scale.points",
+   "method": "partial and generalised eta squared (points)",
+   "data": {
+    "groups": [
+     [
+      2.252,
+      1.597,
+      0.822,
+      2.661,
+      2.943,
+      1.851,
+      4.661,
+      5.231,
+      5.968,
+      5.575
+     ],
+     [
+      3.406,
+      1.455,
+      4.153,
+      2.51,
+      2.988,
+      2.599,
+      6.353,
+      3.6,
+      6.499,
+      7.747
+     ],
+     [
+      8.461,
+      3.894,
+      1.996,
+      6.471,
+      2.207,
+      2.497,
+      4.893,
+      5.282,
+      4.267,
+      5.906
+     ]
+    ],
+    "log": true,
+    "units": 10
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, afex, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "afex::aov_ez(within =) for F, epsilons and ges; effectsize::eta_squared(aov(y ~ cond + Error(id/cond)), partial = TRUE | generalized = TRUE)"
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 2.1861915042918,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "huynhFeldtEpsilon",
+     "value": 1,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "greenhouseGeisserEpsilon",
+     "value": 0.962285737145633,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "partialEtaSquared",
+     "value": 0.195436624114027,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquared",
+     "value": 0.0834101354570919,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "generalisedEtaSquaredAfex",
+     "value": 0.083410135457092,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        2.252,
+        1.597,
+        0.822,
+        2.661,
+        2.943,
+        1.851,
+        4.661,
+        5.231,
+        5.968,
+        5.575
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        3.406,
+        1.455,
+        4.153,
+        2.51,
+        2.988,
+        2.599,
+        6.353,
+        3.6,
+        6.499,
+        7.747
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        8.461,
+        3.894,
+        1.996,
+        6.471,
+        2.207,
+        2.497,
+        4.893,
+        5.282,
+        4.267,
+        5.906
+       ]
+      }
+     ],
+     {
+      "log": true
+     }
+    ],
+    "read": {
+     "F": "test.value",
+     "huynhFeldtEpsilon": "test.epsilon",
+     "greenhouseGeisserEpsilon": "sensitivity.result.epsilon",
+     "partialEtaSquared": "variance.partialEtaSquared",
+     "generalisedEtaSquared": "variance.generalisedEtaSquared.estimate",
+     "generalisedEtaSquaredAfex": "variance.generalisedEtaSquared.estimate"
+    }
+   }
+  },
+  {
+   "id": "rmeta.log_scale.interval",
+   "method": "95% interval on partial eta squared, noncentral F inversion at the Greenhouse-Geisser df (the interval given) and the Huynh-Feldt df (sensitivity)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rm-eta.json",
+    "at": "/cases/10/data"
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, effectsize",
+    "version": "R 4.3.3, afex 1.3.1, effectsize 0.8.6",
+    "call": "uniroot on pf(F, e df1, e df2, ncp = lambda) = 0.975, 0.025 (tol 1e-13), ci = lambda / (lambda + e n (k - 1)); effectsize::F_to_eta2(F, e df1, e df2, ci = 0.95, alternative = 'two.sided') limits c turned back to lambda = c e df2 / (1 - c)",
+    "truncatedAtZero": {
+     "huynhFeldt": true,
+     "greenhouseGeisser": true
+    }
+   },
+   "expected": [
+    {
+     "name": "lambdaLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "lambdaHigh",
+     "value": 15.5341530317955,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "ciLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "ciHigh",
+     "value": 0.446642095721017,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "lambdaLowEffectsize",
+     "value": 0,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "lambdaHighEffectsize",
+     "value": 15.5341553411632,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfLambdaHigh",
+     "value": 15.7692227767832,
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-06
+     }
+    },
+    {
+     "name": "hfCiLow",
+     "value": 0,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfCiHigh",
+     "value": 0.440860090116874,
+     "tolerance": {
+      "rel": 0,
+      "abs": 1e-07
+     }
+    },
+    {
+     "name": "hfLambdaLowEffectsize",
+     "value": 0,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    },
+    {
+     "name": "hfLambdaHighEffectsize",
+     "value": 15.7692236129732,
+     "tolerance": {
+      "rel": 0.0001,
+      "abs": 0.0001
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/results/test/rm-eta.test.mjs"
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/factorial.mjs",
+    "load": true,
+    "fn": "repeated",
+    "args": [
+     [
+      {
+       "name": "c1",
+       "values": [
+        2.252,
+        1.597,
+        0.822,
+        2.661,
+        2.943,
+        1.851,
+        4.661,
+        5.231,
+        5.968,
+        5.575
+       ]
+      },
+      {
+       "name": "c2",
+       "values": [
+        3.406,
+        1.455,
+        4.153,
+        2.51,
+        2.988,
+        2.599,
+        6.353,
+        3.6,
+        6.499,
+        7.747
+       ]
+      },
+      {
+       "name": "c3",
+       "values": [
+        8.461,
+        3.894,
+        1.996,
+        6.471,
+        2.207,
+        2.497,
+        4.893,
+        5.282,
+        4.267,
+        5.906
+       ]
+      }
+     ],
+     {
+      "log": true
+     }
+    ],
+    "read": {
+     "lambdaLow": "variance.lambda.0",
+     "lambdaHigh": "variance.lambda.1",
+     "ciLow": "variance.ci.0",
+     "ciHigh": "variance.ci.1",
+     "lambdaLowEffectsize": "variance.lambda.0",
+     "lambdaHighEffectsize": "variance.lambda.1",
+     "hfLambdaLow": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHigh": "sensitivity.result.variance.lambda.1",
+     "hfCiLow": "sensitivity.result.variance.ci.0",
+     "hfCiHigh": "sensitivity.result.variance.ci.1",
+     "hfLambdaLowEffectsize": "sensitivity.result.variance.lambda.0",
+     "hfLambdaHighEffectsize": "sensitivity.result.variance.lambda.1"
+    }
+   }
+  }
+ ],
+ "notes": {
+  "effectsizeCiAtHuynhFeldtDf": {
+   "ordinary": [
+    0.154558848134664,
+    0.612865024290682
+   ],
+   "sphericity": [
+    0,
+    0.504167454841559
+   ],
+   "small_n6": [
+    0,
+    0.704589856444026
+   ],
+   "large": [
+    0.892155689459826,
+    0.978555789150051
+   ],
+   "weak": [
+    0,
+    0.323569477873065
+   ],
+   "log_scale": [
+    0,
+    0.466970274285936
+   ]
+  },
+  "effectsizeCiUncorrectedDf": {
+   "ordinary": [
+    0.154558848134664,
+    0.612865024290681
+   ],
+   "sphericity": [
+    0,
+    0.429727541733602
+   ],
+   "small_n6": [
+    0,
+    0.704589856444026
+   ],
+   "large": [
+    0.898035196113105,
+    0.977969166210809
+   ],
+   "weak": [
+    0,
+    0.323569510791244
+   ],
+   "log_scale": [
+    0,
+    0.466970274285936
+   ]
+  },
+  "hfRaw": {
+   "ordinary": 1.17135507513783,
+   "sphericity": 0.58830236562108,
+   "small_n6": 1.52555806862135,
+   "large": 0.904910609977027,
+   "weak": 1.50842672529289,
+   "log_scale": 1.21870461133555
+  },
+  "partialEtaSquaredFromSS": {
+   "ordinary": 0.440799715051416,
+   "sphericity": 0.215188325144066,
+   "small_n6": 0.432910009000269,
+   "large": 0.95890860584217,
+   "weak": 0.14938605628236,
+   "log_scale": 0.195436624114027
+  }
+ }
+}
+

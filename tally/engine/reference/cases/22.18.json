@@ -1,0 +1,18 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"22.18","name":"Proficiency z, zeta, En"},
+ "cases": [
+  {"id":"cases.pt","method":"cases.pt","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/pt"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/pt"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":156},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"zprime.0","value":0.185695338177051,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"zeta.0","value":0.447213595499956,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"en.0","value":0.223606797749978,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"zprime.1","value":1.76410571268199,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"zeta.1","value":2.63482593206984,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"en.1","value":1.31741296603492,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"zprime.2","value":-1.29986736723936,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"zeta.2","value":-2.18643266644048,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"en.2","value":-1.09321633322024,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"zprime.3","value":2.97112541083283,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"zeta.3","value":5.65685424949238,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"en.3","value":2.82842712474619,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]}
+ ]}

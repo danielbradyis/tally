@@ -1,0 +1,968 @@
+{
+ "_made_with": "openpyxl 3.1.5",
+ "libre.xlsx": {
+  "date1904": false,
+  "sha256": "8ec1c043eb06f916f3ce52026ebf88fa85544fa59a956469634937daa04451a1",
+  "sheets": [
+   {
+    "cells": {
+     "A1": {
+      "type": "text",
+      "value": "group"
+     },
+     "A2": {
+      "type": "text",
+      "value": "control"
+     },
+     "A3": {
+      "type": "text",
+      "value": "treated"
+     },
+     "A4": {
+      "type": "text",
+      "value": "treated"
+     },
+     "B1": {
+      "type": "text",
+      "value": "dose"
+     },
+     "B2": {
+      "type": "number",
+      "value": 0
+     },
+     "B3": {
+      "type": "number",
+      "value": 10
+     },
+     "B4": {
+      "type": "number",
+      "value": 20
+     },
+     "C1": {
+      "type": "text",
+      "value": "weight"
+     },
+     "C2": {
+      "type": "number",
+      "value": 12.5
+     },
+     "C3": {
+      "type": "number",
+      "value": 14.75
+     },
+     "D1": {
+      "type": "text",
+      "value": "ratio"
+     },
+     "D2": {
+      "type": "number",
+      "value": 6.25
+     },
+     "D3": {
+      "type": "number",
+      "value": 7.375
+     },
+     "D4": {
+      "type": "number",
+      "value": 27.25
+     },
+     "D5": {
+      "type": "error",
+      "value": "#DIV/0!"
+     },
+     "E1": {
+      "type": "text",
+      "value": "label"
+     },
+     "E2": {
+      "type": "text",
+      "value": "control-0"
+     },
+     "E3": {
+      "type": "text",
+      "value": "treated-10"
+     },
+     "E4": {
+      "type": "text",
+      "value": "high"
+     },
+     "E5": {
+      "type": "boolean",
+      "value": true
+     },
+     "F1": {
+      "type": "text",
+      "value": "when"
+     },
+     "F2": {
+      "type": "date",
+      "value": "2024-03-05"
+     },
+     "F3": {
+      "type": "date",
+      "value": "2024-03-06"
+     },
+     "F4": {
+      "type": "date",
+      "value": "1900-02-28"
+     }
+    },
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "libre",
+    "state": "visible"
+   }
+  ],
+  "size": 5893
+ },
+ "raw.xlsx": {
+  "date1904": false,
+  "sha256": "0ce76a5316d836f2add9d6ac0fbf18972e87a48f4dddbaa8c3f479e1dab50547",
+  "sheets": [
+   {
+    "cells": {
+     "A1": {
+      "type": "text",
+      "value": "plain"
+     },
+     "A2": {
+      "type": "number",
+      "value": 7.25
+     },
+     "A3": {
+      "type": "text",
+      "value": "inside the cell"
+     },
+     "A4": {
+      "type": "number",
+      "value": 10
+     },
+     "B1": {
+      "type": "text",
+      "value": "bold and plain"
+     },
+     "B2": {
+      "type": "number",
+      "value": 3
+     },
+     "B3": {
+      "type": "text",
+      "value": "two runs"
+     },
+     "B4": {
+      "type": "number",
+      "value": 20
+     },
+     "C1": {
+      "type": "text",
+      "value": "東京"
+     },
+     "C2": {
+      "type": "number",
+      "value": 4.25
+     },
+     "C3": {
+      "type": "boolean",
+      "value": true
+     },
+     "C4": {
+      "type": "text",
+      "value": "plain"
+     },
+     "C7": {
+      "type": "number",
+      "value": 0.30000000000000004
+     },
+     "D1": {
+      "type": "text",
+      "value": "a < b & c é α"
+     },
+     "D2": {
+      "type": "text",
+      "value": "plain!"
+     },
+     "D3": {
+      "type": "number",
+      "value": 0.125
+     },
+     "E2": {
+      "type": "boolean",
+      "value": false
+     },
+     "E3": {
+      "type": "number",
+      "value": 1.7976931348623157e+308
+     },
+     "F2": {
+      "type": "error",
+      "value": "#DIV/0!"
+     },
+     "F3": {
+      "type": "number",
+      "value": 0
+     },
+     "G2": {
+      "type": "date",
+      "value": "2024-03-05"
+     },
+     "XFD7": {
+      "type": "number",
+      "value": 1
+     }
+    },
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [
+     "A9:B10"
+    ],
+    "name": "Formulas & text",
+    "state": "visible"
+   },
+   {
+    "cells": {
+     "A1": {
+      "type": "date",
+      "value": "06:00:00"
+     },
+     "A10": {
+      "type": "date",
+      "value": "1970-01-01"
+     },
+     "A11": {
+      "type": "date",
+      "value": "2024-03-05"
+     },
+     "A12": {
+      "type": "date",
+      "value": "2024-03-05T12:00:00"
+     },
+     "A13": {
+      "type": "date",
+      "value": "2024-03-05T23:59:59"
+     },
+     "A14": {
+      "type": "date",
+      "value": "2023-01-01T00:00:01"
+     },
+     "A15": {
+      "type": "date",
+      "value": "9999-12-31"
+     },
+     "A2": {
+      "type": "date",
+      "value": "1900-01-01"
+     },
+     "A3": {
+      "type": "date",
+      "value": "1900-01-02"
+     },
+     "A4": {
+      "type": "date",
+      "value": "1900-02-27"
+     },
+     "A5": {
+      "type": "date",
+      "value": "1900-02-28"
+     },
+     "A6": {
+      "type": "date",
+      "value": "1900-03-01"
+     },
+     "A7": {
+      "type": "date",
+      "value": "1900-03-02"
+     },
+     "A8": {
+      "type": "date",
+      "value": "1900-12-31"
+     },
+     "A9": {
+      "type": "date",
+      "value": "1901-01-01"
+     },
+     "B1": {
+      "type": "date",
+      "value": "06:00:00"
+     },
+     "B10": {
+      "type": "date",
+      "value": "1970-01-01"
+     },
+     "B11": {
+      "type": "date",
+      "value": "2024-03-05"
+     },
+     "B12": {
+      "type": "date",
+      "value": "2024-03-05T12:00:00"
+     },
+     "B13": {
+      "type": "date",
+      "value": "2024-03-05T23:59:59"
+     },
+     "B14": {
+      "type": "date",
+      "value": "2023-01-01T00:00:01"
+     },
+     "B15": {
+      "type": "date",
+      "value": "9999-12-31"
+     },
+     "B2": {
+      "type": "date",
+      "value": "1900-01-01"
+     },
+     "B3": {
+      "type": "date",
+      "value": "1900-01-02"
+     },
+     "B4": {
+      "type": "date",
+      "value": "1900-02-27"
+     },
+     "B5": {
+      "type": "date",
+      "value": "1900-02-28"
+     },
+     "B6": {
+      "type": "date",
+      "value": "1900-03-01"
+     },
+     "B7": {
+      "type": "date",
+      "value": "1900-03-02"
+     },
+     "B8": {
+      "type": "date",
+      "value": "1900-12-31"
+     },
+     "B9": {
+      "type": "date",
+      "value": "1901-01-01"
+     },
+     "C1": {
+      "type": "date",
+      "value": "06:00:00"
+     },
+     "C10": {
+      "type": "date",
+      "value": "1970-01-01"
+     },
+     "C11": {
+      "type": "date",
+      "value": "2024-03-05"
+     },
+     "C12": {
+      "type": "date",
+      "value": "2024-03-05T12:00:00"
+     },
+     "C13": {
+      "type": "date",
+      "value": "2024-03-05T23:59:59"
+     },
+     "C14": {
+      "type": "date",
+      "value": "2023-01-01T00:00:01"
+     },
+     "C15": {
+      "type": "date",
+      "value": "9999-12-31"
+     },
+     "C2": {
+      "type": "date",
+      "value": "1900-01-01"
+     },
+     "C3": {
+      "type": "date",
+      "value": "1900-01-02"
+     },
+     "C4": {
+      "type": "date",
+      "value": "1900-02-27"
+     },
+     "C5": {
+      "type": "date",
+      "value": "1900-02-28"
+     },
+     "C6": {
+      "type": "date",
+      "value": "1900-03-01"
+     },
+     "C7": {
+      "type": "date",
+      "value": "1900-03-02"
+     },
+     "C8": {
+      "type": "date",
+      "value": "1900-12-31"
+     },
+     "C9": {
+      "type": "date",
+      "value": "1901-01-01"
+     },
+     "D1": {
+      "type": "number",
+      "value": 0.25
+     },
+     "D10": {
+      "type": "number",
+      "value": 25569
+     },
+     "D11": {
+      "type": "number",
+      "value": 45356
+     },
+     "D12": {
+      "type": "number",
+      "value": 45356.5
+     },
+     "D13": {
+      "type": "number",
+      "value": 45356.99998842592
+     },
+     "D14": {
+      "type": "number",
+      "value": 44927.00001157407
+     },
+     "D15": {
+      "type": "number",
+      "value": 2958465
+     },
+     "D2": {
+      "type": "number",
+      "value": 1
+     },
+     "D3": {
+      "type": "number",
+      "value": 2
+     },
+     "D4": {
+      "type": "number",
+      "value": 58
+     },
+     "D5": {
+      "type": "number",
+      "value": 59
+     },
+     "D6": {
+      "type": "number",
+      "value": 61
+     },
+     "D7": {
+      "type": "number",
+      "value": 62
+     },
+     "D8": {
+      "type": "number",
+      "value": 366
+     },
+     "D9": {
+      "type": "number",
+      "value": 367
+     }
+    },
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "Days",
+    "state": "visible"
+   }
+  ],
+  "size": 3523
+ },
+ "written-1904.xlsx": {
+  "date1904": true,
+  "sha256": "2cb04498820331bea80cdfa5b1ce1b7e4dc7f7eefa7b1852d524123469fedd4d",
+  "sheets": [
+   {
+    "cells": {
+     "A1": {
+      "type": "text",
+      "value": "text"
+     },
+     "A2": {
+      "type": "text",
+      "value": "larva"
+     },
+     "A3": {
+      "type": "text",
+      "value": "café αβ 漢字 🧪"
+     },
+     "A4": {
+      "type": "text",
+      "value": "<b>&amp; \"quoted\" 'single'"
+     },
+     "A5": {
+      "type": "text",
+      "value": "  spaces kept  "
+     },
+     "A6": {
+      "type": "text",
+      "value": "line one\nline two"
+     },
+     "B1": {
+      "type": "text",
+      "value": "number"
+     },
+     "B2": {
+      "type": "number",
+      "value": 0.3
+     },
+     "B3": {
+      "type": "number",
+      "value": -1.5e-07
+     },
+     "B4": {
+      "type": "number",
+      "value": 1e+300
+     },
+     "B5": {
+      "type": "number",
+      "value": 123456789.1234568
+     },
+     "B6": {
+      "type": "number",
+      "value": 5e-324
+     },
+     "B8": {
+      "type": "number",
+      "value": 0.5
+     },
+     "C1": {
+      "type": "text",
+      "value": "whole"
+     },
+     "C2": {
+      "type": "number",
+      "value": 42
+     },
+     "C3": {
+      "type": "number",
+      "value": 0
+     },
+     "C4": {
+      "type": "number",
+      "value": -17
+     },
+     "C5": {
+      "type": "number",
+      "value": 1048576
+     },
+     "C8": {
+      "type": "number",
+      "value": 45000
+     },
+     "D1": {
+      "type": "text",
+      "value": "flag"
+     },
+     "D2": {
+      "type": "boolean",
+      "value": true
+     },
+     "D3": {
+      "type": "boolean",
+      "value": false
+     },
+     "D5": {
+      "type": "boolean",
+      "value": true
+     },
+     "D8": {
+      "type": "date",
+      "value": "2027-03-16T06:00:00"
+     },
+     "E1": {
+      "type": "text",
+      "value": "day"
+     },
+     "E2": {
+      "type": "date",
+      "value": "2024-02-29"
+     },
+     "E3": {
+      "type": "date",
+      "value": "1999-12-31"
+     },
+     "E4": {
+      "type": "date",
+      "value": "1904-01-02"
+     },
+     "E5": {
+      "type": "date",
+      "value": "1905-03-01"
+     },
+     "E6": {
+      "type": "date",
+      "value": "9999-12-31"
+     },
+     "E8": {
+      "type": "elapsed",
+      "value": 1.5
+     },
+     "F1": {
+      "type": "text",
+      "value": "moment"
+     },
+     "F2": {
+      "type": "date",
+      "value": "2023-12-31T23:59:59"
+     },
+     "F3": {
+      "type": "date",
+      "value": "2000-01-01T12:00:00"
+     },
+     "F4": {
+      "type": "date",
+      "value": "1950-06-15T08:05:00"
+     },
+     "F8": {
+      "type": "date",
+      "value": "2027-03-16"
+     },
+     "G1": {
+      "type": "text",
+      "value": "clock"
+     },
+     "G2": {
+      "type": "date",
+      "value": "06:30:15"
+     },
+     "G3": {
+      "type": "date",
+      "value": "23:59:59"
+     },
+     "G4": {
+      "type": "date",
+      "value": "00:00:01"
+     },
+     "G8": {
+      "type": "text",
+      "value": "_x0041_ and _x000D_"
+     }
+    },
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "Types",
+    "state": "visible"
+   },
+   {
+    "cells": {
+     "A1": {
+      "type": "text",
+      "value": "title over three"
+     },
+     "A2": {
+      "type": "text",
+      "value": "side"
+     },
+     "B2": {
+      "type": "number",
+      "value": 1
+     },
+     "C4": {
+      "type": "number",
+      "value": 2
+     }
+    },
+    "hiddenCols": [
+     "C"
+    ],
+    "hiddenRows": [
+     3
+    ],
+    "merged": [
+     "A1:C1",
+     "A2:A4",
+     "E5:F6"
+    ],
+    "name": "Merged",
+    "state": "visible"
+   },
+   {
+    "cells": {
+     "A1": {
+      "type": "text",
+      "value": "out of sight"
+     }
+    },
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "Hidden",
+    "state": "hidden"
+   },
+   {
+    "cells": {
+     "B2": {
+      "type": "number",
+      "value": 7
+     }
+    },
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "Very hidden",
+    "state": "veryHidden"
+   },
+   {
+    "cells": {},
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "Empty",
+    "state": "visible"
+   }
+  ],
+  "size": 7443
+ },
+ "written.xlsx": {
+  "date1904": false,
+  "sha256": "502a4e5bf0b12fd48d212040bcc7bb5f054e7ecc770035587d89c93ac7287e67",
+  "sheets": [
+   {
+    "cells": {
+     "A1": {
+      "type": "text",
+      "value": "text"
+     },
+     "A2": {
+      "type": "text",
+      "value": "larva"
+     },
+     "A3": {
+      "type": "text",
+      "value": "café αβ 漢字 🧪"
+     },
+     "A4": {
+      "type": "text",
+      "value": "<b>&amp; \"quoted\" 'single'"
+     },
+     "A5": {
+      "type": "text",
+      "value": "  spaces kept  "
+     },
+     "A6": {
+      "type": "text",
+      "value": "line one\nline two"
+     },
+     "B1": {
+      "type": "text",
+      "value": "number"
+     },
+     "B2": {
+      "type": "number",
+      "value": 0.3
+     },
+     "B3": {
+      "type": "number",
+      "value": -1.5e-07
+     },
+     "B4": {
+      "type": "number",
+      "value": 1e+300
+     },
+     "B5": {
+      "type": "number",
+      "value": 123456789.1234568
+     },
+     "B6": {
+      "type": "number",
+      "value": 5e-324
+     },
+     "B8": {
+      "type": "number",
+      "value": 0.5
+     },
+     "C1": {
+      "type": "text",
+      "value": "whole"
+     },
+     "C2": {
+      "type": "number",
+      "value": 42
+     },
+     "C3": {
+      "type": "number",
+      "value": 0
+     },
+     "C4": {
+      "type": "number",
+      "value": -17
+     },
+     "C5": {
+      "type": "number",
+      "value": 1048576
+     },
+     "C8": {
+      "type": "number",
+      "value": 45000
+     },
+     "D1": {
+      "type": "text",
+      "value": "flag"
+     },
+     "D2": {
+      "type": "boolean",
+      "value": true
+     },
+     "D3": {
+      "type": "boolean",
+      "value": false
+     },
+     "D5": {
+      "type": "boolean",
+      "value": true
+     },
+     "D8": {
+      "type": "date",
+      "value": "2023-03-15T06:00:00"
+     },
+     "E1": {
+      "type": "text",
+      "value": "day"
+     },
+     "E2": {
+      "type": "date",
+      "value": "2024-02-29"
+     },
+     "E3": {
+      "type": "date",
+      "value": "1999-12-31"
+     },
+     "E4": {
+      "type": "date",
+      "value": "1904-01-02"
+     },
+     "E5": {
+      "type": "date",
+      "value": "1900-03-01"
+     },
+     "E6": {
+      "type": "date",
+      "value": "9999-12-31"
+     },
+     "E8": {
+      "type": "elapsed",
+      "value": 1.5
+     },
+     "F1": {
+      "type": "text",
+      "value": "moment"
+     },
+     "F2": {
+      "type": "date",
+      "value": "2023-12-31T23:59:59"
+     },
+     "F3": {
+      "type": "date",
+      "value": "2000-01-01T12:00:00"
+     },
+     "F4": {
+      "type": "date",
+      "value": "1950-06-15T08:05:00"
+     },
+     "F8": {
+      "type": "date",
+      "value": "2023-03-15"
+     },
+     "G1": {
+      "type": "text",
+      "value": "clock"
+     },
+     "G2": {
+      "type": "date",
+      "value": "06:30:15"
+     },
+     "G3": {
+      "type": "date",
+      "value": "23:59:59"
+     },
+     "G4": {
+      "type": "date",
+      "value": "00:00:01"
+     },
+     "G8": {
+      "type": "text",
+      "value": "_x0041_ and _x000D_"
+     }
+    },
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "Types",
+    "state": "visible"
+   },
+   {
+    "cells": {
+     "A1": {
+      "type": "text",
+      "value": "title over three"
+     },
+     "A2": {
+      "type": "text",
+      "value": "side"
+     },
+     "B2": {
+      "type": "number",
+      "value": 1
+     },
+     "C4": {
+      "type": "number",
+      "value": 2
+     }
+    },
+    "hiddenCols": [
+     "C"
+    ],
+    "hiddenRows": [
+     3
+    ],
+    "merged": [
+     "A1:C1",
+     "A2:A4",
+     "E5:F6"
+    ],
+    "name": "Merged",
+    "state": "visible"
+   },
+   {
+    "cells": {
+     "A1": {
+      "type": "text",
+      "value": "out of sight"
+     }
+    },
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "Hidden",
+    "state": "hidden"
+   },
+   {
+    "cells": {
+     "B2": {
+      "type": "number",
+      "value": 7
+     }
+    },
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "Very hidden",
+    "state": "veryHidden"
+   },
+   {
+    "cells": {},
+    "hiddenCols": [],
+    "hiddenRows": [],
+    "merged": [],
+    "name": "Empty",
+    "state": "visible"
+   }
+  ],
+  "size": 7435
+ }
+}

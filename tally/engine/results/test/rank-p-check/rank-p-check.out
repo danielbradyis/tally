@@ -1,0 +1,38 @@
+
+== mannwhitney  U = 163 
+                     engine                  analyse.js 
+             0.008898852947              0.008136849760 
+         exact_doubled_tail exactRankTests_wilcox.exact 
+             0.008898852947              0.008429686086 
+                 coin_exact             coin_asymptotic 
+             0.008429686086              0.007599832056 
+wilcox.test_exactT_correctT wilcox.test_exactF_correctT 
+             0.008136849760              0.008136849760 
+wilcox.test_exactF_correctF 
+             0.007599832056 
+
+== mannwhitney-count  U = 228 
+                     engine                  analyse.js 
+            5.296795658e-05             1.731941633e-04 
+         exact_doubled_tail exactRankTests_wilcox.exact 
+            5.296795658e-05             5.296795658e-05 
+                 coin_exact             coin_asymptotic 
+            5.296795658e-05             1.605970592e-04 
+wilcox.test_exactT_correctT wilcox.test_exactF_correctT 
+            1.731941633e-04             1.731941633e-04 
+wilcox.test_exactF_correctF 
+            1.605970592e-04 
+
+== wilcoxon (xoverrank)  U = 171.5 
+                     engine                  analyse.js 
+              0.01194740607               0.01349034272 
+         exact_doubled_tail exactRankTests_wilcox.exact 
+              0.01194740607               0.01194740607 
+                 coin_exact             coin_asymptotic 
+              0.01194740607               0.01271436610 
+wilcox.test_exactT_correctT wilcox.test_exactF_correctT 
+              0.01349034272               0.01349034272 
+wilcox.test_exactF_correctF 
+              0.01271436610 
+
+R 4 3.3  coin 1.4.6  exactRankTests 0.8.37 

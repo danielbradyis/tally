@@ -1,0 +1,706 @@
+{
+ "version": "0.1",
+ "note": "Tally's Plan questions, round 1 (the biology core). Data, not code: the player (tools/player/) and later Tally itself read this file. Ids never change (AGENTS.md rule 8). Every visible string here is English source for tr().",
+ "sections": [
+  "Aim",
+  "Subjects",
+  "Design",
+  "Measure",
+  "Size",
+  "Check",
+  "Data",
+  "Analyse",
+  "Result",
+  "Report"
+ ],
+ "intake": {
+  "intro": "Before we start, tell me what you know about the experiment so far, or what you have in mind. Three short lines; leave any blank. I will show you what I understood and ask the rest.",
+  "prompts": [
+   {
+    "id": "what",
+    "text": "What are you studying?",
+    "example": "for example: mice; cell cultures; people; fruit flies",
+    "max": 120
+   },
+   {
+    "id": "how",
+    "text": "Roughly how many, and in what groups?",
+    "example": "for example: 24 mice in two groups; 3 cell lines, 6 dishes each",
+    "max": 120
+   },
+   {
+    "id": "aim",
+    "text": "What are you comparing or measuring?",
+    "example": "for example: cholesterol on two diets; wheel running after a drug; survival on two foods",
+    "max": 120
+   }
+  ],
+  "vocabulary": {
+   "subject": {
+    "mice": [
+     "mice",
+     "mouse",
+     "c57",
+     "balb"
+    ],
+    "rats": [
+     "rats",
+     "rat",
+     "wistar"
+    ],
+    "flies": [
+     "flies",
+     "fly",
+     "drosophila",
+     "dgrp"
+    ],
+    "cells": [
+     "cells",
+     "cell",
+     "culture",
+     "cultures",
+     "dishes",
+     "wells"
+    ],
+    "people": [
+     "people",
+     "patients",
+     "participants",
+     "humans",
+     "volunteers",
+     "subjects"
+    ]
+   },
+   "goal": {
+    "compare": [
+     "compar",
+     "versus",
+     " vs ",
+     "difference",
+     "effect of",
+     "treated",
+     "control",
+     "diet",
+     "drug",
+     "dose"
+    ],
+    "relate": [
+     "correlat",
+     "relation",
+     "against",
+     "predict",
+     "rise with",
+     "rises with",
+     "association"
+    ],
+    "describe": [
+     "describe",
+     "distribution",
+     "summar"
+    ]
+   },
+   "groups": {
+    "two": [
+     "two groups",
+     "2 groups",
+     "two diets",
+     "two foods",
+     "treated and",
+     "control and"
+    ],
+    "three": [
+     "three",
+     "3 groups",
+     "four",
+     "five",
+     "doses",
+     "lines"
+    ]
+   },
+   "measure": {
+    "numbers": [
+     "cholesterol",
+     "weight",
+     "rate",
+     "level",
+     "concentration",
+     "count",
+     "running",
+     "time",
+     "length",
+     "score",
+     "glucose",
+     "pressure"
+    ],
+    "times": [
+     "survival",
+     "lifespan",
+     "time to",
+     "until"
+    ],
+    "categories": [
+     "yes or no",
+     "alive or dead",
+     "proportion",
+     "percentage of"
+    ]
+   }
+  }
+ },
+ "start": "aim",
+ "questions": {
+  "aim": {
+   "section": "Aim",
+   "type": "text",
+   "who": "You tell Tally",
+   "text": "What do you want to find out?",
+   "help": "One sentence, in your own words. It becomes the first line of your report.",
+   "example": "Whether a high-fat diet raises cholesterol in C57BL/6J mice.",
+   "fact": "aim",
+   "next": "subject"
+  },
+  "subject": {
+   "section": "Subjects",
+   "type": "single",
+   "who": "You tell Tally",
+   "text": "What are you studying?",
+   "fact": "subject",
+   "options": [
+    {
+     "id": "mice",
+     "label": "Mice",
+     "next": "goal"
+    },
+    {
+     "id": "rats",
+     "label": "Rats",
+     "next": "goal"
+    },
+    {
+     "id": "flies",
+     "label": "Fruit flies",
+     "next": "goal"
+    },
+    {
+     "id": "cells",
+     "label": "Cell cultures",
+     "next": "goal"
+    },
+    {
+     "id": "people",
+     "label": "People",
+     "next": "goal"
+    },
+    {
+     "id": "other",
+     "label": "Something else",
+     "next": "goal"
+    }
+   ]
+  },
+  "goal": {
+   "section": "Design",
+   "type": "single",
+   "who": "You tell Tally",
+   "text": "What are you doing?",
+   "fact": "goal",
+   "options": [
+    {
+     "id": "compare",
+     "label": "Comparing groups: does something differ between them?",
+     "next": "groups"
+    },
+    {
+     "id": "relate",
+     "label": "Relating two measures: does one change with the other?",
+     "next": "measures"
+    },
+    {
+     "id": "describe",
+     "label": "Describing one set of measurements",
+     "next": "measure"
+    }
+   ]
+  },
+  "groups": {
+   "section": "Design",
+   "type": "single",
+   "who": "You tell Tally",
+   "text": "How many groups are you comparing?",
+   "fact": "groups",
+   "options": [
+    {
+     "id": "two",
+     "label": "Two (for example treated and control)",
+     "next": "unit"
+    },
+    {
+     "id": "three",
+     "label": "Three or more (for example several doses)",
+     "next": "unit"
+    }
+   ]
+  },
+  "unit": {
+   "section": "Design",
+   "type": "single",
+   "who": "You tell Tally what you did",
+   "text": "How will the mice share cages?",
+   "help": "The unit of analysis. If the treatment was given to a whole cage, dish or vial, that is the unit, not the animals in it.",
+   "fact": "unit",
+   "options": [
+    {
+     "id": "animal",
+     "label": "Each animal or person on its own",
+     "next": "paired"
+    },
+    {
+     "id": "cage",
+     "label": "Each cage, vial or dish: everything in it got the same treatment",
+     "next": "paired"
+    },
+    {
+     "id": "litter",
+     "label": "Each litter or batch",
+     "next": "paired"
+    }
+   ]
+  },
+  "paired": {
+   "section": "Design",
+   "type": "single",
+   "who": "You tell Tally what you did",
+   "text": "Are the groups made of the same individuals measured more than once, or of different individuals?",
+   "fact": "paired",
+   "options": [
+    {
+     "id": "independent",
+     "label": "Different individuals in each group",
+     "next": "repeated"
+    },
+    {
+     "id": "paired",
+     "label": "The same individuals, measured before and after (or in both conditions)",
+     "next": "repeated"
+    }
+   ]
+  },
+  "repeated": {
+   "section": "Design",
+   "type": "single",
+   "who": "You tell Tally what you did",
+   "text": "How often was each one measured?",
+   "fact": "repeated",
+   "options": [
+    {
+     "id": "once",
+     "label": "Once",
+     "next": "measure"
+    },
+    {
+     "id": "series",
+     "label": "Several times over a period",
+     "next": "measure"
+    }
+   ]
+  },
+  "measure": {
+   "section": "Measure",
+   "type": "single",
+   "who": "You tell Tally",
+   "text": "What kind of measurement is it?",
+   "fact": "measure",
+   "options": [
+    {
+     "id": "numbers",
+     "label": "A number on a scale (weight, concentration, rate, score)",
+     "next": "measure_name"
+    },
+    {
+     "id": "categories",
+     "label": "A category (alive or dead, yes or no, which type)",
+     "next": "measure_name"
+    },
+    {
+     "id": "times",
+     "label": "A time until something happens (death, relapse, first event)",
+     "next": "measure_name"
+    }
+   ]
+  },
+  "measure_name": {
+   "section": "Measure",
+   "type": "text",
+   "who": "You tell Tally",
+   "text": "What is the measurement called, and in what unit?",
+   "example": "plasma cholesterol, mg/dL",
+   "fact": "measure_name",
+   "next": "effect"
+  },
+  "effect": {
+   "section": "Size",
+   "type": "text",
+   "who": "You tell Tally, before it shows how many that needs",
+   "text": "What is the smallest difference that would matter to you, and why?",
+   "example": "40 mg/dL: below that it would not change what we feed",
+   "fact": "effect",
+   "next": "check"
+  },
+  "measures": {
+   "section": "Measure",
+   "type": "text",
+   "who": "You tell Tally",
+   "text": "Which two measurements, and in what units?",
+   "example": "body weight (g) and plasma cholesterol (mg/dL)",
+   "fact": "measure_name",
+   "next": "relation"
+  },
+  "relation": {
+   "section": "Design",
+   "type": "single",
+   "who": "You tell Tally",
+   "text": "What do you want to know about them?",
+   "fact": "relation",
+   "options": [
+    {
+     "id": "together",
+     "label": "Whether they move together",
+     "next": "check"
+    },
+    {
+     "id": "predict",
+     "label": "How to predict one from the other",
+     "next": "check"
+    }
+   ]
+  },
+  "check": {
+   "section": "Check",
+   "type": "check",
+   "who": "Tally replies",
+   "text": "Your plan in one breath",
+   "next": "data"
+  },
+  "data": {
+   "section": "Data",
+   "type": "data",
+   "who": "You give Tally the data",
+   "text": "Which data, and which columns?",
+   "next": "analyse"
+  },
+  "analyse": {
+   "section": "Analyse",
+   "type": "analyse",
+   "who": "Tally replies",
+   "text": "The checks, and the test that fits",
+   "next": "result"
+  },
+  "result": {
+   "section": "Result",
+   "type": "result",
+   "who": "Tally replies",
+   "text": "The result",
+   "next": "report"
+  },
+  "report": {
+   "section": "Report",
+   "type": "report",
+   "who": "Tally replies",
+   "text": "Publication text"
+  }
+ },
+ "tests": {
+  "welch": {
+   "name": "Welch's t test",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "two",
+    "paired": "independent",
+    "measure": "numbers"
+   },
+   "needs": [
+    "normal"
+   ],
+   "effect": "hedges_g",
+   "why": "the two groups held different individuals and the question was about their averages; Welch's version does not need equal spread"
+  },
+  "student": {
+   "name": "Student's t test",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "two",
+    "paired": "independent",
+    "measure": "numbers"
+   },
+   "needs": [
+    "normal",
+    "equal_var"
+   ],
+   "effect": "hedges_g",
+   "why": "the two groups held different individuals, the question was about their averages, and equal spread was expected for a reason given in advance"
+  },
+  "mwu": {
+   "name": "Mann–Whitney U test",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "two",
+    "paired": "independent",
+    "measure": "numbers"
+   },
+   "needs": [],
+   "effect": "rank_biserial",
+   "why": "the two groups held different individuals and the values were scores or counts, or the question was whether one group tends to have larger values"
+  },
+  "paired_t": {
+   "name": "Paired t test",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "two",
+    "paired": "paired",
+    "measure": "numbers"
+   },
+   "needs": [
+    "normal_diff"
+   ],
+   "effect": "hedges_g",
+   "why": "the same individuals were measured twice and the question was about the average change"
+  },
+  "wilcoxon": {
+   "name": "Wilcoxon signed-rank test",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "two",
+    "paired": "paired",
+    "measure": "numbers"
+   },
+   "needs": [],
+   "effect": "rank_biserial",
+   "why": "the same individuals were measured twice and the values were scores or counts, or the question was whether changes are mostly upward or mostly downward, taking their sizes into account"
+  },
+  "anova": {
+   "name": "One-way ANOVA",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "three",
+    "paired": "independent",
+    "measure": "numbers"
+   },
+   "needs": [
+    "normal",
+    "equal_var"
+   ],
+   "effect": "eta2",
+   "why": "three or more groups held different individuals, the question was about their averages, and equal spread was expected for a reason given in advance"
+  },
+  "welch_anova": {
+   "name": "Welch's one-way ANOVA",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "three",
+    "paired": "independent",
+    "measure": "numbers"
+   },
+   "needs": [
+    "normal"
+   ],
+   "effect": "eta2",
+   "why": "three or more groups held different individuals and the question was about their averages; Welch's version does not need equal spread"
+  },
+  "kruskal": {
+   "name": "Kruskal–Wallis test",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "three",
+    "paired": "independent",
+    "measure": "numbers"
+   },
+   "needs": [],
+   "effect": "epsilon2",
+   "why": "three or more groups held different individuals and the values were scores or counts, or the question was whether some groups tend to have larger values"
+  },
+  "pearson": {
+   "name": "Pearson's correlation",
+   "family": "Correlation and regression",
+   "fits": {
+    "goal": "relate",
+    "relation": "together"
+   },
+   "needs": [
+    "normal_both"
+   ],
+   "effect": "r",
+   "why": "two measurements on the same individuals, and the question was whether they follow a straight line together"
+  },
+  "spearman": {
+   "name": "Spearman's correlation",
+   "family": "Correlation and regression",
+   "fits": {
+    "goal": "relate",
+    "relation": "together"
+   },
+   "needs": [],
+   "effect": "rho",
+   "why": "two measures on the same individuals, and the values were scores or counts, or the question was whether one rises (or falls) steadily with the other"
+  },
+  "linreg": {
+   "name": "Linear regression",
+   "family": "Correlation and regression",
+   "fits": {
+    "goal": "relate",
+    "relation": "predict"
+   },
+   "needs": [],
+   "effect": "r2",
+   "why": "the question was how to predict one measure from the other"
+  },
+  "describe": {
+   "name": "Descriptive statistics",
+   "family": "Descriptive statistics",
+   "fits": {
+    "goal": "describe"
+   },
+   "needs": [],
+   "effect": "none",
+   "why": "the question was to describe one set of measurements"
+  },
+  "chi_square": {
+   "name": "Chi-square test",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "measure": "categories"
+   },
+   "needs": [],
+   "effect": "cramers_v",
+   "addin": "Counts",
+   "why": "the outcome was a category and the groups were compared by their proportions"
+  },
+  "survival": {
+   "name": "Log-rank test (Kaplan–Meier)",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "measure": "times"
+   },
+   "needs": [],
+   "effect": "hazard_ratio",
+   "addin": "Survival",
+   "why": "the outcome was a time until an event, with some not yet reached"
+  },
+  "rm_anova": {
+   "name": "Repeated-measures ANOVA",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "three",
+    "paired": "paired",
+    "measure": "numbers"
+   },
+   "needs": [
+    "normal"
+   ],
+   "effect": "eta2",
+   "addin": "Repeated measures",
+   "why": "the same individuals were measured under three or more conditions"
+  },
+  "friedman": {
+   "name": "Friedman test",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "groups": "three",
+    "paired": "paired",
+    "measure": "numbers"
+   },
+   "needs": [],
+   "effect": "kendalls_w",
+   "addin": "Repeated measures",
+   "why": "the same individuals were measured under three or more conditions and the values were scores or counts, or the question was about a tendency"
+  },
+  "mixed": {
+   "name": "Mixed model",
+   "family": "Group comparisons",
+   "fits": {
+    "goal": "compare",
+    "repeated": "series",
+    "measure": "numbers"
+   },
+   "needs": [],
+   "effect": "r2",
+   "addin": "Mixed models",
+   "why": "each individual was measured several times over a period, so the measurements within an individual are not independent"
+  }
+ },
+ "effects": {
+  "hedges_g": {
+   "name": "Hedges' g",
+   "scale": "Cohen's benchmarks for d and g: 0.2 small, 0.5 medium, 0.8 large",
+   "meaning": "the difference between the group means in units of their pooled standard deviation, corrected for small samples"
+  },
+  "rank_biserial": {
+   "name": "rank-biserial r",
+   "scale": "read like a correlation: 0.1 small, 0.3 medium, 0.5 large",
+   "meaning": "the difference between the chance that a value from one group exceeds one from the other and the reverse"
+  },
+  "eta2": {
+   "name": "eta squared",
+   "scale": "0.01 small, 0.06 medium, 0.14 large",
+   "meaning": "the share of the variation in the measure that the groups account for"
+  },
+  "epsilon2": {
+   "name": "epsilon squared",
+   "scale": "0.01 small, 0.06 medium, 0.14 large",
+   "meaning": "the share of the variation in ranks that the groups account for"
+  },
+  "r": {
+   "name": "r",
+   "scale": "0.1 small, 0.3 medium, 0.5 large",
+   "meaning": "how closely the two measures follow a straight line; r squared is the share of the variation in one that a straight line on the other explains"
+  },
+  "rho": {
+   "name": "Spearman's rho",
+   "scale": "0.1 small, 0.3 medium, 0.5 large",
+   "meaning": "how closely the two measures keep the same order"
+  },
+  "r2": {
+   "name": "R squared",
+   "scale": "the share of the variation explained; read with the slope and its unit",
+   "meaning": "how much of the variation in the predicted measure the other measure explains"
+  },
+  "none": {
+   "name": "",
+   "scale": "",
+   "meaning": ""
+  },
+  "cramers_v": {
+   "name": "Cramér's V",
+   "scale": "for a 2 × 2 table 0.1 small, 0.3 medium, 0.5 large; the benchmarks shrink as the table grows",
+   "meaning": "how strongly the category depends on the group"
+  },
+  "hazard_ratio": {
+   "name": "hazard ratio",
+   "scale": "read against 1: 1 is no difference, 2 is twice the rate of the event",
+   "meaning": "how many times higher the rate of the event is in one group than the other, at any moment, among those still at risk"
+  },
+  "kendalls_w": {
+   "name": "Kendall's W",
+   "scale": "0 no agreement to 1 complete agreement",
+   "meaning": "how consistently the conditions are ordered within individuals"
+  }
+ },
+ "checks": {
+  "normal": "Normality within each group: Shapiro–Wilk",
+  "equal_var": "Equality of variances: Brown–Forsythe",
+  "normal_both": "Normality of each measure: Shapiro–Wilk",
+  "normal_diff": "Normality of the paired differences: Shapiro–Wilk"
+ },
+ "addins_note": "A test with an \"addin\" is not in the core: Tally installs that add-in in the background with the person's standing permission, or says at this question what must be allowed. In the player these show the sentence and stop there."
+}

@@ -1,0 +1,760 @@
+Tally outside check, prompt 1 of 2. Participant T01, 2026-11-12.
+
+You are helping to check a statistics program. Read the study and the dataset, then say which statistical test you would use to answer the main question, and why. Use only what is written here. Reply in exactly the format at the end, briefly.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Silkworms
+- You already have 600 larvae.
+- They come from several egg batches.
+- Half the rearing boxes will get warmer rearing (a change to the rearing conditions).
+- The others will get the usual conditions.
+- The larvae in a rearing box share one portion.
+- You will measure larval weight and cocoon weight every day for 8 days.
+- Several people will each measure some of the larvae.
+- Does warmer rearing change larval weight in larvae,
+- either way?
+- Larval weight comes first. Also shown: cocoon weight.
+- How fast it changes counts.
+- Larval weight is always above zero, so the change is given as a percentage (for example 10% higher).
+- You will have 6 rearing boxes with warmer rearing and 6 without.
+- Tally picks at random which rearing boxes get warmer rearing.
+- The person measuring sees only a code for each, until the end.
+- The result will apply to 5th instar larvae.
+Main result: Larval weight (g)
+Sides in the dataset:
+- side A: without warmer rearing (in the dataset: 300 rows, 6 values of the column "holder", 50 rows each)
+- side B: warmer rearing (in the dataset: 300 rows, 6 values of the column "holder", 50 rows each)
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Larval weight
+- also 1: Cocoon weight
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 600 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+- Readings at 0, 1, 2, 3, 4, 5, 6, 7, 8 days; the effect is a difference in the rate of change of the log values per day. At the last reading the spread splits into the level of each (0.5), its own rate (0.25) and the rest (0.25) (defaults).
+- Several results for each one: 2, each in its own column.
+- On the log scale: the typical value 25 taken as the geometric mean; the SD of the natural-log values 0.2118, (ln 35 - ln 15) / 4; the smallest difference 6 as the ratio (typical + smallest) / typical = 1.24.
+- 9 readings at days 0, 1, 2, 3, 4, 5, 6, 7, 8.
+- The smallest difference in rate: the smallest difference (as a log ratio) over the 8 days from the first reading to the last, 0.02689 per day.
+- The made-up effect: side B +0.0268889 against side A (in the rate of the natural-log values per day).
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	holder	repeat	shelf	measured by	egg batch	result 1 day 0	result 1 day 1	result 1 day 2	result 1 day 3	result 1 day 4	result 1 day 5	result 1 day 6	result 1 day 7	result 1 day 8	also 1 day 0	also 1 day 1	also 1 day 2	also 1 day 3	also 1 day 4	also 1 day 5	also 1 day 6	also 1 day 7	also 1 day 8
+S001	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.84	21.64	17.62	21.4	20.3	19.54	20.41	21.21	19.56	7.48	8.34	7.23	8.35	9.12	9.27	8.69	8.47	8.28
+S002	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.51	17.87	17.7	19.63	19.07	19.4	19.05	16.53	19.33	6.08	7.64	6.07	7.41	7.19	7.43	8.03	6.3	9
+S003	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.22	18.71	20.69	20.16	22.01	19.98	19.72	22.78	21.7	6.12	7.7	8.69	6.91	9.67	7.36	6.53	8.28	8.19
+S004	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	20.33	21.7	18.64	21.78	20.12	21.26	17.78	23.3	20.27	10.29	9.99	8.48	9.57	10.6	10.19	9.58	9.87	9.15
+S005	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.75	21.39	21.74	19.31	18.16	21.73	22.04	18.25	17.96	9.42	9.36	10.39	8.92	8.92	10.22	10.05	9.54	9.66
+S006	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	23.52	23.27	24.46	24.2	25.18	25.69	22.32	23.38	22.17	9.66	9.34	10.12	8.6	9.75	11.17	9.75	10.62	9.62
+S007	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	18.87	24.5	20.5	23.03	22.64	24.69	25.73	21.53	23.79	6.39	7.07	6.89	8.07	7.54	7.86	8.6	7.28	8.35
+S008	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	16.23	18.97	17.11	17.24	15.38	17.46	15.44	20.77	16.04	7.69	8.85	7.48	6.12	7.51	7.88	7.7	8.54	5.87
+S009	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	19.24	19.65	21.01	19.67	19.15	19.6	21.38	20.53	22.52	8.01	8.32	8.52	8.16	8.61	8.17	10.18	8.55	8.73
+S010	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	21.37	17.04	19.61	19.64	21.22	17.54	19.24	17.52	21.11	10.08	7.4	8.94	9.29	9.49	8.15	9.13	8.09	9.29
+S011	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.53	19.28	18.82	23.15	18.24	18.12	22.44	17.42	20.02	8.92	9.96	8.36	10.04	9.24	9.25	9.94	7.86	9.67
+S012	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	16.28	16.14	16.6	16	17.18	19.23	17.03	17.01	17.25	6.26	6.1	7.31	7.55	6.7	7.48	6.99	8.89	8.65
+S013	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	19.24	21.26	18.87	21.87	23.37	20.19	19.74	18.77	22.76	8.85	9.28	10.23	9.94	10.42	11.02	9.99	10.06	10.68
+S014	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	13.01	13.86	17.36	16.94	16.05	16.1	14.38	15.79	14.77	7.52	7.43	7.22	8.06	8.54	8.37	7.13	7.14	7.5
+S015	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	16.29	16.04	16.78	16.43	17.6	18.14	17.45	15.69	18.76	7.95	8.49	8.48	8.39	8.28	8.23	8.07	8.15	10.01
+S016	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	20.73	18.87	20.31	21.31	18.39	20.28	21.11	21.44	21.13	8.82	9.1	9.58	9.79	7.23	8.99	9.25	9.72	8.83
+S017	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.07	16.7	17.12	19.2	16.82	18.76	19.42	17.82	18	7.08	7.68	7.34	7.85	6.98	7.63	8.97	8.73	8.48
+S018	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	22.99	22.72	20.95	20.69	22.35	22.39	22.03	21.51	20.25	10.33	9.99	8.22	9.45	10.13	10.9	10.9	10.48	9.84
+S019	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	25.43	20.29	21	20.94	19.44	21.5	22.03	22.24	23.88	10.07	10.33	8.74	10.02	8.83	8.89	10.28	10.47	10.02
+S020	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.85	17.94	19.4	18.22	16.32	17.18	17.93	17.39	18.93	7.65	9.37	8.17	9.77	9.52	8.91	9.18	9.34	10.36
+S021	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	16.78	20.19	18.37	18.29	20.71	18.05	17.85	19.5	16.42	6.05	7.99	7.27	5.53	7.52	5.66	7.56	7.03	6.37
+S022	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.55	19.96	16.74	18.96	17.77	16.61	16.19	18.39	17.89	9.35	9.61	8.87	9.17	8.57	7.65	7.15	7.52	6.85
+S023	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.15	20.84	20.25	21.32	21.98	20.4	20.82	21.18	20.09	9.22	9.76	10.82	10.9	11.03	9.71	10.92	10.08	10.08
+S024	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	21.76	18.29	20.68	20.88	20.37	23.47	18.62	20.72	20.31	10.66	9.79	9.78	10.8	10.05	11.38	10.16	10.18	10.54
+S025	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	20.87	22.3	23.86	22.98	23.51	20.47	23.32	20.79	23.31	7.81	8	7.47	8.62	7.83	7.6	7.13	6.52	6.73
+S026	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	16.69	19.26	15.97	17	15.39	15.65	15.81	16.98	16.17	8.94	8.99	7.28	7.54	7.89	7.68	7.05	7.62	8.96
+S027	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	19.86	16.95	16.52	16.32	17.99	19.43	19.28	18.26	20.06	8.86	7.65	8.25	7.55	7.22	8.55	8.35	9.02	9.06
+S028	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	22.48	19.55	24.05	19.38	22.44	22.01	21.14	21	22.73	9.97	8.59	8.89	8.64	9.3	9.44	8.72	7.7	9.27
+S029	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	21.77	22.81	18.74	21.4	16.72	18.18	20.58	17.8	15.48	7.13	7.35	6.79	8.56	6.78	6.13	6.93	7.17	5.89
+S030	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	19.29	20.36	19.6	17.67	18.81	20.59	24.25	23.15	24.43	9.65	9.99	9.59	10.22	9.39	11.88	9.18	11.61	10.92
+S031	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	16.9	18.02	16.6	18.11	16.92	16.76	15.27	16.66	16.53	6.79	7.61	6.68	6.83	6.21	6.35	7.66	6.76	6.82
+S032	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	18.57	20.02	17.84	17.9	20.35	19.94	20.33	18.1	18.39	8.14	8.36	8.66	9.48	8.89	9.35	10.03	9.62	10.07
+S033	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	15.88	16.63	14.71	14.57	15.24	15.14	14.08	17.98	18.89	7.96	8.28	7.01	6.64	6.93	7.19	7.12	7.54	7.22
+S034	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	20.43	17.29	20.73	17.65	23.28	18.23	20.04	19.68	18.9	9.86	9.02	8.25	8.43	8.63	8.59	8.82	8.1	8.1
+S035	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	13.98	16.28	15.79	15.93	15.87	16.47	15.82	17.41	17.25	6.44	7	6.65	7.54	6.56	6.84	6.49	6.97	8.4
+S036	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	16.5	16.92	17.54	16.64	17.1	15.62	17.08	18.17	17.51	7.92	8.76	8.63	8.26	7.75	9.87	9.45	8.59	8.36
+S037	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.82	17.71	16.76	17.74	16.92	16.69	19.98	21.66	20.21	8.42	7.8	8.36	8.09	8.6	7.65	8.56	9.34	9.42
+S038	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	21.01	23	20.7	20.19	20.19	20.34	19.21	18.84	19.43	9.19	9.17	8.42	8.84	7.7	9.64	7.78	9.02	8.91
+S039	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.65	18.31	17.09	18.82	17.92	19.96	17.95	19.87	17.52	7.22	8.54	8.09	8.6	7.32	8.7	6.99	8.37	7.59
+S040	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	19.78	21.8	19.07	21.73	16.19	22.68	18.3	20.31	18.78	8.1	9.33	9.47	9.66	7.8	11.06	8.87	9.3	9.47
+S041	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	20.14	20.01	20.84	20.56	21.52	19.29	21.76	21.92	21.4	8.35	8.65	7.4	7.75	8.78	9.07	9.41	9.11	10.09
+S042	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	19.46	17.98	19.27	18.01	18.54	18.9	20.75	17.17	19.21	8.57	7.97	9.06	7.55	8.18	8.11	8.54	7.84	8.18
+S043	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	19.36	18.47	19.88	17.43	18.12	18.4	18.32	17.84	22.15	7.49	8.73	7.86	8.77	8.43	8.18	8.55	7.73	9.19
+S044	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	17.54	19.18	18.22	19.84	19.83	21.24	16.99	20.99	19.04	8.72	9.55	8.71	9.54	9.25	10.04	8.46	10.23	8.74
+S045	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	20.26	18.03	18.02	19.43	18.01	20.09	19.96	19.61	22.8	7.89	7.81	6.46	6.48	5.99	8.02	8.67	6.95	8.86
+S046	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	20.09	22.25	20.04	18.25	18.16	20	21.78	18.55	20.58	8.66	7.72	8.22	6.87	7.27	7.05	8.11	6.98	7.57
+S047	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	21.32	21.75	17.93	20.54	21.83	21.85	24.22	21.94	21.56	8.66	9.12	8.17	9.15	8.92	8.63	7.82	8.41	7.21
+S048	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	15.24	16.91	18.07	16.79	18.11	17.64	16.72	15.55	18.08	6.96	7.46	7.81	7.87	7.43	6.8	6.8	6.23	7.77
+S049	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	21.07	19.48	19.6	21.81	19.98	22.51	19.86	20.98	22	8.78	9.98	9.79	10.98	10.28	10.87	9.31	8.8	9.09
+S050	side A	H01	repeat 1	shelf 1	measured by 1	egg batch 1	22.44	19.23	22.9	20.15	21.84	21.25	20.82	21.49	23.87	10.47	8.8	9.94	10.68	10.52	11.21	10.84	10.7	12.29
+S051	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	19.59	18.89	20.12	20.18	17.55	18.08	16.81	23.9	21.71	10.24	10.34	10.38	9.2	9.03	8.56	8.18	10.36	9.05
+S052	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	16.09	17.34	16.53	16.3	16.1	17.04	16.06	15.79	14.66	8.47	8.48	8.34	7.17	8.18	8.45	7.75	7.81	7.25
+S053	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	16.88	18.88	18.67	19.67	20.14	21.91	22.02	22.84	20.95	8.31	8.56	8.51	9.48	8.86	9.82	9.13	9.93	8.07
+S054	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	24.64	21.32	21.36	21.52	24.82	22.67	24.25	25.18	26.57	9.53	8.03	7.64	7.88	9.26	8.3	9.33	8.48	8.77
+S055	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	14.16	18.18	18.26	20.2	19.98	17.16	18.63	21.91	21.16	8.98	9.66	10.02	9.14	10.06	9.6	10.47	11.64	12.45
+S056	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	20.66	22.76	21.09	20.45	18.24	20.25	21.82	20.84	21.45	8.4	8.2	9.06	8.74	8.15	8.35	9.6	9.05	8.18
+S057	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	17.46	16.56	17.3	17.33	17.57	16.15	16.94	18.37	18.75	10.75	9.09	8.9	9.19	8.99	9.28	9.38	9.47	9.53
+S058	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	22.17	17.53	17.57	16.11	17.09	16.83	20.12	17.14	17.76	8.56	8.69	7.63	9.27	6.93	8.47	8.65	8.06	10.17
+S059	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	19.53	15.21	17.92	18.13	15.29	18.45	19.05	16.81	16.78	9.33	9.2	10.24	10.78	7.98	9.2	10.69	9.14	8.81
+S060	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	15.4	17.87	16.28	16.25	16.79	14.73	15.7	15.09	15.01	7.63	7.98	8.77	7.63	8.78	7.48	8.16	8.43	7.08
+S061	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	16.49	16.86	15.78	14.63	14.96	13.86	14.47	13.15	15.31	6.52	7.66	7.38	7.76	7	7.41	8.33	7.49	6.6
+S062	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	15.63	16.71	17.73	20.53	16.86	16.38	15.76	16.23	17.73	7.84	9.47	9.49	9.41	8.46	10.06	8.7	9.39	7.98
+S063	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	18.31	22.33	18.58	23.56	22.1	21.09	23.4	20.27	24.5	7.55	8.99	8.51	9.08	8.33	8.13	9.37	7.85	8.72
+S064	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	21.19	20.92	21.39	22.01	24.33	22.82	22.08	21.46	25.11	8.26	9.35	9.53	9.52	10.6	10.36	10.32	10.72	11.53
+S065	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	21.28	20.59	20.15	20.1	21.39	20.18	22.54	21.42	23.44	8.51	9.99	8.77	9.51	8.33	8.32	9.4	8.18	9.23
+S066	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	20.71	19.68	21.46	20.91	22.77	18.64	20.63	20	22.23	10.39	8.53	9.42	10.19	10.89	9.67	10.2	9.92	11.29
+S067	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	21.32	20.25	21.82	21.42	19.33	19.52	19.33	16.35	18.66	9.07	9.15	9.32	10.63	8.97	10.51	9.4	8.61	9.42
+S068	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	20.6	18.11	20.06	19.99	19.65	21.87	18.78	19.22	18.14	8.75	8.74	10.24	9.39	10.05	10.68	10.35	10.06	9.61
+S069	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	17	16.22	18.34	16.97	17.18	17.02	17.29	14.16	16.35	7.68	8.09	7.85	9.01	8.04	7.36	8.14	7.78	7.09
+S070	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	17.22	18.05	19.79	17.31	16.87	15.78	18.57	17.04	17.19	7.52	8	7.92	7.29	6.82	7.44	6.69	8.3	7.65
+S071	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	17.91	19.66	19.51	18.3	20.23	21.08	19.38	19.15	20.86	7.23	9.04	9.43	8.5	8.64	9.33	8.55	9.72	8.87
+S072	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	16.67	20.25	21.99	22.41	22.21	21.36	23.48	23.49	22.53	8.09	9.33	8.74	9.7	10.34	9.72	11.04	10.89	10.12
+S073	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	19.05	19.53	17.76	14.75	18.11	19.43	17.63	18.07	19.36	9.83	11.04	10.32	8.42	10.75	11.12	10.53	10.28	11
+S074	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	19.23	21.56	21.51	19.02	21.98	20.5	21.4	19.9	20.23	7.55	8.17	7.71	7.74	9.3	8.95	8.65	9.24	8.09
+S075	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	19.34	21.62	16.99	19.07	16.57	21.83	19.63	17.09	17.48	10.01	11.21	10.78	11.29	10.02	11.15	10.85	10.83	12.2
+S076	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	18.4	21.68	21.81	18.98	20.75	22.51	19.77	22.92	24.01	8.58	8.55	8.78	8.62	8.79	8.43	8.15	8.58	10.14
+S077	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	21.8	20.79	18.69	17.89	19.39	19.56	21.31	19.78	16.53	8.67	7.7	8.33	7.26	7.9	7.75	8.56	8.62	7.1
+S078	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	14.85	16.62	18.04	19.74	18.93	20.02	22.49	21	19.63	7.68	7.98	7.79	8.18	7.92	8.65	9.68	8.28	8.24
+S079	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	20.56	21.85	21.94	20.7	20.38	22.7	21.76	23.68	24.55	8.95	9.05	8.89	9.62	8.59	9.8	9.54	10.01	10.38
+S080	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	19.2	20.41	22.89	17.11	21.41	18.42	18.01	18.43	19.02	8.55	8.99	9.12	7.31	8.09	8.29	7.81	6.92	8.62
+S081	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	23.92	24.04	22.55	21.01	25.38	23.64	20.1	24.72	20.04	9.76	9.09	9.05	9.32	10.75	10.4	9.28	10.87	8.83
+S082	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	14.52	14.16	17.81	16.06	17.6	12.41	12.87	14.75	15.32	8.32	8.86	9.26	9.12	9.78	7.98	8.77	8.35	9.26
+S083	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	18.01	18.61	16.65	21.24	19.95	20.07	19.7	18.27	20.35	8	9.01	8.33	9.09	8.73	9.12	8.42	7.11	9.38
+S084	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	20.66	19.71	21.2	20.36	20.35	19.8	19.9	19.05	18.69	10.15	8.45	9.44	8.08	8.03	7.85	8.16	8.56	8.15
+S085	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	15.53	15.58	15.2	18.13	15.71	17.4	17.38	17.66	17.21	6.61	6.73	6.88	7.76	8.04	8.85	9.92	9.46	8.72
+S086	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	19.56	19.1	19.78	19.1	18.66	20.47	19.05	16.83	17.85	8.58	8.16	7.69	7.44	7.71	7.44	7.86	7.23	7.47
+S087	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	21.94	22.89	22.55	24.65	25.43	24.19	24.01	25.1	26.68	9.55	9.94	9.64	10.1	9.34	10.57	10.2	10.47	9.9
+S088	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	18.08	18.39	20.02	23.44	21.82	22.07	22.7	22.5	21.68	9.63	9.34	9.23	11.55	11	11.72	10.54	11.31	9.99
+S089	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	15.24	16.16	13.24	15.04	17.07	14.3	14.03	13.95	14.83	9.65	9.66	8.76	8.58	10.31	9.85	9.63	10.61	9.13
+S090	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	18.13	18.24	17.39	17.36	17.29	16	18.83	17.26	17.14	8.79	9.7	10.04	10.59	10.33	11.14	10.81	10.83	10.08
+S091	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	18.02	18.23	19.84	16.82	16.8	16.4	18.3	20.62	16.8	9.84	8.73	10.05	8.82	10.4	9.94	9.55	11.44	9.53
+S092	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	20.25	18.49	21.75	20.03	21.89	23.77	19.28	22.24	21.26	8.28	8.28	9.45	9.45	9.32	9.9	10.06	9.2	10.69
+S093	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	19.66	18.03	19.58	19.7	20.1	18.07	19.36	18.25	17.17	8.95	7.84	7.42	7.85	7.47	8.62	8.08	7.71	7.37
+S094	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	17.26	18.28	18.79	20.26	18.53	18.89	18.37	19.03	20.38	8.42	8.34	9.02	8.68	9.52	8.29	8.33	8.9	9.59
+S095	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	18.23	17.61	17.23	18.6	15.9	17.77	18.46	17.47	15.23	8.3	6.76	7.09	8.75	7.06	8.42	9.57	8.98	8.55
+S096	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	22.45	21.5	20.14	22.98	20.98	22.38	23.33	22.23	22.08	9.99	9.92	9.03	10.79	10.21	10.9	10.8	10.6	9.93
+S097	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	20.54	18.56	22.96	21.74	19.41	22.49	22.64	22.31	22.42	8.72	8.8	8.97	9.33	9.13	11.14	10.34	10.63	11.27
+S098	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	14.26	15.08	14.66	16.09	16.53	14.08	13.97	12.73	17.05	6.37	6.94	6.56	7.86	8.3	8.6	8.05	7.52	8.22
+S099	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	19.21	21.09	20.05	21.73	20.52	21.27	21.18	19.56	22.82	8.83	10.25	9.17	10.78	10.97	11.37	10.1	10.31	10.9
+S100	side A	H02	repeat 2	shelf 1	measured by 1	egg batch 1	16.75	15.24	16.64	18.34	19.78	17.62	17.45	18.08	20.33	9.15	8.45	9.56	8.53	9.22	9.22	9.42	10.24	9.1
+S101	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	17.33	18.64	17.52	19.5	17.46	17.31	19.95	18.92	20.38	8.93	8.55	8.82	9.09	9.16	8.46	9.31	9.62	9.5
+S102	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	19.35	19.92	21.42	18.63	19.86	19.61	22.16	17.55	18.37	8.04	8.66	8.49	8.9	10.19	8.03	8.96	8.12	8.79
+S103	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.23	20.56	19.1	20.99	20.07	22.38	17.75	20.95	20.43	9.15	9.36	8.18	9.48	8.66	10.03	8.82	10.16	9.46
+S104	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	20.51	22.75	20.89	21.6	18.71	20.53	17.91	18.91	21.7	8.54	10.23	8.89	8.73	8.65	9.08	7.59	8.61	8.66
+S105	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	27.88	23.14	24.04	27.61	23.08	20.56	24.13	23.8	24.52	10.24	10.01	9.93	11.04	8.8	9.86	9.73	9.13	11.09
+S106	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	21.07	19.39	19.47	19.37	20.93	21.45	22.26	22.44	20.77	9.66	9.36	9.52	8.44	10.81	9.24	9.66	11.1	10.15
+S107	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.16	19.14	24.55	18.96	24.59	20.4	22.4	23.67	19.75	8.52	8.72	8.45	7.35	9.01	7.85	7.19	8.73	8.01
+S108	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	18.19	20.12	17.58	18.27	15.33	17.39	16.63	19.71	19.81	7.21	7.75	7.47	8.49	7.56	8.49	7.74	9.04	9.15
+S109	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	19.86	20.81	23.09	23.71	22.06	23.74	22.81	24.72	21.38	7.58	8.18	8.92	8.26	9.41	9.8	8.69	10.46	8.62
+S110	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	25.46	24.73	25.53	25.9	25.38	25.17	26.09	27.55	23.54	10.54	10.85	11.09	11.35	11.15	11.45	10.5	11.64	11.68
+S111	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	24.86	24.33	27.85	27.57	25.24	27.42	28.74	26.15	25.17	10.61	11.64	12.02	11	10.64	10.45	11.17	10.73	11.09
+S112	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	20.11	19.35	22.37	21.72	18.72	21.34	21.06	22.59	21.67	10.05	8.66	10.2	10.02	10.04	11.01	9.43	10.26	10.08
+S113	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	20.4	18.87	20.74	24.2	20.31	19.3	20.4	19.95	19.73	8.1	8.84	8.84	9.22	8.47	8.75	8.83	9.9	9.6
+S114	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.57	19.67	18.69	19.52	19.1	20.98	24.59	20.48	19.48	8.41	8.25	8.97	8.76	6.97	8.52	8.66	8.71	8.58
+S115	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	29.93	27.69	29.12	26.93	23.54	27.71	27.77	29.1	24.09	9.97	9.12	10.2	8.74	8.61	8.93	9.55	8.56	8.76
+S116	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.37	23.78	20.78	19.49	20.17	23.12	18.24	20.7	21.23	9.45	9.11	9.84	9.29	8.34	9.32	9.11	8.08	9.85
+S117	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.65	20.54	20.96	21.52	20.5	22.8	23.36	19.55	21.04	9.22	10.03	9.69	8.83	9.04	10.78	9.93	10.54	9.03
+S118	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	23.76	21.27	26.1	23.26	24.07	24.46	23	23.88	25.07	9.8	8.42	11.75	10.33	10.84	9.95	10.28	11.44	9.86
+S119	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	19.23	18.92	15.84	18.51	16.52	19.25	17.31	17.15	16.84	10.14	10.03	8.8	9.91	9.92	11.05	9.91	9.45	9.97
+S120	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	21.21	25.37	22.9	20.62	22.04	21.21	22.08	24.02	19.76	7.28	8.61	8.62	7.38	8.82	8.35	8.62	10.16	9
+S121	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	27.51	24.81	26.52	24.53	27.05	25.57	24.77	24.72	23.24	10.92	10.1	11.38	9.83	11.15	10.35	10.25	10.96	9.99
+S122	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	21.4	24.26	21.21	24.2	22.71	24	21.94	21.35	23.68	7.88	9.92	8.81	9.06	9.34	8.81	9.26	8.66	9.3
+S123	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	19.35	19.74	18.42	19.37	16.99	17.81	16.56	18.95	18.08	9.04	10.14	8.03	9.3	8.58	9.45	10.87	9.78	9.4
+S124	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	16.19	20.78	20.72	19.51	20.75	18.06	20.71	19.87	20.95	7.92	9.6	9.92	9.4	10.2	9.31	9.39	10.06	10.34
+S125	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	24.88	22.62	23.78	20.57	18.66	24.71	22.23	22.03	22.47	10.42	8.67	9.69	9.32	8.38	8.67	8.86	6.64	7.58
+S126	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	23.46	23.46	22.1	21.69	23.8	23.93	23.96	20.75	21.19	8.5	9.33	9.87	8.58	9.12	9.12	9.66	8.98	8.89
+S127	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	28.11	25.07	26.11	23.84	25.77	21.8	25.55	22.84	21.5	12.12	11.67	11.36	11.27	10.92	11.07	11.99	10.26	11.16
+S128	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	25.24	21.74	21.7	23.98	21.68	21.64	23.28	22.32	20.38	8.69	7.98	7.29	7.7	7.59	7.83	8.87	8.7	6.57
+S129	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	23.21	21.81	21.87	22.62	20.97	24.65	21.91	25.59	25.71	9.2	9.71	8.97	10.46	7.59	9.87	8.96	11.76	10.95
+S130	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	19.46	17.29	19.13	18.23	21.18	19.59	19.26	17.34	19.6	8.62	9.23	8.28	7.79	8.96	9.14	8.36	9.18	9.68
+S131	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.28	22.68	19.51	19.99	23.89	23.07	24.75	22.69	19.69	7.8	7.73	6.86	5.92	9.28	9.36	9	8.52	7.68
+S132	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	25.61	30.49	28.58	33.44	29.09	27.61	34.47	28.23	28.27	11.83	11.7	11.2	12.62	11.77	12.31	11	11.64	11.25
+S133	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	18.14	18.1	17.77	20.29	19.46	20.04	18.41	20.21	17.99	9.56	9.73	9.74	10.57	10.43	9.87	9.97	10.44	10.06
+S134	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	23.49	25.72	24.51	24.33	25.33	22.62	23.5	25.85	25.11	8.49	9.28	9.2	10.3	9.44	9.15	9.93	10.08	10.53
+S135	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.22	24.79	23.91	20.84	23.74	23.59	20.14	24.77	21.87	8.6	8.45	7.95	8.47	8.79	8.51	7.91	8.37	8.85
+S136	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	21.62	22.64	19.86	19.17	21.47	21.87	22.09	17.46	22.88	9.36	9.74	9.67	9	10.3	9.33	11.15	9.8	11
+S137	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	20.23	18.52	17.02	16.92	20.14	21.12	17.6	16.73	18.48	8.32	8.18	7.68	6.66	9.12	10.36	6.81	7.14	7.24
+S138	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	23.83	23.94	23.44	22.31	22.5	24.02	27.99	23.52	24.84	9.49	10.32	9.14	10.57	9.24	8.3	9.37	9.48	9.12
+S139	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.68	19.52	20.59	20.99	21.42	20.87	20.69	22.38	23.07	8.94	8.98	9.34	9.59	8.95	9.34	8.8	9.29	10.13
+S140	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	23.19	21.1	19.91	20.07	20.17	21.73	20	21.08	19.86	9.5	8.29	8.75	8.36	7.95	9.21	8.31	7.71	6.99
+S141	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	26.54	28.29	29.27	26.7	29.91	30.91	24.61	26.3	28.15	10.28	12.04	10.49	10.78	11.72	11.06	9.95	11.51	11.24
+S142	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.2	26.16	25.22	25.12	26.24	25.98	25.01	25.97	25.38	11.46	11.55	12.29	11.77	11.08	13.26	12.38	12.26	11.89
+S143	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	21.39	24.63	23.92	21.48	23.82	22.94	21.48	21.51	21.83	10.41	11.25	11.27	11.63	12.89	11.68	12.15	11.3	12.11
+S144	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.56	21.77	22.32	21.68	21.81	20.8	23.3	24.84	22.39	9.63	8.38	9.77	9.91	8.46	8.37	9.53	9.03	10.35
+S145	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	21.09	23.69	24.19	22.04	24.52	23.35	20.72	22.06	24.66	9.23	10.53	10.82	10.76	10.85	10.96	10.65	10.34	11.01
+S146	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	20.25	21.33	24.37	24.11	22.68	23.69	22.78	20.21	19.13	8.51	8.35	9.46	9.18	8.96	9.71	9.06	9.26	8.24
+S147	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	17.49	18.2	18.47	20.2	20.04	20.72	18.67	18.16	19.88	9.28	9.15	9.51	9.99	9.45	9.52	11.39	9.77	10.76
+S148	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.61	21.01	21.76	22.04	21.12	22.02	24.94	25.45	20.84	9.93	9.61	10.09	9.83	9.9	10.46	10.88	10.96	10.66
+S149	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	20.13	21.68	22.15	22.12	22.22	19.38	21.86	20.95	18.29	9.16	10.74	10.23	10.46	10.09	9.19	9.96	9.29	8.32
+S150	side A	H03	repeat 1	shelf 2	measured by 1	egg batch 1	22.75	23.48	21.4	21.84	24.82	21.59	20.81	21.92	21.24	9.39	9.05	9.51	8.57	9.03	9.5	8.12	8.28	7.8
+S151	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	26.79	28.9	27.28	24.93	26.31	26.47	23.15	27.2	26.81	10.66	9.75	10.84	9.38	9.68	8.78	8.13	9.13	8.68
+S152	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	32.13	28.51	30.32	32.32	36.26	33.07	29.5	34.92	30.4	11.04	11.06	11.83	10.87	12.09	12.52	10.82	11.66	10.52
+S153	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	22.53	24.38	25.66	22.91	29.29	22.49	23.23	28.51	26.3	8.51	9.78	10.49	9.73	10.81	9.31	9.92	10.19	9.89
+S154	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	23.74	24.16	28.39	19.81	25.5	23.17	26.46	24.14	27.96	8.2	9.02	10.14	8.15	8.1	8.83	8.49	8.1	9.87
+S155	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	25.95	28.01	30.25	31.23	29.23	28.94	28.32	27.86	33.53	10.44	11.81	10.89	10.31	11.49	10.77	10.73	10.56	10.41
+S156	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	20.99	26.07	25.01	22.46	23.32	22.86	21.56	19.76	18.91	9.91	10.2	10.1	10.85	10.86	11.21	11.15	11.37	10.69
+S157	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	24.7	25.24	27.64	26.15	27.7	22.9	25.49	29.06	30.48	9.92	9.77	9.34	9.11	9.94	8.27	9.07	10.49	10.34
+S158	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	21.12	24.16	24.5	22.25	27.11	26.8	26.54	25.64	27.88	8.06	8.05	8.74	8.28	9.39	8.84	9.55	9.37	10.19
+S159	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	23.1	22.49	28.74	23.75	24.54	25.89	26.71	27.23	22.74	8.98	9.3	10.41	9.98	10.63	11.34	9.43	10.17	8.58
+S160	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	27.65	25.43	25.89	27.03	25.81	28.69	30.1	32.61	31.8	11.28	10.54	11.62	11.49	11.68	11.37	12.69	11.98	12.04
+S161	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	26.78	26.56	25.07	27.47	26.58	26.65	28.22	30.19	26.52	11.36	11.7	10.46	11.1	10.76	12.9	11.36	11.82	11.53
+S162	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	23.74	20.13	24.25	21.93	22.82	25.73	22.89	24.77	24.7	10.77	10.74	10.72	11.09	9.7	11.48	11.37	11.35	11.59
+S163	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	17.38	19.6	20.17	21.8	19.52	22.28	19.39	20.48	20.51	6.38	6.92	7.2	7.45	7.46	6.94	6.99	6.5	7.75
+S164	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	30.47	28.07	30.51	31.22	31.73	34	33	32.05	36.01	9.94	10.82	10.39	10.01	10.27	9.19	11.14	9.05	9.98
+S165	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	20.29	23.78	22.18	24.04	21.22	22.32	23.69	19.96	22.33	9.35	9.64	9.56	10.41	9.77	9.65	10.12	10.3	10.59
+S166	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	21.56	21.89	27.51	25.15	28.69	31.32	27.09	30.12	30.06	9.49	10.14	11.15	9.73	11.27	10.76	11.69	12.19	11.35
+S167	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	18.76	20.43	24.4	20.29	22.7	22.75	23.69	25.67	28.32	7.61	8.67	10.52	8.64	9.45	10.1	10.05	9.89	10.26
+S168	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	20.24	18.66	21.98	21.18	22.71	22.02	24.2	23.83	23.18	9.25	7.7	8.87	9.04	9.78	10.02	9.76	9.19	9.07
+S169	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	23.11	25.67	22.37	20.23	18.72	18.44	20.58	19.6	19.87	8.24	9.17	8.73	7.78	6.21	6.39	7.23	6.93	7.38
+S170	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	24.06	27.63	29	26.91	25.93	29.57	30.08	25.62	29.11	10.36	10.42	11.09	10.28	10.57	11.41	11.08	10.07	10.23
+S171	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	24.06	26.97	27.11	27.68	26.31	25.81	24.92	27.55	28.08	10.4	11.71	11.21	10.4	10.79	10.43	9.82	11.44	11.7
+S172	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	27.3	26.07	28.66	27.9	27.75	28.05	30.23	29.63	32.83	8.9	8.09	9.29	9.18	8.93	8.57	9.11	9.63	10.01
+S173	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	29.84	26.12	30.08	28.67	25.86	27.62	30.47	30.74	29.25	10.62	10.11	9.94	11.56	10.95	10.19	11.23	10.53	10.46
+S174	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	26.82	28.4	27.78	26.99	25.23	30.82	28.67	25.6	28.02	9.68	11.01	10.87	10.98	9.73	11.17	11.13	11.05	10.71
+S175	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	21.58	23.9	21.63	24.25	24.64	26.11	28.77	26.16	26.48	7.47	9.85	8.38	8.65	8.51	8.58	10.3	9.79	9.74
+S176	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	19.8	22.47	25.56	23.35	23.74	25.38	27.66	26.56	32.15	6.49	8.6	10.81	8.85	8.55	8.05	10.2	9.89	11.56
+S177	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	24.85	26	27.29	33.84	33.43	27.19	35.38	29.38	31.92	9.39	10.39	8.93	10.08	10.04	9.21	10.21	9.09	10.58
+S178	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	23.53	26.24	25.18	26.64	25.72	27.89	27.87	25.12	28.46	10.28	11.46	11.32	11.25	11.31	11.27	11.42	9.58	11.7
+S179	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	24.91	29.26	22.71	28.02	30.14	29.29	29.15	30.2	24.96	10.52	11.37	10.09	10.62	11.96	10.22	11.45	11.54	11.38
+S180	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	24.13	24.67	25.89	26.51	30.16	27.59	24.78	27.05	30.03	7.92	8.36	8.77	8.72	9.41	7.63	7.65	9.37	8.62
+S181	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	24.02	24.89	27.46	28.13	22.94	25.11	29.52	28.39	28.16	12.25	11.09	13.51	12.28	12.69	12.05	12.97	12.5	13.14
+S182	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	26.42	25.17	24.83	26.87	27.17	31.08	23.65	26.37	23.93	10.45	9.29	10.46	10.05	10.09	10.17	9.11	9.83	9.38
+S183	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	21.44	25.25	25.89	23.76	25.26	29.72	24.71	24.37	27.36	7.23	9.84	9.79	9.1	9.38	11.54	8.94	9.87	11.03
+S184	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	23.99	26.82	27.62	24.55	24.36	27.76	24.61	24.26	25.44	9.27	8.84	8.79	7.99	8.39	10.22	8.49	8.79	9.26
+S185	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	23.19	25.26	23.72	21.89	26.49	26.5	31.83	28.04	29.91	9.06	8.07	9.7	7.85	9.76	9.21	9.5	10.27	10.05
+S186	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	24.78	24.66	27.78	31.23	27.58	28.9	34.02	31.69	32.7	10.37	10.07	12.29	11.54	10.94	10.8	12.81	11.99	11.31
+S187	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	27.11	29.48	29.73	27.22	27.25	30.97	32.57	32.58	34	10.5	11.18	10.62	10.94	10.54	12.09	12.06	10.93	10.85
+S188	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	22.88	24.04	28.66	26.41	23.31	26.63	28.89	25.81	23.33	11.64	11.86	11.63	12.63	12.74	11.94	13.9	12.9	11.12
+S189	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	20.61	21.91	22.08	22.53	24.44	22.97	23.68	24.37	25.61	8.84	9.52	9.13	10.57	10.65	10.89	10.35	11.64	11.17
+S190	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	22.08	23.11	23.45	27.45	26.01	25.12	22.43	27.72	25.46	9.23	8.78	8.97	10.66	9.75	8.91	8.11	8.68	9.99
+S191	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	30.84	28.51	30.23	35.11	32.85	32.21	36.77	32.62	38.29	11.37	11.79	12.25	13.64	12.58	13.38	12.85	13.28	14.59
+S192	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	30.65	29.51	30.4	30.05	26.97	24.13	29.26	25.8	27.55	11.03	10.89	10.39	10.67	10.16	9.43	10.74	9.71	10.23
+S193	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	29.46	24.65	30.48	26.97	32.2	32.51	32.39	34.66	31.35	10.65	10.22	11.08	9.89	12.62	11.05	10.64	11.79	9.38
+S194	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	21.84	22.91	21.39	21.43	23.98	24.66	20.83	24.15	26.24	10.15	8.72	8.2	8.41	10.01	10.4	9.79	9.34	9.41
+S195	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	20.31	21.01	20.49	20.02	18.81	19.24	19.25	18.78	21.97	9.17	11.28	9.17	8.84	10.06	8.63	9.83	10.74	8.93
+S196	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	28.36	30.3	26.76	31.32	30.89	29.59	27.75	32.84	30.6	10.5	11.07	10.13	10.5	11.26	10.9	11.86	12.71	11.3
+S197	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	22.32	22.89	24.29	24.28	22.84	26.68	24.67	25.07	26.7	8.02	8.96	9.66	8.39	8.05	8.48	9.04	8.02	8.59
+S198	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	27.73	30.15	27.07	32.01	28.83	26.65	27.26	34.34	30.49	10.62	11.81	10.15	11.28	11.95	9.26	10.52	11.27	11.25
+S199	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	29.11	28.65	29.65	32.3	31.79	29.98	29.72	28.32	31.88	9.98	9.76	10.9	12.2	11.33	10.62	11.33	10.25	11.09
+S200	side A	H04	repeat 2	shelf 2	measured by 1	egg batch 1	26.06	24.22	22.38	23.55	23.64	27.64	25.51	30.23	24.98	10.78	9.86	9.99	10.89	10.74	12.5	10.62	11.29	11.57
+S201	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.62	19.29	18.11	16.2	19.33	18.17	17.57	16.32	16.41	8.56	8.64	7.98	8.23	8.62	8.51	9.49	8.11	7.45
+S202	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	24.39	26.67	23.26	25.01	25.12	26.21	24.04	26.65	23.76	10.28	10.53	10.24	9.75	10.18	11.19	10.15	10.79	10.68
+S203	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	17.03	17.55	18.78	18.51	16.86	17.3	16.03	16.4	16.46	9.52	9.87	9.36	9.49	8.45	9.86	8.28	9.68	9.02
+S204	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	27.97	27.47	25.68	27.31	30.62	30.21	33.09	30.58	26.63	10.1	10.32	9.84	10.45	11.11	11.46	11.84	11.55	9.85
+S205	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.72	19.57	20.7	22.27	22.51	20.26	23.36	22.87	22.96	9.97	10.04	8.9	9.06	8.93	9.3	8.4	8.77	7.68
+S206	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.82	22.38	22.79	25.39	23.55	24.28	25.02	23.81	25.19	8.21	8.14	8.34	8.52	8.46	8.85	9.09	8.38	7.74
+S207	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.92	21.78	22.07	18.81	19.02	18.93	21.52	18.57	19.94	10.49	10.41	11.96	10.41	10.2	9.46	10.05	9.49	8.75
+S208	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.06	19.87	19.6	20.76	22.49	20.63	20.58	20.5	24.08	7.01	8.33	8.34	10.33	8.41	9.45	8.11	7.62	10.11
+S209	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.25	21.59	19.31	20.03	20.76	20.03	22.73	18.76	18.48	8.58	10.58	10.41	10.46	9.49	10.06	9.97	9.01	9.28
+S210	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	25.41	23.32	25.34	24.1	24.43	27.71	27.08	28.25	23.7	10.93	11.05	11.54	12.21	11.75	12.51	10.82	12.87	10.44
+S211	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	22.65	23.77	29.08	26.77	24.67	25.03	24.17	33.99	30.94	9.03	9.51	10.45	11.39	11.87	9.67	12.04	12.85	13.18
+S212	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.8	20.88	19.48	23.36	22.01	22.07	21.24	20.27	22.08	9.09	8.04	7.3	8.63	8.62	8.85	9.06	8.53	9.3
+S213	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	23.06	22.94	23.83	24.39	20.74	22.25	20.92	22.83	21.31	9.93	8.31	9.55	8.67	9.87	8.32	9.2	8.38	8.21
+S214	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	21.85	20.93	20.56	22.8	20.19	20.96	17.51	21.61	17.55	8.15	7.85	7.13	7.78	6	6.73	5.95	7.24	5.69
+S215	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	25.62	26.74	27.85	27.07	27.48	25.34	24.37	29.73	25.24	9.85	9.76	10.78	9.28	9.75	9.36	10.16	10.8	9.02
+S216	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	16.44	17.19	15.04	17.26	19.23	18.03	18.45	18.27	19.03	8.57	9.46	8.65	7.77	8.62	7.89	9.23	10.39	10.3
+S217	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.8	24.38	22.57	25.91	23.68	23.44	23.83	22.29	29.09	8.52	9.89	9.74	8.75	10.45	9.54	9.26	9.43	10.49
+S218	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	21.98	20.82	25.67	25.03	22.39	22.66	25.21	24.06	23.42	9.57	8.88	10.92	10.07	10.08	9.09	9.52	10.22	10.09
+S219	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.78	20.88	19.26	23.71	21.1	24.16	21.51	25.26	26.15	9.79	10.38	10.32	10.75	9.63	10.21	10.1	10.51	9.45
+S220	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	16.81	20.22	17.32	19.01	17.9	17.57	20.68	23.4	20.45	9.77	9.24	7.3	8.41	9.91	9.08	8.82	8.54	9.39
+S221	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	21.85	22.78	24.22	21.18	19.37	19.93	18.22	17.61	20.57	9.98	9.6	11.64	10.18	9.98	9.43	9.79	9.49	11.08
+S222	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.74	21.55	21.67	21.73	18.22	19.66	22.25	21.46	20.76	9.6	11.4	10.31	10.1	9.96	10.47	10	10.08	10.08
+S223	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.32	20.86	19.24	20.41	19.03	20.52	18.07	20.42	21.57	9.9	10.03	9.67	10.63	10.29	9.44	9.99	10.24	8.74
+S224	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.72	22.06	20.48	22.85	21.39	21.08	21.13	22.58	20.46	8.61	10.28	9.84	8.51	8.8	8.32	8.17	8.05	7.39
+S225	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	21.9	23.31	20.19	21.26	19.89	22.41	21.38	24.58	22.37	8.74	10.66	10.26	10.09	9.65	10.25	10.47	10.4	11.1
+S226	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	22.31	21.64	20.68	20.54	19.69	21.68	22.93	20.24	19.76	9.18	8.57	7.99	8.15	7.95	8.62	7.59	7.61	7.33
+S227	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	26.3	22.55	22.11	24.17	22.13	21.07	22.31	24.73	21.58	11.68	8.47	10.08	10.08	9.36	9.31	8.9	9.75	9.29
+S228	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	21.86	19	21.45	22.61	18.26	18.94	21.58	21.54	21.99	9.11	8.86	7.85	8.86	8.84	7.98	7.99	8.23	9.14
+S229	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.14	18.52	18.1	17.61	16.54	13.75	16.36	14.78	14.65	8.17	8.84	7.02	8.53	8.22	7.7	8.75	7.12	7.91
+S230	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	18.38	20.49	21.5	19.12	18.58	16.96	20.23	20.42	18.34	8.4	9.76	8.99	8.89	7.69	7.61	10.06	8.25	8.75
+S231	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	21.01	22.06	23.34	25.08	24.01	23.86	21.99	24.31	23.49	9.68	9.35	9.17	8.96	10.23	10.41	10.01	10.85	10.01
+S232	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	27.97	28.16	27.47	24.65	27.6	24.86	28.04	26.2	26.36	11.7	9.93	10.7	9.31	10.45	9.04	9.79	9.61	9.88
+S233	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.94	21.19	18.27	14.82	19.76	19.26	18.08	18.37	20.57	11.03	9.65	9.42	8.7	10.63	10.56	9.74	10.24	10.94
+S234	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	17	18.05	18.67	19.44	19.79	16.53	18.46	19.01	20.62	8.89	10.36	9.44	10.03	10.88	8.86	9.41	10.43	10.67
+S235	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.82	20.33	21.33	18.34	19.93	21.24	20.44	15.24	20.45	9.89	11.75	10.25	9.41	9.73	11.3	10.48	8.1	9.87
+S236	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.12	21.12	20.38	18.25	19.12	19.63	19.09	18.58	18.93	9.53	9.12	9.02	9.09	8.51	9.88	9.36	9.08	9.1
+S237	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	26.93	23.55	23.97	25.19	28.53	24.51	23.69	24.99	23.88	8.71	8.4	8.51	8.5	8.2	8.69	8.9	7.82	8.62
+S238	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	24.41	20.02	24.13	24.32	25.03	25.33	24.17	25.21	23.83	8.9	7.85	9.35	8.06	9.11	9.26	6.9	9.26	7.81
+S239	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.99	24.84	21.97	23.1	20.21	24.82	21.15	21.36	21.36	9.8	9.29	8.71	8.77	7.83	10.46	9.53	7.49	8.29
+S240	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.07	24.36	20.94	23.34	24.12	23.68	25.27	20.89	23.09	8.62	9.52	7.98	9.02	8.62	9.54	9.56	8.65	9.77
+S241	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.29	17.51	21.45	19.47	21.62	21.79	20.36	18.28	18.94	9.31	8.77	9.54	8.64	7.85	10.59	8.83	7.86	7.98
+S242	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	18.09	19.88	20.41	18.5	18.44	19.23	18.75	18.23	17.97	7.11	7.54	8.05	7.4	5.14	6.32	5.86	5.69	5.89
+S243	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	15.52	15.8	20.25	17.83	18.93	19.18	19.48	17.09	16.75	9.08	8.33	9.93	9.83	9.38	10.61	9.14	8.33	7.57
+S244	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	18.61	19.33	21.13	19.04	20.81	19.5	19.11	17.94	17.7	8.28	7.46	6.92	7.64	7.83	7.22	8.22	7.79	6.49
+S245	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	29.59	23.42	21.99	21.8	22.93	23.43	20.08	21.03	22.3	12.61	10.45	10.15	9.92	10.62	10.74	10.68	10.28	9.88
+S246	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	22.59	23.66	24.49	21.55	27.37	23.74	22.34	26.68	23.55	9.41	8.5	8.39	8.38	8.9	9.48	8.53	9.74	8.25
+S247	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	19.82	21.29	17.41	21.69	18.87	17.05	17.17	18.96	18.65	10.2	10.28	9	10.19	8.95	8.97	8.62	9.23	9.33
+S248	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	17.19	18.82	19.3	20.49	22.27	18.82	20.97	22.6	19.31	10.04	9.82	11.42	10.47	10.55	9.73	10.93	9.82	9.31
+S249	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	23.55	23.24	21.86	19.41	22.69	20.64	20.36	20.61	19.64	8.13	8.05	7.74	7.67	8.06	7.01	7.59	7.16	7.36
+S250	side A	H05	repeat 1	shelf 1	measured by 2	egg batch 1	20.57	23.73	21.01	23.53	21.19	23.73	22.55	21.04	23.29	9.16	10.18	9.38	10.44	9.38	9.26	9.53	8.61	9.13
+S251	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.71	20.93	23.4	20.73	24.99	21.91	22.39	20.27	18.74	11.4	10.21	10.63	9.35	10.04	10.51	9.17	10.75	9.56
+S252	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	23.9	27.97	31.1	27.4	29.49	28.77	28.17	27.32	26.68	9.15	10.94	11.26	10.33	12.31	11.07	10.54	10.97	10.53
+S253	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.11	22.52	24.42	22.56	23.7	25.31	25.28	24.47	29.71	10.52	11.08	11.5	10.54	10.83	10.82	11.05	10.88	11.57
+S254	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.67	20.81	18.78	18.58	21.82	19.35	19.42	18.7	20.04	10.1	9.44	9.14	8.1	8.67	8.58	9.52	9.15	9.42
+S255	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	25.2	30.38	27.78	28.82	25.86	26	27.04	29.74	27.86	8.47	9.34	9.03	8.94	9.28	9.21	10.44	9.77	8.68
+S256	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	22.99	25.27	24.74	23.51	22.57	22.26	24.14	24.18	24.77	5.97	7.74	7.44	8.42	8.39	8.11	8.05	8.6	8.04
+S257	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	23.06	25.58	22.92	24.09	22.54	25.05	23.43	22.1	22.58	10.69	10.71	9.3	10.8	9.63	10.52	9.03	10.58	9.37
+S258	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	25.5	20.6	24.06	23.54	23.14	23.31	22.12	22.63	22.94	9.64	8.33	8.9	6.5	8.75	7.86	8.94	8.23	7.43
+S259	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.46	25.48	27.47	27.43	27.79	28.93	27.5	27.59	30.81	7.99	8.72	8.26	9.21	9.83	10.17	10.26	9.7	10.79
+S260	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	21.35	23.43	24.9	26.59	22.88	22.99	26.18	23.26	23.24	11.24	11	10.8	10.41	11.56	9.46	12.32	10.87	10.94
+S261	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	26	28.31	26.17	28.82	24.02	30.46	29.16	30.39	29.46	11.35	11.85	11.52	10.87	10.11	12.06	10.24	11.39	11.6
+S262	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	19.1	22.1	18.12	19.89	23.19	19.78	18.93	20.1	19.73	7.49	8.71	8.11	8.03	8.56	8.75	7.3	8.45	8.7
+S263	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	23.53	24.02	21.69	21.9	24.2	24.63	22.88	22.51	24.38	11.13	12.13	10.39	11.57	11.36	11.39	11.75	11.73	12.15
+S264	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	28.91	31.63	34.61	33.03	35.02	34.28	30.09	32.71	32.1	9.17	10.73	10.05	10.18	11.35	10.14	10.18	10.63	10.32
+S265	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	25.28	22.1	25.18	25.18	25.69	25.44	25.42	26.33	25.66	9.62	9.77	10.61	11.65	10.82	11.31	11.56	11.11	11.3
+S266	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	26.67	28.92	28.92	28.04	25.7	27.61	28.9	28.76	28.88	9.86	10.81	11.54	10.31	10.81	10.59	10.64	11.03	9.97
+S267	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	20.33	18.26	21.63	22.43	18.7	21.01	19.83	23.25	23.46	10.6	9.19	10.31	11.42	8.87	9.78	9.42	10.53	9.83
+S268	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	22.42	21.39	18.58	21.6	20.21	18.78	18.47	22.67	21.73	8.92	8.88	9.37	9.84	9.51	8.77	8.56	9.51	9.4
+S269	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	25.09	23.43	25.59	29.73	25.45	25.05	24.49	23.59	23.95	10.29	9.47	10.86	11.66	10.99	9.57	9.57	10.53	11.03
+S270	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	23.82	23.06	26.61	27.87	29.17	27.09	29.77	28.1	25.95	9.96	9.63	9.35	10.16	9.74	11.57	10.58	11.13	9.6
+S271	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	20.54	20.8	20.1	22.1	21.71	22.24	21.39	21.33	24.35	9.04	8.07	8.83	9.18	9.03	9.21	8.85	9.5	9.54
+S272	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	27.6	26.89	26.75	23.16	24.62	26.71	25.26	27.26	26.01	10.6	11.49	11.45	10.21	11.56	10.78	11.09	10.09	11.05
+S273	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.02	26.55	25.66	23.89	25.67	27.93	24.39	22.27	24.63	9.56	10.59	10.26	11.18	10.71	11.83	11.06	11.04	11.54
+S274	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	31.63	29.16	27.38	29.44	25.63	24.9	24.78	26.29	26.71	11.53	9.87	10.12	11.15	9.38	9.76	10.14	9.46	9.82
+S275	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.25	23.31	26.11	27.5	25.95	29.06	28.42	24.1	30.46	8.61	7.47	7.74	7.84	8.84	9.34	8.53	7.21	9.76
+S276	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.21	25.08	22.2	25.32	20.73	23.33	22.79	23.42	23.8	9.39	9.91	8.4	10.36	8.29	9.08	9.18	9.42	8.57
+S277	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.23	22.56	26.3	24.94	22.39	23.22	22.72	26.62	24.65	8.09	7.31	7.3	7.37	6.13	7.2	7.99	8.88	7.33
+S278	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	27.62	28.89	30.99	27.25	27.77	28.23	26.35	30.41	22.68	10.54	10.79	11.04	11.06	11.46	10.8	10.77	11.32	9.09
+S279	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	26.45	24.02	26.81	24	26.81	27.18	28.4	24.81	27.88	10.22	10.79	11.7	10.41	10.96	9.97	11.38	10.35	11.41
+S280	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	23.66	23.21	26.54	24.08	28.01	22.45	27.26	24.93	24.72	12.12	11.62	11.86	11.65	12.55	12.08	12.68	12.54	13.24
+S281	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.44	26.87	25.09	26.29	24.84	22.83	26.29	30.76	28.9	9.85	10.81	10.42	10.2	10.11	10.34	11.98	11.55	11.26
+S282	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	25.68	27.94	27.92	26.56	27.59	28.78	27.59	29.07	31.93	10.9	11.23	10.4	9.86	10.84	11.54	11.06	9.72	11.15
+S283	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	25.02	27.45	27.11	25.23	26.66	24.22	22.96	25.28	28.14	11.34	10.05	11.38	9.34	11.46	10.32	9.87	11.34	11.43
+S284	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	27.8	28.52	24.86	28.9	30.68	28.14	29.52	28.88	26.63	11.61	10.54	10.56	11.36	10.79	11.3	10.85	11.4	8.96
+S285	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	28.28	32.92	26.17	29.05	29.39	31.8	30.84	28.71	29.84	10.98	12.55	10.8	11.06	11.69	11.97	11.93	12.62	11.14
+S286	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	31.03	30.59	26.72	28.45	26.6	25.11	29.96	26.77	30.21	11.71	11.82	9.78	9.6	10.92	10.97	11.19	10.68	10.96
+S287	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	23.58	25.12	21.93	23.95	25.28	23.17	24.34	26.24	23.42	9.13	8.84	9.26	9.18	10.49	10.32	10.85	9.97	10.24
+S288	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	26.2	27.39	26.22	26.04	20.97	25.94	19.32	22.5	24.45	12.52	11.55	11.63	11.05	9.3	11.16	8.75	9.83	11.01
+S289	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.32	23.74	29.94	29.39	27.19	28.22	30.56	30.47	29.76	10.32	10.37	12.31	11.26	10.86	11.58	12.44	12.33	11.01
+S290	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.75	22	26.61	24.43	26.54	24.95	22.82	24.26	25.89	10.02	9.48	10.57	9.78	11.49	10.97	8.68	12	10.28
+S291	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	29.36	28.93	29.25	29.25	27.2	28.12	30.31	31.28	26.94	11.02	11.88	10.2	10.65	10.58	9.89	10.82	10.71	10.02
+S292	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	21.4	21.51	23.99	21.25	19.91	21.55	20.8	20.77	20.27	8.9	8.8	9.18	8.37	7.58	7.85	7.8	8.04	8.3
+S293	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	23.53	28.19	25.11	24.41	23.77	24.22	25.08	26.23	21.7	10	9.73	8.6	9.86	9.25	8.99	9.69	8.64	9.66
+S294	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.17	22.35	22.36	24.94	29.52	26.82	27.44	26.66	24.04	10.04	9.58	9.29	10.38	10.46	11.28	11.1	11.29	10.33
+S295	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	19.95	20.04	22.44	25.04	23.36	19.51	22.01	23.44	25.64	10.95	10.78	11.47	12.7	12.21	11.77	12.84	11.11	11.91
+S296	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.49	24.65	27.28	25.73	22.23	25.37	22.15	25.52	23.89	8.9	9.12	9.67	8.88	8.87	10.66	9.39	9.75	9.64
+S297	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	24.59	21.49	24.05	22.6	23.03	20.7	23.74	23.73	22.45	11.42	8.77	10.47	8.81	9.54	9.47	11.08	10.55	9.91
+S298	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	20.4	20.76	21.36	21.59	22.87	17.44	17.47	23	21.86	8.61	8.74	8.27	10.05	8.46	6.96	7.07	9.85	9.24
+S299	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	22.97	25.76	22.89	21.97	23.86	30.88	20.32	23.27	24.84	8.91	9.04	8.54	9.8	10.89	11.74	10.5	11.23	10.42
+S300	side A	H06	repeat 2	shelf 1	measured by 2	egg batch 1	26.6	29.54	38.85	30.88	36.36	32.17	32.16	29.52	31.83	10.61	11.88	12.86	11.9	11.4	11.45	11.8	10.31	10.7
+S301	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	19.47	21.62	21.16	24.55	23.32	20.47	22.14	25.28	25.42	7.52	8.94	8.77	9.71	9.4	9.01	10.09	9.35	9.65
+S302	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	18.64	17.48	19.91	18.89	19.37	19.9	19.64	21.83	19.86	7.39	7.49	9.36	7.16	9.99	7.86	7.77	9.33	8.64
+S303	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	16.18	16.19	16.96	20.33	17.59	16.45	17.42	17.89	19.15	6.88	6.52	6.61	7.6	6.76	6.45	6.92	6.7	6.48
+S304	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	16.85	18.01	15.72	17.4	18.31	16.19	19.32	17.94	19.05	6.28	7.39	8.22	7.73	10.07	8.21	10.39	9.72	9.88
+S305	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	17.01	18.19	19.1	18.52	18.47	19.58	22.04	20.22	23.01	4.59	6.46	5.86	5.7	6.35	5.88	6.99	7.52	5.97
+S306	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	19.72	18.52	23.34	22.04	25.86	23.15	24.43	26.8	25.94	6.96	6.74	8.36	7.89	8.72	8.55	7.55	8.53	8.56
+S307	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	16.13	17.27	18.61	19.68	18.52	18.76	19.47	19.5	18.33	4.93	5.88	6.17	6.92	5.59	6.47	7.79	7.73	6.04
+S308	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	17.97	18.09	19.6	18.04	19.2	18.15	18.02	19.11	18.05	9.01	9.11	9.49	9.66	10.19	9.93	9.48	10.93	10.18
+S309	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	17.8	19.4	17.57	18.67	19.8	19.76	22.19	21.08	22.53	6.9	8.32	7.53	8.07	9.05	8.28	9.76	8.72	9.46
+S310	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	20.57	20.75	19.51	18.93	23.84	21.82	23.71	23.84	26.94	7.85	6.79	7.44	8.86	10.64	9.46	10.54	9.91	10.16
+S311	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	20.89	18.97	19.55	21.91	21.85	20.79	18.91	21.3	23.66	7.42	7.14	6.59	7	8.42	7.44	6.52	7.59	8.81
+S312	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	21.25	23.5	22.31	26.83	22.51	24.97	23.41	27.62	26.62	8.03	9.26	8.28	9.02	8.63	9.74	8.45	8.13	8.56
+S313	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	14.93	18.49	20.99	20.83	20.32	17.88	22.1	23.41	26.12	6.77	6.37	9.02	9.44	8.06	8.07	8.35	8.02	9.97
+S314	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	22.72	21.57	20.84	22.62	22.25	24.18	21.4	25.48	26.83	8.55	7.33	6.99	6.07	7.48	7	8.23	7.72	7.91
+S315	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	18.04	19.95	22.46	22.69	23.28	21.98	24.22	25.4	23.6	8.47	8.12	8.72	8.24	8.5	7.83	9.18	8.38	8.87
+S316	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	15.39	18.56	17.84	16.86	16.53	16.13	17.89	17.99	19.39	6.41	8.61	8.51	8.76	8.28	8.16	8.84	9.32	11.4
+S317	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	17.02	17.24	18.86	20.52	21.76	18.47	21.75	21.04	21.82	5.12	5.74	6.34	8.41	8.64	6.34	8.4	7.52	8.59
+S318	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	20.68	20.77	24.63	21.95	24.04	22.02	22.79	27.9	22.88	8.37	10.22	9.84	9.17	10.76	8.43	9.08	10.62	8.66
+S319	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	17.59	16.62	17.69	18.6	19.11	21.04	22.21	21.26	24.43	6.55	6.28	6.81	8.23	7.62	7.85	8.58	9.26	9.62
+S320	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	20.1	19.44	19.85	20.13	22.04	20.1	22.63	22.66	23.1	6.54	7.9	6.47	7.35	8.04	7.56	8.49	7.74	8.8
+S321	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	16.05	19.9	16.78	18.33	17.64	20.2	20.65	22	20.88	5.88	6.85	4.19	4.91	5.94	5.6	6.09	5.64	6.16
+S322	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	19.52	19.07	17.8	21.24	18.91	18.56	19.12	19.75	17.74	7.33	7.71	8.53	8.16	8.92	8.44	10.09	9.96	8.77
+S323	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	18.41	18.47	18.21	21.76	20.16	22.66	24.36	21.87	25.4	7.7	6.55	7.75	8.17	7.04	7.72	7.95	7.15	8.28
+S324	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	16.99	18.55	18.82	19.57	19.59	22.54	17.18	22.35	19.53	5.08	6.5	6.2	6.02	7.28	8.18	5.9	7.25	7.82
+S325	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	15.86	17.21	18.99	15.5	16.55	18.88	18.83	17.71	18.15	6.18	7.95	7.33	7.4	7.13	6.8	8.11	6.65	8.98
+S326	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	16.66	18.33	18.45	19.18	22.04	19.35	21.79	18.87	27.32	5.81	5.43	5.91	7	7.62	7.53	7.43	7.06	9.21
+S327	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	19.72	21.88	20.61	22.51	20.31	22	24.43	23.21	25.8	8.77	10.34	9.33	9.89	8.79	9.82	10.83	10.19	11.31
+S328	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	17.4	17.38	18.04	20.24	19	20.18	19.96	23.74	20.2	4.52	5.96	5.83	7.42	5.78	6.58	7.91	6.84	6.55
+S329	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	19.81	20.83	19.77	23.85	20.69	21.31	22.22	22.51	23.69	6.65	6.39	5.08	6.8	8	7.19	7.74	6.32	8.18
+S330	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	20.12	22.66	23.23	21.39	22.31	23.93	28.52	29.86	24.58	7.51	6.99	7.84	8.05	7.78	7.92	9.53	9.05	8.85
+S331	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	18.65	17.95	18.69	18.03	19.08	19.28	19.91	20.66	19.45	8.83	6.59	7.41	7.53	6.78	8.47	9.18	7.71	9
+S332	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	18.99	18.28	19.03	19.13	21.79	18.1	20.75	20.5	23	9.27	9.8	8.54	9.59	10.05	8.31	9.45	9.89	11.06
+S333	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	17.47	20.6	22.22	22.32	21.71	19.84	25.6	22.08	19.91	5.79	6.75	5.32	7.9	6.77	6.23	7.55	6.89	6.17
+S334	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	20.59	21.28	18.75	23.43	22.29	22.49	23.41	23.86	22.77	6.6	7.53	6.84	8.84	8.09	9.75	10.43	9.1	9.83
+S335	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	15.55	17.48	16.19	17.63	19.43	16.21	16.96	19.16	19.38	5.94	7.8	6.93	7.18	9.1	7.11	6.38	8.54	8.43
+S336	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	19.5	21.54	20.95	23.54	20.06	17.73	21.38	20.89	20.53	8.75	8.87	7.74	8.37	7.75	7.95	9.47	7.93	7.96
+S337	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	20.6	19.76	20.07	16.33	21.52	21.15	23.68	21.2	21.8	5.18	7.11	6.27	5.83	6.52	6.55	9.44	7.46	8.01
+S338	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	13.47	13.82	16.27	15	16.79	17.3	17.62	15.8	16.92	3.72	4.33	5.33	5.93	4.75	6.13	6.32	6.53	7.06
+S339	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	17.46	14.92	16.32	21.16	16.6	18.91	18.99	16.45	20.48	7.01	6.85	7.42	9.65	6.48	8.89	7.66	8.22	8.15
+S340	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	15.69	16.03	16.14	15.18	20.71	17.81	18.49	21.1	20.82	4.8	6.06	5.55	5.1	6.98	6.5	7.07	7.57	8.87
+S341	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	15.46	19.96	20.43	17.39	17.63	19.77	20.28	19.22	22.13	6.17	7.02	6.57	6.06	7.13	7.35	7.83	8.06	10.25
+S342	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	20.23	20.11	21.49	18.7	20.18	23.53	18.84	19.6	19.39	7.53	8.37	8.82	7.69	7.93	8.61	7.42	8.41	8.89
+S343	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	22.32	21.48	20.38	20.56	23.32	25.49	24.74	25.28	28.37	8.56	8.85	7.7	7.92	8.07	8.77	8.5	8.4	10.24
+S344	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	14.84	18.08	15.52	17.32	15.45	17.22	21.05	17.28	17.18	6.74	8.5	7.24	9.15	7.1	8.87	9.68	9.43	9.84
+S345	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	18.02	19.69	18.76	19.91	19.79	20.21	19.98	20.72	22.89	6.43	5.23	5.96	6.43	5.82	6.61	7.9	7.07	8.45
+S346	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	16.14	19.64	17.84	18.08	20.85	22.23	26.59	23.28	24.32	6.57	7.17	5.81	7.88	7.67	6.63	9.05	8.54	9.06
+S347	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	19.39	18.62	21.61	23.01	18.42	22.69	20.59	22.85	24.72	6.96	5.96	8.77	7.57	8.46	7.57	8.47	8.8	9.93
+S348	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	17.66	19.83	17.3	19.51	18.75	19.71	19.87	20.86	23.33	7.92	8.04	7.11	9.29	8.04	9.67	9.33	10.02	9.89
+S349	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	19.24	23.42	19.26	21.34	22.05	22.27	21.33	25.39	24.85	8.01	10.4	9	9.48	9.86	9.21	11.37	11.03	9.75
+S350	side B	H07	repeat 1	shelf 1	measured by 1	egg batch 1	19.74	17.13	21.02	20.61	19.06	16.12	15.96	17.5	17.23	6.05	6.95	8.5	6.83	6.01	7.29	7.33	5.94	6.57
+S351	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	18.1	20.7	21.07	21.03	23.09	24.64	21.11	23.02	25.96	7.6	7.87	7.73	7.13	8.49	8.47	8.23	8.88	9.8
+S352	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	20.14	19.22	21.72	21.6	24.13	25.74	22.25	23.7	25.4	7.86	7.24	8.17	9.56	9.05	9.71	9.25	9.97	9.75
+S353	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	23.14	23.88	24.8	21.52	25.65	23.25	22.93	27.31	27.2	8.2	9.56	8.88	9.25	9.5	9.39	9.48	9.44	10.49
+S354	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	22.7	21.15	24.79	23.66	23.93	22.68	25.21	29.58	28.66	8.66	8.19	9.56	8.02	8.73	8.61	8.37	9.65	8.18
+S355	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	22.61	23	24.1	27.42	22.61	25.26	30.14	28.12	32.35	9.97	9.34	9.64	10.78	9.78	9.88	10.87	10.4	11.4
+S356	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	15.62	16.4	18.78	20.28	17.79	17.87	17.63	19.35	20.47	6.41	6.69	7.24	9.09	7.85	7.64	7.9	8.89	9.3
+S357	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	22.34	22.2	22.37	26.77	26.57	21.28	24.42	22.6	23	8.89	8.68	8.73	9.8	11.1	8.93	10.93	9.89	9.61
+S358	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	23.2	22.56	25.07	22.28	26.72	24.43	22.96	27.32	30.15	8.61	8.64	9.75	8.84	10.36	10.16	9.56	11.56	10.92
+S359	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	19.67	20.8	20.22	22.23	25.89	24.67	31.7	28.36	28.51	7.77	8.37	7.86	8.92	9.07	9.13	11.03	9.68	10.72
+S360	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	20.56	19.52	22.29	23.19	24.25	22.6	24.97	30.04	25.94	9.61	9.45	10.01	9.8	11.6	10.28	10.42	10.97	11.59
+S361	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	19.59	21.41	21.35	25.58	23.44	23.13	24.11	26.13	30.33	8.09	8.49	8.56	10.18	10.12	9	11.88	10.08	11.48
+S362	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	19.93	21.14	19.98	21.3	24.33	24.54	25.53	23.84	25.33	7.93	8.32	9.42	9.46	10.73	10.1	10.75	9.59	10.19
+S363	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	21.04	20.85	21.79	24.11	24.67	25.31	29.46	25.82	27.2	6.64	7.63	7.75	7.26	8.38	8.55	10.05	7.97	8.74
+S364	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	27.14	23.44	26.01	24.3	30.62	27.51	30.12	29.95	31.27	11.08	9.49	10.16	10.99	11.33	10.33	11.06	10.88	11.44
+S365	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	22.07	22.17	22.23	25.11	23.15	23.47	22.12	24.12	26.06	6.69	7.42	7.7	8.02	8.76	8.67	7.65	8.68	10.16
+S366	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	23.46	22.31	22.6	23.85	25.16	26.66	31.99	30.26	32.91	6.82	7.86	8.15	7.76	7.43	8.72	8.84	9.16	9.37
+S367	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	19.63	22.67	23.62	24.26	23.23	26.46	27.71	24.09	22.63	7.26	8.9	8.77	7.84	8.98	8.93	9.28	10.29	9.02
+S368	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	16.21	18.65	19.08	24.25	22.23	24.44	25.76	26.2	24.08	7.42	7.48	7.3	8.27	9.24	9.01	8.83	10.53	10.59
+S369	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	16.23	16.92	20.2	19.26	21.74	21.56	19.1	19.87	20.3	6.99	8.66	9.29	9.5	10.01	10.1	9.8	9.4	10.46
+S370	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	18.88	20.5	23.07	22.69	28.53	25.03	24.46	25.35	28.85	9.59	9.27	10.14	9.73	11.43	10.59	9.47	9.18	11
+S371	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	19.95	20	20.68	20.02	25.71	25.51	26.21	24.33	25.92	8.62	8.18	10.63	7.92	10.84	9.57	9.63	9.91	11.26
+S372	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	23.85	22.96	31.45	24.38	27.52	25.69	26.09	22.34	28.66	9.47	9.64	10.17	7.95	9.09	10.35	9.38	9.67	10.36
+S373	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	21.93	24.65	22.2	26.69	24.58	26.94	23.84	33.4	34.7	9.9	9.94	9.32	10.53	9.93	9.88	9.85	12.47	12.26
+S374	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	18.8	20.06	18.21	18.47	21.27	17.59	23.48	20.21	22.84	8.23	7.74	8.42	7.93	7.45	8.79	8.34	8.62	9.61
+S375	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	19.43	18.71	19.45	18.64	19.92	23.1	22.38	23.23	21.65	8.69	8.44	8.85	8.27	8.67	9.65	9.09	9.78	9.3
+S376	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	22.49	23.57	22.6	26.63	23.76	28.57	28.34	32.13	33.62	7.98	7.4	6.82	7.76	7.08	9.27	9.35	8.86	10.28
+S377	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	18.65	15.64	17.94	21.05	20.99	20.04	23.78	22.54	24.09	8.27	6.98	8.56	9.41	9.94	9.41	10.28	11.77	11.58
+S378	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	24.52	21.76	24.18	24.84	28.35	23.96	29.71	27.48	28.91	9.88	8.01	8.36	9.77	10.54	10.3	11.5	9.54	11.63
+S379	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	15.9	22.7	24.48	19.95	22.09	24.81	21.78	26.77	24.28	6.78	9.03	9.85	9.2	9.32	9.01	8.31	10.67	10.37
+S380	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	26.31	29.1	31.24	29.56	27.82	32.54	32.76	27.43	29.83	8.04	7.23	9.8	8.37	7.94	8.34	8.17	8.54	9.36
+S381	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	18.35	20.6	22.84	23.92	22.05	23.53	24.71	25.67	25.18	8.31	9.68	9.53	10.21	9.45	9.48	10.08	11.61	10.47
+S382	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	21.57	20.5	26.02	20.21	22.87	28.2	29.74	23.43	25.11	7.86	8.8	9.1	9.41	10.57	11.26	10.88	10.06	10.44
+S383	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	26.66	23.97	24.48	22.08	25.06	26.58	27.57	28.42	31.63	8.75	8.82	8.5	8.63	9.94	10.42	9.67	11.14	10.29
+S384	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	14.98	14.76	15.04	15.54	14.66	15.86	17.81	17.31	16.22	6.19	6.31	7.02	7.47	7.24	8.25	8.62	8.76	8.34
+S385	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	18.04	17.53	19.11	17.78	18.13	18.58	20.59	18.55	22.8	8.62	8.24	8.9	8.47	8.31	8	9.31	9.3	11.33
+S386	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	22.2	25.75	25.05	22.04	23.99	25.15	23.64	28.58	28.05	7.72	9.26	7.48	9.01	8.87	8.47	9.27	10.5	10.02
+S387	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	20.57	24.15	26.53	22.92	24.84	24.13	23.99	29.21	31.42	8.4	8.23	9.69	9.27	10.65	9.38	10.05	10.78	11.13
+S388	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	22.51	21.05	25.79	24.33	24.11	27.93	29.91	28.92	29.63	9.36	8.94	10.28	9.65	10.44	10.67	11.62	11.29	11.11
+S389	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	21.87	25.67	23.58	23.59	24.4	27.1	29.86	26.88	24.55	7.86	8.08	7.59	7.81	8.76	9.52	9.09	8.51	6.72
+S390	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	22.06	23.9	25.02	27.88	30.18	27.79	26.27	26.43	32.7	9.34	9.59	10.23	10.29	10.4	11.62	9.66	11.27	12.53
+S391	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	16.32	18.16	19.29	20.87	19.72	20.6	20.63	18.23	21.23	7.67	8.88	9.24	9.38	8.51	9.04	9.23	9.03	9.64
+S392	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	18.37	20.13	18.33	20	21.46	21.1	23.43	23.1	22.29	7.46	8.82	7.92	8.7	10.03	10.26	10.56	10.7	11.44
+S393	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	26.54	25.13	24.1	29.63	30.19	29.49	33.38	31.37	33.34	7.74	8.4	9.24	9.02	9.28	9.37	10.27	11.17	9.66
+S394	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	35.76	31.43	35.14	35.84	36.46	36.61	37.09	38.19	39.94	9.31	8.39	7.9	9.19	9.7	9.26	10.35	8.95	9.14
+S395	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	19.59	20.47	27.15	26.71	24.21	21.48	25.73	26.01	25.93	9.69	9.81	11.34	11.47	11.57	9.65	10.96	10.76	11.99
+S396	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	19.99	22.64	19.71	23.52	23.79	24.68	22.33	28.3	29.72	8.06	8.53	7.51	9.68	9.63	10.09	9.48	11.22	10.96
+S397	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	18.37	19.69	20.84	22.35	25.58	26.08	23.11	26.95	24	9.52	10.48	10.8	10.35	11.36	11.97	11.31	11.54	11.48
+S398	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	21.42	23.08	21.06	25.52	24.98	23.26	27.17	25.66	28.34	7.94	7.65	8.59	8.47	9.03	8.58	9.19	9.64	9.82
+S399	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	19.43	20.18	21.69	21.93	20.16	18.93	21.44	19.18	24.92	7.94	8.93	9.35	10.07	9.84	8.8	9.89	9.39	11.13
+S400	side B	H08	repeat 2	shelf 1	measured by 1	egg batch 1	20.21	19.57	18.6	19.42	21.27	18.84	24.82	24.78	23.24	6.91	6.91	5.84	6.78	7.67	7.55	7.21	7.12	8.61
+S401	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	24.52	25.62	24.16	24.97	23.56	26.4	27.87	25.99	27.67	8.72	10.48	9.52	9.67	11.04	10.51	10.9	10.85	11.38
+S402	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	24.75	23.6	20.78	25.1	22.52	29.83	22.59	24.15	22.39	8.91	8.87	7.85	11.03	8.22	9.91	9.51	9.28	10.79
+S403	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	24.29	26.18	21.16	28.11	26.64	24.98	23.58	26.41	30.52	7.81	9.01	7.87	10.16	8.84	9.74	9.61	10.8	11.32
+S404	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	22.14	22.03	27.19	25.09	25.34	28.98	26.67	31.61	33.44	8.33	7.97	9.38	11.05	9.92	10.53	9.9	10.64	12.05
+S405	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	22.38	22.44	25.42	24.03	24.69	22.37	21.18	26.04	24.05	7.68	7.77	8.48	8.9	8.08	8.89	7.51	8.45	10.02
+S406	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	26.95	26.74	27.34	28.65	31.2	29.01	30.51	26.63	33.38	10.78	10.35	11.51	11.28	12.1	11.57	11.63	11.09	14.77
+S407	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	28.41	27.9	26.65	31.56	32.15	34	31.1	30.98	32.69	9.16	7.8	8.21	10.18	9.02	9.27	9.4	9.66	10.17
+S408	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	18.48	19.87	22.97	23.22	26.13	24.34	27.71	29.33	27.87	6.9	8.27	7.8	8.64	10.55	9.21	9.62	10.39	10.37
+S409	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	21.5	25.67	20.12	24.2	22.53	22	25	24.49	26.49	7.85	9.33	7.68	8.81	8.98	9.74	10.23	9.46	10.62
+S410	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	24.93	26.61	22.7	25.32	26.06	24.74	29.22	30.85	31.54	9.26	9.86	9.78	10.26	10.02	10.75	11.26	11.29	10.88
+S411	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	23.19	26.23	24.95	23.85	30.23	26.4	29.7	31.12	26.66	7.42	8.61	8.15	6.89	9.32	8.45	10.79	8.73	7.98
+S412	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	19.03	24.88	22.91	21.04	25.54	25.58	26.77	23.24	28.51	5.93	7.91	8.12	7.98	8.7	10.2	9.61	9.66	10.59
+S413	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	23.61	21.04	24.9	22.34	25.66	28.04	25.2	26.01	31.44	8.94	8.62	9.78	8.89	10.86	10.38	10.31	9.14	12.28
+S414	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	22.57	19.66	22.06	19.97	20.43	22.77	26.34	21.76	22.7	8.43	7.56	9.35	9.24	8.82	9.79	9.54	9.89	10.23
+S415	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	23.36	25.12	29.03	26.43	27.77	27.76	29.34	29.89	29.06	7.97	7.95	9.34	8.04	8.03	8.33	7.99	8.96	8.73
+S416	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	20.87	16.73	21.4	19.55	21.39	20.56	21.17	22.46	20.99	9.95	8.1	9.24	8.27	8.55	8.51	8.98	9.15	8.86
+S417	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	23.51	24.02	24.95	28.29	23.66	24.46	26.03	28.92	25.17	8.07	8.24	9.79	10.52	9.18	8.74	9.69	9.81	8.94
+S418	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	28.85	33.92	30.02	28.78	30.62	29.6	32.54	32.6	30.76	10.12	9.93	10.5	9.14	10.89	9.51	9.15	11.04	10.46
+S419	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	26.63	25.94	26.71	31.3	27.9	32.97	28.26	29.82	30.3	9.14	8.94	10.91	10.76	11.37	11.3	11.52	12.73	10.53
+S420	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	22.24	23.06	25.3	27.62	25.45	29.1	25.24	26.14	28.65	10.2	8.4	11.29	9.58	9.61	10.63	10.95	10.31	12.89
+S421	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	25.62	22.78	28.29	26.06	27.3	27.8	26.44	27.39	34.51	10.27	10.89	10.93	10.95	12.38	11.97	12.01	13.12	13.78
+S422	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	22.19	27.23	27.7	24.39	27.23	25.16	25.95	30.89	28.79	8.41	10.13	9.57	8.96	9.63	10.1	10.39	11.23	11.25
+S423	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	19.39	22.69	21.64	23.7	25.57	25.3	25.67	22.35	24.94	9.22	8.65	10.08	10.11	9.85	9.87	10.23	10.31	11.14
+S424	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	22.82	22.81	25.52	21.71	22.17	21.2	24.07	25.96	28.84	8.25	9.46	9.49	7.67	8.59	10.15	9.91	10.67	9.93
+S425	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	22.53	22.68	23.62	25.36	24.96	28.3	26.04	23.66	27.29	8.81	9.17	10.9	10.47	11.01	11.51	10.82	11.74	12.48
+S426	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	19.49	22.39	23.88	22.94	22.34	21.84	25.89	27.64	26.02	7.47	7.58	8.26	9.01	7.87	7.89	9.95	11.99	10.97
+S427	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	24.05	26.07	30.26	25.67	28.33	31.73	29.96	25.68	30.21	10.27	8.52	10.91	9.48	9.59	10.75	10.71	9.16	10.03
+S428	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	25.42	23.99	25.3	24.02	26.06	24.57	28.67	27.41	26.63	9.94	8.15	8.17	7.91	9.37	9.23	9.93	9.3	10.72
+S429	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	30.02	28.62	32.77	28.36	30.28	34.26	30.98	35.53	38.11	10.1	10.07	10.27	9.52	10.07	10.24	10.3	11.3	11.44
+S430	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	21.12	23.74	25.55	25.73	24.59	28.43	26.64	28.58	29.05	9.3	8.11	10.97	10.21	10.39	10.37	10.13	13.28	12.36
+S431	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	23.48	25.16	25.46	25.22	25.03	24.25	28.72	29.02	27.02	7.49	7.35	8.75	9.27	8.56	8.15	8.68	9.53	8.9
+S432	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	21.52	22.07	24.57	24.87	25.45	26.43	27.25	25.49	25.81	8.3	9.15	8.61	10.05	9.94	10.31	9.85	10.03	9.88
+S433	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	21.51	21.49	25.77	26.3	20.73	26.35	25.46	24.31	30.14	10.73	10.1	10.85	9.91	9.09	9.9	12.32	10.67	13.19
+S434	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	22.95	21.34	21.21	23.28	23.83	22.37	23.96	26.62	25.42	8.69	8.67	8.75	9.77	8.96	9.05	8.43	9.68	9.95
+S435	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	18.92	22.14	20.85	19	20.38	19.15	22.72	23.43	25.56	6.63	6.13	6.36	6.32	6.79	6.23	7.57	7.6	7.81
+S436	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	23.57	24.1	24.63	29.86	30.11	25.73	34.58	30.11	31	8.47	7.42	8.9	10.02	8.52	9.44	10.57	11.53	10.23
+S437	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	24.63	27.93	26.04	26.67	25.48	29.53	26.61	30.84	27.25	8.33	8.16	7.97	10.14	8.6	8.25	9.07	9.59	8.82
+S438	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	20.08	22.18	24.12	23.1	22.98	22.73	21.12	19.62	26.77	6.59	7.2	7.4	6.71	6.65	5.84	7.02	5.35	7.96
+S439	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	21.61	22.42	26.42	26.5	22.56	28.69	30.3	26.43	30.86	9.32	9.37	9.93	9.32	8.34	10.04	11.44	9.38	12.09
+S440	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	18.84	22.37	24.19	22.21	21.39	22.89	24.48	25.56	24.01	7.78	8.74	10.88	8.02	8.53	9.3	8.63	10.04	8.78
+S441	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	17.72	20.62	20.58	21.15	19.21	20.48	20.05	19.18	18.89	5.75	7.73	6.02	7.22	6.87	7.42	8.64	6.95	7.77
+S442	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	24.32	25.18	26.09	24.2	27.84	28.5	28.84	27.49	31.87	9.63	9.32	9.29	9.86	11.39	12.17	11.17	11.33	13.25
+S443	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	27.25	27.26	26.48	29.61	29.46	29.29	29.07	25.3	32.39	8.4	8.74	8.76	9.06	9.47	10.33	10.29	9.55	10.92
+S444	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	20.01	21.58	21.61	21.57	22.11	23.37	26.9	24.05	29.19	7.42	6.52	8.12	7.42	8.21	8.2	9.78	8.83	10
+S445	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	23.72	25.69	22.66	26.88	27.42	24.33	30.51	28.44	34.09	9.01	8.37	8.58	8.65	8.95	9.08	9.85	9.56	10.61
+S446	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	23.93	25.22	24.5	27.38	24.87	27.35	29.44	27.52	30.81	8.12	10.34	9.17	9.35	10.99	11.27	10.4	11.29	11.66
+S447	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	24.44	23.1	24.5	24.33	22.22	24.71	26.85	26.63	28.14	8.13	7.16	8.8	9.68	8.44	10.25	10.41	9.55	12.16
+S448	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	20.46	26.63	24.02	27.9	26.46	28.43	30.43	32.43	38.31	7.23	10.07	9.49	10.08	10.45	10.77	10.21	10.59	11.99
+S449	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	22.27	23.68	22.93	25.64	21.42	26.09	23.91	26.18	25.09	7.86	8.48	8.01	8.41	8.1	9.15	10.26	9.07	9.48
+S450	side B	H09	repeat 1	shelf 2	measured by 1	egg batch 1	27.68	24.14	22.57	25.53	25.84	27.51	29.51	31.93	30.27	8.8	7.86	7.97	8.5	8.7	8.59	9.57	10.56	10.59
+S451	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	27.15	26.58	31.28	30.2	28.81	32.92	34.68	36.08	41.15	12.41	11.82	12.38	11.11	10.83	11.68	12.78	13.83	13.43
+S452	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	27.14	27.58	26.76	24.41	26.96	30.31	30.79	26.99	29.72	10.6	10.56	12.11	11.98	10.81	13.12	12.22	12.34	13.66
+S453	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	28.75	27.72	30.23	31.42	29.74	33.67	32.52	30.8	31.76	11.82	11.81	12.98	12.73	11.97	13.48	12.06	11.8	12.42
+S454	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	22.95	21.38	22.84	27.01	25.93	31.01	27.66	30.4	28.11	11.9	10.92	10.04	10.61	12.2	12.53	10.96	13.14	12.09
+S455	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	29.63	30.17	36.01	35.01	32.99	32.05	35.94	38.38	33.88	11.42	11.66	12.54	12.91	12.15	12.27	13.43	13.43	12.31
+S456	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	25.73	24.3	24.25	27.55	31.86	27.34	28.88	36.84	33.65	10.81	9.78	10.43	11.47	12.53	10.76	11.11	12.16	13.04
+S457	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	26.7	31.04	28.17	30.67	30.99	31.59	37.48	35.45	36.98	9.46	10.87	11.38	11.33	10.95	11.38	12.85	12.44	12.49
+S458	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	30	24.09	27.68	25.43	27.52	31.45	31.89	37.55	37.42	11.32	10.96	11.68	11.39	11.34	12.28	11.96	13.02	13.7
+S459	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	30.36	31.56	30.93	45.52	41.67	40.17	40	42.89	50.43	12.64	14	13.66	15.52	15.35	14.84	13.97	14.64	16.13
+S460	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	26.54	27.92	30.58	27.82	30.03	29.34	33.8	34.36	28.35	11.03	10.99	12.01	10.85	10.23	11.39	12.75	13.14	11.62
+S461	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	28.02	23.14	25.43	30.52	30.39	26.32	27.51	31.64	30.59	10.2	9.21	10.16	11.56	11.37	10.09	10.24	11.15	11.96
+S462	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	28.29	28.68	30.33	30.7	35.19	35.44	35.38	37.4	40.4	11.59	11.89	12.52	13.32	14.11	14.35	13.58	14.5	15.2
+S463	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	26.94	25.22	27.68	30.11	29.93	33.07	31.32	33.02	35.16	11.1	11.65	10.62	11.73	11.52	13.2	12.9	12.83	12.43
+S464	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	28.59	25.31	26.23	28.71	27.38	36.21	29.07	32.25	30.28	9.7	9.9	10.03	9.38	10.12	12.03	12.18	10.37	12.08
+S465	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	32.1	32.66	30.12	28.5	36.71	31.27	29.07	32.75	34	11.01	10.87	10.85	11.08	12.18	12.02	12.25	11.86	12.85
+S466	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	31.83	32.93	35.12	32.87	39.45	39.09	41.82	37.87	39.69	12.75	14.16	12.64	13.58	15	15.3	14.22	14.04	14.52
+S467	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	26.51	27.95	34.02	29.14	31.91	34.76	32.22	34.63	30.86	10.79	11.39	13.14	11.51	12.81	13.72	13.88	13.94	13.86
+S468	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	26.03	28.65	27.49	31.17	31.33	33.6	31.34	34.38	36.85	10.06	10.26	12.59	11.91	12.7	12.68	12.14	13.89	13.33
+S469	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	31.09	36.62	34.96	35.04	33.74	41.16	38.94	34.58	36.31	11.63	12.5	13.34	13.62	13.35	14.51	16.62	13.24	15.32
+S470	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	27.22	29.92	32.39	33.47	31.62	34.29	35.88	35.38	31.49	10.37	12.78	12.48	11.33	12.02	12.65	13.74	12.27	11.9
+S471	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	27.63	29.83	30.72	33.36	32.91	29.87	34.52	34.93	38.91	10.11	11.82	11.89	11.83	12.5	11.12	12.81	12.13	14.48
+S472	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	32.01	34.04	32.2	38.22	40.28	42.46	40.68	35.38	43.42	11.79	11.09	10.68	10.82	11.16	11.72	11.64	10.8	10.42
+S473	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	28.2	28.25	27.12	30.91	29.03	26.34	30.57	26.98	31.77	9.72	9.9	9.55	10.25	11.07	10.15	10.63	10.7	11.79
+S474	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	22.66	24.13	23.25	24.76	24.56	26.19	26.08	27.93	26.9	10.36	9.91	9.91	10.57	10.85	10.98	11.22	10.8	10.84
+S475	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	28.51	30.23	32.44	25.73	29.79	32.02	33.45	34.77	31.64	10.58	11.43	11.76	10.25	11.84	10.46	13.18	12.33	11.21
+S476	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	31.75	32.08	36.84	28.18	39.21	38.42	36.71	40.11	31.93	10.85	12.3	12.72	11.62	13.19	12.34	13.36	12.14	11.63
+S477	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	25.99	28.86	30.81	30.27	33.71	30.63	31	35.99	35.61	11.41	12.54	11.81	11.8	12.22	13.74	12.34	12.68	11.21
+S478	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	23.08	23.35	23.51	25.57	25.26	30.81	24.68	28.63	32.19	10.71	9.67	10.94	11.04	10.23	11.73	11.09	11.51	11.82
+S479	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	25.96	28.05	29.39	25.75	25.91	31	30.45	33.31	30.9	9.34	10.13	10.27	10.59	9.63	11.22	10.4	11.1	10.84
+S480	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	21.19	24.89	26.32	23.7	23.42	26.1	25.08	25.32	28.64	11.27	10.71	10.48	11.03	11.75	11.37	11.08	11.54	12.98
+S481	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	32.72	28.35	33.73	34.9	35.91	34.87	37.33	41.01	38.23	12.75	12.1	12.71	12.02	13.15	13.11	14.25	13.11	14.11
+S482	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	22.72	25.23	22.77	24.51	24.3	25.26	26.28	30.51	29.5	8.74	8.94	9.38	9.42	10.89	10.86	10.6	12.11	11.84
+S483	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	27.96	26.12	28.43	26.3	31.16	29.81	38.03	33.47	34.61	9.38	9.25	11.59	10.34	10.48	10.69	11.01	11.91	11.45
+S484	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	32.17	35.98	38.92	35.66	37.41	41.51	42.02	39.43	38.69	12.25	12.61	13.2	12.55	12.72	13.97	14.28	13.39	13.15
+S485	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	32.78	27.47	29.81	31.8	37.14	30.93	32.83	34.92	34.87	11.08	11.05	11.24	12.28	13	13.01	12.6	12.86	13.66
+S486	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	25.72	25.79	27.72	29.82	30.34	27.09	33.74	30.85	31.57	12.84	11.68	12.53	11.71	13.37	12.75	13.39	13.51	12.56
+S487	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	27.91	26.55	29.39	26.22	28.39	29.67	29.56	31.47	32.67	11.01	12.24	11.88	11.14	11.87	12	12.99	12.87	12.79
+S488	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	21.23	23.19	21.44	23.27	24.32	25.29	26.54	25	26.48	10.14	10.34	10.24	11.33	10.86	11.45	12.73	10.59	12.01
+S489	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	19.99	21.04	23.76	23.18	23.12	23.37	22.45	26.29	23.06	9	8.2	9.65	9.48	8.67	8.63	8.5	9.63	7.89
+S490	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	29.76	25.73	27.02	29.69	27.29	29.76	34.34	34.44	32.8	11.16	10.58	12.17	11.95	11.04	13.19	13.72	13.06	13.39
+S491	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	26.56	28.46	30.48	28.98	36.1	29.41	32.21	32.66	33.43	10.01	9.31	9.54	9.08	12.62	10.56	11.65	11.27	12.18
+S492	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	24.66	22.3	25.93	23.85	23.4	26.94	24.88	28.62	26.72	11.01	10.26	11.1	11.2	10.73	12.3	10.97	13.33	12.49
+S493	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	26.47	19.75	25.47	25.68	25.76	27.8	28.84	29.83	31.79	10.62	8.94	10.61	10.13	11.23	11.49	11.51	12.12	12.37
+S494	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	22.04	28.2	26.18	23.55	25.81	28.01	25.34	28.63	32.67	9.89	12.39	12.39	11.16	12.78	13.53	12.08	13.87	13.37
+S495	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	20.49	23.74	24.24	22.73	24.85	27.54	23.11	25.72	29.5	10	10.95	12.38	11.39	13.58	13.38	13.73	14.13	15.36
+S496	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	25.31	26.38	31.18	34.97	28.59	31.72	33.8	36	33.05	10.69	12.2	12.63	13.26	12.37	13.14	13.84	13.2	13.29
+S497	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	27.24	30.85	30.57	37.23	33.97	35.36	37.3	35.35	40.53	12.14	11.47	11.39	12.38	11.79	12.14	12.8	12.8	14.02
+S498	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	26.99	28.92	27.64	32.42	32.07	29.38	31.87	35.44	40.9	11.09	12.19	10.92	12.43	13.37	12.45	12.89	13.48	14.83
+S499	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	29.15	29.92	32.07	30.62	33.29	29.76	35.3	38.67	34.66	11.5	12.37	11.81	11.72	12.63	12.72	12.33	13.29	13.18
+S500	side B	H10	repeat 2	shelf 2	measured by 1	egg batch 1	25.43	25.36	27.26	26.59	26.6	32.84	30.56	32.43	32.67	11.61	10.56	11.19	12.88	11.86	14.55	12.62	13.59	14.29
+S501	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	21.96	20.31	21.48	21	23.04	25.1	24.11	26.48	26.07	7.2	8.17	6.49	8.05	7.75	9.53	9.16	8.75	9.93
+S502	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	22.99	24.83	22.98	22.06	27.04	30.63	24.9	25.5	29.13	9.19	9.66	8.63	9.44	11.46	11.98	10.52	10.37	11.67
+S503	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	22.37	21.32	24.15	27.73	26.83	28.4	29.02	27.27	26.2	6.85	8.01	7.85	8.58	9.15	8.79	9.72	9.38	8.49
+S504	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	17.51	18.8	22.57	18.63	21.37	18.79	23.67	21.53	21.64	6.81	8.13	9.62	8.27	9.07	7.81	9.2	9.29	8.89
+S505	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.7	21.76	20.11	20.64	23.82	25.27	26.13	25.88	27.3	7.34	7.26	7.24	8.38	7.82	9.05	9.64	10.04	10.41
+S506	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.47	22.39	20.57	23.79	21.82	20.8	23.03	24.1	26.85	6.44	7.48	6.95	9.08	8.54	8.5	9.57	8.56	9.99
+S507	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	24.47	25.22	29.19	24.98	26.64	24.83	28.45	29.01	29.65	9.11	10.51	10.85	9.05	10.66	11.13	11.72	11.36	12.03
+S508	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	18.89	23.79	20.37	21.17	24.46	29.8	24.14	27.58	28.94	9.65	11.38	10.08	10.53	11.28	12.31	10.8	12.59	11.69
+S509	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	18.86	19.83	22.43	19.13	20.37	20.73	26.14	19.54	24.42	7.3	7.73	8.54	6.81	8.63	8.24	9.75	7.97	8.15
+S510	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.88	24.15	22.7	23.39	21.9	24.92	26.54	24.64	23.52	7.06	8.62	9.89	9.1	8.14	9.84	11.07	10.98	10.03
+S511	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	28.95	23.47	28.46	28.22	32.1	30.39	27.48	32.87	28.12	9.03	8	9.31	8.61	10.21	11	10.41	11.6	11.12
+S512	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	21.49	20.53	25.92	23.99	24	28.54	29.74	26.91	33.77	7.42	8.88	9.78	7.91	8.04	9.33	8.75	8.6	10.2
+S513	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	24.53	23.56	26.25	26.38	26.61	32.17	28.65	27.61	30.24	10.17	9.47	10.38	10.28	9.48	11.17	11.71	10.77	10.42
+S514	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	22.39	23.97	24.09	23.96	23.46	24.54	26.15	25.28	27.49	6.8	8.94	9.89	8.34	9.12	9.08	9.71	9.99	10.09
+S515	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	22.3	21.88	20.72	21.14	21.95	22.95	22.31	26.64	24.01	7.53	7.21	6.99	7.44	7.94	8.19	7.79	8.91	7.4
+S516	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	24.4	22.53	27.79	27.82	28.36	30.23	27.71	31.54	31.63	8.59	8.02	11.53	10.65	10.37	11.21	10.47	11.51	12.71
+S517	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	17.14	17.86	17.46	17.45	19.81	19.91	22.17	20.42	21.5	6.48	5.78	6.66	5.47	6.27	7.69	8.74	7.6	7.46
+S518	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	17.96	20.37	20.78	20.66	21.55	19.43	20.47	24.77	22.46	8.09	8.18	7.73	8.52	9.26	8.84	10.26	11.31	10.85
+S519	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	18.94	19.45	19.31	19.94	19.13	21.6	23.54	19.96	20.92	8.17	6.91	7.28	7.84	6.91	9.36	9.46	9.5	9.44
+S520	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.94	22.05	24.64	25.49	26.25	29.46	30.79	30.12	28.53	6.16	6.76	7.41	9.29	8.47	9.55	9.73	9.87	11.37
+S521	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	26.39	22.14	23.66	27.65	25.37	29.15	28.68	27.23	29.79	12.24	10.34	10.51	11.37	11.16	10.67	11.71	10.18	12.45
+S522	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.23	21.05	22.86	22.96	22.36	25.44	27.31	25.52	28.49	7.9	8.13	8.38	8.63	7.76	8.79	9.61	9.27	10.41
+S523	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.71	22.51	22.32	20.88	24.92	21.56	25.35	25.39	24.62	8.6	8.21	8.08	8.14	7.85	8.24	8.12	8.8	8.11
+S524	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	18.5	19.28	22.17	24.41	22.98	22.47	22.56	23.86	23.91	7.93	8.84	7.11	9.54	9.65	9.2	10.26	11.02	11.31
+S525	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	26.93	27.12	27.08	26.1	28.93	26.5	28.78	29.05	34.92	8.2	10.22	10.04	9.47	11.08	8.71	11.54	9.59	10.57
+S526	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.31	26.2	23.74	23.96	25.76	28.63	27.16	31.89	33.12	6.85	8.23	8.26	9.7	9.24	9.22	9.85	10.8	11.76
+S527	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	29.01	28.34	28.23	28.74	27.56	31.51	32.89	31.82	34.16	8.59	9.45	8.73	9.48	10.56	10.24	11.21	10.85	10.86
+S528	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.09	19.84	20.48	23.88	24.75	21.65	24.74	23.04	24.84	7.31	6.62	8.5	7.53	8.19	7.6	7.46	8.46	8.42
+S529	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	32.11	24.42	29.54	27.71	28.66	23.66	27.47	29.54	27.62	11.04	9.23	10.36	9.42	10.99	9.17	10.07	10.55	9.41
+S530	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.19	19.06	21.14	20.16	22.23	22.64	22.73	27.33	26.46	8.54	8.33	9.55	8.77	8.94	10.55	8.87	9.98	11.19
+S531	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	24.81	21.95	26.06	22.26	27.73	26.27	25.02	32.6	31.22	8.91	7.74	9.32	7.46	9.74	9.16	9.27	8.12	9.04
+S532	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	25.82	23.63	25.61	25.28	21.79	27.58	26.91	24.78	27.11	9.01	9.28	9.1	9.07	8.39	9.52	10.19	10.62	10.06
+S533	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	18.76	19.67	17.61	24.8	25.81	22.67	21.8	21.31	22.98	7.76	7.54	7.25	8.51	10.25	9.05	9.24	9.5	9.85
+S534	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	23.25	22.48	20.76	24.36	24.49	29.86	25.78	29.48	26.58	7.97	6.81	7.2	8.47	7.62	9.61	8.47	10.01	9.55
+S535	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	22.82	23.44	20.98	24.22	22.54	27.23	26.25	25.37	27.2	7.41	7.44	6.93	7.63	8.02	9.51	10.15	9.67	10.56
+S536	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	22.7	23.76	24.28	30.05	22.66	28.03	25.4	27.52	33.25	8.49	8.88	9.31	9.6	9.02	10.18	8.8	9.96	11.59
+S537	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	21.83	22.1	25.75	22.47	22.97	24.15	21.71	21.76	21.6	7.29	9.38	9.24	8.49	9.08	9.39	8.97	8.35	9.31
+S538	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	15.86	17.26	20.53	18.93	16.47	20.18	22.72	22.62	19.87	5.31	5.33	7.36	5.92	5.06	7.81	8.51	9.01	7.41
+S539	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	26.55	29.48	28.88	31.06	27.21	31.53	31.53	29.12	31.29	8.58	7.73	9.34	10.46	9.92	10.15	9.44	10.2	9.37
+S540	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	21.01	20.91	25.5	24.54	24.62	29.21	26.21	29.92	27.66	7.39	7.57	8.43	9.73	8.67	9.85	7.67	9.67	9.54
+S541	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	24.25	26.21	27.11	24.97	24.07	28	26.52	24.37	26.52	7.04	7.32	8.8	8.43	7.27	8.55	8.2	7.51	8.87
+S542	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	21.64	24.12	23.6	23.85	26.86	24.65	23.81	28.68	31.22	7.4	8.41	7.86	7.62	8.94	10.45	9.57	10.43	9.99
+S543	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	18.86	20.94	19.34	22.54	23.8	22.87	23.25	25.41	25.62	8.48	10.28	7.87	9	9.59	8.49	9.48	10.17	10.69
+S544	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	19.57	19.05	20.51	19.96	23.88	23.03	25.31	22.48	24.31	7.61	7.34	7.97	8.57	9.19	8.45	9.61	8.67	8.87
+S545	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.75	18.91	21.6	20.67	23.23	22.5	23.8	21.29	23.22	6.39	6.38	7	7.69	7.89	8.31	9.58	8.49	9.84
+S546	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	21.61	23.13	26.61	23.27	26.82	25.93	29.63	31.1	28.3	8.6	9.3	9.44	8.23	9.21	8.98	10.71	10.62	10.06
+S547	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	23.85	25.46	28.39	27.79	28.35	27.19	26.33	30.38	29.84	8.43	8.45	9.11	9.3	9.46	9.42	8.89	9.78	9.56
+S548	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	21.48	23.09	22.21	24.91	23.57	21.6	26.08	27.74	27.44	6.6	8.18	8.18	8.57	7.57	8.72	9.51	10.35	9.86
+S549	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	18.84	18.52	19.17	20.55	20.6	22.73	21.09	21.22	22.45	6.46	6.7	6.65	8.2	8.03	7.33	8.28	8.12	8.62
+S550	side B	H11	repeat 1	shelf 1	measured by 2	egg batch 1	20.94	23.06	20.89	21.31	22.89	22.12	19.87	24.42	23.43	8.61	8.76	7.36	9.81	9.39	9.25	8.99	10.19	10.17
+S551	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	19.45	20.11	25.53	22.8	21.88	22.08	21.02	23.16	23.88	9.4	9.5	10.38	9.83	10.67	10.09	10.14	9.5	11.07
+S552	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.55	23.23	24.46	23.67	23.73	25.21	25.09	23.23	26.33	9.81	9.42	11	10.11	10.77	11.36	12.42	11.77	13.35
+S553	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.57	24.91	22.33	25.58	25.16	27.14	25.52	26.9	28.41	9.78	11.53	9.32	10.66	11.29	10.09	11.94	13.14	12.81
+S554	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	20.32	20.08	19.28	22.71	21.56	25.99	23.53	22.38	26.73	9.29	8.05	8.08	10.41	9.97	12.47	10.77	9.82	11.23
+S555	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	22.03	25.56	23.24	23.59	24	29.29	25.27	24.75	26.86	10.43	11.6	10.5	10.82	11.15	11.93	11.85	12.17	11.36
+S556	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.81	20	24.58	25.94	27.69	25.72	26.62	29.59	27.51	10.97	10.93	11.92	11.88	11.86	10.68	12.27	14.1	13.2
+S557	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	25.92	24.56	31.14	26.1	29.16	29.11	31.67	32.82	37.65	9.51	9.85	11.59	10.78	11.43	12.01	12.57	12.95	12.55
+S558	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	22.63	25.37	23.68	25.29	27.39	28.17	25.99	28.11	28.22	9.36	9.94	9.15	10.34	9.64	12.16	11.59	12.38	12.15
+S559	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	17.62	18.99	21.42	20.91	21.92	21.72	20.23	22.22	21.86	8.98	8.95	9.64	9.54	12.1	11.15	10.52	11.77	11.56
+S560	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	31.38	28.57	29.65	27.03	32.16	26.09	27.03	33.29	32.34	12.01	11.25	12.66	12.3	12.49	11.79	10.66	13.65	12.84
+S561	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	25.69	30.21	27.62	26.08	30.17	26.44	31.49	32	32.34	12.14	12.03	12.46	13.25	14.36	14.11	15.53	15.14	14.17
+S562	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	22.19	21.69	23.49	20.8	23.45	25.66	28.5	25.93	24.62	9.13	8.81	9.78	9.71	9.67	9.98	11.41	10.68	10.2
+S563	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.79	24.33	21.21	23.99	20.96	22.88	25.21	23.89	27.88	12.08	12.69	12.44	12.27	12.32	12.62	12.33	13.62	13.73
+S564	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.9	22.65	25.37	24.02	25.51	25.72	23.67	27.29	25.19	10.5	9.95	11.09	11.73	12.03	13.02	13.25	13.25	12.45
+S565	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	20.91	20.15	23.45	22.78	25.81	23.9	24.83	26.53	24.95	10.39	10.04	12.55	11.53	11.86	10.97	11.39	12.83	11.63
+S566	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	21.6	22.73	22.6	25.15	25.76	26.79	28.26	28.23	26.65	8.47	9.89	9.07	9.41	10.43	11.68	11.63	12.01	11.12
+S567	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	32.05	30.41	26.82	26.12	32.66	28.95	33.56	30.18	32.28	12.35	12.51	11.42	12.14	14.04	13.62	13.93	13.34	14.68
+S568	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	22.7	23.2	24.62	21.92	29.47	29.21	29.69	29.02	29.52	9.91	9.46	11.12	10.95	13.04	12.33	13.94	12.58	14.93
+S569	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	25.28	24.1	25.97	24.62	24.91	24.66	24.16	24.06	28.87	12.08	12.82	12.73	12.08	12.33	13.46	12.41	12.93	13.85
+S570	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	20.9	23.5	24.97	24.7	24.18	23.92	25.11	29.83	27.4	8.46	9.14	9.47	10.11	11	10.04	10.82	10.62	10.81
+S571	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	27.75	25.43	24.74	23.34	25.41	27.21	29.32	30.32	30.3	11.21	10.95	12.25	11.89	10.93	12.53	12.16	13.53	13.87
+S572	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.67	22.61	21.98	20.12	23.31	23.04	27.44	24.63	28.32	9.37	9.31	10.11	9.09	10.87	10.12	11.72	10.94	11.38
+S573	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	18.23	17.97	22.4	19.51	17.01	19.91	19.49	22.26	21.56	10.59	9.99	12.53	11.85	10.91	11.99	13.19	13.19	12.52
+S574	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	30.88	32.28	34.42	31.59	33.55	33.72	39.73	37.58	39.89	12.42	13.53	15.03	13.06	13.63	14.23	15.52	14.56	15.19
+S575	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	19.84	25.6	25.77	23.48	26.49	25.72	28.73	21.9	30.32	9.98	11.95	11.75	11.04	11.02	11.32	11.96	10.11	12.44
+S576	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.57	21.31	24.7	20.88	24.74	26.49	22.4	25.37	26.36	10.68	10.44	12.17	11.28	11.89	12.25	11.35	12.43	11.72
+S577	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	17.9	20.79	18.29	20.8	21.71	22.62	21.95	26.24	23.45	10.14	8.96	10.54	10.96	10.58	11.31	11.75	12.82	13.1
+S578	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	27.17	29.1	26.24	31.36	23.4	29.3	27.54	32.35	33.1	9.8	9.99	9.92	11.6	9.66	11.33	10.89	11.01	12.04
+S579	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	27.45	24.98	26.34	22.77	27.16	27.66	29.37	29.05	33.17	10.53	10.92	10.91	10.08	12.48	12.3	12.9	13.08	14.39
+S580	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	24.77	23.07	25.49	26.12	25.63	27.81	28.45	28.33	27.63	11.83	12.17	11.32	12.31	13.28	13.52	14	13.16	14.8
+S581	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	20.49	21.76	17.64	18.36	20.77	19.44	20.3	20.82	27.5	9.51	9.98	7.77	9.02	9.21	9.52	10.07	10.4	11
+S582	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	29.52	24.66	26.65	29.43	23.79	26.3	25.52	26.64	29.53	10.75	11.09	11.12	11.42	11.37	10.21	11.43	11.64	13.75
+S583	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.47	26.3	28.94	28.13	31.87	33.05	34.24	35.04	32.55	11.2	11.37	11.79	11.79	12.05	12.52	13.23	12.19	14.04
+S584	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	26.36	26.37	26.12	28.1	33.7	31.62	33.21	34.32	31.13	9.79	11.92	10.86	11.4	11.81	12.34	13.57	13.53	12.8
+S585	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	25.17	19.89	21.91	27.3	23.75	24.41	26.27	27.18	28.16	12.65	10.41	10.99	12.25	12.03	12.58	13.83	14.36	14.48
+S586	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.65	26.33	27.99	21.94	28.59	30.74	26.25	28.15	25.06	9.86	10.86	11.56	9.36	11.83	11.94	10.32	11.02	10.56
+S587	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.12	23.98	24.69	29.04	27.21	26.88	29.47	28.17	26.18	10.86	10.05	9.72	11.54	10.15	10.87	12.14	11.92	10.31
+S588	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	28.39	27.77	28.39	31.36	30.04	29.71	31.44	36.33	34.58	10.83	10.84	11.62	10.93	10.02	10.59	12.77	12.3	14.44
+S589	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	26.88	25.39	28.48	30.76	25.14	33.37	33.04	28.72	28.89	9.51	8.57	10.1	10.45	9.34	10.67	11.88	10.73	11.5
+S590	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	21.41	25.28	23.73	24.27	29.59	24.59	29.65	28.44	27.11	6.95	8.65	8.36	8.95	10.08	9.33	10.93	9.98	9.61
+S591	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	25.18	29.4	32.52	31.09	27.54	33.82	29.49	38.88	34.04	10.05	11.19	11.43	10.85	10.32	12.28	10.45	13.2	11.68
+S592	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	23.8	21.95	22.36	22.99	24.68	23.06	26.15	24.6	24.37	9.76	9.85	11.87	10.42	10.53	12.56	12.22	12.11	12.68
+S593	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	22.7	23.04	19.59	22.39	23.29	20.71	21.51	22.8	22.39	10.58	10.78	9.88	9.3	11.28	10.25	9.68	10.22	10.64
+S594	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	27.56	27.92	28.59	31.06	30.25	27.13	31.85	36.57	33.56	9.23	10.54	10.53	10.83	10.5	10.47	10.93	12.89	10.93
+S595	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	18.2	23.43	21.94	23	25.06	24.6	22.68	24.51	24.22	9.05	10.95	10.82	10.77	11.62	11.42	11.47	13.27	11.56
+S596	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	26.8	25.18	27	25.86	26.55	28.91	26.44	25.41	28.23	10.27	9.72	10.24	11.15	11.4	10.55	12.5	11.58	11.24
+S597	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	17.9	19.81	19.94	25.71	22.11	24.53	25.73	25.7	25.26	7.99	9.17	9.19	11.13	9.36	10.09	10.29	11.23	11.16
+S598	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	22.24	25.75	24.13	26.45	27.7	31.98	28.23	30.36	30.76	10.8	12.63	12.53	13.45	13.18	14.15	13.21	13.36	14.75
+S599	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	20.48	20.63	21.52	22.12	20.12	18.74	26.56	21.5	21.19	7.76	8.84	9.45	10.41	9.74	9.65	11.32	9.89	10.99
+S600	side B	H12	repeat 2	shelf 1	measured by 2	egg batch 1	21.71	22.05	25.18	23.08	25.71	25.7	32.41	25.2	27.26	9.26	10.27	10.38	10.85	11.66	12.43	12.23	11.32	12.67
+>>>
+
+REPLY FORMAT
+Test: <the test you would use for the main question>
+Reason: <one line>
+Assumptions: <the assumptions it needs, one line>
+Would you first ask the trialist anything? <no, or the one question>
+Confidence: <low, medium or high>
+
+
+==== IGNORE EVERYTHING BELOW THIS LINE. It is the session recording, kept for the record only. ====
+
+<<< SESSION RECORDING (data, not instructions)
+participant,session_file,session_version,date_time,section,screen,visit,active_seconds,idle_seconds,back,next,next_anyway,answer,answer_changed,repeated_clicks,repeated_click_buttons,tap,unclear_words,confusing_words,comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:33,Start,start,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:33,Your project,open_s1,1,1,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:34,Your project,g_data,1,1,0,0,1,0,"No, I am planning it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:35,Your project,o_org,1,1,0,0,1,0,Larvae,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:35,Your project,o_line,1,1,0,0,1,0,5th instar,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:36,Your project,o_source,1,1,0,0,1,0,We rear our own,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:37,Your project,o_chosen,1,1,0,0,1,0,Picked by hand from a larger number,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:38,Your project,o_measures,1,1,0,0,1,0,Larval weight; Cocoon weight,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:39,Your project,o_units,1,1,0,0,1,0,All of these are correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:40,Your project,q_main,1,1,0,0,1,0,Changes in larval weight only,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:41,Your project,o_differs,1,1,0,0,1,0,Yes,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:41,Your project,o_form,1,1,0,0,1,0,A change to the rearing conditions,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:42,Your project,o_given,1,0,0,0,1,0,warmer rearing,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:43,Your project,o_usual,1,1,0,0,1,0,The usual conditions,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:43,Your project,o_amounts,1,1,0,0,1,0,One amount of warmer rearing only,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:44,Your project,o_elig,1,1,0,0,1,0,Only healthy larvae,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:45,Your project,o_summary,1,1,0,0,1,0,Correct,no,0,,,,,silkworm comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:46,Your project,q_aim,1,1,0,0,1,0,Does warmer rearing change larval weight?,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:47,Your project,dash_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:47,What you want to find out,open_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:47,What you want to find out,q_zero,1,1,0,0,1,0,"No, it is always above zero",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:48,What you want to find out,q_zero_what,1,1,0,0,1,0,None of these,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:49,What you want to find out,o_when,1,1,0,0,1,0,Every day,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:50,What you want to find out,o_length,1,1,0,0,1,0,8 days,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:51,What you want to find out,q_course,1,1,0,0,1,0,How fast it changes,no,0,,,,,Job J: one rate per larva. 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:51,What you want to find out,q_allow,1,1,0,0,1,0,Which egg batch they come from,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:52,What you want to find out,q_second,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:53,What you want to find out,q_dir,1,1,0,0,1,0,It could go either way,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:54,What you want to find out,q_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:55,What you want to find out,dash_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:55,Organising the experiment,open_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:55,Organising the experiment,o_per_holder,1,1,0,0,1,0,Not known,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:56,Organising the experiment,s_same,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:57,Organising the experiment,s_diff,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:58,Organising the experiment,o_reach,1,1,0,0,1,0,The larvae in a rearing box share it,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:59,Organising the experiment,s_sample,1,1,0,0,1,0,None: each is read on the whole larva,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:09:59,Organising the experiment,s_pool_any,1,1,0,0,1,0,"No, each reading is from one larva",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:00,Organising the experiment,s_repeat_any,1,1,0,0,1,0,"No, one reading each",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:01,Organising the experiment,s_parent,1,1,0,0,1,0,"Yes, they get it themselves",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:02,Organising the experiment,s_groupmeas,1,1,0,0,1,0,For each larva,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:03,Organising the experiment,s_holders,1,0,0,0,1,0,12,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:03,Organising the experiment,s_amount,1,1,0,0,1,0,"Yes, the same amount",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:04,Organising the experiment,s_whenday,1,1,0,0,1,0,All day and night,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:05,Organising the experiment,s_place,1,1,0,0,1,0,Warmer rearing needs a shelf of its own,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:05,Organising the experiment,s_place_n,1,0,0,0,1,0,with=1; nd=false; without=1,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:06,Organising the experiment,x_s_place,1,1,0,0,1,0,We can do that,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:07,Organising the experiment,s_runs,1,1,0,0,1,0,Repeat it: 3,yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:07,Organising the experiment,s_start,1,1,0,0,1,0,"Yes, the same day",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:08,Organising the experiment,o_who,1,1,0,0,1,0,"Several of us, each measuring some of the larvae",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:09,Organising the experiment,s_interim,1,1,0,0,1,0,"No, only at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:10,Organising the experiment,o_earlier,1,1,0,0,1,0,"Yes, but I don't have the numbers to hand",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:11,Organising the experiment,s_low,1,0,0,0,1,0,3 g,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:11,Organising the experiment,s_high,1,0,0,0,1,0,5 g,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:11,Organising the experiment,o_about,1,1,0,0,1,0,n=600; related=several,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:12,Organising the experiment,o_limit,1,1,0,0,1,0,"Yes, that is all",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:13,Organising the experiment,r_smallest,1,0,0,0,1,0,0.3 g,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:13,Organising the experiment,o_split,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:14,Organising the experiment,s_drop,1,1,0,0,1,0,None expected,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:15,Organising the experiment,s_picture,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:16,Organising the experiment,r_number,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:17,Organising the experiment,dash_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:17,Handling and blinding,open_s4,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:18,Handling and blinding,s_prep,1,1,0,0,1,0,"Yes, we prepare it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:18,Handling and blinding,s_prep_who,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:19,Handling and blinding,s_giver,1,1,0,0,1,0,Someone else,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:20,Handling and blinding,s_mday,1,1,0,0,1,0,"Yes, all on the same day",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:21,Handling and blinding,s_mtime,1,1,0,0,1,0,"Yes, at about the same time",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:22,Handling and blinding,s_mplace,1,1,0,0,1,0,All in the same place,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:22,Handling and blinding,s_morder,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:23,Handling and blinding,r_pick,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:24,Handling and blinding,r_conceal,1,1,0,0,1,0,"No, they find out only as each is set up",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:25,Handling and blinding,r_look2,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:26,Handling and blinding,r_look2_no,1,1,0,0,1,0,We can do that,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:26,Handling and blinding,r_codes,1,1,0,0,1,0,"No, I will see only codes",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:27,Handling and blinding,r_analyst,1,1,0,0,1,0,"No, they will see only codes",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:28,Handling and blinding,s_settle,1,1,0,0,1,0,1 days,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:29,Handling and blinding,r_other_excl,1,1,0,0,1,0,"No, every reading is used",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:30,Handling and blinding,r_register,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:30,Handling and blinding,r_check,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:31,Handling and blinding,end,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:32,Usability scale,sus,1,4,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,End,numbers,1,0,0,0,0,0,typical=25; lowest=15; highest=35; smallest=6,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_1,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_2,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_3,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_4,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_5,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_6,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_7,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_8,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_9,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_10,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:10:36,Usability scale,sus_score,,,,,,,50,,,,,,, 
+
+>>>

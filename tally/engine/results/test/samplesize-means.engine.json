@@ -1,0 +1,235 @@
+{
+ "anova_f": {
+  "perGroup": 53,
+  "total": 159,
+  "unit": "subjects",
+  "method": "one_way_f",
+  "convention": null
+ },
+ "anova_range": {
+  "perGroup": 23,
+  "total": 92,
+  "unit": "subjects",
+  "method": "one_way_f",
+  "convention": null
+ },
+ "anova_bonf": {
+  "perGroup": 27,
+  "total": 108,
+  "unit": "subjects",
+  "method": "two_sample_t_each_pair",
+  "convention": null
+ },
+ "anova_holders": {
+  "perGroup": 20,
+  "total": 60,
+  "unit": "holders",
+  "method": "holder_means_one_way_f",
+  "convention": null
+ },
+ "anova_convention": {
+  "perGroup": 53,
+  "total": 159,
+  "unit": "subjects",
+  "method": "one_way_f",
+  "convention": "f"
+ },
+ "mvc_dunnett": {
+  "perGroup": 22,
+  "total": 88,
+  "unit": "subjects",
+  "method": "dunnett",
+  "convention": null
+ },
+ "mvc_each": {
+  "perGroup": 23,
+  "total": 92,
+  "unit": "subjects",
+  "method": "each_against_control_iut",
+  "convention": null
+ },
+ "mvc_bonf": {
+  "perGroup": 23,
+  "total": 92,
+  "unit": "subjects",
+  "method": "two_sample_t_each_pair",
+  "convention": null
+ },
+ "mvc_dunnett_diff": {
+  "perGroup": 52,
+  "total": 312,
+  "unit": "subjects",
+  "method": "dunnett",
+  "convention": null
+ },
+ "factorial_main": {
+  "perGroup": 22,
+  "total": 132,
+  "unit": "subjects",
+  "method": "factorial_main_effect_f",
+  "convention": null
+ },
+ "factorial_int": {
+  "perGroup": 27,
+  "total": 162,
+  "unit": "subjects",
+  "method": "factorial_interaction_f",
+  "convention": null
+ },
+ "interaction_2x2": {
+  "perGroup": 32,
+  "total": 128,
+  "unit": "subjects",
+  "method": "interaction_2x2_f",
+  "convention": null
+ },
+ "interaction_convention": {
+  "perGroup": 127,
+  "total": 508,
+  "unit": "subjects",
+  "method": "interaction_2x2_f",
+  "convention": "interaction_difference_of_differences_sd"
+ },
+ "repeated_time": {
+  "perGroup": 24,
+  "total": 24,
+  "unit": "subjects",
+  "method": "repeated_measures_f",
+  "convention": null
+ },
+ "repeated_inter": {
+  "perGroup": 17,
+  "total": 34,
+  "unit": "subjects",
+  "method": "repeated_measures_f",
+  "convention": null
+ },
+ "repeated_between": {
+  "perGroup": 43,
+  "total": 86,
+  "unit": "subjects",
+  "method": "repeated_measures_f",
+  "convention": null
+ },
+ "repeated_two": {
+  "perGroup": 34,
+  "total": 34,
+  "unit": "subjects",
+  "method": "repeated_contrast_f",
+  "convention": null
+ },
+ "repeated_pairs": {
+  "perGroup": 50,
+  "total": 50,
+  "unit": "subjects",
+  "method": "repeated_contrast_f",
+  "convention": null
+ },
+ "crossover_2": {
+  "perGroup": 33,
+  "total": 66,
+  "unit": "subjects",
+  "method": "crossover_2x2_t",
+  "convention": null
+ },
+ "crossover_3": {
+  "perGroup": 4,
+  "total": 24,
+  "unit": "subjects",
+  "method": "crossover_omnibus_f",
+  "convention": null
+ },
+ "crossover_4_pairs": {
+  "perGroup": 7,
+  "total": 28,
+  "unit": "subjects",
+  "method": "crossover_contrast_f",
+  "convention": null
+ },
+ "nested_2": {
+  "perGroup": 24,
+  "total": 48,
+  "unit": "holders",
+  "method": "holder_means_one_way_f",
+  "convention": null
+ },
+ "nested_3_cv": {
+  "perGroup": 8,
+  "total": 24,
+  "unit": "holders",
+  "method": "holder_means_one_way_f",
+  "convention": null
+ },
+ "three_level": {
+  "perGroup": 14,
+  "total": 28,
+  "unit": "holders",
+  "method": "holder_means_one_way_f",
+  "convention": null
+ },
+ "regression_f2": {
+  "perGroup": 57,
+  "total": 57,
+  "unit": "subjects",
+  "method": "regression_f",
+  "convention": null
+ },
+ "regression_slope": {
+  "perGroup": 34,
+  "total": 34,
+  "unit": "subjects",
+  "method": "regression_f",
+  "convention": null
+ },
+ "partial_cor": {
+  "perGroup": 87,
+  "total": 87,
+  "unit": "subjects",
+  "method": "partial_correlation_fisher_z",
+  "convention": null
+ },
+ "log_ratio": {
+  "perGroup": 16,
+  "total": 32,
+  "unit": "subjects",
+  "method": "log_scale_two_sample_t",
+  "groupSizes": [
+   16,
+   16
+  ],
+  "convention": null
+ },
+ "log_ratio_alloc": {
+  "perGroup": 12,
+  "total": 36,
+  "unit": "subjects",
+  "method": "log_scale_two_sample_t",
+  "groupSizes": [
+   12,
+   24
+  ],
+  "convention": null
+ },
+ "variance": {
+  "perGroup": 68,
+  "total": 136,
+  "unit": "subjects",
+  "method": "variance_ratio_f",
+  "groupSizes": [
+   68,
+   68
+  ],
+  "convention": null
+ },
+ "variance_alloc": {
+  "perGroup": 14,
+  "total": 42,
+  "unit": "subjects",
+  "method": "variance_ratio_f",
+  "groupSizes": [
+   14,
+   28
+  ],
+  "convention": null
+ }
+}

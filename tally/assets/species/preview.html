@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tally species v2</title>
+<style>
+  :root { --bg:#f7f8f6; --card:#fff; --ink:#26302d; --soft:#66706c; --rule:#e2e6e3; }
+  body { margin:0; padding:16px 20px 40px; background:var(--bg); color:var(--ink); font:13px/1.4 system-ui, sans-serif; }
+  h1 { font-size:18px; margin:0 0 2px; } h2 { font-size:14px; margin:22px 0 8px; }
+  p.lead { margin:0 0 10px; color:var(--soft); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(330px, 1fr)); gap:10px; }
+  figure { margin:0; background:var(--card); border:1px solid var(--rule); border-radius:12px 3px 12px 3px; padding:8px 10px; }
+  .row { display:flex; align-items:flex-end; gap:10px; }
+  figcaption { margin-top:4px; font-size:12px; } figcaption i { color:var(--soft); }
+  .credit { font-size:10px; color:var(--soft); }
+  .dark { --ts-line:#d6dedb; --ts-ghost:#56625e; --ts-ghost-d:#46514d; background:#1b2120; color:#d6dedb; border-radius:10px; padding:10px; }
+  .dark figure { background:#232a29; border-color:#33403d; }
+  .print { background:#fff; border-radius:10px; padding:10px; border:1px solid var(--rule); }
+  .strip { display:flex; flex-wrap:wrap; gap:14px; align-items:flex-end; }
+  .strip > div { text-align:center; font-size:11px; }
+  /* the mock design view: cages from above */
+  .cages { display:flex; gap:18px; flex-wrap:wrap; align-items:flex-start; }
+  .cage { position:relative; background:#efe7d4; border:1.5px solid #b9c3c0; border-radius:8px; box-shadow:inset 0 0 0 4px #f6f1e5; }
+  .cage svg { position:absolute; }
+  .cage-wrap { font-size:11px; color:var(--soft); }
+  .dark .cage { background:#77705f; border-color:#5d6965; box-shadow:inset 0 0 0 4px #6a6454; }
+</style>
+<script src="species.js"></script>
+</head>
+<body>
+<h1>Tally species, version 2</h1>
+<p class="lead">Designed for Tally. Original drawings, MIT, Copyright (c) 2026 Daniel Brady. One parametric drawing per species: a strain is colours, never a new drawing. Shown at 150, 70 and 32 px high.</p>
+
+<h2>Cages in the design view (top view, 4 mice of different strains)</h2>
+<div id="cages" class="cages"></div>
+
+<h2>Gallery (light)</h2>
+<div id="light" class="grid"></div>
+
+<h2>Strains</h2>
+<div id="strains" class="strip"></div>
+
+<h2>Dark</h2>
+<div class="dark"><div id="dark" class="grid"></div><h2>Cages, dark</h2><div id="cages-dark" class="cages"></div></div>
+
+<h2>One-colour print</h2>
+<div class="print ts-print"><div id="print" class="strip"></div></div>
+
+<script>
+  const T = globalThis.TallySpecies;
+  document.head.insertAdjacentHTML('beforeend', '<style>' + T.css + '</style>');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+  // gallery: every species, every view, at 150, 70 and 32 px
+  function gallery(el) {
+    let h = '';
+    for (const sp of T.list) for (const v of sp.views) {
+      h += `<figure><div class="row">${[150, 70, 32].map(z => T.draw(sp.id, { view: v, size: z === 150 ? 110 : z })).join('')}</div>
+        <figcaption><b>${esc(sp.name)}</b> <i>${esc(sp.latin)}</i>, ${v} view<br><span class="credit">Designed for Tally</span></figcaption></figure>`;
+    }
+    el.innerHTML = h;
+  }
+  gallery(document.getElementById('light'));
+  gallery(document.getElementById('dark'));
+
+  // strains: each at 70 px side or natural view, plus top view at 24 px
+  let s = '';
+  for (const sp of Object.keys(T.strains)) for (const st of T.strains[sp]) {
+    s += `<div>${T.draw(sp, { strain: st.id, size: 70 })}${sp !== 'fly' ? T.draw(sp, { strain: st.id, view: 'top', size: 24 }) : ''}<br>${esc(st.id)}</div>`;
+  }
+  document.getElementById('strains').innerHTML = s;
+
+  // print: a selection, side and top
+  document.getElementById('print').innerHTML = ['C57BL/6', 'BALB/c', '129'].map(id => `<div>${T.draw('mouse', { strain: id, size: 70 })}${T.draw('mouse', { strain: id, view: 'top', size: 28 })}<br>${id}</div>`).join('') +
+    `<div>${T.draw('rat', { strain: 'Long-Evans', size: 70 })}<br>Long-Evans</div><div>${T.draw('fly', { strain: 'white (w1118)', size: 70 })}<br>w1118</div><div>${T.draw('fly', { size: 70 })}<br>fly</div>` +
+    ['zebrafish', 'yeast', 'mould', 'cells', 'arabidopsis'].map(id => `<div>${T.draw(id, { size: 70 })}<br>${id}</div>`).join('');
+
+  // cages: 4 mice (C57BL/6, BALB/c, 129, CD-1) at three cage sizes; one rat cage
+  function cage(sp, ids, mouse, w, h) {
+    const spots = [[0.24, 0.32, 20], [0.58, 0.26, -35], [0.36, 0.7, 150], [0.76, 0.66, 200]];
+    let inner = ids.map((id, i) => {
+      const [x, y, r] = spots[i % 4];
+      return T.draw(sp, { strain: id, view: 'top', size: mouse, rotate: r }).replace('<svg ', `<svg style="left:${Math.round(x * w - mouse / 2)}px;top:${Math.round(y * h - mouse / 2)}px" `);
+    }).join('');
+    return `<div class="cage-wrap"><div class="cage" style="width:${w}px;height:${h}px">${inner}</div>${mouse} px ${sp}, ${ids.join(', ')}</div>`;
+  }
+  const mice = ['C57BL/6', 'BALB/c', '129', 'CD-1'];
+  const cageHtml = cage('mouse', mice, 12, 64, 42) + cage('mouse', mice, 18, 92, 60) + cage('mouse', mice, 24, 120, 78) + cage('mouse', mice, 30, 150, 96) + cage('rat', ['Wistar', 'Long-Evans', 'Sprague Dawley'], 30, 150, 96);
+  document.getElementById('cages').innerHTML = cageHtml;
+  document.getElementById('cages-dark').innerHTML = cageHtml;
+</script>
+</body>
+</html>

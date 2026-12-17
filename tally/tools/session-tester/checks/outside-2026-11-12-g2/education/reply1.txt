@@ -1,0 +1,5 @@
+Test: Linear mixed model of test score on programme (side) and sex as fixed effects, with a random intercept for class (8 classes of 3 pupils), two-sided test of the programme effect with small-sample (Satterthwaite or Kenward-Roger) degrees of freedom, about 6; equivalently a two-sample t-test on sex-adjusted class means.
+Reason: Classes, not pupils, were randomised (4 v 4), so pupils within a class are correlated and the class is the unit of analysis; sex was named as an adjustment.
+Assumptions: Independent classes; class effects and residuals roughly normal with equal variance in both arms; additive effects of programme and sex; no missing data.
+Would you first ask the trialist anything? no
+Confidence: high

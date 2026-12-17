@@ -1,0 +1,716 @@
+{
+ "made": "node test/icluster-sim.mjs roots 2000 <design> (one process per design, joined)",
+ "file": "icluster-sim.mjs",
+ "setting": {
+  "theta": 0.5,
+  "shape": 2.2,
+  "scale": 20,
+  "end": 30,
+  "sizes": [
+   8,
+   12
+  ]
+ },
+ "cells": [
+  {
+   "design": "nested-2222",
+   "G": 8,
+   "seed": 20261190,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 1983,
+    "reject": 20,
+    "covered": [
+     1963,
+     0,
+     0,
+     0,
+     0
+    ],
+    "answered": [
+     1983,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dfMedian": 3.932
+   },
+   "glm": {
+    "tests": 1983,
+    "reject": 5,
+    "covered": [
+     1978,
+     0,
+     0,
+     0,
+     0
+    ],
+    "answered": [
+     1983,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dfMedian": 3.95
+   },
+   "seRatio": {
+    "median": 1.1027,
+    "min": 0.8667,
+    "max": 4.4661
+   }
+  },
+  {
+   "design": "nested-2233",
+   "G": 10,
+   "seed": 20261191,
+   "reps": 2000,
+   "refused": 2,
+   "whitened": {
+    "tests": 1981,
+    "reject": 22,
+    "covered": [
+     1959,
+     0,
+     1959,
+     0,
+     0
+    ],
+    "answered": [
+     1981,
+     0,
+     1991,
+     0,
+     0
+    ],
+    "dfMedian": 4.465
+   },
+   "glm": {
+    "tests": 1981,
+    "reject": 14,
+    "covered": [
+     1967,
+     0,
+     1965,
+     0,
+     0
+    ],
+    "answered": [
+     1981,
+     0,
+     1991,
+     0,
+     0
+    ],
+    "dfMedian": 4.476
+   },
+   "seRatio": {
+    "median": 1.0726,
+    "min": 0.8544,
+    "max": 1.5828
+   }
+  },
+  {
+   "design": "nested-2235",
+   "G": 12,
+   "seed": 20261192,
+   "reps": 2000,
+   "refused": 1,
+   "whitened": {
+    "tests": 1960,
+    "reject": 31,
+    "covered": [
+     1929,
+     0,
+     1899,
+     0,
+     0
+    ],
+    "answered": [
+     1960,
+     0,
+     1936,
+     0,
+     0
+    ],
+    "dfMedian": 4.091
+   },
+   "glm": {
+    "tests": 1959,
+    "reject": 21,
+    "covered": [
+     1938,
+     0,
+     1903,
+     0,
+     0
+    ],
+    "answered": [
+     1959,
+     0,
+     1936,
+     0,
+     0
+    ],
+    "dfMedian": 4.102
+   },
+   "seRatio": {
+    "median": 1.0811,
+    "min": 0.8716,
+    "max": 1.4312
+   }
+  },
+  {
+   "design": "nested-3333",
+   "G": 12,
+   "seed": 20261193,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 2000,
+    "reject": 43,
+    "covered": [
+     1957,
+     1904,
+     1916,
+     1909,
+     1930
+    ],
+    "answered": [
+     2000,
+     1968,
+     1971,
+     1971,
+     1976
+    ],
+    "dfMedian": 7.045
+   },
+   "glm": {
+    "tests": 2000,
+    "reject": 34,
+    "covered": [
+     1966,
+     1916,
+     1928,
+     1923,
+     1933
+    ],
+    "answered": [
+     2000,
+     1967,
+     1971,
+     1971,
+     1975
+    ],
+    "dfMedian": 7.048
+   },
+   "seRatio": {
+    "median": 1.0379,
+    "min": 0.9636,
+    "max": 1.1949
+   }
+  },
+  {
+   "design": "nested-2348",
+   "G": 17,
+   "seed": 20261194,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 1917,
+    "reject": 37,
+    "covered": [
+     1880,
+     0,
+     1924,
+     0,
+     1391
+    ],
+    "answered": [
+     1917,
+     0,
+     1999,
+     0,
+     1441
+    ],
+    "dfMedian": 4.421
+   },
+   "glm": {
+    "tests": 1919,
+    "reject": 32,
+    "covered": [
+     1887,
+     0,
+     1925,
+     0,
+     1401
+    ],
+    "answered": [
+     1919,
+     0,
+     1999,
+     0,
+     1444
+    ],
+    "dfMedian": 4.43
+   },
+   "seRatio": {
+    "median": 1.0341,
+    "min": 0.9152,
+    "max": 1.1924
+   }
+  },
+  {
+   "design": "nested-4444",
+   "G": 16,
+   "seed": 20261195,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 2000,
+    "reject": 60,
+    "covered": [
+     1940,
+     1944,
+     1946,
+     1941,
+     1940
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 10.159
+   },
+   "glm": {
+    "tests": 2000,
+    "reject": 56,
+    "covered": [
+     1944,
+     1950,
+     1955,
+     1946,
+     1941
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 10.157
+   },
+   "seRatio": {
+    "median": 1.0157,
+    "min": 0.983,
+    "max": 1.0758
+   }
+  },
+  {
+   "design": "nested-5555",
+   "G": 20,
+   "seed": 20261196,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 2000,
+    "reject": 63,
+    "covered": [
+     1937,
+     1941,
+     1922,
+     1932,
+     1937
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 13.434
+   },
+   "glm": {
+    "tests": 2000,
+    "reject": 61,
+    "covered": [
+     1939,
+     1942,
+     1929,
+     1935,
+     1939
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 13.432
+   },
+   "seRatio": {
+    "median": 1.0079,
+    "min": 0.9908,
+    "max": 1.0351
+   }
+  },
+  {
+   "design": "crossed-5",
+   "G": 5,
+   "seed": 20261197,
+   "reps": 2000,
+   "refused": 8,
+   "whitened": {
+    "tests": 0,
+    "reject": 0,
+    "covered": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "answered": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dfMedian": null
+   },
+   "glm": {
+    "tests": 0,
+    "reject": 0,
+    "covered": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "answered": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dfMedian": null
+   },
+   "seRatio": {
+    "median": 0.9771,
+    "min": 0.2649,
+    "max": 2.8678
+   }
+  },
+  {
+   "design": "crossed-6",
+   "G": 6,
+   "seed": 20261198,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 2000,
+    "reject": 21,
+    "covered": [
+     1979,
+     1974,
+     1977,
+     0,
+     0
+    ],
+    "answered": [
+     2000,
+     1999,
+     1999,
+     0,
+     0
+    ],
+    "dfMedian": 3.855
+   },
+   "glm": {
+    "tests": 2000,
+    "reject": 27,
+    "covered": [
+     1973,
+     1985,
+     1985,
+     0,
+     0
+    ],
+    "answered": [
+     2000,
+     1999,
+     1999,
+     0,
+     0
+    ],
+    "dfMedian": 3.859
+   },
+   "seRatio": {
+    "median": 0.9727,
+    "min": 0.6955,
+    "max": 1.5897
+   }
+  },
+  {
+   "design": "crossed-8",
+   "G": 8,
+   "seed": 20261199,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 2000,
+    "reject": 18,
+    "covered": [
+     1982,
+     1982,
+     1985,
+     0,
+     0
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     0,
+     0
+    ],
+    "dfMedian": 5.754
+   },
+   "glm": {
+    "tests": 2000,
+    "reject": 18,
+    "covered": [
+     1982,
+     1989,
+     1988,
+     0,
+     0
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     0,
+     0
+    ],
+    "dfMedian": 5.756
+   },
+   "seRatio": {
+    "median": 0.9775,
+    "min": 0.819,
+    "max": 1.1516
+   }
+  },
+  {
+   "design": "crossed-10",
+   "G": 10,
+   "seed": 20261200,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 2000,
+    "reject": 14,
+    "covered": [
+     1986,
+     1979,
+     1979,
+     1960,
+     1967
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     1989,
+     1989
+    ],
+    "dfMedian": 7.192
+   },
+   "glm": {
+    "tests": 2000,
+    "reject": 17,
+    "covered": [
+     1983,
+     1979,
+     1979,
+     1955,
+     1968
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     1989,
+     1990
+    ],
+    "dfMedian": 7.193
+   },
+   "seRatio": {
+    "median": 0.9943,
+    "min": 0.9162,
+    "max": 1.0775
+   }
+  },
+  {
+   "design": "crossed-12",
+   "G": 12,
+   "seed": 20261201,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 2000,
+    "reject": 33,
+    "covered": [
+     1967,
+     1950,
+     1954,
+     1958,
+     1960
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 8.646
+   },
+   "glm": {
+    "tests": 2000,
+    "reject": 33,
+    "covered": [
+     1967,
+     1951,
+     1957,
+     1956,
+     1961
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 8.647
+   },
+   "seRatio": {
+    "median": 1.0034,
+    "min": 0.9354,
+    "max": 1.0631
+   }
+  },
+  {
+   "design": "crossed-15",
+   "G": 15,
+   "seed": 20261202,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 2000,
+    "reject": 54,
+    "covered": [
+     1946,
+     1944,
+     1952,
+     1944,
+     1949
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 10.847
+   },
+   "glm": {
+    "tests": 2000,
+    "reject": 53,
+    "covered": [
+     1947,
+     1944,
+     1953,
+     1945,
+     1950
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 10.847
+   },
+   "seRatio": {
+    "median": 1.0036,
+    "min": 0.9728,
+    "max": 1.0383
+   }
+  },
+  {
+   "design": "crossed-20",
+   "G": 20,
+   "seed": 20261203,
+   "reps": 2000,
+   "refused": 0,
+   "whitened": {
+    "tests": 2000,
+    "reject": 70,
+    "covered": [
+     1930,
+     1919,
+     1935,
+     1930,
+     1923
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 15.236
+   },
+   "glm": {
+    "tests": 2000,
+    "reject": 69,
+    "covered": [
+     1931,
+     1921,
+     1935,
+     1932,
+     1924
+    ],
+    "answered": [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ],
+    "dfMedian": 15.237
+   },
+   "seRatio": {
+    "median": 1.002,
+    "min": 0.9889,
+    "max": 1.0182
+   }
+  }
+ ]
+}

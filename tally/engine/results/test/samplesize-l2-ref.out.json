@@ -1,0 +1,60 @@
+{
+ "loss_groups_10": {
+  "perGroup": 17,
+  "perGroupFinal": 19,
+  "totalFinal": 38
+ },
+ "loss_groups_15_90": {
+  "perGroup": 50,
+  "perGroupFinal": 59,
+  "totalFinal": 177
+ },
+ "loss_paired_20": {
+  "perGroup": 34,
+  "perGroupFinal": 43,
+  "totalFinal": 43
+ },
+ "loss_props_10": {
+  "perGroup": 103,
+  "perGroupFinal": 115,
+  "totalFinal": 230
+ },
+ "holders_props": {
+  "perGroup": 10,
+  "deff": 2.2,
+  "perGroupIndividual": 103,
+  "total": 20,
+  "totalSubjects": 500
+ },
+ "holders_props_cv": {
+  "perGroup": 10,
+  "deff": 2.4000000000000004,
+  "perGroupIndividual": 103,
+  "total": 20,
+  "totalSubjects": 500
+ },
+ "holders_survival": {
+  "perGroup": 19,
+  "deff": 2.0,
+  "perGroupIndividual": 55,
+  "total": 38,
+  "totalSubjects": 228
+ },
+ "three_level_props": {
+  "perGroup": 20,
+  "deff": 3.7,
+  "perGroupIndividual": 107,
+  "total": 40,
+  "totalSubjects": 800
+ },
+ "holders_floor": {
+  "perGroupBeforeFloor": 2,
+  "perGroup": 4,
+  "total": 8
+ },
+ "holders_loss": {
+  "perGroup": 8,
+  "perGroupFinal": 9,
+  "totalFinal": 18
+ }
+}

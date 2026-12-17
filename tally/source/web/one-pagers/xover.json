@@ -1,0 +1,186 @@
+{
+ "id": "xover",
+ "test": "Crossover analysis with the period as a term",
+ "family": "parametric",
+ "for": "Each individual had both conditions, one after the other, in an order drawn by lot: does the measurement differ between the conditions? Gives the mean difference with a 95% confidence interval.",
+ "plain": "Each individual is compared with itself, and the analysis also allows for the first and second time differing (learning, tiredness, the season), because half had each condition first.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-differences",
+   "title": "Differences roughly bell-shaped",
+   "plain": "Each individual's change is what matters: the changes should look like they came from a bell shape. The measurements themselves do not have to."
+  },
+  {
+   "id": "no-carry-over",
+   "title": "No carry-over between periods",
+   "plain": "The effect of the first condition must have worn off before the second starts; otherwise part of it is counted under the wrong condition."
+  }
+ ],
+ "notFor": "Not when the effect of the first condition may last into the second period (carry-over), or for groups of different units (use a test of groups). Not for scores or counts (use the rank version).",
+ "example": {
+  "title": "Heart-rate variability after hydrogen-rich water and placebo in trained athletes",
+  "question": "Does drinking hydrogen-rich water change RMSSD, a measure of heart-rate variability, compared with placebo, when each athlete has both in turn?",
+  "source": "Botek M, Krejčí J, Sládečková B. Dataset for \"Autonomic cardiac regulation in response to exercise and molecular hydrogen administration in well-trained athletes\". Zenodo, doi:10.5281/zenodo.20492716. CC BY 4.0; the RMSSD and LF power of the standing position 30 min after the morning session, from the HRV sheet (labels filled down, units moved into the column names).",
+  "licence": "CC BY 4.0",
+  "rows": "All 12 athletes with a reading in both sessions: RMSSD standing, 30 min after the morning session. Each had both waters, a week apart, in an order drawn by lot.",
+  "dataSha": "5ab36d8fdc763efcb935ce530928a129bc528917becf0dfd8b2d32d9c6f2a95c"
+ },
+ "result": {
+  "words": "RMSSD standing did not differ significantly between placebo and hydrogen water (mean difference, hydrogen water minus placebo: −2.152 ms, 95% CI −5.894 to 1.590; t(10) = −1.28, P = 0.23).",
+  "head": [
+   "Water",
+   "Athletes",
+   "RMSSD standing (ms), mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "placebo",
+    "12",
+    "14.54790 (5.78337 to 23.31242)"
+   ],
+   [
+    "hydrogen water",
+    "12",
+    "12.39570 (5.93463 to 18.85676)"
+   ],
+   [
+    "Crossover analysis with the period as a term, pair of waters",
+    "Difference (ms) (95% CI)",
+    "P"
+   ],
+   [
+    "hydrogen water minus placebo",
+    "−2.15220 (−5.89437 to 1.58996)",
+    "0.23"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "xover",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "placebo",
+     "n": 12,
+     "mean": 14.547898333333334,
+     "sd": 13.794368429115513,
+     "median": 11.071085
+    },
+    {
+     "name": "hydrogen water",
+     "n": 12,
+     "mean": 12.395695833333333,
+     "sd": 10.168986094197896,
+     "median": 7.92624
+    }
+   ],
+   "effect": {
+    "kind": "difference",
+    "estimate": -2.152202499999999,
+    "ci": [
+     -5.894369205022352,
+     1.5899642050223544
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "crossover_t"
+   },
+   "test": {
+    "statistic": "t",
+    "value": -1.2814517325366834,
+    "df": 10,
+    "se": 1.6795033674343947,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.2289508725435808,
+    "shown": "0.23",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "period": {
+    "estimate": 1.411720833333334,
+    "of": "second_minus_first",
+    "tested": false
+   },
+   "withinUnit": {
+    "mse": 16.92438936734083,
+    "sd": 4.113926271500357,
+    "df": 10
+   },
+   "checks": [
+    {
+     "id": "period_difference_shape",
+     "method": "shapiro_wilk",
+     "on": "period_differences_from_order_means",
+     "outcome": "not_run",
+     "reason": "too_few_to_judge",
+     "rule": "pooled_smallest_4_df_24",
+     "basis": "in_groups",
+     "n": 12,
+     "smallest": 6,
+     "total": 12,
+     "k": 2,
+     "needs": 4,
+     "dfRes": 10,
+     "needsDf": 24,
+     "switchesTest": false
+    },
+    {
+     "id": "carry_over",
+     "outcome": "assumed_not_tested",
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_order",
+     "statistic": "smallest_n",
+     "value": 6,
+     "outcome": "counted",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     12,
+     12
+    ],
+    "total": 12,
+    "unit": "unit_with_every_reading",
+    "byOrder": [
+     6,
+     6
+    ],
+    "orderMeaning": [
+     "group_2_first",
+     "group_1_first"
+    ]
+   },
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   }
+  }
+ },
+ "report": {
+  "methods": "Both water conditions (placebo and hydrogen water) were given to each athlete in turn, in an order drawn by lot, and RMSSD standing was compared with the 2 × 2 crossover analysis: the period differences of the two orders by a two-sample t test, half their difference the effect of the condition (Hills and Armitage 1979; two-sided, α = 0.05). Carry-over was assumed absent, not tested.",
+  "results": "RMSSD standing did not differ significantly between placebo and hydrogen water (mean difference, hydrogen water minus placebo: −2.152 ms, 95% CI −5.894 to 1.590; t(10) = −1.28, P = 0.23)."
+ },
+ "figure": {
+  "file": "xover.svg",
+  "legend": "RMSSD standing of athletes under each condition, each had in turn (n = 12 athletes). Each dot is one athlete; tied values sit side by side. Grey lines join the readings of each athlete. Bold mark: mean.",
+  "svgSha": "85c1ad816fc80df4b534c0f3ffcb9bedf8252f0cd596e860b417446d21e5ba1f"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

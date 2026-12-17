@@ -1,0 +1,283 @@
+{
+ "id": "splitsex",
+ "test": "Welch's t test on the holder values, with the sex difference in each holder",
+ "family": "parametric",
+ "for": "Animals of both sexes share holders (cages, vials, tanks) and the treatment is given to whole holders: does it change the measurement, and does it act differently in females and males?",
+ "plain": "The holder is what received the treatment, so each holder counts once. Averaging the two sexes inside each holder weights them equally; the difference between the sexes inside each holder shows whether the treatment acts differently in each.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-groups",
+   "title": "Each group roughly bell-shaped, or large",
+   "plain": "Each group's values look like they came from a bell shape. With larger groups this matters less, because averages of many values are close to bell-shaped anyway."
+  }
+ ],
+ "notFor": "Not when each holder holds one sex only (then the sexes are compared between holders), or when the treatment was given to each animal rather than to the whole holder. Not for values on a log scale.",
+ "example": {
+  "title": "Daily gain of finishing pigs on a control diet and on added iron, barrows and gilts in every pen",
+  "question": "Does adding 120 mg/kg of iron (ferrous sulfate) to the diet change how fast finishing pigs grow, and does it act differently in barrows and gilts? The diet was given to whole pens.",
+  "source": "Qiao D, Li Y, Dong Y, Wang R, Chen G, Li J, Chen J, Liu X. Iron-Source and Graded Dietary Iron Supplementation in Finishing Pigs: Growth Performance, Iron Status, Muscle Myoglobin, and Meat Quality. Zenodo, doi:10.5281/zenodo.24283277. CC BY 4.0; DATA/02_Animal_Records_Deidentified.csv, the control and FS120 pens only.",
+  "licence": "CC BY 4.0",
+  "rows": "All 100 pigs in the 20 pens on the control diet or on 120 mg/kg ferrous sulfate: average daily gain from the start to the end of the trial. Every pen held both barrows and gilts.",
+  "dataSha": "f790eab3425e215d5484ca55312f506a474295f99a95cc32732fd9ae2f58ad00"
+ },
+ "result": {
+  "words": "Daily gain did not differ significantly between control and iron 120 mg/kg (mean difference, iron 120 mg/kg minus control: −0.01 kg/d, 95% CI −0.04 to 0.02 kg/d; Welch's t test on one value per pen, the mean of its two sex means, t(15.5) = −0.48, P = 0.64). Hedges’ g was −0.21 (95% CI −1.05 to 0.64). The prespecified sex difference within pens (barrow minus gilt) averaged −0.01 kg/d under control and 0.01 kg/d under iron 120 mg/kg (difference, iron 120 mg/kg minus control: 0.01 kg/d, 95% CI −0.03 to 0.06 kg/d; Welch's t(16.8) = 0.58, P = 0.57).",
+  "head": [
+   "Group",
+   "n",
+   "Mean",
+   "SD",
+   "barrow minus gilt"
+  ],
+  "rows": [
+   [
+    "control",
+    "10",
+    "0.83",
+    "0.03",
+    "−0.01"
+   ],
+   [
+    "iron 120 mg/kg",
+    "10",
+    "0.82",
+    "0.04",
+    "0.01"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "splitsex",
+   "scale": "raw",
+   "sexLevels": [
+    "barrow",
+    "gilt"
+   ],
+   "main": {
+    "ok": true,
+    "analysis": "welch",
+    "scale": "raw",
+    "groups": [
+     {
+      "name": "control",
+      "n": 10,
+      "mean": 0.8313491666666668,
+      "sd": 0.025440695517731513,
+      "median": 0.832325
+     },
+     {
+      "name": "iron 120 mg/kg",
+      "n": 10,
+      "mean": 0.8242550000000002,
+      "sd": 0.03887843514258003,
+      "median": 0.8147833333333334
+     }
+    ],
+    "effect": {
+     "kind": "difference",
+     "estimate": -0.007094166666666624,
+     "ci": [
+      -0.0383209633003126,
+      0.024132629966979353
+     ],
+     "level": 0.95,
+     "of": [
+      1,
+      0
+     ],
+     "method": "welch_t"
+    },
+    "standardised": {
+     "kind": "hedges_g",
+     "estimate": -0.20678509173309542,
+     "ci": [
+      -1.0460256709796043,
+      0.6381214604855325
+     ],
+     "level": 0.95,
+     "sd": "pooled",
+     "method": "nct_inversion",
+     "correction": "exact_J"
+    },
+    "test": {
+     "statistic": "t",
+     "value": -0.48283532293414655,
+     "df": 15.513279470297187,
+     "se": 0.014692725096324799,
+     "sided": "two",
+     "alpha": 0.05,
+     "p": 0.6359555693160136,
+     "shown": "0.64",
+     "belowFloor": false
+    },
+    "resultClass": "C0_inconclusive",
+    "checks": [
+     {
+      "id": "residual_shape",
+      "method": "shapiro_wilk",
+      "on": "residuals_standardised_within_group",
+      "statistic": "W",
+      "value": 0.9634871402790639,
+      "p": 0.6156071087524791,
+      "threshold": 0.05,
+      "outcome": "no_departure",
+      "n": 20,
+      "switchesTest": false
+     }
+    ],
+    "counts": {
+     "byGroup": [
+      10,
+      10
+     ],
+     "total": 20
+    },
+    "sensitivity": {
+     "id": null,
+     "reason": "none_named_for_complete_data"
+    },
+    "units": {
+     "stated": true,
+     "n": 20,
+     "rows": 20
+    },
+    "warnings": []
+   },
+   "interaction": {
+    "ok": true,
+    "analysis": "welch",
+    "scale": "raw",
+    "groups": [
+     {
+      "name": "control",
+      "n": 10,
+      "mean": -0.006611666666666682,
+      "sd": 0.053431789937507496,
+      "median": 0.0023749999999999605
+     },
+     {
+      "name": "iron 120 mg/kg",
+      "n": 10,
+      "mean": 0.005569999999999997,
+      "sd": 0.040413588504393784,
+      "median": -0.00572499999999998
+     }
+    ],
+    "effect": {
+     "kind": "difference",
+     "estimate": 0.01218166666666668,
+     "ci": [
+      -0.03256478767775392,
+      0.05692812101108728
+     ],
+     "level": 0.95,
+     "of": [
+      1,
+      0
+     ],
+     "method": "welch_t"
+    },
+    "standardised": {
+     "kind": "hedges_g",
+     "estimate": 0.24625786439888786,
+     "ci": [
+      -0.6002968812142083,
+      1.0860825694130105
+     ],
+     "level": 0.95,
+     "sd": "pooled",
+     "method": "nct_inversion",
+     "correction": "exact_J"
+    },
+    "test": {
+     "statistic": "t",
+     "value": 0.5750027455343888,
+     "df": 16.758316340107363,
+     "se": 0.021185406089401254,
+     "sided": "two",
+     "alpha": 0.05,
+     "p": 0.5729290704851403,
+     "shown": "0.57",
+     "belowFloor": false
+    },
+    "resultClass": "C0_inconclusive",
+    "checks": [
+     {
+      "id": "residual_shape",
+      "method": "shapiro_wilk",
+      "on": "residuals_standardised_within_group",
+      "statistic": "W",
+      "value": 0.9625545199177385,
+      "p": 0.596049200642796,
+      "threshold": 0.05,
+      "outcome": "no_departure",
+      "n": 20,
+      "switchesTest": false
+     }
+    ],
+    "counts": {
+     "byGroup": [
+      10,
+      10
+     ],
+     "total": 20
+    },
+    "sensitivity": {
+     "id": null,
+     "reason": "none_named_for_complete_data"
+    },
+    "units": {
+     "stated": true,
+     "n": 20,
+     "rows": 20
+    },
+    "warnings": []
+   },
+   "interactionNote": {
+    "interval": "welch_on_holder_differences",
+    "provisional": true,
+    "of": [
+     1,
+     0
+    ],
+    "difference_of": [
+     "barrow",
+     "gilt"
+    ]
+   },
+   "resultClass": "C0_inconclusive",
+   "counts": {
+    "holdersByGroup": [
+     10,
+     10
+    ],
+    "holdersLeftOut": 0,
+    "holdersLeftOutByGroup": [
+     0,
+     0
+    ],
+    "rows": 100
+   }
+  }
+ },
+ "report": {
+  "methods": "Each pen held both sexes and received one diet. Each pen's value, the mean of its two sex means, was compared between the diets by Welch's t-test (two-sided, α = 0.05), with Hedges' g; the difference between the sexes within each pen was compared between the diets by Welch's t-test, fixed in advance and reported beside it. A pen holding one sex only would have been left out of both.",
+  "results": "Daily gain did not differ significantly between control and iron 120 mg/kg (mean difference, iron 120 mg/kg minus control: −0.01 kg/d, 95% CI −0.04 to 0.02 kg/d; Welch's t test on one value per pen, the mean of its two sex means, t(15.5) = −0.48, P = 0.64). Hedges’ g was −0.21 (95% CI −1.05 to 0.64). The prespecified sex difference within pens (barrow minus gilt) averaged −0.01 kg/d under control and 0.01 kg/d under iron 120 mg/kg (difference, iron 120 mg/kg minus control: 0.01 kg/d, 95% CI −0.03 to 0.06 kg/d; Welch's t(16.8) = 0.58, P = 0.57)."
+ },
+ "figure": {
+  "file": "splitsex.svg",
+  "legend": "Daily gain of each pen: the mean of its barrow and gilt means, by what was given (n = 10 and 10 pens). Each dot is one pen. Bracket: mean and 95% CI.",
+  "svgSha": "b0c1f70e0069fda548e8c5632cef2e2c746e32ea26caa7587f45e6cf0572a1d2"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

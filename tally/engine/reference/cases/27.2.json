@@ -1,0 +1,82 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"27.2","name":"Bootstrap, percentile and BCa, seeded"},
+ "cases": [
+  {"id":"boot.mean.1","method":"boot.mean.1","data":{"storedIn":"engine/resampling/test/refs.json","at":"/cases/0/x"},"reference":{"kind":"R","tool":"R, boot","version":"R 4.3.3, boot 1.3.30","call":"refs.R | versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"boot\":\"1.3.30\"}","storedIn":"engine/resampling/test/refs.json","at":"/cases/0"},"test":{"file":"engine/resampling/test/bootstrap.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"acc","value":0.0358915676637332,"tolerance":{"rel":1e-9}},
+    {"name":"t.588","value":1.49168,"tolerance":{"rel":1e-9}},
+    {"name":"t.357","value":2.70544,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.0","value":1.4336,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.1","value":2.64736,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.studentised.0","value":1.4751970489042,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.studentised.1","value":2.86475725185397,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.bca.0","value":1.53690894173807,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.bca.1","value":2.76089328437918,"tolerance":{"rel":1e-9}},
+    {"name":"t.509","value":1.56584,"tolerance":{"rel":1e-9}},
+    {"name":"t.782","value":2.63848,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.basic.0","value":1.50056,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.basic.1","value":2.5732,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.studentised.0","value":1.56682725847215,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.studentised.1","value":2.72199283813567,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.bca.0","value":1.61926512836647,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.bca.1","value":2.68810214404466,"tolerance":{"rel":1e-9}},
+    {"name":"t.587","value":1.32608,"tolerance":{"rel":1e-9}},
+    {"name":"t.679","value":2.90484,"tolerance":{"rel":1e-9}},
+    {"name":"ci99.basic.0","value":1.2342,"tolerance":{"rel":1e-9}},
+    {"name":"ci99.basic.1","value":2.81296,"tolerance":{"rel":1e-9}},
+    {"name":"ci99.studentised.0","value":1.31068134056872,"tolerance":{"rel":1e-9}},
+    {"name":"ci99.studentised.1","value":3.1752758512225,"tolerance":{"rel":1e-9}},
+    {"name":"ci99.bca.0","value":1.40455219147885,"tolerance":{"rel":1e-9}},
+    {"name":"ci99.bca.1","value":3.13246872269863,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"boot.cor.1","method":"boot.cor.1","data":{"storedIn":"engine/resampling/test/refs.json","at":"/cases/2"},"reference":{"kind":"R","tool":"R, boot","version":"R 4.3.3, boot 1.3.30","call":"refs.R | versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"boot\":\"1.3.30\"}","storedIn":"engine/resampling/test/refs.json","at":"/cases/2"},"test":{"file":"engine/resampling/test/bootstrap.test.mjs","line":41},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"t0","value":0.870648939797531,"tolerance":{"rel":1e-9}},
+    {"name":"acc","value":0.0135800576967329,"tolerance":{"rel":1e-9}},
+    {"name":"t.356","value":0.777154924076417,"tolerance":{"rel":1e-9}},
+    {"name":"t.1442","value":0.933879483085693,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.0","value":0.807418396509368,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.1","value":0.964142955518645,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.bca.0","value":0.755807270885789,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.bca.1","value":0.93013704185205,"tolerance":{"rel":1e-9}},
+    {"name":"t.464","value":0.798483675332959,"tolerance":{"rel":1e-9}},
+    {"name":"t.1048","value":0.926781033795181,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.basic.0","value":0.814516845799881,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.basic.1","value":0.942814204262102,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.bca.0","value":0.788155433272322,"tolerance":{"rel":1e-9}},
+    {"name":"ci90.bca.1","value":0.921599214540262,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"boot.strata.equal","method":"boot.strata.equal","data":{"storedIn":"engine/resampling/test/refs.json","at":"/cases/3"},"reference":{"kind":"R","tool":"R, boot","version":"R 4.3.3, boot 1.3.30","call":"refs.R | versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"boot\":\"1.3.30\"}","storedIn":"engine/resampling/test/refs.json","at":"/cases/3"},"test":{"file":"engine/resampling/test/bootstrap.test.mjs","line":64},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"acc","value":0.039224222882298,"tolerance":{"rel":1e-9}},
+    {"name":"t.117","value":0.517916666666667,"tolerance":{"rel":1e-9}},
+    {"name":"t.697","value":3.63991666666667,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.0","value":0.342416666666667,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.1","value":3.46441666666667,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.bca.0","value":0.660221437737823,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.bca.1","value":3.8437084485954,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"boot.strata.unequal","method":"boot.strata.unequal","data":{"storedIn":"engine/resampling/test/refs.json","at":"/cases/4"},"reference":{"kind":"R","tool":"R, boot","version":"R 4.3.3, boot 1.3.30","call":"refs.R | versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"boot\":\"1.3.30\"}","storedIn":"engine/resampling/test/refs.json","at":"/cases/4"},"test":{"file":"engine/resampling/test/bootstrap.test.mjs","line":73},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"accStratified","value":-0.00224487174812968,"tolerance":{"rel":1e-9}},
+    {"name":"t.962","value":-0.42085294117647,"tolerance":{"rel":1e-9}},
+    {"name":"t.432","value":2.03436764705882,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.0","value":-0.459367647058824,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.1","value":1.99585294117647,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"boot.cluster.1","method":"boot.cluster.1","data":{"storedIn":"engine/resampling/test/refs.json","at":"/cases/5"},"reference":{"kind":"R","tool":"R, boot","version":"R 4.3.3, boot 1.3.30","call":"refs.R | versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"boot\":\"1.3.30\"}","storedIn":"engine/resampling/test/refs.json","at":"/cases/5"},"test":{"file":"engine/resampling/test/bootstrap.test.mjs","line":84},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"acc","value":-0.0908073581329232,"tolerance":{"rel":1e-9}},
+    {"name":"t.793","value":0.846730056243537,"tolerance":{"rel":1e-9}},
+    {"name":"t.831","value":1.18262475031034,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.0","value":0.826124786783846,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.basic.1","value":1.16201948085065,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.bca.0","value":0.812777875847723,"tolerance":{"rel":1e-9}},
+    {"name":"ci95.bca.1","value":1.14403655237474,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"boot.mean.mc","method":"boot.mean.mc","data":{"storedIn":"engine/resampling/test/refs.json","at":"/cases/1/x"},"reference":{"kind":"R","tool":"R, boot","version":"R 4.3.3, boot 1.3.30","call":"refs.R | versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"boot\":\"1.3.30\"}","storedIn":"engine/resampling/test/refs.json","at":"/cases/1"},"test":{"file":"engine/resampling/test/bootstrap.test.mjs","line":101},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"seExact","value":0.322549454787944,"tolerance":{"rel":0.0400020001500125}},
+    {"name":"percentile.0","value":1.47372,"tolerance":{"abs":0.030053658356107668}},
+    {"name":"percentile.1","value":2.7336,"tolerance":{"abs":0.03932948948743231}}
+   ]}
+ ]}

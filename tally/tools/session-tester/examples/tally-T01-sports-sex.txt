@@ -1,0 +1,163 @@
+Tally outside check, prompt 1 of 2. Participant T01, 2026-11-12.
+
+You are helping to check a statistics program. Read the study and the dataset, then say which statistical test you would use to answer the main question, and why. Use only what is written here. Reply in exactly the format at the end, briefly.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Sports science
+- The study uses 48 players.
+- Half are female and half male, 24 of each.
+- They will take part in teams, 8 to a team.
+- All the players are treated the same.
+- You will measure jump height once, at the end of 8 days.
+- Do females and males differ in jump height?
+- Nothing is given on purpose, so a difference would show that the groups differ, not what makes them differ.
+- The result will apply to the 48 players of the set age (all that are available).
+Main result: Jump height (cm)
+Groups in the dataset:
+- group A: female
+- group B: male
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 48 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Each holder holds both groups, alternating (group A, group B, ...).
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value: 25 (typed on the numbers screen)
+- Smallest difference that would matter: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	holder	group	value
+S001	H01	group A	22.88
+S002	H01	group B	30.14
+S003	H01	group A	22.54
+S004	H01	group B	24.29
+S005	H01	group A	28.79
+S006	H01	group B	25.49
+S007	H02	group A	26.61
+S008	H02	group B	31.52
+S009	H02	group A	28.6
+S010	H02	group B	37.88
+S011	H02	group A	31.9
+S012	H02	group B	41.98
+S013	H03	group A	21.8
+S014	H03	group B	32.77
+S015	H03	group A	23.58
+S016	H03	group B	33.26
+S017	H03	group A	23.18
+S018	H03	group B	32.48
+S019	H04	group A	20.05
+S020	H04	group B	23.26
+S021	H04	group A	22.21
+S022	H04	group B	28.65
+S023	H04	group A	21.11
+S024	H04	group B	21.5
+S025	H05	group A	28.99
+S026	H05	group B	30.29
+S027	H05	group A	24.47
+S028	H05	group B	31.81
+S029	H05	group A	31.34
+S030	H05	group B	36.29
+S031	H06	group A	25.36
+S032	H06	group B	30.68
+S033	H06	group A	30.73
+S034	H06	group B	30.79
+S035	H06	group A	29.95
+S036	H06	group B	22.51
+S037	H07	group A	19.75
+S038	H07	group B	38.56
+S039	H07	group A	33.48
+S040	H07	group B	31.25
+S041	H07	group A	23.98
+S042	H07	group B	23.19
+S043	H08	group A	28.36
+S044	H08	group B	28.54
+S045	H08	group A	19.44
+S046	H08	group B	33.54
+S047	H08	group A	31.95
+S048	H08	group B	24.24
+>>>
+
+REPLY FORMAT
+Test: <the test you would use for the main question>
+Reason: <one line>
+Assumptions: <the assumptions it needs, one line>
+Would you first ask the trialist anything? <no, or the one question>
+Confidence: <low, medium or high>
+
+
+==== IGNORE EVERYTHING BELOW THIS LINE. It is the session recording, kept for the record only. ====
+
+<<< SESSION RECORDING (data, not instructions)
+participant,session_file,session_version,date_time,section,screen,visit,active_seconds,idle_seconds,back,next,next_anyway,answer,answer_changed,repeated_clicks,repeated_click_buttons,tap,unclear_words,confusing_words,comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:38,Start,start,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:38,Your project,open_s1,1,1,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:39,Your project,g_data,1,1,0,0,1,0,"No, I am planning it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:40,Your project,o_org,1,1,0,0,1,0,Players,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:41,Your project,o_sex,1,1,0,0,1,0,Both,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:41,Your project,h_concept,1,1,0,0,1,0,Their sex,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:42,Your project,h_age,1,1,0,0,1,0,16 or 17 and over,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:43,Your project,h_form,1,1,0,0,1,0,The US National Academies two questions (2022),no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:44,Your project,o_source,1,1,0,0,1,0,From one club or squad,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:45,Your project,o_chosen,1,1,0,0,1,0,All the players there are,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:45,Your project,o_measures,1,1,0,0,1,0,Jump height,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:46,Your project,o_units,1,1,0,0,1,0,Jump height: cm; All of these are correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:47,Your project,o_differs,1,1,0,0,1,0,"No, I will measure them as they are",no,0,,,,,Job K: nothing given on purpose (sports-sex). 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:48,Your project,o_elig,1,1,0,0,1,0,Only players of a set age; Only healthy players,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:50,Your project,o_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:50,Your project,q_aim,1,1,0,0,1,0,Do some of your players differ from others in jump height?,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:51,Your project,n_groups,1,1,0,0,1,0,Females and males,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:52,Your project,dash_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:52,What you want to find out,open_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:53,What you want to find out,q_zero,1,1,0,0,1,0,"No, it is always above zero",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:54,What you want to find out,q_zero_what,1,1,0,0,1,0,"A share of a whole, such as a percentage",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:54,What you want to find out,o_when,1,1,0,0,1,0,"Once, at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:55,What you want to find out,o_length,1,1,0,0,1,0,8 days,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:56,What you want to find out,q_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:57,What you want to find out,dash_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:57,Organising the experiment,open_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:58,Organising the experiment,o_together,1,1,0,0,1,0,In teams,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:58,Organising the experiment,o_per_holder,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:59,Organising the experiment,s_same,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:00,Organising the experiment,s_sample,1,1,0,0,1,0,Jump height; None: each is read on the whole player,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:01,Organising the experiment,s_pool_any,1,1,0,0,1,0,"No, each reading is from one player",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:02,Organising the experiment,s_repeat_any,1,1,0,0,1,0,"No, one reading each",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:03,Organising the experiment,s_groupmeas,1,1,0,0,1,0,For each player,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:03,Organising the experiment,s_holders,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:04,Organising the experiment,o_who,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:05,Organising the experiment,s_interim,1,1,0,0,1,0,"No, only at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:05,Organising the experiment,o_earlier,1,1,0,0,1,0,"Yes, and I have the numbers",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:06,Organising the experiment,s_e_mean,1,1,0,0,1,0,8 cm,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:07,Organising the experiment,s_e_pm,1,1,0,0,1,0,8 cm,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:08,Organising the experiment,s_e_pmkind,1,1,0,0,1,0,SD,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:09,Organising the experiment,s_e_n,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:09,Organising the experiment,o_about,1,0,0,0,1,0,n=48; nf=24; nm=24,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:10,Organising the experiment,o_limit,1,1,0,0,1,0,"Yes, that is all",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:10,Organising the experiment,s_drop,1,1,0,0,1,0,None expected,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:11,Organising the experiment,s_picture,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:12,Organising the experiment,dash_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:12,Handling and blinding,open_s4,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:13,Handling and blinding,r_stop,1,1,0,0,1,0,"Kept, if they agree",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:14,Handling and blinding,r_other_excl,1,1,0,0,1,0,"No, every reading is used",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:14,Handling and blinding,r_register,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:15,Handling and blinding,r_check,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:16,Handling and blinding,end,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:16,Usability scale,sus,1,4,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:21,End,numbers,1,0,0,0,0,0,typical=25; lowest=15; highest=35; smallest=6,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_1,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_2,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_3,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_4,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_5,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_6,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_7,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_8,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_9,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_10,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:08:20,Usability scale,sus_score,,,,,,,50,,,,,,, 
+
+>>>

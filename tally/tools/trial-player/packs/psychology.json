@@ -1,0 +1,125 @@
+{
+  "id": "psychology",
+  "name": "Psychology experiment",
+  "field": "Social sciences: people in an experiment",
+  "words": {
+    "subject": "participant",
+    "subjects": "participants",
+    "place": "site",
+    "places": "sites",
+    "sample_eg": "a saliva sample",
+    "pick_bias": "the keenest-looking participants",
+    "falls_ill": "cannot finish"
+  },
+  "features": {
+    "sexes": false,
+    "housing": "none",
+    "social": false,
+    "origin": false,
+    "age": false,
+    "reuse": false,
+    "crossover": true,
+    "endpoint": false,
+    "consent": true,
+    "length": false
+  },
+  "source_options": [
+    {
+      "id": "pool",
+      "label": "From a participant pool"
+    },
+    {
+      "id": "online",
+      "label": "Online"
+    },
+    {
+      "id": "both",
+      "label": "Both"
+    },
+    {
+      "id": "nd",
+      "label": "Not decided yet"
+    }
+  ],
+  "measures": [
+    {
+      "id": "rating",
+      "label": "A rating",
+      "kind": "score"
+    },
+    {
+      "id": "total",
+      "label": "A questionnaire total",
+      "kind": "number",
+      "unit": "points"
+    },
+    {
+      "id": "rt",
+      "label": "Reaction time",
+      "kind": "number",
+      "unit": "ms"
+    },
+    {
+      "id": "choice",
+      "label": "A choice",
+      "kind": "category"
+    },
+    {
+      "id": "correct",
+      "label": "Answers correct",
+      "kind": "count"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "cond",
+      "label": "A different task or condition",
+      "usual": [
+        "The same task without the key part",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "msg",
+      "label": "A message, picture or text",
+      "usual": [
+        "A neutral message of the same length",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "take",
+      "label": "Something to take, such as a drink",
+      "usual": [
+        "A drink that looks and tastes the same",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "overrides": {
+    "o_differs": {
+      "text": "Will you give some of the {subjects} something, to see what it does?",
+      "options": {
+        "no": "No, I will measure them as they are"
+      }
+    },
+    "s_place": {
+      "text": "How many {places} will the {subjects} take part at?"
+    },
+    "s_start": {
+      "text": "Will all the {subjects} take part in the same week?",
+      "options": {
+        "same": "Yes, the same week",
+        "several": "No, spread over longer"
+      }
+    }
+  },
+  "default_per_holder": 1,
+  "large_n": 500
+}

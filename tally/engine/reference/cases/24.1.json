@@ -1,0 +1,82 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"24.1","name":"Incidence rates, rate ratios, exact intervals"},
+ "cases": [
+  {"id":"C24.1.rate.1","method":"incidenceRate; Ordinary; matches stored step-1 case.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/0/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/0"},"test":{"file":"engine/results/test/poisson.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"rate","value":0.0135945621751299,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"lower","value":0.00791933344230891,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":0.021766210968338,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rate.2","method":"incidenceRate; x = 0: lower exactly 0, upper uses alpha/2 (two-sided). Matches stored step-1 case.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/1/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/1"},"test":{"file":"engine/results/test/poisson.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"upper","value":0.011899611142303,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.count.1","method":"incidenceRate; Count interval = rate with T = 1.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/2/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/2"},"test":{"file":"engine/results/test/poisson.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lower","value":6.20057510872222,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":20.961585048177,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.count.zero","method":"incidenceRate; Count 0: [0, 3.689...] two-sided 95%.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/3/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/3"},"test":{"file":"engine/results/test/poisson.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"upper","value":3.68887945411394,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rate.large","method":"incidenceRate; Large count x = 500.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/4/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/4"},"test":{"file":"engine/results/test/poisson.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lower","value":0.045712857689963,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":0.0545809268565171,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rate.conf90","method":"incidenceRate; 90% level.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/5/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/5"},"test":{"file":"engine/results/test/poisson.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lower","value":0.00866224738606636,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":0.0203912275752542,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"rate","value":0.0135945621751299,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rate.conf99","method":"incidenceRate; 99% level.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/6/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/6"},"test":{"file":"engine/results/test/poisson.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lower","value":0.00659786984228084,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":0.0246226225968642,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rate.zero99","method":"incidenceRate; x = 0 at 99%: upper = qchisq(0.995, 2)/(2T).","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/7/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/7"},"test":{"file":"engine/results/test/poisson.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"upper","value":0.0170913463437033,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rateratio.1","method":"rateRatio; Ordinary; matches stored step-1 case.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/8/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/8"},"test":{"file":"engine/results/test/poisson.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"rateRatio","value":0.482475396937999,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"lower","value":0.250478129111616,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":0.899133590225797,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.0140891271459109,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"rateRatio (2)","value":0.482475396937999,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rateratio.2","method":"rateRatio; Small counts; matches stored step-1 case.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/9/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/9"},"test":{"file":"engine/results/test/poisson.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"rateRatio","value":0.183101851851852,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"lower","value":0.019251490701002,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":0.884633336189054,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.0287855831639538,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rateratio.zero1","method":"rateRatio; x1 = 0: rate ratio 0, lower 0.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/10/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/10"},"test":{"file":"engine/results/test/poisson.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"upper","value":0.683472037660117,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.00912607164147738,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rateratio.large","method":"rateRatio; Large counts.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/11/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/11"},"test":{"file":"engine/results/test/poisson.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"rateRatio","value":1.1046511627907,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"lower","value":0.969101766915713,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":1.25957480537401,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.131432028875503,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rateratio.conf90","method":"rateRatio; 90% level (p is unchanged from 95%).","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/12/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/12"},"test":{"file":"engine/results/test/poisson.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lower","value":0.277482306191442,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":0.820835426223151,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.0140891271459109,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"rateRatio","value":0.482475396937999,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"C24.1.rateratio.conf99","method":"rateRatio; 99% level.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/13/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/13"},"test":{"file":"engine/results/test/poisson.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lower","value":0.204042363962527,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":1.07396110654786,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.0140891271459109,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

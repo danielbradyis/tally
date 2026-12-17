@@ -1,0 +1,77 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"3.28","name":"Brown-Forsythe F test of means"},
+ "cases": [
+  {"id":"cases.unequal_n_and_spread.raw","method":"cases.unequal_n_and_spread.raw","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/unequal_n_and_spread/raw"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/unequal_n_and_spread/raw"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":10.875116017751091,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":15.337171311910302,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.0011461511248890505,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"F (2)","value":10.875116017751091,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"df.1 (2)","value":15.337171311910302,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"p (2)","value":0.0011461511248890505,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"df.1 (3)","value":15.337171311910302,"tolerance":{"rel":1e-12,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.unequal_n_and_spread.log","method":"cases.unequal_n_and_spread.log","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/unequal_n_and_spread/log"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/unequal_n_and_spread/log"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":7.313017931005663,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":17.57272014440335,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.004888621558447161,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.two_groups.raw","method":"cases.two_groups.raw","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/two_groups/raw"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/two_groups/raw"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":15.847905210780644,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":12.856740393351043,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.0016002328022648473,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"welch_t.df","value":12.85674039335104,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"welch_t.p","value":0.0016002328022648442,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"F (2)","value":15.847905210780644,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mehrotra.p","value":0.001600232802264844,"tolerance":{"rel":1e-9,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.two_groups.log","method":"cases.two_groups.log","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/two_groups/log"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/two_groups/log"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":16.083485972221556,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":12.803085205980022,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.0015264598660442773,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.five_groups_small_p.raw","method":"cases.five_groups_small_p.raw","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/five_groups_small_p/raw"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/five_groups_small_p/raw"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":29.090348880924996,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":7.317147052484507,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.00014290116421794132,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.five_groups_small_p.log","method":"cases.five_groups_small_p.log","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/five_groups_small_p/log"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/five_groups_small_p/log"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":22.62322670176305,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":7.25239449242796,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.0003491379930968677,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.fly_fat_equal_n.raw","method":"cases.fly_fat_equal_n.raw","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/fly_fat_equal_n/raw"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/fly_fat_equal_n/raw"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":26.708203530633426,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":10.142413032244301,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.00009079737188386095,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"F (2)","value":26.708203530633426,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"df.1 (2)","value":10.142413032244301,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"p (2)","value":0.00009079737188386095,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"F (3)","value":26.708203530633426,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"df.1 (3)","value":10.142413032244301,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"F (4)","value":26.708203530633426,"tolerance":{"rel":1e-12,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.fly_fat_equal_n.log","method":"cases.fly_fat_equal_n.log","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/fly_fat_equal_n/log"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/fly_fat_equal_n/log"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":22.613570328635152,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":7.99446289733048,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.0005117816230851866,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.four_groups_null_like.raw","method":"cases.four_groups_null_like.raw","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/four_groups_null_like/raw"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/four_groups_null_like/raw"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":0.4065153177483308,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":14.60680817947574,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.7506011199944311,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.four_groups_null_like.log","method":"cases.four_groups_null_like.log","data":{"storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/four_groups_null_like/log"},"reference":{"kind":"Python","tool":"statsmodels, SciPy, NumPy, Python","version":"statsmodels 0.15.0, SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"statsmodels 0.15.0 anova_oneway(use_var='bf') statistic, df2, pvalue2; SciPy 1.18.1; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-brownforsythe.json","at":"/cases/four_groups_null_like/log"},"test":{"file":"engine/results/test/brownforsythe.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":0.2449639643398441,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"df.1","value":14.699190083327471,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p","value":0.8635828794160091,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]}
+ ]}

@@ -1,0 +1,286 @@
+{
+ "id": "fourpl",
+ "test": "Four-parameter logistic curve",
+ "family": "parametric",
+ "for": "At what concentration is half the effect reached (EC50, or IC50 for a falling response), and how steep is the curve?",
+ "plain": "Fits the S-shaped curve that rises (or falls) from one plateau to another, and reads off the concentration halfway between them. The curve is only trustworthy when the concentrations tested reach both plateaus, so Tally warns when one plateau is guessed and refuses when the halfway point lies outside the concentrations you tested.",
+ "needs": [
+  {
+   "id": "independent-points",
+   "title": "Independent points",
+   "plain": "Each point should come from its own well or sample. Readings of the same well count as one point: average them first."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "sigmoid",
+   "title": "Both plateaus within the concentrations tested",
+   "plain": "The lowest concentrations should show the response with little or no effect, and the highest the full effect. If one end is missing, the curve has to guess it."
+  }
+ ],
+ "notFor": "Not when the concentrations do not reach both plateaus, so the halfway point is a guess. Do not fit it to a handful of points on a straight line.",
+ "example": {
+  "title": "Nanoparticle toxicity to human bone cells (MG-63)",
+  "question": "How does cell viability fall with the concentration of nanoparticles, and at what concentration is it half-way?",
+  "source": "Wang et al., Royal Society Open Science 7:191139 (2020), doi:10.1098/rsos.191139; Zenodo 4933050. CC0.",
+  "licence": "CC0",
+  "rows": "Human osteosarcoma cells (MG-63), 48 hours, eight concentrations with five wells each, all from one experiment (the wells are not independent repeats, so the interval is optimistic). The mouse fibroblast sheet at 48 hours gives no fitted curve in Tally, so this sheet is used.",
+  "dataSha": "f26918d0683d6cbc772b9051f6bf6ecc500d190d9f87d91ae8047bea91318c09"
+ },
+ "result": {
+  "words": "Viability fell with concentration: half of the change between the two plateaus was reached at 584 µg/mL (EC50; 95% CI 503 to 847 µg/mL; four-parameter logistic curve).",
+  "head": [
+   "Curve",
+   "Estimate",
+   "SE"
+  ],
+  "rows": [
+   [
+    "Plateau at low doses (%)",
+    "102.3519",
+    "2.0359"
+   ],
+   [
+    "Plateau at high doses (%)",
+    "65.7423",
+    "4.3031"
+   ],
+   [
+    "Slope (b)",
+    "10.42",
+    "12.67"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "fourpl",
+   "scale": "raw",
+   "doses": [
+    {
+     "dose": 0,
+     "n": 5,
+     "mean": 100,
+     "sd": 20.109098500430093
+    },
+    {
+     "dose": 50,
+     "n": 5,
+     "mean": 112.2272,
+     "sd": 3.329933137466878
+    },
+    {
+     "dose": 100,
+     "n": 5,
+     "mean": 97.90180000000001,
+     "sd": 2.9269352059791114
+    },
+    {
+     "dose": 200,
+     "n": 5,
+     "mean": 97.613,
+     "sd": 5.198722679658915
+    },
+    {
+     "dose": 400,
+     "n": 5,
+     "mean": 103.4478,
+     "sd": 4.167296809683705
+    },
+    {
+     "dose": 600,
+     "n": 5,
+     "mean": 81.1154,
+     "sd": 6.586366737435747
+    },
+    {
+     "dose": 800,
+     "n": 5,
+     "mean": 68.6738,
+     "sd": 7.475133490446843
+    },
+    {
+     "dose": 1000,
+     "n": 5,
+     "mean": 64.485,
+     "sd": 7.200553589829049
+    }
+   ],
+   "curve": {
+    "ok": true,
+    "model": "LL4",
+    "status": "ok",
+    "reportable": true,
+    "validated": "reference",
+    "estimates": {
+     "b": 10.420298537234286,
+     "c": 65.74231787103058,
+     "d": 102.35185940027351,
+     "e": 583.8366980747991
+    },
+    "se": {
+     "b": 12.673451633036773,
+     "c": 4.303098878371374,
+     "d": 2.0358867145298283,
+     "e": 32.48954197644421
+    },
+    "sigma": 9.492593139494401,
+    "df": 36,
+    "rss": 3243.935682431142,
+    "caution": null,
+    "ec50": {
+     "estimate": 583.8366957386069,
+     "ci": [
+      503.06637819125615,
+      846.5799690234285
+     ],
+     "ciState": [
+      "value",
+      "value"
+     ],
+     "level": 0.95,
+     "method": "profile_likelihood_f",
+     "countedFrom": "d",
+     "wald": {
+      "se": 32.48954385635365,
+      "covariance": "gauss_newton",
+      "role": "information"
+     }
+    }
+   },
+   "effect": {
+    "kind": "ec50",
+    "reported": true,
+    "estimate": 583.8366957386069,
+    "ci": [
+     503.06637819125615,
+     846.5799690234285
+    ],
+    "ciState": [
+     "value",
+     "value"
+    ],
+    "level": 0.95,
+    "method": "profile_likelihood_f",
+    "countedFrom": "d",
+    "wald": {
+     "se": 32.48954385635365,
+     "natural": [
+      517.9448467489448,
+      649.728544728269
+     ],
+     "log": [
+      521.5271035955327,
+      653.5907433016763
+     ],
+     "covariance": "gauss_newton",
+     "role": "information"
+    }
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "curve_residuals",
+     "statistic": "W",
+     "value": 0.9578404879895193,
+     "p": 0.1412428984642255,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 40,
+     "switchesTest": false
+    },
+    {
+     "id": "lack_of_fit",
+     "statistic": "F",
+     "value": 2.472244814022236,
+     "df": [
+      4,
+      32
+     ],
+     "p": 0.06426551173718269,
+     "shown": "0.064",
+     "belowFloor": false,
+     "threshold": 0.05,
+     "outcome": "no_clear_lack_of_fit",
+     "switchesTest": false
+    },
+    {
+     "id": "ec50_within_doses",
+     "value": 583.8366957386069,
+     "range": [
+      50,
+      1000
+     ],
+     "outcome": "inside",
+     "switchesTest": false
+    },
+    {
+     "id": "fit_minima",
+     "outcome": "single_minimum",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "ll3_floor_zero",
+    "basis": "fly_example_1_sealed",
+    "result": {
+     "ok": true,
+     "model": "LL3",
+     "status": "ok",
+     "reportable": true,
+     "validated": "reference",
+     "estimates": {
+      "b": 2.2025206621834883,
+      "d": 103.63274360745105,
+      "e": 1180.3561338426225
+     },
+     "se": {
+      "b": 0.5469844547567838,
+      "d": 2.498214197031787,
+      "e": 114.22974923039295
+     },
+     "sigma": 10.007234886665948,
+     "df": 37,
+     "rss": 3705.35575284545,
+     "caution": "severalMinima",
+     "ec50": {
+      "estimate": 1180.3561338426225,
+      "level": 0.95,
+      "method": "profile_likelihood_f",
+      "countedFrom": "d"
+     },
+     "checks": [
+      null
+     ]
+    },
+    "sameClass": false
+   },
+   "counts": {
+    "total": 40,
+    "byDose": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ]
+   }
+  }
+ },
+ "report": {
+  "methods": "The viability of the wells was fitted with a four-parameter logistic model (least squares; log concentration); the EC50 (the concentration giving half of the change between the plateaus) is given with a 95% confidence interval from the profile likelihood.",
+  "results": "Viability fell with concentration: half of the change between the two plateaus was reached at 584 µg/mL (EC50; 95% CI 503 to 847 µg/mL; four-parameter logistic curve)."
+ },
+ "figure": {
+  "file": "fourpl.svg",
+  "legend": "Viability (%) against concentration (µg/mL), on a log scale (n = 40 wells). Each dot is one well. Line: the fitted four-parameter logistic curve. Dashed line: the EC50; shaded: its 95% CI.",
+  "svgSha": "7f5666adf5eca57224a7923f1b32c764c502ff51467a7860694a4ab2ee24af35"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

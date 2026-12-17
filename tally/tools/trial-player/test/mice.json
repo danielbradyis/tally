@@ -1,0 +1,502 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l0]"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=buy]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=all]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=bw]",
+   "[data-opt=glu]"
+  ]
+ },
+ "q_main": {
+  "tap": [
+   "[data-opt=bw]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=diet]"
+  ],
+  "expect": [
+   "What will the mice get?",
+   "Something added to the water"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "high-fat diet"
+  }
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=u0]"
+  ]
+ },
+ "o_amounts": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=age]",
+   "[data-opt=healthy]"
+  ]
+ },
+ "o_summary": {
+  "note": "test comment on the read-back",
+  "tap": "[data-opt=right]"
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_bw]"
+  ],
+  "expect": [
+   "None of these: let me type my question"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=weekly]"
+  ]
+ },
+ "o_length": {
+  "fill": {
+   "#n-in": 8
+  },
+  "tap": "[data-unit=weeks]",
+  "expect": [
+   "How long will the study run, from the first day to the last reading?"
+  ]
+ },
+ "q_allow": {
+  "tap": [
+   "[data-opt=start]"
+  ],
+  "expect": [
+   "Tally can allow for things you already know affect body weight, such as starting body weight or age. Anything like that?",
+   "Litter"
+  ]
+ },
+ "q_second": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "q_sex": {
+  "tap": [
+   "[data-opt=allow]"
+  ],
+  "expect": [
+   "Just check it",
+   "No extra mice.",
+   "About four times as many mice."
+  ]
+ },
+ "q_dir": {
+  "tap": [
+   "[data-opt=either]"
+  ]
+ },
+ "q_summary": {
+  "tap": "[data-opt=right]",
+  "expect": [
+   "Your question: does high-fat diet change body weight in female and male mice?",
+   "Main result: body weight at 8 weeks.",
+   "A change either way counts.",
+   "Change something"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ]
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 4
+  }
+ },
+ "o_reach": {
+  "tap": [
+   "[data-opt=shared]"
+  ]
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "expect": [
+   "Blood glucose: is each reading from one mouse's blood?",
+   "Blood from several mice mixed"
+  ]
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "expect": [
+   "Do you read each sample more than once, for example in duplicate wells?"
+  ]
+ },
+ "s_groupmeas": {
+  "tap": [
+   "[data-opt=each]"
+  ]
+ },
+ "s_holders": {
+  "fill": {
+   "#n-in": 12
+  }
+ },
+ "s_amount": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_whenday": {
+  "tap": [
+   "[data-opt=all]"
+  ]
+ },
+ "s_runs": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_delivery": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_start": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "expect": [
+   "Weighing mice for their welfare does not count."
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=n]": 48,
+   "[data-f=nf]": 24,
+   "[data-f=nm]": 24
+  }
+ },
+ "o_limit": {
+  "tap": [
+   "[data-opt=all]"
+  ]
+ },
+ "r_smallest": {
+  "fill": {
+   "#n-in": 2
+  },
+  "tap": "[data-unit=g]",
+  "expect": [
+   "How big a change in body weight would matter to you?"
+  ]
+ },
+ "o_split": {
+  "tap": [
+   "[data-opt=half]"
+  ]
+ },
+ "s_drop": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_picture": {
+  "tap": "[data-opt=right]"
+ },
+ "s_prep": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_prep_who": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "s_lot": {
+  "tap": [
+   "[data-opt=week]"
+  ]
+ },
+ "s_lot2": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_giver": {
+  "tap": [
+   "[data-opt=me]"
+  ],
+  "expect": [
+   "Who will feed the mice each day?",
+   "Several people"
+  ]
+ },
+ "s_mday": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_mtime": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_mplace": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_morder": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_pick": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_conceal": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_look": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_look_no": {
+  "tap": [
+   "[data-opt=ok]"
+  ]
+ },
+ "r_best": {
+  "tap": [
+   "[data-opt=cant]"
+  ]
+ },
+ "r_cant": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_carers": {
+  "tap": [
+   "[data-opt=codes]"
+  ],
+  "expect": [
+   "They will see only codes"
+  ]
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "s_settle": {
+  "fill": {
+   "#n-in": 7
+  },
+  "tap": "[data-unit=days]"
+ },
+ "r_leave": {
+  "tap": "[data-opt=weight]",
+  "fill2": {
+   "[data-typein=weight]": "20%"
+  }
+ },
+ "r_removed": {
+  "tap": [
+   "[data-opt=cull]"
+  ]
+ },
+ "r_removed_data": {
+  "tap": [
+   "[data-opt=keep]"
+  ]
+ },
+ "s_checks": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=none]"
+  ],
+  "expect": [
+   "A mouse falls ill for a reason unrelated to high-fat diet"
+  ]
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "expect": [
+   "No, Tally's seal is enough"
+  ]
+ },
+ "r_ordered": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "r_check": {
+  "expect": [
+   "You will have 6 cages with high-fat diet and 6 without"
+  ],
+  "tap": "[data-opt=right]"
+ },
+ "r3_one": {
+  "tap": [
+   "[data-opt=replace]",
+   "[data-opt=refine]"
+  ]
+ },
+ "r3_replace": {
+  "tap": [
+   "[data-opt=whole]"
+  ]
+ },
+ "r3_reduce": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r3_refine": {
+  "tap": [
+   "[data-opt=end]",
+   "[data-opt=checks]"
+  ]
+ },
+ "__visit": [
+  "q_sex",
+  "r_cant",
+  "s_lot2",
+  "r3_one",
+  "r3_refine",
+  "o_unit_0",
+  "o_unit_1",
+  "o_replaces",
+  "o_usual_replace",
+  "s_differ",
+  "s_pool_any",
+  "s_repeat_any"
+ ],
+ "__never": [
+  "o_length_done",
+  "r_posthoc",
+  "s_place_done",
+  "o_chosen",
+  "o_units",
+  "o_usual",
+  "s_same",
+  "s_diff",
+  "s_sample",
+  "s_place",
+  "s_parent",
+  "s_e_mean",
+  "s_live",
+  "r_number"
+ ],
+ "o_unit_0": {
+  "tap": [
+   "[data-opt=ok]"
+  ],
+  "expect": [
+   "Body weight will be written in grams. Correct?"
+  ]
+ },
+ "o_unit_1": {
+  "tap": [
+   "[data-opt=ok]"
+  ],
+  "expect": [
+   "Blood glucose will be written in mmol/L. Correct?"
+  ]
+ },
+ "o_replaces": {
+  "fill": {
+   "#t-in": "wheat flour"
+  }
+ },
+ "o_usual_replace": {
+  "tap": [
+   "[data-opt=u0]"
+  ],
+  "expect": [
+   "The usual diet, with wheat flour. Correct?"
+  ]
+ },
+ "s_differ": {
+  "tap": [
+   "[data-opt=none]"
+  ],
+  "expect": [
+   "Is anything different between cages, apart from high-fat diet?",
+   "Bedding or enrichment"
+  ]
+ }
+}

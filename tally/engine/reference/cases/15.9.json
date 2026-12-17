@@ -1,0 +1,8 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"15.9","name":"Item analysis"},
+ "cases": [
+  {"id":"items: review 15.9, third look: a small real variation on a very large value is not taken for rounding","method":"review 15.9, third look: a small real variation on a very large value is not taken for rounding","data":{"storedIn":"engine/psychometrics/test/items.test.mjs","at":"test \"review 15.9, third look: a small real variation on a very large value is not taken for rounding\""},"reference":{"kind":"independent code","tool":"code written for the check (NumPy); no library routine is named","version":"not recorded","call":"reviewer's NumPy value (comment at line 175)","storedIn":"engine/psychometrics/test/items.test.mjs","at":"line 175"},"test":{"file":"engine/psychometrics/test/items.test.mjs","line":175},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"value at line 175","value":0.26302,"tolerance":{"abs":0.0001}},
+    {"name":"value at line 178","value":-0.13029,"tolerance":{"abs":0.0001}}
+   ]}
+ ]}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-seal-key-create"
+description = "Enables the seal_key_create command without any pre-configured scope."
+commands.allow = ["seal_key_create"]
+
+[[permission]]
+identifier = "deny-seal-key-create"
+description = "Denies the seal_key_create command without any pre-configured scope."
+commands.deny = ["seal_key_create"]

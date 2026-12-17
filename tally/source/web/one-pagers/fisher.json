@@ -1,0 +1,185 @@
+{
+ "id": "fisher",
+ "test": "Fisher's exact test",
+ "family": "counts",
+ "for": "Does the proportion with an outcome differ between two groups? Gives each proportion with its 95% interval, their difference, and the odds ratio.",
+ "plain": "Takes the totals as fixed and works out exactly how likely every possible split of the yes answers between the two groups would be if the groups did not differ. No approximation is involved, so it is valid however few individuals there are.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "yes-no",
+   "title": "Each individual counted once",
+   "plain": "Every individual adds one to exactly one box of the table. If the same individual is counted twice, the test thinks it has more evidence than it does."
+  }
+ ],
+ "notFor": "Not for units that share a tray, cage or class and are counted as separate, nor for more than two groups or two outcomes (use the chi-square test).",
+ "example": {
+  "title": "Choosing the sure programme: saved or die wording",
+  "question": "A disease will kill 600 people. Do people choose the sure programme (rather than the gamble) as often when it is worded as \"people will die\" as when it is worded as \"people will be saved\"?",
+  "source": "Klein et al., Social Psychology 45:142 (2014), Many Labs 1, OSF wx7ck. Data CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Every 55th participant with an answer, the first 60; each was assigned at random to one wording. The sure programme is \"yes\", the gamble \"no\".",
+  "dataSha": "f65560f9fb24750054273c0633bb495badae4b1b1b8a260f630dfdf4762b9243"
+ },
+ "result": {
+  "words": "The proportion with sure programme did not differ significantly between the saved group (14/24, 58%) and the die group (13/36, 36%; difference −22 percentage points, die minus saved, 95% CI −44 to 3; odds ratio for die versus saved, 0.41, 95% CI 0.12 to 1.32; Fisher's exact test, two-sided, P = 0.12).",
+  "head": [
+   "Wording",
+   "Sure programme: yes",
+   "Sure programme: no",
+   "Sure programme: yes (%)"
+  ],
+  "rows": [
+   [
+    "saved",
+    "14",
+    "10",
+    "58"
+   ],
+   [
+    "die",
+    "13",
+    "23",
+    "36"
+   ],
+   [
+    "Estimate",
+    "Value"
+   ],
+   [
+    "Odds ratio, die against saved",
+    "0.41 (95% CI 0.12 to 1.32)"
+   ],
+   [
+    "Difference in share, die minus saved (percentage points)",
+    "−22 (95% CI −44 to 3)"
+   ],
+   [
+    "Risk ratio, die against saved",
+    "0.62 (95% CI 0.36 to 1.07)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "fisher",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "saved",
+     "n": 24,
+     "yes": 14,
+     "share": 0.5833333333333334,
+     "ci": [
+      0.38834665865228757,
+      0.7553239739018824
+     ],
+     "ciMethod": "wilson"
+    },
+    {
+     "name": "die",
+     "n": 36,
+     "yes": 13,
+     "share": 0.3611111111111111,
+     "ci": [
+      0.22475592946515371,
+      0.5242492451444195
+     ],
+     "ciMethod": "wilson"
+    }
+   ],
+   "effect": {
+    "kind": "ratio",
+    "measure": "odds_ratio",
+    "estimate": 0.4101225267038209,
+    "ci": [
+     0.1224152123935752,
+     1.3161535946062757
+    ],
+    "level": 0.95,
+    "of": [
+     "die",
+     "saved"
+    ],
+    "method": "conditional_mle_exact"
+   },
+   "other": {
+    "riskDifference": {
+     "kind": "difference",
+     "measure": "risk_difference",
+     "estimate": -0.22222222222222227,
+     "ci": [
+      -0.4417068822895761,
+      0.03200966814372236
+     ],
+     "level": 0.95,
+     "method": "newcombe_hybrid_score"
+    },
+    "riskRatio": {
+     "kind": "ratio",
+     "measure": "risk_ratio",
+     "estimate": 0.619047619047619,
+     "ci": [
+      0.35695865539328686,
+      1.0735695825229539
+     ],
+     "level": 0.95,
+     "method": "katz_log"
+    }
+   },
+   "test": {
+    "statistic": null,
+    "value": null,
+    "df": null,
+    "sided": "two",
+    "rule": "as_or_less_likely",
+    "alpha": 0.05,
+    "p": 0.1156737174582571,
+    "shown": "0.12",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "expected_counts",
+     "method": "cochran_rule",
+     "on": "pearson_chi_square",
+     "value": 10.8,
+     "shareBelow5": 0,
+     "threshold": {
+      "anyBelow": 1,
+      "shareBelow5": 0.2
+     },
+     "provisional": true,
+     "outcome": "ok",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   },
+   "counts": {
+    "byGroup": [
+     24,
+     36
+    ],
+    "total": 60,
+    "leftOut": 0
+   }
+  }
+ },
+ "report": {
+  "methods": "The proportions of saved and die were compared with Fisher's exact test (two-sided, α = 0.05); proportions are given with Wilson 95% intervals, their difference with Newcombe's interval, and the conditional maximum-likelihood odds ratio with its exact 95% interval.",
+  "results": "The proportion with sure programme did not differ significantly between the saved group (14/24, 58%) and the die group (13/36, 36%; difference −22 percentage points, die minus saved, 95% CI −44 to 3; odds ratio for die versus saved, 0.41, 95% CI 0.12 to 1.32; Fisher's exact test, two-sided, P = 0.12)."
+ },
+ "figure": {
+  "file": "fisher.svg",
+  "legend": "Share of people with a yes for Sure programme (%) after saved or die (saved n = 24, die n = 36). Bars are the 95% CI (Wilson).",
+  "svgSha": "9cef1abc2df23f2effeeb72e7af2e394392ee746df9ef5920f7a5d29c3c8f6d4"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

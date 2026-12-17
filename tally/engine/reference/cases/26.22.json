@@ -1,0 +1,93 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"26.22","name":"Sample size for estimation (half-width)"},
+ "cases": [
+  {"id":"26.22.mean.sd10.h2.c0.95","method":"sd is the planned (true) SD. t_n uses the planned SD as if known, so about half of real samples are wider than h; the assurance n is larger. MBESS::ss.aipe.* not installable here.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/20/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/20"},"test":{"file":"engine/power/test/precision.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z_exact","value":96.0364705173531,"tolerance":{"rel":1e-8}},
+    {"name":"t_continuous","value":98.4662553549557,"tolerance":{"rel":1e-8}},
+    {"name":"python.t_continuous","value":98.46625535495515,"tolerance":{"rel":1e-8}},
+    {"name":"assurance_at_t_n","value":0.534448032426793,"tolerance":{"rel":1e-8}},
+    {"name":"python.assurance_at_t_n","value":0.534448032426792,"tolerance":{"rel":1e-8}},
+    {"name":"python.z_exact","value":96.03647051735311,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.mean.sd1.5.h0.25.c0.95","method":"sd is the planned (true) SD. t_n uses the planned SD as if known, so about half of real samples are wider than h; the assurance n is larger. MBESS::ss.aipe.* not installable here.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/21/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/21"},"test":{"file":"engine/power/test/precision.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z_exact","value":138.292517544988,"tolerance":{"rel":1e-8}},
+    {"name":"t_continuous","value":140.719614425889,"tolerance":{"rel":1e-8}},
+    {"name":"python.t_continuous","value":140.71961442589011,"tolerance":{"rel":1e-8}},
+    {"name":"assurance_at_t_n","value":0.522647855453851,"tolerance":{"rel":1e-8}},
+    {"name":"python.assurance_at_t_n","value":0.5226478554538257,"tolerance":{"rel":1e-8}},
+    {"name":"python.z_exact","value":138.2925175449885,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.mean.sd4.h4.c0.95","method":"sd is the planned (true) SD. t_n uses the planned SD as if known, so about half of real samples are wider than h; the assurance n is larger. MBESS::ss.aipe.* not installable here.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/22/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/22"},"test":{"file":"engine/power/test/precision.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z_exact","value":3.84145882069412,"tolerance":{"rel":1e-8}},
+    {"name":"t_continuous","value":6.35271680224465,"tolerance":{"rel":1e-8}},
+    {"name":"python.t_continuous","value":6.352716802244651,"tolerance":{"rel":1e-8}},
+    {"name":"assurance_at_t_n","value":0.680515379083135,"tolerance":{"rel":1e-8}},
+    {"name":"python.assurance_at_t_n","value":0.6805153790831295,"tolerance":{"rel":1e-8}},
+    {"name":"python.z_exact","value":3.8414588206941254,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.mean.sd2.h0.5.c0.99","method":"sd is the planned (true) SD. t_n uses the planned SD as if known, so about half of real samples are wider than h; the assurance n is larger. MBESS::ss.aipe.* not installable here.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/23/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/23"},"test":{"file":"engine/power/test/precision.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z_exact","value":106.158345616339,"tolerance":{"rel":1e-8}},
+    {"name":"t_continuous","value":109.972964121082,"tolerance":{"rel":1e-8}},
+    {"name":"python.t_continuous","value":109.97296412108199,"tolerance":{"rel":1e-8}},
+    {"name":"assurance_at_t_n","value":0.518763740851896,"tolerance":{"rel":1e-8}},
+    {"name":"python.assurance_at_t_n","value":0.5187637408518969,"tolerance":{"rel":1e-8}},
+    {"name":"python.z_exact","value":106.15834561633942,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.prop.p0.3.h0.05.c0.95","method":"Wilson half-width here is (upper - lower)/2, because the Wilson interval is not centred on p.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/24/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/24"},"test":{"file":"engine/power/test/precision.test.mjs","line":43},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"wald_exact","value":322.682540938306,"tolerance":{"rel":1e-8}},
+    {"name":"python.wald_exact","value":322.68254093830643,"tolerance":{"rel":1e-8}},
+    {"name":"wilson_continuous","value":319.571136843689,"tolerance":{"rel":1e-8}},
+    {"name":"python.wilson_continuous","value":319.57113684368886,"tolerance":{"rel":1e-8}},
+    {"name":"wilson_half_width_at_n","value":0.0499668068527559,"tolerance":{"rel":1e-8}},
+    {"name":"python.wald_exact (2)","value":322.68254093830643,"tolerance":{"abs":3.2268254093830644e-7}}
+   ]},
+  {"id":"26.22.prop.p0.5.h0.05.c0.95","method":"Wilson half-width here is (upper - lower)/2, because the Wilson interval is not centred on p.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/25/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/25"},"test":{"file":"engine/power/test/precision.test.mjs","line":43},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"wald_exact","value":384.145882069412,"tolerance":{"rel":1e-8}},
+    {"name":"python.wald_exact","value":384.14588206941244,"tolerance":{"rel":1e-8}},
+    {"name":"wilson_continuous","value":380.304423248718,"tolerance":{"rel":1e-8}},
+    {"name":"python.wilson_continuous","value":380.30442324871825,"tolerance":{"rel":1e-8}},
+    {"name":"wilson_half_width_at_n","value":0.049954793634982,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.prop.p0.02.h0.01.c0.95","method":"Wilson half-width here is (upper - lower)/2, because the Wilson interval is not centred on p.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/26/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/26"},"test":{"file":"engine/power/test/precision.test.mjs","line":43},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"wald_exact","value":752.925928856048,"tolerance":{"rel":1e-8}},
+    {"name":"python.wald_exact","value":752.9259288560486,"tolerance":{"rel":1e-8}},
+    {"name":"wilson_continuous","value":791.816024074502,"tolerance":{"rel":1e-8}},
+    {"name":"python.wilson_continuous","value":791.8160240745019,"tolerance":{"rel":1e-8}},
+    {"name":"wilson_half_width_at_n","value":0.00999878200582231,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.prop.p0.h0.05.c0.95","method":"p = 0: Wald gives n = 0 (zero-width interval, meaningless); Wilson still needs n > 0. The builder must not accept a Wald n of 0.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/27/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/27"},"test":{"file":"engine/power/test/precision.test.mjs","line":44},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"wilson_continuous","value":34.5731293862471,"tolerance":{"rel":1e-8}},
+    {"name":"python.wilson_continuous","value":34.573129386247125,"tolerance":{"rel":1e-8}},
+    {"name":"wilson_half_width_at_n","value":0.049450496162202,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.prop.p0.9.h0.03.c0.99","method":"Wilson half-width here is (upper - lower)/2, because the Wilson interval is not centred on p.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/28/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/28"},"test":{"file":"engine/power/test/precision.test.mjs","line":43},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"wald_exact","value":663.489660102121,"tolerance":{"rel":1e-8}},
+    {"name":"python.wald_exact","value":663.4896601021212,"tolerance":{"rel":1e-8}},
+    {"name":"wilson_continuous","value":668.447579869623,"tolerance":{"rel":1e-8}},
+    {"name":"python.wilson_continuous","value":668.4475798696232,"tolerance":{"rel":1e-8}},
+    {"name":"wilson_half_width_at_n","value":0.0299875224994289,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.diff.sd10.h3.c0.95.r1","method":"Pooled-SD t interval with the planned SD treated as known; no assurance here.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/29/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/29"},"test":{"file":"engine/power/test/precision.test.mjs","line":50},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z_exact_n1","value":85.3657515709805,"tolerance":{"rel":1e-8}},
+    {"name":"python.z_exact_n1","value":85.36575157098056,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.diff.sd2.h0.5.c0.95.r2","method":"Pooled-SD t interval with the planned SD treated as known; no assurance here.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/30/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/30"},"test":{"file":"engine/power/test/precision.test.mjs","line":50},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z_exact_n1","value":92.195011696659,"tolerance":{"rel":1e-8}},
+    {"name":"python.z_exact_n1","value":92.19501169665901,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"26.22.diff.sd5.h2.c0.99.r1","method":"Pooled-SD t interval with the planned SD treated as known; no assurance here.","data":{"storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/31/inputs"},"reference":{"kind":"R","tool":"R, vegan, cluster, MuMIn, Python, NumPy","version":"R 4.3.3, vegan 2.7.8, cluster 2.1.8.3, MuMIn 1.47.5, Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1","call":"refs_batch5.R + refs_batch5.py (Tally batch 5 reference values, 25 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"vegan\":\"2.7.8\",\"cluster\":\"2.1.8.3\",\"MuMIn\":\"1.47.5\",\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"scikit_learn\":\"1.9.1\",\"scikit_bio\":\"0.7.4\"}","storedIn":"docs/jobs/batch5/refs-batch5.json","at":"/cases/31"},"test":{"file":"engine/power/test/precision.test.mjs","line":50},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z_exact_n1","value":82.9362075127651,"tolerance":{"rel":1e-8}},
+    {"name":"python.z_exact_n1","value":82.93620751276518,"tolerance":{"rel":1e-8}}
+   ]}
+ ]}

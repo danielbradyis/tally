@@ -1,0 +1,345 @@
+{
+ "id": "catslope",
+ "test": "Multinomial model of the change over time (ratio of relative risk ratios per unit of time)",
+ "family": "counts",
+ "for": "Does a category read on several dates (for example a coat or behaviour score) change faster in one group than another?",
+ "plain": "Asks whether the share of each category grows or shrinks faster over time in one group than in another, counting each animal once however often it was read.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "enough-clusters",
+   "title": "Enough vials, cages or animals",
+   "plain": "The vials, cages or animals are what is counted, so a few of them give little information however many readings each holds. More vials help more than more animals in each."
+  },
+  {
+   "id": "linear-trend",
+   "title": "A steady change over time",
+   "plain": "The share of each category should rise or fall steadily over the readings, not jump once or turn back."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not for a measurement (use a model for repeated measurements) or for a category read once (use a test of shares). Not when people drop out because of their category, or when the change is not steady over time. A category seen in fewer than 3 people of a group gives no P value.",
+ "example": {
+  "title": "Itchiness after each floatation session, by condition",
+  "question": "Does the share of people reporting unpleasant itchiness change from one session to the next differently in the two floatation conditions than with the chair?",
+  "source": "Garland, Wilson, Thompson, Stein, Paulus, Feinstein and Khalsa, A randomized controlled safety and feasibility trial of floatation-REST in anxious and depressed individuals; Zenodo 10639669 (Dryad doi:10.5061/dryad.0k6djhb75). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Every answer to the itchiness item of the side-effect checklist after sessions 1 to 6: 373 answers from 70 people (those who missed a session have fewer). No answer called itchiness pleasant, so the categories are none and unpleasant.",
+  "dataSha": "1be3199a202b1e34097df91d54d9f7f53ffe64161543bf64539408f229cc6188"
+ },
+ "result": {
+  "words": "The change in itchiness per session did not differ significantly by condition (smallest Holm-adjusted P = 0.16). The ratio of relative risk ratios per session (above 1: rising faster than none) was 1.20 (95% CI 0.73 to 1.96; Holm-adjusted P = 0.46) for unpleasant versus none in Pool against Control; 1.51 (95% CI 0.95 to 2.39; Holm-adjusted P = 0.16) for unpleasant versus none in Pool Preferred against Control. The 95% CIs are not adjusted for multiple comparisons.",
+  "head": [
+   "Condition",
+   "Readings",
+   "People",
+   "none (%)",
+   "unpleasant (%)"
+  ],
+  "rows": [
+   [
+    "Control",
+    "111",
+    "21",
+    "103 (93)",
+    "8 (7)"
+   ],
+   [
+    "Pool",
+    "129",
+    "24",
+    "96 (74)",
+    "33 (26)"
+   ],
+   [
+    "Pool Preferred",
+    "133",
+    "25",
+    "91 (68)",
+    "42 (32)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "category_slope",
+   "design": "repeated_over_time",
+   "scale": "log",
+   "groups": [
+    {
+     "name": "Control",
+     "n": 111,
+     "subjects": 21,
+     "counts": [
+      103,
+      8
+     ],
+     "subjectsWith": [
+      20,
+      6
+     ],
+     "times": 6,
+     "timeRange": [
+      1,
+      6
+     ]
+    },
+    {
+     "name": "Pool",
+     "n": 129,
+     "subjects": 24,
+     "counts": [
+      96,
+      33
+     ],
+     "subjectsWith": [
+      22,
+      15
+     ],
+     "times": 6,
+     "timeRange": [
+      1,
+      6
+     ]
+    },
+    {
+     "name": "Pool Preferred",
+     "n": 133,
+     "subjects": 25,
+     "counts": [
+      91,
+      42
+     ],
+     "subjectsWith": [
+      23,
+      18
+     ],
+     "times": 6,
+     "timeRange": [
+      1,
+      6
+     ]
+    }
+   ],
+   "levels": [
+    "none",
+    "unpleasant"
+   ],
+   "control": "Control",
+   "reference": "none",
+   "cluster": "subject",
+   "model": {
+    "kind": "multinomial_baseline_logit",
+    "terms": [
+     "group",
+     "time",
+     "group:time"
+    ],
+    "time": "linear_as_given",
+    "estimand": "population_averaged",
+    "variance": "cluster_robust_cr2",
+    "clusters": 70,
+    "n": 373,
+    "logLik": -181.7349533136593
+   },
+   "test": {
+    "statistic": "t",
+    "value": null,
+    "df": [
+     26.94748225252627,
+     25.065519328390813
+    ],
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "multinomial_cluster_cr2_t_holm_min",
+    "p": 0.15832350523160515,
+    "shown": "0.16",
+    "belowFloor": false
+   },
+   "effect": {
+    "kind": "ratio",
+    "measure": "ratio_of_relative_risk_ratios_per_unit_time",
+    "level": 0.95,
+    "interval": "wald_t",
+    "intervalsAdjusted": false,
+    "family": {
+     "adjustment": "holm",
+     "size": 2,
+     "of": "each_group_against_control_each_category_against_reference",
+     "control": "Control",
+     "reference": "none"
+    },
+    "contrasts": [
+     {
+      "estimate": 1.195681471479022,
+      "logEstimate": 0.17871629186199042,
+      "se": 0.2398713435869829,
+      "seScale": "log",
+      "df": 26.94748225252627,
+      "designDf": 39.399255436258166,
+      "t": 0.7450506141730255,
+      "interval": "wald_t",
+      "method": "multinomial_cluster_cr2_t",
+      "seModel": 0.27919178531311345,
+      "seHc0": 0.23514052844830882,
+      "p": 0.46269021534031624,
+      "shown": "0.46",
+      "belowFloor": false,
+      "pHolm": 0.46269021534031624,
+      "pHolmShown": "0.46",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.506833230819455,
+      "logEstimate": 0.410010250494513,
+      "se": 0.2240441986162399,
+      "seScale": "log",
+      "df": 25.065519328390813,
+      "designDf": 39.71664042066226,
+      "t": 1.830041808834381,
+      "interval": "wald_t",
+      "method": "multinomial_cluster_cr2_t",
+      "seModel": 0.27272926735595654,
+      "seHc0": 0.2196390294790383,
+      "p": 0.07916175261580258,
+      "shown": "0.079",
+      "belowFloor": false,
+      "pHolm": 0.15832350523160515,
+      "pHolmShown": "0.16",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "resultClass": "C0_inconclusive",
+   "joint": {
+    "ok": true,
+    "basis": "HTZ",
+    "statistic": "F",
+    "value": 2.2315854757705313,
+    "df": [
+     2,
+     40.429138937711876
+    ],
+    "eta": 41.429138937711876,
+    "information": true,
+    "p": 0.12041836276690007,
+    "shown": "0.12",
+    "belowFloor": false
+   },
+   "wald": {
+    "ok": true,
+    "statistic": "F",
+    "value": 2.3700373335141824,
+    "df": [
+     2,
+     69
+    ],
+    "variance": "cluster_robust_hc0",
+    "information": true,
+    "p": 0.10104628731226237,
+    "shown": "0.10",
+    "belowFloor": false
+   },
+   "slopes": [
+    {
+     "group": "Control",
+     "outcome": [
+      "unpleasant",
+      "none"
+     ],
+     "estimate": 0.6656881904723633,
+     "logEstimate": -0.4069339005473112,
+     "information": true
+    },
+    {
+     "group": "Pool",
+     "outcome": [
+      "unpleasant",
+      "none"
+     ],
+     "estimate": 0.7959510351302027,
+     "logEstimate": -0.22821760868532076,
+     "information": true
+    },
+    {
+     "group": "Pool Preferred",
+     "outcome": [
+      "unpleasant",
+      "none"
+     ],
+     "estimate": 1.0030810867678277,
+     "logEstimate": 0.0030763499472017874,
+     "information": true
+    }
+   ],
+   "checks": [
+    {
+     "id": "design_effect",
+     "statistic": "largest_variance_ratio",
+     "value": 0.7381616252085189,
+     "values": [
+      0.7381616252085189,
+      0.6748448127068601
+     ],
+     "switchesTest": false
+    },
+    {
+     "id": "clusters_per_group",
+     "statistic": "smallest",
+     "value": 21,
+     "switchesTest": false
+    },
+    {
+     "id": "readings_per_cluster",
+     "min": 1,
+     "max": 6,
+     "switchesTest": false
+    }
+   ],
+   "cautions": [
+    "ratio_population_averaged",
+    "time_trend_assumed_linear"
+   ],
+   "warnings": [
+    "readings_unequal"
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_fixed_in_advance"
+   },
+   "counts": {
+    "total": 373,
+    "subjects": 70,
+    "byGroup": [
+     111,
+     129,
+     133
+    ],
+    "subjectsByGroup": [
+     21,
+     24,
+     25
+    ]
+   }
+  }
+ },
+ "report": {
+  "methods": "Itchiness (none or unpleasant) was analysed with a baseline-category multinomial logistic model with condition, session (a straight line on the log odds) and their interaction, with a robust variance by person (CR2, t on the Bell-McCaffrey degrees of freedom); the ratio per session of the relative risk ratio of each condition against Control is given with its 95% confidence interval, not adjusted, and P values adjusted with Holm's correction (two-sided, α = 0.05).",
+  "results": "The change in itchiness per session did not differ significantly by condition (smallest Holm-adjusted P = 0.16). The ratio of relative risk ratios per session (above 1: rising faster than none) was 1.20 (95% CI 0.73 to 1.96; Holm-adjusted P = 0.46) for unpleasant versus none in Pool against Control; 1.51 (95% CI 0.95 to 2.39; Holm-adjusted P = 0.16) for unpleasant versus none in Pool Preferred against Control. The 95% CIs are not adjusted for multiple comparisons."
+ },
+ "figure": {
+  "file": "catslope.svg",
+  "legend": "Share of readings in each category of itchiness at each session, for each condition group (Control: 111 in 21 people; Pool: 129 in 24 people; Pool Preferred: 133 in 25 people).",
+  "svgSha": "bf220aa6afc18639279c69fe2bba12d5b29f255ddcfcbeeb96b9fcc0792e67de"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

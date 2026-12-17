@@ -1,0 +1,30 @@
+{
+ "o_measures": {
+  "tap": [
+   "[data-opt=viab]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "note": "Job K: nothing given on purpose (cells-fixed)."
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_viab]"
+  ]
+ },
+ "n_fixed": {
+  "tap": [
+   "[data-opt=yes]"
+  ],
+  "fill2": {
+   "[data-typein=yes]": "20"
+  }
+ },
+ "__visit": [
+  "q_aim",
+  "n_fixed"
+ ]
+}

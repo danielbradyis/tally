@@ -1,0 +1,270 @@
+{
+ "id": "blandaltman",
+ "test": "Bland-Altman limits of agreement",
+ "family": "parametric",
+ "for": "How closely do two methods agree on the same individuals? Gives the average difference (bias) and the range within which 95% of differences fall.",
+ "plain": "Takes each individual's difference between the methods, and gives the typical difference and the range that covers 95% of differences. Whether that range is narrow enough is your judgement, set by what difference would matter.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-differences",
+   "title": "Differences roughly bell-shaped",
+   "plain": "Each individual's change is what matters: the changes should look like they came from a bell shape. The measurements themselves do not have to."
+  },
+  {
+   "id": "proportional-bias",
+   "title": "The same difference at every size",
+   "plain": "One pair of limits only makes sense if the methods differ by about the same amount for small and large values. If one method reads more and more above the other as values grow, the limits will be wrong at both ends."
+  }
+ ],
+ "notFor": "Not for showing that two methods agree by their correlation. Whether the limits of agreement are acceptable is a judgement about the measurement, not a test. When the difference grows with the size of the reading, say so.",
+ "example": {
+  "title": "Walking distance measured by a person and by an insole",
+  "question": "Do two methods measuring the same six-minute walking distance agree, and by how much do they differ?",
+  "source": "Mostovov et al., PLOS Digital Health (2023); Zenodo 8252988 (doi:10.5281/zenodo.8252988). CC BY 4.0, attribution kept.",
+  "licence": "CC BY 4.0",
+  "rows": "All 21 healthy adults, distance in metres by the rater and by the insole at the hospital, baseline visit.",
+  "dataSha": "dbee484711e1e379d7591097b2ff976a494cea02ab76ae4d9ab281c6ed003517"
+ },
+ "result": {
+  "words": "Insole read higher than Rater on average (mean difference, Insole minus Rater: 26.070 m, 95% CI 18.964 to 33.176, t(20) = 7.65, P < 0.001). 95% limits of agreement: −4.529 to 56.669 m (95% CI −20.418 to 4.705 for the lower limit, 95% CI 47.435 to 72.558 for the upper). Twenty-one complete pairs were analysed.",
+  "head": [
+   "Method",
+   "Mean",
+   "SD"
+  ],
+  "rows": [
+   [
+    "Rater (m)",
+    "410.857",
+    "53.894"
+   ],
+   [
+    "Insole (m)",
+    "436.927",
+    "53.433"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "blandaltman",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "Rater (m)",
+     "n": 21,
+     "mean": 410.85714285714283,
+     "sd": 53.89437420945317,
+     "median": 419
+    },
+    {
+     "name": "Insole (m)",
+     "n": 21,
+     "mean": 436.927142857143,
+     "sd": 53.43323976167431,
+     "median": 446.91
+    }
+   ],
+   "effect": {
+    "kind": "difference",
+    "estimate": 26.07,
+    "ci": [
+     18.96351014886426,
+     33.17648985113574
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "bland_altman_bias"
+   },
+   "limits": {
+    "k": 1.9599639845400538,
+    "sd": 15.611983858561988,
+    "se": 5.917240894511413,
+    "lower": {
+     "estimate": -4.528926090002159,
+     "ci": [
+      -20.41806853159553,
+      4.705152286010506
+     ]
+    },
+    "upper": {
+     "estimate": 56.66892609000216,
+     "ci": [
+      47.4348477139895,
+      72.55806853159552
+     ]
+    }
+   },
+   "limitsWithinSesoi": null,
+   "test": {
+    "statistic": "t",
+    "value": 7.6523105231100885,
+    "df": 20,
+    "se": 3.406814180013765,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "one_sample_t_on_differences",
+    "p": 2.2997678912040835e-7,
+    "shown": "2.3e-7",
+    "belowFloor": false
+   },
+   "resultClass": "C0_difference",
+   "checks": [
+    {
+     "id": "difference_shape",
+     "method": "shapiro_wilk",
+     "on": "differences",
+     "statistic": "W",
+     "value": 0.9438653856786041,
+     "p": 0.2595739960952717,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 21,
+     "switchesTest": false
+    },
+    {
+     "id": "proportional_bias",
+     "method": "regression_of_difference_on_mean",
+     "statistic": "slope",
+     "value": -0.008778608958532415,
+     "ci": [
+      -0.14990889274516858,
+      0.13235167482810375
+     ],
+     "p": 0.8977841006787751,
+     "threshold": 0.05,
+     "outcome": "no_trend",
+     "switchesTest": false
+    }
+   ],
+   "points": [
+    {
+     "mean": 372.77,
+     "diff": 54.54000000000002
+    },
+    {
+     "mean": 483.21000000000004,
+     "diff": 34.420000000000016
+    },
+    {
+     "mean": 490.33000000000004,
+     "diff": 20.660000000000025
+    },
+    {
+     "mean": 476.645,
+     "diff": 19.29000000000002
+    },
+    {
+     "mean": 355.765,
+     "diff": -18.470000000000027
+    },
+    {
+     "mean": 397.03999999999996,
+     "diff": 34.079999999999984
+    },
+    {
+     "mean": 485.43,
+     "diff": 28.860000000000014
+    },
+    {
+     "mean": 458.11,
+     "diff": 8.220000000000027
+    },
+    {
+     "mean": 453.56,
+     "diff": 7.1200000000000045
+    },
+    {
+     "mean": 343.11,
+     "diff": 24.220000000000027
+    },
+    {
+     "mean": 429.25,
+     "diff": 22.5
+    },
+    {
+     "mean": 461.28,
+     "diff": 32.56
+    },
+    {
+     "mean": 465.05,
+     "diff": 38.10000000000002
+    },
+    {
+     "mean": 395.88,
+     "diff": 31.75999999999999
+    },
+    {
+     "mean": 336.14,
+     "diff": 44.27999999999997
+    },
+    {
+     "mean": 388.73,
+     "diff": 45.45999999999998
+    },
+    {
+     "mean": 493.095,
+     "diff": 27.189999999999998
+    },
+    {
+     "mean": 432.95500000000004,
+     "diff": 27.910000000000025
+    },
+    {
+     "mean": 441.02,
+     "diff": 20.04000000000002
+    },
+    {
+     "mean": 341.515,
+     "diff": 13.029999999999973
+    },
+    {
+     "mean": 400.85,
+     "diff": 31.69999999999999
+    }
+   ],
+   "counts": {
+    "pairs": 21,
+    "lostPairs": 0,
+    "total": 21
+   },
+   "sensitivity": {
+    "id": "log_scale",
+    "basis": "ratio_fixed_in_advance",
+    "result": {
+     "effect": {
+      "kind": "ratio",
+      "estimate": 1.0646110481781295,
+      "level": 0.95,
+      "method": "bland_altman_on_natural_logs"
+     },
+     "limits": {},
+     "resultClass": "C0_difference"
+    },
+    "sameClass": true
+   }
+  }
+ },
+ "report": {
+  "methods": "Agreement between Rater and Insole was assessed by the Bland-Altman method: bias and 95% limits of agreement (bias ± 1.96 SD of the differences), with approximate 95% confidence intervals (Bland and Altman, 1999).",
+  "results": "Insole read higher than Rater on average (mean difference, Insole minus Rater: 26.070 m, 95% CI 18.964 to 33.176, t(20) = 7.65, P < 0.001). 95% limits of agreement: −4.529 to 56.669 m (95% CI −20.418 to 4.705 for the lower limit, 95% CI 47.435 to 72.558 for the upper). Twenty-one complete pairs were analysed."
+ },
+ "figure": {
+  "file": "blandaltman.svg",
+  "legend": "Difference, Insole minus Rater, against the mean of the two methods (n = 21 people). Each dot is one person. Solid line: the bias. Dashed lines: the 95% limits of agreement. Shaded: the 95% CI of each.",
+  "svgSha": "48fcf21e9d517ed80ed45c87210a2c242b05af7ce1690bbb4ce765f30f979c4d"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

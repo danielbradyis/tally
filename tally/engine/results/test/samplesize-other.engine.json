@@ -1,0 +1,171 @@
+{
+ "rank2_d05": {
+  "ok": true,
+  "perGroup": 74,
+  "total": 148,
+  "unit": "subjects"
+ },
+ "rank2_holders": {
+  "ok": true,
+  "perGroup": 17,
+  "total": 34,
+  "unit": "holders"
+ },
+ "rank2_k3": {
+  "ok": true,
+  "perGroup": 37,
+  "total": 111,
+  "unit": "subjects"
+ },
+ "spearman_r03": {
+  "ok": true,
+  "perGroup": 87,
+  "total": 87,
+  "unit": "subjects"
+ },
+ "spearman_r05_p90": {
+  "ok": true,
+  "perGroup": 40,
+  "total": 40,
+  "unit": "subjects"
+ },
+ "counts_rr15": {
+  "ok": true,
+  "perGroup": 20,
+  "total": 40,
+  "unit": "subjects"
+ },
+ "counts_over": {
+  "ok": true,
+  "perGroup": 25,
+  "total": 50,
+  "unit": "subjects"
+ },
+ "chisq_3x3_w03": {
+  "ok": true,
+  "perGroup": 45,
+  "total": 135,
+  "unit": "subjects"
+ },
+ "chisq_2x4_w02": {
+  "ok": true,
+  "perGroup": 178,
+  "total": 356,
+  "unit": "subjects"
+ },
+ "chisq_probs": {
+  "ok": true,
+  "perGroup": 20,
+  "total": 40,
+  "unit": "subjects"
+ },
+ "survival_k3": {
+  "ok": true,
+  "perGroup": 68,
+  "total": 204,
+  "unit": "subjects",
+  "events": 91
+ },
+ "survival_k4": {
+  "ok": true,
+  "perGroup": 127,
+  "total": 508,
+  "unit": "subjects",
+  "events": 155
+ },
+ "survival_nph_delay": {
+  "ok": true,
+  "perGroup": 502,
+  "total": 1004,
+  "unit": "subjects",
+  "events": 282.1511007439821
+ },
+ "survival_accrual": {
+  "ok": true,
+  "perGroup": 133,
+  "total": 266,
+  "unit": "subjects",
+  "events": 66.47852537010439
+ },
+ "survival_k3_share": {
+  "ok": true,
+  "perGroup": 61,
+  "total": 183,
+  "unit": "subjects",
+  "events": 91
+ },
+ "survival_nph_share": {
+  "ok": true,
+  "perGroup": 84,
+  "total": 167,
+  "unit": "subjects",
+  "events": 67.69387786719358
+ },
+ "survival_accrual_median": {
+  "ok": true,
+  "perGroup": 63,
+  "total": 126,
+  "unit": "subjects",
+  "events": 65.62977041080805
+ },
+ "cluster_prop_classroom": {
+  "ok": true,
+  "perGroup": 16,
+  "total": 32,
+  "unit": "holders"
+ },
+ "cluster_prop_m1": {
+  "ok": true,
+  "perGroup": 32,
+  "total": 64,
+  "unit": "holders"
+ },
+ "equivalence_parallel": {
+  "ok": true,
+  "perGroup": 70,
+  "total": 140,
+  "unit": "subjects"
+ },
+ "equivalence_paired": {
+  "ok": true,
+  "perGroup": 40,
+  "total": 40,
+  "unit": "pairs"
+ },
+ "noninferiority_parallel": {
+  "ok": true,
+  "perGroup": 64,
+  "total": 128,
+  "unit": "subjects"
+ },
+ "noninferiority_diff": {
+  "ok": true,
+  "perGroup": 60,
+  "total": 120,
+  "unit": "subjects"
+ },
+ "kappa_06": {
+  "ok": true,
+  "perGroup": 85,
+  "total": 85,
+  "unit": "subjects"
+ },
+ "cluster_prop": {
+  "ok": true,
+  "perGroup": 24,
+  "total": 48,
+  "unit": "holders"
+ },
+ "cluster_prop_cv": {
+  "ok": true,
+  "perGroup": 26,
+  "total": 52,
+  "unit": "holders"
+ },
+ "cluster_counts": {
+  "ok": true,
+  "perGroup": 16,
+  "total": 32,
+  "unit": "holders"
+ }
+}

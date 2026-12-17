@@ -1,0 +1,41 @@
+{
+ "size": {
+  "wasm": {
+   "raw": 353333,
+   "gzip": 113328
+  },
+  "loader": {
+   "raw": 6631,
+   "gzip": 2333
+  },
+  "total": {
+   "raw": 359964,
+   "gzip": 115661
+  }
+ },
+ "node": "v22.23.5",
+ "node_load_ms": {
+  "first": 3.0016350000000003,
+  "median_of_21": 0.766137999999998
+ },
+ "node_ms_per_call": {
+  "lstsq_200x10": 0.27657756999999994,
+  "svd_200x10": 0.30271018999999993,
+  "cholesky_10": 0.01911668000000006,
+  "eigSym_10": 0.028569420000000036
+ },
+ "browser": {
+  "chromium": "157.0.8103.78",
+  "policies": {
+   "script-src 'self'": {
+    "ok": false,
+    "error": "CompileError: WebAssembly.instantiateStreaming(): Compiling or instantiating WebAssembly module violates the following Content Security policy directive because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self'\"."
+   },
+   "script-src 'self' 'wasm-unsafe-eval'": {
+    "ok": true,
+    "slope": 0.4999999999999999,
+    "load_ms_median": 7.199999999953434
+   }
+  }
+ }
+}

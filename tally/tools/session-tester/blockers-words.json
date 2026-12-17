@@ -1,0 +1,209 @@
+{
+ "about": "Words for the blocking answer the trial shows on the check screen when no test fits (19 November 2026). choice.js picks a code by matching its own reason against 'match'; the trial shows 'reason' and 'todo' (with {subjects}, {subject}, {holders}, {holder} filled from the pack) and, for each answer named, 'what' and 'instead'. No statistics words on the face: test/grid.test.mjs checks. Change the words here, never in code.",
+ "patterns": [
+  {
+   "code": "line_time_crossover",
+   "match": "so it is not run for one after the other",
+   "reason": "You ask whether the line reacts differently, for a time until an event, and each {subject} has both, one after the other. Tally's comparison for the line needs each {subject} to have one thing only.",
+   "todo": "Give each {subject} one thing only."
+  },
+  {
+   "code": "line_time_extra",
+   "match": "comparison for this cannot also (take|allow for)",
+   "reason": "You ask whether the line reacts differently, for a time until an event, and also want something else taken into account. Tally's comparison for the line cannot take that in as well.",
+   "todo": "Take the other thing out of the question, or, with deaths seen once a day or less, check the {holders} more often."
+  },
+  {
+   "code": "few_holders_cluster",
+   "match": "Tally needs at least \\d+ [^.]+? on each side",
+   "reason": "There are too few {holders} on each side for Tally's comparison with the {holder} as the unit.",
+   "todo": "Use more {holders} on each side: at least 2 for each line (the line and each of its controls) for the line question with deaths seen at checks, at least 3 (and 5 in all) for kinds."
+  },
+  {
+   "code": "line_each_control_time",
+   "match": "compares the line with one control line, without and with one thing given",
+   "reason": "You ask whether the line reacts differently, for a time until an event, and more than two sides are compared (or the line has more than 5 controls). Tally has this comparison for the line against each control line, without and with one thing given.",
+   "todo": "Compare one thing given against none, with up to 5 controls for the line, to get a result."
+  },
+  {
+   "code": "not_run_vialfrailty",
+   "match": "has it: vialfrailty",
+   "reason": "The {subjects} share {holders}, and every {subject} reaches the event, so the times are compared with each {holder} as a group. Tally has this comparison, but the session tester does not run it yet: not yet run (vialfrailty).",
+   "todo": "Your answers can stay as they are; the result comes when the tester runs it. Keeping each {subject} on its own would give a result now."
+  },
+  {
+   "code": "shared_daily",
+   "match": "has it: no method yet for both at once",
+   "reason": "The {subjects} share {holders}, and they are checked once a day or less often, so each time is known only to the check. Tally has no comparison yet that allows for both at once.",
+   "todo": "Check the {holders} more often than once a day, or keep each {subject} on its own. Tally will handle both together later."
+  },
+  {
+   "code": "not_run_coxinteraction",
+   "match": "coxinteraction in Tally",
+   "reason": "You ask whether the line reacts differently, for a time until an event. Tally has this comparison, but the session tester does not run it yet: not yet run (the Cox test for the line).",
+   "todo": "Your answers can stay as they are; the result comes when the tester runs it. Taking the line into account without asking about it would give a result now."
+  },
+  {
+   "code": "cross_time",
+   "match": "not compared under both conditions, one after the other, in shared",
+   "reason": "Each {subject} cannot have both, one after the other, for a time until something happens once, such as death.",
+   "todo": "Give each {subject} one thing only."
+  },
+  {
+   "code": "paired_time",
+   "match": "measured twice on the same .* is not analysed yet",
+   "reason": "Each {subject} has both, one after the other, and the result is a time until something happens. Tally does not yet analyse a time measured twice on the same {subject}.",
+   "todo": "Give each {subject} one thing only. For an event that happens once, such as death, this is the only way. For an event that can happen again, Tally will handle this later."
+  },
+  {
+   "code": "several_three",
+   "match": "^Several main results with three or more sides",
+   "reason": "You chose more than one main result, and your study has three or more groups. Tally cannot yet say, for each result, which groups must differ.",
+   "todo": "Choose one main result, or compare two groups. Tally will handle several results with three or more groups later."
+  },
+  {
+   "code": "shared_kind",
+   "match": "share what was given, so the .* is the unit",
+   "reason": "The {subjects} share {holders}, so each {holder} counts as one. For a result sorted into kinds, Tally cannot yet give one value for each {holder}.",
+   "todo": "Keep each {subject} on its own, or choose a result that is a number or a yes or no. Tally will handle this later."
+  },
+  {
+   "code": "three_things",
+   "match": "Three things are varied at once|More than one further thing is to be compared",
+   "reason": "You asked more than one extra question about the groups at once, such as females and males and a second treatment. Tally can answer what is given and one more question.",
+   "todo": "Choose the one extra question that matters most, and take the others into account without asking about them. Tally will handle more later."
+  },
+  {
+   "code": "course_open",
+   "match": "Which answer to take from the readings over time is not decided",
+   "reason": "You measure more than once, and it is not decided which answer to take from the readings.",
+   "todo": "Choose the difference at the last reading, or how fast it changes."
+  },
+  {
+   "code": "in_turn_three",
+   "match": "three or more conditions in turn",
+   "reason": "Each {subject} has three or more things, one after the other. Tally cannot yet compare them for this kind of result, or when the {subjects} share {holders}.",
+   "todo": "Give two things in turn, or give each {subject} one thing only. Tally will handle this later."
+  },
+  {
+   "code": "in_turn_category",
+   "match": "category under two conditions in turn",
+   "reason": "Each {subject} has both, one after the other, and the result is sorted into kinds. Tally cannot yet compare kinds measured twice on the same {subject}.",
+   "todo": "Give each {subject} one thing only. Tally will handle this later."
+  },
+  {
+   "code": "pooled_turn",
+   "match": "read on a pool of .* one after the other",
+   "reason": "Each pool of {subjects} has more than one thing, one after the other, and the yes or no is read on the whole pool. Tally cannot yet compare pools measured more than once.",
+   "todo": "Give each pool one thing only, or score each {subject} on its own. Tally will handle this later."
+  },
+  {
+   "code": "two_questions_scores",
+   "match": "no standard rank test for two factors",
+   "reason": "For a score or a count, Tally cannot yet ask whether what is given acts differently in each group (such as females and males, or each strain).",
+   "todo": "Take the groups into account without asking about them. Tally will handle this later."
+  },
+  {
+   "code": "course_design",
+   "match": "^The whole course over time",
+   "reason": "Tally can so far follow the whole course over time for a number read off, when one thing differs between the sides, each {subject} is kept alone and has one condition only, and nothing else is taken into account.",
+   "todo": "Choose the difference at the last reading instead."
+  },
+  {
+   "code": "speed_kind",
+   "match": "How fast it changes",
+   "reason": "Tally can so far work out how fast it changes only for a number read off a scale or an instrument.",
+   "todo": "Choose the difference at the last reading instead. Tally will handle how fast it changes for this kind of result later."
+  },
+  {
+   "code": "pooled_yesno",
+   "match": "pooled yes or no",
+   "reason": "A yes or no read on several {subjects} together does not say how many of them had it.",
+   "todo": "Score each {subject} on its own, or say how many go into each pool."
+  },
+  {
+   "code": "tied",
+   "match": "belongs? to one side only|tied to one side",
+   "reason": "Something belongs to one group only, so it cannot be told apart from what is given.",
+   "todo": "Put every group in each level of it, drawn at random."
+  },
+  {
+   "code": "nothing_given",
+   "match": "Nothing is given or changed on purpose",
+   "reason": "Nothing is given or changed on purpose, so there are no groups to compare.",
+   "todo": "Say what you want to know: how the result varies, or how two results go together."
+  },
+  {
+   "code": "too_few",
+   "match": "[Ff]ewer than 2|too few|At least \\d+ .* (are|is) needed",
+   "reason": "There are too few independent units on each side for any fair comparison.",
+   "todo": "Use more {holders} or more {subjects} on each side."
+  },
+  {
+   "code": "not_decided",
+   "match": "not decided|Tally would ask one more question",
+   "reason": "An answer is not decided yet, so Tally cannot choose how to compare the groups.",
+   "todo": "Go back and decide the answer named below."
+  },
+  {
+   "code": "not_built",
+   "match": ".",
+   "reason": "Tally cannot yet compare the groups for this set of answers.",
+   "todo": "Go back to the answers named below; Tally will handle this later."
+  }
+ ],
+ "answers": {
+  "kind": {
+   "what": "what kind of value the main result is",
+   "instead": "a number read off"
+  },
+  "pool": {
+   "what": "which readings are pooled",
+   "instead": "each reading from one"
+  },
+  "holders": {
+   "what": "whether they share a holder",
+   "instead": "kept alone"
+  },
+  "sexQ": {
+   "what": "whether to ask if it acts differently in females and males",
+   "instead": "take sex into account"
+  },
+  "second": {
+   "what": "whether something else is varied on purpose",
+   "instead": "no"
+  },
+  "lineQ": {
+   "what": "whether to ask if it acts differently in each strain or line",
+   "instead": "take it into account"
+  },
+  "course": {
+   "what": "which answer to take from the readings over time",
+   "instead": "the difference at the last reading"
+  },
+  "when": {
+   "what": "when it is measured",
+   "instead": "once, at the end"
+  },
+  "amounts": {
+   "what": "how many amounts or other things are given",
+   "instead": "one amount only"
+  },
+  "cross": {
+   "what": "whether each one has both, one after the other",
+   "instead": "no, different ones on each side"
+  },
+  "several": {
+   "what": "how many main results there are",
+   "instead": "one main result"
+  },
+  "differs": {
+   "what": "whether some get something the others do not",
+   "instead": "yes"
+  },
+  "tied": {
+   "what": "what belongs to one side only",
+   "instead": "every side in each level"
+  }
+ }
+}

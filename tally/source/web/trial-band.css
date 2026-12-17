@@ -1,0 +1,59 @@
+/* The trial's comment band (job trial-comment-move, 1 Dec 2026; Daniel: "permanently available in the bottom left ... Just make space for it").
+   The markup and the code are the session tester's (band.html, engine.js); this is only its place in Tally: a compact panel fixed at the
+   bottom left of every screen, with room reserved under the content so it never covers anything, opening to its full size on More.
+   Only a page built for the trial (window.TALLY_TRIAL) builds it. MIT License, Copyright (c) 2026 Daniel Brady. */
+/* Floating, compact, movable trial comment & suggestion box (updated 9 Dec 2026: compact width, floating shadow, drag handle) */
+/* a strip as tall as the box is kept free under every screen, so the box in its own place hides no row or button (10 Dec 2026) */
+body.tband-on { padding-bottom: calc(var(--tband-h, 5rem) + 1rem); }
+.band.tband { position: fixed; left: .5rem; right: auto; bottom: .5rem; width: 25rem; max-width: calc(100vw - 1.5rem); z-index: 40; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: var(--r-small); box-shadow: 0 6px 20px rgba(0, 0, 0, .14); }
+.band.tband.dragging { user-select: none; }
+.tband .tband-drag { cursor: grab; touch-action: none; user-select: none; }
+.tband.dragging .tband-drag { cursor: grabbing; }
+/* the box goes to the bottom corner away from the docked panel, unless it was moved */
+body.rp-left .band.tband:not([data-moved]) { left: auto; right: .5rem; }
+.tband .tband-move { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; padding: 0; border: 0; border-radius: var(--r-small); background: none; color: var(--ink); cursor: grab; }
+.tband .tband-move:hover { background: var(--line); }
+.tband .tband-move:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tband .tband-grip { letter-spacing: -1px; font-weight: 700; line-height: 1; }
+.tband .tband-hrow { grid-column: 1 / -1; display: flex; align-items: center; gap: 4px; margin-bottom: 3px; }
+.tband .tband-hrow .band-h { margin-bottom: 0; }
+.tband .band-in { display: block; padding: 6px 10px 8px; }
+.tband .band-note { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; align-items: end; }
+.tband .band-h { grid-column: 1 / -1; display: block; font-size: 12px; font-weight: 600; margin-bottom: 3px; }
+.tband .band-h small { display: none; }   /* the screen's internal key is the engine's, never shown to the user (2 Dec 2026) */
+.tband textarea { display: block; width: 100%; height: 2.2rem; resize: none; font: inherit; font-size: 13px; color: var(--ink); background: var(--bg); border: 1px solid var(--muted); border-radius: var(--r-small); padding: 5px 8px; }
+.tband.open textarea { height: 4.6rem; resize: vertical; }
+.tband textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tband .tband-more { font-size: 12.5px; padding: 4px 10px; }
+.tband .band-tools { display: none; }
+.tband.open .band-tools { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; align-items: stretch; }
+.tband .taps, .tband .marks, .tband .band-go { display: flex; gap: 6px; flex-wrap: wrap; }
+.tband .tap { font: inherit; font-size: 12px; padding: 2px 9px; border: 1px solid transparent; border-radius: 999px; background: none; color: var(--muted); }
+.tband .tap:hover { border-color: var(--line); }
+.tband .tap.on { color: var(--ink); border-color: var(--faint); }
+.tband .btn { font-size: 12.5px; padding: 4px 10px; }
+.tband .band-msg { margin: 0; min-height: 1.2em; font-size: 12px; color: var(--muted); }
+.tband [hidden] { display: none; }
+.tband #save-res { display: none; }   /* no file is saved: Copy all is the way out (Daniel, 1 Dec 2026) */
+.tband.out .taps, .tband.out .marks, .tband.out #next-anyway, .tband.out #restart { display: none; }
+@media (max-width: 760px) { .band.tband { width: calc(100vw - 1rem); left: .5rem; bottom: .5rem; } body.rp-left .band.tband:not([data-moved]) { right: .5rem; } }
+/* the suggestion window: this band in its other mode (job send-back, 2 Dec 2026; floating & movable 9 Dec 2026) */
+.tband .sg { display: none; }
+.tband.sg-on .sg { display: block; }
+.tband.sg-on .band-note, .tband.sg-on .band-tools { display: none; }
+.tband .sg-top { display: flex; gap: 6px; align-items: center; margin-bottom: 4px; }
+.tband .sg-topic { flex: 1; min-width: 0; font: inherit; font-size: 12.5px; font-weight: 600; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: var(--r-small); padding: 4px 6px; }
+.tband .sg-x, .tband .sg-rm { font: inherit; font-size: 16px; line-height: 1; width: 29px; height: 29px; border: 0; background: none; color: var(--muted); border-radius: var(--r-small); }
+.tband .sg-x:hover, .tband .sg-rm:hover { background: var(--line); color: var(--ink); }
+.tband.sg-on textarea { height: 3.4rem; resize: vertical; }
+body.inproj .band.tband.sg-on { border: 1px solid var(--line); border-radius: var(--r-small); }
+.band.tband.sg-on { max-height: 55vh; overflow: auto; }
+.tband .sg-add { margin-top: 6px; }
+.tband .sg-list { margin-top: 8px; font-size: 12.5px; }
+.tband .sg-list ul { list-style: none; margin: 4px 0 0; padding: 0; max-height: 5.2rem; overflow: auto; }
+.tband .sg-list li { display: flex; align-items: center; gap: 4px; }
+.tband .sg-row { flex: 1; min-width: 0; text-align: left; font: inherit; background: none; border: 0; padding: 2px 4px; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tband .sg-row small { display: block; color: var(--muted); }
+.sendback { margin-top: 18px; }
+.sendback .sbgo { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.sendback a.btn { text-decoration: none; }

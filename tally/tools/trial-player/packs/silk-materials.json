@@ -1,0 +1,153 @@
+{
+  "id": "silk-materials",
+  "name": "Silk materials",
+  "field": "Biomaterials: hydrogels and nanoparticles",
+  "words": {
+    "subject": "sample",
+    "subjects": "samples",
+    "holder": "batch of solution",
+    "holders": "batches of solution",
+    "place": "incubator",
+    "places": "incubators",
+    "line": "Material",
+    "line_examples": "silk fibroin hydrogel, nanoparticles",
+    "sample_eg": "a small piece cut from it",
+    "same_conditions": "temperature, humidity and storage time",
+    "pick_bias": "the best-looking samples"
+  },
+  "features": {
+    "sexes": false,
+    "housing": "always",
+    "social": false,
+    "origin": false,
+    "age": false,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": false,
+    "length": false
+  },
+  "measures": [
+    {
+      "id": "gel",
+      "label": "Gelation time",
+      "kind": "number",
+      "unit": "min"
+    },
+    {
+      "id": "stiff",
+      "label": "Stiffness",
+      "kind": "number",
+      "unit": "kPa"
+    },
+    {
+      "id": "swell",
+      "label": "Swelling",
+      "kind": "number",
+      "unit": "%"
+    },
+    {
+      "id": "via",
+      "label": "Cell viability",
+      "kind": "number",
+      "unit": "%"
+    },
+    {
+      "id": "size",
+      "label": "Particle size",
+      "kind": "number",
+      "unit": "nm"
+    },
+    {
+      "id": "rel",
+      "label": "Release over time",
+      "kind": "ask"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "recipe",
+      "label": "A different recipe or concentration",
+      "reach": true,
+      "made": true,
+      "usual": [
+        "The usual recipe",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "added",
+      "label": "Something added to the material",
+      "reach": true,
+      "made": true,
+      "usual": [
+        "The same material with nothing added",
+        "The same with something else added (type it)",
+        "Don't know yet"
+      ],
+      "vehicle": true
+    },
+    {
+      "id": "process",
+      "label": "A different process (heat, time, sonication)",
+      "reach": true,
+      "usual": [
+        "The usual process",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "overrides": {
+    "o_differs": {
+      "text": "Will some of the {subjects} have something the others do not?",
+      "options": {
+        "no": "No, every {subject} is made the same"
+      }
+    },
+    "o_usual": {
+      "text": "What about the {subjects} that do not have {given}?"
+    },
+    "o_split": {
+      "text": "Half the {subjects} have {given} and half do not. Correct?"
+    },
+    "s_holders": {
+      "text": "At most, how many {holders} could you make?"
+    },
+    "s_start": {
+      "text": "Will all the {subjects} be made on the same day?",
+      "options": {
+        "same": "Yes, the same day",
+        "several": "No, over several days"
+      }
+    },
+    "r_pick": {
+      "text": "Tally will draw at random which {pickwhat} have {given}. Correct?"
+    }
+  },
+  "default_per_holder": 4,
+  "large_n": 200,
+  "holder_diff_options": [
+    {
+      "id": "none",
+      "label": "Nothing"
+    },
+    {
+      "id": "place",
+      "label": "Incubator"
+    },
+    {
+      "id": "storage",
+      "label": "Storage time"
+    },
+    {
+      "id": "temp",
+      "label": "Temperature"
+    },
+    {
+      "id": "maker",
+      "label": "Person who made it"
+    }
+  ]
+}

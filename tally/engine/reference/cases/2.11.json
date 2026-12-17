@@ -1,0 +1,72 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.11","name":"Two-sample Kolmogorov-Smirnov"},
+ "cases": [
+  {"id":"cases.small_no_ties","method":"cases.small_no_ties","data":{"storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/small_no_ties/data"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 ks_2samp (method exact, asymp), kstwobign.sf; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/small_no_ties"},"test":{"file":"engine/results/test/kstwo.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"exact.p","value":0.08702408702408701,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"limit.p","value":0.08786641394169108,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"brute.p","value":0.08702408702408702,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"brute.p (2)","value":0.08702408702408702,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"exact.p (2)","value":0.08702408702408701,"tolerance":{"rel":1e-8,"abs":1e-308}}
+   ]},
+  {"id":"cases.unequal_n","method":"cases.unequal_n","data":{"storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/unequal_n/data"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 ks_2samp (method exact, asymp), kstwobign.sf; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/unequal_n"},"test":{"file":"engine/results/test/kstwo.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"exact.p","value":0.0072636341986187175,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"limit.p","value":0.013835225577992032,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"brute.p","value":0.007263634198618718,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"brute.p (2)","value":0.007263634198618718,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"brute.p (3)","value":0.007263634198618718,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"exact.p (2)","value":0.0072636341986187175,"tolerance":{"rel":1e-8,"abs":1e-308}}
+   ]},
+  {"id":"cases.ties_between_groups","method":"cases.ties_between_groups","data":{"storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/ties_between_groups/data"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 ks_2samp (method exact, asymp), kstwobign.sf; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/ties_between_groups"},"test":{"file":"engine/results/test/kstwo.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"D","value":0.5166666666666667,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"exact.p","value":0.07356729957349152,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"limit.p","value":0.1087031309860777,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"exact.p (2)","value":0.07356729957349152,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"exact.p (3)","value":0.07356729957349152,"tolerance":{"rel":1e-8,"abs":1e-308}}
+   ]},
+  {"id":"cases.ties_within_one_group_only","method":"cases.ties_within_one_group_only","data":{"storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/ties_within_one_group_only/data"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 ks_2samp (method exact, asymp), kstwobign.sf; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/ties_within_one_group_only"},"test":{"file":"engine/results/test/kstwo.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"D","value":0.7142857142857142,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"exact.p","value":0.038461538461538464,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"limit.p","value":0.07400617148563049,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"exact.p (2)","value":0.038461538461538464,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"D (2)","value":0.7142857142857142,"tolerance":{"rel":1e-10,"abs":1e-310}},
+    {"name":"exact.p (3)","value":0.038461538461538464,"tolerance":{"rel":1e-8,"abs":1e-308}}
+   ]},
+  {"id":"cases.separated_small_p","method":"cases.separated_small_p","data":{"storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/separated_small_p/data"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 ks_2samp (method exact, asymp), kstwobign.sf; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/separated_small_p"},"test":{"file":"engine/results/test/kstwo.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"exact.p","value":3.6135170070159586e-20,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"limit.p","value":2.5759265374282045e-15,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"exact.p (2)","value":3.6135170070159586e-20,"tolerance":{"rel":1e-8,"abs":1e-308}}
+   ]},
+  {"id":"generated.large_n","method":"generated.large_n","data":{"storedIn":"engine/results/test/refs-kstwo.json","at":"/generated/large_n"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 ks_2samp (method exact, asymp), kstwobign.sf; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-kstwo.json","at":"/generated/large_n"},"test":{"file":"engine/results/test/kstwo.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"D","value":0.09999999999999998,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"exact.p","value":0.05207541469381033,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"limit.p","value":0.05464633011386363,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]},
+  {"id":"generated.above_10000_units","method":"generated.above_10000_units","data":{"storedIn":"engine/results/test/refs-kstwo.json","at":"/generated/above_10000_units"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 ks_2samp (method exact, asymp), kstwobign.sf; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-kstwo.json","at":"/generated/above_10000_units"},"test":{"file":"engine/results/test/kstwo.test.mjs","line":54},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"D","value":0.02521413691964136,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"limit.p","value":0.0019445686333195461,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"asymp.p","value":0.0019104339670920753,"tolerance":{"rel":0.03,"relFloor":1e-300}},
+    {"name":"exact.p","value":0.0019011421316778533,"tolerance":{"rel":0.03,"relFloor":1e-300}}
+   ]},
+  {"id":"cases.one_unit_against_five","method":"cases.one_unit_against_five","data":{"storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/one_unit_against_five/data"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 ks_2samp (method exact, asymp), kstwobign.sf; NumPy 2.5.5; Python 3.13.18","storedIn":"engine/results/test/refs-kstwo.json","at":"/cases/one_unit_against_five"},"test":{"file":"engine/results/test/kstwo.test.mjs","line":67},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"limit.p","value":0.9250856809941741,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]},
+  {"id":"two.units.ks","method":"two.units.ks","data":{"storedIn":"engine/results/test/refs-group-doors-units.json","at":"/two/units/ks"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/docs/jobs/group-doors-units/reference.py | versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/results/test/refs-group-doors-units.json","at":"/two/units/ks"},"test":{"file":"engine/results/test/group-doors-units.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.2857142857142857,"tolerance":{"rel":1e-10,"abs":1e-310}}
+   ]},
+  {"id":"two.rows.ks","method":"two.rows.ks","data":{"storedIn":"engine/results/test/refs-group-doors-units.json","at":"/two/rows/ks"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/docs/jobs/group-doors-units/reference.py | versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/results/test/refs-group-doors-units.json","at":"/two/rows/ks"},"test":{"file":"engine/results/test/group-doors-units.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.01812858698711438,"tolerance":{"rel":1e-10,"abs":1e-310}}
+   ]},
+  {"id":"kstwo.ties_between_groups.auto","method":"exact","data":{"storedIn":"docs/jobs/unit-polish/old-values.json","at":"/kstwo/ties_between_groups/auto"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"Job unit-polish (26 Nov 2026; Daniel, 26 Nov: \"Yes, go ahead with the three fixes\"). The three findings of the review of the group doors (scope page Q106): results say truthfully what unit they used. (a) auc and qpcr normalise compare one value per unit of their own and tell Welch's test so (n = units, no word about an unnamed unit inside); (b) a log analysis on unit means says how the unit mean w","storedIn":"docs/jobs/unit-polish/old-values.json","at":"/kstwo/ties_between_groups/auto"},"test":{"file":"engine/results/test/unit-polish.test.mjs","line":151},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"value","value":0.5166666666666667,"tolerance":{"rel":1e-10,"abs":1e-310}}
+   ]}
+ ]}

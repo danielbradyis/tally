@@ -1,0 +1,261 @@
+{
+  "afterJoin": {
+    "events": [
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "date": "2026-01-10",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2028-01-10",
+        "key": "uwPhPDOlG8i/TKhqdtvR07BFdvig1bRebRlzh20qTtI=",
+        "keyId": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "label": "lab PC",
+        "prev": "1a820415c3d71f1a56f54414673cf46cad82622aa5a6f480317c8c7583c1026f",
+        "proof": null,
+        "sig": "PXo/yAkJwxGbGH/I8MIxlJmwDf82jD9isDnPYy0cRJqxP0G4CBxQy06DzR4/vBjR4TtIULaevR5cC7VTBKWWAQ==",
+        "stamp": null,
+        "type": "add"
+      },
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "date": "2026-02-01",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2028-02-01",
+        "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+        "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+        "label": "laptop",
+        "prev": "df7a39686f78bb8c3f6823e798848c3160f0b55d9bc9a2c1b21cee8b41a344b2",
+        "proof": {
+          "alg": "Ed25519",
+          "date": "2026-02-01",
+          "domain": "oscail-tally-join-v1",
+          "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+          "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+          "label": "laptop",
+          "owner": "Aoife Ní Bhriain",
+          "sig": "G8IwxZzec/5p8fBzA6wAJMLN1XcAQtFR10Ylzt4V8HZTwqWoqaD55j/eIDxKeifvWJ2lgGVDka6Cf6fU3ZHNBg=="
+        },
+        "sig": "nxuS9EtaxxZ2k3Nd2yoIvY2FwAsIISB8LLr2hufr/pxnDlNO5ua4YNHdneOb+Upha9hwroCb55l3NXlsh58JBQ==",
+        "stamp": null,
+        "type": "add"
+      }
+    ],
+    "format": "tally-keys",
+    "listId": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+    "owner": "Aoife Ní Bhriain",
+    "version": 1
+  },
+  "afterRotation": {
+    "events": [
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "date": "2026-01-10",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2028-01-10",
+        "key": "uwPhPDOlG8i/TKhqdtvR07BFdvig1bRebRlzh20qTtI=",
+        "keyId": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "label": "lab PC",
+        "prev": "1a820415c3d71f1a56f54414673cf46cad82622aa5a6f480317c8c7583c1026f",
+        "proof": null,
+        "sig": "PXo/yAkJwxGbGH/I8MIxlJmwDf82jD9isDnPYy0cRJqxP0G4CBxQy06DzR4/vBjR4TtIULaevR5cC7VTBKWWAQ==",
+        "stamp": null,
+        "type": "add"
+      },
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "date": "2026-02-01",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2028-02-01",
+        "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+        "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+        "label": "laptop",
+        "prev": "df7a39686f78bb8c3f6823e798848c3160f0b55d9bc9a2c1b21cee8b41a344b2",
+        "proof": {
+          "alg": "Ed25519",
+          "date": "2026-02-01",
+          "domain": "oscail-tally-join-v1",
+          "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+          "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+          "label": "laptop",
+          "owner": "Aoife Ní Bhriain",
+          "sig": "G8IwxZzec/5p8fBzA6wAJMLN1XcAQtFR10Ylzt4V8HZTwqWoqaD55j/eIDxKeifvWJ2lgGVDka6Cf6fU3ZHNBg=="
+        },
+        "sig": "nxuS9EtaxxZ2k3Nd2yoIvY2FwAsIISB8LLr2hufr/pxnDlNO5ua4YNHdneOb+Upha9hwroCb55l3NXlsh58JBQ==",
+        "stamp": null,
+        "type": "add"
+      },
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "date": "2027-12-20",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2029-12-20",
+        "key": "q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=",
+        "keyId": "ed25519:71e459af0f2e9c6e284155c3a23e7e13",
+        "label": "lab PC",
+        "prev": "2e142cc26369fd7eb5fb457ee3de9d80aaa5df9cc12c3bdacad92a7368f12151",
+        "proof": {
+          "alg": "Ed25519",
+          "date": "2027-12-20",
+          "domain": "oscail-tally-join-v1",
+          "key": "q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=",
+          "keyId": "ed25519:71e459af0f2e9c6e284155c3a23e7e13",
+          "label": "lab PC",
+          "owner": "Aoife Ní Bhriain",
+          "sig": "iH06m/I9K49D+N83TMK8/FpiY9w3l+XPQlcBoWbEM1UOMFUCKr4toNX+OP9cvFn5utcRatq+H1Mxg1qhzKL9DQ=="
+        },
+        "sig": "H04AgSdpkVy3lqYkj49M3V/Is6LlOCJw0yAaCRCYUNAFl1rRVuQu9rkhL7/xU5lmtOEXWbEUSw1zdCWX8THiAg==",
+        "stamp": null,
+        "type": "add"
+      }
+    ],
+    "format": "tally-keys",
+    "listId": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+    "owner": "Aoife Ní Bhriain",
+    "version": 1
+  },
+  "bAlone": {
+    "events": [
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+        "date": "2026-02-01",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2028-02-01",
+        "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+        "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+        "label": "laptop",
+        "prev": "aef98027ccbd9f928a6788dfc39954af2dd13bf249b8f8d773bbd338d53e2676",
+        "proof": null,
+        "sig": "tfmVjLP3BqS6l7faTcZSWTF0vKg3iF90ytDLC/CDMOQRBVstxAV9P9r251XDRYOIv2keMeY9BRlKFTCtHtBLDg==",
+        "stamp": null,
+        "type": "add"
+      }
+    ],
+    "format": "tally-keys",
+    "listId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+    "owner": "Aoife Ní Bhriain",
+    "version": 1
+  },
+  "final": {
+    "events": [
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "date": "2026-01-10",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2028-01-10",
+        "key": "uwPhPDOlG8i/TKhqdtvR07BFdvig1bRebRlzh20qTtI=",
+        "keyId": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "label": "lab PC",
+        "prev": "1a820415c3d71f1a56f54414673cf46cad82622aa5a6f480317c8c7583c1026f",
+        "proof": null,
+        "sig": "PXo/yAkJwxGbGH/I8MIxlJmwDf82jD9isDnPYy0cRJqxP0G4CBxQy06DzR4/vBjR4TtIULaevR5cC7VTBKWWAQ==",
+        "stamp": null,
+        "type": "add"
+      },
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "date": "2026-02-01",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2028-02-01",
+        "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+        "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+        "label": "laptop",
+        "prev": "df7a39686f78bb8c3f6823e798848c3160f0b55d9bc9a2c1b21cee8b41a344b2",
+        "proof": {
+          "alg": "Ed25519",
+          "date": "2026-02-01",
+          "domain": "oscail-tally-join-v1",
+          "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+          "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+          "label": "laptop",
+          "owner": "Aoife Ní Bhriain",
+          "sig": "G8IwxZzec/5p8fBzA6wAJMLN1XcAQtFR10Ylzt4V8HZTwqWoqaD55j/eIDxKeifvWJ2lgGVDka6Cf6fU3ZHNBg=="
+        },
+        "sig": "nxuS9EtaxxZ2k3Nd2yoIvY2FwAsIISB8LLr2hufr/pxnDlNO5ua4YNHdneOb+Upha9hwroCb55l3NXlsh58JBQ==",
+        "stamp": null,
+        "type": "add"
+      },
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "date": "2027-12-20",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2029-12-20",
+        "key": "q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=",
+        "keyId": "ed25519:71e459af0f2e9c6e284155c3a23e7e13",
+        "label": "lab PC",
+        "prev": "2e142cc26369fd7eb5fb457ee3de9d80aaa5df9cc12c3bdacad92a7368f12151",
+        "proof": {
+          "alg": "Ed25519",
+          "date": "2027-12-20",
+          "domain": "oscail-tally-join-v1",
+          "key": "q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=",
+          "keyId": "ed25519:71e459af0f2e9c6e284155c3a23e7e13",
+          "label": "lab PC",
+          "owner": "Aoife Ní Bhriain",
+          "sig": "iH06m/I9K49D+N83TMK8/FpiY9w3l+XPQlcBoWbEM1UOMFUCKr4toNX+OP9cvFn5utcRatq+H1Mxg1qhzKL9DQ=="
+        },
+        "sig": "H04AgSdpkVy3lqYkj49M3V/Is6LlOCJw0yAaCRCYUNAFl1rRVuQu9rkhL7/xU5lmtOEXWbEUSw1zdCWX8THiAg==",
+        "stamp": null,
+        "type": "add"
+      },
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:71e459af0f2e9c6e284155c3a23e7e13",
+        "date": "2028-03-01",
+        "domain": "oscail-tally-keylist-v1",
+        "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+        "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+        "note": {
+          "alg": "Ed25519",
+          "domain": "oscail-tally-revoke-v1",
+          "format": "tally-key-revocation",
+          "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+          "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+          "made": "2026-02-01",
+          "reason": "unspecified",
+          "sig": "DcbYYnQhGyVQhHnYXU2cX5xVDc6HQaKvApe/3ijy+AQqO1FTjNosxMBq0fNdlTyISekwwZ6YlYv/Kve+oN1rDA==",
+          "version": 1
+        },
+        "prev": "9d92babafad5d92a548baf4e4930806e1cbb3944ec291bec3bbcadab89be2ca3",
+        "reason": "lost",
+        "sig": "KCXMTkp9YKIu/ZP2pYQ2rDQmBQc9ihRxeTcwo7289d3PfbcBLktioJVwAxQCpSrCwGqgAby4UWpzKRAPH3pXBw==",
+        "stamp": null,
+        "type": "revoke"
+      }
+    ],
+    "format": "tally-keys",
+    "listId": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+    "owner": "Aoife Ní Bhriain",
+    "version": 1
+  },
+  "first": {
+    "events": [
+      {
+        "alg": "Ed25519",
+        "by": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "date": "2026-01-10",
+        "domain": "oscail-tally-keylist-v1",
+        "expires": "2028-01-10",
+        "key": "uwPhPDOlG8i/TKhqdtvR07BFdvig1bRebRlzh20qTtI=",
+        "keyId": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+        "label": "lab PC",
+        "prev": "1a820415c3d71f1a56f54414673cf46cad82622aa5a6f480317c8c7583c1026f",
+        "proof": null,
+        "sig": "PXo/yAkJwxGbGH/I8MIxlJmwDf82jD9isDnPYy0cRJqxP0G4CBxQy06DzR4/vBjR4TtIULaevR5cC7VTBKWWAQ==",
+        "stamp": null,
+        "type": "add"
+      }
+    ],
+    "format": "tally-keys",
+    "listId": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+    "owner": "Aoife Ní Bhriain",
+    "version": 1
+  }
+}

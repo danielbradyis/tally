@@ -1,0 +1,67 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "1.2", "name": "CI of mean, median, geometric mean"},
+ "cases": [
+  {"id": "mean.ci.ordinary", "method": "mean with its 95% t interval", "data": {"values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9, 7.4, 3.9, 5.1]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "t.test(x)$conf.int", "storedIn": "engine/reference/cases-by-hand/make/batch1.py", "at": "mean.ci.ordinary"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "onesample", "args": [{"name": "x", "values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9, 7.4, 3.9, 5.1]}, {"value": 0}], "read": {"mean": "effect.estimate", "lower": "effect.ci.0", "upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 5.46666666666667, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 4.54667023611583, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 6.3866630972175, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "geometric.mean.ci.ordinary", "method": "geometric mean with its 95% interval (t interval of the logs, back-transformed)", "data": {"values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9, 7.4, 3.9, 5.1]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "exp(t.test(log(x))$conf.int)", "storedIn": "engine/reference/cases-by-hand/make/batch1.py", "at": "geometric.mean.ci.ordinary"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "logonesample", "args": [{"name": "x", "values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9, 7.4, 3.9, 5.1]}, {"value": 1}], "read": {"geometric mean": "effect.estimate", "lower": "effect.ci.0", "upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "geometric mean", "value": 5.35172933960893, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 4.52320761130899, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 6.33201245346827, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "mean.ci.skewed", "method": "mean with its 95% t interval", "data": {"values": [0.31, 0.42, 0.55, 0.61, 0.78, 1.9, 2.4, 6.5, 14.2, 0.47, 0.52]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "t.test(x)$conf.int", "storedIn": "engine/reference/cases-by-hand/make/batch1.py", "at": "mean.ci.skewed"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "onesample", "args": [{"name": "x", "values": [0.31, 0.42, 0.55, 0.61, 0.78, 1.9, 2.4, 6.5, 14.2, 0.47, 0.52]}, {"value": 0}], "read": {"mean": "effect.estimate", "lower": "effect.ci.0", "upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 2.60545454545455, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": -0.249809172526635, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 5.46071826343573, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "geometric.mean.ci.skewed", "method": "geometric mean with its 95% interval (t interval of the logs, back-transformed)", "data": {"values": [0.31, 0.42, 0.55, 0.61, 0.78, 1.9, 2.4, 6.5, 14.2, 0.47, 0.52]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "exp(t.test(log(x))$conf.int)", "storedIn": "engine/reference/cases-by-hand/make/batch1.py", "at": "geometric.mean.ci.skewed"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "logonesample", "args": [{"name": "x", "values": [0.31, 0.42, 0.55, 0.61, 0.78, 1.9, 2.4, 6.5, 14.2, 0.47, 0.52]}, {"value": 1}], "read": {"geometric mean": "effect.estimate", "lower": "effect.ci.0", "upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "geometric mean", "value": 1.12076633634287, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 0.48738081030254, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 2.57728075075359, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "mean.ci.n2", "method": "mean with its 95% t interval", "data": {"values": [3.5, 9.25]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "t.test(x)$conf.int", "storedIn": "engine/reference/cases-by-hand/make/batch1.py", "at": "mean.ci.n2"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "onesample", "args": [{"name": "x", "values": [3.5, 9.25]}, {"value": 0}], "read": {"mean": "effect.estimate", "lower": "effect.ci.0", "upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 6.375, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": -30.1553386165022, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 42.9053386165022, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "geometric.mean.ci.n2", "method": "geometric mean with its 95% interval (t interval of the logs, back-transformed)", "data": {"values": [3.5, 9.25]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "exp(t.test(log(x))$conf.int)", "storedIn": "engine/reference/cases-by-hand/make/batch1.py", "at": "geometric.mean.ci.n2"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "logonesample", "args": [{"name": "x", "values": [3.5, 9.25]}, {"value": 1}], "read": {"geometric mean": "effect.estimate", "lower": "effect.ci.0", "upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "geometric mean", "value": 5.68990333837052, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 0.0118475224230773, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 2732.63884581793, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "median.ci.ordinary", "method": "median with its exact order-statistic interval (binomial) and the coverage reached", "data": {"values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9, 7.4, 3.9, 5.1], "level": 0.95}, "reference": {"kind": "R", "tool": "R, DescTools", "version": "R 4.3.3, DescTools 0.99.60", "call": "DescTools::MedianCI(x, conf.level, method = \"exact\")", "storedIn": "engine/reference/cases-by-hand/make/batch1_median.py", "at": "median.ci.ordinary"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/plotdata/index.mjs", "fn": "timeSummary", "args": [[{"time": 1, "values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9, 7.4, 3.9, 5.1]}], {"average": "median", "level": 0.95}], "read": {"median": "0.at", "lower": "0.lo", "upper": "0.hi", "coverage": "0.coverage"}, "load": true},
+   "expected": [
+    {"name": "median", "value": 5.2, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 4.1, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 6.9, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "coverage", "value": 0.9609375, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "median.ci.n20.skewed", "method": "median with its exact order-statistic interval (binomial) and the coverage reached", "data": {"values": [0.31, 0.42, 0.55, 0.61, 0.78, 1.9, 2.4, 6.5, 14.2, 0.47, 0.52, 3, 4, 5, 6, 7, 8, 9, 10, 11], "level": 0.95}, "reference": {"kind": "R", "tool": "R, DescTools", "version": "R 4.3.3, DescTools 0.99.60", "call": "DescTools::MedianCI(x, conf.level, method = \"exact\")", "storedIn": "engine/reference/cases-by-hand/make/batch1_median.py", "at": "median.ci.n20.skewed"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/plotdata/index.mjs", "fn": "timeSummary", "args": [[{"time": 1, "values": [0.31, 0.42, 0.55, 0.61, 0.78, 1.9, 2.4, 6.5, 14.2, 0.47, 0.52, 3, 4, 5, 6, 7, 8, 9, 10, 11]}], {"average": "median", "level": 0.95}], "read": {"median": "0.at", "lower": "0.lo", "upper": "0.hi", "coverage": "0.coverage"}, "load": true},
+   "expected": [
+    {"name": "median", "value": 3.5, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 0.61, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 7.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "coverage", "value": 0.958610534667969, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "median.ci.n6.smallest", "method": "median with its exact order-statistic interval (binomial) and the coverage reached", "data": {"values": [2.5, 9.1, 4.4, 4.4, 7.0, 1.2], "level": 0.95}, "reference": {"kind": "R", "tool": "R, DescTools", "version": "R 4.3.3, DescTools 0.99.60", "call": "DescTools::MedianCI(x, conf.level, method = \"exact\")", "storedIn": "engine/reference/cases-by-hand/make/batch1_median.py", "at": "median.ci.n6.smallest"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/plotdata/index.mjs", "fn": "timeSummary", "args": [[{"time": 1, "values": [2.5, 9.1, 4.4, 4.4, 7.0, 1.2]}], {"average": "median", "level": 0.95}], "read": {"median": "0.at", "lower": "0.lo", "upper": "0.hi", "coverage": "0.coverage"}, "load": true},
+   "expected": [
+    {"name": "median", "value": 4.4, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 1.2, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 9.1, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "coverage", "value": 0.96875, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "median.ci.level90", "method": "median with its exact order-statistic interval (binomial) and the coverage reached", "data": {"values": [12, 15, 11, 19, 14, 22, 13, 17, 16, 25, 10, 18], "level": 0.9}, "reference": {"kind": "R", "tool": "R, DescTools", "version": "R 4.3.3, DescTools 0.99.60", "call": "DescTools::MedianCI(x, conf.level, method = \"exact\")", "storedIn": "engine/reference/cases-by-hand/make/batch1_median.py", "at": "median.ci.level90"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/plotdata/index.mjs", "fn": "timeSummary", "args": [[{"time": 1, "values": [12, 15, 11, 19, 14, 22, 13, 17, 16, 25, 10, 18]}], {"average": "median", "level": 0.9}], "read": {"median": "0.at", "lower": "0.lo", "upper": "0.hi", "coverage": "0.coverage"}, "load": true},
+   "expected": [
+    {"name": "median", "value": 15.5, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "lower", "value": 12.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "upper", "value": 19.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "coverage", "value": 0.96142578125, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]}
+ ]}

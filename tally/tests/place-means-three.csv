@@ -1,0 +1,26 @@
+Animal,Place,Group,Weight (g)
+M1,R1,Chow,31.93
+M2,R1,Chow,32.67
+M3,R1,Chow,33.82
+M4,R2,Chow,29.47
+M5,R2,Chow,29.32
+M6,R2,Chow,28.68
+M7,R2,Chow,30.13
+M8,R2,Chow,28.89
+M9,R3,Fat,34.04
+M10,R3,Fat,33.20
+M11,R3,Fat,33.92
+M12,R3,Fat,32.03
+M13,R3,Fat,34.00
+M14,R3,Fat,35.17
+M15,R4,Fat,33.23
+M16,R4,Fat,32.56
+M17,R4,Fat,31.48
+M18,R4,Fat,32.93
+M19,R5,Fibre,31.12
+M20,R5,Fibre,30.05
+M21,R5,Fibre,30.03
+M22,R5,Fibre,30.59
+M23,R6,Fibre,31.62
+M24,R6,Fibre,30.49
+M25,R6,Fibre,30.04

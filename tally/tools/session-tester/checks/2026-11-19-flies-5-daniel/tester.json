@@ -1,0 +1,255 @@
+[
+ [
+  "result 1: test",
+  "One value per pool, then Two-way ANOVA, allowing for sex and the repeat of the experiment (no interaction with them)"
+ ],
+ [
+  "result 1: one value per holder (share), number of holders by side",
+  {
+   "side A": 50,
+   "side B": 50
+  }
+ ],
+ [
+  "result 1: n by side",
+  {
+   "side A": 50,
+   "side B": 50
+  }
+ ],
+ [
+  "result 1: mean by side",
+  {
+   "side A": 0.27399999999999997,
+   "side B": 0.55
+  }
+ ],
+ [
+  "result 1: allowed for, as further terms with no interaction (not tested)",
+  [
+   "sex (2 levels)",
+   "repeat (3 levels)"
+  ]
+ ],
+ [
+  "result 1: levels of strain",
+  [
+   "strain 1",
+   "strain 2"
+  ]
+ ],
+ [
+  "result 1: side: F, df, p",
+  [
+   49.45197603861047,
+   1,
+   3.3645720769314043e-10
+  ]
+ ],
+ [
+  "result 1: strain: F, df, p",
+  [
+   0.5508236149906497,
+   1,
+   0.45985171953555315
+  ]
+ ],
+ [
+  "result 1: interaction: F, df, p",
+  [
+   1.455543580139077,
+   1,
+   0.23070058049679265
+  ]
+ ],
+ [
+  "result 1: residual df",
+  93
+ ],
+ [
+  "result 1: effect, side B minus side A, averaged over the levels of strain with equal weight (the result): estimate, 95% interval",
+  [
+   0.2748397435897436,
+   [
+    0.1972286839866558,
+    0.3524508031928314
+   ]
+  ]
+ ],
+ [
+  "result 1: effect, side B minus side A, within strain strain 1: estimate, 95% interval",
+  [
+   0.3220095549104983,
+   [
+    0.21223023461071244,
+    0.4317888752102842
+   ]
+  ]
+ ],
+ [
+  "result 1: effect, side B minus side A, within strain strain 2: estimate, 95% interval",
+  [
+   0.22766993226898885,
+   [
+    0.11789061196920299,
+    0.3374492525687747
+   ]
+  ]
+ ],
+ [
+  "result 1: difference between those two effects (strain 1 minus strain 2; the interaction): estimate, 95% interval, p",
+  [
+   0.09433962264150952,
+   [
+    -0.060941059901670036,
+    0.24962030518468908
+   ],
+   0.23070058049679654
+  ]
+ ],
+ [
+  "result 1: reading of the difference (fixed before the data; no p value switches it)",
+  "no claim of a difference by strain: the interval of the difference includes zero, which does not show the effect is the same in both (the study was not sized for that)"
+ ],
+ [
+  "result 2: test",
+  "One value per pool, then Two-way ANOVA with the start value as a further term (two-way analysis of covariance), allowing for sex and the repeat of the experiment (no interaction with them)"
+ ],
+ [
+  "result 2: one value per holder (mean), number of holders by side",
+  {
+   "side A": 50,
+   "side B": 50
+  }
+ ],
+ [
+  "result 2: n by side",
+  {
+   "side A": 50,
+   "side B": 50
+  }
+ ],
+ [
+  "result 2: mean by side",
+  {
+   "side A": 10.08568,
+   "side B": 10.9109
+  }
+ ],
+ [
+  "result 2: allowed for, as further terms with no interaction (not tested)",
+  [
+   "sex (2 levels)",
+   "repeat (3 levels)"
+  ]
+ ],
+ [
+  "result 2: mean start by side",
+  {
+   "side A": 10.1724,
+   "side B": 9.72868
+  }
+ ],
+ [
+  "result 2: common slope of end on start",
+  0.9279311128697882
+ ],
+ [
+  "result 2: levels of strain",
+  [
+   "strain 1",
+   "strain 2"
+  ]
+ ],
+ [
+  "result 2: side: F, df, p",
+  [
+   242.5081710843674,
+   1,
+   1.5794315975556467e-27
+  ]
+ ],
+ [
+  "result 2: strain: F, df, p",
+  [
+   0.5007544050266145,
+   1,
+   0.4809576600295168
+  ]
+ ],
+ [
+  "result 2: interaction: F, df, p",
+  [
+   2.6639977676486963,
+   1,
+   0.10606081348990859
+  ]
+ ],
+ [
+  "result 2: residual df",
+  92
+ ],
+ [
+  "result 2: effect, side B minus side A, averaged over the levels of strain with equal weight (the result): estimate, 95% interval",
+  [
+   1.2347963490388096,
+   [
+    1.077314586084925,
+    1.3922781119926944
+   ]
+  ]
+ ],
+ [
+  "result 2: effect, side B minus side A, within strain strain 1: estimate, 95% interval",
+  [
+   1.1098681124328653,
+   [
+    0.8899202668496211,
+    1.3298159580161095
+   ]
+  ]
+ ],
+ [
+  "result 2: effect, side B minus side A, within strain strain 2: estimate, 95% interval",
+  [
+   1.359724585644754,
+   [
+    1.1419122416358813,
+    1.5775369296536266
+   ]
+  ]
+ ],
+ [
+  "result 2: difference between those two effects (strain 1 minus strain 2; the interaction): estimate, 95% interval, p",
+  [
+   -0.24985647321188864,
+   [
+    -0.5538902234871602,
+    0.054177277063382934
+   ],
+   0.10606081348991137
+  ]
+ ],
+ [
+  "result 2: reading of the difference (fixed before the data; no p value switches it)",
+  "no claim of a difference by strain: the interval of the difference includes zero, which does not show the effect is the same in both (the study was not sized for that)"
+ ],
+ [
+  "main results (result 1, result 2): p of each, not adjusted",
+  [
+   3.3645720769314043e-10,
+   1.5794315975556467e-27
+  ]
+ ],
+ [
+  "main results: Holm-adjusted p (2 results; one change is enough)",
+  [
+   3.3645720769314043e-10,
+   3.1588631951112934e-27
+  ]
+ ],
+ [
+  "p for the main question: the smallest Holm-adjusted p (at least one main result changed)",
+  3.1588631951112934e-27
+ ]
+]

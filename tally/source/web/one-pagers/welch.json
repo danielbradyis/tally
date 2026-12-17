@@ -1,0 +1,170 @@
+{
+ "id": "welch",
+ "test": "Welch's t-test",
+ "family": "parametric",
+ "for": "Do the means of two independent groups differ? Gives the difference between the means with a 95% confidence interval.",
+ "plain": "Compares the averages of two separate groups. It divides the difference between the averages by how uncertain that difference is, keeping each group's spread separate, so the groups do not need to be equally variable.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-groups",
+   "title": "Each group roughly bell-shaped, or large",
+   "plain": "Each group's values look like they came from a bell shape. With larger groups this matters less, because averages of many values are close to bell-shaped anyway."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  }
+ ],
+ "notFor": "Not for three or more groups (use a test of several groups), for the same units measured twice (use a paired test), or for values that are not independent, such as several readings of one animal counted as separate values.",
+ "example": {
+  "title": "Systolic blood pressure of women and men",
+  "question": "Does systolic blood pressure differ between women and men?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 40 of 41,474 people. Patel et al. 2016, Zenodo 4998455, CC0.",
+  "licence": "CC0",
+  "rows": "Every 40th adult (20 years or older) with a systolic reading in the 5,000-person sample, the first 40 (tools/build-field-examples.mjs).",
+  "dataSha": "5863e196a996636f3774c9fef6627f5381c51597230f4cc6165a2f263bca212b"
+ },
+ "result": {
+  "words": "Systolic pressure did not differ significantly between female and male (mean difference male minus female: 9.49 mmHg, 95% CI −1.88 to 20.85; Welch's t(27.99) = 1.71, P = 0.098).",
+  "head": [
+   "Sex",
+   "People",
+   "Systolic blood pressure (mmHg), mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "female",
+    "23",
+    "114.9 (108.7 to 121.0)"
+   ],
+   [
+    "male",
+    "17",
+    "124.3 (114.4 to 134.3)"
+   ],
+   [
+    "Welch's t-test, pair of sexes",
+    "Difference (mmHg) (95% CI)",
+    "Hedges' g (95% CI)",
+    "P"
+   ],
+   [
+    "male minus female",
+    "9.5 (−1.9 to 20.9)",
+    "0.56 (−0.07 to 1.19)",
+    "0.098"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "welch",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "female",
+     "n": 23,
+     "mean": 114.86086956521739,
+     "sd": 14.173943415181215,
+     "median": 113.3
+    },
+    {
+     "name": "male",
+     "n": 17,
+     "mean": 124.34705882352942,
+     "sd": 19.359336172989597,
+     "median": 119.3
+    }
+   ],
+   "effect": {
+    "kind": "difference",
+    "estimate": 9.486189258312038,
+    "ci": [
+     -1.8785928892472583,
+     20.850971405871334
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "welch_t"
+   },
+   "standardised": {
+    "kind": "hedges_g",
+    "estimate": 0.5615658000275244,
+    "ci": [
+     -0.06914520371754729,
+     1.185198313243951
+    ],
+    "level": 0.95,
+    "sd": "pooled",
+    "method": "nct_inversion",
+    "correction": "exact_J"
+   },
+   "test": {
+    "statistic": "t",
+    "value": 1.709822244217552,
+    "df": 27.994260284744588,
+    "se": 5.548055822991766,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.09836249714807443,
+    "shown": "0.098",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "residuals_standardised_within_group",
+     "statistic": "W",
+     "value": 0.899573769502232,
+     "p": 0.0018579444244005852,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "n": 40,
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     23,
+     17
+    ],
+    "total": 40
+   },
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   },
+   "units": {
+    "stated": true,
+    "n": 40,
+    "rows": 40
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "Female and male were compared with Welch's unequal-variances t-test (two-sided, α = 0.05).",
+  "results": "Systolic pressure did not differ significantly between female and male (mean difference male minus female: 9.49 mmHg, 95% CI −1.88 to 20.85; Welch's t(27.99) = 1.71, P = 0.098)."
+ },
+ "figure": {
+  "file": "welch.svg",
+  "legend": "Systolic blood pressure of people by sex. Each dot is one person (n = 17 to 23 people per sex). Bracket: mean and 95% CI. Bracket above: Welch's t-test P value.",
+  "svgSha": "56d9e08017fc6c9fb5ab41a3d62bfbccf91082387eff3a26ac97a2d84267dfc8"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

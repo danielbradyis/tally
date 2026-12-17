@@ -1,0 +1,197 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"1.21","name":"Probability calculator"},
+ "cases": [
+  {"id":"cases.0","method":"cases.0","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/0"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/0"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.1614861798339572,"tolerance":{"abs":1.6148617983395717e-12}},
+    {"name":"lower","value":0.7421538891941353,"tolerance":{"abs":7.421538891941353e-12}},
+    {"name":"upper","value":0.2578461108058647,"tolerance":{"abs":2.578461108058647e-12}}
+   ]},
+  {"id":"cases.5","method":"cases.5","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/5"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/5"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.14073954789491455,"tolerance":{"abs":1.4073954789491455e-12}},
+    {"name":"lower","value":0.11020193996467231,"tolerance":{"abs":1.102019399646723e-12}},
+    {"name":"upper","value":0.8897980600353277,"tolerance":{"abs":8.897980600353276e-12}}
+   ]},
+  {"id":"cases.10","method":"cases.10","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/10"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/10"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.10399161102144654,"tolerance":{"abs":1.0399161102144653e-12}},
+    {"name":"lower","value":0.7491335644297062,"tolerance":{"abs":7.491335644297062e-12}},
+    {"name":"upper","value":0.25086643557029376,"tolerance":{"abs":2.5086643557029374e-12}}
+   ]},
+  {"id":"cases.15","method":"cases.15","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/15"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/15"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.1955777406692507,"tolerance":{"abs":1.955777406692507e-12}},
+    {"name":"lower","value":0.8062849044799805,"tolerance":{"abs":8.062849044799804e-12}},
+    {"name":"upper","value":0.19371509552001953,"tolerance":{"abs":1.937150955200195e-12}}
+   ]},
+  {"id":"cases.20","method":"cases.20","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/20"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/20"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":1.8743156250000004,"tolerance":{"abs":1.8743156250000003e-11}},
+    {"name":"lower","value":0.680920078125,"tolerance":{"abs":6.809200781249999e-12}},
+    {"name":"upper","value":0.31907992187500006,"tolerance":{"abs":3.1907992187500003e-12}}
+   ]},
+  {"id":"cases.25","method":"cases.25","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/25"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/25"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.18508265694892825,"tolerance":{"abs":1.8508265694892825e-12}},
+    {"name":"lower","value":0.4883045460133676,"tolerance":{"abs":4.8830454601336755e-12}},
+    {"name":"upper","value":0.5116954539866324,"tolerance":{"abs":5.116954539866324e-12}}
+   ]},
+  {"id":"cases.30","method":"cases.30","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/30"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/30"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.24577551090138744,"tolerance":{"abs":2.457755109013874e-12}},
+    {"name":"lower","value":0.7360516035271659,"tolerance":{"abs":7.360516035271658e-12}},
+    {"name":"upper","value":0.2639483964728341,"tolerance":{"abs":2.639483964728341e-12}}
+   ]},
+  {"id":"cases.35","method":"cases.35","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/35"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/35"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.2884749051902433,"tolerance":{"abs":2.884749051902433e-12}},
+    {"name":"lower","value":0.42305018961951335,"tolerance":{"abs":4.230501896195133e-12}},
+    {"name":"upper","value":0.5769498103804866,"tolerance":{"abs":5.769498103804866e-12}}
+   ]},
+  {"id":"cases.45","method":"cases.45","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/45"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/45"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.24702982210362592,"tolerance":{"abs":2.470298221036259e-12}},
+    {"name":"lower","value":0.7441982049942673,"tolerance":{"abs":7.441982049942672e-12}},
+    {"name":"upper","value":0.2558017950057327,"tolerance":{"abs":2.5580179500573268e-12}}
+   ]},
+  {"id":"cases.50","method":"cases.50","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/50"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/50"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.27255461138016446,"tolerance":{"abs":2.7255461138016442e-12}},
+    {"name":"lower","value":0.7098505409110429,"tolerance":{"abs":7.098505409110429e-12}},
+    {"name":"upper","value":0.29014945908895706,"tolerance":{"abs":2.9014945908895703e-12}}
+   ]},
+  {"id":"cases.55","method":"cases.55","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/55"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/55"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.10174456041579509,"tolerance":{"abs":1.017445604157951e-12}},
+    {"name":"lower","value":0.4854328149731788,"tolerance":{"abs":4.854328149731788e-12}},
+    {"name":"upper","value":0.5145671850268211,"tolerance":{"abs":5.1456718502682106e-12}}
+   ]},
+  {"id":"cases.60","method":"cases.60","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/60"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/60"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.23140676682512826,"tolerance":{"abs":2.3140676682512825e-12}},
+    {"name":"lower","value":0.498238199357204,"tolerance":{"abs":4.98238199357204e-12}},
+    {"name":"upper","value":0.5017618006427956,"tolerance":{"abs":5.017618006427956e-12}}
+   ]},
+  {"id":"cases.65","method":"cases.65","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/65"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/65"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.1642619852172366,"tolerance":{"abs":1.6426198521723658e-12}},
+    {"name":"lower","value":0.7722717974181608,"tolerance":{"abs":7.722717974181608e-12}},
+    {"name":"upper","value":0.22772820258183926,"tolerance":{"abs":2.2772820258183923e-12}},
+    {"name":"below","value":0.6080098122009244,"tolerance":{"abs":6.080098122009244e-12}},
+    {"name":"atLeast","value":0.3919901877990756,"tolerance":{"abs":3.919901877990756e-12}}
+   ]},
+  {"id":"cases.70","method":"cases.70","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/70"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/70"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.1851653825792587,"tolerance":{"abs":1.851653825792587e-12}},
+    {"name":"lower","value":0.39540336960235617,"tolerance":{"abs":3.9540336960235614e-12}},
+    {"name":"upper","value":0.6045966303976438,"tolerance":{"abs":6.045966303976437e-12}},
+    {"name":"below","value":0.2102379870230975,"tolerance":{"abs":2.102379870230975e-12}},
+    {"name":"atLeast","value":0.7897620129769025,"tolerance":{"abs":7.897620129769024e-12}}
+   ]},
+  {"id":"cases.75","method":"cases.75","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/75"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/75"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.10450944000000002,"tolerance":{"abs":1.0450944000000003e-12}},
+    {"name":"lower","value":0.6846054400000001,"tolerance":{"abs":6.8460544000000004e-12}},
+    {"name":"upper","value":0.31539455999999993,"tolerance":{"abs":3.153945599999999e-12}},
+    {"name":"below","value":0.5800960000000001,"tolerance":{"abs":5.80096e-12}},
+    {"name":"atLeast","value":0.41990399999999994,"tolerance":{"abs":4.199039999999999e-12}}
+   ]},
+  {"id":"cases.80","method":"cases.80","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/80"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/80"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.2702863253945546,"tolerance":{"abs":2.702863253945546e-12}},
+    {"name":"lower","value":0.8209435227940288,"tolerance":{"abs":8.209435227940287e-12}},
+    {"name":"upper","value":0.17905647720597115,"tolerance":{"abs":1.7905647720597113e-12}},
+    {"name":"below","value":0.5506571973994743,"tolerance":{"abs":5.506571973994742e-12}},
+    {"name":"atLeast","value":0.44934280260052567,"tolerance":{"abs":4.4934280260052565e-12}}
+   ]},
+  {"id":"cases.85","method":"cases.85","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/85"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/85"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":5.052271083536893e-15,"tolerance":{"abs":5.0522710835368926e-26}},
+    {"name":"lower","value":0.9999999999999993,"tolerance":{"abs":9.999999999999993e-12}},
+    {"name":"upper","value":6.22096057427174e-16,"tolerance":{"abs":6.22096057427174e-27}}
+   ]},
+  {"id":"cases.86","method":"cases.86","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/86"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/86"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":2.669556614762852e-10,"tolerance":{"abs":2.6695566147628516e-21}},
+    {"name":"lower","value":4.016000583859088e-11,"tolerance":{"abs":4.016000583859088e-22}},
+    {"name":"upper","value":0.99999999995984,"tolerance":{"abs":9.9999999995984e-12}}
+   ]},
+  {"id":"cases.87","method":"cases.87","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/87"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/87"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.000004430752414491526,"tolerance":{"abs":4.430752414491526e-17}},
+    {"name":"lower","value":0.9999290218285475,"tolerance":{"abs":9.999290218285474e-12}},
+    {"name":"upper","value":0.0000709781714524669,"tolerance":{"abs":7.09781714524669e-16}}
+   ]},
+  {"id":"cases.88","method":"cases.88","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/88"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/88"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.005329617057865797,"tolerance":{"abs":5.329617057865797e-14}},
+    {"name":"lower","value":0.9979077575697246,"tolerance":{"abs":9.979077575697246e-12}},
+    {"name":"upper","value":0.0020922424302753724,"tolerance":{"abs":2.0922424302753724e-14}}
+   ]},
+  {"id":"cases.89","method":"cases.89","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/89"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/89"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":3.879212670950648,"tolerance":{"abs":3.8792126709506476e-11}},
+    {"name":"lower","value":0.22331829838147102,"tolerance":{"abs":2.23318298381471e-12}},
+    {"name":"upper","value":0.776681701618529,"tolerance":{"abs":7.76681701618529e-12}}
+   ]},
+  {"id":"cases.90","method":"cases.90","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/90"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/90"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.00010967634755510665,"tolerance":{"abs":1.0967634755510665e-15}},
+    {"name":"lower","value":0.9995507537794139,"tolerance":{"abs":9.995507537794138e-12}},
+    {"name":"upper","value":0.00044924622058603554,"tolerance":{"abs":4.4924622058603554e-15}}
+   ]},
+  {"id":"cases.91","method":"cases.91","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/91"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/91"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.3577708763999664,"tolerance":{"abs":3.5777087639996637e-12}},
+    {"name":"lower","value":0.4472135954999579,"tolerance":{"abs":4.472135954999579e-12}},
+    {"name":"upper","value":0.552786404500042,"tolerance":{"abs":5.52786404500042e-12}}
+   ]},
+  {"id":"cases.92","method":"cases.92","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/92"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/92"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":7.07398728879587,"tolerance":{"abs":7.073987288795869e-11}},
+    {"name":"lower","value":0.17811817313494036,"tolerance":{"abs":1.7811817313494035e-12}},
+    {"name":"upper","value":0.8218818268650596,"tolerance":{"abs":8.218818268650596e-12}}
+   ]},
+  {"id":"cases.93","method":"cases.93","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/93"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/93"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":10.070879119947087,"tolerance":{"abs":1.0070879119947086e-10}},
+    {"name":"lower","value":0.9798649583666235,"tolerance":{"abs":9.798649583666233e-12}},
+    {"name":"upper","value":0.0201350416333775,"tolerance":{"abs":2.0135041633377497e-13}}
+   ]},
+  {"id":"cases.94","method":"cases.94","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/94"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/94"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.016301376970913793,"tolerance":{"abs":1.6301376970913792e-13}},
+    {"name":"lower","value":0.009653430768145782,"tolerance":{"abs":9.653430768145782e-14}},
+    {"name":"upper","value":0.9903465692318543,"tolerance":{"abs":9.903465692318542e-12}}
+   ]},
+  {"id":"cases.95","method":"cases.95","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/95"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/95"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.002342392484686185,"tolerance":{"abs":2.3423924846861846e-14}},
+    {"name":"lower","value":0.9858128237298066,"tolerance":{"abs":9.858128237298066e-12}},
+    {"name":"upper","value":0.014187176270193329,"tolerance":{"abs":1.4187176270193328e-13}}
+   ]},
+  {"id":"cases.96","method":"cases.96","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/96"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/96"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.0006216572894309837,"tolerance":{"abs":6.216572894309837e-15}},
+    {"name":"lower","value":0.9992950986125647,"tolerance":{"abs":9.992950986125646e-12}},
+    {"name":"upper","value":0.0007049013874352435,"tolerance":{"abs":7.049013874352434e-15}},
+    {"name":"below","value":0.9986734413231337,"tolerance":{"abs":9.986734413231337e-12}},
+    {"name":"atLeast","value":0.0013265586768662246,"tolerance":{"abs":1.3265586768662244e-14}}
+   ]},
+  {"id":"cases.97","method":"cases.97","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/97"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/97"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.0010114761989159114,"tolerance":{"abs":1.0114761989159114e-14}},
+    {"name":"lower","value":0.9964480348947647,"tolerance":{"abs":9.964480348947647e-12}},
+    {"name":"upper","value":0.00355196510523527,"tolerance":{"abs":3.55196510523527e-14}},
+    {"name":"below","value":0.9954365586958488,"tolerance":{"abs":9.954365586958488e-12}},
+    {"name":"atLeast","value":0.004563441304151236,"tolerance":{"abs":4.563441304151236e-14}}
+   ]},
+  {"id":"cases.98","method":"cases.98","data":{"storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/98"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"NumPy 2.5.3, Python 3.13.18","call":"SciPy scipy.stats 1.18.1, NumPy 2.5.3, Python 3.13.18 | tally/docs/jobs/register-1-21/make_refs_calculator.py","storedIn":"engine/results/test/refs-calculator-1-21.json","at":"/cases/98"},"test":{"file":"engine/results/test/register-1-21-ids.test.mjs","line":206},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"density","value":0.002049106175401249,"tolerance":{"abs":2.0491061754012487e-14}},
+    {"name":"lower","value":0.9767137340644046,"tolerance":{"abs":9.767137340644045e-12}},
+    {"name":"upper","value":0.023286265935595386,"tolerance":{"abs":2.3286265935595384e-13}},
+    {"name":"below","value":0.9746646278890034,"tolerance":{"abs":9.746646278890034e-12}},
+    {"name":"atLeast","value":0.025335372110996613,"tolerance":{"abs":2.5335372110996613e-13}}
+   ]}
+ ]}

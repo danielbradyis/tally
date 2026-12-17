@@ -1,0 +1,6747 @@
+{
+ "version": "2026-11-08 trial 6",
+ "settings": {
+  "version": "Full session, 2026-11-08 trial 6",
+  "title": "Tally question trial",
+  "notice": "Thank you for trying Tally's questions. First choose the kind of study closest to your own, then answer as if you were planning it.\n\nAt the bottom of every screen you can comment, mark words that are unclear or confusing, and move on with Next anyway.",
+  "last": "Thank you, that is everything.\n\nPlease tap Save results and email the file, or tap Copy all and paste the text into an email.",
+  "email": "tally@oscail.app"
+ },
+ "about": "Tally question trial 6 (8 November 2026): the question order of ordered-words-v3 (walk 7), with the data-status question first, Daniel's four sections, and the 3Rs check shown both ways. Wording from the phrasing bank of 8 November. Words in braces come from the field's pack or from earlier answers.",
+ "sections": [
+  {
+   "id": "s1",
+   "title": "Your project",
+   "before": "Tell me about your project",
+   "opening": "Let's start light.",
+   "sub": "Tell me about your project.",
+   "done": "Your project is done."
+  },
+  {
+   "id": "s2",
+   "title": "What you want to find out",
+   "before": "What you want to find out",
+   "opening": "Now, what you want to find out.",
+   "done": "What you want to find out is done."
+  },
+  {
+   "id": "s3",
+   "title": "Organising the experiment",
+   "before": "How the work is laid out, and what it can show",
+   "opening": "Next, how the experiment is organised. This part ends with what your study can show.",
+   "done": "Organising the experiment is done."
+  },
+  {
+   "id": "s4",
+   "title": "Handling and blinding",
+   "before": "Who prepares, gives and measures, and who can tell which is which",
+   "opening": "Last part: who prepares, gives and measures, and who can tell which is which.",
+   "done": "Handling and blinding is done."
+  }
+ ],
+ "screens": [
+  {
+   "section": "s1",
+   "id": "g_data",
+   "type": "choice",
+   "text": "First: have you collected any results for this study yet?",
+   "options": [
+    {
+     "id": "plan",
+     "label": "No, I am planning it"
+    },
+    {
+     "id": "collected",
+     "label": "Yes, but I haven't looked at them yet"
+    },
+    {
+     "id": "seen",
+     "label": "Yes, and I have looked at them"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "o_org",
+   "type": "choice",
+   "text": "I work with …",
+   "options": [
+    {
+     "id": "pack",
+     "label": "{Subjects}"
+    },
+    {
+     "id": "other",
+     "label": "Something else",
+     "typein": "What do you work with?"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "o_sex",
+   "type": "choice",
+   "when": [
+    {
+     "f": "sexes"
+    }
+   ],
+   "text": "Great, with one sex of {subjects}?",
+   "options": [
+    {
+     "id": "both",
+     "label": "Both"
+    },
+    {
+     "id": "female",
+     "label": "Female only"
+    },
+    {
+     "id": "male",
+     "label": "Male only"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "topic": "which sex"
+  },
+  {
+   "section": "s1",
+   "id": "o_donor_sex",
+   "type": "choice",
+   "when": [
+    {
+     "f": "donor_sex"
+    }
+   ],
+   "text": "Do you know the sex of the {donor} these cells came from?",
+   "options": [
+    {
+     "id": "f",
+     "label": "Yes, female"
+    },
+    {
+     "id": "m",
+     "label": "Yes, male"
+    },
+    {
+     "id": "my",
+     "label": "Male, with the Y chromosome not checked"
+    },
+    {
+     "id": "both",
+     "label": "Yes, some of each"
+    },
+    {
+     "id": "no",
+     "label": "No, it is not known"
+    },
+    {
+     "id": "later",
+     "label": "Not yet: it will be determined"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "h_concept",
+   "type": "choice",
+   "when": [
+    {
+     "f": "consent"
+    }
+   ],
+   "text": "What does your study need to know about each {subject}?",
+   "options": [
+    {
+     "id": "sex",
+     "label": "Their sex"
+    },
+    {
+     "id": "gender",
+     "label": "Their gender"
+    },
+    {
+     "id": "both",
+     "label": "Both, asked as two questions"
+    },
+    {
+     "id": "none",
+     "label": "Neither",
+     "typein": "Why neither?"
+    }
+   ],
+   "more": "Sex and gender are different things. Every wording Tally offers asks them as separate questions. Ask only for what you will use."
+  },
+  {
+   "section": "s1",
+   "id": "h_age",
+   "type": "choice",
+   "when": [
+    {
+     "f": "consent"
+    },
+    {
+     "a": "h_concept",
+     "is": [
+      "sex",
+      "gender",
+      "both"
+     ]
+    }
+   ],
+   "text": "How old are the {subjects} who will answer?",
+   "options": [
+    {
+     "id": "adult",
+     "label": "16 or 17 and over"
+    },
+    {
+     "id": "teen",
+     "label": "About 11 to 15"
+    },
+    {
+     "id": "child",
+     "label": "Under about 11"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "h_form",
+   "type": "choice",
+   "when": [
+    {
+     "f": "consent"
+    },
+    {
+     "a": "h_concept",
+     "is": [
+      "sex",
+      "gender",
+      "both"
+     ]
+    }
+   ],
+   "text": "Which wording will your form use?",
+   "text_done": "Which wording did your form use?",
+   "lead": "Authorities disagree on these words, so each wording is shown with its source and with who objects to it. Tally takes no side. Use only the questions your study needs, and check the words against the source before you print them.",
+   "options": [
+    {
+     "id": "nasem",
+     "label": "The US National Academies two questions (2022)",
+     "note": "Sex: \"What sex were you assigned at birth, on your original birth certificate?\" Female; Male; (Don’t know); (Prefer not to answer). Gender: \"What is your current gender? [Mark only one]\" Female; Male; Transgender; \"[If respondent is AIAN:] Two-Spirit\"; \"I use a different term: [free text]\"; (Don’t know); (Prefer not to answer). The brackets are printed so in the source, which does not say in the pages read what they mean on a form people fill in themselves. Two-Spirit is offered only to American Indian or Alaska Native respondents, in automated collection where race is asked first. Source: NASEM 2022, Measuring Sex, Gender Identity, and Sexual Orientation, Recommendation 4 (Summary and chapter 6) (https://www.nationalacademies.org/read/26424/chapter/2; checked word for word on 11 November 2026). Who objects: The Sullivan review calls \"sex assigned at birth\" inaccurate, and since 2025 US federal agency forms that require sex \"shall not request gender identity\" (Executive Order 14168).",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "adult",
+        "nd"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gss",
+     "label": "The UK statistics standard for sex (9 October 2026)",
+     "note": "Sex: \"What was your sex at birth?\" with the line printed beside it \"By sex at birth we mean the sex that was recorded on your birth certificate.\" Female; Male. (The standard's other question, for sex as modified by a Gender Recognition Certificate, is not offered here; it says never to ask both.) Gender: no UK standard yet. The interim guidance (11 December 2024) recommends waiting for one; if you cannot wait, it lists the two census questions. England and Wales 2021, voluntary, 16 and over: \"Is the gender you identify with the same as your sex registered at birth?\" Yes; No, enter gender identity; Prefer not to say. Scotland 2022: \"Do you consider yourself to be trans, or have a trans history?\" No; Yes; Prefer not to say. Sex is asked first, with gender identity next to it, and the gender question is voluntary. Source: Government Statistical Service, sex harmonised standard, 9 October 2026, and gender identity data harmonisation guidance (interim), 11 December 2024 (https://analysisfunction.civilservice.gov.uk/policy-store/sex-harmonised-standard/ and https://analysisfunction.civilservice.gov.uk/policy-store/gender-identity-data-harmonisation-guidance; checked word for word on 11 November 2026). Who objects: TransActual and the Feminist Gender Equality Network say recording birth sex removes trans people's privacy and would deter people from taking part. The sex question is recommended so far only for forms filled in online by the person themselves, so say so if your form is on paper. ONS found some people misread the England and Wales gender question, and its figures are no longer accredited official statistics.",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "adult",
+        "nd"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sullivan",
+     "label": "The Sullivan review wording (UK, March 2025)",
+     "note": "Sex: \"What is your sex?\" Female, Male, with the guidance ‘This question is about your sex at birth’. Trans identification, as a separate question in this format: ‘Are you’ [or ‘Do you identify as’ or ‘Do you consider yourself to be’] ‘transgender’ [or ‘trans’]?’ With response options such as: Yes, Trans woman/Yes, Trans man/Yes, Non-binary/Yes, Other, please specify if you wish [open text]/ No/Don’t know/ Prefer not to say. The review says the sex question may be optional for some purposes, and that a way not to answer may not be appropriate for medical or safeguarding data. Source: Independent review of data, statistics and research on sex and gender (Sullivan), executive summary, recommendations 4 to 7 and 30, published 19 March 2025 (https://www.gov.uk/government/publications/independent-review-of-data-statistics-and-research-on-sex-and-gender/review-of-data-statistics-and-research-on-sex-and-gender-executive-summary; checked word for word on 11 November 2026). Who objects: TransActual and the Feminist Gender Equality Network say recording birth sex removes trans people's privacy, may breach human rights and data protection law, and would deter people from taking part. The review itself says \"it would be desirable to conduct question testing\" to settle on one form of the trans question.",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "adult",
+        "nd"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cso",
+     "label": "The Irish Census 2027 pilot wording",
+     "note": "Sex: \"What was your sex at birth?\" Male; Female, with the printed note \"A question on gender will follow\". Gender: \"What is your gender?\" with the printed note \"Gender may be the same or different to sex recorded at birth\". Man or boy; Woman or girl; \"Or please write in:\"; Prefer not to say. Source: Central Statistics Office, Census 2027 pilot household form (Census Pilot Night, 22 September 2024), questions 2 and 9 (https://www.cso.ie/en/media/csoie/census/censuspilotsurvey2027/Census_pilot_2024_Household_English_Form.pdf; checked word for word on 11 November 2026). Who objects: The Sullivan review says to avoid the word \"gender\" because it has several meanings. The final 2027 form was not found. The pilot's sex question has no \"prefer not to say\" (its gender question has one): whether yours does is your choice.",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "adult",
+        "nd"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "usfed",
+     "label": "The US federal form style (from 2025)",
+     "note": "The order sets the answers, not the question: agency forms that require sex \"shall list male or female, and shall not request gender identity\". The question CDC uses in its 2025 school survey: \"What is your sex?\" Female; Male. No gender question. Source: Executive Order 14168, section 3(e), 20 January 2025; CDC 2025 YRBS standard high school questionnaire, question 2 (https://www.whitehouse.gov/presidential-actions/2025/01/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal-government/ and https://www.cdc.gov/yrbs/media/pdf/2025/2025-YRBS-Standard-HS-Questionnaire508.pdf; checked word for word on 11 November 2026). Who objects: NASEM says a single question misses many transgender people. No evidence that this wording was tested was found, and whether it binds a grant holder's own form is not settled.",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "adult",
+        "nd"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lancet",
+     "label": "The journal style (The Lancet)",
+     "note": "No set words. The journal says: \"When ascertaining gender and sex, researchers should use a two-step process: (1) ask for gender identity allowing for multiple options and (2) if relevant to the research question, ask for sex assigned at birth.\" Source: The Lancet, Information for Authors, August 2026 (https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors.pdf; checked word for word on 11 November 2026). Who objects: NASEM, the UK statistics guidance and the Irish census ask sex first, and the Sullivan review calls \"sex assigned at birth\" inaccurate.",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "adult",
+        "nd"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hbsc",
+     "label": "The school health survey wording (HBSC 2022, optional part)",
+     "note": "Sex: \"What sex were you registered at birth?\" Male; Female. Then the printed line \"Identities of people are varied: some people identify themselves as boys, others as girls, and there are people who don’t feel represented by either boy or girl.\" and \"Please choose the option that best describes you.\": \"I identify myself as boy\"; \"I identify myself as girl\"; \"I identify myself as neither a boy nor a girl\"; \"I am not sure yet\"; \"I don’t understand the question\". Source: Health Behaviour in School-aged Children, birth-registered sex and gender identity optional package 2022, as shown by Költő, Excellence in Pediatrics, December 2022 (a presentation by the survey's authors; the questionnaire itself was not found) (https://ucg.ie/media/healthpromotionresearchcentre/hbscdocs/presentations/2022-Kolto-Health-sexual-&-gender-minority-youth-in-Ireland-EiP-Amsterdam-Dec.pdf; checked word for word on 11 November 2026). Who objects: No authority sets an age for a gender question, and NASEM says more research is needed for this age. The survey's own authors say the boy or girl question \"should be retained\" and anything added \"must be voluntary\" (Költő 2020).",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "teen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "yrbs",
+     "label": "The US school survey wording (YRBS 2025)",
+     "note": "Sex: \"What is your sex?\" Female; Male. Then: \"Some people describe themselves as transgender when their sex at birth does not match the way they think or feel about their gender. Are you transgender?\" No, I am not transgender; Yes, I am transgender; I am not sure if I am transgender; I do not know what this question is asking. Source: CDC, 2025 YRBS standard high school questionnaire, questions 2 and 63, and the 2025 YRBS data user's guide, September 2026 (https://www.cdc.gov/yrbs/media/pdf/2025/2025-YRBS-Standard-HS-Questionnaire508.pdf and https://www.cdc.gov/yrbs/files/2025/2025-YRBS-Data-Users-Guide-Final.pdf; checked word for word on 11 November 2026). Who objects: It is a survey for high school ages, and no authority sets an age for a gender question. STAT reported on 25 February 2025 that CDC \"will no longer process transgender identity data\" (a news report, not a CDC document), yet the question is in the September 2026 data user's guide.",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "teen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "boygirl_teen",
+     "label": "Sex only: \"Are you a boy or a girl?\" (HBSC)",
+     "note": "\"Are you a boy or a girl?\" No gender question. Source: Health Behaviour in School-aged Children, the question it has asked since 1983, in its mandatory questionnaire (Heinz, Költő and others 2023, Children 10: 1695) (https://pmc.ncbi.nlm.nih.gov/articles/PMC10605027/; checked word for word on 11 November 2026). Who objects: A blank answer must not be read as a statement about gender (Heinz and others 2023).",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "teen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "boygirl_child",
+     "label": "Sex only: \"Are you a boy or a girl?\" (HBSC)",
+     "note": "\"Are you a boy or a girl?\" No gender question. Source: Health Behaviour in School-aged Children, the question it has asked since 1983, in its mandatory questionnaire (Heinz, Költő and others 2023, Children 10: 1695) (https://pmc.ncbi.nlm.nih.gov/articles/PMC10605027/; checked word for word on 11 November 2026). Who objects: A blank answer must not be read as a statement about gender (Heinz and others 2023).",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "child"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "record",
+     "label": "Sex only, from the parent or the record",
+     "note": "The sex is taken from the parent or from the record. The child is not asked, and nothing is asked about gender. Source: Practice of the large child studies in the report, section 3 (an inference there, not a rule; no wording to check). Who objects: No source read sets this out as a rule. A parent or teacher is never asked to report a child's gender identity.",
+     "when": [
+      {
+       "a": "h_age",
+       "is": [
+        "child"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "own",
+     "label": "Our own wording",
+     "typein": "Which words?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet",
+     "label_done": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "h_seen",
+   "type": "choice",
+   "when": [
+    {
+     "f": "consent"
+    },
+    {
+     "a": "h_concept",
+     "is": [
+      "gender",
+      "both"
+     ]
+    },
+    {
+     "a": "h_age",
+     "is": [
+      "teen",
+      "child"
+     ]
+    }
+   ],
+   "text": "Who can see what a {subject} answers?",
+   "lead": "An answer about gender can out a young person: through a parent who sees the form, through staff, or through small numbers in one {holder}. Say at consent who will see the answers.",
+   "options": [
+    {
+     "id": "anon",
+     "label": "No one: no name on the form, filled in out of sight of others"
+    },
+    {
+     "id": "parent",
+     "label": "A parent or guardian"
+    },
+    {
+     "id": "staff",
+     "label": "Staff"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "o_line",
+   "type": "multi",
+   "when": [
+    {
+     "p": "line_options"
+    }
+   ],
+   "text": "{line_q}",
+   "options": "line_options",
+   "typein": "Something else: which?"
+  },
+  {
+   "section": "s1",
+   "id": "o_source",
+   "type": "choice",
+   "when": [
+    {
+     "p": "source_options"
+    }
+   ],
+   "text": "Where do the {subjects} come from?",
+   "options": "source_options",
+   "topic": "where the {subjects} come from"
+  },
+  {
+   "section": "s1",
+   "id": "o_reuse",
+   "type": "choice",
+   "when": [
+    {
+     "f": "reuse"
+    },
+    {
+     "a": "o_source",
+     "is": [
+      "have"
+     ]
+    }
+   ],
+   "text": "Were they used in another study first?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "dk",
+     "label": "I don't know"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "o_chosen",
+   "type": "choice",
+   "text": "How are the {subjects} in the study chosen?",
+   "options": [
+    {
+     "id": "all",
+     "label": "All the {subjects} there are"
+    },
+    {
+     "id": "random",
+     "label": "Picked at random from a larger number"
+    },
+    {
+     "id": "hand",
+     "label": "Picked by hand from a larger number"
+    },
+    {
+     "id": "free",
+     "label": "Whoever was free",
+     "when": [
+      {
+       "f": "consent"
+      }
+     ]
+    },
+    {
+     "id": "whole",
+     "label": "Whole {holders}, with every {subject} in them",
+     "when": [
+      {
+       "w": "holder"
+      }
+     ]
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "o_measures",
+   "type": "multi",
+   "text": "From each {subject}, what will you measure?",
+   "options": "measures",
+   "typein": "Something else: what is it called? (several: put a comma between them)"
+  },
+  {
+   "section": "s1",
+   "id": "o_kind",
+   "type": "choice",
+   "when": [
+    {
+     "c": "kind_unknown"
+    }
+   ],
+   "text": "Is {measure} …",
+   "options": [
+    {
+     "id": "number",
+     "label": "A number you read off"
+    },
+    {
+     "id": "count",
+     "label": "A count"
+    },
+    {
+     "id": "yesno",
+     "label": "A yes or no for each {subject}"
+    },
+    {
+     "id": "category",
+     "label": "A category (which type)"
+    },
+    {
+     "id": "score",
+     "label": "A score"
+    },
+    {
+     "id": "time",
+     "label": "A time until something happens"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "o_units",
+   "type": "multi",
+   "when": [
+    {
+     "c": "has_measure"
+    }
+   ],
+   "text": "Tally will write your readings like this. Tap any that should be written differently.",
+   "options": "chosen_measures",
+   "option_label": "{M}: {u}",
+   "extra": [
+    {
+     "id": "ok",
+     "label": "All of these are correct"
+    }
+   ],
+   "typein": "How should it be written?"
+  },
+  {
+   "section": "s1",
+   "id": "q_main",
+   "type": "choice",
+   "when": [
+    {
+     "c": "many_measures"
+    }
+   ],
+   "text": "If you could only choose one result from this study, which would it be?",
+   "options": "chosen_measures",
+   "option_label": "Changes in {m} only",
+   "extra": [
+    {
+     "id": "several",
+     "label": "I need more than one of them"
+    }
+   ],
+   "more": "Each extra main result makes every check a little stricter, so one main result gets the most from your {subjects}. The others are still measured and shown in full."
+  },
+  {
+   "section": "s1",
+   "id": "o_differs",
+   "type": "choice",
+   "text": "Will some of the {subjects} get something the others do not?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No, all are treated the same"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "topic": "whether some {subjects} get something"
+  },
+  {
+   "section": "s1",
+   "id": "o_form",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "What will they get?",
+   "options": "given_forms",
+   "extra": [
+    {
+     "id": "other",
+     "label": "Something else",
+     "typein": "What is it?"
+    }
+   ]
+  },
+  {
+   "section": "s1",
+   "id": "o_given",
+   "type": "text",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "What is it called?",
+   "placeholder": "Its name, as you say it",
+   "max": 60
+  },
+  {
+   "section": "s1",
+   "id": "o_vehicle",
+   "type": "choice",
+   "when": [
+    {
+     "c": "form_vehicle"
+    }
+   ],
+   "text": "What is {given} mixed or dissolved in?",
+   "options": [
+    {
+     "id": "food",
+     "label": "The food"
+    },
+    {
+     "id": "water",
+     "label": "The drinking water"
+    },
+    {
+     "id": "saline",
+     "label": "Saline"
+    },
+    {
+     "id": "other",
+     "label": "Something else",
+     "typein": "What is it?"
+    },
+    {
+     "id": "none",
+     "label": "Nothing, it is given on its own"
+    }
+   ],
+   "why": "The {subjects} without {given} should get the same thing it is mixed in, so that {given} is the only difference."
+  },
+  {
+   "section": "s1",
+   "id": "o_usual",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "What about the {subjects} that do not get {given}?",
+   "options": "usual_for_form",
+   "topic": "what the others get"
+  },
+  {
+   "section": "s1",
+   "id": "o_amounts",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Will some get {given} at different amounts, or other things as well?",
+   "options": [
+    {
+     "id": "one",
+     "label": "One amount of {given} only"
+    },
+    {
+     "id": "amounts",
+     "label": "Different amounts of {given}",
+     "typein": "Which amounts?"
+    },
+    {
+     "id": "others",
+     "label": "Other things as well",
+     "typein": "Which?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "more": "This trial works out two sides: with and without {given}. With more, the program asks about each one."
+  },
+  {
+   "section": "s1",
+   "id": "o_cross",
+   "type": "choice",
+   "when": [
+    {
+     "f": "crossover"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Could each {subject} have {given} at one time, and go without it at another?",
+   "options": [
+    {
+     "id": "both",
+     "label": "Yes, one after the other"
+    },
+    {
+     "id": "one",
+     "label": "No, each has one or the other"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "more": "When each {subject} has both, every {subject} is set against itself, so far fewer are needed. It works only if the effect wears off between the two times.",
+   "topic": "whether each has both"
+  },
+  {
+   "section": "s1",
+   "id": "o_elig",
+   "type": "multi",
+   "text": "Which {subjects} can take part?",
+   "options": [
+    {
+     "id": "age",
+     "label": "Only {subjects} of a set age"
+    },
+    {
+     "id": "healthy",
+     "label": "Only healthy {subjects}"
+    },
+    {
+     "id": "unused",
+     "label": "Only {subjects} not used in another study",
+     "when": [
+      {
+       "f": "reuse"
+      }
+     ]
+    },
+    {
+     "id": "agree",
+     "label": "Only those who agree to take part",
+     "when": [
+      {
+       "f": "consent"
+      }
+     ]
+    },
+    {
+     "id": "any",
+     "label": "Any {subject} can take part"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "typein": "Another rule: what is it?"
+  },
+  {
+   "section": "s1",
+   "id": "o_summary",
+   "type": "summary",
+   "build": "study",
+   "text": "This is how I interpret your project. Please read and check it is correct."
+  },
+  {
+   "section": "s1",
+   "id": "q_aim",
+   "type": "choice",
+   "text": "Which of these is your question?",
+   "options": "aim_options",
+   "extra": [
+    {
+     "id": "own",
+     "label": "In my own words",
+     "typein": "I want to know if …"
+    }
+   ]
+  },
+  {
+   "section": "s2",
+   "id": "q_both",
+   "type": "choice",
+   "when": [
+    {
+     "a": "q_main",
+     "is": [
+      "several"
+     ]
+    }
+   ],
+   "text": "If {given} changed one of these results but not the others, would you count that as an effect of {given}?",
+   "options": [
+    {
+     "id": "one",
+     "label": "Yes, one change is enough"
+    },
+    {
+     "id": "all",
+     "label": "No, only if they all change"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s2",
+   "id": "o_when",
+   "type": "choice",
+   "when": [
+    {
+     "c": "has_measure"
+    }
+   ],
+   "text": "How often is {measure} measured?",
+   "options": [
+    {
+     "id": "end",
+     "label": "Once, at the end"
+    },
+    {
+     "id": "startend",
+     "label": "At the start and at the end"
+    },
+    {
+     "id": "daily",
+     "label": "Every day"
+    },
+    {
+     "id": "weekly",
+     "label": "Every week"
+    },
+    {
+     "id": "logged",
+     "label": "All the time, logged by a machine",
+     "when": [
+      {
+       "c": "measure_auto"
+      }
+     ]
+    },
+    {
+     "id": "set",
+     "label": "At set times",
+     "typein": "Which times?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "topic": "when you measure"
+  },
+  {
+   "section": "s2",
+   "id": "o_length",
+   "type": "number",
+   "when": [
+    {
+     "f": "length"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "How long will the study run?",
+   "units": "length_units",
+   "nd": "Not decided yet",
+   "topic": "how long it runs",
+   "units_more": [
+    "minutes",
+    "hours",
+    "days",
+    "weeks",
+    "months",
+    "years"
+   ]
+  },
+  {
+   "section": "s2",
+   "id": "o_length_done",
+   "type": "number",
+   "when": [
+    {
+     "f": "length"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "How long did the study run?",
+   "units": "length_units",
+   "nd": "Not recorded",
+   "units_more": [
+    "minutes",
+    "hours",
+    "days",
+    "weeks",
+    "months",
+    "years"
+   ]
+  },
+  {
+   "section": "s2",
+   "id": "q_course",
+   "type": "choice",
+   "when": [
+    {
+     "c": "repeated"
+    }
+   ],
+   "text": "From the readings of {measure} over time, which answer do you want?",
+   "options": [
+    {
+     "id": "last",
+     "label": "The difference at the last reading",
+     "note": "Is {measure} different at the end, allowing for where each {subject} started? One clear answer."
+    },
+    {
+     "id": "speed",
+     "label": "How fast it changes",
+     "note": "Does {measure} rise or fall faster with {given}? Uses every reading."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s2",
+   "id": "q_allow",
+   "type": "multi",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "has_measure"
+    }
+   ],
+   "text": "Besides {given}, what else might change {measure}?",
+   "options": [
+    {
+     "id": "age",
+     "label": "Age"
+    },
+    {
+     "id": "sex",
+     "label": "Sex",
+     "when": [
+      {
+       "a": "o_sex",
+       "is": [
+        "both"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "origin",
+     "label": "Which {origin} they come from",
+     "when": [
+      {
+       "w": "origin"
+      }
+     ]
+    },
+    {
+     "id": "none",
+     "label": "Nothing I know of"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ],
+   "typein": "Something else: what?"
+  },
+  {
+   "section": "s2",
+   "id": "q_allow_age",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "allow_age"
+    }
+   ],
+   "text": "Will each {subject}'s age at the start be written down?",
+   "options": [
+    {
+     "id": "rec",
+     "label": "Yes, each one's age is written down"
+    },
+    {
+     "id": "same",
+     "label": "All will be the same age"
+    },
+    {
+     "id": "no",
+     "label": "No, ages will not be written down"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s2",
+   "id": "q_allow_other",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "allow_typed"
+    }
+   ],
+   "text": "How will {allow_other} be recorded for each {subject}?",
+   "options": [
+    {
+     "id": "num",
+     "label": "As a number"
+    },
+    {
+     "id": "kinds",
+     "label": "As one of a few kinds"
+    },
+    {
+     "id": "none",
+     "label": "It will not be recorded"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s2",
+   "id": "q_second",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Besides {given}, will anything else be different on purpose?",
+   "options": [
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "yes",
+     "label": "Yes",
+     "typein": "What?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "more": "This trial works out one thing given. With a second, the program asks how the two combine."
+  },
+  {
+   "section": "s2",
+   "id": "q_second_n",
+   "type": "number",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "q_second",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "How many versions of {second} will there be, counting none as one?",
+   "nd": "Not decided yet"
+  },
+  {
+   "section": "s2",
+   "id": "q_second_mix",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "q_second",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Will every combination of {given} and {second} be used?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, every combination"
+    },
+    {
+     "id": "no",
+     "label": "No, only some",
+     "typein": "Which?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s2",
+   "id": "q_sex",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_sex",
+     "is": [
+      "both"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Do you want to know whether {given} acts differently in females and males?",
+   "options": [
+    {
+     "id": "allow",
+     "label": "No, but take sex into account"
+    },
+    {
+     "id": "yes",
+     "label": "Yes, I would like to know"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ],
+   "more": "To see whether {given} acts differently in females and males, Tally compares the change in females with the change in males. That needs a difference about twice as large as the main question does, from the same {subjects}. Taking sex into account costs nothing."
+  },
+  {
+   "section": "s2",
+   "id": "q_line",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "several_lines"
+    }
+   ],
+   "text": "Do you want to know whether {given} acts differently {line_each}?",
+   "options": [
+    {
+     "id": "allow",
+     "label": "No, but take {line_all} into account"
+    },
+    {
+     "id": "yes",
+     "label": "Yes, I would like to know"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ],
+   "more": "Taking {line_all} into account costs nothing. Finding out whether {given} acts differently {line_each} needs more {subjects} than the main question does."
+  },
+  {
+   "section": "s2",
+   "id": "q_dir",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "has_measure"
+    }
+   ],
+   "text": "If {given} changes {measure}, which way could it go?",
+   "options": [
+    {
+     "id": "either",
+     "label": "It could go either way"
+    },
+    {
+     "id": "up",
+     "label": "Only up"
+    },
+    {
+     "id": "down",
+     "label": "Only down"
+    },
+    {
+     "id": "dk",
+     "label": "I don't know"
+    }
+   ]
+  },
+  {
+   "section": "s2",
+   "id": "q_summary",
+   "type": "summary",
+   "build": "question",
+   "text": "This is how I interpret your question. Please read and check it is correct."
+  },
+  {
+   "section": "s3",
+   "id": "r_order",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_cross",
+     "is": [
+      "both"
+     ]
+    }
+   ],
+   "text": "Tally will draw at random which {subjects} have {given} first. Correct?",
+   "options": [
+    {
+     "id": "tally",
+     "label": "Correct"
+    },
+    {
+     "id": "me",
+     "label": "We would rather choose ourselves"
+    }
+   ],
+   "why": "Half start with {given} and half without, so the order cannot explain the result."
+  },
+  {
+   "section": "s3",
+   "id": "o_together",
+   "type": "choice",
+   "when": [
+    {
+     "f": "housing",
+     "is": "choice"
+    }
+   ],
+   "text": "Will the {subjects} live alone or together?",
+   "options": [
+    {
+     "id": "alone",
+     "label": "Alone"
+    },
+    {
+     "id": "together",
+     "label": "Together"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "topic": "whether they are together",
+   "more": "{social_why} {social_more}"
+  },
+  {
+   "section": "s3",
+   "id": "o_alone_why",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_together",
+     "is": [
+      "alone"
+     ]
+    },
+    {
+     "f": "social"
+    }
+   ],
+   "text": "Why will each {subject} live alone?",
+   "options": [
+    {
+     "id": "fight",
+     "label": "They fight when kept together"
+    },
+    {
+     "id": "measure",
+     "label": "The measure needs it, such as what each one eats"
+    },
+    {
+     "id": "licence",
+     "label": "The licence requires it"
+    },
+    {
+     "id": "other",
+     "label": "Something else",
+     "typein": "What?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "o_per_holder",
+   "type": "number",
+   "when": [
+    {
+     "c": "together"
+    }
+   ],
+   "text": "Do you know how many {subjects} will share a {holder}?",
+   "nd": "Not known"
+  },
+  {
+   "section": "s3",
+   "id": "s_same",
+   "type": "choice",
+   "when": [
+    {
+     "c": "together"
+    },
+    {
+     "w": "same_conditions"
+    }
+   ],
+   "text": "Every {holder} has the same {same_conditions}. Correct?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Correct"
+    },
+    {
+     "id": "no",
+     "label": "No, some differ",
+     "typein": "What differs?"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_diff",
+   "type": "choice",
+   "when": [
+    {
+     "c": "together"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Apart from {given}, will the {holders} differ in anything else on purpose?",
+   "options": [
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "yes",
+     "label": "Yes",
+     "typein": "What?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "o_reach",
+   "type": "choice",
+   "when": [
+    {
+     "c": "reach_asked"
+    }
+   ],
+   "text": "Will each {subject} get its own portion of {given}, or will the {subjects} in a {holder} share one portion?",
+   "options": [
+    {
+     "id": "shared",
+     "label": "The {subjects} in a {holder} share it"
+    },
+    {
+     "id": "each",
+     "label": "Each {subject} gets its own portion"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "topic": "how {given} reaches them"
+  },
+  {
+   "section": "s3",
+   "id": "s_sample",
+   "type": "multi",
+   "when": [
+    {
+     "c": "has_measure"
+    }
+   ],
+   "text": "Which of these are read from a sample taken from the {subject}, such as {sample_eg}?",
+   "options": "chosen_measures",
+   "option_label": "{M}",
+   "extra": [
+    {
+     "id": "none",
+     "label": "None: each is read on the whole {subject}"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_pool_any",
+   "type": "choice",
+   "when": [
+    {
+     "c": "has_measure"
+    }
+   ],
+   "text": "Is any reading taken from several {subjects} or samples put together?",
+   "options": [
+    {
+     "id": "no",
+     "label": "No, each reading is from one {subject}"
+    },
+    {
+     "id": "yes",
+     "label": "Yes, some are put together"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_pool_which",
+   "type": "multi",
+   "when": [
+    {
+     "a": "s_pool_any",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "many_measures"
+    }
+   ],
+   "text": "Which ones are put together?",
+   "options": "chosen_measures",
+   "option_label": "{M}"
+  },
+  {
+   "section": "s3",
+   "id": "s_pool_n",
+   "type": "number",
+   "when": [
+    {
+     "a": "s_pool_any",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "How many {subjects} or samples go into one pooled reading?",
+   "nd": "Not decided yet"
+  },
+  {
+   "section": "s3",
+   "id": "s_pool_per",
+   "type": "number",
+   "when": [
+    {
+     "a": "s_pool_any",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "together"
+    }
+   ],
+   "text": "How many pooled readings come from each {holder}?",
+   "nd": "Not decided yet"
+  },
+  {
+   "section": "s3",
+   "id": "s_repeat_any",
+   "type": "choice",
+   "when": [
+    {
+     "c": "has_measure"
+    }
+   ],
+   "text": "Do you read any of them more than once at one go, for example in duplicate?",
+   "options": [
+    {
+     "id": "no",
+     "label": "No, one reading each"
+    },
+    {
+     "id": "yes",
+     "label": "Yes, some of them"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_repeat_which",
+   "type": "multi",
+   "when": [
+    {
+     "a": "s_repeat_any",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "many_measures"
+    }
+   ],
+   "text": "Which ones are read more than once?",
+   "options": "chosen_measures",
+   "option_label": "{M}"
+  },
+  {
+   "section": "s3",
+   "id": "s_repeat_n",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_repeat_any",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "How many readings do you take at one go?",
+   "options": [
+    {
+     "id": "two",
+     "label": "Two (in duplicate)"
+    },
+    {
+     "id": "three",
+     "label": "Three (in triplicate)"
+    },
+    {
+     "id": "more",
+     "label": "More",
+     "typein": "How many?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_parent",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "f": "origin"
+    }
+   ],
+   "text": "Do the {subjects} you measure get {given} themselves?",
+   "options": [
+    {
+     "id": "self",
+     "label": "Yes, they get it themselves"
+    },
+    {
+     "id": "mother",
+     "label": "No, their mother gets it"
+    },
+    {
+     "id": "father",
+     "label": "No, their father gets it"
+    },
+    {
+     "id": "both",
+     "label": "No, both parents get it"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_parent_n",
+   "type": "number",
+   "when": [
+    {
+     "a": "s_parent",
+     "is": [
+      "mother",
+      "father",
+      "both"
+     ]
+    }
+   ],
+   "text": "How many {parents} will get {given}?",
+   "nd": "Not decided yet",
+   "more": "The {subjects} with the same parents share what their parents were given, so Tally counts the parents, not the {subjects}."
+  },
+  {
+   "section": "s3",
+   "id": "s_groupmeas",
+   "type": "choice",
+   "when": [
+    {
+     "c": "together"
+    },
+    {
+     "c": "has_measure"
+    }
+   ],
+   "text": "Is {measure} taken for each {subject}, or for the whole {holder}?",
+   "options": [
+    {
+     "id": "each",
+     "label": "For each {subject}"
+    },
+    {
+     "id": "whole",
+     "label": "For the whole {holder} together"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_holders",
+   "type": "number",
+   "when": [
+    {
+     "c": "together"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "At most, how many {holders} could you use?",
+   "nd": "Not sure yet"
+  },
+  {
+   "section": "s3",
+   "id": "s_each",
+   "type": "nod",
+   "when": [
+    {
+     "c": "one_per_holder"
+    }
+   ],
+   "text": "So each {subject} has a {holder} of its own. Correct?",
+   "change": "s_holders"
+  },
+  {
+   "section": "s3",
+   "id": "s_amount",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Will every {subject} on {given} get the same amount of it?",
+   "options": [
+    {
+     "id": "same",
+     "label": "Yes, the same amount"
+    },
+    {
+     "id": "differs",
+     "label": "No, it differs between {subjects}",
+     "typein": "How?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_amount_who",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_amount",
+     "is": [
+      "differs"
+     ]
+    }
+   ],
+   "text": "Who decides how much of {given} each {subject} gets?",
+   "options": [
+    {
+     "id": "self",
+     "label": "The {subjects} take what they take"
+    },
+    {
+     "id": "rule",
+     "label": "We set it by a rule, such as body weight"
+    },
+    {
+     "id": "purpose",
+     "label": "We give different amounts on purpose"
+    },
+    {
+     "id": "judge",
+     "label": "We decide for each one as we go"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_amount_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "Did every {subject} on {given} get the same amount of it?",
+   "options": [
+    {
+     "id": "same",
+     "label": "Yes, the same amount"
+    },
+    {
+     "id": "differs",
+     "label": "No, it differed between {subjects}"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_whenday",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "When in the day will the {subjects} get {given}?",
+   "options": [
+    {
+     "id": "all",
+     "label": "All day and night"
+    },
+    {
+     "id": "set",
+     "label": "At a set time each day"
+    },
+    {
+     "id": "once",
+     "label": "Only once"
+    },
+    {
+     "id": "varies",
+     "label": "At different times on different days"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_whenday_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "When in the day did the {subjects} get {given}?",
+   "options": [
+    {
+     "id": "all",
+     "label": "All day and night"
+    },
+    {
+     "id": "set",
+     "label": "At a set time each day"
+    },
+    {
+     "id": "once",
+     "label": "Only once"
+    },
+    {
+     "id": "varies",
+     "label": "At different times on different days"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_place",
+   "type": "choice",
+   "when": [
+    {
+     "w": "place"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "How many {places} will the {subjects} be kept in?",
+   "options": [
+    {
+     "id": "one",
+     "label": "One {place}"
+    },
+    {
+     "id": "more",
+     "label": "More than one",
+     "typein": "How many {places}?"
+    },
+    {
+     "id": "own",
+     "label": "{Given} needs a {place} of its own, for example a temperature or light setting"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_place_n",
+   "type": "form",
+   "when": [
+    {
+     "w": "place"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_place",
+     "is": [
+      "own"
+     ]
+    },
+    {
+     "c": "two_sides"
+    }
+   ],
+   "text": "How many {places} will there be?",
+   "fields": [
+    {
+     "id": "with",
+     "label": "With {given}",
+     "kind": "number"
+    },
+    {
+     "id": "without",
+     "label": "Without {given}",
+     "kind": "number"
+    }
+   ],
+   "whole": true,
+   "nd": "Not decided yet"
+  },
+  {
+   "section": "s3",
+   "id": "x_s_place",
+   "type": "choice",
+   "when": [
+    {
+     "w": "place"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_place",
+     "is": [
+      "own"
+     ]
+    },
+    {
+     "c": "place_one_side"
+    }
+   ],
+   "text": "Then the {place} and {given} cannot be told apart.",
+   "lead": "Any difference could come from the {place} itself. The way round it: repeat the study, moving {given} to a different {place} for every repeat. Each repeat then has both, so they can be compared fairly.",
+   "options": [
+    {
+     "id": "fix",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "We cannot do that",
+     "note": "Then Tally cannot give a fair comparison of {given}. Your readings can still be described in full."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_place_done",
+   "type": "choice",
+   "when": [
+    {
+     "w": "place"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Were there {subjects} with and without {given} in every {place}?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, both in every {place}"
+    },
+    {
+     "id": "no",
+     "label": "No, each {place} had only one"
+    },
+    {
+     "id": "one",
+     "label": "There was only one {place}"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_place_n_done",
+   "type": "form",
+   "when": [
+    {
+     "w": "place"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_place_done",
+     "is": [
+      "no"
+     ]
+    },
+    {
+     "c": "two_sides"
+    }
+   ],
+   "text": "How many {places} were there?",
+   "fields": [
+    {
+     "id": "with",
+     "label": "With {given}",
+     "kind": "number"
+    },
+    {
+     "id": "without",
+     "label": "Without {given}",
+     "kind": "number"
+    }
+   ],
+   "whole": true,
+   "nd": "Not sure"
+  },
+  {
+   "section": "s3",
+   "id": "s_runs",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "not_cross"
+    }
+   ],
+   "text": "Will you do the whole experiment once, or repeat it on separate occasions?",
+   "options": [
+    {
+     "id": "once",
+     "label": "Once"
+    },
+    {
+     "id": "more",
+     "label": "Repeat it",
+     "typein": "How many times in all?"
+    },
+    {
+     "id": "own",
+     "label": "{Given} needs a repeat of its own"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "x_s_runs",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "not_cross"
+    },
+    {
+     "a": "s_runs",
+     "is": [
+      "own"
+     ]
+    }
+   ],
+   "text": "Then the repeat and {given} cannot be told apart.",
+   "lead": "Anything that differed between repeats, such as the day or the person, could explain the result. Put {subjects} with and without {given} in every repeat, so each repeat compares them.",
+   "options": [
+    {
+     "id": "fix",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "We cannot do that",
+     "note": "Then Tally cannot give a fair comparison of {given}. Your readings can still be described in full."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_runs_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Was the experiment done once, or repeated?",
+   "options": [
+    {
+     "id": "once",
+     "label": "Once"
+    },
+    {
+     "id": "both",
+     "label": "Repeated, with and without {given} in every repeat"
+    },
+    {
+     "id": "split",
+     "label": "Repeated, but not with both in every repeat"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_delivery",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_source",
+     "is": [
+      "buy"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Will they come in one delivery, or more than one?",
+   "options": [
+    {
+     "id": "one",
+     "label": "One delivery"
+    },
+    {
+     "id": "more",
+     "label": "More than one delivery",
+     "typein": "How many?"
+    },
+    {
+     "id": "own",
+     "label": "{Given} needs a delivery of its own"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "x_s_delivery",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_source",
+     "is": [
+      "buy"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_delivery",
+     "is": [
+      "own"
+     ]
+    }
+   ],
+   "text": "Then the delivery and {given} cannot be told apart.",
+   "lead": "{Subjects} from different deliveries can differ. Share every delivery between {subjects} with and without {given}.",
+   "options": [
+    {
+     "id": "fix",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "We cannot do that",
+     "note": "Then Tally cannot give a fair comparison of {given}. Your readings can still be described in full."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_delivery_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_source",
+     "is": [
+      "buy"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Were there {subjects} with and without {given} in every delivery?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, both in every delivery"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "one",
+     "label": "There was only one delivery"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_start",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Will all the {subjects} start on the same day?",
+   "options": [
+    {
+     "id": "same",
+     "label": "Yes, the same day"
+    },
+    {
+     "id": "several",
+     "label": "No, over several days",
+     "typein": "How many days?"
+    },
+    {
+     "id": "own",
+     "label": "{Given} needs a start day of its own"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "x_s_start",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_start",
+     "is": [
+      "own"
+     ]
+    }
+   ],
+   "text": "Then the start day and {given} cannot be told apart.",
+   "lead": "Anything that differed between start days, such as a fresh batch, could explain the result. Start some {subjects} with and some without {given} on every start day.",
+   "options": [
+    {
+     "id": "fix",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "We cannot do that",
+     "note": "Then Tally cannot give a fair comparison of {given}. Your readings can still be described in full."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_start_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Were there {subjects} with and without {given} on every start day?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, both on every start day"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "one",
+     "label": "All started on one day"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "o_who",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Who will do the measuring?",
+   "options": [
+    {
+     "id": "me",
+     "label": "Me"
+    },
+    {
+     "id": "other",
+     "label": "One other person"
+    },
+    {
+     "id": "part",
+     "label": "Several of us, each measuring some of the {subjects}"
+    },
+    {
+     "id": "all",
+     "label": "Several of us, each measuring every {subject}"
+    },
+    {
+     "id": "self_online",
+     "label": "They answer it themselves, online",
+     "when": [
+      {
+       "f": "consent"
+      }
+     ]
+    },
+    {
+     "id": "paper",
+     "label": "They answer it on paper, with one of us there",
+     "when": [
+      {
+       "f": "consent"
+      }
+     ]
+    },
+    {
+     "id": "ask",
+     "label": "One of us asks them",
+     "when": [
+      {
+       "f": "consent"
+      }
+     ]
+    },
+    {
+     "id": "own",
+     "label": "One person measures the {subjects} on {given}, another the rest",
+     "when": [
+      {
+       "a": "o_differs",
+       "is": [
+        "yes"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "x_o_who",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_who",
+     "is": [
+      "own"
+     ]
+    }
+   ],
+   "text": "Then the person and {given} cannot be told apart.",
+   "lead": "Two people read slightly differently. Have each person measure some {subjects} with and some without {given}.",
+   "options": [
+    {
+     "id": "fix",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "We cannot do that",
+     "note": "Then Tally cannot give a fair comparison of {given}. Your readings can still be described in full."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "o_who_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "Who did the measuring?",
+   "options": [
+    {
+     "id": "me",
+     "label": "Me"
+    },
+    {
+     "id": "other",
+     "label": "One other person"
+    },
+    {
+     "id": "part",
+     "label": "Several of us, each measuring some of the {subjects}"
+    },
+    {
+     "id": "all",
+     "label": "Several of us, each measuring every {subject}"
+    },
+    {
+     "id": "self_online",
+     "label": "They answered it themselves, online",
+     "when": [
+      {
+       "f": "consent"
+      }
+     ]
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_meas_split",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "a": "o_who_done",
+     "is": [
+      "part"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Did each person measure {subjects} with and without {given}?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_interim",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Will you look at the results before every {subject} is measured?",
+   "options": [
+    {
+     "id": "no",
+     "label": "No, only at the end"
+    },
+    {
+     "id": "yes",
+     "label": "Yes, part way through"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "o_earlier",
+   "type": "choice",
+   "when": [
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Have you or your lab measured {measure} in {subjects} like these before?",
+   "options": [
+    {
+     "id": "have",
+     "label": "Yes, and I have the numbers"
+    },
+    {
+     "id": "nohave",
+     "label": "Yes, but I don't have the numbers to hand"
+    },
+    {
+     "id": "paper",
+     "label": "No, but a paper has them"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "dk",
+     "label": "I don't know"
+    }
+   ],
+   "why": "Earlier numbers show how much {measure} usually varies from one {subject} to the next. Tally uses that to work out how many {subjects} the study needs. You do not need any."
+  },
+  {
+   "section": "s3",
+   "id": "s_e_mean",
+   "type": "number",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_earlier",
+     "is": [
+      "have",
+      "paper"
+     ]
+    }
+   ],
+   "text": "In those earlier numbers, what was the average {measure}?",
+   "unit_from": "measure",
+   "nd": "I need to look it up"
+  },
+  {
+   "section": "s3",
+   "id": "s_e_pm",
+   "type": "number",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_earlier",
+     "is": [
+      "have",
+      "paper"
+     ]
+    }
+   ],
+   "text": "And the ± beside that average?",
+   "unit_from": "measure",
+   "nd": "There is no ±"
+  },
+  {
+   "section": "s3",
+   "id": "s_e_pmkind",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_earlier",
+     "is": [
+      "have",
+      "paper"
+     ]
+    }
+   ],
+   "text": "Is that ± marked SD, or SE (SEM)?",
+   "options": [
+    {
+     "id": "sd",
+     "label": "SD"
+    },
+    {
+     "id": "se",
+     "label": "SE or SEM"
+    },
+    {
+     "id": "none",
+     "label": "It is not marked"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_e_n",
+   "type": "number",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_earlier",
+     "is": [
+      "have",
+      "paper"
+     ]
+    }
+   ],
+   "text": "From how many {subjects}?",
+   "nd": "It does not say"
+  },
+  {
+   "section": "s3",
+   "id": "s_low",
+   "type": "number",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_earlier",
+     "is": [
+      "nohave",
+      "no",
+      "dk"
+     ]
+    }
+   ],
+   "text": "In {subjects} like these, what is the lowest {measure} you usually see?",
+   "unit_from": "measure",
+   "nd": "I don't know"
+  },
+  {
+   "section": "s3",
+   "id": "s_high",
+   "type": "number",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_earlier",
+     "is": [
+      "nohave",
+      "no",
+      "dk"
+     ]
+    }
+   ],
+   "text": "And the highest?",
+   "unit_from": "measure",
+   "nd": "I don't know"
+  },
+  {
+   "section": "s3",
+   "id": "o_about",
+   "type": "form",
+   "text": "How many {subjects} are in the study?",
+   "fields": [
+    {
+     "id": "n",
+     "label": "How many in all",
+     "kind": "number"
+    },
+    {
+     "id": "nf",
+     "label": "How many female",
+     "kind": "number",
+     "when": [
+      {
+       "a": "o_sex",
+       "is": [
+        "both"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nm",
+     "label": "How many male",
+     "kind": "number",
+     "when": [
+      {
+       "a": "o_sex",
+       "is": [
+        "both"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "related",
+     "label": "Which {origins} do they come from?",
+     "kind": "pills",
+     "options": "related_options",
+     "when": [
+      {
+       "f": "origin"
+      },
+      {
+       "p": "related_options"
+      }
+     ]
+    },
+    {
+     "id": "related_known",
+     "label": "Do you know which {origin} each {subject} is from?",
+     "kind": "pills",
+     "options": "related_known_options",
+     "when": [
+      {
+       "f": "origin"
+      },
+      {
+       "fv": "related",
+       "is": [
+        "several",
+        "same",
+        "some"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "o_limit",
+   "type": "choice",
+   "when": [
+    {
+     "c": "has_n"
+    },
+    {
+     "c": "n_small"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "{n} {subjects} is the most available for this study. Correct?",
+   "options": [
+    {
+     "id": "all",
+     "label": "Yes, that is all"
+    },
+    {
+     "id": "more",
+     "label": "No, I could get more"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "o_limit_big",
+   "type": "choice",
+   "when": [
+    {
+     "c": "has_n"
+    },
+    {
+     "c": "n_large"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "{n} {subjects} is a large study. Is that the number you plan to use, or the most you could get?",
+   "options": [
+    {
+     "id": "plan",
+     "label": "The number I plan to use"
+    },
+    {
+     "id": "max",
+     "label": "The most I could get"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure yet"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "r_smallest",
+   "type": "number",
+   "when": [
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "What is the smallest change in {measure} that would matter to you?",
+   "unit_from": "measure",
+   "nd": "Not sure",
+   "more": "Tally sets the study up to find a change of this size. A smaller change would not be worth finding."
+  },
+  {
+   "section": "s3",
+   "id": "o_split",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "not_cross"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Half the {pickwhat} get {given} and half do not. Correct?",
+   "options": [
+    {
+     "id": "half",
+     "label": "Correct"
+    },
+    {
+     "id": "other",
+     "label": "No, a different split",
+     "typein": "How many get {given}?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "topic": "how many get {given}"
+  },
+  {
+   "section": "s3",
+   "id": "s_drop",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "How many {subjects} might you lose before the end?",
+   "options": [
+    {
+     "id": "none",
+     "label": "None expected"
+    },
+    {
+     "id": "some",
+     "label": "A number I expect to lose",
+     "typein": "How many?"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s3",
+   "id": "s_picture",
+   "type": "picture",
+   "text": "Here is your study."
+  },
+  {
+   "section": "s3",
+   "id": "r_number",
+   "type": "number_can_do",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "What your study can show"
+  },
+  {
+   "section": "s4",
+   "id": "s_prep",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Will you prepare the {given} yourselves?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, we prepare it"
+    },
+    {
+     "id": "no",
+     "label": "No, it comes ready to use"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_prep_who",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "s_prep",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Who will prepare it?",
+   "options": [
+    {
+     "id": "me",
+     "label": "Me"
+    },
+    {
+     "id": "else",
+     "label": "Someone else"
+    },
+    {
+     "id": "both",
+     "label": "Both of us"
+    },
+    {
+     "id": "turns",
+     "label": "Several of us, in turns"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_prep_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "Who prepared the {given}?",
+   "options": [
+    {
+     "id": "me",
+     "label": "Me"
+    },
+    {
+     "id": "else",
+     "label": "Someone else"
+    },
+    {
+     "id": "both",
+     "label": "Both of us"
+    },
+    {
+     "id": "ready",
+     "label": "It came ready to use"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_lot",
+   "type": "choice",
+   "when": [
+    {
+     "c": "form_made"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "s_prep",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "How is the {given} made?",
+   "options": [
+    {
+     "id": "once",
+     "label": "In one lot for the whole study"
+    },
+    {
+     "id": "week",
+     "label": "A new lot every week"
+    },
+    {
+     "id": "day",
+     "label": "A new lot every day"
+    },
+    {
+     "id": "own",
+     "label": "Each {holder} needs a lot of its own"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "x_s_lot",
+   "type": "choice",
+   "when": [
+    {
+     "c": "form_made"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "s_prep",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_lot",
+     "is": [
+      "own"
+     ]
+    }
+   ],
+   "text": "Then each {holder} has a lot of its own.",
+   "lead": "A poor lot then affects a whole {holder}. That is fair when several {holders} on each side are compared, {holder} with {holder}. With one {holder} on a side, a poor lot looks like an effect. The way round it: make one lot at a time and share it out to every {holder} on {given}.",
+   "options": [
+    {
+     "id": "fix",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "We cannot do that",
+     "note": "Then Tally compares {given} {holder} with {holder}, and needs at least two on each side. With fewer, Tally cannot give a fair comparison of {given}. Your readings can still be described in full."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_lot2",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_lot",
+     "is": [
+      "week"
+     ]
+    }
+   ],
+   "text": "Are all the {subjects} on {given} fed from the same lot every week?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, one lot for all of them"
+    },
+    {
+     "id": "no",
+     "label": "No, a separate lot for each {holder}"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_lot2d",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_lot",
+     "is": [
+      "day"
+     ]
+    }
+   ],
+   "text": "Are all the {subjects} on {given} fed from the same lot every day?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, one lot for all of them"
+    },
+    {
+     "id": "no",
+     "label": "No, a separate lot for each {holder}"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_batch",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "s_prep",
+     "is": [
+      "no"
+     ]
+    }
+   ],
+   "text": "Will all the {given} come from one batch?",
+   "options": [
+    {
+     "id": "one",
+     "label": "Yes, one batch"
+    },
+    {
+     "id": "more",
+     "label": "No, more than one"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_lot_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "Did all the {subjects} on {given} have it from the same lot or batch?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, the same one"
+    },
+    {
+     "id": "no",
+     "label": "No, it changed during the study"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_live",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "f": "consent",
+     "is": false
+    },
+    {
+     "a": "o_form",
+     "is": [
+      "food",
+      "mixed",
+      "pill",
+      "inj",
+      "drug",
+      "leaf",
+      "added",
+      "other"
+     ]
+    }
+   ],
+   "text": "Is the {given} alive, such as bacteria, yeast or cells?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, it is alive"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_live_start",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_live",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Where does each preparation start?",
+   "options": [
+    {
+     "id": "fresh",
+     "label": "A fresh streak from the frozen stock"
+    },
+    {
+     "id": "old",
+     "label": "An older plate or culture kept in the fridge"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_live_same",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_live",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "If the other {subjects} get a different strain, is it prepared on the same day by the same person?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, the same day and the same person"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "na",
+     "label": "The others get no strain"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_live_grow",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_live",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Is each culture grown to a set density, or for a set time?",
+   "options": [
+    {
+     "id": "density",
+     "label": "To a set density"
+    },
+    {
+     "id": "time",
+     "label": "For a set time"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_live_check",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_live",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Will you check each dose, for example by counting colonies on a plate?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_live_new",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_live",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_runs",
+     "is": [
+      "more"
+     ]
+    }
+   ],
+   "text": "For every repeat, will you start a new preparation from the frozen stock?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, a new preparation for every repeat"
+    },
+    {
+     "id": "no",
+     "label": "No, we reuse one culture"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_giver",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "And who will give the {given}?",
+   "options": [
+    {
+     "id": "me",
+     "label": "Me"
+    },
+    {
+     "id": "else",
+     "label": "Someone else"
+    },
+    {
+     "id": "both",
+     "label": "Both of us"
+    },
+    {
+     "id": "neither",
+     "label": "Neither of us"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_giver_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "Who gave the {given}?",
+   "options": [
+    {
+     "id": "me",
+     "label": "Me"
+    },
+    {
+     "id": "else",
+     "label": "Someone else"
+    },
+    {
+     "id": "both",
+     "label": "Both of us"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_mday",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "When you measure {measure}, will all the {subjects} be done on the same day?",
+   "options": [
+    {
+     "id": "same",
+     "label": "Yes, all on the same day"
+    },
+    {
+     "id": "several",
+     "label": "No, over several days",
+     "typein": "How many days?"
+    },
+    {
+     "id": "own",
+     "label": "{Given} needs a measuring day of its own"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "x_s_mday",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_mday",
+     "is": [
+      "own"
+     ]
+    }
+   ],
+   "text": "Then the measuring day and {given} cannot be told apart.",
+   "lead": "Readings can drift from one day to the next. Measure some {subjects} with and some without {given} on every day.",
+   "options": [
+    {
+     "id": "fix",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "We cannot do that",
+     "note": "Then Tally cannot give a fair comparison of {given}. Your readings can still be described in full."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_mday_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Were {subjects} with and without {given} measured on every day?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "one",
+     "label": "All were measured on one day"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_mtime",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Will you measure them all at about the same time of day?",
+   "options": [
+    {
+     "id": "same",
+     "label": "Yes, at about the same time"
+    },
+    {
+     "id": "several",
+     "label": "No, at different times of day"
+    },
+    {
+     "id": "own",
+     "label": "{Given} needs a time of day of its own"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "x_s_mtime",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_mtime",
+     "is": [
+      "own"
+     ]
+    }
+   ],
+   "text": "Then the time of day and {given} cannot be told apart.",
+   "lead": "Many readings change through the day. Measure some {subjects} with and some without {given} in every part of the day.",
+   "options": [
+    {
+     "id": "fix",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "We cannot do that",
+     "note": "Then Tally cannot give a fair comparison of {given}. Your readings can still be described in full."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_mtime_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Were {subjects} with and without {given} measured at the same times of day?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_mplace",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Where will you measure the {subjects}?",
+   "options": [
+    {
+     "id": "one",
+     "label": "All in the same place"
+    },
+    {
+     "id": "more",
+     "label": "In more than one place"
+    },
+    {
+     "id": "online",
+     "label": "Online, wherever they are",
+     "when": [
+      {
+       "f": "consent"
+      }
+     ]
+    },
+    {
+     "id": "own",
+     "label": "{Given} needs a measuring place of its own"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "x_s_mplace",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "s_mplace",
+     "is": [
+      "own"
+     ]
+    }
+   ],
+   "text": "Then the measuring place and {given} cannot be told apart.",
+   "lead": "Places differ in light, noise and equipment. Measure some {subjects} with and some without {given} in every place.",
+   "options": [
+    {
+     "id": "fix",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "We cannot do that",
+     "note": "Then Tally cannot give a fair comparison of {given}. Your readings can still be described in full."
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_mplace_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Were {subjects} with and without {given} measured in every place?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "one",
+     "label": "All were measured in one place"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_morder",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Tally will set a random order for measuring the {subjects}, so those on {given} are not always first. Correct?",
+   "options": [
+    {
+     "id": "tally",
+     "label": "Correct"
+    },
+    {
+     "id": "own",
+     "label": "We will set the order ourselves"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_morder_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "In what order were the {subjects} measured?",
+   "options": [
+    {
+     "id": "random",
+     "label": "In a random order"
+    },
+    {
+     "id": "set",
+     "label": "In a set order, such as {holder} by {holder}"
+    },
+    {
+     "id": "none",
+     "label": "In no set order"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_pick",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "not_cross"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Tally will draw at random which {pickwhat} get {given}. Correct?",
+   "options": [
+    {
+     "id": "tally",
+     "label": "Correct"
+    },
+    {
+     "id": "me",
+     "label": "We would rather choose ourselves"
+    }
+   ],
+   "why": "One bias people don't notice is choosing {pick_bias} for {given}. Picking at random rules it out."
+  },
+  {
+   "section": "s4",
+   "id": "r_pick_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "How was it decided which {pickwhat} got {given}?",
+   "options": [
+    {
+     "id": "random",
+     "label": "At random, by drawing or by a computer"
+    },
+    {
+     "id": "chose",
+     "label": "We chose them"
+    },
+    {
+     "id": "set",
+     "label": "It was set by something else, such as where they were"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_conceal",
+   "type": "choice",
+   "when": [
+    {
+     "a": "r_pick",
+     "is": [
+      "tally"
+     ]
+    }
+   ],
+   "text": "When the {subjects} are set up, will the person doing it see in advance which will get {given}?",
+   "options": [
+    {
+     "id": "no",
+     "label": "No, they find out only as each is set up"
+    },
+    {
+     "id": "yes",
+     "label": "Yes, they can see the whole list"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_conceal_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "r_pick_done",
+     "is": [
+      "random"
+     ]
+    }
+   ],
+   "text": "When the {subjects} were set up, could the person doing it see in advance which would get {given}?",
+   "options": [
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_look",
+   "type": "choice",
+   "when": [
+    {
+     "c": "form_in_food"
+    }
+   ],
+   "text": "Do the two feeds look the same?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_look_no",
+   "type": "choice",
+   "when": [
+    {
+     "a": "r_look",
+     "is": [
+      "no",
+      "ns"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Ask the person who makes the feed to make both look alike. If they can't, the person who measures the {subjects} should not handle the feed, or know which {subjects} get which feed.",
+   "options": [
+    {
+     "id": "ok",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "I can't do this"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_best",
+   "type": "choice",
+   "when": [
+    {
+     "c": "form_in_food"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Best practice: one person makes both feeds and labels them with codes. Someone else feeds and measures the {subjects}, without knowing which feed has {given}.",
+   "options": [
+    {
+     "id": "ok",
+     "label": "We can do this"
+    },
+    {
+     "id": "cant",
+     "label": "I can't do this"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_look2",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "a": "o_form",
+     "is": [
+      "pill",
+      "inj",
+      "proc",
+      "env",
+      "msg",
+      "take",
+      "cond",
+      "supp",
+      "kit",
+      "prog",
+      "drug",
+      "knock",
+      "gas",
+      "process",
+      "teach",
+      "support",
+      "class"
+     ]
+    }
+   ],
+   "text": "Do {given} and what the other {subjects} get look the same?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_look2_no",
+   "type": "choice",
+   "when": [
+    {
+     "a": "r_look2",
+     "is": [
+      "no",
+      "ns"
+     ]
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Then the person who measures the {subjects} should not give {given}, or know which {subjects} had it.",
+   "options": [
+    {
+     "id": "ok",
+     "label": "We can do that"
+    },
+    {
+     "id": "cant",
+     "label": "I can't do this"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_cant",
+   "type": "multi",
+   "when": [
+    {
+     "a": "r_best",
+     "is": [
+      "cant"
+     ]
+    }
+   ],
+   "text": "That is common, and you can still protect your result. Which of these can you do?",
+   "options": [
+    {
+     "id": "nohandle",
+     "label": "The person who measures does not handle {given}",
+     "note": "They cannot tell which {subjects} had it."
+    },
+    {
+     "id": "codes",
+     "label": "Labels on the {holders} show only a code",
+     "note": "Whoever measures sees the code, not {given}."
+    },
+    {
+     "id": "note",
+     "label": "None of these",
+     "note": "Tally notes in the plan that {given} was known."
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_codes",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "When you measure {measure}, will you know which {subjects} had {given}?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, I will know"
+    },
+    {
+     "id": "codes",
+     "label": "No, I will see only codes"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_codes_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "c": "has_measure"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "When {measure} was measured, did the person measuring know which {subjects} had {given}?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "codes",
+     "label": "No, they saw only codes"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_carers",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "w": "people"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "Will {people} know which {subjects} had {given}?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_carers_done",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    },
+    {
+     "w": "people"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "Did {people} know which {subjects} had {given}?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_aware",
+   "type": "choice",
+   "when": [
+    {
+     "f": "consent"
+    },
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Will the {subjects} themselves know whether they had {given}?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, they will know"
+    },
+    {
+     "id": "no",
+     "label": "No, the two look and feel the same"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_analyst",
+   "type": "choice",
+   "when": [
+    {
+     "a": "o_differs",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Will the person analysing the results know which {subjects} had {given}?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes"
+    },
+    {
+     "id": "codes",
+     "label": "No, they will see only codes"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "s_settle",
+   "type": "number",
+   "when": [
+    {
+     "f": "settle"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    }
+   ],
+   "text": "How long will the {subjects} settle in before the study starts?",
+   "units": "length_units",
+   "nd": "Not decided yet",
+   "more": "{records_more}"
+  },
+  {
+   "section": "s4",
+   "id": "s_settle_done",
+   "type": "number",
+   "when": [
+    {
+     "f": "settle"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "collected",
+      "seen"
+     ]
+    }
+   ],
+   "text": "How long did the {subjects} settle in before the study started?",
+   "units": "length_units",
+   "nd": "Not recorded"
+  },
+  {
+   "section": "s4",
+   "id": "r_leave",
+   "type": "choice",
+   "when": [
+    {
+     "f": "endpoint"
+    }
+   ],
+   "lead": "Your licence sets when a {subject} must leave a study for its welfare.",
+   "text": "At what point must a {subject} be taken out of the study early?",
+   "options": [
+    {
+     "id": "weight",
+     "label": "A set loss of weight",
+     "typein": "How much? For example 20%"
+    },
+    {
+     "id": "signs",
+     "label": "Signs set out in the licence",
+     "typein": "Which signs?"
+    },
+    {
+     "id": "check",
+     "label": "My licence sets it: I need to check"
+    },
+    {
+     "id": "no",
+     "label": "There is none for this study"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_removed",
+   "type": "choice",
+   "when": [
+    {
+     "a": "r_leave",
+     "is": [
+      "weight",
+      "signs",
+      "check"
+     ]
+    }
+   ],
+   "text": "What happens to a {subject} taken out at that point?",
+   "options": [
+    {
+     "id": "cull",
+     "label": "Humanely killed, as the licence sets out"
+    },
+    {
+     "id": "care",
+     "label": "Taken off the study and cared for"
+    },
+    {
+     "id": "other",
+     "label": "Something else",
+     "typein": "What?"
+    },
+    {
+     "id": "check",
+     "label": "I need to check"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_removed_data",
+   "type": "choice",
+   "when": [
+    {
+     "a": "r_leave",
+     "is": [
+      "weight",
+      "signs",
+      "check"
+     ]
+    }
+   ],
+   "text": "What happens to its readings up to that day?",
+   "options": [
+    {
+     "id": "keep",
+     "label": "Kept, and reported"
+    },
+    {
+     "id": "drop",
+     "label": "Left out of the analysis, and reported"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "more": "A {subject} may lose weight because of {given}, so leaving it out could hide that effect. The ARRIVE guidelines ask you to report every animal left out of an analysis, and why (item 3b)."
+  },
+  {
+   "section": "s4",
+   "id": "s_checks",
+   "type": "choice",
+   "when": [
+    {
+     "f": "endpoint"
+    }
+   ],
+   "text": "How often are the {subjects} checked for welfare?",
+   "options": [
+    {
+     "id": "once",
+     "label": "Once a day"
+    },
+    {
+     "id": "twice",
+     "label": "Twice a day"
+    },
+    {
+     "id": "other",
+     "label": "Another schedule",
+     "typein": "What is it?"
+    },
+    {
+     "id": "check",
+     "label": "I need to check"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_stop",
+   "type": "choice",
+   "when": [
+    {
+     "f": "consent"
+    }
+   ],
+   "text": "Anyone can stop taking part at any time. If someone stops, what happens to their answers so far?",
+   "options": [
+    {
+     "id": "keep",
+     "label": "Kept, if they agree"
+    },
+    {
+     "id": "remove",
+     "label": "Removed"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_other_excl",
+   "type": "choice",
+   "text": "Is there any reason a reading would be left out of the results?",
+   "options": [
+    {
+     "id": "no",
+     "label": "No, every reading is used"
+    },
+    {
+     "id": "yes",
+     "label": "Yes, for a reason set now",
+     "typein": "What reason?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_excl_link",
+   "type": "choice",
+   "when": [
+    {
+     "a": "r_other_excl",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "Could that happen more often with {given} than without it?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, it could"
+    },
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_minread",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_repeat_any",
+     "is": [
+      "yes"
+     ]
+    }
+   ],
+   "text": "If some repeat readings fail, how many are enough to keep that result?",
+   "options": [
+    {
+     "id": "one",
+     "label": "At least one"
+    },
+    {
+     "id": "two",
+     "label": "At least two"
+    },
+    {
+     "id": "all",
+     "label": "All of them"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_missing",
+   "type": "choice",
+   "when": [
+    {
+     "a": "s_drop",
+     "is": [
+      "some"
+     ]
+    }
+   ],
+   "text": "If some {subjects} are lost, could {given} be the reason?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, it could"
+    },
+    {
+     "id": "no",
+     "label": "No, losses will not be linked to {given}"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_register",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "plan",
+      "collected"
+     ]
+    }
+   ],
+   "text": "Will you also record the plan in a public registry before the results are analysed?",
+   "options": [
+    {
+     "id": "no",
+     "label": "No"
+    },
+    {
+     "id": "yes",
+     "label": "Yes",
+     "typein": "Which registry?"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_ordered",
+   "type": "choice",
+   "when": [
+    {
+     "f": "endpoint"
+    },
+    {
+     "a": "g_data",
+     "is": [
+      "plan"
+     ]
+    },
+    {
+     "a": "o_source",
+     "is": [
+      "buy"
+     ]
+    }
+   ],
+   "text": "Will you order exactly the number of {subjects} the plan uses?",
+   "options": [
+    {
+     "id": "same",
+     "label": "Yes, the same number"
+    },
+    {
+     "id": "more",
+     "label": "More than that",
+     "typein": "How many more?"
+    },
+    {
+     "id": "fewer",
+     "label": "Fewer than that"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_ordered_why",
+   "type": "choice",
+   "when": [
+    {
+     "a": "r_ordered",
+     "is": [
+      "more"
+     ]
+    }
+   ],
+   "text": "Why order more than the plan uses?",
+   "options": [
+    {
+     "id": "batch",
+     "label": "They come in fixed numbers"
+    },
+    {
+     "id": "replace",
+     "label": "To replace {subjects} that leave early"
+    },
+    {
+     "id": "ns",
+     "label": "I am not sure"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_posthoc",
+   "type": "choice",
+   "when": [
+    {
+     "a": "g_data",
+     "is": [
+      "seen"
+     ]
+    }
+   ],
+   "text": "Because you have seen the results, the plan will say it was made after seeing them.",
+   "lead": "That is common. The analysis is still shown in full.",
+   "options": [
+    {
+     "id": "ok",
+     "label": "Go on"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r_check",
+   "type": "summary",
+   "build": "plan",
+   "text": "This is how I interpret your experiment. Please read and check it is correct."
+  },
+  {
+   "section": "s4",
+   "id": "r3_one",
+   "type": "multi",
+   "when": [
+    {
+     "f": "endpoint"
+    }
+   ],
+   "text": "The 3Rs check, version A: all three on one page. Tap each one you can confirm.",
+   "lead": "For this trial the 3Rs are shown two ways. Version A has all three on one page; version B, next, has one page each.",
+   "options": [
+    {
+     "id": "replace",
+     "label": "Replace: this question cannot be answered without live {subjects}",
+     "note": "For example, not with cells, tissue or a computer model."
+    },
+    {
+     "id": "reduce",
+     "label": "Reduce: {your_n} is the fewest that can answer the question",
+     "note": "From what your study can show, in the organising part."
+    },
+    {
+     "id": "refine",
+     "label": "Refine: the welfare point, the checks and the settling-in are set",
+     "note": "From your answers on handling."
+    },
+    {
+     "id": "check",
+     "label": "I need to check some of these"
+    }
+   ]
+  },
+  {
+   "section": "s4",
+   "id": "r3_replace",
+   "type": "multi",
+   "when": [
+    {
+     "f": "endpoint"
+    }
+   ],
+   "text": "The 3Rs check, version B, 1 of 3. Replace: why does this question need live {subjects}, rather than cells, tissue or a computer model?",
+   "options": [
+    {
+     "id": "whole",
+     "label": "It needs the whole living animal, such as its growth or behaviour"
+    },
+    {
+     "id": "nocell",
+     "label": "No cell or tissue method gives this measure"
+    },
+    {
+     "id": "nomodel",
+     "label": "A computer model cannot predict it"
+    },
+    {
+     "id": "reg",
+     "label": "A regulator requires live animals"
+    },
+    {
+     "id": "check",
+     "label": "I need to check"
+    }
+   ],
+   "typein": "Something else: what?"
+  },
+  {
+   "section": "s4",
+   "id": "r3_reduce",
+   "type": "choice",
+   "when": [
+    {
+     "f": "endpoint"
+    }
+   ],
+   "text": "The 3Rs check, version B, 2 of 3. Reduce: is {your_n} the fewest that can answer your question?",
+   "options": [
+    {
+     "id": "yes",
+     "label": "Yes, as far as I know"
+    },
+    {
+     "id": "show",
+     "label": "Fewer might do: show me"
+    },
+    {
+     "id": "ns",
+     "label": "Not sure"
+    }
+   ],
+   "more": "Tally flags it when fewer {subjects} would answer the question, when a few more would give a much clearer answer, and when there are too few to answer it."
+  },
+  {
+   "section": "s4",
+   "id": "r3_refine",
+   "type": "multi",
+   "when": [
+    {
+     "f": "endpoint"
+    }
+   ],
+   "text": "The 3Rs check, version B, 3 of 3. Refine: what will reduce pain, suffering or distress?",
+   "options": [
+    {
+     "id": "end",
+     "label": "A welfare point set before the start"
+    },
+    {
+     "id": "checks",
+     "label": "Regular welfare checks"
+    },
+    {
+     "id": "settle",
+     "label": "Settling-in time before the start"
+    },
+    {
+     "id": "company",
+     "label": "Housing with others of their kind"
+    },
+    {
+     "id": "pain",
+     "label": "Pain relief where needed"
+    },
+    {
+     "id": "check",
+     "label": "I need to check"
+    }
+   ],
+   "typein": "Something else: what?"
+  }
+ ],
+ "packs": [
+  {
+   "id": "cells",
+   "name": "Cells in culture",
+   "field": "Cell biology",
+   "words": {
+    "subject": "well",
+    "subjects": "wells",
+    "holder": "plate",
+    "holders": "plates",
+    "place": "incubator",
+    "places": "incubators",
+    "donor": "animal or person",
+    "line_q": "Which cells will you use?",
+    "sample_eg": "the cells or the medium",
+    "same_conditions": "medium, seeding density and incubator settings",
+    "pick_bias": "the wells that look healthiest",
+    "line_one": "kind of cell",
+    "line_each": "in each kind of cell",
+    "line_all": "the kinds of cells"
+   },
+   "features": {
+    "sexes": false,
+    "donor_sex": true,
+    "housing": "always",
+    "social": false,
+    "origin": false,
+    "age": false,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": false,
+    "length": true
+   },
+   "line_options": [
+    {
+     "id": "l0",
+     "label": "A cell line"
+    },
+    {
+     "id": "l1",
+     "label": "Primary cells"
+    },
+    {
+     "id": "l2",
+     "label": "Stem cells"
+    }
+   ],
+   "source_options": [
+    {
+     "id": "bank",
+     "label": "We buy them from a cell bank"
+    },
+    {
+     "id": "have",
+     "label": "We already have them in the lab"
+    },
+    {
+     "id": "take",
+     "label": "We take them from animals or people"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "measures": [
+    {
+     "id": "viab",
+     "label": "Cell viability",
+     "kind": "number",
+     "unit": "%"
+    },
+    {
+     "id": "expr",
+     "label": "Gene expression (qPCR)",
+     "kind": "number",
+     "unit": "fold change"
+    },
+    {
+     "id": "prot",
+     "label": "Protein level (western blot)",
+     "kind": "number",
+     "unit": "relative units"
+    },
+    {
+     "id": "count",
+     "label": "Cell count",
+     "kind": "count",
+     "unit": "cells per mL"
+    },
+    {
+     "id": "elisa",
+     "label": "Cytokine in the medium (ELISA)",
+     "kind": "number",
+     "unit": "pg/mL"
+    }
+   ],
+   "given_forms": [
+    {
+     "id": "drug",
+     "label": "A drug or compound added to the medium",
+     "made": true,
+     "vehicle": true,
+     "usual": [
+      "The same medium with the solvent only",
+      "Medium with nothing added",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "knock",
+     "label": "A gene knocked down or switched off",
+     "usual": [
+      "A control that targets nothing",
+      "Untreated cells",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "gas",
+     "label": "A change in growing conditions, such as oxygen or temperature",
+     "reach": true,
+     "usual": [
+      "The usual conditions",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    }
+   ],
+   "length_units": [
+    "hours",
+    "days",
+    "weeks"
+   ],
+   "default_per_holder": 6,
+   "large_n": 200,
+   "overrides": {
+    "o_source": {
+     "text": "Where do the cells come from?"
+    },
+    "s_place": {
+     "options": {
+      "own": "{Given} needs an {place} of its own, for example an oxygen or temperature setting"
+     }
+    },
+    "o_vehicle": {
+     "options": {
+      "food": "The medium",
+      "water": "A solvent, such as DMSO",
+      "saline": "Saline or PBS"
+     }
+    },
+    "o_elig": {
+     "text": "Which {subjects} will be used?",
+     "options": {
+      "age": "Only cells below a set passage number",
+      "healthy": "Only {subjects} that pass a quality check",
+      "any": "Any {subject} can be used"
+     }
+    },
+    "q_allow": {
+     "options": {
+      "age": "Passage number"
+     }
+    }
+   }
+  },
+  {
+   "id": "mice",
+   "name": "Mice",
+   "field": "Laboratory animals",
+   "words": {
+    "subject": "mouse",
+    "subjects": "mice",
+    "holder": "cage",
+    "holders": "cages",
+    "place": "room",
+    "places": "rooms",
+    "origin": "litter",
+    "origins": "litters",
+    "line": "Strain or line",
+    "line_examples": "C57BL/6J, BALB/c, CD-1",
+    "leave": "taken out of the study early",
+    "people": "the people who care for them",
+    "pick_bias": "the healthier-looking mice",
+    "line_q": "Which strain or line of mice?",
+    "sample_eg": "blood or a tissue",
+    "same_conditions": "temperature, humidity, light, bedding, food and water",
+    "line_one": "strain",
+    "line_each": "in each strain or line",
+    "line_all": "the strains or lines"
+   },
+   "features": {
+    "sexes": true,
+    "sexes_apart": true,
+    "housing": "choice",
+    "social": true,
+    "origin": true,
+    "age": true,
+    "reuse": true,
+    "crossover": false,
+    "endpoint": true,
+    "consent": false,
+    "length": true,
+    "settle": true
+   },
+   "source_options": [
+    {
+     "id": "buy",
+     "label": "We will buy them from a supplier"
+    },
+    {
+     "id": "have",
+     "label": "We already have them"
+    },
+    {
+     "id": "breed",
+     "label": "We will breed them"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "related_options": [
+    {
+     "id": "one",
+     "label": "All from one litter"
+    },
+    {
+     "id": "same",
+     "label": "Same parents, over several litters"
+    },
+    {
+     "id": "several",
+     "label": "From several litters"
+    },
+    {
+     "id": "some",
+     "label": "Some related, some not"
+    },
+    {
+     "id": "none",
+     "label": "Not related"
+    },
+    {
+     "id": "dk",
+     "label": "Don't know"
+    }
+   ],
+   "measures": [
+    {
+     "id": "bw",
+     "label": "Body weight",
+     "kind": "number",
+     "unit": "g"
+    },
+    {
+     "id": "glu",
+     "label": "Blood glucose",
+     "kind": "number",
+     "unit": "mmol/L"
+    },
+    {
+     "id": "liver",
+     "label": "Liver weight",
+     "kind": "number",
+     "unit": "g"
+    },
+    {
+     "id": "food",
+     "label": "Food eaten",
+     "kind": "number",
+     "unit": "g",
+     "auto": true
+    },
+    {
+     "id": "act",
+     "label": "Activity",
+     "kind": "ask",
+     "auto": true
+    },
+    {
+     "id": "surv",
+     "label": "Survival",
+     "kind": "time"
+    }
+   ],
+   "given_forms": [
+    {
+     "id": "food",
+     "label": "A different food",
+     "reach": true,
+     "made": true,
+     "usual": [
+      "The usual food",
+      "Something else (type it)",
+      "Don't know yet"
+     ],
+     "food": true
+    },
+    {
+     "id": "mixed",
+     "label": "Something mixed into the food or water",
+     "reach": true,
+     "made": true,
+     "usual": [
+      "The same food or water with nothing added",
+      "The same with something else added (type it)",
+      "Nothing at all",
+      "Don't know yet"
+     ],
+     "food": true,
+     "vehicle": true
+    },
+    {
+     "id": "pill",
+     "label": "A pill, gel or supplement",
+     "usual": [
+      "The same pill or gel without the active part",
+      "Nothing at all",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "inj",
+     "label": "An injection",
+     "usual": [
+      "An injection of saline or the carrier",
+      "Nothing at all",
+      "Something else (type it)",
+      "Don't know yet"
+     ],
+     "vehicle": true
+    },
+    {
+     "id": "proc",
+     "label": "A procedure or surgery",
+     "usual": [
+      "The same procedure without the key step",
+      "Nothing at all",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "env",
+     "label": "A change to where they live",
+     "reach": true,
+     "usual": [
+      "Their usual surroundings",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    }
+   ],
+   "age_units": [
+    "days",
+    "weeks",
+    "months"
+   ],
+   "length_units": [
+    "days",
+    "weeks",
+    "months"
+   ],
+   "social_why": "Mice are social animals. Housing them alone can change how much they eat and how much fat they carry, so it can change what you measure. Comparing {given} across your {your_n} does not need them alone.",
+   "default_per_origin": 4,
+   "default_per_origin_note": "Offspring measured from each {origin} when the number of parents is not given: a default of the session tester with no measured source (12 November 2026).",
+   "default_per_holder": 4,
+   "related_known_options": [
+    {
+     "id": "known",
+     "label": "Yes, I know which litter each is from"
+    },
+    {
+     "id": "unknown",
+     "label": "No, I don't know"
+    }
+   ],
+   "max_one_origin": 20,
+   "max_one_origin_note": "Provisional: no sourced litter size in species.json yet; the warning states no number.",
+   "large_n": 100,
+   "social_more": "Studies of single housing in male mice report changes in fat and food intake, though not always in the same direction: in one, fat rose and food intake fell while body weight stayed the same (Sun and others 2014, PMC4897244); in another, the direction of food intake depended on how it was measured (Benfato and others 2022, PMC8516156). Your licence sets the housing rules.",
+   "records_options": [
+    {
+     "id": "birth",
+     "label": "Date of birth"
+    },
+    {
+     "id": "parents",
+     "label": "Parents or litter"
+    },
+    {
+     "id": "weight",
+     "label": "Weights from before the study"
+    },
+    {
+     "id": "health",
+     "label": "Health report"
+    },
+    {
+     "id": "treat",
+     "label": "Earlier treatments or studies"
+    }
+   ],
+   "records_more": "Mice lose weight in transport and need time to settle: most measures settle within 1 to 7 days, longer for young or stressed animals (Obernier and Baldwin 2006, ILAR Journal 47: 364). A weight taken after they settle is the better starting point.",
+   "line_options": [
+    {
+     "id": "l0",
+     "label": "C57BL/6J"
+    },
+    {
+     "id": "l1",
+     "label": "BALB/c"
+    },
+    {
+     "id": "l2",
+     "label": "CD-1"
+    },
+    {
+     "id": "l3",
+     "label": "A genetically modified line"
+    }
+   ],
+   "overrides": {}
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology experiment",
+   "field": "Social sciences: people in an experiment",
+   "words": {
+    "subject": "participant",
+    "subjects": "participants",
+    "holder": "testing session",
+    "holders": "testing sessions",
+    "live": "take part",
+    "alone": "one at a time",
+    "together": "together in testing sessions",
+    "place": "site",
+    "places": "sites",
+    "sample_eg": "a saliva sample",
+    "pick_bias": "the keenest-looking participants"
+   },
+   "features": {
+    "sexes": true,
+    "housing": "choice",
+    "social": false,
+    "origin": false,
+    "age": false,
+    "reuse": false,
+    "crossover": true,
+    "endpoint": false,
+    "consent": true,
+    "length": false,
+    "sexes_apart": false
+   },
+   "source_options": [
+    {
+     "id": "pool",
+     "label": "From a participant pool"
+    },
+    {
+     "id": "online",
+     "label": "Online"
+    },
+    {
+     "id": "both",
+     "label": "Both"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "measures": [
+    {
+     "id": "rating",
+     "label": "A rating",
+     "noun": "rating",
+     "kind": "score"
+    },
+    {
+     "id": "total",
+     "label": "A questionnaire total",
+     "noun": "questionnaire total",
+     "kind": "number",
+     "unit": "points"
+    },
+    {
+     "id": "rt",
+     "label": "Reaction time",
+     "kind": "number",
+     "unit": "ms"
+    },
+    {
+     "id": "choice",
+     "label": "A choice",
+     "noun": "choice",
+     "kind": "category"
+    },
+    {
+     "id": "correct",
+     "label": "Answers correct",
+     "kind": "count"
+    }
+   ],
+   "given_forms": [
+    {
+     "id": "cond",
+     "label": "A different task or condition",
+     "usual": [
+      "The same task without the key part",
+      "Nothing at all",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "msg",
+     "label": "A message, picture or text",
+     "usual": [
+      "A neutral message of the same length",
+      "Nothing at all",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "take",
+     "label": "Something to take, such as a drink",
+     "usual": [
+      "A drink that looks and tastes the same",
+      "Nothing at all",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    }
+   ],
+   "overrides": {
+    "o_together": {
+     "text": "Will the {subjects} take part one at a time, or several together in one {holder}?",
+     "options": {
+      "alone": "One at a time",
+      "together": "Several together"
+     }
+    },
+    "s_holders": {
+     "text": "At most, how many {holders} could you run?"
+    },
+    "o_differs": {
+     "text": "Will you give some of the {subjects} something, to see what it does?",
+     "options": {
+      "no": "No, I will measure them as they are"
+     }
+    },
+    "s_place": {
+     "text": "How many {places} will the {subjects} take part at?",
+     "options": {
+      "own": "{Given} needs a {place} of its own"
+     }
+    },
+    "s_start": {
+     "text": "Will all the {subjects} take part in the same week?",
+     "options": {
+      "same": "Yes, the same week",
+      "several": "No, spread over longer"
+     }
+    },
+    "s_each": {
+     "text": "So each {subject} has a {holder} of their own. Correct?"
+    }
+   },
+   "default_per_holder": 4,
+   "large_n": 500
+  },
+  {
+   "id": "education",
+   "name": "School classes",
+   "field": "Social sciences: education",
+   "words": {
+    "subject": "pupil",
+    "subjects": "pupils",
+    "holder": "class",
+    "holders": "classes",
+    "place": "school",
+    "places": "schools",
+    "line": "Year or level",
+    "line_examples": "Year 7, first class",
+    "sample_eg": "a piece of written work",
+    "same_conditions": "timetable, room and teaching hours",
+    "pick_bias": "the keenest-looking classes"
+   },
+   "features": {
+    "sexes": true,
+    "housing": "always",
+    "social": false,
+    "origin": false,
+    "age": true,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": true,
+    "length": true,
+    "sexes_apart": false
+   },
+   "measures": [
+    {
+     "id": "test",
+     "label": "A test score",
+     "noun": "test score",
+     "kind": "number",
+     "unit": "points"
+    },
+    {
+     "id": "read",
+     "label": "Reading age",
+     "kind": "number",
+     "unit": "months"
+    },
+    {
+     "id": "att",
+     "label": "Attendance",
+     "kind": "number",
+     "unit": "%"
+    },
+    {
+     "id": "survey",
+     "label": "A questionnaire total",
+     "noun": "questionnaire total",
+     "kind": "number",
+     "unit": "points"
+    }
+   ],
+   "given_forms": [
+    {
+     "id": "teach",
+     "label": "A new way of teaching",
+     "reach": true,
+     "usual": [
+      "The usual teaching",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "support",
+     "label": "Extra support or materials",
+     "reach": true,
+     "usual": [
+      "The usual support",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "class",
+     "label": "A change to the class (size, setting)",
+     "reach": true,
+     "usual": [
+      "The usual class",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    }
+   ],
+   "age_units": [
+    "years"
+   ],
+   "length_units": [
+    "weeks",
+    "months",
+    "years"
+   ],
+   "overrides": {
+    "o_differs": {
+     "text": "Will some of the {subjects} be taught or given something the others are not?",
+     "options": {
+      "no": "No, all are taught the same"
+     }
+    },
+    "s_holders": {
+     "text": "At most, how many {holders} could take part?"
+    },
+    "s_place": {
+     "text": "How many {places} will the {holders} be in?",
+     "options": {
+      "own": "{Given} needs a {place} of its own"
+     }
+    },
+    "s_start": {
+     "text": "Will all the {holders} start in the same week?",
+     "options": {
+      "same": "Yes, the same week",
+      "several": "No, spread over longer"
+     }
+    },
+    "o_reach": {
+     "text": "Does {given} reach a whole {holder} together, or each {subject} separately?",
+     "options": {
+      "shared": "A whole {holder} together",
+      "each": "Each {subject} separately"
+     }
+    },
+    "s_each": {
+     "text": "So each {subject} has a {holder} of their own. Correct?"
+    }
+   },
+   "default_per_holder": 25,
+   "large_n": 1000
+  },
+  {
+   "id": "silk-materials",
+   "name": "Silk materials",
+   "field": "Biomaterials: hydrogels and nanoparticles",
+   "words": {
+    "subject": "sample",
+    "subjects": "samples",
+    "holder": "batch of solution",
+    "holders": "batches of solution",
+    "place": "incubator",
+    "places": "incubators",
+    "line": "Material",
+    "line_examples": "silk fibroin hydrogel, nanoparticles",
+    "sample_eg": "a small piece cut from it",
+    "same_conditions": "temperature, humidity and storage time",
+    "pick_bias": "the best-looking samples"
+   },
+   "features": {
+    "sexes": false,
+    "housing": "always",
+    "social": false,
+    "origin": false,
+    "age": false,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": false,
+    "length": false
+   },
+   "measures": [
+    {
+     "id": "gel",
+     "label": "Gelation time",
+     "kind": "number",
+     "unit": "min"
+    },
+    {
+     "id": "stiff",
+     "label": "Stiffness",
+     "kind": "number",
+     "unit": "kPa"
+    },
+    {
+     "id": "swell",
+     "label": "Swelling",
+     "kind": "number",
+     "unit": "%"
+    },
+    {
+     "id": "via",
+     "label": "Cell viability",
+     "kind": "number",
+     "unit": "%"
+    },
+    {
+     "id": "size",
+     "label": "Particle size",
+     "kind": "number",
+     "unit": "nm"
+    },
+    {
+     "id": "rel",
+     "label": "Release over time",
+     "kind": "ask"
+    }
+   ],
+   "given_forms": [
+    {
+     "id": "recipe",
+     "label": "A different recipe or concentration",
+     "reach": true,
+     "made": true,
+     "usual": [
+      "The usual recipe",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "added",
+     "label": "Something added to the material",
+     "reach": true,
+     "made": true,
+     "usual": [
+      "The same material with nothing added",
+      "The same with something else added (type it)",
+      "Don't know yet"
+     ],
+     "vehicle": true
+    },
+    {
+     "id": "process",
+     "label": "A different process (heat, time, sonication)",
+     "reach": true,
+     "usual": [
+      "The usual process",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    }
+   ],
+   "overrides": {
+    "o_differs": {
+     "text": "Will some of the {subjects} have something the others do not?",
+     "options": {
+      "no": "No, every {subject} is made the same"
+     }
+    },
+    "o_usual": {
+     "text": "What about the {subjects} that do not have {given}?"
+    },
+    "o_split": {
+     "text": "Half the {subjects} have {given} and half do not. Correct?"
+    },
+    "s_holders": {
+     "text": "At most, how many {holders} could you make?"
+    },
+    "s_start": {
+     "text": "Will all the {subjects} be made on the same day?",
+     "options": {
+      "same": "Yes, the same day",
+      "several": "No, over several days"
+     }
+    },
+    "r_pick": {
+     "text": "Tally will draw at random which {pickwhat} have {given}. Correct?"
+    },
+    "o_vehicle": {
+     "options": {
+      "food": "The silk solution",
+      "water": "Water",
+      "saline": "A buffer, such as PBS"
+     }
+    },
+    "o_elig": {
+     "text": "Which {subjects} will be used?",
+     "options": {
+      "age": "Only {subjects} made within a set time",
+      "healthy": "Only {subjects} that pass a quality check",
+      "any": "Any {subject} can be used"
+     }
+    },
+    "q_allow": {
+     "options": {
+      "age": "How long since it was made"
+     }
+    },
+    "s_sample": {
+     "text": "Which of these are read from a small piece cut from the {subject}?"
+    },
+    "s_pool_any": {
+     "text": "Is any reading taken from several {subjects} put together?"
+    },
+    "s_pool_n": {
+     "text": "How many {subjects} go into one pooled reading?"
+    },
+    "s_lot2": {
+     "text": "Do all the {subjects} with {given} use the same lot every week?"
+    },
+    "s_lot2d": {
+     "text": "Do all the {subjects} with {given} use the same lot every day?"
+    },
+    "s_place": {
+     "options": {
+      "own": "{Given} needs an {place} of its own, for example a temperature setting"
+     }
+    }
+   },
+   "default_per_holder": 4,
+   "large_n": 200
+  },
+  {
+   "id": "silkworms",
+   "name": "Silkworms",
+   "field": "Insects: silk yield",
+   "words": {
+    "subject": "larva",
+    "subjects": "larvae",
+    "holder": "rearing box",
+    "holders": "rearing boxes",
+    "place": "shelf",
+    "places": "shelves",
+    "origin": "egg batch",
+    "origins": "egg batches",
+    "line": "Strain or hybrid",
+    "line_examples": "a local strain, an F1 hybrid",
+    "leave": "taken out of the study early",
+    "line_q": "Which stages does this study cover?",
+    "sample_eg": "the silk shell or the blood",
+    "same_conditions": "temperature, humidity, light and leaf supply",
+    "pick_bias": "the biggest-looking larvae",
+    "line_one": "stage",
+    "line_each": "at each stage",
+    "line_all": "the stages"
+   },
+   "features": {
+    "sexes": false,
+    "housing": "always",
+    "social": false,
+    "origin": true,
+    "age": false,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": false,
+    "length": true,
+    "settle": true
+   },
+   "source_options": [
+    {
+     "id": "buy",
+     "label": "We will buy the eggs"
+    },
+    {
+     "id": "have",
+     "label": "We rear our own"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "related_options": [
+    {
+     "id": "one",
+     "label": "All from one egg batch"
+    },
+    {
+     "id": "several",
+     "label": "From several egg batches"
+    },
+    {
+     "id": "dk",
+     "label": "Don't know"
+    }
+   ],
+   "measures": [
+    {
+     "id": "lw",
+     "label": "Larval weight",
+     "kind": "number",
+     "unit": "g"
+    },
+    {
+     "id": "cw",
+     "label": "Cocoon weight",
+     "kind": "number",
+     "unit": "g"
+    },
+    {
+     "id": "sw",
+     "label": "Shell weight",
+     "kind": "number",
+     "unit": "g"
+    },
+    {
+     "id": "sr",
+     "label": "Shell ratio",
+     "kind": "number",
+     "unit": "%"
+    },
+    {
+     "id": "fl",
+     "label": "Filament length",
+     "kind": "number",
+     "unit": "m"
+    },
+    {
+     "id": "surv",
+     "label": "Survival to spinning",
+     "kind": "yesno"
+    }
+   ],
+   "given_forms": [
+    {
+     "id": "leaf",
+     "label": "Something on or in the leaves",
+     "reach": true,
+     "made": true,
+     "usual": [
+      "The same leaves, dipped or sprayed with the liquid only",
+      "The same leaves with nothing done to them",
+      "Something else (type it)",
+      "Don't know yet"
+     ],
+     "food": true,
+     "vehicle": true
+    },
+    {
+     "id": "diet",
+     "label": "A different diet",
+     "reach": true,
+     "made": true,
+     "usual": [
+      "The usual leaves",
+      "Something else (type it)",
+      "Don't know yet"
+     ],
+     "food": true
+    },
+    {
+     "id": "inj",
+     "label": "An injection",
+     "usual": [
+      "An injection of the carrier only",
+      "Nothing at all",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "env",
+     "label": "A change to the rearing conditions",
+     "reach": true,
+     "usual": [
+      "The usual conditions",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    }
+   ],
+   "length_units": [
+    "days",
+    "weeks"
+   ],
+   "overrides": {
+    "o_vehicle": {
+     "options": {
+      "food": "Water",
+      "water": "A solvent, such as ethanol"
+     }
+    },
+    "s_place": {
+     "text": "How many {places} will the {subjects} be kept on?",
+     "options": {
+      "own": "{Given} needs a {place} of its own"
+     }
+    },
+    "s_place_done": {
+     "text": "Were there {subjects} with and without {given} on every {place}?",
+     "options": {
+      "yes": "Yes, both on every {place}",
+      "no": "No, each {place} had only one"
+     }
+    }
+   },
+   "default_per_origin": 25,
+   "default_per_origin_note": "Offspring measured from each {origin} when the number of parents is not given: a default of the session tester with no measured source (12 November 2026).",
+   "default_per_holder": 25,
+   "related_known_options": [
+    {
+     "id": "known",
+     "label": "Yes, I know which batch each is from"
+    },
+    {
+     "id": "unknown",
+     "label": "No, I don't know"
+    }
+   ],
+   "max_one_origin": 800,
+   "large_n": 1000,
+   "line_options": [
+    {
+     "id": "l0",
+     "label": "1st to 3rd instar"
+    },
+    {
+     "id": "l1",
+     "label": "4th instar"
+    },
+    {
+     "id": "l2",
+     "label": "5th instar"
+    },
+    {
+     "id": "l3",
+     "label": "Pupae"
+    },
+    {
+     "id": "l4",
+     "label": "Moths"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "name": "Sports science",
+   "field": "Sport and exercise",
+   "words": {
+    "subject": "player",
+    "subjects": "players",
+    "holder": "team",
+    "holders": "teams",
+    "place": "testing site",
+    "places": "testing sites",
+    "line": "Sport and level",
+    "line_examples": "youth football, club runners",
+    "live": "take part",
+    "alone": "on their own",
+    "together": "in teams",
+    "sample_eg": "blood or saliva",
+    "same_conditions": "training times, coach and facilities",
+    "pick_bias": "the fittest-looking players"
+   },
+   "features": {
+    "sexes": true,
+    "sexes_apart": false,
+    "housing": "choice",
+    "social": false,
+    "origin": false,
+    "age": true,
+    "reuse": false,
+    "crossover": true,
+    "endpoint": false,
+    "consent": true,
+    "length": true
+   },
+   "source_options": [
+    {
+     "id": "one",
+     "label": "From one club or squad"
+    },
+    {
+     "id": "several",
+     "label": "From several clubs"
+    },
+    {
+     "id": "open",
+     "label": "Anyone who signs up"
+    },
+    {
+     "id": "nd",
+     "label": "Not decided yet"
+    }
+   ],
+   "measures": [
+    {
+     "id": "jump",
+     "label": "Jump height",
+     "kind": "number",
+     "unit": "cm"
+    },
+    {
+     "id": "sprint",
+     "label": "Sprint time",
+     "kind": "number",
+     "unit": "s"
+    },
+    {
+     "id": "power",
+     "label": "Power",
+     "kind": "number",
+     "unit": "W"
+    },
+    {
+     "id": "tte",
+     "label": "Time to exhaustion",
+     "kind": "number",
+     "unit": "s"
+    },
+    {
+     "id": "rpe",
+     "label": "How hard it felt",
+     "kind": "score"
+    },
+    {
+     "id": "skill",
+     "label": "A skill score",
+     "noun": "skill score",
+     "kind": "ask"
+    }
+   ],
+   "given_forms": [
+    {
+     "id": "prog",
+     "label": "A training programme",
+     "reach": true,
+     "usual": [
+      "Their usual training",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "supp",
+     "label": "A drink, food or supplement",
+     "usual": [
+      "A placebo that looks and tastes the same",
+      "Nothing at all",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    },
+    {
+     "id": "kit",
+     "label": "A change of equipment or kit",
+     "usual": [
+      "Their usual kit",
+      "Something else (type it)",
+      "Don't know yet"
+     ]
+    }
+   ],
+   "age_units": [
+    "years"
+   ],
+   "length_units": [
+    "days",
+    "weeks",
+    "months"
+   ],
+   "overrides": {
+    "o_together": {
+     "text": "Will the {subjects} train on their own or in {holders}?",
+     "options": {
+      "alone": "On their own",
+      "together": "In {holders}"
+     }
+    },
+    "o_reach": {
+     "text": "Does {given} reach a whole {holder} together, or each {subject} separately?",
+     "options": {
+      "shared": "A whole {holder} together",
+      "each": "Each {subject} separately"
+     }
+    },
+    "o_differs": {
+     "text": "Will you give some of the {subjects} something, to see what it does?",
+     "options": {
+      "no": "No, I will measure them as they are"
+     }
+    },
+    "s_holders": {
+     "text": "At most, how many {holders} could take part?"
+    },
+    "s_place": {
+     "text": "How many {places} will the {subjects} be tested at?",
+     "options": {
+      "own": "{Given} needs a {place} of its own"
+     }
+    },
+    "s_start": {
+     "text": "Will all the {subjects} start in the same week?",
+     "options": {
+      "same": "Yes, the same week",
+      "several": "No, spread over longer"
+     }
+    },
+    "s_each": {
+     "text": "So each {subject} has a {holder} of their own. Correct?"
+    }
+   },
+   "default_per_holder": 12,
+   "large_n": 200
+  }
+ ]
+}

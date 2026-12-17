@@ -1,0 +1,213 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C38, then C32 with C35 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: One value per cage, then the additive model: the sides compared, allowing for sex, the strain, age and the start value (no interaction)
+Reason: The mice in a cage share what was given, so each cage, not each mouse, is one independent unit. Tally takes one value per cage (the mean of its mice) and compares those. To be allowed for, but not asked about: sex, the strain and age. The additive model compares the sides with sex, the strain and age as further terms and no interaction: the differences between the levels of sex, the strain and age are taken out of the comparison, which makes it more sensitive and keeps its false-alarm rate right (Kahan and Morris 2012, Stat Med 31:328), and it gives one effect of what was given across both sexes (Karp and Reavey 2019, Br J Pharmacol 176:4107; Festing and Altman 2002, ILAR J 43:244). It does not test whether the effect differs between the levels: that is the interaction, and its own question. What is allowed for is the same for a whole cage, so it is a term for the cages, never for the mice inside them. Each was measured at the start and at the end, so the start value is one more term (the analysis of covariance; Vickers and Altman 2001, BMJ 323:1123). The 1 result shown as well is tested too, Holm among themselves, and labelled secondary: supporting only, never a finding on its own.
+Cautions: The amount of what is given differs because the mice take what they take. The result is the effect of being given it, averaged over the amounts actually taken, not the effect of a set amount: uneven intake usually makes it smaller than the effect of the full amount. mice that take more may differ in other ways (appetite, health, how active they are), so a link between the amount taken and the result could come from the mice themselves; no such link is tested, and any look at it is exploratory and assumes a straight line (Coronary Drug Project Research Group 1980, N Engl J Med 303:1038; Hernán and Robins 2017, N Engl J Med 377:1391). More than one person prepares or gives what is given: each should do it for both sides in about equal numbers, so that the person does not go with the side, and the person who gives it should not be the one who measures (blinding; ARRIVE 2.0, item 5). What is given comes from more than one lot or batch, and only one side has it. Use one lot for the whole study if you can; otherwise record the lot of each mouse. Lots add spread on that side, and mice that share a lot are not independent of each other, so the result covers these lots, and with one or two lots it says nothing about how lots differ (Lazic, Clarke-Williams and Munafò 2018, PLoS Biol 16:e2005282). A term for the start day does not take it out: a lot on one side only is not removed by it.
+Not asked in this tester, and what was used instead:
+- How many mice of each strain: not asked; equal shares on every side.
+- Whether the value grows or shrinks by percentages: not asked in the tester; taken as no.
+- Whether averages or a tendency to be larger matter: not asked; averages.
+- age: a straight-line term, fixed before the data, recorded before mice are allocated; it is left out, and the file says so, when fewer than 5 degrees of freedom would be left for the spread.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy mice take part.
+- The mice come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Several results, each by its own test; two-sided, 5% level, 95% intervals not adjusted.
+Assumptions of the test: 
+1. result 1: test: One value per cage, then the additive model: the sides compared, allowing for sex, the strain, age and the start value (no interaction)
+2. result 1: one value per holder (mean), number of holders by side: side A: 6; side B: 6
+3. result 1: n by side: side A: 6; side B: 6
+4. result 1: mean by side: side A: 26.2913; side B: 31.095
+5. result 1: n by sex: female: 4; male: 8
+6. result 1: n by strain: strain 1: 4; strain 2: 4; strain 3: 4
+7. result 1: mean start by side: side A: 25.9887; side B: 24.1158
+8. result 1: common slope of end on start: 0.505278
+9. result 1: slope of the value on age, each centred on its mean (an estimate, not tested): 0.716686
+10. result 1: difference between the levels of sex that the model allows for, male minus female (an estimate, not tested): 1.51589
+11. result 1: adjusted difference in the end value, side B minus side A: 6.06872
+12. result 1: 95% interval: 2.60864, 9.5288
+13. result 1: t: 4.50861
+14. result 1: df: 5
+15. result 1: p: 0.006349
+16. also 1 (secondary): test: One value per cage, then the additive model: the sides compared, allowing for sex, the strain, age and the start value (no interaction)
+17. also 1 (secondary): one value per holder (mean), number of holders by side: side A: 6; side B: 6
+18. also 1 (secondary): n by side: side A: 6; side B: 6
+19. also 1 (secondary): mean by side: side A: 10.6025; side B: 12.3287
+20. also 1 (secondary): n by sex: female: 4; male: 8
+21. also 1 (secondary): n by strain: strain 1: 4; strain 2: 4; strain 3: 4
+22. also 1 (secondary): mean start by side: side A: 10.3808; side B: 10.2721
+23. also 1 (secondary): common slope of end on start: 0.927443
+24. also 1 (secondary): slope of the value on age, each centred on its mean (an estimate, not tested): -0.483847
+25. also 1 (secondary): difference between the levels of sex that the model allows for, male minus female (an estimate, not tested): -0.171611
+26. also 1 (secondary): adjusted difference in the end value, side B minus side A: 1.612
+27. also 1 (secondary): 95% interval: 0.502569, 2.72143
+28. also 1 (secondary): t: 3.73505
+29. also 1 (secondary): df: 5
+30. also 1 (secondary): p, not corrected: 0.0135004
+31. secondary results (also 1), Holm-adjusted p among themselves (1); supporting only, never a finding on their own: 0.0135004
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1).
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above, one value per holder first. 
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 0.4 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A 6 holders of 4, side B 6 holders of 4; the smallest difference that would matter +6; SD 5; share of the variation between holders 0.2 (a default); how closely two readings of one follow each other 0.5 (a default); share of the variation that lies between the levels of what is allowed for (sex, strain, age) 0.5 in all (a default, not the trialist's; see THE DATASET). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET.
+P1. Power at the smallest difference that would matter (+6): 98.2%. In plain words: a study like this would find it about 10 times in 10.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): 4.6%
+P3. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 3.75: 99.8%; SD 7.5: 86.7%
+P4. Power if the share of the variation between holders is lower or higher (the cautious range around the default): 0.05: 97.7%; 0.5: 99.7%
+P5. Power if two readings of one follow each other less or more closely (the cautious range around the default): 0.2: 94.8%; 0.9: 100.0%
+P6. Power if what is allowed for matters not at all, or twice as much as assumed (its share of the variation; the total spread stays the same): 0: 90.0%; 0.8: 100.0%
+P7. Power curve (size of the difference: power): +1.5: 22.8%; +3: 70.2%; +4.5: 92.4%; +6: 98.2%; +7.5: 99.6%; +9: 100.0%; +12: 100.0%
+P8. Smallest difference found in 80 of 100 studies like this one (8 times in 10): about +3.52 (where the curve crosses 80%, by a straight line between the two nearest points on the probit scale, between +3 and +4.5)
+Checking the power: for a plain two-sided test a formula gives it (noncentral t or F: for example statsmodels TTestIndPower, TTestPower, FTestAnovaPower, with the holder means when there are holders; with further terms in the model, the noncentral t on the residual degrees of freedom); otherwise simulate the same test yourself. If you simulate, both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Mice
+- You will buy 48 mice from a supplier.
+- Of these, 16 are female and 32 male.
+- They will live together, 4 to a cage.
+- Half the cages will get high-fat diet (a different food).
+- The others will get the usual food.
+- The mice in a cage share one portion.
+- You will measure body weight and blood glucose every week for 8 weeks.
+- Does high-fat diet change body weight in mice,
+- either way?
+- Body weight comes first. Also shown: blood glucose.
+- Sex is taken into account.
+- The strains or lines are taken into account.
+- Each one's age at the start is written down.
+- The mice take as much of high-fat diet as they take.
+- The last reading counts, allowing for where each started.
+- You will have 6 cages with high-fat diet and 6 without.
+- Tally picks at random which cages get high-fat diet.
+- The person measuring sees only a code for each, until the end.
+- The result will apply to the 48 mice of the set age (all that are available).
+- It can show a change of about +3.52 g in body weight, 8 times in 10 (P8 above, from the same simulation).
+Main result: Body weight (g)
+Sides in the dataset:
+- side A: without high-fat diet
+- side B: high-fat diet
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Body weight
+- also 1: Blood glucose
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 48 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Females by side: 2, 2 holders (the stated numbers of each sex, in proportion on every side).
+- Share of the variation that lies between holders: 0.2 (a default).
+- How closely the end reading of one follows its start reading: 0.5 (a default), within holders when there are holders.
+- Several results for each one: 2, each in its own column.
+- The made-up effect: side B +6 against side A.
+- Sex has a made-up effect as well: 0.2 of the variation lies between the sexes, so males are 0.894 SDs above females on every side (4.47 in the unit of the main result; A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source for its size: sex changes more than half of the numeric traits of mice (Karp and others 2017, Nat Commun 8:15475), so an effect of sex is the realistic case, and a clear one shows whether sex is handled).
+- strain has 3 levels, in shares as equal as the numbers allow on every side, and a made-up effect: 0.2 of the variation lies between its levels, equally spaced from level 1 (lowest) to level 3 (highest), 0.548 SDs apart (A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source).
+- age is made up, standardised (0 is the average, 1 is one SD; the trialist's own range was not asked, and the analysis does not depend on it), drawn bell-shaped for each one, and has a made-up effect: 0.1 of the variation follows it in a straight line (A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source). With holders, the analysis uses each holder's mean of it.
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the effect of what was given is the same at every level.
+- Here a holder is a cage: every line that says "holder" means one cage.
+- The study has 16 females and 32 males. The made-up data hold the same proportion of each sex on every side, rounded to whole cages (each holds one sex) (largest remainder), as an allocation drawn within each sex would place them; the power by simulation uses the same numbers.
+- Several results: result 1, also 1. Only the main result's numbers come from the trialist; each of the others is made with the tester's illustrative numbers for its kind and the same standardised effect as the main result (1.2 SDs; for a yes or no, SDs of the hidden bell-shaped value), in the direction of the question; a time takes its illustrative smallest difference instead, as it has no spread; two results of one mouse are linked with correlation 0.5 between readings taken at the same time (when one result is allowed for its start value and another is not, the values the analysis uses correlate somewhat less, about 0.75 x r / sqrt(1 - rho + rho^2); for a count less again, as its own noise is not bell-shaped; times are made independently): A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, ILLUSTRATION ONLY.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	holder	sex	strain	age	result 1 start	result 1 end	also 1 start	also 1 end
+S001	side A	H01	male	strain 1	1.36	28.29	27.46	11.59	12.53
+S002	side A	H01	male	strain 1	0.05	24.24	17.15	11.21	9.4
+S003	side A	H01	male	strain 1	0.53	28.73	29.12	13.45	14.22
+S004	side A	H01	male	strain 1	-0.16	21.95	22.94	10.13	11.23
+S005	side A	H02	male	strain 1	-0.83	23.38	24.77	8.01	10.32
+S006	side A	H02	male	strain 1	1.64	27.94	26.25	9.46	8.84
+S007	side A	H02	male	strain 1	0.3	23.42	23.42	9.41	8.89
+S008	side A	H02	male	strain 1	0.64	22.07	21.89	9.2	9.49
+S009	side A	H03	female	strain 2	0.85	21.12	24.5	8.58	8.01
+S010	side A	H03	female	strain 2	-0.49	23.47	26.21	9.08	9.32
+S011	side A	H03	female	strain 2	0.02	30.63	27.06	10.11	9.68
+S012	side A	H03	female	strain 2	0.61	16.08	19.44	6.91	7.05
+S013	side A	H04	male	strain 2	0.29	22.49	29.29	8.62	10.1
+S014	side A	H04	male	strain 2	-0.79	22.05	28.54	7.98	11.31
+S015	side A	H04	male	strain 2	1.35	29.56	28.71	12.44	13.11
+S016	side A	H04	male	strain 2	-1.3	27.67	26.18	11.05	9.85
+S017	side A	H05	male	strain 3	-0.55	29.99	22.9	11.94	10.6
+S018	side A	H05	male	strain 3	0.54	31.28	25.5	13.38	12.12
+S019	side A	H05	male	strain 3	-0.32	31.74	31.89	12.7	13.12
+S020	side A	H05	male	strain 3	-1.86	31.08	30.64	10.04	11.4
+S021	side A	H06	female	strain 3	1.67	22.71	30.78	10.59	11.54
+S022	side A	H06	female	strain 3	-0.49	23.79	29.69	9	9.18
+S023	side A	H06	female	strain 3	-0.7	26.58	30.01	11.24	12.26
+S024	side A	H06	female	strain 3	2.17	33.47	26.65	13.02	10.89
+S025	side B	H07	male	strain 1	1.8	26.6	36.05	10.29	15.67
+S026	side B	H07	male	strain 1	-0.29	23.11	34.3	9.57	12.36
+S027	side B	H07	male	strain 1	-0.19	23.05	24.48	11.61	13.6
+S028	side B	H07	male	strain 1	-1.7	25.79	32.52	9.78	12.26
+S029	side B	H08	male	strain 1	-0.33	22.7	29.29	10.48	12.42
+S030	side B	H08	male	strain 1	-1.65	16.03	26.23	7.69	10.78
+S031	side B	H08	male	strain 1	-0.47	21.36	30.51	9.72	12.35
+S032	side B	H08	male	strain 1	-1.19	20.37	27.19	8.39	11.98
+S033	side B	H09	female	strain 2	1.9	26.53	34.07	10.46	12.89
+S034	side B	H09	female	strain 2	1.92	21.4	26.84	9.34	11.41
+S035	side B	H09	female	strain 2	0.37	19.98	23.93	8.11	8.43
+S036	side B	H09	female	strain 2	-1.34	16.89	26.19	8.08	10.11
+S037	side B	H10	male	strain 2	0.07	24.72	32.66	11.34	12.88
+S038	side B	H10	male	strain 2	1.17	29.16	35.28	11.75	12.93
+S039	side B	H10	male	strain 2	0.03	29.44	33.68	11.98	13.41
+S040	side B	H10	male	strain 2	-0.6	28.35	36.43	12.19	13.31
+S041	side B	H11	male	strain 3	-1.3	24.23	30.46	9.12	10.98
+S042	side B	H11	male	strain 3	-0.01	30.78	38.84	11.34	14.38
+S043	side B	H11	male	strain 3	-0.57	29.74	37.58	10.77	11.8
+S044	side B	H11	male	strain 3	-0.37	37.01	36.8	14.61	13.54
+S045	side B	H12	female	strain 3	-0.53	21.09	30.35	11.04	12.28
+S046	side B	H12	female	strain 3	0.08	17.53	28.51	9.99	11.49
+S047	side B	H12	female	strain 3	-1.41	21.25	31.68	9.37	13.42
+S048	side B	H12	female	strain 3	-1.53	21.67	22.41	9.51	11.21
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+11. <agree or disagree>; your value; how you computed it (function and options)
+12. <agree or disagree>; your value; how you computed it (function and options)
+13. <agree or disagree>; your value; how you computed it (function and options)
+14. <agree or disagree>; your value; how you computed it (function and options)
+15. <agree or disagree>; your value; how you computed it (function and options)
+16. <agree or disagree>; your value; how you computed it (function and options)
+17. <agree or disagree>; your value; how you computed it (function and options)
+18. <agree or disagree>; your value; how you computed it (function and options)
+19. <agree or disagree>; your value; how you computed it (function and options)
+20. <agree or disagree>; your value; how you computed it (function and options)
+21. <agree or disagree>; your value; how you computed it (function and options)
+22. <agree or disagree>; your value; how you computed it (function and options)
+23. <agree or disagree>; your value; how you computed it (function and options)
+24. <agree or disagree>; your value; how you computed it (function and options)
+25. <agree or disagree>; your value; how you computed it (function and options)
+26. <agree or disagree>; your value; how you computed it (function and options)
+27. <agree or disagree>; your value; how you computed it (function and options)
+28. <agree or disagree>; your value; how you computed it (function and options)
+29. <agree or disagree>; your value; how you computed it (function and options)
+30. <agree or disagree>; your value; how you computed it (function and options)
+31. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P8; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

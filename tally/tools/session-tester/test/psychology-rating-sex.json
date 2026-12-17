@@ -1,0 +1,7 @@
+{
+ "o_measures": { "tap": ["[data-opt=rating]"], "note": "A rating: a score, so ranks." },
+ "o_cross": { "tap": ["[data-opt=one]"] },
+ "o_sex": { "tap": ["[data-opt=both]"] },
+ "q_sex": { "tap": ["[data-opt=allow]"], "note": "Sex taken into account with a score: van Elteren's stratified rank test (C63)." },
+ "__visit": ["q_sex"]
+}

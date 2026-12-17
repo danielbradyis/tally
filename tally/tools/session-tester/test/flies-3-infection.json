@@ -1,0 +1,426 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=male]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l0]",
+   "[data-opt=l3]"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=random]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=surv]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=live]"
+  ],
+  "expect": [
+   "What will the flies get?",
+   "Live bacteria, yeast or other microbes"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "P. rettgeri"
+  }
+ },
+ "o_vehicle": {
+  "tap": [
+   "[data-opt=saline]"
+  ]
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=u0]"
+  ]
+ },
+ "o_amounts": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=age]"
+  ]
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_surv]"
+  ]
+ },
+ "q_allow": {
+  "tap": [
+   "[data-opt=age]"
+  ]
+ },
+ "q_allow_age": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "q_second": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "q_dir": {
+  "tap": [
+   "[data-opt=down]"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ]
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 20
+  }
+ },
+ "s_sample": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_parent": {
+  "tap": [
+   "[data-opt=self]"
+  ]
+ },
+ "s_groupmeas": {
+  "tap": [
+   "[data-opt=each]"
+  ]
+ },
+ "s_holders": {
+  "fill": {
+   "#n-in": 16
+  }
+ },
+ "s_amount": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_whenday": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_place": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_runs": {
+  "tap": [
+   "[data-opt=more]"
+  ],
+  "fill2": {
+   "[data-typein=more]": "2"
+  }
+ },
+ "s_start": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=have]"
+  ],
+  "note": "Pilot: about half of infected w1118 die by 120 h; an average with a ± does not fit survival"
+ },
+ "s_e_mean": {
+  "fill": {
+   "#n-in": 50,
+   "#u-in": "% dead by 120 h"
+  }
+ },
+ "s_e_pm": {
+  "tap": [
+   "[data-nd]"
+  ]
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=n]": 320
+  }
+ },
+ "o_limit": {
+  "tap": [
+   "[data-opt=all]"
+  ]
+ },
+ "r_smallest": {
+  "fill": {
+   "#n-in": 2.5,
+   "#u-in": "times as fast"
+  }
+ },
+ "o_split": {
+  "tap": [
+   "[data-opt=half]"
+  ]
+ },
+ "s_prep": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_prep_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_live_start": {
+  "tap": [
+   "[data-opt=fresh]"
+  ]
+ },
+ "s_live_same": {
+  "tap": [
+   "[data-opt=na]"
+  ]
+ },
+ "s_live_grow": {
+  "tap": [
+   "[data-opt=density]"
+  ]
+ },
+ "s_live_check": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_giver": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_mday": {
+  "tap": [
+   "[data-opt=several]"
+  ]
+ },
+ "s_mtime": {
+  "tap": [
+   "[data-opt=several]"
+  ]
+ },
+ "s_mplace": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_morder": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_pick": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_conceal": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_look2": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=partly]"
+  ],
+  "expect": [
+   "will you know which flies had P. rettgeri?",
+   "Partly"
+  ]
+ },
+ "r_carers": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_settle": {
+  "fill": {
+   "#n-in": 1
+  },
+  "tap": [
+   "[data-unit]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=other]"
+  ],
+  "fill2": {
+   "[data-typein=other]": "Deaths at the 3 h check count as injury deaths and are removed"
+  }
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_excl_link": {
+  "tap": [
+   "[data-opt=ns]"
+  ],
+  "expect": "more often with"
+ },
+ "r_missing": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "expect": "be the reason?"
+ },
+ "s_live_new": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "__visit": [
+  "s_runs",
+  "s_live_start",
+  "r_number",
+  "o_event",
+  "o_when_event",
+  "o_length_event",
+  "r_smallest_dead"
+ ],
+ "o_line_name": {
+  "fill": {
+   "#t-in": "lipX[1]"
+  }
+ },
+ "o_backcross_1": {
+  "tap": [
+   "[data-opt=made]"
+  ]
+ },
+ "o_line_more": {
+  "tap": [
+   "[data-opt=rescue]"
+  ]
+ },
+ "o_age_set": {
+  "tap": [
+   "[data-opt=a35]"
+  ]
+ },
+ "s_differ": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "o_event": {
+  "tap": [
+   "[data-opt=yes]"
+  ],
+  "expect": [
+   "For survival, you record when each fly dies. Correct?"
+  ]
+ },
+ "o_summary": {
+  "expect": [
+   "For survival, you record when each fly dies."
+  ],
+  "tap": [
+   "[data-opt]"
+  ]
+ },
+ "r_check": {
+  "expect": [
+   "The person measuring will know which treatment group some of them are in."
+  ],
+  "tap": [
+   "[data-opt]"
+  ]
+ },
+ "o_when_event": {
+  "tap": [
+   "[data-opt=several]"
+  ],
+  "expect": "How often will you check the vials?"
+ },
+ "o_length_event": {
+  "tap": [
+   "[data-opt=typed]"
+  ],
+  "fill2": {
+   "[data-typein=typed]": "120 hours"
+  }
+ },
+ "__never": [
+  "q_line",
+  "q_course",
+  "s_drop",
+  "s_dead_early",
+  "s_e_mean",
+  "r_smallest",
+  "s_mday"
+ ]
+}

@@ -1,0 +1,1155 @@
+{
+ "format": "tally-reference-cases/1",
+ "statistic": {
+  "id": "1.9",
+  "name": "Brown-Forsythe; Bartlett, Levene, Bonett"
+ },
+ "cases": [
+  {
+   "id": "levene.mean.three",
+   "method": "Levene test about the group means (F, df, P)",
+   "data": {
+    "groups": [
+     [
+      4.1,
+      5.2,
+      6.3,
+      5.5,
+      4.8,
+      6.9
+     ],
+     [
+      7.2,
+      9.9,
+      8.1,
+      6.6,
+      9.4,
+      8.8,
+      7.7
+     ],
+     [
+      5.9,
+      6.1,
+      7.3,
+      8.4,
+      6.2,
+      5,
+      7,
+      13.4
+     ]
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, car",
+    "version": "R version 4.3.3 (2024-02-29), car 3.1.2",
+    "call": "car::leveneTest(y ~ g, center = mean)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "levene",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        4.1,
+        5.2,
+        6.3,
+        5.5,
+        4.8,
+        6.9
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        7.2,
+        9.9,
+        8.1,
+        6.6,
+        9.4,
+        8.8,
+        7.7
+       ]
+      },
+      {
+       "name": "g3",
+       "values": [
+        5.9,
+        6.1,
+        7.3,
+        8.4,
+        6.2,
+        5,
+        7,
+        13.4
+       ]
+      }
+     ],
+     {}
+    ],
+    "read": {
+     "F": "test.value",
+     "df1": "test.df.0",
+     "df2": "test.df.1",
+     "p": "test.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 1.2668431511086589,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "df1",
+     "value": 2,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "df2",
+     "value": 18,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.3056681860047197,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-10
+     }
+    }
+   ]
+  },
+  {
+   "id": "brownforsythe.median.three",
+   "method": "Brown-Forsythe spread test: Levene about the group medians",
+   "data": {
+    "groups": [
+     [
+      4.1,
+      5.2,
+      6.3,
+      5.5,
+      4.8,
+      6.9
+     ],
+     [
+      7.2,
+      9.9,
+      8.1,
+      6.6,
+      9.4,
+      8.8,
+      7.7
+     ],
+     [
+      5.9,
+      6.1,
+      7.3,
+      8.4,
+      6.2,
+      5,
+      7,
+      13.4
+     ]
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, car",
+    "version": "R version 4.3.3 (2024-02-29), car 3.1.2",
+    "call": "car::leveneTest(y ~ g, center = median)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "levene",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        4.1,
+        5.2,
+        6.3,
+        5.5,
+        4.8,
+        6.9
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        7.2,
+        9.9,
+        8.1,
+        6.6,
+        9.4,
+        8.8,
+        7.7
+       ]
+      },
+      {
+       "name": "g3",
+       "values": [
+        5.9,
+        6.1,
+        7.3,
+        8.4,
+        6.2,
+        5,
+        7,
+        13.4
+       ]
+      }
+     ],
+     {
+      "center": "median"
+     }
+    ],
+    "read": {
+     "F": "test.value",
+     "df1": "test.df.0",
+     "df2": "test.df.1",
+     "p": "test.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 0.7057579341199013,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "df1",
+     "value": 2,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "df2",
+     "value": 18,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.5068943895856717,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-10
+     }
+    }
+   ]
+  },
+  {
+   "id": "bartlett.three",
+   "method": "Bartlett test of equal variances (K2, df, P)",
+   "data": {
+    "groups": [
+     [
+      4.1,
+      5.2,
+      6.3,
+      5.5,
+      4.8,
+      6.9
+     ],
+     [
+      7.2,
+      9.9,
+      8.1,
+      6.6,
+      9.4,
+      8.8,
+      7.7
+     ],
+     [
+      5.9,
+      6.1,
+      7.3,
+      8.4,
+      6.2,
+      5,
+      7,
+      13.4
+     ]
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R",
+    "version": "R version 4.3.3 (2024-02-29)",
+    "call": "stats::bartlett.test(groups)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "bartlett",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        4.1,
+        5.2,
+        6.3,
+        5.5,
+        4.8,
+        6.9
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        7.2,
+        9.9,
+        8.1,
+        6.6,
+        9.4,
+        8.8,
+        7.7
+       ]
+      },
+      {
+       "name": "g3",
+       "values": [
+        5.9,
+        6.1,
+        7.3,
+        8.4,
+        6.2,
+        5,
+        7,
+        13.4
+       ]
+      }
+     ],
+     {}
+    ],
+    "read": {
+     "K2": "test.value",
+     "df": "test.df",
+     "p": "test.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "K2",
+     "value": 6.045347847997241,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "df",
+     "value": 2,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.048670901918850706,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-10
+     }
+    }
+   ]
+  },
+  {
+   "id": "levene.mean.two.unequal",
+   "method": "Levene test about the group means (F, df, P)",
+   "data": {
+    "groups": [
+     [
+      12.1,
+      11.8,
+      12.6,
+      12,
+      11.9
+     ],
+     [
+      10.2,
+      14.9,
+      9.1,
+      15.6,
+      12.4,
+      8.8,
+      13,
+      16.1,
+      11.1
+     ]
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, car",
+    "version": "R version 4.3.3 (2024-02-29), car 3.1.2",
+    "call": "car::leveneTest(y ~ g, center = mean)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "levene",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        12.1,
+        11.8,
+        12.6,
+        12,
+        11.9
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        10.2,
+        14.9,
+        9.1,
+        15.6,
+        12.4,
+        8.8,
+        13,
+        16.1,
+        11.1
+       ]
+      }
+     ],
+     {}
+    ],
+    "read": {
+     "F": "test.value",
+     "df1": "test.df.0",
+     "df2": "test.df.1",
+     "p": "test.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 11.1516476763073,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "df1",
+     "value": 1,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "df2",
+     "value": 12,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.00589455135892166,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-10
+     }
+    }
+   ]
+  },
+  {
+   "id": "brownforsythe.median.two.unequal",
+   "method": "Brown-Forsythe spread test: Levene about the group medians",
+   "data": {
+    "groups": [
+     [
+      12.1,
+      11.8,
+      12.6,
+      12,
+      11.9
+     ],
+     [
+      10.2,
+      14.9,
+      9.1,
+      15.6,
+      12.4,
+      8.8,
+      13,
+      16.1,
+      11.1
+     ]
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, car",
+    "version": "R version 4.3.3 (2024-02-29), car 3.1.2",
+    "call": "car::leveneTest(y ~ g, center = median)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "levene",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        12.1,
+        11.8,
+        12.6,
+        12,
+        11.9
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        10.2,
+        14.9,
+        9.1,
+        15.6,
+        12.4,
+        8.8,
+        13,
+        16.1,
+        11.1
+       ]
+      }
+     ],
+     {
+      "center": "median"
+     }
+    ],
+    "read": {
+     "F": "test.value",
+     "df1": "test.df.0",
+     "df2": "test.df.1",
+     "p": "test.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 11.056567593480343,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "df1",
+     "value": 1,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "df2",
+     "value": 12,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.006052290239754041,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-10
+     }
+    }
+   ]
+  },
+  {
+   "id": "bartlett.two.unequal",
+   "method": "Bartlett test of equal variances (K2, df, P)",
+   "data": {
+    "groups": [
+     [
+      12.1,
+      11.8,
+      12.6,
+      12,
+      11.9
+     ],
+     [
+      10.2,
+      14.9,
+      9.1,
+      15.6,
+      12.4,
+      8.8,
+      13,
+      16.1,
+      11.1
+     ]
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R",
+    "version": "R version 4.3.3 (2024-02-29)",
+    "call": "stats::bartlett.test(groups)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "bartlett",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        12.1,
+        11.8,
+        12.6,
+        12,
+        11.9
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        10.2,
+        14.9,
+        9.1,
+        15.6,
+        12.4,
+        8.8,
+        13,
+        16.1,
+        11.1
+       ]
+      }
+     ],
+     {}
+    ],
+    "read": {
+     "K2": "test.value",
+     "df": "test.df",
+     "p": "test.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "K2",
+     "value": 11.540156634097697,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "df",
+     "value": 1,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.000681089016403212,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-10
+     }
+    }
+   ]
+  },
+  {
+   "id": "levene.mean.four.ties",
+   "method": "Levene test about the group means (F, df, P)",
+   "data": {
+    "groups": [
+     [
+      3,
+      3,
+      4,
+      5,
+      5
+     ],
+     [
+      2,
+      6,
+      6,
+      9,
+      1,
+      7
+     ],
+     [
+      4,
+      4,
+      4,
+      5,
+      6
+     ],
+     [
+      1,
+      8,
+      3,
+      9,
+      2,
+      10,
+      5
+     ]
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, car",
+    "version": "R version 4.3.3 (2024-02-29), car 3.1.2",
+    "call": "car::leveneTest(y ~ g, center = mean)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "levene",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        3,
+        3,
+        4,
+        5,
+        5
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        2,
+        6,
+        6,
+        9,
+        1,
+        7
+       ]
+      },
+      {
+       "name": "g3",
+       "values": [
+        4,
+        4,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "g4",
+       "values": [
+        1,
+        8,
+        3,
+        9,
+        2,
+        10,
+        5
+       ]
+      }
+     ],
+     {}
+    ],
+    "read": {
+     "F": "test.value",
+     "df1": "test.df.0",
+     "df2": "test.df.1",
+     "p": "test.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 6.261878599270869,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "df1",
+     "value": 3,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "df2",
+     "value": 19,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.0038844272532810166,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-10
+     }
+    }
+   ]
+  },
+  {
+   "id": "brownforsythe.median.four.ties",
+   "method": "Brown-Forsythe spread test: Levene about the group medians",
+   "data": {
+    "groups": [
+     [
+      3,
+      3,
+      4,
+      5,
+      5
+     ],
+     [
+      2,
+      6,
+      6,
+      9,
+      1,
+      7
+     ],
+     [
+      4,
+      4,
+      4,
+      5,
+      6
+     ],
+     [
+      1,
+      8,
+      3,
+      9,
+      2,
+      10,
+      5
+     ]
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, car",
+    "version": "R version 4.3.3 (2024-02-29), car 3.1.2",
+    "call": "car::leveneTest(y ~ g, center = median)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "levene",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        3,
+        3,
+        4,
+        5,
+        5
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        2,
+        6,
+        6,
+        9,
+        1,
+        7
+       ]
+      },
+      {
+       "name": "g3",
+       "values": [
+        4,
+        4,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "g4",
+       "values": [
+        1,
+        8,
+        3,
+        9,
+        2,
+        10,
+        5
+       ]
+      }
+     ],
+     {
+      "center": "median"
+     }
+    ],
+    "read": {
+     "F": "test.value",
+     "df1": "test.df.0",
+     "df2": "test.df.1",
+     "p": "test.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "F",
+     "value": 3.4125641459425933,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "df1",
+     "value": 3,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "df2",
+     "value": 19,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.038558316774355665,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-10
+     }
+    }
+   ]
+  },
+  {
+   "id": "bartlett.four.ties",
+   "method": "Bartlett test of equal variances (K2, df, P)",
+   "data": {
+    "groups": [
+     [
+      3,
+      3,
+      4,
+      5,
+      5
+     ],
+     [
+      2,
+      6,
+      6,
+      9,
+      1,
+      7
+     ],
+     [
+      4,
+      4,
+      4,
+      5,
+      6
+     ],
+     [
+      1,
+      8,
+      3,
+      9,
+      2,
+      10,
+      5
+     ]
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R",
+    "version": "R version 4.3.3 (2024-02-29)",
+    "call": "stats::bartlett.test(groups)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/results/index.mjs",
+    "fn": "bartlett",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        3,
+        3,
+        4,
+        5,
+        5
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        2,
+        6,
+        6,
+        9,
+        1,
+        7
+       ]
+      },
+      {
+       "name": "g3",
+       "values": [
+        4,
+        4,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "name": "g4",
+       "values": [
+        1,
+        8,
+        3,
+        9,
+        2,
+        10,
+        5
+       ]
+      }
+     ],
+     {}
+    ],
+    "read": {
+     "K2": "test.value",
+     "df": "test.df",
+     "p": "test.p"
+    },
+    "load": true
+   },
+   "expected": [
+    {
+     "name": "K2",
+     "value": 10.208318125931461,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "df",
+     "value": 3,
+     "tolerance": {
+      "rel": 0,
+      "abs": 0
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.01687587950539806,
+     "tolerance": {
+      "rel": 0.000001,
+      "abs": 1e-10
+     }
+    }
+   ]
+  }
+ ]
+}

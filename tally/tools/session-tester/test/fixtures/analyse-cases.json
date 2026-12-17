@@ -1,0 +1,11105 @@
+{
+ "made_by": "test/make-fixtures.mjs",
+ "date": "2026-11-11",
+ "cases": [
+  {
+   "name": "welch",
+   "choice": {
+    "label": "row 1",
+    "id": "welch",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      22.63
+     ],
+     [
+      "S002",
+      "control",
+      21.02
+     ],
+     [
+      "S003",
+      "control",
+      19.67
+     ],
+     [
+      "S004",
+      "control",
+      18.73
+     ],
+     [
+      "S005",
+      "control",
+      19.82
+     ],
+     [
+      "S006",
+      "control",
+      20.66
+     ],
+     [
+      "S007",
+      "control",
+      20.37
+     ],
+     [
+      "S008",
+      "control",
+      20.23
+     ],
+     [
+      "S009",
+      "control",
+      21.16
+     ],
+     [
+      "S010",
+      "control",
+      22.53
+     ],
+     [
+      "S011",
+      "control",
+      22.32
+     ],
+     [
+      "S012",
+      "treated",
+      23.33
+     ],
+     [
+      "S013",
+      "treated",
+      22.04
+     ],
+     [
+      "S014",
+      "treated",
+      26.59
+     ],
+     [
+      "S015",
+      "treated",
+      22.1
+     ],
+     [
+      "S016",
+      "treated",
+      19.18
+     ],
+     [
+      "S017",
+      "treated",
+      17.8
+     ],
+     [
+      "S018",
+      "treated",
+      22.48
+     ],
+     [
+      "S019",
+      "treated",
+      24.02
+     ],
+     [
+      "S020",
+      "treated",
+      22.3
+     ],
+     [
+      "S021",
+      "treated",
+      20.35
+     ],
+     [
+      "S022",
+      "treated",
+      20.48
+     ],
+     [
+      "S023",
+      "treated",
+      20.25
+     ],
+     [
+      "S024",
+      "treated",
+      19.13
+     ]
+    ],
+    "seed": 1000,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 11,
+       "treated": 13
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 20.830909090909092,
+       "treated": 21.54230769230769
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "control": 1.25981311745397,
+       "treated": 2.3532040350911414
+      }
+     ],
+     [
+      "difference in means, treated minus control",
+      0.7113986013985993
+     ],
+     [
+      "95% interval",
+      [
+       -0.8696944848603878,
+       2.2924916876575865
+      ]
+     ],
+     [
+      "t",
+      0.9420628001338278
+     ],
+     [
+      "df (Welch)",
+      18.903505750032696
+     ],
+     [
+      "p",
+      0.35804506615776444
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "mannwhitney",
+   "choice": {
+    "label": "row 3",
+    "id": "mannwhitney",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      3
+     ],
+     [
+      "S002",
+      "control",
+      3
+     ],
+     [
+      "S003",
+      "control",
+      5
+     ],
+     [
+      "S004",
+      "control",
+      3
+     ],
+     [
+      "S005",
+      "control",
+      3
+     ],
+     [
+      "S006",
+      "control",
+      4
+     ],
+     [
+      "S007",
+      "control",
+      2
+     ],
+     [
+      "S008",
+      "control",
+      4
+     ],
+     [
+      "S009",
+      "control",
+      2
+     ],
+     [
+      "S010",
+      "control",
+      4
+     ],
+     [
+      "S011",
+      "control",
+      4
+     ],
+     [
+      "S012",
+      "control",
+      2
+     ],
+     [
+      "S013",
+      "control",
+      3
+     ],
+     [
+      "S014",
+      "control",
+      5
+     ],
+     [
+      "S015",
+      "control",
+      4
+     ],
+     [
+      "S016",
+      "treated",
+      4
+     ],
+     [
+      "S017",
+      "treated",
+      4
+     ],
+     [
+      "S018",
+      "treated",
+      5
+     ],
+     [
+      "S019",
+      "treated",
+      4
+     ],
+     [
+      "S020",
+      "treated",
+      4
+     ],
+     [
+      "S021",
+      "treated",
+      3
+     ],
+     [
+      "S022",
+      "treated",
+      5
+     ],
+     [
+      "S023",
+      "treated",
+      5
+     ],
+     [
+      "S024",
+      "treated",
+      5
+     ],
+     [
+      "S025",
+      "treated",
+      4
+     ],
+     [
+      "S026",
+      "treated",
+      5
+     ],
+     [
+      "S027",
+      "treated",
+      5
+     ],
+     [
+      "S028",
+      "treated",
+      4
+     ],
+     [
+      "S029",
+      "treated",
+      4
+     ]
+    ],
+    "seed": 1001,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Mann-Whitney U test",
+    "id": "mannwhitney",
+    "assumptions": "Independent values; only their order is used.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 15,
+       "treated": 14
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 3.4,
+       "treated": 4.357142857142857
+      }
+     ],
+     [
+      "median by side",
+      {
+       "control": 3,
+       "treated": 4
+      }
+     ],
+     [
+      "U (pairs in which treated is larger; ties count a half)",
+      163
+     ],
+     [
+      "method",
+      "normal approximation with continuity correction"
+     ],
+     [
+      "p",
+      0.00813684976041647
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "mannwhitney-count",
+   "choice": {
+    "label": "row 3",
+    "id": "mannwhitney",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      9
+     ],
+     [
+      "S002",
+      "control",
+      16
+     ],
+     [
+      "S003",
+      "control",
+      20
+     ],
+     [
+      "S004",
+      "control",
+      36
+     ],
+     [
+      "S005",
+      "control",
+      19
+     ],
+     [
+      "S006",
+      "control",
+      10
+     ],
+     [
+      "S007",
+      "control",
+      16
+     ],
+     [
+      "S008",
+      "control",
+      22
+     ],
+     [
+      "S009",
+      "control",
+      19
+     ],
+     [
+      "S010",
+      "control",
+      17
+     ],
+     [
+      "S011",
+      "control",
+      20
+     ],
+     [
+      "S012",
+      "control",
+      23
+     ],
+     [
+      "S013",
+      "control",
+      13
+     ],
+     [
+      "S014",
+      "control",
+      9
+     ],
+     [
+      "S015",
+      "control",
+      22
+     ],
+     [
+      "S016",
+      "control",
+      15
+     ],
+     [
+      "S017",
+      "treated",
+      24
+     ],
+     [
+      "S018",
+      "treated",
+      30
+     ],
+     [
+      "S019",
+      "treated",
+      42
+     ],
+     [
+      "S020",
+      "treated",
+      31
+     ],
+     [
+      "S021",
+      "treated",
+      47
+     ],
+     [
+      "S022",
+      "treated",
+      29
+     ],
+     [
+      "S023",
+      "treated",
+      24
+     ],
+     [
+      "S024",
+      "treated",
+      19
+     ],
+     [
+      "S025",
+      "treated",
+      40
+     ],
+     [
+      "S026",
+      "treated",
+      18
+     ],
+     [
+      "S027",
+      "treated",
+      47
+     ],
+     [
+      "S028",
+      "treated",
+      30
+     ],
+     [
+      "S029",
+      "treated",
+      29
+     ],
+     [
+      "S030",
+      "treated",
+      21
+     ],
+     [
+      "S031",
+      "treated",
+      24
+     ],
+     [
+      "S032",
+      "treated",
+      25
+     ]
+    ],
+    "seed": 1002,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Mann-Whitney U test",
+    "id": "mannwhitney",
+    "assumptions": "Independent values; only their order is used.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 16,
+       "treated": 16
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 17.875,
+       "treated": 30
+      }
+     ],
+     [
+      "median by side",
+      {
+       "control": 18,
+       "treated": 29
+      }
+     ],
+     [
+      "U (pairs in which treated is larger; ties count a half)",
+      228
+     ],
+     [
+      "method",
+      "normal approximation with continuity correction"
+     ],
+     [
+      "p",
+      0.00017319416332861744
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "pairedt",
+   "choice": {
+    "label": "row 5",
+    "id": "pairedt",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "treated",
+     "control"
+    ],
+    "rows": [
+     [
+      "S001",
+      "treated",
+      46.08,
+      46.09
+     ],
+     [
+      "S002",
+      "control",
+      50.67,
+      45.44
+     ],
+     [
+      "S003",
+      "treated",
+      54.48,
+      53.69
+     ],
+     [
+      "S004",
+      "control",
+      43.54,
+      45.33
+     ],
+     [
+      "S005",
+      "treated",
+      56.9,
+      58.54
+     ],
+     [
+      "S006",
+      "control",
+      43.75,
+      44.8
+     ],
+     [
+      "S007",
+      "treated",
+      53.58,
+      46.79
+     ],
+     [
+      "S008",
+      "control",
+      46.95,
+      44.86
+     ],
+     [
+      "S009",
+      "treated",
+      49.17,
+      56.52
+     ],
+     [
+      "S010",
+      "control",
+      50.84,
+      47.53
+     ],
+     [
+      "S011",
+      "treated",
+      50.23,
+      52.56
+     ],
+     [
+      "S012",
+      "control",
+      49.71,
+      47.45
+     ],
+     [
+      "S013",
+      "treated",
+      51.64,
+      48.51
+     ],
+     [
+      "S014",
+      "control",
+      55.8,
+      48.97
+     ]
+    ],
+    "seed": 1003,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.6 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Paired t test",
+    "id": "pairedt",
+    "assumptions": "Pairs from the same one; the differences roughly bell-shaped, or enough of them.",
+    "lines": [
+     [
+      "pairs",
+      14
+     ],
+     [
+      "mean difference, treated minus control",
+      1.1614285714285715
+     ],
+     [
+      "95% interval",
+      [
+       -1.094867181244155,
+       3.417724324101298
+      ]
+     ],
+     [
+      "t",
+      1.112050084507955
+     ],
+     [
+      "df",
+      13
+     ],
+     [
+      "p",
+      0.28625927130506834
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "wilcoxon",
+   "choice": {
+    "label": "row 7",
+    "id": "wilcoxon",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "treated",
+     "control"
+    ],
+    "rows": [
+     [
+      "S001",
+      "treated",
+      4,
+      5
+     ],
+     [
+      "S002",
+      "control",
+      4,
+      4
+     ],
+     [
+      "S003",
+      "treated",
+      4,
+      5
+     ],
+     [
+      "S004",
+      "control",
+      5,
+      3
+     ],
+     [
+      "S005",
+      "treated",
+      6,
+      4
+     ],
+     [
+      "S006",
+      "control",
+      5,
+      2
+     ],
+     [
+      "S007",
+      "treated",
+      4,
+      4
+     ],
+     [
+      "S008",
+      "control",
+      7,
+      6
+     ],
+     [
+      "S009",
+      "treated",
+      4,
+      2
+     ],
+     [
+      "S010",
+      "control",
+      4,
+      6
+     ],
+     [
+      "S011",
+      "treated",
+      5,
+      3
+     ],
+     [
+      "S012",
+      "control",
+      2,
+      3
+     ],
+     [
+      "S013",
+      "treated",
+      4,
+      2
+     ],
+     [
+      "S014",
+      "control",
+      7,
+      3
+     ],
+     [
+      "S015",
+      "treated",
+      5,
+      3
+     ],
+     [
+      "S016",
+      "control",
+      3,
+      1
+     ],
+     [
+      "S017",
+      "treated",
+      2,
+      1
+     ],
+     [
+      "S018",
+      "control",
+      6,
+      4
+     ],
+     [
+      "S019",
+      "treated",
+      7,
+      3
+     ],
+     [
+      "S020",
+      "control",
+      7,
+      2
+     ],
+     [
+      "S021",
+      "treated",
+      2,
+      4
+     ],
+     [
+      "S022",
+      "control",
+      7,
+      7
+     ],
+     [
+      "S023",
+      "treated",
+      6,
+      4
+     ],
+     [
+      "S024",
+      "control",
+      5,
+      5
+     ],
+     [
+      "S025",
+      "treated",
+      5,
+      5
+     ],
+     [
+      "S026",
+      "control",
+      1,
+      3
+     ],
+     [
+      "S027",
+      "treated",
+      4,
+      1
+     ],
+     [
+      "S028",
+      "control",
+      7,
+      5
+     ],
+     [
+      "S029",
+      "treated",
+      4,
+      6
+     ],
+     [
+      "S030",
+      "control",
+      4,
+      4
+     ]
+    ],
+    "seed": 1004,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.5 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Wilcoxon signed-rank test",
+    "id": "wilcoxon",
+    "assumptions": "Pairs from the same one; the differences roughly symmetric; only their ranked sizes are used.",
+    "lines": [
+     [
+      "pairs",
+      30
+     ],
+     [
+      "W+ (sum of ranks of positive differences)",
+      241
+     ],
+     [
+      "method",
+      "normal approximation with continuity correction"
+     ],
+     [
+      "p",
+      0.008024513503411334
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "welchanova",
+   "choice": {
+    "label": "row 8",
+    "id": "welchanova",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      3.72
+     ],
+     [
+      "S002",
+      "control",
+      4.28
+     ],
+     [
+      "S003",
+      "control",
+      5.52
+     ],
+     [
+      "S004",
+      "control",
+      5.16
+     ],
+     [
+      "S005",
+      "control",
+      7.08
+     ],
+     [
+      "S006",
+      "control",
+      5.02
+     ],
+     [
+      "S007",
+      "control",
+      3.36
+     ],
+     [
+      "S008",
+      "control",
+      5.44
+     ],
+     [
+      "S009",
+      "control",
+      3.98
+     ],
+     [
+      "S010",
+      "control",
+      4.18
+     ],
+     [
+      "S011",
+      "low",
+      4.06
+     ],
+     [
+      "S012",
+      "low",
+      6.66
+     ],
+     [
+      "S013",
+      "low",
+      8.24
+     ],
+     [
+      "S014",
+      "low",
+      6.48
+     ],
+     [
+      "S015",
+      "low",
+      6.31
+     ],
+     [
+      "S016",
+      "low",
+      5.32
+     ],
+     [
+      "S017",
+      "low",
+      6.21
+     ],
+     [
+      "S018",
+      "low",
+      6.49
+     ],
+     [
+      "S019",
+      "low",
+      5.94
+     ],
+     [
+      "S020",
+      "low",
+      4.23
+     ],
+     [
+      "S021",
+      "low",
+      6.8
+     ],
+     [
+      "S022",
+      "low",
+      4.84
+     ],
+     [
+      "S023",
+      "high",
+      8.85
+     ],
+     [
+      "S024",
+      "high",
+      7.03
+     ],
+     [
+      "S025",
+      "high",
+      5.6
+     ],
+     [
+      "S026",
+      "high",
+      6.12
+     ],
+     [
+      "S027",
+      "high",
+      8.71
+     ],
+     [
+      "S028",
+      "high",
+      7.21
+     ],
+     [
+      "S029",
+      "high",
+      6.82
+     ],
+     [
+      "S030",
+      "high",
+      6.55
+     ],
+     [
+      "S031",
+      "high",
+      7.51
+     ]
+    ],
+    "seed": 1005,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 10,
+       "low": 12,
+       "high": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 4.774,
+       "low": 5.965,
+       "high": 7.155555555555556
+      }
+     ],
+     [
+      "F (Welch)",
+      10.891919700361276
+     ],
+     [
+      "df",
+      [
+       2,
+       18.23311889272574
+      ]
+     ],
+     [
+      "p",
+      0.000772254729663497
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "kruskal",
+   "choice": {
+    "label": "row 10",
+    "id": "kruskal",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      3
+     ],
+     [
+      "S002",
+      "control",
+      1
+     ],
+     [
+      "S003",
+      "control",
+      3
+     ],
+     [
+      "S004",
+      "control",
+      3
+     ],
+     [
+      "S005",
+      "control",
+      3
+     ],
+     [
+      "S006",
+      "control",
+      2
+     ],
+     [
+      "S007",
+      "control",
+      3
+     ],
+     [
+      "S008",
+      "control",
+      5
+     ],
+     [
+      "S009",
+      "control",
+      3
+     ],
+     [
+      "S010",
+      "control",
+      3
+     ],
+     [
+      "S011",
+      "control",
+      5
+     ],
+     [
+      "S012",
+      "control",
+      3
+     ],
+     [
+      "S013",
+      "low",
+      3
+     ],
+     [
+      "S014",
+      "low",
+      5
+     ],
+     [
+      "S015",
+      "low",
+      3
+     ],
+     [
+      "S016",
+      "low",
+      3
+     ],
+     [
+      "S017",
+      "low",
+      5
+     ],
+     [
+      "S018",
+      "low",
+      5
+     ],
+     [
+      "S019",
+      "low",
+      4
+     ],
+     [
+      "S020",
+      "low",
+      5
+     ],
+     [
+      "S021",
+      "low",
+      5
+     ],
+     [
+      "S022",
+      "low",
+      3
+     ],
+     [
+      "S023",
+      "low",
+      3
+     ],
+     [
+      "S024",
+      "low",
+      4
+     ],
+     [
+      "S025",
+      "high",
+      4
+     ],
+     [
+      "S026",
+      "high",
+      4
+     ],
+     [
+      "S027",
+      "high",
+      3
+     ],
+     [
+      "S028",
+      "high",
+      5
+     ],
+     [
+      "S029",
+      "high",
+      5
+     ],
+     [
+      "S030",
+      "high",
+      5
+     ],
+     [
+      "S031",
+      "high",
+      2
+     ],
+     [
+      "S032",
+      "high",
+      2
+     ],
+     [
+      "S033",
+      "high",
+      5
+     ],
+     [
+      "S034",
+      "high",
+      5
+     ],
+     [
+      "S035",
+      "high",
+      5
+     ],
+     [
+      "S036",
+      "high",
+      3
+     ]
+    ],
+    "seed": 1006,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Kruskal-Wallis test",
+    "id": "kruskal",
+    "assumptions": "Independent values; only their order is used.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 12,
+       "low": 12,
+       "high": 12
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 3.0833333333333335,
+       "low": 4,
+       "high": 4
+      }
+     ],
+     [
+      "H (tie-corrected)",
+      4.923155737704922
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.08530025211578579
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "twoway",
+   "choice": {
+    "label": "row 17",
+    "id": "twoway",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "sex",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "female",
+      29.14
+     ],
+     [
+      "S002",
+      "control",
+      "male",
+      30.41
+     ],
+     [
+      "S003",
+      "control",
+      "female",
+      29.33
+     ],
+     [
+      "S004",
+      "control",
+      "male",
+      26.46
+     ],
+     [
+      "S005",
+      "control",
+      "female",
+      30.25
+     ],
+     [
+      "S006",
+      "control",
+      "male",
+      26.26
+     ],
+     [
+      "S007",
+      "control",
+      "female",
+      28.19
+     ],
+     [
+      "S008",
+      "control",
+      "male",
+      28.02
+     ],
+     [
+      "S009",
+      "control",
+      "female",
+      28.45
+     ],
+     [
+      "S010",
+      "control",
+      "male",
+      26.13
+     ],
+     [
+      "S011",
+      "control",
+      "female",
+      27.1
+     ],
+     [
+      "S012",
+      "control",
+      "male",
+      28.03
+     ],
+     [
+      "S013",
+      "treated",
+      "female",
+      30.99
+     ],
+     [
+      "S014",
+      "treated",
+      "male",
+      30.88
+     ],
+     [
+      "S015",
+      "treated",
+      "female",
+      29.5
+     ],
+     [
+      "S016",
+      "treated",
+      "male",
+      29.81
+     ],
+     [
+      "S017",
+      "treated",
+      "female",
+      28.54
+     ],
+     [
+      "S018",
+      "treated",
+      "male",
+      33.28
+     ],
+     [
+      "S019",
+      "treated",
+      "female",
+      29.57
+     ],
+     [
+      "S020",
+      "treated",
+      "male",
+      33.69
+     ],
+     [
+      "S021",
+      "treated",
+      "female",
+      33.76
+     ],
+     [
+      "S022",
+      "treated",
+      "male",
+      34.14
+     ],
+     [
+      "S023",
+      "treated",
+      "female",
+      27.81
+     ],
+     [
+      "S024",
+      "treated",
+      "male",
+      28.81
+     ]
+    ],
+    "seed": 1007,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Two-way ANOVA",
+    "id": "twoway",
+    "assumptions": "Independent values; roughly bell-shaped within each combination, with similar spread; Type III sums of squares.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 12,
+       "treated": 12
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 28.1475,
+       "treated": 30.898333333333333
+      }
+     ],
+     [
+      "levels of sex",
+      [
+       "female",
+       "male"
+      ]
+     ],
+     [
+      "side: F, df, p",
+      [
+       13.589905561850982,
+       1,
+       0.0014626489842748704
+      ]
+     ],
+     [
+      "sex: F, df, p",
+      [
+       0.13499484544954432,
+       1,
+       0.7171676501981064
+      ]
+     ],
+     [
+      "interaction: F, df, p",
+      [
+       3.858842641913518,
+       1,
+       0.06353313409825959
+      ]
+     ],
+     [
+      "residual df",
+      20
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "twoway-second",
+   "choice": {
+    "label": "row 17",
+    "id": "twoway",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "second",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "level 1",
+      31.74
+     ],
+     [
+      "S002",
+      "control",
+      "level 2",
+      30.62
+     ],
+     [
+      "S003",
+      "control",
+      "level 1",
+      22.18
+     ],
+     [
+      "S004",
+      "control",
+      "level 2",
+      29.99
+     ],
+     [
+      "S005",
+      "control",
+      "level 1",
+      35.45
+     ],
+     [
+      "S006",
+      "control",
+      "level 2",
+      29.38
+     ],
+     [
+      "S007",
+      "control",
+      "level 1",
+      30.09
+     ],
+     [
+      "S008",
+      "control",
+      "level 2",
+      34.84
+     ],
+     [
+      "S009",
+      "control",
+      "level 1",
+      31.46
+     ],
+     [
+      "S010",
+      "control",
+      "level 2",
+      29.76
+     ],
+     [
+      "S011",
+      "low",
+      "level 1",
+      32.96
+     ],
+     [
+      "S012",
+      "low",
+      "level 2",
+      29.55
+     ],
+     [
+      "S013",
+      "low",
+      "level 1",
+      32.79
+     ],
+     [
+      "S014",
+      "low",
+      "level 2",
+      32.03
+     ],
+     [
+      "S015",
+      "low",
+      "level 1",
+      25.9
+     ],
+     [
+      "S016",
+      "low",
+      "level 2",
+      31.63
+     ],
+     [
+      "S017",
+      "low",
+      "level 1",
+      31.08
+     ],
+     [
+      "S018",
+      "low",
+      "level 2",
+      26.65
+     ],
+     [
+      "S019",
+      "low",
+      "level 1",
+      29.19
+     ],
+     [
+      "S020",
+      "low",
+      "level 2",
+      28.05
+     ],
+     [
+      "S021",
+      "high",
+      "level 1",
+      32.5
+     ],
+     [
+      "S022",
+      "high",
+      "level 2",
+      35.51
+     ],
+     [
+      "S023",
+      "high",
+      "level 1",
+      29.69
+     ],
+     [
+      "S024",
+      "high",
+      "level 2",
+      30.2
+     ],
+     [
+      "S025",
+      "high",
+      "level 1",
+      36.07
+     ],
+     [
+      "S026",
+      "high",
+      "level 2",
+      27.21
+     ],
+     [
+      "S027",
+      "high",
+      "level 1",
+      36.43
+     ],
+     [
+      "S028",
+      "high",
+      "level 2",
+      33.23
+     ],
+     [
+      "S029",
+      "high",
+      "level 1",
+      35
+     ],
+     [
+      "S030",
+      "high",
+      "level 2",
+      27.76
+     ],
+     [
+      "S031",
+      "high",
+      "level 1",
+      33.33
+     ]
+    ],
+    "seed": 1008,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Two-way ANOVA",
+    "id": "twoway",
+    "assumptions": "Independent values; roughly bell-shaped within each combination, with similar spread; Type III sums of squares.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 10,
+       "low": 10,
+       "high": 11
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 30.551000000000002,
+       "low": 29.983,
+       "high": 32.448181818181816
+      }
+     ],
+     [
+      "levels of second",
+      [
+       "level 1",
+       "level 2"
+      ]
+     ],
+     [
+      "side: F, df, p",
+      [
+       1.5262861035711108,
+       2,
+       0.23691442095578785
+      ]
+     ],
+     [
+      "second: F, df, p",
+      [
+       0.8215232906152378,
+       1,
+       0.3733886913664122
+      ]
+     ],
+     [
+      "interaction: F, df, p",
+      [
+       0.9362769700434894,
+       2,
+       0.405404268593333
+      ]
+     ],
+     [
+      "residual df",
+      25
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "fisher",
+   "choice": {
+    "label": "row 24",
+    "id": "fisher",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "yes"
+     ],
+     [
+      "S002",
+      "control",
+      "no"
+     ],
+     [
+      "S003",
+      "control",
+      "no"
+     ],
+     [
+      "S004",
+      "control",
+      "no"
+     ],
+     [
+      "S005",
+      "control",
+      "yes"
+     ],
+     [
+      "S006",
+      "control",
+      "yes"
+     ],
+     [
+      "S007",
+      "control",
+      "no"
+     ],
+     [
+      "S008",
+      "control",
+      "yes"
+     ],
+     [
+      "S009",
+      "control",
+      "no"
+     ],
+     [
+      "S010",
+      "control",
+      "yes"
+     ],
+     [
+      "S011",
+      "control",
+      "no"
+     ],
+     [
+      "S012",
+      "control",
+      "no"
+     ],
+     [
+      "S013",
+      "control",
+      "yes"
+     ],
+     [
+      "S014",
+      "control",
+      "no"
+     ],
+     [
+      "S015",
+      "control",
+      "no"
+     ],
+     [
+      "S016",
+      "control",
+      "no"
+     ],
+     [
+      "S017",
+      "control",
+      "no"
+     ],
+     [
+      "S018",
+      "control",
+      "no"
+     ],
+     [
+      "S019",
+      "control",
+      "no"
+     ],
+     [
+      "S020",
+      "control",
+      "yes"
+     ],
+     [
+      "S021",
+      "treated",
+      "no"
+     ],
+     [
+      "S022",
+      "treated",
+      "no"
+     ],
+     [
+      "S023",
+      "treated",
+      "yes"
+     ],
+     [
+      "S024",
+      "treated",
+      "no"
+     ],
+     [
+      "S025",
+      "treated",
+      "yes"
+     ],
+     [
+      "S026",
+      "treated",
+      "yes"
+     ],
+     [
+      "S027",
+      "treated",
+      "no"
+     ],
+     [
+      "S028",
+      "treated",
+      "no"
+     ],
+     [
+      "S029",
+      "treated",
+      "yes"
+     ],
+     [
+      "S030",
+      "treated",
+      "no"
+     ],
+     [
+      "S031",
+      "treated",
+      "no"
+     ],
+     [
+      "S032",
+      "treated",
+      "yes"
+     ],
+     [
+      "S033",
+      "treated",
+      "no"
+     ],
+     [
+      "S034",
+      "treated",
+      "no"
+     ],
+     [
+      "S035",
+      "treated",
+      "yes"
+     ],
+     [
+      "S036",
+      "treated",
+      "no"
+     ],
+     [
+      "S037",
+      "treated",
+      "yes"
+     ],
+     [
+      "S038",
+      "treated",
+      "yes"
+     ],
+     [
+      "S039",
+      "treated",
+      "yes"
+     ],
+     [
+      "S040",
+      "treated",
+      "yes"
+     ],
+     [
+      "S041",
+      "treated",
+      "yes"
+     ],
+     [
+      "S042",
+      "treated",
+      "yes"
+     ]
+    ],
+    "seed": 1009,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Fisher's exact test",
+    "id": "fisher",
+    "assumptions": "Independent individuals, each counted once.",
+    "lines": [
+     [
+      "table (rows: treated, control; columns: yes, no)",
+      [
+       [
+        12,
+        10
+       ],
+       [
+        7,
+        13
+       ]
+      ]
+     ],
+     [
+      "share with a yes, treated and control",
+      [
+       0.5454545454545454,
+       0.35
+      ]
+     ],
+     [
+      "odds ratio, treated to control (conditional maximum likelihood)",
+      2.1854588143265894
+     ],
+     [
+      "95% interval",
+      [
+       0.5468527750848218,
+       9.322372000996046
+      ]
+     ],
+     [
+      "p",
+      0.23208865479681834
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "chisq",
+   "choice": {
+    "label": "row 25",
+    "id": "chisq",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "type 3"
+     ],
+     [
+      "S002",
+      "control",
+      "type 1"
+     ],
+     [
+      "S003",
+      "control",
+      "type 3"
+     ],
+     [
+      "S004",
+      "control",
+      "type 1"
+     ],
+     [
+      "S005",
+      "control",
+      "type 1"
+     ],
+     [
+      "S006",
+      "control",
+      "type 2"
+     ],
+     [
+      "S007",
+      "control",
+      "type 2"
+     ],
+     [
+      "S008",
+      "control",
+      "type 3"
+     ],
+     [
+      "S009",
+      "control",
+      "type 1"
+     ],
+     [
+      "S010",
+      "control",
+      "type 2"
+     ],
+     [
+      "S011",
+      "control",
+      "type 3"
+     ],
+     [
+      "S012",
+      "control",
+      "type 3"
+     ],
+     [
+      "S013",
+      "control",
+      "type 1"
+     ],
+     [
+      "S014",
+      "control",
+      "type 1"
+     ],
+     [
+      "S015",
+      "control",
+      "type 1"
+     ],
+     [
+      "S016",
+      "control",
+      "type 2"
+     ],
+     [
+      "S017",
+      "control",
+      "type 1"
+     ],
+     [
+      "S018",
+      "control",
+      "type 2"
+     ],
+     [
+      "S019",
+      "control",
+      "type 2"
+     ],
+     [
+      "S020",
+      "control",
+      "type 1"
+     ],
+     [
+      "S021",
+      "control",
+      "type 1"
+     ],
+     [
+      "S022",
+      "control",
+      "type 2"
+     ],
+     [
+      "S023",
+      "control",
+      "type 1"
+     ],
+     [
+      "S024",
+      "control",
+      "type 1"
+     ],
+     [
+      "S025",
+      "control",
+      "type 1"
+     ],
+     [
+      "S026",
+      "control",
+      "type 3"
+     ],
+     [
+      "S027",
+      "control",
+      "type 1"
+     ],
+     [
+      "S028",
+      "control",
+      "type 1"
+     ],
+     [
+      "S029",
+      "control",
+      "type 3"
+     ],
+     [
+      "S030",
+      "control",
+      "type 1"
+     ],
+     [
+      "S031",
+      "control",
+      "type 2"
+     ],
+     [
+      "S032",
+      "control",
+      "type 2"
+     ],
+     [
+      "S033",
+      "control",
+      "type 2"
+     ],
+     [
+      "S034",
+      "control",
+      "type 3"
+     ],
+     [
+      "S035",
+      "control",
+      "type 1"
+     ],
+     [
+      "S036",
+      "control",
+      "type 2"
+     ],
+     [
+      "S037",
+      "control",
+      "type 1"
+     ],
+     [
+      "S038",
+      "control",
+      "type 3"
+     ],
+     [
+      "S039",
+      "control",
+      "type 3"
+     ],
+     [
+      "S040",
+      "control",
+      "type 1"
+     ],
+     [
+      "S041",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S042",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S043",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S044",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S045",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S046",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S047",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S048",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S049",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S050",
+      "treated",
+      "type 1"
+     ],
+     [
+      "S051",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S052",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S053",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S054",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S055",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S056",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S057",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S058",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S059",
+      "treated",
+      "type 1"
+     ],
+     [
+      "S060",
+      "treated",
+      "type 1"
+     ],
+     [
+      "S061",
+      "treated",
+      "type 1"
+     ],
+     [
+      "S062",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S063",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S064",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S065",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S066",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S067",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S068",
+      "treated",
+      "type 1"
+     ],
+     [
+      "S069",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S070",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S071",
+      "treated",
+      "type 1"
+     ],
+     [
+      "S072",
+      "treated",
+      "type 3"
+     ],
+     [
+      "S073",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S074",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S075",
+      "treated",
+      "type 1"
+     ],
+     [
+      "S076",
+      "treated",
+      "type 1"
+     ],
+     [
+      "S077",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S078",
+      "treated",
+      "type 1"
+     ],
+     [
+      "S079",
+      "treated",
+      "type 2"
+     ],
+     [
+      "S080",
+      "treated",
+      "type 2"
+     ]
+    ],
+    "seed": 1010,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Chi-square test of independence",
+    "id": "chisq",
+    "assumptions": "Independent individuals, each counted once; expected counts reported.",
+    "lines": [
+     [
+      "table (rows: control, treated; columns: type 1, type 2, type 3)",
+      [
+       [
+        19,
+        11,
+        10
+       ],
+       [
+        9,
+        19,
+        12
+       ]
+      ]
+     ],
+     [
+      "chi-square (no continuity correction)",
+      5.886580086580087
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "smallest expected count",
+      11
+     ],
+     [
+      "p",
+      0.0526920840082142
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "mcnemar",
+   "choice": {
+    "label": "row 26",
+    "id": "mcnemar",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "treated",
+     "control"
+    ],
+    "rows": [
+     [
+      "S001",
+      "treated",
+      "no",
+      "no"
+     ],
+     [
+      "S002",
+      "control",
+      "yes",
+      "no"
+     ],
+     [
+      "S003",
+      "treated",
+      "yes",
+      "yes"
+     ],
+     [
+      "S004",
+      "control",
+      "no",
+      "no"
+     ],
+     [
+      "S005",
+      "treated",
+      "yes",
+      "yes"
+     ],
+     [
+      "S006",
+      "control",
+      "no",
+      "no"
+     ],
+     [
+      "S007",
+      "treated",
+      "yes",
+      "no"
+     ],
+     [
+      "S008",
+      "control",
+      "yes",
+      "yes"
+     ],
+     [
+      "S009",
+      "treated",
+      "yes",
+      "yes"
+     ],
+     [
+      "S010",
+      "control",
+      "no",
+      "no"
+     ],
+     [
+      "S011",
+      "treated",
+      "no",
+      "no"
+     ],
+     [
+      "S012",
+      "control",
+      "no",
+      "no"
+     ],
+     [
+      "S013",
+      "treated",
+      "yes",
+      "yes"
+     ],
+     [
+      "S014",
+      "control",
+      "yes",
+      "yes"
+     ],
+     [
+      "S015",
+      "treated",
+      "yes",
+      "no"
+     ],
+     [
+      "S016",
+      "control",
+      "yes",
+      "no"
+     ],
+     [
+      "S017",
+      "treated",
+      "no",
+      "no"
+     ],
+     [
+      "S018",
+      "control",
+      "yes",
+      "yes"
+     ],
+     [
+      "S019",
+      "treated",
+      "yes",
+      "no"
+     ],
+     [
+      "S020",
+      "control",
+      "yes",
+      "no"
+     ],
+     [
+      "S021",
+      "treated",
+      "yes",
+      "yes"
+     ],
+     [
+      "S022",
+      "control",
+      "yes",
+      "no"
+     ],
+     [
+      "S023",
+      "treated",
+      "yes",
+      "no"
+     ],
+     [
+      "S024",
+      "control",
+      "yes",
+      "no"
+     ],
+     [
+      "S025",
+      "treated",
+      "yes",
+      "no"
+     ],
+     [
+      "S026",
+      "control",
+      "yes",
+      "no"
+     ],
+     [
+      "S027",
+      "treated",
+      "yes",
+      "yes"
+     ],
+     [
+      "S028",
+      "control",
+      "no",
+      "no"
+     ],
+     [
+      "S029",
+      "treated",
+      "yes",
+      "no"
+     ],
+     [
+      "S030",
+      "control",
+      "no",
+      "no"
+     ],
+     [
+      "S031",
+      "treated",
+      "yes",
+      "yes"
+     ],
+     [
+      "S032",
+      "control",
+      "no",
+      "yes"
+     ],
+     [
+      "S033",
+      "treated",
+      "yes",
+      "yes"
+     ],
+     [
+      "S034",
+      "control",
+      "yes",
+      "no"
+     ],
+     [
+      "S035",
+      "treated",
+      "no",
+      "yes"
+     ],
+     [
+      "S036",
+      "control",
+      "yes",
+      "yes"
+     ],
+     [
+      "S037",
+      "treated",
+      "no",
+      "no"
+     ],
+     [
+      "S038",
+      "control",
+      "no",
+      "no"
+     ],
+     [
+      "S039",
+      "treated",
+      "no",
+      "no"
+     ],
+     [
+      "S040",
+      "control",
+      "yes",
+      "no"
+     ]
+    ],
+    "seed": 1011,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.5 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "McNemar's exact test",
+    "id": "mcnemar",
+    "assumptions": "Pairs from the same one; only those that changed carry information.",
+    "lines": [
+     [
+      "pairs: both yes, yes only under treated, yes only under control, both no",
+      [
+       12,
+       14,
+       2,
+       12
+      ]
+     ],
+     [
+      "p (exact, two-sided)",
+      0.004180908203125001
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "kaplanmeier",
+   "choice": {
+    "label": "row 34",
+    "id": "kaplanmeier",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "time",
+     "event"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      7.69,
+      1
+     ],
+     [
+      "S002",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S003",
+      "control",
+      3.3,
+      1
+     ],
+     [
+      "S004",
+      "control",
+      17.64,
+      1
+     ],
+     [
+      "S005",
+      "control",
+      0.47,
+      1
+     ],
+     [
+      "S006",
+      "control",
+      15.69,
+      1
+     ],
+     [
+      "S007",
+      "control",
+      1.39,
+      1
+     ],
+     [
+      "S008",
+      "control",
+      2.06,
+      1
+     ],
+     [
+      "S009",
+      "control",
+      7.1,
+      1
+     ],
+     [
+      "S010",
+      "control",
+      14.35,
+      1
+     ],
+     [
+      "S011",
+      "control",
+      2.36,
+      1
+     ],
+     [
+      "S012",
+      "control",
+      1.75,
+      1
+     ],
+     [
+      "S013",
+      "control",
+      5.62,
+      1
+     ],
+     [
+      "S014",
+      "control",
+      0.41,
+      1
+     ],
+     [
+      "S015",
+      "control",
+      3.14,
+      1
+     ],
+     [
+      "S016",
+      "control",
+      13.4,
+      1
+     ],
+     [
+      "S017",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S018",
+      "control",
+      2.08,
+      1
+     ],
+     [
+      "S019",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S020",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S021",
+      "treated",
+      0.66,
+      1
+     ],
+     [
+      "S022",
+      "treated",
+      1.28,
+      1
+     ],
+     [
+      "S023",
+      "treated",
+      4,
+      1
+     ],
+     [
+      "S024",
+      "treated",
+      20,
+      0
+     ],
+     [
+      "S025",
+      "treated",
+      15.3,
+      1
+     ],
+     [
+      "S026",
+      "treated",
+      3.5,
+      1
+     ],
+     [
+      "S027",
+      "treated",
+      2.71,
+      1
+     ],
+     [
+      "S028",
+      "treated",
+      10.57,
+      1
+     ],
+     [
+      "S029",
+      "treated",
+      6.65,
+      1
+     ],
+     [
+      "S030",
+      "treated",
+      5.79,
+      1
+     ],
+     [
+      "S031",
+      "treated",
+      20,
+      0
+     ],
+     [
+      "S032",
+      "treated",
+      16.19,
+      1
+     ],
+     [
+      "S033",
+      "treated",
+      20,
+      0
+     ],
+     [
+      "S034",
+      "treated",
+      2.68,
+      1
+     ],
+     [
+      "S035",
+      "treated",
+      17.9,
+      1
+     ],
+     [
+      "S036",
+      "treated",
+      20,
+      0
+     ],
+     [
+      "S037",
+      "treated",
+      3.82,
+      1
+     ],
+     [
+      "S038",
+      "treated",
+      4.14,
+      1
+     ],
+     [
+      "S039",
+      "treated",
+      1.5,
+      1
+     ],
+     [
+      "S040",
+      "treated",
+      7.97,
+      1
+     ]
+    ],
+    "seed": 1012,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Kaplan-Meier curves and the log-rank test",
+    "id": "kaplanmeier",
+    "assumptions": "Independent individuals; still event-free at the end of follow-up counts as censored; censoring unrelated to the side.",
+    "lines": [
+     [
+      "events by side",
+      {
+       "control": 16,
+       "treated": 16
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 20,
+       "treated": 20
+      }
+     ],
+     [
+      "log-rank chi-square",
+      0.06238064952038181
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.802772038457231
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "ancova",
+   "choice": {
+    "label": "C35",
+    "id": "ancova",
+    "summary": null,
+    "start": true,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      24.33,
+      25.46
+     ],
+     [
+      "S002",
+      "control",
+      25.53,
+      26.35
+     ],
+     [
+      "S003",
+      "control",
+      24.5,
+      27.78
+     ],
+     [
+      "S004",
+      "control",
+      24.23,
+      23.77
+     ],
+     [
+      "S005",
+      "control",
+      24.5,
+      25.99
+     ],
+     [
+      "S006",
+      "control",
+      25.3,
+      23.23
+     ],
+     [
+      "S007",
+      "control",
+      24.88,
+      29.14
+     ],
+     [
+      "S008",
+      "control",
+      24.26,
+      24.02
+     ],
+     [
+      "S009",
+      "control",
+      24.38,
+      24.65
+     ],
+     [
+      "S010",
+      "control",
+      24.01,
+      24.53
+     ],
+     [
+      "S011",
+      "control",
+      24.81,
+      24.47
+     ],
+     [
+      "S012",
+      "control",
+      26.95,
+      27.45
+     ],
+     [
+      "S013",
+      "treated",
+      22.39,
+      26.65
+     ],
+     [
+      "S014",
+      "treated",
+      25.1,
+      28.4
+     ],
+     [
+      "S015",
+      "treated",
+      22.44,
+      26.96
+     ],
+     [
+      "S016",
+      "treated",
+      27.33,
+      32.1
+     ],
+     [
+      "S017",
+      "treated",
+      23.46,
+      26.8
+     ],
+     [
+      "S018",
+      "treated",
+      23.86,
+      24.8
+     ],
+     [
+      "S019",
+      "treated",
+      24.95,
+      26.83
+     ],
+     [
+      "S020",
+      "treated",
+      23.74,
+      25.8
+     ],
+     [
+      "S021",
+      "treated",
+      26.18,
+      28.2
+     ],
+     [
+      "S022",
+      "treated",
+      25.54,
+      27.34
+     ],
+     [
+      "S023",
+      "treated",
+      24.39,
+      29.24
+     ],
+     [
+      "S024",
+      "treated",
+      27.07,
+      26.28
+     ]
+    ],
+    "seed": 1013,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.6 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Analysis of covariance (ANCOVA): the end value allowing for the start value",
+    "id": "ancova",
+    "assumptions": "Independent values; the end value depends on the start in a straight line with the same slope on each side; roughly bell-shaped, equally spread residuals; the start taken before anything was given.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 12,
+       "treated": 12
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 25.57,
+       "treated": 27.45
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "control": 24.806666666666665,
+       "treated": 24.704166666666666
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.6495770804600582
+     ],
+     [
+      "adjusted difference in the end value, treated minus control",
+      1.9465816507471545
+     ],
+     [
+      "95% interval",
+      [
+       0.5116705827307908,
+       3.381492718763518
+      ]
+     ],
+     [
+      "t",
+      2.8211770339069426
+     ],
+     [
+      "df",
+      21
+     ],
+     [
+      "p",
+      0.01023156927743193
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "ancova-3",
+   "choice": {
+    "label": "C35",
+    "id": "ancova",
+    "summary": null,
+    "start": true,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      23.62,
+      24.32
+     ],
+     [
+      "S002",
+      "control",
+      25.33,
+      23.94
+     ],
+     [
+      "S003",
+      "control",
+      22.88,
+      22.82
+     ],
+     [
+      "S004",
+      "control",
+      26.04,
+      28.41
+     ],
+     [
+      "S005",
+      "control",
+      26.76,
+      25.62
+     ],
+     [
+      "S006",
+      "control",
+      24.29,
+      19.27
+     ],
+     [
+      "S007",
+      "control",
+      24.62,
+      28.14
+     ],
+     [
+      "S008",
+      "control",
+      25.64,
+      26.71
+     ],
+     [
+      "S009",
+      "control",
+      27.91,
+      27.01
+     ],
+     [
+      "S010",
+      "low",
+      26.61,
+      28.62
+     ],
+     [
+      "S011",
+      "low",
+      26.79,
+      26.2
+     ],
+     [
+      "S012",
+      "low",
+      21.97,
+      24.2
+     ],
+     [
+      "S013",
+      "low",
+      24.88,
+      26.54
+     ],
+     [
+      "S014",
+      "low",
+      26.14,
+      24.41
+     ],
+     [
+      "S015",
+      "low",
+      24,
+      24.91
+     ],
+     [
+      "S016",
+      "low",
+      24.22,
+      24.66
+     ],
+     [
+      "S017",
+      "low",
+      24.51,
+      27.02
+     ],
+     [
+      "S018",
+      "low",
+      24.5,
+      26.53
+     ],
+     [
+      "S019",
+      "low",
+      28.83,
+      29.42
+     ],
+     [
+      "S020",
+      "high",
+      26.63,
+      28.06
+     ],
+     [
+      "S021",
+      "high",
+      22.2,
+      25.96
+     ],
+     [
+      "S022",
+      "high",
+      23.67,
+      24.39
+     ],
+     [
+      "S023",
+      "high",
+      27.3,
+      32.13
+     ],
+     [
+      "S024",
+      "high",
+      28.49,
+      27.92
+     ],
+     [
+      "S025",
+      "high",
+      26.96,
+      25.83
+     ],
+     [
+      "S026",
+      "high",
+      22.22,
+      28.14
+     ],
+     [
+      "S027",
+      "high",
+      24.17,
+      25.54
+     ],
+     [
+      "S028",
+      "high",
+      24.43,
+      25.53
+     ]
+    ],
+    "seed": 1014,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.6 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Analysis of covariance (ANCOVA): the end value allowing for the start value",
+    "id": "ancova",
+    "assumptions": "Independent values; the end value depends on the start in a straight line with the same slope on each side; roughly bell-shaped, equally spread residuals; the start taken before anything was given.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 9,
+       "low": 10,
+       "high": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 25.137777777777778,
+       "low": 26.251,
+       "high": 27.055555555555557
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "control": 25.232222222222223,
+       "low": 25.245,
+       "high": 25.11888888888889
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.6466944652939711
+     ],
+     [
+      "adjusted mean end value by side",
+      {
+       "control": 25.117170807316228,
+       "low": 26.222129711370805,
+       "high": 27.10824062449399
+      }
+     ],
+     [
+      "F for side",
+      2.1527716936672534
+     ],
+     [
+      "df",
+      [
+       2,
+       24
+      ]
+     ],
+     [
+      "p",
+      0.13806288428865146
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-welch",
+   "choice": {
+    "label": "C38, then row 1",
+    "id": "welch",
+    "summary": "mean",
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      10.5
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      6.62
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      8.74
+     ],
+     [
+      "S004",
+      "control",
+      "H01",
+      9.39
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      10.09
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      10.95
+     ],
+     [
+      "S007",
+      "control",
+      "H02",
+      11.31
+     ],
+     [
+      "S008",
+      "control",
+      "H02",
+      9.49
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      8.54
+     ],
+     [
+      "S010",
+      "control",
+      "H03",
+      10.54
+     ],
+     [
+      "S011",
+      "control",
+      "H03",
+      11.28
+     ],
+     [
+      "S012",
+      "control",
+      "H03",
+      9.67
+     ],
+     [
+      "S013",
+      "control",
+      "H04",
+      10.87
+     ],
+     [
+      "S014",
+      "control",
+      "H04",
+      13.4
+     ],
+     [
+      "S015",
+      "control",
+      "H04",
+      14.61
+     ],
+     [
+      "S016",
+      "control",
+      "H04",
+      13.01
+     ],
+     [
+      "S017",
+      "control",
+      "H05",
+      11
+     ],
+     [
+      "S018",
+      "control",
+      "H05",
+      11.43
+     ],
+     [
+      "S019",
+      "control",
+      "H05",
+      14.1
+     ],
+     [
+      "S020",
+      "control",
+      "H05",
+      14.73
+     ],
+     [
+      "S021",
+      "treated",
+      "H06",
+      10.5
+     ],
+     [
+      "S022",
+      "treated",
+      "H06",
+      12.88
+     ],
+     [
+      "S023",
+      "treated",
+      "H06",
+      14.09
+     ],
+     [
+      "S024",
+      "treated",
+      "H06",
+      12.39
+     ],
+     [
+      "S025",
+      "treated",
+      "H07",
+      10.5
+     ],
+     [
+      "S026",
+      "treated",
+      "H07",
+      14.2
+     ],
+     [
+      "S027",
+      "treated",
+      "H07",
+      10.92
+     ],
+     [
+      "S028",
+      "treated",
+      "H07",
+      14.37
+     ],
+     [
+      "S029",
+      "treated",
+      "H08",
+      10.07
+     ],
+     [
+      "S030",
+      "treated",
+      "H08",
+      12.55
+     ],
+     [
+      "S031",
+      "treated",
+      "H08",
+      10.69
+     ],
+     [
+      "S032",
+      "treated",
+      "H08",
+      9.23
+     ],
+     [
+      "S033",
+      "treated",
+      "H09",
+      9.62
+     ],
+     [
+      "S034",
+      "treated",
+      "H09",
+      16.13
+     ],
+     [
+      "S035",
+      "treated",
+      "H09",
+      12.78
+     ],
+     [
+      "S036",
+      "treated",
+      "H09",
+      10.09
+     ],
+     [
+      "S037",
+      "treated",
+      "H10",
+      9.89
+     ],
+     [
+      "S038",
+      "treated",
+      "H10",
+      9.23
+     ],
+     [
+      "S039",
+      "treated",
+      "H10",
+      10.49
+     ],
+     [
+      "S040",
+      "treated",
+      "H10",
+      11.2
+     ]
+    ],
+    "seed": 1015,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "control": 5,
+       "treated": 5
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 5,
+       "treated": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 11.0135,
+       "treated": 11.591
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "control": 1.8197446592860218,
+       "treated": 1.089217896015301
+      }
+     ],
+     [
+      "difference in means, treated minus control",
+      0.5774999999999988
+     ],
+     [
+      "95% interval",
+      [
+       -1.697617178595804,
+       2.8526171785958017
+      ]
+     ],
+     [
+      "t",
+      0.6088828226678747
+     ],
+     [
+      "df (Welch)",
+      6.540108984453457
+     ],
+     [
+      "p",
+      0.5631428736020849
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-median",
+   "choice": {
+    "label": "C38, then row 3",
+    "id": "mannwhitney",
+    "summary": "mean",
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      25
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      19
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      22
+     ],
+     [
+      "S004",
+      "control",
+      "H02",
+      27
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      23
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      35
+     ],
+     [
+      "S007",
+      "control",
+      "H03",
+      22
+     ],
+     [
+      "S008",
+      "control",
+      "H03",
+      19
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      20
+     ],
+     [
+      "S010",
+      "control",
+      "H04",
+      21
+     ],
+     [
+      "S011",
+      "control",
+      "H04",
+      25
+     ],
+     [
+      "S012",
+      "control",
+      "H04",
+      17
+     ],
+     [
+      "S013",
+      "control",
+      "H05",
+      18
+     ],
+     [
+      "S014",
+      "control",
+      "H05",
+      23
+     ],
+     [
+      "S015",
+      "control",
+      "H05",
+      26
+     ],
+     [
+      "S016",
+      "control",
+      "H06",
+      26
+     ],
+     [
+      "S017",
+      "control",
+      "H06",
+      19
+     ],
+     [
+      "S018",
+      "control",
+      "H06",
+      20
+     ],
+     [
+      "S019",
+      "treated",
+      "H07",
+      31
+     ],
+     [
+      "S020",
+      "treated",
+      "H07",
+      24
+     ],
+     [
+      "S021",
+      "treated",
+      "H07",
+      31
+     ],
+     [
+      "S022",
+      "treated",
+      "H08",
+      30
+     ],
+     [
+      "S023",
+      "treated",
+      "H08",
+      34
+     ],
+     [
+      "S024",
+      "treated",
+      "H08",
+      24
+     ],
+     [
+      "S025",
+      "treated",
+      "H09",
+      27
+     ],
+     [
+      "S026",
+      "treated",
+      "H09",
+      26
+     ],
+     [
+      "S027",
+      "treated",
+      "H09",
+      22
+     ],
+     [
+      "S028",
+      "treated",
+      "H10",
+      25
+     ],
+     [
+      "S029",
+      "treated",
+      "H10",
+      33
+     ],
+     [
+      "S030",
+      "treated",
+      "H10",
+      33
+     ],
+     [
+      "S031",
+      "treated",
+      "H11",
+      25
+     ],
+     [
+      "S032",
+      "treated",
+      "H11",
+      23
+     ],
+     [
+      "S033",
+      "treated",
+      "H11",
+      36
+     ],
+     [
+      "S034",
+      "treated",
+      "H12",
+      33
+     ],
+     [
+      "S035",
+      "treated",
+      "H12",
+      26
+     ],
+     [
+      "S036",
+      "treated",
+      "H12",
+      24
+     ]
+    ],
+    "seed": 1016,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Mann-Whitney U test",
+    "id": "mannwhitney",
+    "assumptions": "Independent values; only their order is used.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 22.61111111111111,
+       "treated": 28.166666666666668
+      }
+     ],
+     [
+      "median by side",
+      {
+       "control": 21.833333333333336,
+       "treated": 28.333333333333336
+      }
+     ],
+     [
+      "U (pairs in which treated is larger; ties count a half)",
+      33
+     ],
+     [
+      "method",
+      "exact"
+     ],
+     [
+      "p",
+      0.015151515151515152
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-share",
+   "choice": {
+    "label": "C38, then row 1",
+    "id": "welch",
+    "summary": "share",
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "no"
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "no"
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "no"
+     ],
+     [
+      "S004",
+      "control",
+      "H01",
+      "yes"
+     ],
+     [
+      "S005",
+      "control",
+      "H01",
+      "no"
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "no"
+     ],
+     [
+      "S007",
+      "control",
+      "H02",
+      "no"
+     ],
+     [
+      "S008",
+      "control",
+      "H02",
+      "no"
+     ],
+     [
+      "S009",
+      "control",
+      "H02",
+      "no"
+     ],
+     [
+      "S010",
+      "control",
+      "H02",
+      "no"
+     ],
+     [
+      "S011",
+      "control",
+      "H03",
+      "no"
+     ],
+     [
+      "S012",
+      "control",
+      "H03",
+      "no"
+     ],
+     [
+      "S013",
+      "control",
+      "H03",
+      "yes"
+     ],
+     [
+      "S014",
+      "control",
+      "H03",
+      "no"
+     ],
+     [
+      "S015",
+      "control",
+      "H03",
+      "yes"
+     ],
+     [
+      "S016",
+      "control",
+      "H04",
+      "no"
+     ],
+     [
+      "S017",
+      "control",
+      "H04",
+      "no"
+     ],
+     [
+      "S018",
+      "control",
+      "H04",
+      "yes"
+     ],
+     [
+      "S019",
+      "control",
+      "H04",
+      "no"
+     ],
+     [
+      "S020",
+      "control",
+      "H04",
+      "yes"
+     ],
+     [
+      "S021",
+      "control",
+      "H05",
+      "yes"
+     ],
+     [
+      "S022",
+      "control",
+      "H05",
+      "no"
+     ],
+     [
+      "S023",
+      "control",
+      "H05",
+      "no"
+     ],
+     [
+      "S024",
+      "control",
+      "H05",
+      "no"
+     ],
+     [
+      "S025",
+      "control",
+      "H05",
+      "no"
+     ],
+     [
+      "S026",
+      "control",
+      "H06",
+      "no"
+     ],
+     [
+      "S027",
+      "control",
+      "H06",
+      "no"
+     ],
+     [
+      "S028",
+      "control",
+      "H06",
+      "no"
+     ],
+     [
+      "S029",
+      "control",
+      "H06",
+      "no"
+     ],
+     [
+      "S030",
+      "control",
+      "H06",
+      "no"
+     ],
+     [
+      "S031",
+      "treated",
+      "H07",
+      "yes"
+     ],
+     [
+      "S032",
+      "treated",
+      "H07",
+      "no"
+     ],
+     [
+      "S033",
+      "treated",
+      "H07",
+      "yes"
+     ],
+     [
+      "S034",
+      "treated",
+      "H07",
+      "no"
+     ],
+     [
+      "S035",
+      "treated",
+      "H07",
+      "no"
+     ],
+     [
+      "S036",
+      "treated",
+      "H08",
+      "yes"
+     ],
+     [
+      "S037",
+      "treated",
+      "H08",
+      "yes"
+     ],
+     [
+      "S038",
+      "treated",
+      "H08",
+      "no"
+     ],
+     [
+      "S039",
+      "treated",
+      "H08",
+      "yes"
+     ],
+     [
+      "S040",
+      "treated",
+      "H08",
+      "no"
+     ],
+     [
+      "S041",
+      "treated",
+      "H09",
+      "yes"
+     ],
+     [
+      "S042",
+      "treated",
+      "H09",
+      "no"
+     ],
+     [
+      "S043",
+      "treated",
+      "H09",
+      "yes"
+     ],
+     [
+      "S044",
+      "treated",
+      "H09",
+      "yes"
+     ],
+     [
+      "S045",
+      "treated",
+      "H09",
+      "yes"
+     ],
+     [
+      "S046",
+      "treated",
+      "H10",
+      "no"
+     ],
+     [
+      "S047",
+      "treated",
+      "H10",
+      "yes"
+     ],
+     [
+      "S048",
+      "treated",
+      "H10",
+      "yes"
+     ],
+     [
+      "S049",
+      "treated",
+      "H10",
+      "yes"
+     ],
+     [
+      "S050",
+      "treated",
+      "H10",
+      "yes"
+     ],
+     [
+      "S051",
+      "treated",
+      "H11",
+      "no"
+     ],
+     [
+      "S052",
+      "treated",
+      "H11",
+      "no"
+     ],
+     [
+      "S053",
+      "treated",
+      "H11",
+      "no"
+     ],
+     [
+      "S054",
+      "treated",
+      "H11",
+      "no"
+     ],
+     [
+      "S055",
+      "treated",
+      "H11",
+      "no"
+     ],
+     [
+      "S056",
+      "treated",
+      "H12",
+      "yes"
+     ],
+     [
+      "S057",
+      "treated",
+      "H12",
+      "yes"
+     ],
+     [
+      "S058",
+      "treated",
+      "H12",
+      "yes"
+     ],
+     [
+      "S059",
+      "treated",
+      "H12",
+      "no"
+     ],
+     [
+      "S060",
+      "treated",
+      "H12",
+      "yes"
+     ]
+    ],
+    "seed": 1017,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (share), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 0.2,
+       "treated": 0.5666666666666667
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "control": 0.1788854381999832,
+       "treated": 0.32041639575194447
+      }
+     ],
+     [
+      "difference in means, treated minus control",
+      0.36666666666666664
+     ],
+     [
+      "95% interval",
+      [
+       0.019969283279973327,
+       0.71336405005336
+      ]
+     ],
+     [
+      "t",
+      2.447467877194916
+     ],
+     [
+      "df (Welch)",
+      7.840891621829364
+     ],
+     [
+      "p",
+      0.04068268440386328
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-welchanova",
+   "choice": {
+    "label": "C38, then row 8",
+    "id": "welchanova",
+    "summary": "mean",
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      10.07
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      7.26
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      15.26
+     ],
+     [
+      "S004",
+      "control",
+      "H02",
+      7.04
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      10.23
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      9.64
+     ],
+     [
+      "S007",
+      "control",
+      "H03",
+      9.64
+     ],
+     [
+      "S008",
+      "control",
+      "H03",
+      10.65
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      8.97
+     ],
+     [
+      "S010",
+      "control",
+      "H04",
+      9.71
+     ],
+     [
+      "S011",
+      "control",
+      "H04",
+      8.54
+     ],
+     [
+      "S012",
+      "control",
+      "H04",
+      10.35
+     ],
+     [
+      "S013",
+      "low",
+      "H05",
+      9.73
+     ],
+     [
+      "S014",
+      "low",
+      "H05",
+      9.15
+     ],
+     [
+      "S015",
+      "low",
+      "H05",
+      11.76
+     ],
+     [
+      "S016",
+      "low",
+      "H06",
+      8.49
+     ],
+     [
+      "S017",
+      "low",
+      "H06",
+      11.29
+     ],
+     [
+      "S018",
+      "low",
+      "H06",
+      14.03
+     ],
+     [
+      "S019",
+      "low",
+      "H07",
+      8.63
+     ],
+     [
+      "S020",
+      "low",
+      "H07",
+      11.81
+     ],
+     [
+      "S021",
+      "low",
+      "H07",
+      11.73
+     ],
+     [
+      "S022",
+      "low",
+      "H08",
+      6.86
+     ],
+     [
+      "S023",
+      "low",
+      "H08",
+      9.58
+     ],
+     [
+      "S024",
+      "low",
+      "H08",
+      12.8
+     ],
+     [
+      "S025",
+      "high",
+      "H09",
+      11.77
+     ],
+     [
+      "S026",
+      "high",
+      "H09",
+      15.39
+     ],
+     [
+      "S027",
+      "high",
+      "H09",
+      14.52
+     ],
+     [
+      "S028",
+      "high",
+      "H10",
+      12.05
+     ],
+     [
+      "S029",
+      "high",
+      "H10",
+      11.83
+     ],
+     [
+      "S030",
+      "high",
+      "H10",
+      13.33
+     ],
+     [
+      "S031",
+      "high",
+      "H11",
+      11.47
+     ],
+     [
+      "S032",
+      "high",
+      "H11",
+      12.31
+     ],
+     [
+      "S033",
+      "high",
+      "H11",
+      12.9
+     ],
+     [
+      "S034",
+      "high",
+      "H12",
+      12.63
+     ],
+     [
+      "S035",
+      "high",
+      "H12",
+      13.45
+     ],
+     [
+      "S036",
+      "high",
+      "H12",
+      10.96
+     ]
+    ],
+    "seed": 1018,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "control": 4,
+       "low": 4,
+       "high": 4
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 4,
+       "low": 4,
+       "high": 4
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 9.780000000000001,
+       "low": 10.488333333333333,
+       "high": 12.717500000000001
+      }
+     ],
+     [
+      "F (Welch)",
+      13.856811359242776
+     ],
+     [
+      "df",
+      [
+       2,
+       5.949026741069451
+      ]
+     ],
+     [
+      "p",
+      0.005768683684034033
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-twoway",
+   "choice": {
+    "label": "C38, then row 17",
+    "id": "twoway",
+    "summary": "mean",
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "sex",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "female",
+      24.14
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "female",
+      28.86
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "female",
+      27.97
+     ],
+     [
+      "S004",
+      "control",
+      "H01",
+      "female",
+      23.77
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      "male",
+      26.07
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "male",
+      28.62
+     ],
+     [
+      "S007",
+      "control",
+      "H02",
+      "male",
+      27.52
+     ],
+     [
+      "S008",
+      "control",
+      "H02",
+      "male",
+      23.41
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      "female",
+      28.44
+     ],
+     [
+      "S010",
+      "control",
+      "H03",
+      "female",
+      22.4
+     ],
+     [
+      "S011",
+      "control",
+      "H03",
+      "female",
+      26.67
+     ],
+     [
+      "S012",
+      "control",
+      "H03",
+      "female",
+      24.45
+     ],
+     [
+      "S013",
+      "control",
+      "H04",
+      "male",
+      22.45
+     ],
+     [
+      "S014",
+      "control",
+      "H04",
+      "male",
+      21.91
+     ],
+     [
+      "S015",
+      "control",
+      "H04",
+      "male",
+      22.99
+     ],
+     [
+      "S016",
+      "control",
+      "H04",
+      "male",
+      25.31
+     ],
+     [
+      "S017",
+      "control",
+      "H05",
+      "female",
+      21.42
+     ],
+     [
+      "S018",
+      "control",
+      "H05",
+      "female",
+      23.63
+     ],
+     [
+      "S019",
+      "control",
+      "H05",
+      "female",
+      26.19
+     ],
+     [
+      "S020",
+      "control",
+      "H05",
+      "female",
+      25.18
+     ],
+     [
+      "S021",
+      "control",
+      "H06",
+      "male",
+      22.64
+     ],
+     [
+      "S022",
+      "control",
+      "H06",
+      "male",
+      24.46
+     ],
+     [
+      "S023",
+      "control",
+      "H06",
+      "male",
+      22.51
+     ],
+     [
+      "S024",
+      "control",
+      "H06",
+      "male",
+      23.02
+     ],
+     [
+      "S025",
+      "treated",
+      "H07",
+      "female",
+      28.82
+     ],
+     [
+      "S026",
+      "treated",
+      "H07",
+      "female",
+      28.2
+     ],
+     [
+      "S027",
+      "treated",
+      "H07",
+      "female",
+      29.9
+     ],
+     [
+      "S028",
+      "treated",
+      "H07",
+      "female",
+      32.28
+     ],
+     [
+      "S029",
+      "treated",
+      "H08",
+      "male",
+      24.16
+     ],
+     [
+      "S030",
+      "treated",
+      "H08",
+      "male",
+      27.76
+     ],
+     [
+      "S031",
+      "treated",
+      "H08",
+      "male",
+      25.11
+     ],
+     [
+      "S032",
+      "treated",
+      "H08",
+      "male",
+      27.22
+     ],
+     [
+      "S033",
+      "treated",
+      "H09",
+      "female",
+      27.34
+     ],
+     [
+      "S034",
+      "treated",
+      "H09",
+      "female",
+      29.64
+     ],
+     [
+      "S035",
+      "treated",
+      "H09",
+      "female",
+      31.39
+     ],
+     [
+      "S036",
+      "treated",
+      "H09",
+      "female",
+      26.29
+     ],
+     [
+      "S037",
+      "treated",
+      "H10",
+      "male",
+      24.07
+     ],
+     [
+      "S038",
+      "treated",
+      "H10",
+      "male",
+      28.22
+     ],
+     [
+      "S039",
+      "treated",
+      "H10",
+      "male",
+      27.78
+     ],
+     [
+      "S040",
+      "treated",
+      "H10",
+      "male",
+      23.83
+     ],
+     [
+      "S041",
+      "treated",
+      "H11",
+      "female",
+      25.21
+     ],
+     [
+      "S042",
+      "treated",
+      "H11",
+      "female",
+      27.96
+     ],
+     [
+      "S043",
+      "treated",
+      "H11",
+      "female",
+      31.33
+     ],
+     [
+      "S044",
+      "treated",
+      "H11",
+      "female",
+      27.53
+     ],
+     [
+      "S045",
+      "treated",
+      "H12",
+      "male",
+      26.58
+     ],
+     [
+      "S046",
+      "treated",
+      "H12",
+      "male",
+      28.04
+     ],
+     [
+      "S047",
+      "treated",
+      "H12",
+      "male",
+      29.91
+     ],
+     [
+      "S048",
+      "treated",
+      "H12",
+      "male",
+      28.3
+     ]
+    ],
+    "seed": 1019,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Two-way ANOVA",
+    "id": "twoway",
+    "assumptions": "Independent values; roughly bell-shaped within each combination, with similar spread; Type III sums of squares.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 24.75125,
+       "treated": 27.78625
+      }
+     ],
+     [
+      "levels of sex",
+      [
+       "female",
+       "male"
+      ]
+     ],
+     [
+      "side: F, df, p",
+      [
+       15.679463897576444,
+       1,
+       0.004178613666503171
+      ]
+     ],
+     [
+      "sex: F, df, p",
+      [
+       4.071995321279343,
+       1,
+       0.07831094423197901
+      ]
+     ],
+     [
+      "interaction: F, df, p",
+      [
+       0.4766490997925121,
+       1,
+       0.5094744906332602
+      ]
+     ],
+     [
+      "residual df",
+      8
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-twoway-second",
+   "choice": {
+    "label": "C38, then row 17",
+    "id": "twoway",
+    "summary": "mean",
+    "start": false,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "second",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "level 2",
+      10.01
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "level 2",
+      8
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "level 2",
+      11.29
+     ],
+     [
+      "S004",
+      "control",
+      "H02",
+      "level 1",
+      10.46
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      "level 1",
+      10.69
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "level 1",
+      11.54
+     ],
+     [
+      "S007",
+      "control",
+      "H03",
+      "level 2",
+      12.46
+     ],
+     [
+      "S008",
+      "control",
+      "H03",
+      "level 2",
+      9.33
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      "level 2",
+      8.93
+     ],
+     [
+      "S010",
+      "control",
+      "H04",
+      "level 1",
+      10.41
+     ],
+     [
+      "S011",
+      "control",
+      "H04",
+      "level 1",
+      13.19
+     ],
+     [
+      "S012",
+      "control",
+      "H04",
+      "level 1",
+      11.43
+     ],
+     [
+      "S013",
+      "control",
+      "H05",
+      "level 2",
+      9.62
+     ],
+     [
+      "S014",
+      "control",
+      "H05",
+      "level 2",
+      9.39
+     ],
+     [
+      "S015",
+      "control",
+      "H05",
+      "level 2",
+      9.21
+     ],
+     [
+      "S016",
+      "control",
+      "H06",
+      "level 1",
+      8.24
+     ],
+     [
+      "S017",
+      "control",
+      "H06",
+      "level 1",
+      11.5
+     ],
+     [
+      "S018",
+      "control",
+      "H06",
+      "level 1",
+      13.15
+     ],
+     [
+      "S019",
+      "treated",
+      "H07",
+      "level 2",
+      11.32
+     ],
+     [
+      "S020",
+      "treated",
+      "H07",
+      "level 2",
+      12.27
+     ],
+     [
+      "S021",
+      "treated",
+      "H07",
+      "level 2",
+      11.67
+     ],
+     [
+      "S022",
+      "treated",
+      "H08",
+      "level 1",
+      14.13
+     ],
+     [
+      "S023",
+      "treated",
+      "H08",
+      "level 1",
+      11.14
+     ],
+     [
+      "S024",
+      "treated",
+      "H08",
+      "level 1",
+      13.75
+     ],
+     [
+      "S025",
+      "treated",
+      "H09",
+      "level 2",
+      11.82
+     ],
+     [
+      "S026",
+      "treated",
+      "H09",
+      "level 2",
+      11.54
+     ],
+     [
+      "S027",
+      "treated",
+      "H09",
+      "level 2",
+      10.66
+     ],
+     [
+      "S028",
+      "treated",
+      "H10",
+      "level 1",
+      9.23
+     ],
+     [
+      "S029",
+      "treated",
+      "H10",
+      "level 1",
+      13.16
+     ],
+     [
+      "S030",
+      "treated",
+      "H10",
+      "level 1",
+      9.67
+     ],
+     [
+      "S031",
+      "treated",
+      "H11",
+      "level 2",
+      12.06
+     ],
+     [
+      "S032",
+      "treated",
+      "H11",
+      "level 2",
+      12.88
+     ],
+     [
+      "S033",
+      "treated",
+      "H11",
+      "level 2",
+      13.51
+     ],
+     [
+      "S034",
+      "treated",
+      "H12",
+      "level 1",
+      13.14
+     ],
+     [
+      "S035",
+      "treated",
+      "H12",
+      "level 1",
+      10.92
+     ],
+     [
+      "S036",
+      "treated",
+      "H12",
+      "level 1",
+      10.72
+     ]
+    ],
+    "seed": 1020,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Two-way ANOVA",
+    "id": "twoway",
+    "assumptions": "Independent values; roughly bell-shaped within each combination, with similar spread; Type III sums of squares.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 10.491666666666667,
+       "treated": 11.866111111111111
+      }
+     ],
+     [
+      "levels of second",
+      [
+       "level 1",
+       "level 2"
+      ]
+     ],
+     [
+      "side: F, df, p",
+      [
+       9.81788550594222,
+       1,
+       0.013944533876746037
+      ]
+     ],
+     [
+      "second: F, df, p",
+      [
+       1.7684678571944183,
+       1,
+       0.22023662178275039
+      ]
+     ],
+     [
+      "interaction: F, df, p",
+      [
+       3.2526591179957007,
+       1,
+       0.10896627949603829
+      ]
+     ],
+     [
+      "residual df",
+      8
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-ancova",
+   "choice": {
+    "label": "C38, then C35",
+    "id": "ancova",
+    "summary": "mean",
+    "start": true,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      22.45,
+      25.49
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      23.19,
+      25.53
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      24.49,
+      22.61
+     ],
+     [
+      "S004",
+      "control",
+      "H01",
+      21.92,
+      23.55
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      31.65,
+      28.81
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      25.83,
+      23.68
+     ],
+     [
+      "S007",
+      "control",
+      "H02",
+      27.4,
+      30.49
+     ],
+     [
+      "S008",
+      "control",
+      "H02",
+      25.89,
+      26.75
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      23.14,
+      22.21
+     ],
+     [
+      "S010",
+      "control",
+      "H03",
+      22.63,
+      24.55
+     ],
+     [
+      "S011",
+      "control",
+      "H03",
+      23.14,
+      22.91
+     ],
+     [
+      "S012",
+      "control",
+      "H03",
+      24.65,
+      23.5
+     ],
+     [
+      "S013",
+      "control",
+      "H04",
+      24.19,
+      29.03
+     ],
+     [
+      "S014",
+      "control",
+      "H04",
+      20.71,
+      23.63
+     ],
+     [
+      "S015",
+      "control",
+      "H04",
+      24.16,
+      22.34
+     ],
+     [
+      "S016",
+      "control",
+      "H04",
+      24.42,
+      24.81
+     ],
+     [
+      "S017",
+      "control",
+      "H05",
+      25.24,
+      23.07
+     ],
+     [
+      "S018",
+      "control",
+      "H05",
+      26.07,
+      26.53
+     ],
+     [
+      "S019",
+      "control",
+      "H05",
+      26.98,
+      24.72
+     ],
+     [
+      "S020",
+      "control",
+      "H05",
+      27.2,
+      26.28
+     ],
+     [
+      "S021",
+      "treated",
+      "H06",
+      23.65,
+      24.7
+     ],
+     [
+      "S022",
+      "treated",
+      "H06",
+      24.99,
+      27.89
+     ],
+     [
+      "S023",
+      "treated",
+      "H06",
+      29.4,
+      30.27
+     ],
+     [
+      "S024",
+      "treated",
+      "H06",
+      25.94,
+      29.52
+     ],
+     [
+      "S025",
+      "treated",
+      "H07",
+      22.68,
+      26.74
+     ],
+     [
+      "S026",
+      "treated",
+      "H07",
+      27.28,
+      29.57
+     ],
+     [
+      "S027",
+      "treated",
+      "H07",
+      25.9,
+      26.62
+     ],
+     [
+      "S028",
+      "treated",
+      "H07",
+      23.83,
+      29.57
+     ],
+     [
+      "S029",
+      "treated",
+      "H08",
+      19.74,
+      24.24
+     ],
+     [
+      "S030",
+      "treated",
+      "H08",
+      19.69,
+      26.02
+     ],
+     [
+      "S031",
+      "treated",
+      "H08",
+      25.59,
+      26.31
+     ],
+     [
+      "S032",
+      "treated",
+      "H08",
+      22.75,
+      26.58
+     ],
+     [
+      "S033",
+      "treated",
+      "H09",
+      25.09,
+      30.1
+     ],
+     [
+      "S034",
+      "treated",
+      "H09",
+      25.25,
+      27.43
+     ],
+     [
+      "S035",
+      "treated",
+      "H09",
+      27.64,
+      26.91
+     ],
+     [
+      "S036",
+      "treated",
+      "H09",
+      24.3,
+      27.73
+     ],
+     [
+      "S037",
+      "treated",
+      "H10",
+      27.02,
+      29.33
+     ],
+     [
+      "S038",
+      "treated",
+      "H10",
+      24.37,
+      28.31
+     ],
+     [
+      "S039",
+      "treated",
+      "H10",
+      26.75,
+      26.26
+     ],
+     [
+      "S040",
+      "treated",
+      "H10",
+      26.79,
+      28.48
+     ]
+    ],
+    "seed": 1021,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default).",
+     "How closely the end reading of one follows its start reading: 0.5 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Analysis of covariance (ANCOVA): the end value allowing for the start value",
+    "id": "ancova",
+    "assumptions": "Independent values; the end value depends on the start in a straight line with the same slope on each side; roughly bell-shaped, equally spread residuals; the start taken before anything was given.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "control": 5,
+       "treated": 5
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 5,
+       "treated": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 25.0245,
+       "treated": 27.628999999999998
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "control": 24.7675,
+       "treated": 24.9325
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.5914180122867434
+     ],
+     [
+      "adjusted difference in the end value, treated minus control",
+      2.5069160279726836
+     ],
+     [
+      "95% interval",
+      [
+       1.5233549134038007,
+       3.4904771425415664
+      ]
+     ],
+     [
+      "t",
+      6.0269914585320015
+     ],
+     [
+      "df",
+      7
+     ],
+     [
+      "p",
+      0.0005278800892563626
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c32-sex",
+   "choice": {
+    "label": "C32",
+    "id": "additive",
+    "summary": null,
+    "start": false,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "female",
+      19.27
+     ],
+     [
+      "S002",
+      "control",
+      "male",
+      24.46
+     ],
+     [
+      "S003",
+      "control",
+      "female",
+      19.07
+     ],
+     [
+      "S004",
+      "control",
+      "male",
+      19.79
+     ],
+     [
+      "S005",
+      "control",
+      "female",
+      19.17
+     ],
+     [
+      "S006",
+      "control",
+      "male",
+      23.1
+     ],
+     [
+      "S007",
+      "control",
+      "female",
+      17.94
+     ],
+     [
+      "S008",
+      "control",
+      "male",
+      19.79
+     ],
+     [
+      "S009",
+      "control",
+      "female",
+      19.46
+     ],
+     [
+      "S010",
+      "control",
+      "male",
+      17.48
+     ],
+     [
+      "S011",
+      "control",
+      "female",
+      18.42
+     ],
+     [
+      "S012",
+      "control",
+      "male",
+      21.73
+     ],
+     [
+      "S013",
+      "treated",
+      "female",
+      19.51
+     ],
+     [
+      "S014",
+      "treated",
+      "male",
+      20.23
+     ],
+     [
+      "S015",
+      "treated",
+      "female",
+      18.18
+     ],
+     [
+      "S016",
+      "treated",
+      "male",
+      22.21
+     ],
+     [
+      "S017",
+      "treated",
+      "female",
+      20.35
+     ],
+     [
+      "S018",
+      "treated",
+      "male",
+      22.11
+     ],
+     [
+      "S019",
+      "treated",
+      "female",
+      20.62
+     ],
+     [
+      "S020",
+      "treated",
+      "male",
+      27.05
+     ],
+     [
+      "S021",
+      "treated",
+      "female",
+      17.31
+     ],
+     [
+      "S022",
+      "treated",
+      "male",
+      21.48
+     ],
+     [
+      "S023",
+      "treated",
+      "female",
+      18.69
+     ],
+     [
+      "S024",
+      "treated",
+      "male",
+      21.58
+     ],
+     [
+      "S025",
+      "treated",
+      "female",
+      21.07
+     ]
+    ],
+    "seed": 1022,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "the additive model: the sides compared, allowing for sex (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 12,
+       "treated": 13
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 19.973333333333333,
+       "treated": 20.79923076923077
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 13,
+       "male": 12
+      }
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      2.6280246913580245
+     ],
+     [
+      "adjusted difference, treated minus control",
+      0.926975308641988
+     ],
+     [
+      "95% interval",
+      [
+       -0.6033661049833653,
+       2.457316722267341
+      ]
+     ],
+     [
+      "t",
+      1.2562093073404041
+     ],
+     [
+      "df",
+      22
+     ],
+     [
+      "p",
+      0.22221673805996722
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c32-sex-start",
+   "choice": {
+    "label": "C32 with C35",
+    "id": "additive",
+    "summary": null,
+    "start": true,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "female",
+      21.15,
+      24.06
+     ],
+     [
+      "S002",
+      "control",
+      "male",
+      25.01,
+      24.98
+     ],
+     [
+      "S003",
+      "control",
+      "female",
+      25.35,
+      25.93
+     ],
+     [
+      "S004",
+      "control",
+      "male",
+      23.35,
+      23.15
+     ],
+     [
+      "S005",
+      "control",
+      "female",
+      26.16,
+      27.02
+     ],
+     [
+      "S006",
+      "control",
+      "male",
+      22.87,
+      24.57
+     ],
+     [
+      "S007",
+      "control",
+      "female",
+      23.81,
+      24.57
+     ],
+     [
+      "S008",
+      "control",
+      "male",
+      26.4,
+      28.06
+     ],
+     [
+      "S009",
+      "control",
+      "female",
+      26.27,
+      25.46
+     ],
+     [
+      "S010",
+      "control",
+      "male",
+      25.17,
+      25.39
+     ],
+     [
+      "S011",
+      "control",
+      "female",
+      26.2,
+      26.43
+     ],
+     [
+      "S012",
+      "control",
+      "male",
+      23.88,
+      20.92
+     ],
+     [
+      "S013",
+      "treated",
+      "female",
+      24.36,
+      24.68
+     ],
+     [
+      "S014",
+      "treated",
+      "male",
+      25.29,
+      28.27
+     ],
+     [
+      "S015",
+      "treated",
+      "female",
+      24.43,
+      23.28
+     ],
+     [
+      "S016",
+      "treated",
+      "male",
+      25.91,
+      27.41
+     ],
+     [
+      "S017",
+      "treated",
+      "female",
+      23.99,
+      26.68
+     ],
+     [
+      "S018",
+      "treated",
+      "male",
+      24.54,
+      26.1
+     ],
+     [
+      "S019",
+      "treated",
+      "female",
+      20.81,
+      21.66
+     ],
+     [
+      "S020",
+      "treated",
+      "male",
+      23.35,
+      23.94
+     ],
+     [
+      "S021",
+      "treated",
+      "female",
+      27.42,
+      27.27
+     ],
+     [
+      "S022",
+      "treated",
+      "male",
+      23.43,
+      27.03
+     ],
+     [
+      "S023",
+      "treated",
+      "female",
+      23.66,
+      23.02
+     ],
+     [
+      "S024",
+      "treated",
+      "male",
+      27.24,
+      30.23
+     ]
+    ],
+    "seed": 1023,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.6 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "the additive model: the sides compared, allowing for sex and the start value (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals. The end value depends on the start in a straight line with the same slope everywhere; the start taken before anything was given.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 12,
+       "treated": 12
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 25.045,
+       "treated": 25.7975
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 12,
+       "male": 12
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "control": 24.635,
+       "treated": 24.535833333333333
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.9224261453304679
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      0.6149611673928987
+     ],
+     [
+      "adjusted difference in the end value, treated minus control",
+      0.8439739260786113
+     ],
+     [
+      "95% interval",
+      [
+       -0.4663650027735825,
+       2.1543128549308053
+      ]
+     ],
+     [
+      "t",
+      1.3435445757439053
+     ],
+     [
+      "df",
+      20
+     ],
+     [
+      "p",
+      0.1941421891186348
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c32-sex-3",
+   "choice": {
+    "label": "C32",
+    "id": "additive",
+    "summary": null,
+    "start": false,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "female",
+      3.67
+     ],
+     [
+      "S002",
+      "control",
+      "male",
+      6.69
+     ],
+     [
+      "S003",
+      "control",
+      "female",
+      4.45
+     ],
+     [
+      "S004",
+      "control",
+      "male",
+      6.7
+     ],
+     [
+      "S005",
+      "control",
+      "female",
+      4.68
+     ],
+     [
+      "S006",
+      "control",
+      "male",
+      5.86
+     ],
+     [
+      "S007",
+      "control",
+      "female",
+      3.23
+     ],
+     [
+      "S008",
+      "control",
+      "male",
+      6.35
+     ],
+     [
+      "S009",
+      "control",
+      "female",
+      5.4
+     ],
+     [
+      "S010",
+      "control",
+      "male",
+      5.27
+     ],
+     [
+      "S011",
+      "low",
+      "female",
+      5.52
+     ],
+     [
+      "S012",
+      "low",
+      "male",
+      7.75
+     ],
+     [
+      "S013",
+      "low",
+      "female",
+      5.99
+     ],
+     [
+      "S014",
+      "low",
+      "male",
+      6.02
+     ],
+     [
+      "S015",
+      "low",
+      "female",
+      5.88
+     ],
+     [
+      "S016",
+      "low",
+      "male",
+      5.55
+     ],
+     [
+      "S017",
+      "low",
+      "female",
+      5.5
+     ],
+     [
+      "S018",
+      "low",
+      "male",
+      6.57
+     ],
+     [
+      "S019",
+      "low",
+      "female",
+      5.38
+     ],
+     [
+      "S020",
+      "low",
+      "male",
+      5.48
+     ],
+     [
+      "S021",
+      "low",
+      "female",
+      3.36
+     ],
+     [
+      "S022",
+      "high",
+      "male",
+      7.47
+     ],
+     [
+      "S023",
+      "high",
+      "female",
+      5.86
+     ],
+     [
+      "S024",
+      "high",
+      "male",
+      8.21
+     ],
+     [
+      "S025",
+      "high",
+      "female",
+      5.03
+     ],
+     [
+      "S026",
+      "high",
+      "male",
+      7.23
+     ],
+     [
+      "S027",
+      "high",
+      "female",
+      5.15
+     ],
+     [
+      "S028",
+      "high",
+      "male",
+      5.78
+     ],
+     [
+      "S029",
+      "high",
+      "female",
+      5.71
+     ],
+     [
+      "S030",
+      "high",
+      "male",
+      7.79
+     ]
+    ],
+    "seed": 1024,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "the additive model: the sides compared, allowing for sex (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 10,
+       "low": 11,
+       "high": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 5.23,
+       "low": 5.7272727272727275,
+       "high": 6.470000000000001
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 15,
+       "male": 15
+      }
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      1.55495593220339
+     ],
+     [
+      "adjusted difference, low minus control",
+      0.5679525423728813
+     ],
+     [
+      "adjusted difference, high minus control",
+      1.153613559322035
+     ],
+     [
+      "F for side",
+      4.601189733727323
+     ],
+     [
+      "df",
+      [
+       2,
+       26
+      ]
+     ],
+     [
+      "p",
+      0.019463335180172972
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c32-blocks",
+   "choice": {
+    "label": "C32",
+    "id": "additive",
+    "summary": null,
+    "start": false,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     },
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     },
+     {
+      "col": "measuring day",
+      "label": "the measuring day"
+     }
+    ],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "delivery",
+     "measuring day",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "female",
+      "delivery 1",
+      "measuring day 1",
+      17.45
+     ],
+     [
+      "S002",
+      "control",
+      "male",
+      "delivery 1",
+      "measuring day 1",
+      20.32
+     ],
+     [
+      "S003",
+      "control",
+      "female",
+      "delivery 2",
+      "measuring day 1",
+      18.46
+     ],
+     [
+      "S004",
+      "control",
+      "male",
+      "delivery 2",
+      "measuring day 1",
+      23.53
+     ],
+     [
+      "S005",
+      "control",
+      "female",
+      "delivery 1",
+      "measuring day 2",
+      18.37
+     ],
+     [
+      "S006",
+      "control",
+      "male",
+      "delivery 1",
+      "measuring day 2",
+      21.47
+     ],
+     [
+      "S007",
+      "control",
+      "female",
+      "delivery 2",
+      "measuring day 2",
+      18.01
+     ],
+     [
+      "S008",
+      "control",
+      "male",
+      "delivery 2",
+      "measuring day 2",
+      22.99
+     ],
+     [
+      "S009",
+      "control",
+      "female",
+      "delivery 1",
+      "measuring day 1",
+      15.63
+     ],
+     [
+      "S010",
+      "control",
+      "male",
+      "delivery 1",
+      "measuring day 1",
+      18.72
+     ],
+     [
+      "S011",
+      "control",
+      "female",
+      "delivery 2",
+      "measuring day 1",
+      18.22
+     ],
+     [
+      "S012",
+      "control",
+      "male",
+      "delivery 2",
+      "measuring day 1",
+      22
+     ],
+     [
+      "S013",
+      "control",
+      "female",
+      "delivery 1",
+      "measuring day 2",
+      20.9
+     ],
+     [
+      "S014",
+      "control",
+      "male",
+      "delivery 1",
+      "measuring day 2",
+      22.07
+     ],
+     [
+      "S015",
+      "treated",
+      "female",
+      "delivery 1",
+      "measuring day 1",
+      20.24
+     ],
+     [
+      "S016",
+      "treated",
+      "male",
+      "delivery 1",
+      "measuring day 1",
+      21.56
+     ],
+     [
+      "S017",
+      "treated",
+      "female",
+      "delivery 2",
+      "measuring day 1",
+      23.18
+     ],
+     [
+      "S018",
+      "treated",
+      "male",
+      "delivery 2",
+      "measuring day 1",
+      20.81
+     ],
+     [
+      "S019",
+      "treated",
+      "female",
+      "delivery 1",
+      "measuring day 2",
+      20.31
+     ],
+     [
+      "S020",
+      "treated",
+      "male",
+      "delivery 1",
+      "measuring day 2",
+      18.66
+     ],
+     [
+      "S021",
+      "treated",
+      "female",
+      "delivery 2",
+      "measuring day 2",
+      17.52
+     ],
+     [
+      "S022",
+      "treated",
+      "male",
+      "delivery 2",
+      "measuring day 2",
+      23.45
+     ],
+     [
+      "S023",
+      "treated",
+      "female",
+      "delivery 1",
+      "measuring day 1",
+      18.77
+     ],
+     [
+      "S024",
+      "treated",
+      "male",
+      "delivery 1",
+      "measuring day 1",
+      22.91
+     ],
+     [
+      "S025",
+      "treated",
+      "female",
+      "delivery 2",
+      "measuring day 1",
+      20.27
+     ],
+     [
+      "S026",
+      "treated",
+      "male",
+      "delivery 2",
+      "measuring day 1",
+      23.61
+     ],
+     [
+      "S027",
+      "treated",
+      "female",
+      "delivery 1",
+      "measuring day 2",
+      19.94
+     ]
+    ],
+    "seed": 1025,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "the additive model: the sides compared, allowing for sex, the delivery and the measuring day (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 14,
+       "treated": 13
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 19.867142857142856,
+       "treated": 20.863846153846154
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 14,
+       "male": 13
+      }
+     ],
+     [
+      "n by delivery",
+      {
+       "delivery 1": 15,
+       "delivery 2": 12
+      }
+     ],
+     [
+      "n by measuring day",
+      {
+       "measuring day 1": 16,
+       "measuring day 2": 11
+      }
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      2.627506157635467
+     ],
+     [
+      "difference between the levels of delivery that the model allows for, delivery 2 minus delivery 1 (an estimate, not tested)",
+      1.0992456896551739
+     ],
+     [
+      "difference between the levels of measuring day that the model allows for, measuring day 2 minus measuring day 1 (an estimate, not tested)",
+      0.2986314655172415
+     ],
+     [
+      "adjusted difference, treated minus control",
+      1.074649014778318
+     ],
+     [
+      "95% interval",
+      [
+       -0.2815095614833878,
+       2.4308075910400238
+      ]
+     ],
+     [
+      "t",
+      1.643381303786605
+     ],
+     [
+      "df",
+      22
+     ],
+     [
+      "p",
+      0.11452089727115022
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c32-blocks-start-3",
+   "choice": {
+    "label": "C32 with C35",
+    "id": "additive",
+    "summary": null,
+    "start": true,
+    "blocks": [
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     },
+     {
+      "col": "measuring day",
+      "label": "the measuring day"
+     }
+    ],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "delivery",
+     "measuring day",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "delivery 1",
+      "measuring day 1",
+      23.12,
+      24.02
+     ],
+     [
+      "S002",
+      "control",
+      "delivery 2",
+      "measuring day 1",
+      23.64,
+      24.53
+     ],
+     [
+      "S003",
+      "control",
+      "delivery 1",
+      "measuring day 2",
+      21.76,
+      22.53
+     ],
+     [
+      "S004",
+      "control",
+      "delivery 2",
+      "measuring day 2",
+      26.42,
+      24.82
+     ],
+     [
+      "S005",
+      "control",
+      "delivery 1",
+      "measuring day 1",
+      24.39,
+      23.18
+     ],
+     [
+      "S006",
+      "control",
+      "delivery 2",
+      "measuring day 1",
+      25.47,
+      24.11
+     ],
+     [
+      "S007",
+      "control",
+      "delivery 1",
+      "measuring day 2",
+      28.05,
+      28.38
+     ],
+     [
+      "S008",
+      "control",
+      "delivery 2",
+      "measuring day 2",
+      26.63,
+      27.32
+     ],
+     [
+      "S009",
+      "control",
+      "delivery 1",
+      "measuring day 1",
+      23.98,
+      27.41
+     ],
+     [
+      "S010",
+      "low",
+      "delivery 1",
+      "measuring day 1",
+      22.67,
+      25.19
+     ],
+     [
+      "S011",
+      "low",
+      "delivery 2",
+      "measuring day 1",
+      26.97,
+      24.31
+     ],
+     [
+      "S012",
+      "low",
+      "delivery 1",
+      "measuring day 2",
+      27.95,
+      27.3
+     ],
+     [
+      "S013",
+      "low",
+      "delivery 2",
+      "measuring day 2",
+      24.78,
+      24.51
+     ],
+     [
+      "S014",
+      "low",
+      "delivery 1",
+      "measuring day 1",
+      19.23,
+      24.25
+     ],
+     [
+      "S015",
+      "low",
+      "delivery 2",
+      "measuring day 1",
+      24.43,
+      23.03
+     ],
+     [
+      "S016",
+      "low",
+      "delivery 1",
+      "measuring day 2",
+      25.97,
+      25.54
+     ],
+     [
+      "S017",
+      "low",
+      "delivery 2",
+      "measuring day 2",
+      25.9,
+      28
+     ],
+     [
+      "S018",
+      "low",
+      "delivery 1",
+      "measuring day 1",
+      22.72,
+      23.3
+     ],
+     [
+      "S019",
+      "low",
+      "delivery 2",
+      "measuring day 1",
+      24.01,
+      26.46
+     ],
+     [
+      "S020",
+      "high",
+      "delivery 1",
+      "measuring day 1",
+      22.73,
+      24.81
+     ],
+     [
+      "S021",
+      "high",
+      "delivery 2",
+      "measuring day 1",
+      19.3,
+      23.85
+     ],
+     [
+      "S022",
+      "high",
+      "delivery 1",
+      "measuring day 2",
+      28.56,
+      29.46
+     ],
+     [
+      "S023",
+      "high",
+      "delivery 2",
+      "measuring day 2",
+      26.01,
+      28.28
+     ],
+     [
+      "S024",
+      "high",
+      "delivery 1",
+      "measuring day 1",
+      19.69,
+      24.8
+     ],
+     [
+      "S025",
+      "high",
+      "delivery 2",
+      "measuring day 1",
+      26.15,
+      27.02
+     ],
+     [
+      "S026",
+      "high",
+      "delivery 1",
+      "measuring day 2",
+      26.09,
+      26.39
+     ],
+     [
+      "S027",
+      "high",
+      "delivery 2",
+      "measuring day 2",
+      23.31,
+      26.21
+     ],
+     [
+      "S028",
+      "high",
+      "delivery 1",
+      "measuring day 1",
+      25.99,
+      25.48
+     ]
+    ],
+    "seed": 1026,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.6 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "the additive model: the sides compared, allowing for the delivery, the measuring day and the start value (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals. The end value depends on the start in a straight line with the same slope everywhere; the start taken before anything was given.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 9,
+       "low": 10,
+       "high": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 25.144444444444446,
+       "low": 25.189,
+       "high": 26.255555555555556
+      }
+     ],
+     [
+      "n by delivery",
+      {
+       "delivery 1": 15,
+       "delivery 2": 13
+      }
+     ],
+     [
+      "n by measuring day",
+      {
+       "measuring day 1": 16,
+       "measuring day 2": 12
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "control": 24.82888888888889,
+       "low": 24.463,
+       "high": 24.203333333333333
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.38446232733542446
+     ],
+     [
+      "difference between the levels of delivery that the model allows for, delivery 2 minus delivery 1 (an estimate, not tested)",
+      -0.1768295397399668
+     ],
+     [
+      "difference between the levels of measuring day that the model allows for, measuring day 2 minus measuring day 1 (an estimate, not tested)",
+      0.8406913206095783
+     ],
+     [
+      "adjusted difference, low minus control",
+      0.2324139713366025
+     ],
+     [
+      "adjusted difference, high minus control",
+      1.3516136558776037
+     ],
+     [
+      "F for side",
+      2.3698747923778987
+     ],
+     [
+      "df",
+      [
+       2,
+       22
+      ]
+     ],
+     [
+      "p",
+      0.11692807369285826
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-c32-apart",
+   "choice": {
+    "label": "C38, then C32",
+    "id": "additive",
+    "summary": "mean",
+    "start": false,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "female",
+      24.27
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "female",
+      24.51
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "female",
+      23.01
+     ],
+     [
+      "S004",
+      "control",
+      "H01",
+      "female",
+      24.93
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      "male",
+      25.89
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "male",
+      26.86
+     ],
+     [
+      "S007",
+      "control",
+      "H02",
+      "male",
+      26.3
+     ],
+     [
+      "S008",
+      "control",
+      "H02",
+      "male",
+      25.07
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      "female",
+      26.45
+     ],
+     [
+      "S010",
+      "control",
+      "H03",
+      "female",
+      28.28
+     ],
+     [
+      "S011",
+      "control",
+      "H03",
+      "female",
+      27.22
+     ],
+     [
+      "S012",
+      "control",
+      "H03",
+      "female",
+      25.99
+     ],
+     [
+      "S013",
+      "control",
+      "H04",
+      "male",
+      24.44
+     ],
+     [
+      "S014",
+      "control",
+      "H04",
+      "male",
+      27.02
+     ],
+     [
+      "S015",
+      "control",
+      "H04",
+      "male",
+      27.28
+     ],
+     [
+      "S016",
+      "control",
+      "H04",
+      "male",
+      25.7
+     ],
+     [
+      "S017",
+      "control",
+      "H05",
+      "female",
+      20.96
+     ],
+     [
+      "S018",
+      "control",
+      "H05",
+      "female",
+      23.6
+     ],
+     [
+      "S019",
+      "control",
+      "H05",
+      "female",
+      27.26
+     ],
+     [
+      "S020",
+      "control",
+      "H05",
+      "female",
+      21.32
+     ],
+     [
+      "S021",
+      "control",
+      "H06",
+      "male",
+      25.9
+     ],
+     [
+      "S022",
+      "control",
+      "H06",
+      "male",
+      28.03
+     ],
+     [
+      "S023",
+      "control",
+      "H06",
+      "male",
+      24.3
+     ],
+     [
+      "S024",
+      "control",
+      "H06",
+      "male",
+      26.88
+     ],
+     [
+      "S025",
+      "treated",
+      "H07",
+      "female",
+      30.09
+     ],
+     [
+      "S026",
+      "treated",
+      "H07",
+      "female",
+      25.63
+     ],
+     [
+      "S027",
+      "treated",
+      "H07",
+      "female",
+      25.88
+     ],
+     [
+      "S028",
+      "treated",
+      "H07",
+      "female",
+      25.22
+     ],
+     [
+      "S029",
+      "treated",
+      "H08",
+      "male",
+      28.67
+     ],
+     [
+      "S030",
+      "treated",
+      "H08",
+      "male",
+      26.89
+     ],
+     [
+      "S031",
+      "treated",
+      "H08",
+      "male",
+      28.44
+     ],
+     [
+      "S032",
+      "treated",
+      "H08",
+      "male",
+      24.64
+     ],
+     [
+      "S033",
+      "treated",
+      "H09",
+      "female",
+      25.78
+     ],
+     [
+      "S034",
+      "treated",
+      "H09",
+      "female",
+      23.94
+     ],
+     [
+      "S035",
+      "treated",
+      "H09",
+      "female",
+      25.87
+     ],
+     [
+      "S036",
+      "treated",
+      "H09",
+      "female",
+      25.79
+     ],
+     [
+      "S037",
+      "treated",
+      "H10",
+      "male",
+      28.95
+     ],
+     [
+      "S038",
+      "treated",
+      "H10",
+      "male",
+      25.44
+     ],
+     [
+      "S039",
+      "treated",
+      "H10",
+      "male",
+      26.73
+     ],
+     [
+      "S040",
+      "treated",
+      "H10",
+      "male",
+      26.06
+     ],
+     [
+      "S041",
+      "treated",
+      "H11",
+      "female",
+      26.9
+     ],
+     [
+      "S042",
+      "treated",
+      "H11",
+      "female",
+      24.23
+     ],
+     [
+      "S043",
+      "treated",
+      "H11",
+      "female",
+      26.71
+     ],
+     [
+      "S044",
+      "treated",
+      "H11",
+      "female",
+      27.54
+     ],
+     [
+      "S045",
+      "treated",
+      "H12",
+      "male",
+      28.37
+     ],
+     [
+      "S046",
+      "treated",
+      "H12",
+      "male",
+      28.38
+     ],
+     [
+      "S047",
+      "treated",
+      "H12",
+      "male",
+      28.9
+     ],
+     [
+      "S048",
+      "treated",
+      "H12",
+      "male",
+      25.73
+     ]
+    ],
+    "seed": 1027,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then the additive model: the sides compared, allowing for sex (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 25.477916666666665,
+       "treated": 26.699166666666667
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 6,
+       "male": 6
+      }
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      1.2287500000000018
+     ],
+     [
+      "adjusted difference, treated minus control",
+      1.22125
+     ],
+     [
+      "95% interval",
+      [
+       -0.09006938622358374,
+       2.5325693862235834
+      ]
+     ],
+     [
+      "t",
+      2.1067784584679887
+     ],
+     [
+      "df",
+      9
+     ],
+     [
+      "p",
+      0.06440576323153983
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-c32-apart-start",
+   "choice": {
+    "label": "C38, then C32 with C35",
+    "id": "additive",
+    "summary": "mean",
+    "start": true,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "female",
+      23.18,
+      20.95
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "female",
+      26.72,
+      25.89
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "female",
+      23.68,
+      24.15
+     ],
+     [
+      "S004",
+      "control",
+      "H01",
+      "female",
+      23.04,
+      25.9
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      "male",
+      23.27,
+      22.92
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "male",
+      24.56,
+      25.14
+     ],
+     [
+      "S007",
+      "control",
+      "H02",
+      "male",
+      23.84,
+      24.82
+     ],
+     [
+      "S008",
+      "control",
+      "H02",
+      "male",
+      22.33,
+      22.91
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      "female",
+      26.25,
+      23.31
+     ],
+     [
+      "S010",
+      "control",
+      "H03",
+      "female",
+      22.65,
+      23.22
+     ],
+     [
+      "S011",
+      "control",
+      "H03",
+      "female",
+      23.58,
+      22.84
+     ],
+     [
+      "S012",
+      "control",
+      "H03",
+      "female",
+      26.06,
+      25.95
+     ],
+     [
+      "S013",
+      "control",
+      "H04",
+      "male",
+      28,
+      27.33
+     ],
+     [
+      "S014",
+      "control",
+      "H04",
+      "male",
+      25.04,
+      24.98
+     ],
+     [
+      "S015",
+      "control",
+      "H04",
+      "male",
+      27.39,
+      28.02
+     ],
+     [
+      "S016",
+      "control",
+      "H04",
+      "male",
+      24.19,
+      25.61
+     ],
+     [
+      "S017",
+      "control",
+      "H05",
+      "female",
+      24.18,
+      23.91
+     ],
+     [
+      "S018",
+      "control",
+      "H05",
+      "female",
+      21.56,
+      21.93
+     ],
+     [
+      "S019",
+      "control",
+      "H05",
+      "female",
+      24.42,
+      24.74
+     ],
+     [
+      "S020",
+      "control",
+      "H05",
+      "female",
+      25.4,
+      24.09
+     ],
+     [
+      "S021",
+      "control",
+      "H06",
+      "male",
+      22.7,
+      25.87
+     ],
+     [
+      "S022",
+      "control",
+      "H06",
+      "male",
+      26.89,
+      25.45
+     ],
+     [
+      "S023",
+      "control",
+      "H06",
+      "male",
+      28.48,
+      28.42
+     ],
+     [
+      "S024",
+      "control",
+      "H06",
+      "male",
+      25.37,
+      23.81
+     ],
+     [
+      "S025",
+      "treated",
+      "H07",
+      "female",
+      23.75,
+      23.93
+     ],
+     [
+      "S026",
+      "treated",
+      "H07",
+      "female",
+      22.81,
+      24.09
+     ],
+     [
+      "S027",
+      "treated",
+      "H07",
+      "female",
+      22.89,
+      25.95
+     ],
+     [
+      "S028",
+      "treated",
+      "H07",
+      "female",
+      21.89,
+      23.83
+     ],
+     [
+      "S029",
+      "treated",
+      "H08",
+      "male",
+      28.35,
+      30.07
+     ],
+     [
+      "S030",
+      "treated",
+      "H08",
+      "male",
+      28.04,
+      29.42
+     ],
+     [
+      "S031",
+      "treated",
+      "H08",
+      "male",
+      24.95,
+      26.58
+     ],
+     [
+      "S032",
+      "treated",
+      "H08",
+      "male",
+      26.78,
+      31.42
+     ],
+     [
+      "S033",
+      "treated",
+      "H09",
+      "female",
+      20.08,
+      23.03
+     ],
+     [
+      "S034",
+      "treated",
+      "H09",
+      "female",
+      25.03,
+      26.11
+     ],
+     [
+      "S035",
+      "treated",
+      "H09",
+      "female",
+      22.93,
+      24.6
+     ],
+     [
+      "S036",
+      "treated",
+      "H09",
+      "female",
+      23.6,
+      26.17
+     ],
+     [
+      "S037",
+      "treated",
+      "H10",
+      "male",
+      27.03,
+      28.56
+     ],
+     [
+      "S038",
+      "treated",
+      "H10",
+      "male",
+      28.53,
+      32.9
+     ],
+     [
+      "S039",
+      "treated",
+      "H10",
+      "male",
+      26.36,
+      27.43
+     ],
+     [
+      "S040",
+      "treated",
+      "H10",
+      "male",
+      29.31,
+      28.83
+     ],
+     [
+      "S041",
+      "treated",
+      "H11",
+      "female",
+      24.87,
+      23.25
+     ],
+     [
+      "S042",
+      "treated",
+      "H11",
+      "female",
+      24.71,
+      24.16
+     ],
+     [
+      "S043",
+      "treated",
+      "H11",
+      "female",
+      22.4,
+      24.44
+     ],
+     [
+      "S044",
+      "treated",
+      "H11",
+      "female",
+      22.26,
+      24.73
+     ],
+     [
+      "S045",
+      "treated",
+      "H12",
+      "male",
+      27.1,
+      30.53
+     ],
+     [
+      "S046",
+      "treated",
+      "H12",
+      "male",
+      27.11,
+      27.09
+     ],
+     [
+      "S047",
+      "treated",
+      "H12",
+      "male",
+      27.07,
+      29.87
+     ],
+     [
+      "S048",
+      "treated",
+      "H12",
+      "male",
+      26.58,
+      27.93
+     ]
+    ],
+    "seed": 1028,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default).",
+     "How closely the end reading of one follows its start reading: 0.5 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then the additive model: the sides compared, allowing for sex and the start value (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals. The end value depends on the start in a straight line with the same slope everywhere; the start taken before anything was given.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 24.673333333333332,
+       "treated": 26.871666666666666
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 6,
+       "male": 6
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "control": 24.699166666666667,
+       "treated": 25.184583333333336
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.8761746351596683
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      0.8751754010690671
+     ],
+     [
+      "adjusted difference in the end value, treated minus control",
+      1.773023562516243
+     ],
+     [
+      "95% interval",
+      [
+       1.1409386281922276,
+       2.405108496840258
+      ]
+     ],
+     [
+      "t",
+      6.468433979287032
+     ],
+     [
+      "df",
+      8
+     ],
+     [
+      "p",
+      0.00019447826570788564
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-c32-within",
+   "choice": {
+    "label": "C38 with C32, then row 1",
+    "id": "welch",
+    "summary": "mean",
+    "start": false,
+    "blocks": [],
+    "sexWithin": true
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "female",
+      24.8
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "male",
+      25.71
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "female",
+      22.76
+     ],
+     [
+      "S004",
+      "control",
+      "H02",
+      "male",
+      27.16
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      "female",
+      22.37
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "male",
+      24.43
+     ],
+     [
+      "S007",
+      "control",
+      "H03",
+      "female",
+      25.25
+     ],
+     [
+      "S008",
+      "control",
+      "H03",
+      "male",
+      21.72
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      "female",
+      23.51
+     ],
+     [
+      "S010",
+      "control",
+      "H04",
+      "male",
+      26.44
+     ],
+     [
+      "S011",
+      "control",
+      "H04",
+      "female",
+      25.81
+     ],
+     [
+      "S012",
+      "control",
+      "H04",
+      "male",
+      27.9
+     ],
+     [
+      "S013",
+      "control",
+      "H05",
+      "female",
+      25.76
+     ],
+     [
+      "S014",
+      "control",
+      "H05",
+      "male",
+      22.81
+     ],
+     [
+      "S015",
+      "control",
+      "H05",
+      "female",
+      23.72
+     ],
+     [
+      "S016",
+      "control",
+      "H06",
+      "male",
+      23.51
+     ],
+     [
+      "S017",
+      "control",
+      "H06",
+      "female",
+      27.85
+     ],
+     [
+      "S018",
+      "control",
+      "H06",
+      "male",
+      27.65
+     ],
+     [
+      "S019",
+      "treated",
+      "H07",
+      "female",
+      25.47
+     ],
+     [
+      "S020",
+      "treated",
+      "H07",
+      "male",
+      28.58
+     ],
+     [
+      "S021",
+      "treated",
+      "H07",
+      "female",
+      26.01
+     ],
+     [
+      "S022",
+      "treated",
+      "H08",
+      "male",
+      29.88
+     ],
+     [
+      "S023",
+      "treated",
+      "H08",
+      "female",
+      24.74
+     ],
+     [
+      "S024",
+      "treated",
+      "H08",
+      "male",
+      27.87
+     ],
+     [
+      "S025",
+      "treated",
+      "H09",
+      "female",
+      24.88
+     ],
+     [
+      "S026",
+      "treated",
+      "H09",
+      "male",
+      29.74
+     ],
+     [
+      "S027",
+      "treated",
+      "H09",
+      "female",
+      28.61
+     ],
+     [
+      "S028",
+      "treated",
+      "H10",
+      "male",
+      27.25
+     ],
+     [
+      "S029",
+      "treated",
+      "H10",
+      "female",
+      28.33
+     ],
+     [
+      "S030",
+      "treated",
+      "H10",
+      "male",
+      31.23
+     ],
+     [
+      "S031",
+      "treated",
+      "H11",
+      "female",
+      27.53
+     ],
+     [
+      "S032",
+      "treated",
+      "H11",
+      "male",
+      28.68
+     ],
+     [
+      "S033",
+      "treated",
+      "H11",
+      "female",
+      24.61
+     ],
+     [
+      "S034",
+      "treated",
+      "H12",
+      "male",
+      27.48
+     ],
+     [
+      "S035",
+      "treated",
+      "H12",
+      "female",
+      24.68
+     ],
+     [
+      "S036",
+      "treated",
+      "H12",
+      "male",
+      26.97
+     ]
+    ],
+    "seed": 1029,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage (the sexes averaged), then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (the mean of each sex in the holder, then the plain mean of the two), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 24.809583333333336,
+       "treated": 27.387083333333333
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "control": 1.4935682246441464,
+       "treated": 1.013071340857428
+      }
+     ],
+     [
+      "difference in means, treated minus control",
+      2.577499999999997
+     ],
+     [
+      "95% interval",
+      [
+       0.9049101243890258,
+       4.250089875610968
+      ]
+     ],
+     [
+      "t",
+      3.4983354214528286
+     ],
+     [
+      "df (Welch)",
+      8.797042668666602
+     ],
+     [
+      "p",
+      0.006982703566121872
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-c32-within-start",
+   "choice": {
+    "label": "C38 with C32, then C35",
+    "id": "ancova",
+    "summary": "mean",
+    "start": true,
+    "blocks": [],
+    "sexWithin": true
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "female",
+      23.07,
+      22.54
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "male",
+      25.13,
+      27.43
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "female",
+      24.41,
+      24.87
+     ],
+     [
+      "S004",
+      "control",
+      "H01",
+      "male",
+      27.28,
+      26.68
+     ],
+     [
+      "S005",
+      "control",
+      "H01",
+      "female",
+      26.16,
+      27.52
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "male",
+      26.26,
+      26.35
+     ],
+     [
+      "S007",
+      "control",
+      "H02",
+      "female",
+      25.32,
+      25.62
+     ],
+     [
+      "S008",
+      "control",
+      "H02",
+      "male",
+      25.41,
+      26.24
+     ],
+     [
+      "S009",
+      "control",
+      "H02",
+      "female",
+      22.78,
+      25.21
+     ],
+     [
+      "S010",
+      "control",
+      "H02",
+      "male",
+      24.36,
+      24.18
+     ],
+     [
+      "S011",
+      "control",
+      "H03",
+      "female",
+      20.85,
+      21.63
+     ],
+     [
+      "S012",
+      "control",
+      "H03",
+      "male",
+      25.2,
+      23.97
+     ],
+     [
+      "S013",
+      "control",
+      "H03",
+      "female",
+      19.27,
+      22.37
+     ],
+     [
+      "S014",
+      "control",
+      "H03",
+      "male",
+      23.17,
+      26.17
+     ],
+     [
+      "S015",
+      "control",
+      "H03",
+      "female",
+      23.79,
+      22.66
+     ],
+     [
+      "S016",
+      "control",
+      "H04",
+      "male",
+      24.47,
+      25.56
+     ],
+     [
+      "S017",
+      "control",
+      "H04",
+      "female",
+      26.19,
+      22.88
+     ],
+     [
+      "S018",
+      "control",
+      "H04",
+      "male",
+      23.58,
+      23.31
+     ],
+     [
+      "S019",
+      "control",
+      "H04",
+      "female",
+      24.17,
+      22.08
+     ],
+     [
+      "S020",
+      "control",
+      "H04",
+      "male",
+      26.7,
+      25.76
+     ],
+     [
+      "S021",
+      "control",
+      "H05",
+      "female",
+      25.13,
+      26.52
+     ],
+     [
+      "S022",
+      "control",
+      "H05",
+      "male",
+      27.36,
+      28.98
+     ],
+     [
+      "S023",
+      "control",
+      "H05",
+      "female",
+      26.22,
+      24.66
+     ],
+     [
+      "S024",
+      "control",
+      "H05",
+      "male",
+      26.96,
+      25.72
+     ],
+     [
+      "S025",
+      "control",
+      "H05",
+      "female",
+      26.3,
+      27.15
+     ],
+     [
+      "S026",
+      "treated",
+      "H06",
+      "male",
+      31.23,
+      31.35
+     ],
+     [
+      "S027",
+      "treated",
+      "H06",
+      "female",
+      26.11,
+      26.59
+     ],
+     [
+      "S028",
+      "treated",
+      "H06",
+      "male",
+      27.53,
+      27.01
+     ],
+     [
+      "S029",
+      "treated",
+      "H06",
+      "female",
+      22.22,
+      22.24
+     ],
+     [
+      "S030",
+      "treated",
+      "H06",
+      "male",
+      26.06,
+      27.36
+     ],
+     [
+      "S031",
+      "treated",
+      "H07",
+      "female",
+      27.45,
+      27.73
+     ],
+     [
+      "S032",
+      "treated",
+      "H07",
+      "male",
+      26.39,
+      27.87
+     ],
+     [
+      "S033",
+      "treated",
+      "H07",
+      "female",
+      25.15,
+      27.69
+     ],
+     [
+      "S034",
+      "treated",
+      "H07",
+      "male",
+      25.69,
+      26.08
+     ],
+     [
+      "S035",
+      "treated",
+      "H07",
+      "female",
+      26.11,
+      29.42
+     ],
+     [
+      "S036",
+      "treated",
+      "H08",
+      "male",
+      27.25,
+      29.09
+     ],
+     [
+      "S037",
+      "treated",
+      "H08",
+      "female",
+      26.56,
+      26.88
+     ],
+     [
+      "S038",
+      "treated",
+      "H08",
+      "male",
+      27.62,
+      28.7
+     ],
+     [
+      "S039",
+      "treated",
+      "H08",
+      "female",
+      25.39,
+      26.48
+     ],
+     [
+      "S040",
+      "treated",
+      "H08",
+      "male",
+      26.85,
+      28.38
+     ],
+     [
+      "S041",
+      "treated",
+      "H09",
+      "female",
+      25.1,
+      26.44
+     ],
+     [
+      "S042",
+      "treated",
+      "H09",
+      "male",
+      29.03,
+      30.37
+     ],
+     [
+      "S043",
+      "treated",
+      "H09",
+      "female",
+      26.39,
+      28.2
+     ],
+     [
+      "S044",
+      "treated",
+      "H09",
+      "male",
+      29.06,
+      30.85
+     ],
+     [
+      "S045",
+      "treated",
+      "H09",
+      "female",
+      26.03,
+      27.71
+     ],
+     [
+      "S046",
+      "treated",
+      "H10",
+      "male",
+      25.01,
+      29.58
+     ],
+     [
+      "S047",
+      "treated",
+      "H10",
+      "female",
+      23.41,
+      24.59
+     ],
+     [
+      "S048",
+      "treated",
+      "H10",
+      "male",
+      25.98,
+      27.8
+     ],
+     [
+      "S049",
+      "treated",
+      "H10",
+      "female",
+      25.9,
+      25.23
+     ],
+     [
+      "S050",
+      "treated",
+      "H10",
+      "male",
+      24.49,
+      26.27
+     ]
+    ],
+    "seed": 1030,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default).",
+     "How closely the end reading of one follows its start reading: 0.5 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage (the sexes averaged), then Analysis of covariance (ANCOVA): the end value allowing for the start value",
+    "id": "ancova",
+    "assumptions": "Independent values; the end value depends on the start in a straight line with the same slope on each side; roughly bell-shaped, equally spread residuals; the start taken before anything was given.",
+    "lines": [
+     [
+      "one value per holder (the mean of each sex in the holder, then the plain mean of the two), number of holders by side",
+      {
+       "control": 5,
+       "treated": 5
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 5,
+       "treated": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 25.11433333333333,
+       "treated": 27.45
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "control": 24.877333333333333,
+       "treated": 26.263
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.8529879317165451
+     ],
+     [
+      "adjusted difference in the end value, treated minus control",
+      1.153709722618107
+     ],
+     [
+      "95% interval",
+      [
+       -0.27791530468036973,
+       2.5853347499165835
+      ]
+     ],
+     [
+      "t",
+      1.9055897580591754
+     ],
+     [
+      "df",
+      7
+     ],
+     [
+      "p",
+      0.09839381302329787
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-c32-within-block",
+   "choice": {
+    "label": "C38 with C32, then C32",
+    "id": "additive",
+    "summary": "mean",
+    "start": false,
+    "blocks": [
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     }
+    ],
+    "sexWithin": true
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "delivery",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "female",
+      "delivery 1",
+      25.11
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "male",
+      "delivery 1",
+      24.37
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "female",
+      "delivery 1",
+      20.74
+     ],
+     [
+      "S004",
+      "control",
+      "H02",
+      "male",
+      "delivery 2",
+      24.3
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      "female",
+      "delivery 2",
+      25.46
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "male",
+      "delivery 2",
+      25.63
+     ],
+     [
+      "S007",
+      "control",
+      "H03",
+      "female",
+      "delivery 1",
+      20.91
+     ],
+     [
+      "S008",
+      "control",
+      "H03",
+      "male",
+      "delivery 1",
+      23.22
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      "female",
+      "delivery 1",
+      22.35
+     ],
+     [
+      "S010",
+      "control",
+      "H04",
+      "male",
+      "delivery 2",
+      25.46
+     ],
+     [
+      "S011",
+      "control",
+      "H04",
+      "female",
+      "delivery 2",
+      26.11
+     ],
+     [
+      "S012",
+      "control",
+      "H04",
+      "male",
+      "delivery 2",
+      28.5
+     ],
+     [
+      "S013",
+      "control",
+      "H05",
+      "female",
+      "delivery 1",
+      21.18
+     ],
+     [
+      "S014",
+      "control",
+      "H05",
+      "male",
+      "delivery 1",
+      24.92
+     ],
+     [
+      "S015",
+      "control",
+      "H05",
+      "female",
+      "delivery 1",
+      20.66
+     ],
+     [
+      "S016",
+      "control",
+      "H06",
+      "male",
+      "delivery 2",
+      27.01
+     ],
+     [
+      "S017",
+      "control",
+      "H06",
+      "female",
+      "delivery 2",
+      25.64
+     ],
+     [
+      "S018",
+      "control",
+      "H06",
+      "male",
+      "delivery 2",
+      26.51
+     ],
+     [
+      "S019",
+      "treated",
+      "H07",
+      "female",
+      "delivery 1",
+      28.9
+     ],
+     [
+      "S020",
+      "treated",
+      "H07",
+      "male",
+      "delivery 1",
+      31.81
+     ],
+     [
+      "S021",
+      "treated",
+      "H07",
+      "female",
+      "delivery 1",
+      27.63
+     ],
+     [
+      "S022",
+      "treated",
+      "H08",
+      "male",
+      "delivery 2",
+      29.17
+     ],
+     [
+      "S023",
+      "treated",
+      "H08",
+      "female",
+      "delivery 2",
+      26.07
+     ],
+     [
+      "S024",
+      "treated",
+      "H08",
+      "male",
+      "delivery 2",
+      29.16
+     ],
+     [
+      "S025",
+      "treated",
+      "H09",
+      "female",
+      "delivery 1",
+      24.91
+     ],
+     [
+      "S026",
+      "treated",
+      "H09",
+      "male",
+      "delivery 1",
+      27.57
+     ],
+     [
+      "S027",
+      "treated",
+      "H09",
+      "female",
+      "delivery 1",
+      25.55
+     ],
+     [
+      "S028",
+      "treated",
+      "H10",
+      "male",
+      "delivery 2",
+      29.53
+     ],
+     [
+      "S029",
+      "treated",
+      "H10",
+      "female",
+      "delivery 2",
+      29.77
+     ],
+     [
+      "S030",
+      "treated",
+      "H10",
+      "male",
+      "delivery 2",
+      30.89
+     ],
+     [
+      "S031",
+      "treated",
+      "H11",
+      "female",
+      "delivery 1",
+      26.3
+     ],
+     [
+      "S032",
+      "treated",
+      "H11",
+      "male",
+      "delivery 1",
+      27.43
+     ],
+     [
+      "S033",
+      "treated",
+      "H11",
+      "female",
+      "delivery 1",
+      23.11
+     ],
+     [
+      "S034",
+      "treated",
+      "H12",
+      "male",
+      "delivery 2",
+      30.2
+     ],
+     [
+      "S035",
+      "treated",
+      "H12",
+      "female",
+      "delivery 2",
+      25.81
+     ],
+     [
+      "S036",
+      "treated",
+      "H12",
+      "male",
+      "delivery 2",
+      28.54
+     ]
+    ],
+    "seed": 1031,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage (the sexes averaged), then the additive model: the sides compared, allowing for the delivery (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "one value per holder (the mean of each sex in the holder, then the plain mean of the two), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 24.491666666666667,
+       "treated": 27.950416666666666
+      }
+     ],
+     [
+      "n by delivery",
+      {
+       "delivery 1": 6,
+       "delivery 2": 6
+      }
+     ],
+     [
+      "difference between the levels of delivery that the model allows for, delivery 2 minus delivery 1 (an estimate, not tested)",
+      1.9429166666666662
+     ],
+     [
+      "adjusted difference, treated minus control",
+      3.4587500000000007
+     ],
+     [
+      "95% interval",
+      [
+       1.5867861289374317,
+       5.33071387106257
+      ]
+     ],
+     [
+      "t",
+      4.179693960859986
+     ],
+     [
+      "df",
+      9
+     ],
+     [
+      "p",
+      0.002377168534111179
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-c32-share",
+   "choice": {
+    "label": "C38, then C32",
+    "id": "additive",
+    "summary": "share",
+    "start": false,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "female",
+      "yes"
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "female",
+      "no"
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "female",
+      "no"
+     ],
+     [
+      "S004",
+      "control",
+      "H01",
+      "female",
+      "no"
+     ],
+     [
+      "S005",
+      "control",
+      "H01",
+      "female",
+      "no"
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "male",
+      "yes"
+     ],
+     [
+      "S007",
+      "control",
+      "H02",
+      "male",
+      "yes"
+     ],
+     [
+      "S008",
+      "control",
+      "H02",
+      "male",
+      "yes"
+     ],
+     [
+      "S009",
+      "control",
+      "H02",
+      "male",
+      "yes"
+     ],
+     [
+      "S010",
+      "control",
+      "H02",
+      "male",
+      "no"
+     ],
+     [
+      "S011",
+      "control",
+      "H03",
+      "female",
+      "no"
+     ],
+     [
+      "S012",
+      "control",
+      "H03",
+      "female",
+      "yes"
+     ],
+     [
+      "S013",
+      "control",
+      "H03",
+      "female",
+      "yes"
+     ],
+     [
+      "S014",
+      "control",
+      "H03",
+      "female",
+      "yes"
+     ],
+     [
+      "S015",
+      "control",
+      "H03",
+      "female",
+      "no"
+     ],
+     [
+      "S016",
+      "control",
+      "H04",
+      "male",
+      "yes"
+     ],
+     [
+      "S017",
+      "control",
+      "H04",
+      "male",
+      "yes"
+     ],
+     [
+      "S018",
+      "control",
+      "H04",
+      "male",
+      "no"
+     ],
+     [
+      "S019",
+      "control",
+      "H04",
+      "male",
+      "no"
+     ],
+     [
+      "S020",
+      "control",
+      "H04",
+      "male",
+      "yes"
+     ],
+     [
+      "S021",
+      "control",
+      "H05",
+      "female",
+      "no"
+     ],
+     [
+      "S022",
+      "control",
+      "H05",
+      "female",
+      "no"
+     ],
+     [
+      "S023",
+      "control",
+      "H05",
+      "female",
+      "no"
+     ],
+     [
+      "S024",
+      "control",
+      "H05",
+      "female",
+      "no"
+     ],
+     [
+      "S025",
+      "control",
+      "H05",
+      "female",
+      "no"
+     ],
+     [
+      "S026",
+      "control",
+      "H06",
+      "male",
+      "yes"
+     ],
+     [
+      "S027",
+      "control",
+      "H06",
+      "male",
+      "no"
+     ],
+     [
+      "S028",
+      "control",
+      "H06",
+      "male",
+      "no"
+     ],
+     [
+      "S029",
+      "control",
+      "H06",
+      "male",
+      "yes"
+     ],
+     [
+      "S030",
+      "control",
+      "H06",
+      "male",
+      "yes"
+     ],
+     [
+      "S031",
+      "treated",
+      "H07",
+      "female",
+      "no"
+     ],
+     [
+      "S032",
+      "treated",
+      "H07",
+      "female",
+      "no"
+     ],
+     [
+      "S033",
+      "treated",
+      "H07",
+      "female",
+      "no"
+     ],
+     [
+      "S034",
+      "treated",
+      "H07",
+      "female",
+      "no"
+     ],
+     [
+      "S035",
+      "treated",
+      "H07",
+      "female",
+      "no"
+     ],
+     [
+      "S036",
+      "treated",
+      "H08",
+      "male",
+      "yes"
+     ],
+     [
+      "S037",
+      "treated",
+      "H08",
+      "male",
+      "yes"
+     ],
+     [
+      "S038",
+      "treated",
+      "H08",
+      "male",
+      "yes"
+     ],
+     [
+      "S039",
+      "treated",
+      "H08",
+      "male",
+      "yes"
+     ],
+     [
+      "S040",
+      "treated",
+      "H08",
+      "male",
+      "yes"
+     ],
+     [
+      "S041",
+      "treated",
+      "H09",
+      "female",
+      "no"
+     ],
+     [
+      "S042",
+      "treated",
+      "H09",
+      "female",
+      "yes"
+     ],
+     [
+      "S043",
+      "treated",
+      "H09",
+      "female",
+      "yes"
+     ],
+     [
+      "S044",
+      "treated",
+      "H09",
+      "female",
+      "no"
+     ],
+     [
+      "S045",
+      "treated",
+      "H09",
+      "female",
+      "yes"
+     ],
+     [
+      "S046",
+      "treated",
+      "H10",
+      "male",
+      "no"
+     ],
+     [
+      "S047",
+      "treated",
+      "H10",
+      "male",
+      "yes"
+     ],
+     [
+      "S048",
+      "treated",
+      "H10",
+      "male",
+      "no"
+     ],
+     [
+      "S049",
+      "treated",
+      "H10",
+      "male",
+      "no"
+     ],
+     [
+      "S050",
+      "treated",
+      "H10",
+      "male",
+      "yes"
+     ],
+     [
+      "S051",
+      "treated",
+      "H11",
+      "female",
+      "no"
+     ],
+     [
+      "S052",
+      "treated",
+      "H11",
+      "female",
+      "no"
+     ],
+     [
+      "S053",
+      "treated",
+      "H11",
+      "female",
+      "no"
+     ],
+     [
+      "S054",
+      "treated",
+      "H11",
+      "female",
+      "no"
+     ],
+     [
+      "S055",
+      "treated",
+      "H11",
+      "female",
+      "no"
+     ],
+     [
+      "S056",
+      "treated",
+      "H12",
+      "male",
+      "yes"
+     ],
+     [
+      "S057",
+      "treated",
+      "H12",
+      "male",
+      "yes"
+     ],
+     [
+      "S058",
+      "treated",
+      "H12",
+      "male",
+      "yes"
+     ],
+     [
+      "S059",
+      "treated",
+      "H12",
+      "male",
+      "no"
+     ],
+     [
+      "S060",
+      "treated",
+      "H12",
+      "male",
+      "yes"
+     ]
+    ],
+    "seed": 1032,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then the additive model: the sides compared, allowing for sex (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "one value per holder (share), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 0.4666666666666667,
+       "treated": 0.4666666666666667
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 6,
+       "male": 6
+      }
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      0.4666666666666668
+     ],
+     [
+      "adjusted difference, treated minus control",
+      4.80740671595891e-17
+     ],
+     [
+      "95% interval",
+      [
+       -0.3518911142130544,
+       0.3518911142130545
+      ]
+     ],
+     [
+      "t",
+      3.090475745973585e-16
+     ],
+     [
+      "df",
+      9
+     ],
+     [
+      "p",
+      1
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "c38-c32-share-within",
+   "choice": {
+    "label": "C38 with C32, then row 1",
+    "id": "welch",
+    "summary": "share",
+    "start": false,
+    "blocks": [],
+    "sexWithin": true
+   },
+   "f2": "second",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      "female",
+      "no"
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      "male",
+      "no"
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      "female",
+      "no"
+     ],
+     [
+      "S004",
+      "control",
+      "H01",
+      "male",
+      "no"
+     ],
+     [
+      "S005",
+      "control",
+      "H01",
+      "female",
+      "no"
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      "male",
+      "no"
+     ],
+     [
+      "S007",
+      "control",
+      "H02",
+      "female",
+      "no"
+     ],
+     [
+      "S008",
+      "control",
+      "H02",
+      "male",
+      "yes"
+     ],
+     [
+      "S009",
+      "control",
+      "H02",
+      "female",
+      "no"
+     ],
+     [
+      "S010",
+      "control",
+      "H02",
+      "male",
+      "no"
+     ],
+     [
+      "S011",
+      "control",
+      "H03",
+      "female",
+      "no"
+     ],
+     [
+      "S012",
+      "control",
+      "H03",
+      "male",
+      "yes"
+     ],
+     [
+      "S013",
+      "control",
+      "H03",
+      "female",
+      "no"
+     ],
+     [
+      "S014",
+      "control",
+      "H03",
+      "male",
+      "no"
+     ],
+     [
+      "S015",
+      "control",
+      "H03",
+      "female",
+      "no"
+     ],
+     [
+      "S016",
+      "control",
+      "H04",
+      "male",
+      "no"
+     ],
+     [
+      "S017",
+      "control",
+      "H04",
+      "female",
+      "no"
+     ],
+     [
+      "S018",
+      "control",
+      "H04",
+      "male",
+      "no"
+     ],
+     [
+      "S019",
+      "control",
+      "H04",
+      "female",
+      "no"
+     ],
+     [
+      "S020",
+      "control",
+      "H04",
+      "male",
+      "no"
+     ],
+     [
+      "S021",
+      "control",
+      "H05",
+      "female",
+      "no"
+     ],
+     [
+      "S022",
+      "control",
+      "H05",
+      "male",
+      "no"
+     ],
+     [
+      "S023",
+      "control",
+      "H05",
+      "female",
+      "no"
+     ],
+     [
+      "S024",
+      "control",
+      "H05",
+      "male",
+      "no"
+     ],
+     [
+      "S025",
+      "control",
+      "H05",
+      "female",
+      "no"
+     ],
+     [
+      "S026",
+      "control",
+      "H06",
+      "male",
+      "no"
+     ],
+     [
+      "S027",
+      "control",
+      "H06",
+      "female",
+      "no"
+     ],
+     [
+      "S028",
+      "control",
+      "H06",
+      "male",
+      "no"
+     ],
+     [
+      "S029",
+      "control",
+      "H06",
+      "female",
+      "no"
+     ],
+     [
+      "S030",
+      "control",
+      "H06",
+      "male",
+      "yes"
+     ],
+     [
+      "S031",
+      "treated",
+      "H07",
+      "female",
+      "no"
+     ],
+     [
+      "S032",
+      "treated",
+      "H07",
+      "male",
+      "yes"
+     ],
+     [
+      "S033",
+      "treated",
+      "H07",
+      "female",
+      "no"
+     ],
+     [
+      "S034",
+      "treated",
+      "H07",
+      "male",
+      "no"
+     ],
+     [
+      "S035",
+      "treated",
+      "H07",
+      "female",
+      "yes"
+     ],
+     [
+      "S036",
+      "treated",
+      "H08",
+      "male",
+      "yes"
+     ],
+     [
+      "S037",
+      "treated",
+      "H08",
+      "female",
+      "no"
+     ],
+     [
+      "S038",
+      "treated",
+      "H08",
+      "male",
+      "yes"
+     ],
+     [
+      "S039",
+      "treated",
+      "H08",
+      "female",
+      "no"
+     ],
+     [
+      "S040",
+      "treated",
+      "H08",
+      "male",
+      "yes"
+     ],
+     [
+      "S041",
+      "treated",
+      "H09",
+      "female",
+      "no"
+     ],
+     [
+      "S042",
+      "treated",
+      "H09",
+      "male",
+      "no"
+     ],
+     [
+      "S043",
+      "treated",
+      "H09",
+      "female",
+      "yes"
+     ],
+     [
+      "S044",
+      "treated",
+      "H09",
+      "male",
+      "yes"
+     ],
+     [
+      "S045",
+      "treated",
+      "H09",
+      "female",
+      "yes"
+     ],
+     [
+      "S046",
+      "treated",
+      "H10",
+      "male",
+      "yes"
+     ],
+     [
+      "S047",
+      "treated",
+      "H10",
+      "female",
+      "no"
+     ],
+     [
+      "S048",
+      "treated",
+      "H10",
+      "male",
+      "yes"
+     ],
+     [
+      "S049",
+      "treated",
+      "H10",
+      "female",
+      "no"
+     ],
+     [
+      "S050",
+      "treated",
+      "H10",
+      "male",
+      "yes"
+     ],
+     [
+      "S051",
+      "treated",
+      "H11",
+      "female",
+      "yes"
+     ],
+     [
+      "S052",
+      "treated",
+      "H11",
+      "male",
+      "yes"
+     ],
+     [
+      "S053",
+      "treated",
+      "H11",
+      "female",
+      "no"
+     ],
+     [
+      "S054",
+      "treated",
+      "H11",
+      "male",
+      "yes"
+     ],
+     [
+      "S055",
+      "treated",
+      "H11",
+      "female",
+      "yes"
+     ],
+     [
+      "S056",
+      "treated",
+      "H12",
+      "male",
+      "yes"
+     ],
+     [
+      "S057",
+      "treated",
+      "H12",
+      "female",
+      "no"
+     ],
+     [
+      "S058",
+      "treated",
+      "H12",
+      "male",
+      "yes"
+     ],
+     [
+      "S059",
+      "treated",
+      "H12",
+      "female",
+      "no"
+     ],
+     [
+      "S060",
+      "treated",
+      "H12",
+      "male",
+      "yes"
+     ]
+    ],
+    "seed": 1033,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage (the sexes averaged), then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (the share of each sex in the holder, then the plain mean of the two), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 0.09722222222222224,
+       "treated": 0.5555555555555556
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "control": 0.11076334465209381,
+       "treated": 0.1459325059618188
+      }
+     ],
+     [
+      "difference in means, treated minus control",
+      0.45833333333333337
+     ],
+     [
+      "95% interval",
+      [
+       0.2900332988503739,
+       0.6266333678162929
+      ]
+     ],
+     [
+      "t",
+      6.127946159842712
+     ],
+     [
+      "df (Welch)",
+      9.32537922469618
+     ],
+     [
+      "p",
+      0.00014948893830279161
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  }
+ ]
+}

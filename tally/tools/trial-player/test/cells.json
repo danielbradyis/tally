@@ -1,0 +1,327 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_donor_sex": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l0]"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=bank]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=expr]",
+   "[data-opt=elisa]"
+  ]
+ },
+ "q_main": {
+  "tap": [
+   "[data-opt=expr]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=drug]"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "compound X"
+  }
+ },
+ "o_vehicle": {
+  "tap": "[data-opt=other]",
+  "fill2": {
+   "[data-typein=other]": "DMSO"
+  }
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=veh]"
+  ],
+  "expect": [
+   "The same DMSO, without compound X"
+  ]
+ },
+ "o_amounts": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=any]"
+  ]
+ },
+ "o_summary": {
+  "note": "cells comment",
+  "tap": "[data-opt=right]"
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_expr]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=end]"
+  ]
+ },
+ "o_length": {
+  "fill": {
+   "#n-in": 2
+  },
+  "tap": "[data-unit=days]"
+ },
+ "q_allow": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "q_second": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "q_dir": {
+  "tap": [
+   "[data-opt=either]"
+  ]
+ },
+ "q_summary": {
+  "tap": "[data-opt=right]"
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 6
+  }
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=yes]"
+  ],
+  "expect": [
+   "Gene expression (qPCR) and cytokine in the medium (ELISA): is each reading from one well"
+  ]
+ },
+ "s_pool_which": {
+  "tap": [
+   "[data-opt=expr]"
+  ]
+ },
+ "s_pool_n": {
+  "fill": {
+   "#n-in": 3
+  }
+ },
+ "s_pool_per": {
+  "fill": {
+   "#n-in": 2
+  }
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=yes]"
+  ],
+  "expect": [
+   "in duplicate qPCR wells"
+  ]
+ },
+ "s_repeat_which": {
+  "tap": [
+   "[data-opt=expr]"
+  ]
+ },
+ "s_repeat_n": {
+  "tap": [
+   "[data-opt=three]"
+  ]
+ },
+ "s_groupmeas": {
+  "tap": [
+   "[data-opt=each]"
+  ]
+ },
+ "s_holders": {
+  "fill": {
+   "#n-in": 4
+  }
+ },
+ "s_amount": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_whenday": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_runs": {
+  "tap": "[data-opt=more]",
+  "fill2": {
+   "[data-typein=more]": "3"
+  }
+ },
+ "s_start": {
+  "tap": "[data-opt=several]",
+  "fill2": {
+   "[data-typein=several]": "3"
+  }
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_low": {
+  "fill": {
+   "#n-in": 0.5
+  }
+ },
+ "s_high": {
+  "fill": {
+   "#n-in": 2
+  }
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=n]": 24
+  }
+ },
+ "r_smallest": {
+  "fill": {
+   "#n-in": 1
+  },
+  "tap": "[data-unit=\"fold change\"]"
+ },
+ "o_split": {
+  "tap": [
+   "[data-opt=half]"
+  ]
+ },
+ "s_drop": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_picture": {
+  "tap": "[data-opt=right]"
+ },
+ "s_prep": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_prep_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_lot": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_giver": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "r_pick": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_look2": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "r_minread": {
+  "tap": [
+   "[data-opt=two]"
+  ]
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_check": {
+  "tap": "[data-opt=right]"
+ },
+ "__visit": [
+  "o_donor_sex",
+  "s_pool_which",
+  "s_pool_n",
+  "s_pool_per",
+  "s_repeat_n",
+  "r_minread",
+  "s_low",
+  "s_high"
+ ],
+ "__never": [
+  "o_sex",
+  "r3_one",
+  "s_e_mean",
+  "o_chosen",
+  "s_sample",
+  "s_live",
+  "s_place"
+ ],
+ "s_differ": {
+  "tap": [
+   "[data-opt=none]"
+  ],
+  "expect": [
+   "Incubator"
+  ]
+ }
+}

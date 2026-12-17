@@ -1,0 +1,181 @@
+{
+ "id": "logwelch",
+ "test": "Welch's t-test on log values",
+ "family": "parametric",
+ "for": "How many times larger is one group than the other? Gives the ratio of geometric means with a 95% confidence interval.",
+ "plain": "For data made by percentages (growth, concentrations, expression), take logarithms first so the shape is often close to a bell, then compare. The answer comes back as a ratio: for example, typical (geometric mean) Compound X larvae are 1.1 times as heavy.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "positive",
+   "title": "Every value above zero",
+   "plain": "A log scale needs every value to be above zero. Tally never adds a small number to zeros silently, because that changes the answer."
+  },
+  {
+   "id": "lognormal-groups",
+   "title": "Each group roughly bell-shaped on a log scale",
+   "plain": "After taking logarithms, each group's values look like they came from a bell shape. Typical of growth, concentrations and expression levels."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  }
+ ],
+ "notFor": "Not for values of zero or below, which have no logarithm; not for three or more groups or for the same units measured twice.",
+ "example": {
+  "title": "Triglycerides in women and men",
+  "question": "Do blood triglycerides differ between women and men?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 5,000-person sample. Patel et al. 2016, Zenodo 4998455.",
+  "licence": "CC0",
+  "rows": "Every 25th adult (20 years or older) with a triglyceride result in the 5,000-person sample, the first 40.",
+  "dataSha": "21bf7cfa5d17cedc980e582399cb1052a5216b6e620a8dd0d77e1e4f57e18d1c"
+ },
+ "result": {
+  "words": "Triglycerides did not differ significantly between female and male (ratio of geometric means, male over female: 0.93, 95% CI 0.68 to 1.26; t(37.15) = −0.50, P = 0.62).",
+  "head": [
+   "Sex",
+   "People",
+   "Triglycerides (mg/dL), geometric mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "female",
+    "18",
+    "131 (107 to 159)"
+   ],
+   [
+    "male",
+    "22",
+    "121 (94 to 156)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "welch",
+   "scale": "log",
+   "groups": [
+    {
+     "name": "female",
+     "n": 18,
+     "mean": 141.16666666666666,
+     "sd": 61.87962698089022,
+     "median": 120.5,
+     "geometricMean": 130.52161008137597
+    },
+    {
+     "name": "male",
+     "n": 22,
+     "mean": 143.0909090909091,
+     "sd": 106.16380384459312,
+     "median": 128,
+     "geometricMean": 120.83288805698815
+    }
+   ],
+   "effect": {
+    "kind": "ratio",
+    "estimate": 0.9257692115631488,
+    "ci": [
+     0.6787863523063372,
+     1.2626191292241347
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "welch_t_on_natural_logs"
+   },
+   "standardised": {
+    "kind": "hedges_g",
+    "estimate": -0.15136792966603083,
+    "ci": [
+     -0.7618476830539408,
+     0.4610908616985846
+    ],
+    "level": 0.95,
+    "sd": "pooled",
+    "method": "nct_inversion",
+    "correction": "exact_J"
+   },
+   "test": {
+    "statistic": "t",
+    "value": -0.5035471802335589,
+    "df": 37.14661741266006,
+    "se": 0.15317394278090468,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.6175528479662622,
+    "shown": "0.62",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "residuals_standardised_within_group",
+     "statistic": "W",
+     "value": 0.9770704311985966,
+     "p": 0.5819634032020804,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 40,
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     18,
+     22
+    ],
+    "total": 40
+   },
+   "sensitivity": {
+    "id": "raw_scale",
+    "basis": "policy_9_2",
+    "result": {
+     "effect": {
+      "kind": "difference",
+      "estimate": 1.9242424242424363,
+      "level": 0.95,
+      "method": "welch_t"
+     },
+     "test": {
+      "statistic": "t",
+      "value": 0.07146288944617658,
+      "df": 34.67520540970433,
+      "se": 26.926457062608844,
+      "sided": "two",
+      "alpha": 0.05,
+      "p": 0.9434399553682563,
+      "shown": "0.94",
+      "belowFloor": false
+     },
+     "resultClass": "C0_inconclusive"
+    },
+    "sameClass": true
+   },
+   "units": {
+    "stated": true,
+    "n": 40,
+    "rows": 40
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "Female and male were compared with Welch's unequal-variances t-test on natural-log-transformed values (two-sided, α = 0.05); results are given as the ratio of geometric means.",
+  "results": "Triglycerides did not differ significantly between female and male (ratio of geometric means, male over female: 0.93, 95% CI 0.68 to 1.26; t(37.15) = −0.50, P = 0.62)."
+ },
+ "figure": {
+  "file": "logwelch.svg",
+  "legend": "Triglycerides of people by sex. Each dot is one person (n = 18 to 22 people per sex). Bold mark: geometric mean.",
+  "svgSha": "5f783a90f3da8249496ba01ec5a4bafd46fad46eeea4a5d866e2dc3f6b10bf10"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

@@ -1,0 +1,35 @@
+{
+  "a": {
+    "alg": "Ed25519",
+    "domain": "oscail-tally-revoke-v1",
+    "format": "tally-key-revocation",
+    "key": "uwPhPDOlG8i/TKhqdtvR07BFdvig1bRebRlzh20qTtI=",
+    "keyId": "ed25519:83cd629b1eeff2d963ba66c54b6c21b1",
+    "made": "2026-01-10",
+    "reason": "unspecified",
+    "sig": "4XUrXwSGcOq5nb6ERzDPGTobkoh9g1EpuiEvMFvkVC3KrIQzBbYseZxUMWJT0FYia4JCnMvGOnU2SQIwmQEGAA==",
+    "version": 1
+  },
+  "a2": {
+    "alg": "Ed25519",
+    "domain": "oscail-tally-revoke-v1",
+    "format": "tally-key-revocation",
+    "key": "q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=",
+    "keyId": "ed25519:71e459af0f2e9c6e284155c3a23e7e13",
+    "made": "2027-12-20",
+    "reason": "unspecified",
+    "sig": "KcYPXyVc/PzjHDzIPUC5oWQAJ+G+R1gUKKySjUoAktRy7TrwOvs98iUwaLw0Vr2mqfGQVUomPvvghI55tD/QAg==",
+    "version": 1
+  },
+  "b": {
+    "alg": "Ed25519",
+    "domain": "oscail-tally-revoke-v1",
+    "format": "tally-key-revocation",
+    "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+    "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+    "made": "2026-02-01",
+    "reason": "unspecified",
+    "sig": "DcbYYnQhGyVQhHnYXU2cX5xVDc6HQaKvApe/3ijy+AQqO1FTjNosxMBq0fNdlTyISekwwZ6YlYv/Kve+oN1rDA==",
+    "version": 1
+  }
+}

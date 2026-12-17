@@ -1,0 +1,261 @@
+{
+ "format": "tally-reference-cases/1",
+ "statistic": {
+  "id": "12.2",
+  "name": "Log-rank"
+ },
+ "cases": [
+  {
+   "id": "q88e.logrank.groups-one-step-apart.snapped",
+   "method": "Log-rank, R's default answer for the same animals: a death at 0.3 in group a and at 0.1 + 0.2 in group b",
+   "data": {
+    "time": [
+     0.3,
+     0.5,
+     0.8,
+     1.1,
+     1.4,
+     0.3,
+     0.6,
+     0.9,
+     1.2,
+     1.5
+    ],
+    "event": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ],
+    "group": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b"
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, survival",
+    "version": "survival 3.5.8, R version 4.3.3 (2024-02-29)",
+    "call": "survdiff(Surv(time, event) ~ factor(group, levels = unique(group)), rho = 0) on the times as entered (timefix = TRUE, the default); p = pchisq(chisq, length(n) - 1, lower.tail = FALSE); expected1 = exp[1]; variance11 = var[1, 1]",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q88-survival-ties.R"
+   },
+   "expected": [
+    {
+     "name": "statistic",
+     "value": 0.26844812919429123,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.6043746850265675,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "expected1",
+     "value": 3.3285714285714283,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "variance11",
+     "value": 1.679342403628118,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "survival",
+    "load": true,
+    "args": [
+     "logrank",
+     {
+      "time": [
+       0.3,
+       0.5,
+       0.8,
+       1.1,
+       1.4,
+       0.3,
+       0.6,
+       0.9,
+       1.2,
+       1.5
+      ],
+      "event": [
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1
+      ],
+      "group": [
+       "a",
+       "a",
+       "a",
+       "a",
+       "a",
+       "b",
+       "b",
+       "b",
+       "b",
+       "b"
+      ]
+     }
+    ],
+    "read": {
+     "statistic": "statistic",
+     "p": "p",
+     "expected1": "groups.0.expected",
+     "variance11": "variance.0.0"
+    }
+   },
+   "note": "The data here are the entered times after survival::aeqSurv. Tally reaches R's default answer only when the caller has snapped the times first. (refs-wire, 29 Nov 2026: out of date; since engine-fix-3b the engine merges near-equal times itself, so the entered times give this answer too; the .asEntered cases were dropped.)"
+  },
+  {
+   "id": "q88e.logrank.nanoseconds.rDefault",
+   "method": "Log-rank, near-equal times merged (R default): times of 1e-9 to 8e-9, all distinct",
+   "data": {
+    "time": [
+     1e-9,
+     2e-9,
+     3.0000000000000004e-9,
+     4e-9,
+     5e-9,
+     6.000000000000001e-9,
+     7.000000000000001e-9,
+     8e-9
+    ],
+    "event": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "group": [
+     "a",
+     "b",
+     "a",
+     "b",
+     "b",
+     "a",
+     "b",
+     "a"
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, survival",
+    "version": "survival 3.5.8, R version 4.3.3 (2024-02-29)",
+    "call": "as the .asEntered case of the script, with timefix = TRUE (the default); the numbers are those the script printed in its note (15 significant digits)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q88-survival-ties.R"
+   },
+   "expected": [
+    {
+     "name": "statistic",
+     "value": 2.33333333333333,
+     "tolerance": {
+      "rel": 1e-12,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "p",
+     "value": 0.126630457947617,
+     "tolerance": {
+      "rel": 1e-12,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "survival",
+    "load": true,
+    "args": [
+     "logrank",
+     {
+      "time": [
+       1e-9,
+       2e-9,
+       3.0000000000000004e-9,
+       4e-9,
+       5e-9,
+       6.000000000000001e-9,
+       7.000000000000001e-9,
+       8e-9
+      ],
+      "event": [
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1
+      ],
+      "group": [
+       "a",
+       "b",
+       "a",
+       "b",
+       "b",
+       "a",
+       "b",
+       "a"
+      ]
+     }
+    ],
+    "read": {
+     "statistic": "statistic",
+     "p": "p"
+    }
+   },
+   "note": "Source note: Tally compares times exactly, as R with timefix = FALSE. R's default (timefix = TRUE) merges the 8 distinct times into 1 and gives chi-squared 2.33333333333333, P 0.126630457947617."
+  }
+ ]
+}

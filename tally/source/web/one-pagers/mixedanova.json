@@ -1,0 +1,632 @@
+{
+ "id": "mixedanova",
+ "test": "Mixed between-within ANOVA",
+ "family": "parametric",
+ "for": "Groups of different individuals (for example two sexes), each individual measured on every occasion (for example each day): do the groups change differently over the occasions (the interaction), do the groups differ on average, and do the occasions differ? Followed by a comparison of the groups at each occasion with Holm's correction.",
+ "plain": "Each individual is followed over the occasions, so its own level drops out of the comparison over time, while the groups are compared between individuals. Read the interaction first: if it is clear, the groups do not differ by the same amount on every occasion, and the table shows where they differ. Tally always applies a correction (Huynh-Feldt) because readings close together in time usually vary together more than readings far apart.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "sphericity",
+   "title": "Differences between conditions equally variable (sphericity)",
+   "plain": "The test works best when the change between any two conditions varies about as much as the change between any other two. Measurements close in time are often more alike than ones far apart. Tally always applies a correction for this, so nothing needs testing first."
+  },
+  {
+   "id": "equal-spread",
+   "title": "Groups equally variable",
+   "plain": "Every group spreads out by about the same amount. Welch's versions of the tests do not need this."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not when each unit is measured once (use a test of groups) or when units are missing readings. Units in the same cage or class are not independent and need their own level.",
+ "example": {
+  "title": "Body weight over time in two shipments of mice",
+  "question": "Does the change in body weight over six weighings differ between two shipments?",
+  "source": "Parker et al., Nature Genetics 48:919 (2016); Dryad doi:10.5061/dryad.2rs41. CC0.",
+  "licence": "CC0",
+  "rows": "The first 10 male mice with all six weights from each of the shipments SW1 and SW2, not flagged discard or mixup.",
+  "dataSha": "4b5b2e3b306c69f1c994571ef0a6d2fa64c0187cbfec799a70a9c8ae2e5329b4"
+ },
+ "result": {
+  "words": "The change in body weight over the 6 occasions did not differ significantly between the 2 groups (mixed between-within ANOVA with Huynh-Feldt correction, ε = 0.38; shipment × weighing interaction: F(1.89, 33.95) = 2.9, P = 0.070). There was a significant main effect of shipment (F(1, 18) = 19.6, P < 0.001). There was a significant main effect of weighing (F(1.89, 33.95) = 314.8, P < 0.001). Partial η² of the interaction = 0.14 (95% CI 0.00 to 0.33). The groups differed at every occasion (largest Holm-adjusted P = 0.0061). Hedges’ g and the 95% CIs of the differences, which are not adjusted for multiple comparisons, are in the table.",
+  "head": [
+   "Weighing",
+   "SW1: mean (SD) (g)",
+   "SW2: mean (SD) (g)",
+   "SW2 − SW1, 95% CI (g)",
+   "Hedges’ g, 95% CI",
+   "P (Holm)"
+  ],
+  "rows": [
+   [
+    "Arrival",
+    "22.87 (0.96)",
+    "26.50 (3.10)",
+    "3.63 (1.47 to 5.79)",
+    "1.52 (0.53 to 2.47)",
+    "0.0047"
+   ],
+   [
+    "Test 1",
+    "29.24 (1.35)",
+    "35.17 (3.28)",
+    "5.93 (3.57 to 8.29)",
+    "2.27 (1.13 to 3.36)",
+    "< 0.001"
+   ],
+   [
+    "Test 2",
+    "29.23 (1.40)",
+    "35.14 (3.42)",
+    "5.91 (3.46 to 8.36)",
+    "2.17 (1.05 to 3.24)",
+    "< 0.001"
+   ],
+   [
+    "Test 3",
+    "29.32 (1.58)",
+    "35.26 (3.37)",
+    "5.94 (3.47 to 8.41)",
+    "2.16 (1.05 to 3.24)",
+    "< 0.001"
+   ],
+   [
+    "Prepulse",
+    "33.45 (1.70)",
+    "38.89 (3.92)",
+    "5.44 (2.60 to 8.28)",
+    "1.72 (0.70 to 2.71)",
+    "0.0024"
+   ],
+   [
+    "Final",
+    "35.94 (2.08)",
+    "41.97 (5.77)",
+    "6.03 (1.96 to 10.10)",
+    "1.33 (0.37 to 2.26)",
+    "0.0061"
+   ],
+   [
+    "Effect",
+    "F (df)",
+    "P",
+    "Partial η² (95% CI)"
+   ],
+   [
+    "Shipment × Weighing",
+    "2.93 (1.89, 33.95)",
+    "0.070",
+    "0.14 (0.00 to 0.33)"
+   ],
+   [
+    "Shipment",
+    "19.64 (1, 18)",
+    "< 0.001",
+    "0.52 (0.16 to 0.70)"
+   ],
+   [
+    "Weighing",
+    "314.85 (1.89, 33.95)",
+    "< 0.001",
+    "0.95 (0.90 to 0.96)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "mixed_anova",
+   "scale": "raw",
+   "levels": {
+    "group": [
+     "SW1",
+     "SW2"
+    ],
+    "occasion": [
+     "Arrival",
+     "Test 1",
+     "Test 2",
+     "Test 3",
+     "Prepulse",
+     "Final"
+    ]
+   },
+   "groups": [
+    {
+     "name": "SW1",
+     "n": 10,
+     "mean": 30.008333333333336
+    },
+    {
+     "name": "SW2",
+     "n": 10,
+     "mean": 35.48833333333333
+    }
+   ],
+   "cells": [
+    {
+     "group": "SW1",
+     "occasion": "Arrival",
+     "n": 10,
+     "mean": 22.87,
+     "sd": 0.9638464608017197,
+     "ci": [
+      22.180505777970108,
+      23.559494222029894
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW1",
+     "occasion": "Test 1",
+     "n": 10,
+     "mean": 29.240000000000002,
+     "sd": 1.3484147070624166,
+     "ci": [
+      28.27540222719049,
+      30.204597772809514
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW1",
+     "occasion": "Test 2",
+     "n": 10,
+     "mean": 29.23,
+     "sd": 1.3952697867358055,
+     "ci": [
+      28.231884122366324,
+      30.228115877633677
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW1",
+     "occasion": "Test 3",
+     "n": 10,
+     "mean": 29.320000000000004,
+     "sd": 1.5831052467294209,
+     "ci": [
+      28.18751472887372,
+      30.45248527112629
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW1",
+     "occasion": "Prepulse",
+     "n": 10,
+     "mean": 33.45,
+     "sd": 1.7044060549059314,
+     "ci": [
+      32.23074135804483,
+      34.669258641955174
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW1",
+     "occasion": "Final",
+     "n": 10,
+     "mean": 35.940000000000005,
+     "sd": 2.077498495787662,
+     "ci": [
+      34.45384710389463,
+      37.42615289610538
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW2",
+     "occasion": "Arrival",
+     "n": 10,
+     "mean": 26.5,
+     "sd": 3.0973106614179553,
+     "ci": [
+      24.2843174284181,
+      28.7156825715819
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW2",
+     "occasion": "Test 1",
+     "n": 10,
+     "mean": 35.17,
+     "sd": 3.2789056439949933,
+     "ci": [
+      32.824412203541996,
+      37.51558779645801
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW2",
+     "occasion": "Test 2",
+     "n": 10,
+     "mean": 35.14,
+     "sd": 3.419941519967848,
+     "ci": [
+      32.69352121567519,
+      37.58647878432481
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW2",
+     "occasion": "Test 3",
+     "n": 10,
+     "mean": 35.260000000000005,
+     "sd": 3.3688771621021347,
+     "ci": [
+      32.85005045672339,
+      37.66994954327662
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW2",
+     "occasion": "Prepulse",
+     "n": 10,
+     "mean": 38.89,
+     "sd": 3.924976999224893,
+     "ci": [
+      36.08224059782846,
+      41.69775940217154
+     ],
+     "level": 0.95
+    },
+    {
+     "group": "SW2",
+     "occasion": "Final",
+     "n": 10,
+     "mean": 41.97,
+     "sd": 5.770047178701788,
+     "ci": [
+      37.84235690293912,
+      46.097643097060875
+     ],
+     "level": 0.95
+    }
+   ],
+   "test": {
+    "type": 3,
+    "coding": "sum_to_zero",
+    "rows": [
+     {
+      "term": "group:occasion",
+      "stratum": "within",
+      "ss": 21.628000000000014,
+      "ssError": 132.7156666666666,
+      "F": 2.933368831110121,
+      "p": 0.06962234948400504,
+      "shown": "0.070",
+      "belowFloor": false,
+      "pUncorrected": 0.01686441702756925,
+      "pGreenhouseGeisser": 0.07516200492427492
+     },
+     {
+      "term": "group",
+      "stratum": "between",
+      "ss": 900.9119999999978,
+      "ssError": 825.874333333334,
+      "F": 19.635452205601837,
+      "p": 0.00032244423649222594,
+      "shown": "0.00032",
+      "belowFloor": false
+     },
+     {
+      "term": "occasion",
+      "stratum": "within",
+      "ss": 2321.4096666666674,
+      "ssError": 132.7156666666666,
+      "F": 314.8488422617779,
+      "p": 2.5427461798409535e-22,
+      "shown": "1e-15",
+      "belowFloor": true,
+      "pUncorrected": 2.1122870565075646e-55,
+      "pGreenhouseGeisser": 1.458930429877592e-20
+     }
+    ],
+    "correction": "huynh_feldt_lecoutre",
+    "epsilon": 0.37727704850605054,
+    "epsilonUncapped": 0.37727704850605054,
+    "sided": "two",
+    "alpha": 0.05
+   },
+   "interaction": {
+    "term": "group:occasion",
+    "F": 2.933368831110121,
+    "df": [
+     1.8863852425302527,
+     33.954934365544545
+    ],
+    "p": 0.06962234948400504,
+    "shown": "0.070",
+    "present": false
+   },
+   "effect": {
+    "kind": "difference",
+    "level": 0.95,
+    "report": "groups_at_each_occasion",
+    "family": {
+     "adjustment": "holm",
+     "size": 6,
+     "of": "all_pairs_at_each_occasion",
+     "control": null,
+     "error": "pooled_within_occasion"
+    },
+    "contrasts": [
+     {
+      "at": 0,
+      "occasion": "Arrival",
+      "estimate": 3.629999999999999,
+      "se": 1.0257842528199257,
+      "t": 3.5387558251366897,
+      "df": 18,
+      "p": 0.0023458334067504747,
+      "shown": "0.0023",
+      "belowFloor": false,
+      "pHolm": 0.0046916668135009495,
+      "pHolmShown": "0.0047",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "at": 1,
+      "occasion": "Test 1",
+      "estimate": 5.93,
+      "se": 1.1211353372561426,
+      "t": 5.289281144694835,
+      "df": 18,
+      "p": 0.000049853428797495306,
+      "shown": "0.000050",
+      "belowFloor": false,
+      "pHolm": 0.00029912057278497185,
+      "pHolmShown": "0.00030",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "at": 2,
+      "occasion": "Test 2",
+      "estimate": 5.91,
+      "se": 1.1680230210821092,
+      "t": 5.059831778422235,
+      "df": 18,
+      "p": 0.00008157951275533881,
+      "shown": "0.000082",
+      "belowFloor": false,
+      "pHolm": 0.00040789756377669406,
+      "pHolmShown": "0.00041",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "at": 3,
+      "occasion": "Test 3",
+      "estimate": 5.940000000000001,
+      "se": 1.177096238867305,
+      "t": 5.046316353636419,
+      "df": 18,
+      "p": 0.00008399506593085902,
+      "shown": "0.000084",
+      "belowFloor": false,
+      "pHolm": 0.00040789756377669406,
+      "pHolmShown": "0.00041",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "at": 4,
+      "occasion": "Prepulse",
+      "estimate": 5.439999999999998,
+      "se": 1.3531609085561276,
+      "t": 4.020216639131763,
+      "df": 18,
+      "p": 0.0008028565097890429,
+      "shown": "0.00080",
+      "belowFloor": false,
+      "pHolm": 0.002408569529367129,
+      "pHolmShown": "0.0024",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "at": 5,
+      "occasion": "Final",
+      "estimate": 6.029999999999994,
+      "se": 1.939315457692339,
+      "t": 3.109344576243056,
+      "df": 18,
+      "p": 0.006054262618122906,
+      "shown": "0.0061",
+      "belowFloor": false,
+      "pHolm": 0.006054262618122906,
+      "pHolmShown": "0.0061",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "variance": {
+    "group": {
+     "kind": "partial_eta_squared",
+     "partialEtaSquared": 0.5217275482259041,
+     "of": "population_partial_eta_squared",
+     "ci": [
+      0.16125564913931273,
+      0.6993833657918
+     ],
+     "level": 0.95,
+     "lambda": [
+      3.845168053265297,
+      46.529917922467575
+     ],
+     "truncatedAtZero": false,
+     "method": "noncentral_f_inversion",
+     "conversion": "lambda_over_lambda_plus_n",
+     "units": 20
+    },
+    "occasion": {
+     "kind": "partial_eta_squared",
+     "partialEtaSquared": 0.9459213982007983,
+     "of": "population_partial_eta_squared",
+     "ci": [
+      0.89515645147387,
+      0.9615296640755672
+     ],
+     "level": 0.95,
+     "lambda": [
+      293.95607926219236,
+      860.5218859596644
+     ],
+     "truncatedAtZero": false,
+     "method": "noncentral_f_inversion",
+     "conversion": "lambda_over_lambda_plus_n",
+     "conversionN": 34.429063668069,
+     "conversionBasis": "epsilon_times_units_times_occasions_minus_1",
+     "units": 20,
+     "correction": "greenhouse_geisser",
+     "epsilon": 0.34429063668069,
+     "approximate": true,
+     "dfDiffersFromTest": true
+    },
+    "interaction": {
+     "kind": "partial_eta_squared",
+     "partialEtaSquared": 0.1401288466646943,
+     "of": "population_partial_eta_squared",
+     "ci": [
+      0,
+      0.3336778223026823
+     ],
+     "level": 0.95,
+     "lambda": [
+      0,
+      17.24123160418094
+     ],
+     "truncatedAtZero": true,
+     "method": "noncentral_f_inversion",
+     "conversion": "lambda_over_lambda_plus_n",
+     "conversionN": 34.429063668069,
+     "conversionBasis": "epsilon_times_units_times_occasions_minus_1",
+     "units": 20,
+     "correction": "greenhouse_geisser",
+     "epsilon": 0.34429063668069,
+     "approximate": true,
+     "dfDiffersFromTest": true
+    }
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "unit_means",
+     "outcome": "not_run",
+     "reason": "too_few_to_judge",
+     "rule": "pooled_smallest_4_df_24",
+     "basis": "in_groups",
+     "n": 20,
+     "smallest": 10,
+     "total": 20,
+     "k": 2,
+     "needs": 4,
+     "dfRes": 18,
+     "needsDf": 24,
+     "switchesTest": false
+    },
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "model_residuals",
+     "statistic": "W",
+     "value": 0.952753510178361,
+     "p": 0.000345992803883088,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "n": 120,
+     "switchesTest": false
+    },
+    {
+     "id": "sphericity",
+     "method": "mauchly",
+     "statistic": "W",
+     "value": 0.0016179506329078571,
+     "chiSquare": 103.46817904908903,
+     "df": 14,
+     "p": 1.968855494621494e-15,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_group",
+     "statistic": "smallest_n",
+     "value": 10,
+     "outcome": "equal_groups",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "greenhouse_geisser",
+    "basis": "sphericity_correction",
+    "result": {
+     "epsilon": 0.34429063668069,
+     "rows": [
+      null,
+      null
+     ],
+     "variance": {}
+    },
+    "sameClass": true,
+    "differs": []
+   },
+   "counts": {
+    "units": 20,
+    "byGroup": [
+     10,
+     10
+    ],
+    "occasions": 6,
+    "readings": 120,
+    "entered": 20,
+    "leftOut": {
+     "units": 0,
+     "ids": [],
+     "reason": "missing_occasion"
+    }
+   }
+  }
+ },
+ "report": {
+  "methods": "The groups were compared over the occasions with a mixed between-within ANOVA (Type III sums of squares) with the Huynh-Feldt correction (Lecoutre's version), followed by comparisons of the groups at each occasion with Holm's correction (α = 0.05).",
+  "results": "The change in body weight over the 6 occasions did not differ significantly between the 2 groups (mixed between-within ANOVA with Huynh-Feldt correction, ε = 0.38; shipment × weighing interaction: F(1.89, 33.95) = 2.9, P = 0.070). There was a significant main effect of shipment (F(1, 18) = 19.6, P < 0.001). There was a significant main effect of weighing (F(1.89, 33.95) = 314.8, P < 0.001). Partial η² of the interaction = 0.14 (95% CI 0.00 to 0.33). The groups differed at every occasion (largest Holm-adjusted P = 0.0061). Hedges’ g and the 95% CIs of the differences, which are not adjusted for multiple comparisons, are in the table."
+ },
+ "figure": {
+  "file": "mixedanova.svg",
+  "legend": "Body weight (g) by weighing and shipment (n = 10 mice per group). Marks are means, joined by a line for each group; bars are the 95% CI of each mean. Every mouse was measured on each occasion.",
+  "svgSha": "91461f43fca099555c0912fd744aec096686a5526a4ab8851d4064c62fc0ae81"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

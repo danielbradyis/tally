@@ -1,0 +1,27 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.10","name":"Ratio t on logs, paired and one-sample"},
+ "cases": [
+  {"id":"logonesample","method":"logonesample","data":{"storedIn":"engine/results/test/refs-basic.json","at":"/logonesample"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/results/test/refs-basic.json","at":"/logonesample"},"test":{"file":"engine/results/test/basic.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ratio","value":1.116678883705494,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":0.8067395123620176,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":1.545693139118467,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.4379953161830595,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"raw.diff","value":0.35714285714285765,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"raw.p","value":0.31298329784487633,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"paired: pairedt on logs: ratio and interval from SciPy on the logs; the raw-scale check is the fixed sensitivity (policy","method":"pairedt on logs: ratio and interval from SciPy on the logs; the raw-scale check is the fixed sensitivity (policy 9.2)","data":{"storedIn":"engine/results/test/paired.test.mjs","at":"test \"pairedt on logs: ratio and interval from SciPy on the logs; the raw-scale check is the fixed sensitivity (policy 9.2)\""},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"except the stored cases of docs/research/2026-11-16 R reference values/refs-2.json, read at run time). REF below is the output of the script at the end. (comment at line 2)","storedIn":"engine/results/test/paired.test.mjs","at":"line 4"},"test":{"file":"engine/results/test/paired.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"value at line 4","value":1.1204526408982207,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"value at line 4 (2)","value":0.0009213185491765045,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"value at line 4 (3)","value":0.6799999999999999,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"welch_log","method":"welch_log","data":{"storedIn":"engine/results/test/refs.json","at":"/welch_log/data"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results against SciPy 1.18.1 and statsmodels 0.15.0 (refs.json, made by make_refs.py). (opening comment of the test file)","storedIn":"engine/results/test/refs.json","at":"/welch_log"},"test":{"file":"engine/results/test/results.test.mjs","line":48},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ratio","value":2.165811162945164,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"ci.0","value":1.4826859403090256,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":3.1636760462975917,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.001337702383347312,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"raw.diff","value":16.673333333333332,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"raw.p","value":0.0032594868925876694,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]}
+ ]}

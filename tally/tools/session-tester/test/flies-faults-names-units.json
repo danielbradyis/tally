@@ -1,0 +1,236 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l3]"
+  ],
+  "note": "Cannot name the GAL4, the UAS line or either parental control"
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=breed]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=random]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=fat]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=age]"
+  ]
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=groups]"
+  ]
+ },
+ "n_groups": {
+  "tap": [
+   "[data-opt=other]"
+  ],
+  "fill2": {
+   "[data-typein=other]": "Canton-S, GAL4>UAS-lipX and Mutant line"
+  },
+  "note": "Fly faults check: typed names keep their case"
+ },
+ "q_zero": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "q_zero_what": {
+  "tap": [
+   "[data-opt=neither]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=end]"
+  ]
+ },
+ "o_length": {
+  "fill": {
+   "#n-in": 7
+  },
+  "tap": [
+   "[data-unit]"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ]
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 5
+  }
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_pool_n": {
+  "fill": {
+   "#n-in": 5
+  }
+ },
+ "s_pool_per": {
+  "fill": {
+   "#n-in": 1
+  }
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_groupmeas": {
+  "tap": [
+   "[data-opt=whole]"
+  ]
+ },
+ "s_holders": {
+  "fill": {
+   "#n-in": 36
+  }
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "s_e_mean": {
+  "fill": {
+   "#n-in": 0.5
+  },
+  "expect": "µg TAG per µg protein"
+ },
+ "s_e_pm": {
+  "fill": {
+   "#n-in": 0.085
+  }
+ },
+ "s_e_pmkind": {
+  "tap": [
+   "[data-opt=sd]"
+  ]
+ },
+ "s_e_n": {
+  "fill": {
+   "#n-in": 8
+  }
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=nf]": 90,
+   "[data-f=nm]": 90
+  }
+ },
+ "o_limit": {
+  "tap": [
+   "[data-opt=more]"
+  ]
+ },
+ "s_drop": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "__visit": [
+  "n_groups",
+  "s_pool_n"
+ ],
+ "r_check": {
+  "expect": "Do Canton-S, GAL4>UAS-lipX and Mutant line differ in fat stores?",
+  "tap": [
+   "[data-opt=right]"
+  ]
+ },
+ "o_mated": {
+  "tap": [
+   "[data-opt=nd]"
+  ]
+ },
+ "o_line_name": {
+  "fill": {
+   "#t-in": "lipX[1]"
+  }
+ },
+ "o_line_more": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "o_age_set": {
+  "tap": [
+   "[data-opt=typed]"
+  ],
+  "fill2": {
+   "[data-typein=typed]": "5 to 7 days after hatching"
+  }
+ },
+ "s_differ": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "o_unit_0": {
+  "tap": [
+   "[data-opt=other]"
+  ],
+  "fill2": {
+   "[data-typein=other]": "µg TAG per µg protein"
+  },
+  "expect": [
+   "Fat stores will be written in µg per fly. Correct?"
+  ]
+ }
+}

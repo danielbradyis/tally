@@ -1,0 +1,316 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l0]",
+   "[data-opt=l3]"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=random]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=sleep]",
+   "[data-opt=act]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=age]"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=alone]"
+  ]
+ },
+ "o_alone_why": {
+  "tap": [
+   "[data-opt=licence]"
+  ],
+  "note": "One fly to a tube in an activity monitor; 4 monitors, each with 8 of every genotype and sex"
+ },
+ "q_main": {
+  "tap": [
+   "[data-opt=sleep]"
+  ]
+ },
+ "q_zero": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "q_zero_what": {
+  "tap": [
+   "[data-opt=neither]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=logged]"
+  ]
+ },
+ "o_length": {
+  "fill": {
+   "#n-in": 3
+  },
+  "tap": [
+   "[data-unit]"
+  ]
+ },
+ "s_sample": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "note": "Logged every minute for 3 days, but one value per fly (mean of days 2 and 3)"
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "s_e_mean": {
+  "fill": {
+   "#n-in": 700
+  }
+ },
+ "s_e_pm": {
+  "fill": {
+   "#n-in": 150
+  }
+ },
+ "s_e_pmkind": {
+  "tap": [
+   "[data-opt=sd]"
+  ]
+ },
+ "s_e_n": {
+  "fill": {
+   "#n-in": 32
+  }
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=nf]": 64,
+   "[data-f=nm]": 64
+  }
+ },
+ "o_limit": {
+  "tap": [
+   "[data-opt=all]"
+  ]
+ },
+ "s_drop": {
+  "tap": [
+   "[data-opt=some]"
+  ],
+  "fill2": {
+   "[data-typein=some]": "4"
+  }
+ },
+ "s_settle": {
+  "fill": {
+   "#n-in": 1
+  },
+  "tap": [
+   "[data-unit]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=other]"
+  ],
+  "fill2": {
+   "[data-typein=other]": "A fly with no beam crossing in the last 24 h of recording is counted dead and removed"
+  }
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_excl_link": {
+  "tap": [
+   "[data-opt=ns]"
+  ],
+  "expect": "Could any of these happen more often in some treatment groups?"
+ },
+ "r_minread": {
+  "tap": []
+ },
+ "r_missing": {
+  "tap": [
+   "[data-opt=ns]"
+  ],
+  "expect": [
+   "Could more flies be lost from some treatment groups?",
+   "Yes, more could be lost from some",
+   "No, losses will be even"
+  ]
+ },
+ "__visit": [
+  "o_alone_why",
+  "q_days",
+  "o_sleep_rule",
+  "o_dead_rule",
+  "o_monitor",
+  "o_light",
+  "r_excl_link",
+  "s_runs",
+  "s_place"
+ ],
+ "__never": [
+  "q_course",
+  "s_settle",
+  "s_mday",
+  "s_mtime",
+  "s_mplace",
+  "q_aim",
+  "n_groups"
+ ],
+ "o_mated": {
+  "tap": [
+   "[data-opt=mated]"
+  ],
+  "expect": "Will the females be mated or virgin?"
+ },
+ "o_line_name": {
+  "fill": {
+   "#t-in": "lipX[1]"
+  }
+ },
+ "o_backcross_1": {
+  "tap": [
+   "[data-opt=ns]"
+  ]
+ },
+ "o_line_more": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "o_age_set": {
+  "tap": [
+   "[data-opt=a57]"
+  ]
+ },
+ "o_summary": {
+  "expect": [
+   "How many generations lipX[1] was crossed into w1118 is not known, so a difference could come from other genes, not lipX[1].",
+   "A fly counts as asleep after 10 minutes without moving.",
+   "A fly with no movement in the last 24 hours counts as dead, not asleep, and is left out."
+  ],
+  "tap": [
+   "[data-opt]"
+  ]
+ },
+ "o_sleep_rule": {
+  "tap": [
+   "[data-opt=other]"
+  ],
+  "fill2": {
+   "[data-typein=other]": "10 minutes"
+  },
+  "expect": [
+   "After how long without moving does a fly count as asleep?",
+   "5 minutes",
+   "Another time (type it)",
+   "Not sure"
+  ]
+ },
+ "o_dead_rule": {
+  "tap": [
+   "[data-opt=h24]"
+  ],
+  "expect": [
+   "How will you tell a fly that has died from one asleep?",
+   "No movement in the last 24 hours",
+   "Another rule (type it)",
+   "Not decided yet"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=codes]"
+  ],
+  "expect": "will you know which genotype each fly is?"
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=yes]"
+  ],
+  "expect": "Will the person analysing the results know which genotype each fly is?"
+ },
+ "r_check": {
+  "expect": [
+   "The person measuring sees only a code for each, until the end."
+  ],
+  "tap": [
+   "[data-opt]"
+  ]
+ },
+ "o_unitask_1": {
+  "tap": [
+   "[data-opt=unit]"
+  ],
+  "fill2": {
+   "[data-typein=unit]": "beam crossings per waking minute"
+  },
+  "expect": [
+   "What unit will activity be measured in? For example grams, seconds or points."
+  ]
+ },
+ "q_days": {
+  "tap": [
+   "[data-opt=notfirst]"
+  ],
+  "expect": "Which days of the sleep recording will you use?"
+ }
+}

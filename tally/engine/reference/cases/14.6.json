@@ -1,0 +1,54 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"14.6","name":"Page, Quade"},
+ "cases": [
+  {"id":"quade.7x4","method":"quade","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/13/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R function quade.test","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/13"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":1.70822210357715,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"p","value":0.201039468062898,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"quade.ties.10x3","method":"quade","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/14/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R function quade.test","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/14"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":0.395556247930987,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"p","value":0.679016164596331,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"page.brute.1","method":"page","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/58/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force with ties, every permutation in every block, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/58"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.9994212962962963,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.001736111111111111,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.003472222222222222,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.003472222222222222,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"page.brute.2","method":"page","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/59/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force with ties, every permutation in every block, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/59"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.9830246913580247,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.0257201646090535,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.051440329218107,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.051440329218107,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"page.scipy.1","method":"page","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/60/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 page_trend_test(method='exact')","storedIn":"engine/ranks/test/reference.json","at":"/cases/60"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pGreater","value":0.18311257486644264,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"page.scipy.2","method":"page","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/61/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 page_trend_test(method='exact')","storedIn":"engine/ranks/test/reference.json","at":"/cases/61"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pGreater","value":0.00006742961500695938,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"page.scipy.3","method":"page","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/62/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 page_trend_test(method='exact')","storedIn":"engine/ranks/test/reference.json","at":"/cases/62"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pGreater","value":0.0016078956994564685,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"page.scipy.normal","method":"page","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/63/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 page_trend_test(method='asymptotic')","storedIn":"engine/ranks/test/reference.json","at":"/cases/63"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"normal.pGreater","value":1.6198924593454323e-7,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"page.noties","method":"page","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/23/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.6.2","call":"R base: exact enumeration of within-block rank permutations (permutation Page test); no package implements it","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/23"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.999228395061728,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.00694444444444444,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"p","value":0.0138888888888889,"tolerance":{"rel":1e-9,"relFloor":1e-12}}
+   ]},
+  {"id":"page.ties","method":"page","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/24/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.6.2","call":"R base: exact enumeration of within-block rank permutations (permutation Page test); no package implements it","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/24"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pGreater","value":0.00102880658436214,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"p","value":0.00205761316872428,"tolerance":{"rel":1e-9,"relFloor":1e-12}}
+   ]}
+ ]}

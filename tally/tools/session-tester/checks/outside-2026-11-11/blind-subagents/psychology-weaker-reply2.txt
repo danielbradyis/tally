@@ -1,0 +1,15 @@
+Choice: agree, with one site per side the treatment effect is fully confounded with the site, so no test or p value can be valid (in prompt 1 I named ANCOVA end ~ side + start + sex but flagged exactly this confound as the question to ask first; given that the site really is tied to the side, describing by side is right).
+1. agree; A 12, B 12; pandas groupby('side').size()
+2. agree; A 24.58, B 33.48; groupby mean of end
+3. agree; A 4.929035, B 6.181202; groupby std(ddof=1) of end
+4. agree; A 24.535, B 32.11; groupby median of end
+5. agree; A 17.89, 36.25; B 23.89, 45.17; groupby min and max of end
+6. agree; 8.900000; mean B minus mean A of end
+7. agree; A 24.5825, B 25.266667; groupby mean of start
+8. agree; A -0.0025, B 8.213333; groupby mean of (end - start)
+9. agree; 8.215833; B minus A of mean change
+10. agree; 8.427081; statsmodels ols('end ~ side + start') side coefficient (pooled within-side slope 0.691234; adding sex would give 8.479879, Tally's line names only the start value so 8.427 is the right comparison)
+11. agree; 0.119279; (mean start B - mean start A) / sqrt(pooled var of start with df n-2 = 22), no correction
+Power: own simulation, NumPy rng, 20,000 runs per figure; data made as stated (total SD 5, sex share 0.2 so males +4.47, remaining variance 20 split into between-site share and within, start-end correlation 0.65 within, effect +6, sex alternating within sites); analysis on site means: OLS mean end ~ side + mean start (+ proportion male when it varies), two-sided t on residual df, p < 0.05. P1 agree; 20.9% (Tally 19.5%). P2 agree; 82.2% (Tally 83.1%). P3 agree; 95.5% (Tally 96.7%). P4 agree; 81.9% (Tally 82.7%). P5 agree; 85.5% (Tally 85.9%). P6 agree; 98.25% from 50,000 runs randomised within site and sex (97.78% randomised within site only), noncentral t on 19 df gives 98.76% (Tally 98.8%); OLS end ~ side + sex + site + start. All within 3 x sqrt(SE1^2 + SE2^2) (about 3.8 for P1, 1.7 for P3, 3.5 to 3.8 for P2, P4, P5, about 1.04 for P6).
+Largest difference found: P1, 1.4 percentage points (20.9% against 19.5%), within its tolerance of about 3.8 points (P3: 1.2 points against a tolerance of about 1.7) (P6 site-only variant: 1.02 points against a tolerance of 1.04, so agreeing only narrowly; the stratified and formula versions are closer). All numbered results agree to every figure shown.
+Verdict: pass

@@ -1,0 +1,25 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"22.15","name":"Dissolution f1, f2, MSD"},
+ "cases": [
+  {"id":"cases.dissolution","method":"cases.dissolution","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/dissolution"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/dissolution"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":90},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"f1_all","value":4.53204697323158,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"f2_all","value":72.1780183597425,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"mean_ref.0","value":35.1666666666667,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"mean_ref.1","value":52.1333333333333,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"mean_ref.3","value":80.0666666666667,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"mean_ref.4","value":92.0333333333333,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"mean_ref.5","value":96.0166666666667,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"cv_ref.0","value":5.53435268361272,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"cv_ref.1","value":2.98656883949433,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"cv_ref.2","value":1.76663905634234,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"cv_ref.3","value":0.972313419019388,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"cv_ref.4","value":0.422944011677758,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"cv_ref.5","value":0.202698909259205,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"f1_trunc","value":5.56067588325652,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"f2_trunc","value":70.4821698384381,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.dissolution_cv","method":"cases.dissolution_cv","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/dissolution_cv"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/dissolution_cv"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":97},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"cv_ref1","value":28.9337681206735,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]}
+ ]}

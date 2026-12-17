@@ -1,0 +1,13 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"5.4","name":"Dunn after Kruskal"},
+ "cases": [
+  {"id":"G1.kruskalDunn.2","method":"kruskalDunn; Dunn z with tie correction; Holm adjustment over the three pairs; z = mean rank of first group minus second over its SE (NumPy, Dunn 1964 formula)","data":{"storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/16/args"},"reference":{"kind":"SciPy","tool":"SciPy, scikit-posthocs","version":"SciPy 1.18.1, scikit-posthocs 0.17.1","call":"SciPy 1.18.1 (H, p); scikit-posthocs 0.17.1 (Dunn p, two-sided, tie-corrected)","storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/16"},"test":{"file":"engine/results/test/groups.test.mjs","line":20},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"H","value":8.12564745196324,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"p","value":0.017200381314141786,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"dunn.p12","value":0.10279182127263478,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"dunn.holm12","value":0.20558364254526956,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"dunn.p13","value":0.004617700983111576,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"dunn.holm13","value":0.013853102949334728,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"dunn.p23","value":0.28494699795702527,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]}
+ ]}

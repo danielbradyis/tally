@@ -1,0 +1,107 @@
+/* Tally stats page, slice S1. Tokens, bar, menus and selection come from base.css (a copy of screens-v2/shared/tally.css without the fonts); this file holds only each screen's own layout, copied from the agreed pictures. */
+[hidden]{display:none!important}
+body{width:auto;min-width:1100px}
+.bar{width:100%}
+.bar a[aria-disabled],.mi[aria-disabled]{cursor:default}
+.bar a[role=button],.mi[role^=menuitem],.m,.tg,.paste,.float.live{cursor:pointer}
+.bar .right .openlink{margin-left:0}
+p.err{margin:12px 0;font-size:var(--t-body);font-weight:400;color:var(--ink)}
+
+/* 00 start */
+.p-start{padding-top:calc(var(--bar) + 28px)}
+.c{width:1140px;margin:0 auto;text-align:center}.c .cap{margin-top:34px}.c h1{margin-top:8px;font-size:40px}
+svg.pic{display:block;fill:none;stroke:#1d2b3a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+svg.pic text{fill:#1d2b3a;stroke:none;font-family:Lexend,sans-serif;font-size:13px;font-weight:400}
+.av{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px}
+.av>div{padding:36px 30px 32px;display:flex;flex-direction:column;align-items:center;text-align:center;height:100%}.av .pc{height:190px;display:flex;align-items:center}
+.av h2{font-size:20px;font-weight:600;margin-top:28px}.av p{font-size:15px;margin-top:8px;color:var(--grey)}.av p.st{margin-top:auto}.av p:not(.st){margin-bottom:22px}
+.av .pc:has(.wm){flex-direction:column;justify-content:center;gap:0}.av .sw{font-size:34px;font-weight:600;color:#2f5f8a;line-height:1;margin-top:2px}.av .wm{display:block;width:300px;height:auto}
+.av .st{margin-top:18px;padding-top:14px;border-top:1px solid var(--hair);width:100%}
+.av>div p.st{margin-top:auto}
+.av svg.fig{display:block}
+
+/* 01 empty sheet (copied from 01-empty, the sheet table renamed egrid) */
+.p-empty{display:flex;flex-direction:column;align-items:center;text-align:center}
+.p-empty h1{margin-bottom:26px;margin-right:520px}
+.paste{display:flex;align-items:center;gap:14px;height:56px;padding:0 30px;border-radius:10px;background:var(--blue);color:#fff;font-weight:600;font-size:20px;margin-bottom:40px;margin-right:520px}
+.paste i{font-style:normal;font-size:28px;font-weight:400;line-height:1}
+.grow{display:inline-grid;grid-template-columns:auto 44px;grid-template-rows:auto 44px;gap:10px;align-items:start;text-align:left}
+.add{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;background:var(--blue-wash);color:var(--blue);font-weight:600;font-size:24px;font-family:inherit}
+.add.c{margin-top:8px}.add.r{justify-self:start}
+table.egrid{font-size:18px;font-weight:400;color:var(--ink);border-collapse:collapse}
+table.egrid th,table.egrid td{border:0;border-bottom:1px solid var(--hair);height:38px;min-width:120px;padding:0 16px;color:var(--ink)}
+table.egrid thead th{background:transparent;border-bottom:1px solid var(--line);white-space:normal;line-height:1.25;height:52px;padding:6px 16px;font-weight:300;color:var(--faint);vertical-align:middle;text-align:left;position:relative}
+table.egrid tr.gap td{height:6px;min-width:0;padding:0;border:0;background:var(--page)}
+
+/* the sheet and its header (02h, 02i) */
+.p-sheet{padding-bottom:48px}
+table.hs{border-collapse:separate;border-spacing:0;font-size:18px;color:var(--ink);margin-top:8px;user-select:none;-webkit-user-select:none}
+table.hs th,table.hs td{border:0;text-align:left;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.hs td{height:40px;padding:0 8px;border-bottom:1px solid var(--hair);font-weight:400;min-width:84px}
+table.hs td.num{min-width:84px}
+table.hs th.rn{width:96px;padding:0 18px 0 0;text-align:right;font-size:15px;font-weight:300;color:var(--grey);border-bottom:1px solid var(--hair)}
+table.hs thead th{white-space:normal;overflow-wrap:normal;padding:4px 8px;font-size:15px;font-weight:300;color:var(--grey);line-height:1.35;vertical-align:bottom}
+table.hs thead tr.p0 th{font-size:20px;font-weight:400;color:var(--ink);padding-top:10px}
+table.hs thead th.pl{padding:4px 18px 4px 0;text-align:right;font-size:15px;font-weight:300;color:var(--grey);min-width:96px;white-space:nowrap}
+table.hs thead tr.p0 th.pl{font-size:15px;font-weight:300;color:var(--grey)}
+table.hs thead tr:last-child th{padding-bottom:12px;border-bottom:1.5px solid var(--ink)}
+table.hs thead tr:last-child th.pl{border-bottom:0}
+table.hs thead tr.p3 th:not(.pl){color:var(--ink);font-weight:300}
+table.hs thead tr.p-none th{height:22px;padding:0 16px;font-size:13px}
+table.hs th.add{vertical-align:middle!important;border-bottom:0!important;padding:0 0 0 8px}
+table.hs th.add span{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:6px;box-shadow:inset 0 0 0 1.5px var(--blue);color:var(--blue);font-size:20px;font-weight:400}
+table.hs .cl{font-style:normal;font-size:11px;font-weight:400;line-height:1;color:var(--faint);margin-right:7px;letter-spacing:.02em}
+table.hs th.hc,table.hs td{cursor:cell}
+table.hs th.hc{cursor:pointer}
+table.hs th.rn{cursor:pointer}
+/* selection: one 1.5px blue border round the whole selection, top edge included, pale fill inside; a side shows only where the neighbour is not selected */
+table.hs :is(td,th).lit{background:var(--blue-soft);box-shadow:var(--sl,inset 0 0 #0000),var(--sr,inset 0 0 #0000),var(--st,inset 0 0 #0000),var(--sb,inset 0 0 #0000)}
+table.hs .el{--sl:inset 1.5px 0 0 var(--blue)}table.hs .er{--sr:inset -1.5px 0 0 var(--blue)}
+table.hs .et{--st:inset 0 1.5px 0 var(--blue)}table.hs .eb{--sb:inset 0 -1.5px 0 var(--blue)}
+
+/* the sheet stops before the menu position (left 880); a wider sheet scrolls inside this box */
+.gridwrap{max-width:816px;overflow-x:auto}
+.gridwrap table.hs{width:100%}
+table.hs td.lit.bare{background:transparent}
+/* select modes and count (02) */
+.modes{font-size:15px;font-weight:300;color:var(--grey);height:30px;display:flex;align-items:center;gap:0;margin:0 0 0 96px;white-space:nowrap}
+.modes .m{padding:3px 8px;border-radius:6px;margin-right:2px;outline-offset:1px}.modes .m.on{background:var(--blue-soft);color:var(--ink);font-weight:400}
+.modes .dot{margin:0 1px}.modes .cnt{margin-left:26px}
+
+/* right-click menus (02i, 03, 03b, 03c): all open in the one fixed place, left 880, top 80 (base.css) */
+.float.ctx{width:420px;padding:12px;border-radius:14px}
+.ctx .hd{font-size:15px;font-weight:300;color:var(--grey);padding:4px 14px 8px}
+.ctx .mi{padding:9px 14px;font-size:18px;color:var(--ink)}
+.ctx .mi .chv{width:8px;height:8px;border-right:2px solid var(--grey);border-top:2px solid var(--grey);transform:rotate(45deg);margin-right:4px}
+.ctx .mi.open .chv{transform:rotate(135deg)}
+.ctx hr{border:0;height:1px;background:var(--hair);margin:6px 8px}
+.ctx .sub{padding:0 0 4px 18px}
+.ctx.hide{width:360px}
+.ctx.blank{width:400px;padding:10px}.ctx.blank .mi{padding:8px 12px}.ctx.blank h3{padding:6px 12px 4px;font-size:18px}
+.tk{width:20px;height:20px;border-radius:5px;box-shadow:inset 0 0 0 1.5px var(--blue);position:relative;flex:none}
+.tk.on{background:var(--blue)}.tk.on::after{content:"";position:absolute;left:7px;top:3px;width:5px;height:10px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(45deg)}
+.tk.sp{box-shadow:none}
+.ctx.hide .mi,.ctx .sub .mi{justify-content:flex-start;gap:14px}
+.page table.hdrmenu thead th:not(.pl):not(.add){background:var(--blue-wash)}
+
+/* the column title card (01b) */
+.float.card{width:440px;padding:22px 24px 24px;border-radius:14px}
+.card h3{font-size:18px;margin-bottom:2px}
+.card .cap{margin:18px 0 7px}.card .cap:first-of-type{margin-top:14px}
+.card .field{display:flex;width:100%;min-height:40px;padding:8px 14px;line-height:1.4;font-size:18px;border:0;font-family:inherit;font-weight:400}
+.card .field:focus{outline:0;box-shadow:inset 0 0 0 1.5px var(--blue);background:var(--card)}
+.frow{display:grid;grid-template-columns:110px 1fr 44px;gap:12px;align-items:center;margin-top:10px}.frow span{font-size:15px;color:var(--grey)}
+.inl{float:right;letter-spacing:0;text-transform:none;font-size:13px;font-weight:300;color:var(--faint)}
+.tg{display:block;width:44px;height:26px;border-radius:13px;background:var(--hair);position:relative}.tg::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.tg.on{background:var(--blue)}.tg.on::after{left:21px}
+.prev{margin-top:2px;padding:22px 16px;text-align:center;font-size:24px;font-weight:600;color:var(--ink);background:var(--hair);border-radius:10px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+table.egrid thead th:focus{outline:0;background:var(--blue-soft);color:var(--blue);font-weight:600;box-shadow:inset 0 -2px 0 var(--blue)}
+table.egrid tbody tr:nth-child(2) td:first-child{background:var(--blue-soft)}
+/* the field of research window (rules from source/web/home.css, added by build-stats.mjs): this page's colours, and the centring the reset above takes away */
+dialog.fwin{--nl-line:var(--line);--nl-card:var(--card);--nl-text:var(--text);--nl-ink:var(--ink);--nl-grey:var(--grey);--nl-head:#c3ccd6;--nl-blue:var(--blue);--nl-blue-f:var(--blue-wash);--nl-soft:#f6f8fa;--font-ui:sans-serif;margin:auto}
+/* About (licence-fix, 29 Nov 2026) */
+dialog.about{margin:auto;width:640px;max-width:90vw;max-height:85vh;overflow:auto;padding:22px 24px 24px;border:0;border-radius:14px;color:var(--text)}
+dialog.about::backdrop{background:rgba(0,0,0,.25)}
+dialog.about h3{font-size:18px;margin-bottom:10px}dialog.about p{margin:10px 0}
+dialog.about pre.licence{white-space:pre-wrap;font:inherit;font-size:var(--t-small);margin:10px 0}

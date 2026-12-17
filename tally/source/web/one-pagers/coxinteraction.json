@@ -1,0 +1,293 @@
+{
+ "id": "coxinteraction",
+ "test": "Cox model with the line, what is given and their interaction (ratio of hazard ratios)",
+ "family": "nonparametric",
+ "for": "Does the effect of a treatment on the time to an event differ between two lines or between females and males?",
+ "plain": "Asks whether a treatment changes how soon the event comes by a different amount in two lines or in the two sexes. The ratio of hazard ratios is 1 when the effect is the same in both; the hazard ratio in each is given too.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "censoring",
+   "title": "Censoring unrelated to the event",
+   "plain": "Individuals whose event you did not see (still alive at the end, lost, removed) must have left for reasons that have nothing to do with how soon the event was coming."
+  },
+  {
+   "id": "proportional-hazards",
+   "title": "Hazard ratios that stay the same over time",
+   "plain": "If one group has the event twice as often early on, it should also have it about twice as often later. If not, one hazard ratio cannot describe the difference."
+  }
+ ],
+ "notFor": "Not for factors with more than two levels each, or for one factor alone (use the Cox model or Kaplan-Meier curves). Units that did not have the event are marked as not having it, never deleted. Read the interaction first; a hazard ratio averaged over the second factor can mislead when one is present.",
+ "example": {
+  "title": "Lifespan of fruit flies selected for late reproduction, by sex",
+  "question": "Do flies from populations selected for late reproduction live longer than control flies, and is the difference the same in females and males?",
+  "source": "Remolina, Chang, Leips, Nuzhdin and Hughes, Genomic basis of aging and life-history evolution in Drosophila melanogaster, Evolution 66 (2012); Zenodo 4940390 (Dryad doi:10.5061/dryad.94pv0). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Every fly in the odd-numbered vials of replicate 1 of the three: 998 flies in 198 single-sex vials (the file numbers the vials within each regime and sex). Deaths were counted once a week, so many times are tied; every fly was followed until it died.",
+  "dataSha": "f8bf7b34c50621b5143dd62f9692419d5038e1f1b5ef28e876b68acfb2dc6d3e"
+ },
+ "result": {
+  "words": "There was no significant interaction between regime and sex (Regime × Sex interaction: ratio of hazard ratios 0.88, 95% CI 0.62 to 1.24; t(135.7) = −0.74, P = 0.46). Within female, the hazard was lower for selected than for control (hazard ratio 0.59, 95% CI 0.47 to 0.75; Holm-adjusted P < 0.001). Within male, the hazard was lower for selected than for control (hazard ratio 0.52, 95% CI 0.40 to 0.69; Holm-adjusted P < 0.001). The 95% CIs are not adjusted for multiple comparisons.",
+  "head": [
+   "Regime",
+   "Sex",
+   "n",
+   "Events",
+   "Median age at death, 95% CI (d)"
+  ],
+  "rows": [
+   [
+    "control",
+    "female",
+    "253",
+    "253",
+    "63 (63 to 70)"
+   ],
+   [
+    "selected",
+    "female",
+    "241",
+    "241",
+    "77 (70 to 77)"
+   ],
+   [
+    "control",
+    "male",
+    "263",
+    "263",
+    "63 (63 to 63)"
+   ],
+   [
+    "selected",
+    "male",
+    "241",
+    "241",
+    "70 (70 to 77)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "coxinteraction",
+   "scale": "log",
+   "groups": [
+    {
+     "within": "female",
+     "treatment": "control",
+     "n": 253,
+     "events": 253
+    },
+    {
+     "within": "female",
+     "treatment": "selected",
+     "n": 241,
+     "events": 241
+    },
+    {
+     "within": "male",
+     "treatment": "control",
+     "n": 263,
+     "events": 263
+    },
+    {
+     "within": "male",
+     "treatment": "selected",
+     "n": 241,
+     "events": 241
+    }
+   ],
+   "counts": {
+    "cells": [
+     253,
+     241,
+     263,
+     241
+    ],
+    "total": 998,
+    "events": [
+     253,
+     241,
+     263,
+     241
+    ],
+    "strata": null,
+    "clusters": 198
+   },
+   "level": 0.95,
+   "effect": {
+    "kind": "ratio",
+    "measure": "ratio_of_hazard_ratios",
+    "estimate": 0.8794076265713832,
+    "coefficient": -0.12850674980159432,
+    "modelSe": 0.12677323979320307,
+    "se": 0.17348130628157288,
+    "df": 135.74543885920752,
+    "designDf": 185.67088295452282,
+    "method": "cox_efron_cluster_cr2_t",
+    "ci": [
+     0.6240140769327803,
+     1.239327448305658
+    ],
+    "p": 0.4601228024481854,
+    "pShown": "0.46",
+    "level": 0.95,
+    "of": [
+     [
+      "male",
+      "female"
+     ],
+     [
+      "selected",
+      "control"
+     ]
+    ],
+    "rung": "planned",
+    "tiesChanged": false,
+    "pMethodDiffers": false
+   },
+   "test": {
+    "statistic": "t",
+    "value": -0.7407527217544606,
+    "df": 135.74543885920752,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "cox_cluster_cr2_t",
+    "p": 0.4601228024481854,
+    "shown": "0.46",
+    "belowFloor": false
+   },
+   "follow": {
+    "method": "simple_effects",
+    "adjustment": "holm",
+    "size": 2,
+    "effects": [
+     {
+      "within": "female",
+      "kind": "ratio",
+      "measure": "hazard_ratio",
+      "estimate": 0.5928780970194553,
+      "coefficient": -0.5227664710671385,
+      "modelSe": 0.09108780174724981,
+      "se": 0.11593203744065753,
+      "df": 71.70255068573074,
+      "designDf": 92.84922129870063,
+      "method": "cox_efron_cluster_cr2_t",
+      "p": 0.00002481189219910121,
+      "pShown": "0.000025",
+      "level": 0.95,
+      "adjusted": false,
+      "pHolm": 0.00002611198073021839,
+      "pHolmShown": "0.000026",
+      "resultClass": "C0_difference"
+     },
+     {
+      "within": "male",
+      "kind": "ratio",
+      "measure": "hazard_ratio",
+      "estimate": 0.5213815201460339,
+      "coefficient": -0.6512732208687394,
+      "modelSe": 0.0908799843883924,
+      "se": 0.13766802320347551,
+      "df": 62.983621731532686,
+      "designDf": 92.83771922344744,
+      "method": "cox_efron_cluster_cr2_t",
+      "p": 0.000013055990365109196,
+      "pShown": "0.000013",
+      "level": 0.95,
+      "adjusted": false,
+      "pHolm": 0.00002611198073021839,
+      "pHolmShown": "0.000026",
+      "resultClass": "C0_difference"
+     }
+    ]
+   },
+   "cox": {
+    "ok": true,
+    "ties": "efron",
+    "rung": "planned",
+    "steps": [],
+    "tiesChanged": false,
+    "pMethodDiffers": false,
+    "coefficients": [
+     0.06477904341258238,
+     -0.522766471067144,
+     -0.12850674980159432
+    ],
+    "names": [
+     "within",
+     "treatment",
+     "interaction"
+    ],
+    "se": [
+     0.0882840480106555,
+     0.09108780174725149,
+     0.12677323979320307
+    ],
+    "lr": {
+     "statistic": 81.61441125648707,
+     "df": 3,
+     "p": 1.3826302028221461e-17
+    },
+    "inference": "cluster-small",
+    "cluster": {
+     "G": 198,
+     "se": [
+      0.1295997321214158,
+      0.11408411994226107,
+      0.16866105508610488
+     ],
+     "small": {
+      "ok": true,
+      "method": "cr2_score",
+      "designEta": 124.03385948576567
+     },
+     "scaled": {
+      "ok": true,
+      "factor": 1.0025348583126572,
+      "df": 197,
+      "information": true
+     }
+    }
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "proportional_hazards",
+     "method": "score_test_rank_time",
+     "on": "cox",
+     "statistic": "chi_squared",
+     "value": 9.798155684679134,
+     "df": 3,
+     "p": 0.020362157640224473,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "switchesTest": false
+    },
+    {
+     "id": "clusters",
+     "value": 198,
+     "threshold": 5,
+     "outcome": "ok",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_fixed_in_advance"
+   }
+  }
+ },
+ "report": {
+  "methods": "Age at death was analysed with a Cox proportional-hazards model with regime, sex and their interaction (Efron's method for ties; robust variance with the 198 vials as clusters); the interaction is given as the ratio of hazard ratios and tested by its t statistic, then the hazard ratio of regime within each sex with Holm's correction (two-sided, α = 0.05).",
+  "results": "There was no significant interaction between regime and sex (Regime × Sex interaction: ratio of hazard ratios 0.88, 95% CI 0.62 to 1.24; t(135.7) = −0.74, P = 0.46). Within female, the hazard was lower for selected than for control (hazard ratio 0.59, 95% CI 0.47 to 0.75; Holm-adjusted P < 0.001). Within male, the hazard was lower for selected than for control (hazard ratio 0.52, 95% CI 0.40 to 0.69; Holm-adjusted P < 0.001). The 95% CIs are not adjusted for multiple comparisons."
+ },
+ "figure": {
+  "file": "coxinteraction.svg",
+  "legend": "Kaplan-Meier curves of regime at each level of sex (n = 241 to 263 flies per group). Each step down is an event; each tick is one or more flies censored at that time.",
+  "svgSha": "d17e8fc901c783e93f3b187e5d1e2d9d144f084a855d2e9083ce5357a5aed6fc"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

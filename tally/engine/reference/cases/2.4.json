@@ -1,0 +1,17 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.4","name":"One-sample t"},
+ "cases": [
+  {"id":"onesample","method":"onesample","data":{"storedIn":"engine/results/test/refs-basic.json","at":"/onesample"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/results/test/refs-basic.json","at":"/onesample"},"test":{"file":"engine/results/test/basic.test.mjs","line":48},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"diff","value":4.2250000000000085,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"t","value":2.1528849581928866,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.06832195981544346,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"d","value":0.6760643267142487,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"dci.0","value":-0.04834960384415652,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"dci.1","value":1.3650389150026143,"tolerance":{"rel":1e-7,"relFloor":1}}
+   ]},
+  {"id":"cases.199","method":"oneSampleT","data":{"storedIn":"tests/refs.json","at":"/cases/199/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/199"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"t","value":2.300712101092997,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.03290452752969397,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

@@ -1,0 +1,26 @@
+[
+  {
+    "key": "uwPhPDOlG8i/TKhqdtvR07BFdvig1bRebRlzh20qTtI=",
+    "kind": "seal",
+    "label": "oscail-tally-seal-v1",
+    "payload": "{\"alg\":\"Ed25519\",\"domain\":\"oscail-tally-seal-v1\",\"fingerprint\":\"3dba37bb0871edefb95b6655128dbe1922522f17be0cd1089ef7dd45c9badcd1\",\"format\":\"tally-seal\",\"id\":\"fixture-record-1\",\"key\":\"uwPhPDOlG8i/TKhqdtvR07BFdvig1bRebRlzh20qTtI=\",\"keyId\":\"ed25519:83cd629b1eeff2d963ba66c54b6c21b1\",\"keys\":\"5dbce91a79f304547f97ff9c8d4687c9fa28322c6f72640b9b70ff0c4e48c7ce\",\"signer\":\"Aoife Ní Bhriain\",\"version\":3}",
+    "signature": "TSrnr+HKXwjaEtyVEYm8yyP+wHv4JQ1DJN22VO09uOOSGiqIxDL+hxlhmVWP0658PszuXEQPSc7lLTtuqJ62AQ==",
+    "what": "key A, first list, 2026-01-15"
+  },
+  {
+    "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+    "kind": "seal",
+    "label": "oscail-tally-seal-v1",
+    "payload": "{\"alg\":\"Ed25519\",\"domain\":\"oscail-tally-seal-v1\",\"fingerprint\":\"55f3858e9bf30865a06984a61ea4e7c0f078549cd1106a11281ab39ff8cd7801\",\"format\":\"tally-seal\",\"id\":\"fixture-record-2\",\"key\":\"guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=\",\"keyId\":\"ed25519:66e59e9e9f8075a1b84fe97b9edf5f91\",\"keys\":\"03d4d9f14f66caf4abe6bf51f5af2f728490e7edfd544f759157441892433213\",\"signer\":\"Aoife Ní Bhriain\",\"version\":3}",
+    "signature": "itqfzs90KRoX1I5kLv3qjCjyu7K3t89LWbxBGIpiEgapp1X8NEAuo00RXwEFLTiqgNPL9IlklayjjcGMgq2UAQ==",
+    "what": "key B, after the join, 2026-02-02"
+  },
+  {
+    "key": "q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=",
+    "kind": "seal",
+    "label": "oscail-tally-seal-v1",
+    "payload": "{\"alg\":\"Ed25519\",\"domain\":\"oscail-tally-seal-v1\",\"fingerprint\":\"7322e1c393bf2dffd7c20450a6b421b8681388696b5faee4e5d21cf2d358eb58\",\"format\":\"tally-seal\",\"id\":\"fixture-record-3\",\"key\":\"q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=\",\"keyId\":\"ed25519:71e459af0f2e9c6e284155c3a23e7e13\",\"keys\":\"6ef712999a32867bcdb3069d1cd867fd464442a69adf28079bebf1eccb9c1c86\",\"signer\":\"Aoife Ní Bhriain\",\"version\":3}",
+    "signature": "DizPAbskhQhB7UGm1Xum7ZiUB1IhZvWIZBZaoyt8kFVmUZCu/D/femDO433yUzIly81QgqWXOMW0/k/qd51ZCw==",
+    "what": "key A2, final list, 2028-03-02"
+  }
+]

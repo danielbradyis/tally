@@ -1,0 +1,222 @@
+{
+  "id": "silkworms",
+  "name": "Silkworms",
+  "field": "Insects: silk yield",
+  "words": {
+    "subject": "larva",
+    "subjects": "larvae",
+    "holder": "rearing box",
+    "holders": "rearing boxes",
+    "place": "shelf",
+    "places": "shelves",
+    "origin": "egg batch",
+    "origins": "egg batches",
+    "line": "Strain or hybrid",
+    "line_examples": "a local strain, an F1 hybrid",
+    "leave": "taken out of the study early",
+    "line_q": "Which stages of the larvae does this study cover?",
+    "sample_eg": "the silk shell or the blood",
+    "same_conditions": "temperature, humidity, light and leaf supply",
+    "pick_bias": "the biggest-looking larvae",
+    "falls_ill": "falls ill"
+  },
+  "features": {
+    "sexes": false,
+    "housing": "always",
+    "social": false,
+    "origin": true,
+    "age": false,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": false,
+    "length": true,
+    "settle": true
+  },
+  "source_options": [
+    {
+      "id": "buy",
+      "label": "We will buy the eggs"
+    },
+    {
+      "id": "have",
+      "label": "We rear our own"
+    },
+    {
+      "id": "nd",
+      "label": "Not decided yet"
+    }
+  ],
+  "related_options": [
+    {
+      "id": "one",
+      "label": "All from one egg batch"
+    },
+    {
+      "id": "several",
+      "label": "From several egg batches"
+    },
+    {
+      "id": "dk",
+      "label": "Don't know"
+    }
+  ],
+  "measures": [
+    {
+      "id": "lw",
+      "label": "Larval weight",
+      "kind": "number",
+      "unit": "g"
+    },
+    {
+      "id": "cw",
+      "label": "Cocoon weight",
+      "kind": "number",
+      "unit": "g"
+    },
+    {
+      "id": "sw",
+      "label": "Shell weight",
+      "kind": "number",
+      "unit": "g"
+    },
+    {
+      "id": "sr",
+      "label": "Shell ratio",
+      "kind": "number",
+      "unit": "%"
+    },
+    {
+      "id": "fl",
+      "label": "Filament length",
+      "kind": "number",
+      "unit": "m"
+    },
+    {
+      "id": "surv",
+      "label": "Survival to spinning",
+      "kind": "yesno"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "leaf",
+      "label": "Something on or in the leaves",
+      "reach": true,
+      "made": true,
+      "usual": [
+        "The same leaves, dipped or sprayed with the liquid only",
+        "The same leaves with nothing done to them",
+        "Something else (type it)",
+        "Don't know yet"
+      ],
+      "food": true,
+      "vehicle": true
+    },
+    {
+      "id": "diet",
+      "label": "A different diet",
+      "reach": true,
+      "made": true,
+      "usual": [
+        "The usual leaves",
+        "Something else (type it)",
+        "Don't know yet"
+      ],
+      "food": true
+    },
+    {
+      "id": "inj",
+      "label": "An injection",
+      "usual": [
+        "An injection of the carrier only",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "env",
+      "label": "A change to the rearing conditions",
+      "reach": true,
+      "usual": [
+        "The usual conditions",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "live",
+      "label": "Live bacteria, yeast or cells",
+      "live": true,
+      "usual": [
+        "The same liquid without the live cells",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "length_units": [
+    "days",
+    "weeks"
+  ],
+  "overrides": {},
+  "default_per_holder": 25,
+  "related_known_options": [
+    {
+      "id": "known",
+      "label": "Yes, I know which batch each is from"
+    },
+    {
+      "id": "unknown",
+      "label": "No, I don't know"
+    }
+  ],
+  "max_one_origin": 800,
+  "large_n": 1000,
+  "line_options": [
+    {
+      "id": "l0",
+      "label": "1st to 3rd instar"
+    },
+    {
+      "id": "l1",
+      "label": "4th instar"
+    },
+    {
+      "id": "l2",
+      "label": "5th instar"
+    },
+    {
+      "id": "l3",
+      "label": "Pupae"
+    },
+    {
+      "id": "l4",
+      "label": "Moths"
+    }
+  ],
+  "holder_diff_options": [
+    {
+      "id": "none",
+      "label": "Nothing"
+    },
+    {
+      "id": "place",
+      "label": "Shelf"
+    },
+    {
+      "id": "light",
+      "label": "Light"
+    },
+    {
+      "id": "temp",
+      "label": "Temperature"
+    },
+    {
+      "id": "leaf",
+      "label": "Leaf supply"
+    }
+  ]
+}

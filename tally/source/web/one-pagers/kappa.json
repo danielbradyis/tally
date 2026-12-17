@@ -1,0 +1,133 @@
+{
+ "id": "kappa",
+ "test": "Cohen's kappa",
+ "family": "counts",
+ "for": "How well do two raters agree when sorting the same individuals into categories, beyond the agreement chance would give?",
+ "plain": "Counts how often the two raters gave the same answer, then subtracts the agreement they would reach by guessing with their own habits. 0 means no better than chance, 1 means perfect agreement, and below 0 means worse than chance.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "independent-ratings",
+   "title": "Raters working independently",
+   "plain": "If one rater could see the other's answers, their agreement says nothing about how reliable the scoring is."
+  }
+ ],
+ "notFor": "Not for ordered scores, where a near miss should count for more than a far one (use weighted kappa), and not as a measure of accuracy: raters can agree and both be wrong. Kappa also falls when one category is very common.",
+ "example": {
+  "title": "Two readers of a rapid test for Strongyloides",
+  "question": "Do two readers who classify the same test strips give the same reading?",
+  "source": "Scarso et al., Parasites & Vectors (2024), doi:10.1186/s13071-024-06569-y; Zenodo 14017717. CC BY 4.0, attribution kept.",
+  "licence": "CC BY 4.0",
+  "rows": "All 100 sera. Each reader's reading is collapsed to two unordered categories: negative (N) or a line seen (D, D+ or P); six sera had a doubtful or differing reading.",
+  "dataSha": "86f93ca727803d8eb6fc123b3f83ea3ccd4c1eb5644a3198138cdc6bfa4f6af1"
+ },
+ "result": {
+  "words": "Reader 1 and Reader 2 agreed on 99 of 100 serum samples (99%). Agreement exceeded that expected by chance (Cohen's κ = 0.98, 95% CI 0.94 to 1.00, z = 9.80, P < 0.001).",
+  "head": [
+   "Reader 1 (rows), Reader 2 (columns)",
+   "line seen",
+   "negative"
+  ],
+  "rows": [
+   [
+    "line seen",
+    "55",
+    "1"
+   ],
+   [
+    "negative",
+    "0",
+    "44"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "kappa",
+   "scale": "categories",
+   "weights": "none",
+   "effect": {
+    "kind": "kappa",
+    "estimate": 0.979757085020243,
+    "ci": [
+     0.9402886651609146,
+     1.0192255048795713
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "cohen_kappa_fce",
+    "se": 0.02013731893578162
+   },
+   "test": {
+    "statistic": "z",
+    "value": 9.799578870122225,
+    "df": null,
+    "se0": 0.09997950912027538,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "z_under_no_agreement_beyond_chance",
+    "p": 1.1305600751733997e-22,
+    "shown": "1e-15",
+    "belowFloor": true
+   },
+   "resultClass": "C0_difference",
+   "table": {
+    "levels": [
+     "line seen",
+     "negative"
+    ],
+    "counts": [
+     [
+      55,
+      1
+     ],
+     [
+      0,
+      44
+     ]
+    ],
+    "rows": "first",
+    "columns": "second"
+   },
+   "agreement": {
+    "observed": 0.99,
+    "expected": 0.506
+   },
+   "counts": {
+    "pairs": 100,
+    "lostPairs": 0,
+    "total": 100
+   },
+   "checks": [
+    {
+     "id": "pairs",
+     "on": "units",
+     "value": 100,
+     "threshold": 30,
+     "outcome": "enough_pairs",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_kappa"
+   }
+  }
+ },
+ "report": {
+  "methods": "Agreement between Reader 1 and Reader 2 was measured with Cohen's kappa, with a 95% confidence interval from the Fleiss, Cohen and Everitt (1969) variance (α = 0.05).",
+  "results": "Reader 1 and Reader 2 agreed on 99 of 100 serum samples (99%). Agreement exceeded that expected by chance (Cohen's κ = 0.98, 95% CI 0.94 to 1.00, z = 9.80, P < 0.001)."
+ },
+ "figure": {
+  "file": "kappa.svg",
+  "legend": "Agreement table of Reader 1 (rows) and Reader 2 (columns): the number of serum samples in each pair of ratings (n = 100). Outlined cells: the two agree.",
+  "svgSha": "faf414b8a3b619a1d1bb90b01d2d9e44f82edc77f24bcaf6224a36e7941499e4"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

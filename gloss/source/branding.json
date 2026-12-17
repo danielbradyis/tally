@@ -1,0 +1,10 @@
+{
+  "suite_id": "oscail",
+  "suite_name": "Oscail Office",
+  "tagline": "Free, open-source programs for scientists.",
+  "file_extension": ".oscail",
+  "_note": "Gloss ships on its own, so only Gloss is listed here. Each program keeps its own branding.json with its own entry; the full set of names and colours lives in shared/branding/BRAND.md, which is never published with a program.",
+  "modules": {
+    "gloss":   { "name": "Gloss",   "short_name": "Gloss",   "role": "PDF Reader & Reference Manager",             "accent": "#C62828", "depicts": "A red PDF page with the word Gloss" }
+  }
+}

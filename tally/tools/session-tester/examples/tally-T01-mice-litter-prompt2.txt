@@ -1,0 +1,193 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C38 with C32, then C35 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: One value per litter (the sexes averaged), then Analysis of covariance (ANCOVA): the end value allowing for the start value
+Reason: The mice measured do not get high-fat diet themselves: their mother does. Every mouse of one litter shares that treatment and the same womb or clutch, so the litter is what was given high-fat diet, and each litter counts as one; the mice in it are not separate units (Lazic and Essioux 2013, BMC Neurosci 14:37: "the sample size is the number of litters"; Holson and Pearce 1992, Neurotoxicol Teratol 14:221). The mice in a litter share what was given, so each litter, not each mouse, is one independent unit. Tally takes one value per litter (the mean of its mice) and compares those. Sex is taken into account inside that one value: each litter holds both sexes, so its value is the mean of its females and the mean of its males, averaged, so both sexes count equally in every litter however many of each it holds, and the difference between the sexes cannot pass for an effect of what was given. With equal numbers of each sex in every litter this is the plain litter mean, and the whole-plot test of a split-plot analysis. Each was measured at the start and at the end. The analysis of covariance compares the end values between the sides, allowing for each start value; it removes much of the variation that was there before anything was given, and is more sensitive than comparing the end values or the changes (Vickers and Altman 2001, BMJ 323:1123). The 1 result shown as well is tested too, Holm among themselves, and labelled secondary: supporting only, never a finding on its own.
+Cautions: Each litter is taken to be kept apart from the others, or with its own cages only. Cages that mix litters of one side make those litters alike, and the test then finds differences too often; cages that mix the sides make the comparison unfair. Litters moved to a foster mother (cross-fostering) need a model with both the birth litter and the foster mother, which Tally does not have. The start reading is taken to come before anything was given. When the mother was given it before the mice were born, their first reading already follows it, and allowing for it can take away part of the effect. The made-up data also take the difference between litters to last from start to end. More than one person prepares or gives what is given: each should do it for both sides in about equal numbers, so that the person does not go with the side, and the person who gives it should not be the one who measures (blinding; ARRIVE 2.0, item 5). What is given comes from more than one lot or batch, and only one side has it. Use one lot for the whole study if you can; otherwise record the lot of each mouse. Lots add spread on that side, and mice that share a lot are not independent of each other, so the result covers these lots, and with one or two lots it says nothing about how lots differ (Lazic, Clarke-Williams and Munafò 2018, PLoS Biol 16:e2005282). A term for the start day does not take it out: a lot on one side only is not removed by it.
+Not asked in this tester, and what was used instead:
+- Whether averages or a tendency to be larger matter: not asked; averages.
+- How many mothers go without: not asked; the same number as get it (6 on each side).
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy mice take part.
+- The mice come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Several results, each by its own test; two-sided, 5% level, 95% intervals not adjusted.
+Assumptions of the test: 
+1. result 1: test: One value per litter (the sexes averaged), then Analysis of covariance (ANCOVA): the end value allowing for the start value
+2. result 1: one value per holder (the mean of each sex in the holder, then the plain mean of the two), number of holders by side: side A: 6; side B: 6
+3. result 1: n by side: side A: 6; side B: 6
+4. result 1: mean by side: side A: 25.1275; side B: 30.8071
+5. result 1: mean start by side: side A: 24.8113; side B: 23.7808
+6. result 1: common slope of end on start: 0.667733
+7. result 1: adjusted difference in the end value, side B minus side A: 6.36763
+8. result 1: 95% interval: 3.87791, 8.85734
+9. result 1: t: 5.78564
+10. result 1: df: 9
+11. result 1: p: 0.000264189
+12. also 1 (secondary): test: One value per litter (the sexes averaged), then Analysis of covariance (ANCOVA): the end value allowing for the start value
+13. also 1 (secondary): one value per holder (the mean of each sex in the holder, then the plain mean of the two), number of holders by side: side A: 6; side B: 6
+14. also 1 (secondary): n by side: side A: 6; side B: 6
+15. also 1 (secondary): mean by side: side A: 10.1662; side B: 12.2392
+16. also 1 (secondary): mean start by side: side A: 9.93375; side B: 10.1962
+17. also 1 (secondary): common slope of end on start: 0.993238
+18. also 1 (secondary): adjusted difference in the end value, side B minus side A: 1.81219
+19. also 1 (secondary): 95% interval: 0.859651, 2.76473
+20. also 1 (secondary): t: 4.30371
+21. also 1 (secondary): df: 9
+22. also 1 (secondary): p, not corrected: 0.00197985
+23. secondary results (also 1), Holm-adjusted p among themselves (1); supporting only, never a finding on their own: 0.00197985
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1).
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above, one value per holder first. 
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 0.1 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A 6 litters of 4, side B 6 litters of 4; the smallest difference that would matter +6; SD 5; share of the variation between litters 0.45 (a default); how closely two readings of one follow each other 0.5 (a default); share of the variation that lies between the levels of what is allowed for (sex) 0.2 in all (a default, not the trialist's; see THE DATASET). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET.
+P1. Power at the smallest difference that would matter (+6): 99.9%. In plain words: a study like this would find it about 10 times in 10.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): 5.9%
+P3. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 3.75: 100.0%; SD 7.5: 95.3%
+P4. Power if the share of the variation between litters is lower or higher (the cautious range around the default): 0.2: 99.7%; 0.6: 100.0%
+P5. Power if two readings of one follow each other less or more closely (the cautious range around the default): 0.2: 99.0%; 0.9: 100.0%
+P6. Power if what is allowed for matters not at all, or twice as much as assumed (its share of the variation; the total spread stays the same): 0: 99.7%; 0.4: 100.0%
+P7. Power curve (size of the difference: power): +1.5: 27.9%; +3: 78.7%; +4.5: 98.1%; +6: 99.9%; +7.5: 100.0%; +9: 100.0%; +12: 100.0%
+P8. Smallest difference found in 80 of 100 studies like this one (8 times in 10): about +3.05 (where the curve crosses 80%, by a straight line between the two nearest points on the probit scale, between +3 and +4.5)
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Mice
+- You will buy 48 mice from a supplier.
+- Half are female and half male, 24 of each.
+- They will live together, 4 to a cage.
+- Half the mothers will get high-fat diet (a different food).
+- The others will get the usual food.
+- The mice in a cage share one portion.
+- You will measure body weight and blood glucose every week for 8 weeks.
+- More than one person will prepare high-fat diet.
+- High-fat diet will be made in a new lot every week.
+- Does high-fat diet change body weight in mice,
+- either way?
+- Body weight comes first. Also shown: blood glucose.
+- Sex is taken into account.
+- The last reading counts, allowing for where each started.
+- The mice do not get high-fat diet themselves: their mother gets high-fat diet, so each litter counts as one. You will have 6 litters with high-fat diet and 6 without.
+- Tally picks at random which mothers get high-fat diet.
+- The person measuring sees only a code for each, until the end.
+- The result will apply to the 48 C57BL/6J mice of the set age (all that are available).
+- It can show a change of about +3.05 g in body weight, 8 times in 10 (P8 above, from the same simulation).
+Main result: Body weight (g)
+Sides in the dataset:
+- side A: without high-fat diet (in the dataset: 24 rows, 6 values of the column "litter", 4 rows each)
+- side B: high-fat diet (in the dataset: 24 rows, 6 values of the column "litter", 4 rows each)
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Body weight
+- also 1: Blood glucose
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 48 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between litters: 0.45 (a default).
+- How closely the end reading of one follows its start reading: 0.5 (a default), within litters when there are litters.
+- Several results for each one: 2, each in its own column.
+- Each row is one mouse; the column litter says which litter it comes from.
+- The made-up effect: side B +6 against side A.
+- Sex has a made-up effect as well: 0.2 of the variation lies between the sexes, so males are 0.894 SDs above females on every side (4.47 in the unit of the main result; A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source for its size: sex changes more than half of the numeric traits of mice (Karp and others 2017, Nat Commun 8:15475), so an effect of sex is the realistic case, and a clear one shows whether sex is handled). The shift is in the start and the end reading of each one; each holder's value averages its two sexes, so the sex difference is removed there, start or no start.
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the effect of what was given is the same at every level.
+- A holder's own share of the variation is one value for each holder, the same in its start and its end readings (not drawn again at the end); the link between the two readings above is within holders.
+- Here a holder is a cage: every line that says "holder" means one cage.
+- How the sexes are spread: they alternate female, male through the subjects in the order they are made, across the holders, so a holder of an even number holds as many of each, and a holder of an odd number one more of one sex, the extra one alternating between holders. The one value of a holder is the mean of each sex in it, then the plain mean of the two.
+- Several results: result 1, also 1. Only the main result's numbers come from the trialist; each of the others is made with the tester's illustrative numbers for its kind and the same standardised effect as the main result (1.2 SDs; for a yes or no, SDs of the hidden bell-shaped value), in the direction of the question; a time takes its illustrative smallest difference instead, as it has no spread; two results of one mouse are linked with correlation 0.5 between readings taken at the same time (when one result is allowed for its start value and another is not, the values the analysis uses correlate somewhat less, about 0.75 x r / sqrt(1 - rho + rho^2); for a count less again, as its own noise is not bell-shaped; times are made independently): A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, ILLUSTRATION ONLY.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	litter	sex	result 1 start	result 1 end	also 1 start	also 1 end
+S001	side A	L01	female	23.88	23.01	10.85	11.83
+S002	side A	L01	male	26.29	18.84	13.1	11.21
+S003	side A	L01	female	25.72	26.13	13.34	14.15
+S004	side A	L01	male	24.23	25.27	12.12	13.27
+S005	side A	L02	female	23.13	24.58	7.14	9.57
+S006	side A	L02	male	28.28	26.51	8.81	8.17
+S007	side A	L02	female	21.29	21.29	7.87	7.32
+S008	side A	L02	male	23.79	23.59	9.21	9.51
+S009	side A	L03	female	20.27	23.81	7.78	7.17
+S010	side A	L03	male	29.42	32.3	10.98	11.23
+S011	side A	L03	female	31.62	27.88	9.93	9.48
+S012	side A	L03	male	19.85	23.37	7.98	8.11
+S013	side A	L04	female	16.08	23.22	5.69	7.24
+S014	side A	L04	male	21.88	28.69	7.53	11.02
+S015	side A	L04	female	21.74	20.84	8.99	9.7
+S016	side A	L04	male	28.62	27.06	11.08	9.83
+S017	side A	L05	female	22.86	15.43	9.49	8.09
+S018	side A	L05	male	26.89	20.82	12.06	10.75
+S019	side A	L05	female	24.32	24.48	10.14	10.58
+S020	side A	L05	male	30.65	30.19	10.15	11.58
+S021	side A	L06	female	18.14	26.6	9.09	10.08
+S022	side A	L06	male	27.32	33.51	10.64	10.83
+S023	side A	L06	female	26.13	29.73	11.34	12.41
+S024	side A	L06	male	33.07	25.91	13.1	10.86
+S025	side B	L07	female	21.68	31.29	8.79	14.32
+S026	side B	L07	male	25.95	37.39	11.22	14.03
+S027	side B	L07	female	21.25	22.46	11.5	13.47
+S028	side B	L07	male	31.1	37.86	12.37	14.86
+S029	side B	L08	female	21.06	27.68	10.46	12.39
+S030	side B	L08	male	20.73	31.13	10.2	13.33
+S031	side B	L08	female	19.88	29.19	9.76	12.41
+S032	side B	L08	male	24.52	31.38	10.63	14.29
+S033	side B	L09	female	23.97	31.58	9.11	11.55
+S034	side B	L09	male	23.02	28.44	9.72	11.77
+S035	side B	L09	female	19.64	23.48	7.67	7.88
+S036	side B	L09	male	23.7	33.16	10.56	12.56
+S037	side B	L10	female	22.05	30.09	9.76	11.26
+S038	side B	L10	male	29.36	35.49	11.25	12.38
+S039	side B	L10	female	27.08	31.22	10.46	11.85
+S040	side B	L10	male	31.44	39.63	12.89	13.95
+S041	side B	L11	female	19.21	25.45	6.15	7.98
+S042	side B	L11	male	28.41	36.57	9.4	12.47
+S043	side B	L11	female	23.78	31.71	7.39	8.35
+S044	side B	L11	male	35.54	35.03	13.07	11.84
+S045	side B	L12	female	17.32	26.74	10.6	11.78
+S046	side B	L12	male	17.05	28.27	10.88	12.34
+S047	side B	L12	female	18.94	29.59	9.43	13.57
+S048	side B	L12	male	24.06	24.54	11.44	13.11
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+11. <agree or disagree>; your value; how you computed it (function and options)
+12. <agree or disagree>; your value; how you computed it (function and options)
+13. <agree or disagree>; your value; how you computed it (function and options)
+14. <agree or disagree>; your value; how you computed it (function and options)
+15. <agree or disagree>; your value; how you computed it (function and options)
+16. <agree or disagree>; your value; how you computed it (function and options)
+17. <agree or disagree>; your value; how you computed it (function and options)
+18. <agree or disagree>; your value; how you computed it (function and options)
+19. <agree or disagree>; your value; how you computed it (function and options)
+20. <agree or disagree>; your value; how you computed it (function and options)
+21. <agree or disagree>; your value; how you computed it (function and options)
+22. <agree or disagree>; your value; how you computed it (function and options)
+23. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P8; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

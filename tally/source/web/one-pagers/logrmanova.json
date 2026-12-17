@@ -1,0 +1,607 @@
+{
+ "id": "logrmanova",
+ "test": "Repeated-measures ANOVA on log values",
+ "family": "parametric",
+ "for": "Do three or more conditions in the same individuals differ by a factor? Pairs as geometric mean ratios.",
+ "plain": "For measurements that change by percentages: compares the conditions within each individual on a log scale, and reports how many times larger one condition typically is than another.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "positive",
+   "title": "Every value above zero",
+   "plain": "A log scale needs every value to be above zero. Tally never adds a small number to zeros silently, because that changes the answer."
+  },
+  {
+   "id": "sphericity",
+   "title": "Differences between conditions equally variable (sphericity)",
+   "plain": "The test works best when the change between any two conditions varies about as much as the change between any other two. Measurements close in time are often more alike than ones far apart. Tally always applies a correction for this, so nothing needs testing first."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not for values of zero or below, separate groups of units, or units missing a reading.",
+ "example": {
+  "title": "Body weight of mice at six times",
+  "question": "Does the body weight of the same mice change over six weighings?",
+  "source": "Parker et al., Nature Genetics 48:919 (2016); Dryad doi:10.5061/dryad.2rs41. CC0.",
+  "licence": "CC0",
+  "rows": "The first 15 male mice of shipment SW1 with all six weights, not flagged discard or mixup. Arrival, three methamphetamine-test days, prepulse-inhibition test, and the last weighing at sacrifice (Final).",
+  "dataSha": "1a87f6c5d045096f619dc3116a85b1dbb0becf86c95284b42d439937d29ddbf0"
+ },
+ "result": {
+  "words": "Body weight was higher at Test 1, at Test 2, at Test 3, at Prepulse and at Final than at Arrival; body weight was higher at Prepulse and at Final than at Test 1; body weight was higher at Prepulse and at Final than at Test 2; body weight was higher at Prepulse and at Final than at Test 3; body weight was higher at Final than at Prepulse; Test 1 and Test 2 did not differ significantly (ratio of geometric means, Test 2 over Test 1: 1.00, 95% CI 0.99 to 1.01; Hedges’ gz = −0.08, 95% CI −0.56 to 0.40; P = 0.78); Test 2 and Test 3 did not differ significantly (ratio of geometric means, Test 3 over Test 2: 1.00, 95% CI 1.00 to 1.01; Hedges’ gz = 0.37, 95% CI −0.13 to 0.86; P = 0.46); Test 1 and Test 3 did not differ significantly (ratio of geometric means, Test 3 over Test 1: 1.00, 95% CI 1.00 to 1.01; Hedges’ gz = 0.22, 95% CI −0.27 to 0.70; P = 0.78). P values are Holm-adjusted for the 15 pairs. The 95% CIs are for each pair alone and are not adjusted; the P values are. The ratio and Hedges’ gz of every pair, each with its 95% CI, are in Table 2. Hedges’ gz uses the SD of each pair’s differences between log values. Repeated-measures ANOVA with the Huynh-Feldt correction: F(2.54, 35.57) = 405.15, ε = 0.51, P < 0.0001.",
+  "head": [
+   "Condition",
+   "Mice",
+   "Body weight (g), geometric mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "Arrival",
+    "15",
+    "22.9 (22.4 to 23.4)"
+   ],
+   [
+    "Test 1",
+    "15",
+    "28.9 (28.1 to 29.6)"
+   ],
+   [
+    "Test 2",
+    "15",
+    "28.8 (28.0 to 29.7)"
+   ],
+   [
+    "Test 3",
+    "15",
+    "28.9 (28.1 to 29.8)"
+   ],
+   [
+    "Prepulse",
+    "15",
+    "32.9 (31.9 to 33.8)"
+   ],
+   [
+    "Final",
+    "15",
+    "35.3 (34.2 to 36.5)"
+   ],
+   [
+    "Paired t-test, pair of conditions",
+    "Ratio (95% CI)",
+    "Hedges’ gz (95% CI)",
+    "P"
+   ],
+   [
+    "Test 1 over Arrival",
+    "1.26 (1.23 to 1.29)",
+    "5.35 (3.33 to 7.36)",
+    "< 0.001"
+   ],
+   [
+    "Test 2 over Test 1",
+    "1.00 (0.99 to 1.01)",
+    "−0.08 (−0.56 to 0.40)",
+    "0.7783"
+   ],
+   [
+    "Test 3 over Test 2",
+    "1.00 (1.00 to 1.01)",
+    "0.37 (−0.13 to 0.86)",
+    "0.4612"
+   ],
+   [
+    "Prepulse over Test 3",
+    "1.13 (1.12 to 1.15)",
+    "4.40 (2.71 to 6.08)",
+    "< 0.001"
+   ],
+   [
+    "Final over Prepulse",
+    "1.08 (1.05 to 1.10)",
+    "1.83 (1.00 to 2.65)",
+    "< 0.001"
+   ],
+   [
+    "Test 2 over Arrival",
+    "1.26 (1.23 to 1.29)",
+    "4.81 (2.98 to 6.62)",
+    "< 0.001"
+   ],
+   [
+    "Test 3 over Test 1",
+    "1.00 (1.00 to 1.01)",
+    "0.22 (−0.27 to 0.70)",
+    "0.7783"
+   ],
+   [
+    "Prepulse over Test 2",
+    "1.14 (1.12 to 1.16)",
+    "4.95 (3.07 to 6.81)",
+    "< 0.001"
+   ],
+   [
+    "Final over Test 3",
+    "1.22 (1.19 to 1.26)",
+    "3.68 (2.24 to 5.10)",
+    "< 0.001"
+   ],
+   [
+    "Test 3 over Arrival",
+    "1.27 (1.24 to 1.30)",
+    "5.29 (3.29 to 7.28)",
+    "< 0.001"
+   ],
+   [
+    "Prepulse over Test 1",
+    "1.14 (1.12 to 1.15)",
+    "4.78 (2.96 to 6.58)",
+    "< 0.001"
+   ],
+   [
+    "Final over Test 2",
+    "1.23 (1.19 to 1.26)",
+    "3.80 (2.32 to 5.27)",
+    "< 0.001"
+   ],
+   [
+    "Prepulse over Arrival",
+    "1.44 (1.39 to 1.48)",
+    "6.27 (3.92 to 8.61)",
+    "< 0.001"
+   ],
+   [
+    "Final over Test 1",
+    "1.22 (1.19 to 1.26)",
+    "3.95 (2.42 to 5.47)",
+    "< 0.001"
+   ],
+   [
+    "Final over Arrival",
+    "1.54 (1.49 to 1.60)",
+    "6.12 (3.82 to 8.40)",
+    "< 0.001"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "repeated",
+   "scale": "log",
+   "groups": [
+    {
+     "name": "Arrival",
+     "n": 15,
+     "mean": 22.880000000000006,
+     "sd": 0.8670145821808802,
+     "median": 22.9,
+     "geometricMean": 22.86458880931649
+    },
+    {
+     "name": "Test 1",
+     "n": 15,
+     "mean": 28.893333333333334,
+     "sd": 1.3812347822906588,
+     "median": 28.9,
+     "geometricMean": 28.86251830858685
+    },
+    {
+     "name": "Test 2",
+     "n": 15,
+     "mean": 28.859999999999996,
+     "sd": 1.4759016614550293,
+     "median": 28.5,
+     "geometricMean": 28.824864059588673
+    },
+    {
+     "name": "Test 3",
+     "n": 15,
+     "mean": 28.98666666666667,
+     "sd": 1.5555736960393496,
+     "median": 29,
+     "geometricMean": 28.947670851688947
+    },
+    {
+     "name": "Prepulse",
+     "n": 15,
+     "mean": 32.89333333333333,
+     "sd": 1.7326555451373593,
+     "median": 32.5,
+     "geometricMean": 32.85076277985684
+    },
+    {
+     "name": "Final",
+     "n": 15,
+     "mean": 35.38,
+     "sd": 2.053985672505322,
+     "median": 35.9,
+     "geometricMean": 35.32253398449618
+    }
+   ],
+   "test": {
+    "statistic": "F",
+    "value": 405.1500373526829,
+    "df": [
+     2.5408039775071343,
+     35.571255685099885
+    ],
+    "dfUncorrected": [
+     5,
+     70
+    ],
+    "correction": "huynh_feldt_lecoutre",
+    "epsilon": 0.5081607955014269,
+    "epsilonUncapped": 0.5081607955014269,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 1.339945528911974e-26,
+    "shown": "1e-15",
+    "belowFloor": true,
+    "table": {
+     "condition": {
+      "ss": 1.652333854908137,
+      "df": 5
+     },
+     "units": {
+      "ss": 0.16060171867587092,
+      "df": 14
+     },
+     "error": {
+      "ss": 0.05709656136246864,
+      "df": 70
+     }
+    }
+   },
+   "effect": {
+    "kind": "ratio",
+    "level": 0.95,
+    "family": {
+     "adjustment": "holm",
+     "size": 15,
+     "of": "all_pairs",
+     "control": null,
+     "error": "separate_per_pair"
+    },
+    "pairs": [
+     {
+      "estimate": 1.2623239608326742,
+      "se": 0.010626246788252643,
+      "t": 21.92255084254716,
+      "df": 14,
+      "p": 3.0881845574323415e-12,
+      "shown": "3.1e-12",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 4.0146399246620436e-11,
+      "pHolmShown": "4.0e-11",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.260677123913271,
+      "se": 0.011763210549758573,
+      "t": 19.692666008743505,
+      "df": 14,
+      "p": 1.3263913154246505e-11,
+      "shown": "1.3e-11",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 1.3263913154246504e-10,
+      "pHolmShown": "1.3e-10",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.2660481713930416,
+      "se": 0.01087834129927717,
+      "t": 21.685325600812515,
+      "df": 14,
+      "p": 3.581629734423455e-12,
+      "shown": "3.6e-12",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 4.297955681308146e-11,
+      "pHolmShown": "4.3e-11",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.4367528344297762,
+      "se": 0.014107026295849073,
+      "t": 25.6883047929757,
+      "df": 14,
+      "p": 3.5309333759818794e-13,
+      "shown": "3.5e-13",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 5.296400063972819e-12,
+      "pHolmShown": "5.3e-12",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.5448576083775225,
+      "se": 0.017352169096943135,
+      "t": 25.064978378791075,
+      "df": 14,
+      "p": 4.946097424056968e-13,
+      "shown": "4.9e-13",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 6.9245363936797555e-12,
+      "pHolmShown": "6.9e-12",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 0.998695392806838,
+      "se": 0.0038507518107626475,
+      "t": -0.3390140414528167,
+      "df": 14,
+      "p": 0.7396304893727017,
+      "shown": "0.74",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 0.7782984057899324,
+      "pHolmShown": "0.78",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.0029502811290303,
+      "se": 0.003314671626705196,
+      "t": 0.888756993885849,
+      "df": 14,
+      "p": 0.3891492028949662,
+      "shown": "0.39",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 0.7782984057899324,
+      "pHolmShown": "0.78",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.1381807515418172,
+      "se": 0.006613110675338673,
+      "t": 19.571902253509993,
+      "df": 14,
+      "p": 1.4415942859251368e-11,
+      "shown": "1.4e-11",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 1.3263913154246504e-10,
+      "pHolmShown": "1.3e-10",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.2238202365726143,
+      "se": 0.0124712408228214,
+      "t": 16.195446036891656,
+      "df": 14,
+      "p": 1.8377794051736258e-10,
+      "shown": "1.8e-10",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 1.2864455836215382e-9,
+      "pHolmShown": "1.3e-9",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.0042604465313834,
+      "se": 0.002818771884488681,
+      "t": 1.508244263419286,
+      "df": 14,
+      "p": 0.15372433011456293,
+      "shown": "0.15",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 0.4611729903436888,
+      "pHolmShown": "0.46",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.13966757005152,
+      "se": 0.006450477717331136,
+      "t": 20.267741459226713,
+      "df": 14,
+      "p": 8.97887776451122e-12,
+      "shown": "9.0e-12",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 9.876765540962343e-11,
+      "pHolmShown": "9.9e-11",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.22541892691931,
+      "se": 0.013040417637641927,
+      "t": 15.588669959947836,
+      "df": 14,
+      "p": 3.0550945026740127e-10,
+      "shown": "3.1e-10",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 1.8330567016044076e-9,
+      "pHolmShown": "1.8e-9",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.1348326761128744,
+      "se": 0.007012461273568125,
+      "t": 18.037207366186813,
+      "df": 14,
+      "p": 4.340683002509904e-11,
+      "shown": "4.3e-11",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 3.472546402007923e-10,
+      "pHolmShown": "3.5e-10",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.2202202438140288,
+      "se": 0.013203958675800386,
+      "t": 15.07361353176534,
+      "df": 14,
+      "p": 4.770163102128754e-10,
+      "shown": "4.8e-10",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 2.385081551064377e-9,
+      "pHolmShown": "2.4e-9",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 1.0752424295655914,
+      "se": 0.009663830659765602,
+      "t": 7.506976744920727,
+      "df": 14,
+      "p": 0.0000028485537230478642,
+      "shown": "0.0000028",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 0.000011394214892191457,
+      "pHolmShown": "0.000011",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "variance": {
+    "kind": "partial_eta_squared",
+    "partialEtaSquared": 0.9665990725220429,
+    "of": "population_partial_eta_squared",
+    "ci": [
+     0.9363465132243641,
+     0.9771784196558674
+    ],
+    "level": 0.95,
+    "lambda": [
+     472.61975777731277,
+     1375.7059831670485
+    ],
+    "truncatedAtZero": false,
+    "method": "noncentral_f_inversion",
+    "conversion": "lambda_over_lambda_plus_n",
+    "conversionN": 32.12901962755937,
+    "conversionBasis": "epsilon_times_units_times_conditions_minus_1",
+    "units": 15,
+    "correction": "greenhouse_geisser",
+    "epsilon": 0.42838692836745834,
+    "approximate": true,
+    "dfDiffersFromTest": true,
+    "generalisedEtaSquared": {
+     "kind": "generalised_eta_squared",
+     "estimate": 0.8835858079815456,
+     "denominator": "condition_units_error",
+     "ci": null,
+     "reason": "no_published_interval"
+    }
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "model_residuals",
+     "statistic": "W",
+     "value": 0.978081870457955,
+     "p": 0.13243009744077794,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 90,
+     "switchesTest": false
+    },
+    {
+     "id": "sphericity",
+     "method": "mauchly",
+     "statistic": "W",
+     "value": 0.008967880957915023,
+     "chiSquare": 57.040680995485474,
+     "df": 14,
+     "p": 5.760835208765334e-7,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "switchesTest": false
+    },
+    {
+     "id": "uncorrected_f",
+     "statistic": "F",
+     "value": 405.1500373526829,
+     "df": [
+      5,
+      70
+     ],
+     "p": 3.352301888341168e-50,
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "greenhouse_geisser",
+    "basis": "sphericity_correction",
+    "result": {
+     "epsilon": 0.42838692836745834,
+     "df": [
+      2.1419346418372918,
+      29.987084985722085
+     ],
+     "p": 9.236733147030728e-23,
+     "shown": "1e-15",
+     "belowFloor": true,
+     "variance": {
+      "level": 0.95,
+      "truncatedAtZero": false,
+      "method": "noncentral_f_inversion",
+      "conversion": "lambda_over_lambda_plus_n",
+      "conversionN": 38.11205966260702,
+      "conversionBasis": "epsilon_times_units_times_conditions_minus_1",
+      "units": 15,
+      "correction": "huynh_feldt_lecoutre",
+      "epsilon": 0.5081607955014269,
+      "approximate": true
+     }
+    },
+    "sameClass": true
+   },
+   "counts": {
+    "byGroup": [
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "total": 15
+   }
+  }
+ },
+ "report": {
+  "methods": "Arrival, Test 1, Test 2, Test 3, Prepulse and Final were compared with one-way repeated-measures ANOVA with the Huynh-Feldt correction (Lecoutre's version) on natural-log-transformed values, followed by paired t-tests of every pair with Holm's correction (α = 0.05); results are given as geometric mean ratios.",
+  "results": "Body weight was higher at Test 1, at Test 2, at Test 3, at Prepulse and at Final than at Arrival; body weight was higher at Prepulse and at Final than at Test 1; body weight was higher at Prepulse and at Final than at Test 2; body weight was higher at Prepulse and at Final than at Test 3; body weight was higher at Final than at Prepulse; Test 1 and Test 2 did not differ significantly (ratio of geometric means, Test 2 over Test 1: 1.00, 95% CI 0.99 to 1.01; Hedges’ gz = −0.08, 95% CI −0.56 to 0.40; P = 0.78); Test 2 and Test 3 did not differ significantly (ratio of geometric means, Test 3 over Test 2: 1.00, 95% CI 1.00 to 1.01; Hedges’ gz = 0.37, 95% CI −0.13 to 0.86; P = 0.46); Test 1 and Test 3 did not differ significantly (ratio of geometric means, Test 3 over Test 1: 1.00, 95% CI 1.00 to 1.01; Hedges’ gz = 0.22, 95% CI −0.27 to 0.70; P = 0.78). P values are Holm-adjusted for the 15 pairs. The 95% CIs are for each pair alone and are not adjusted; the P values are. The ratio and Hedges’ gz of every pair, each with its 95% CI, are in Table 2. Hedges’ gz uses the SD of each pair’s differences between log values. Repeated-measures ANOVA with the Huynh-Feldt correction: F(2.54, 35.57) = 405.15, ε = 0.51, P < 0.0001."
+ },
+ "figure": {
+  "file": "logrmanova.svg",
+  "legend": "Body weight of mice (Mus musculus) under 6 conditions (n = 15 mice). Each dot is one mouse; tied values sit side by side. Grey lines join the readings of each mouse. Bold mark: geometric mean.  Figure 2. Each pair of conditions listed in the table. Bold mark: ratio. Bracket: 95% CI. Dashed line: a ratio of 1.",
+  "svgSha": "987f315a07f117c16cbe1190bb03b4b6fba8edaf24edbdaef3b0a84a975a4ab3"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

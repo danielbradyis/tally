@@ -1,0 +1,7 @@
+{
+ "s_place": { "tap": ["[data-opt=own]"], "about": "What is given needs a school of its own; three schools have it and three do not, so the school is the unit." },
+ "s_place_n": { "note": "test comment", "fill": { "[data-f=with]": 3, "[data-f=without]": 3 }, "expect": ["Each school then counts as one: 3 with the new programme, 3 without."] },
+ "r_number": { "expect": ["3 schools on each side"], "tap": "[data-opt=right]" },
+ "__visit": ["s_place", "s_place_n", "r_number"],
+ "__never": ["x_s_place"]
+}

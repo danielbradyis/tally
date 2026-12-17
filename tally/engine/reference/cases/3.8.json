@@ -1,0 +1,264 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"3.8","name":"Split-plot, strip-plot"},
+ "cases": [
+  {"id":"stripplot: strip plot SED: the closed forms on Gomez and Gomez Table 3.11","method":"strip plot SED: the closed forms on Gomez and Gomez Table 3.11","data":{"storedIn":"engine/lm/test/stripplot.test.mjs","at":"test \"strip plot SED: the closed forms on Gomez and Gomez Table 3.11\""},"reference":{"kind":"R","tool":"R, statsmodels","version":"statsmodels 0.15","call":"Strip-plot design (engine/lm/stripplot.mjs), job partly-b7-lm (26 Nov 2026). Data: Gomez and Gomez (1984) Table 3.11 (test/data/gomez-stripplot.json, via agridat, MIT). References: - the agridat help page for gomez.stripplot (R aov with Error(rep + rep:gen + rep:nf), printed digits), which reproduces Gomez and Gomez Table 3.15 (ANOVA); - statsmodels 0.15 OLS with the strata as terms (exact sums of squares, F and p by hand from the right error terms) and MixedLM REML on the same balanced case (standard errors of differences), in stripplot-refs.json made by tally/docs/jobs/partly-b7-lm/make-stri (opening comment of the test file)","storedIn":"engine/lm/test/stripplot.test.mjs","at":"line 94"},"test":{"file":"engine/lm/test/stripplot.test.mjs","line":95},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"A printed","value":575.86,"tolerance":{"rel":0.0001,"abs":1e-12}},
+    {"name":"B printed","value":287.47,"tolerance":{"rel":0.0001,"abs":1e-12}}
+   ]},
+  {"id":"ols_table.block","method":"ols_table.block","data":{"storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/block"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"tally/docs/jobs/partly-b7-lm/make-stripplot-refs.py | versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | test/data/gomez-stripplot.json | sed: G1 - G2 averaged over N; 0 - 60 averaged over varieties; G1 - G2 at N 0; 0 - 60 for G1; G1 at 0 - G2 at 60","storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/block"},"test":{"file":"engine/lm/test/stripplot.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":9220962.33333334,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ms","value":4610481.16666667,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"ols_table.A","method":"ols_table.A","data":{"storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/A"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"tally/docs/jobs/partly-b7-lm/make-stripplot-refs.py | versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | test/data/gomez-stripplot.json | sed: G1 - G2 averaged over N; 0 - 60 averaged over varieties; G1 - G2 at N 0; 0 - 60 for G1; G1 at 0 - G2 at 60","storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/A"},"test":{"file":"engine/lm/test/stripplot.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":57100201.27777782,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ms","value":11420040.255555565,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"F","value":7.652839012704461,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.003372226356489674,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]},
+  {"id":"ols_table.Error(a)","method":"ols_table.Error(a)","data":{"storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/Error(a)"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"tally/docs/jobs/partly-b7-lm/make-stripplot-refs.py | versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | test/data/gomez-stripplot.json | sed: G1 - G2 averaged over N; 0 - 60 averaged over varieties; G1 - G2 at N 0; 0 - 60 for G1; G1 at 0 - G2 at 60","storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/Error(a)"},"test":{"file":"engine/lm/test/stripplot.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":14922619.222222213,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ms","value":1492261.9222222213,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"ols_table.B","method":"ols_table.B","data":{"storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/B"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"tally/docs/jobs/partly-b7-lm/make-stripplot-refs.py | versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | test/data/gomez-stripplot.json | sed: G1 - G2 averaged over N; 0 - 60 averaged over varieties; G1 - G2 at N 0; 0 - 60 for G1; G1 at 0 - G2 at 60","storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/B"},"test":{"file":"engine/lm/test/stripplot.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":50676061.44444446,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ms","value":25338030.72222223,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"F","value":34.06899530147919,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.0030746232065949806,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]},
+  {"id":"ols_table.Error(b)","method":"ols_table.Error(b)","data":{"storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/Error(b)"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"tally/docs/jobs/partly-b7-lm/make-stripplot-refs.py | versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | test/data/gomez-stripplot.json | sed: G1 - G2 averaged over N; 0 - 60 averaged over varieties; G1 - G2 at N 0; 0 - 60 for G1; G1 at 0 - G2 at 60","storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/Error(b)"},"test":{"file":"engine/lm/test/stripplot.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":2974907.8888888885,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ms","value":743726.9722222221,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"ols_table.A:B","method":"ols_table.A:B","data":{"storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/A:B"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"tally/docs/jobs/partly-b7-lm/make-stripplot-refs.py | versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | test/data/gomez-stripplot.json | sed: G1 - G2 averaged over N; 0 - 60 averaged over varieties; G1 - G2 at N 0; 0 - 60 for G1; G1 at 0 - G2 at 60","storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/A:B"},"test":{"file":"engine/lm/test/stripplot.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":23877979.444444437,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ms","value":2387797.9444444436,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"F","value":5.800612055224654,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.00042707258331205547,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]},
+  {"id":"ols_table.Error(c)","method":"ols_table.Error(c)","data":{"storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/Error(c)"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"tally/docs/jobs/partly-b7-lm/make-stripplot-refs.py | versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | test/data/gomez-stripplot.json | sed: G1 - G2 averaged over N; 0 - 60 averaged over varieties; G1 - G2 at N 0; 0 - 60 for G1; G1 at 0 - G2 at 60","storedIn":"engine/lm/test/stripplot-refs.json","at":"/ols_table/Error(c)"},"test":{"file":"engine/lm/test/stripplot.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":8232917.222222218,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ms","value":411645.8611111109,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"mixedlm","method":"mixedlm","data":{"storedIn":"engine/lm/test/stripplot-refs.json","at":"/mixedlm"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"tally/docs/jobs/partly-b7-lm/make-stripplot-refs.py | versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | test/data/gomez-stripplot.json | sed: G1 - G2 averaged over N; 0 - 60 averaged over varieties; G1 - G2 at N 0; 0 - 60 for G1; G1 at 0 - G2 at 60","storedIn":"engine/lm/test/stripplot-refs.json","at":"/mixedlm"},"test":{"file":"engine/lm/test/stripplot.test.mjs","line":130},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sed.A","value":575.8619331012397,"tolerance":{"rel":0.0001,"abs":1e-12}},
+    {"name":"sed.B","value":287.4571508175305,"tolerance":{"rel":0.0001,"abs":1e-12}},
+    {"name":"sed.A within B","value":717.3362031057062,"tolerance":{"rel":0.0001,"abs":1e-12}},
+    {"name":"sed.B within A","value":557.9645521176948,"tolerance":{"rel":0.0001,"abs":1e-12}},
+    {"name":"sed.A:B","value":742.6064073716908,"tolerance":{"rel":0.0001,"abs":1e-12}}
+   ]},
+  {"id":"balanced_2_subsamples","method":"balanced_2_subsamples","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/balanced_2_subsamples"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/balanced_2_subsamples"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":68},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"block.ss","value":31.021270475073408,"tolerance":{"rel":1e-9}},
+    {"name":"A.ss","value":9.4770997056243,"tolerance":{"rel":1e-9}},
+    {"name":"A.F","value":9.024028628505695,"tolerance":{"rel":1e-9}},
+    {"name":"A.p","value":0.09524692876707075,"tolerance":{"rel":1e-8}},
+    {"name":"errorA.ss","value":2.100414370514609,"tolerance":{"rel":1e-9}},
+    {"name":"B.ss","value":5.349047128799912,"tolerance":{"rel":1e-9}},
+    {"name":"B.F","value":29.065109414464967,"tolerance":{"rel":1e-9}},
+    {"name":"B.p","value":0.00021417072592805526,"tolerance":{"rel":1e-8}},
+    {"name":"AB.ss","value":1.5475732516237393,"tolerance":{"rel":1e-9}},
+    {"name":"AB.F","value":8.409046471690912,"tolerance":{"rel":1e-9}},
+    {"name":"AB.p","value":0.010796582839612432,"tolerance":{"rel":1e-8}},
+    {"name":"errorB.ss","value":0.7361468422531142,"tolerance":{"rel":1e-9}},
+    {"name":"meansB.t0","value":13.664953451875286,"tolerance":{"rel":1e-10}},
+    {"name":"meansB.t1","value":14.337838163560567,"tolerance":{"rel":1e-10}},
+    {"name":"meansB.t2","value":15.000235837845443,"tolerance":{"rel":1e-10}},
+    {"name":"sedB","value":0.1751364756236683,"tolerance":{"rel":1e-9}},
+    {"name":"sedB (2)","value":0.1751364756236683,"tolerance":{"rel":1e-9}},
+    {"name":"sedA","value":0.48309354632578483,"tolerance":{"rel":1e-9}},
+    {"name":"meansB.t0 (2)","value":13.664953451875286,"tolerance":{"rel":1e-12}}
+   ]},
+  {"id":"unequal_subsamples","method":"unequal_subsamples","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/unequal_subsamples"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/unequal_subsamples"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":68},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"block.ss","value":19.399425331646754,"tolerance":{"rel":1e-9}},
+    {"name":"A.ss","value":62.5423516994161,"tolerance":{"rel":1e-9}},
+    {"name":"A.F","value":72.29835651509039,"tolerance":{"rel":1e-9}},
+    {"name":"A.p","value":0.013551063576848077,"tolerance":{"rel":1e-8}},
+    {"name":"errorA.ss","value":1.7301182133057762,"tolerance":{"rel":1e-9}},
+    {"name":"B.ss","value":4.7256424643106705,"tolerance":{"rel":1e-9}},
+    {"name":"B.F","value":9.389542936286714,"tolerance":{"rel":1e-9}},
+    {"name":"B.p","value":0.007964838172292567,"tolerance":{"rel":1e-8}},
+    {"name":"AB.ss","value":0.9085624877331333,"tolerance":{"rel":1e-9}},
+    {"name":"AB.F","value":1.805254323258275,"tolerance":{"rel":1e-9}},
+    {"name":"AB.p","value":0.22540054565290935,"tolerance":{"rel":1e-8}},
+    {"name":"errorB.ss","value":2.0131512242403238,"tolerance":{"rel":1e-9}},
+    {"name":"A.ss (2)","value":62.5423516994161,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"no_subsamples","method":"no_subsamples","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/no_subsamples"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/no_subsamples"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":68},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"block.ss","value":14.894245131875119,"tolerance":{"rel":1e-9}},
+    {"name":"A.ss","value":26.224948300046023,"tolerance":{"rel":1e-9}},
+    {"name":"A.F","value":353.5085073472136,"tolerance":{"rel":1e-9}},
+    {"name":"A.p","value":0.0028168395003162405,"tolerance":{"rel":1e-8}},
+    {"name":"errorA.ss","value":0.14836954559788323,"tolerance":{"rel":1e-9}},
+    {"name":"B.ss","value":3.8385372084317098,"tolerance":{"rel":1e-9}},
+    {"name":"B.F","value":5.498527443713403,"tolerance":{"rel":1e-9}},
+    {"name":"B.p","value":0.031449579127830925,"tolerance":{"rel":1e-8}},
+    {"name":"AB.ss","value":1.5476937766283032,"tolerance":{"rel":1e-9}},
+    {"name":"AB.F","value":2.2169999255346715,"tolerance":{"rel":1e-9}},
+    {"name":"AB.p","value":0.17136278694017615,"tolerance":{"rel":1e-8}},
+    {"name":"errorB.ss","value":2.7924110574880556,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"pooled_wrong","method":"pooled_wrong","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/pooled_wrong"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/pooled_wrong"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":140},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"FB","value":17.66702743222683,"tolerance":{"rel":1e-9}},
+    {"name":"pB","value":0.000014273540714835906,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"covariate_per_row","method":"covariate_per_row","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/covariate_per_row/x"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/covariate_per_row"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":228},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"B.ss","value":4.372498444881302,"tolerance":{"rel":1e-8}},
+    {"name":"B.F","value":8.8499914505641,"tolerance":{"rel":1e-8}},
+    {"name":"B.p","value":0.01211727197669631,"tolerance":{"rel":1e-7}},
+    {"name":"AB.ss","value":1.2439616959741855,"tolerance":{"rel":1e-8}},
+    {"name":"AB.F","value":2.5177940056419206,"tolerance":{"rel":1e-8}},
+    {"name":"AB.p","value":0.15004016891345878,"tolerance":{"rel":1e-7}},
+    {"name":"x.ss","value":0.0005699486228013589,"tolerance":{"rel":1e-8}},
+    {"name":"x.F","value":0.0023071662586673547,"tolerance":{"rel":1e-8}},
+    {"name":"x.p","value":0.9630316791844293,"tolerance":{"rel":1e-7}},
+    {"name":"errorB.ss","value":1.7292383436267715,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"named_unit_unequal","method":"named_unit_unequal","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/named_unit_unequal"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/named_unit_unequal"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":256},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"A.ss","value":20.832982159392458,"tolerance":{"rel":1e-9}},
+    {"name":"A.F","value":103.22995139752041,"tolerance":{"rel":1e-9}},
+    {"name":"A.p","value":0.009548585575319657,"tolerance":{"rel":1e-8}},
+    {"name":"errorA.ss","value":0.40362282220144236,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"rcbd_cell_means","method":"rcbd_cell_means","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/rcbd_cell_means"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/rcbd_cell_means"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":275},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":68.30419783403768,"tolerance":{"rel":1e-9}},
+    {"name":"p","value":0.0008092775197600329,"tolerance":{"rel":1e-8}},
+    {"name":"mse","value":0.01957803216500972,"tolerance":{"rel":1e-9}},
+    {"name":"F (2)","value":68.30419783403768,"tolerance":{"rel":1e-8}},
+    {"name":"mse (2)","value":0.01957803216500972,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"dose_subplot","method":"dose_subplot","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/dose_subplot"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/dose_subplot"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":339},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pooled_wrong.F","value":33.199052356413844,"tolerance":{"rel":1e-8}},
+    {"name":"A.ss","value":61.121737172949175,"tolerance":{"rel":1e-8}},
+    {"name":"A.F","value":91.28797479561933,"tolerance":{"rel":1e-8}},
+    {"name":"A.p","value":0.010777573263744738,"tolerance":{"rel":1e-8}},
+    {"name":"errorA.ss","value":1.3390972318049987,"tolerance":{"rel":1e-8}},
+    {"name":"dose.ss","value":4.202776242490304,"tolerance":{"rel":1e-8}},
+    {"name":"dose.F","value":14.706745194220531,"tolerance":{"rel":1e-8}},
+    {"name":"dose.p","value":0.002770656238014422,"tolerance":{"rel":1e-8}},
+    {"name":"errorB.ss","value":3.1434921906147575,"tolerance":{"rel":1e-8}},
+    {"name":"pooled_wrong.p","value":6.160922190880251e-7,"tolerance":{"rel":1e-7}},
+    {"name":"meansA.a0","value":12.70678114882429,"tolerance":{"rel":1e-9}},
+    {"name":"meansA.a1","value":16.392240178667837,"tolerance":{"rel":1e-9}},
+    {"name":"sedA","value":0.38573122937048604,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"dose_subplot_unequal","method":"dose_subplot_unequal","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/dose_subplot_unequal"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/dose_subplot_unequal"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":327},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"A.F","value":72.29835651509052,"tolerance":{"rel":1e-8}},
+    {"name":"A.p","value":0.013551063576848054,"tolerance":{"rel":1e-8}},
+    {"name":"errorA.ss","value":1.730118213305773,"tolerance":{"rel":1e-8}},
+    {"name":"dose.ss","value":4.64008916366144,"tolerance":{"rel":1e-8}},
+    {"name":"dose.F","value":16.972547028925806,"tolerance":{"rel":1e-8}},
+    {"name":"dose.p","value":0.0017013458901586054,"tolerance":{"rel":1e-8}},
+    {"name":"errorB.ss","value":3.007267012622691,"tolerance":{"rel":1e-8}},
+    {"name":"meansA.a0","value":12.675374776124954,"tolerance":{"rel":1e-9}},
+    {"name":"meansA.a1","value":16.403417208507932,"tolerance":{"rel":1e-9}},
+    {"name":"sedA","value":0.4384465269949972,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"dose_interaction","method":"dose_interaction","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/dose_interaction"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/dose_interaction"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":327},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"A.F","value":91.28797479561878,"tolerance":{"rel":1e-8}},
+    {"name":"A.p","value":0.010777573263744802,"tolerance":{"rel":1e-8}},
+    {"name":"errorA.ss","value":1.339097231805007,"tolerance":{"rel":1e-8}},
+    {"name":"dose.ss","value":4.202776242490325,"tolerance":{"rel":1e-8}},
+    {"name":"dose.F","value":22.051351538007975,"tolerance":{"rel":1e-8}},
+    {"name":"dose.p","value":0.0008468348274526243,"tolerance":{"rel":1e-8}},
+    {"name":"Adose.ss","value":1.2375880399116144,"tolerance":{"rel":1e-8}},
+    {"name":"Adose.F","value":6.493443227221269,"tolerance":{"rel":1e-8}},
+    {"name":"Adose.p","value":0.028952017678713547,"tolerance":{"rel":1e-8}},
+    {"name":"errorB.ss","value":1.90590415070313,"tolerance":{"rel":1e-8}},
+    {"name":"A.ss","value":61.121737172949175,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"rcbd_numeric_codes","method":"rcbd_numeric_codes","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/rcbd_numeric_codes"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/rcbd_numeric_codes"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":410},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":17.229674951726732,"tolerance":{"rel":1e-8}},
+    {"name":"p","value":0.010817231020172072,"tolerance":{"rel":1e-8}},
+    {"name":"mse","value":0.0634442967892888,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P2rows.error","method":"probes.P2rows.error","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P2rows/error"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P2rows/error"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":462},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":77.17734916722709,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P2rows.dose","method":"probes.P2rows.dose","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P2rows/dose"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P2rows/dose"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":467},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":0.30869117607234386,"tolerance":{"rel":1e-8}},
+    {"name":"F","value":0.23998583475844054,"tolerance":{"rel":1e-8}},
+    {"name":"p","value":0.6260028325875349,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P2","method":"probes.P2","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P2"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P2"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":462},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"error.ss","value":23.193170756026078,"tolerance":{"rel":1e-8}},
+    {"name":"dose.ss","value":0.10289705869077892,"tolerance":{"rel":1e-8}},
+    {"name":"dose.F","value":0.062111335997326586,"tolerance":{"rel":1e-8}},
+    {"name":"dose.p","value":0.8068087109162092,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P2i","method":"probes.P2i","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P2i"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P2i"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":462},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"error.ss","value":19.01105344356128,"tolerance":{"rel":1e-8}},
+    {"name":"dose.ss","value":0.10289705869077892,"tolerance":{"rel":1e-8}},
+    {"name":"dose.F","value":0.07036231668861934,"tolerance":{"rel":1e-8}},
+    {"name":"dose.p","value":0.7949696649376616,"tolerance":{"rel":1e-8}},
+    {"name":"A:dose.ss","value":4.182117312464797,"tolerance":{"rel":1e-8}},
+    {"name":"A:dose.F","value":2.859784978430836,"tolerance":{"rel":1e-8}},
+    {"name":"A:dose.p","value":0.11463811185294286,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P4rows.error","method":"probes.P4rows.error","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4rows/error"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4rows/error"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":462},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":25.811982682265988,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P4rows.B","method":"probes.P4rows.B","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4rows/B"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4rows/B"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":467},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":14.547106677642105,"tolerance":{"rel":1e-8}},
+    {"name":"F","value":9.862642866006611,"tolerance":{"rel":1e-8}},
+    {"name":"p","value":0.000400774531272337,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P4rows.A:B","method":"probes.P4rows.A:B","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4rows/A:B"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4rows/A:B"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":467},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":2.3738612782066753,"tolerance":{"rel":1e-8}},
+    {"name":"F","value":1.6094297319189845,"tolerance":{"rel":1e-8}},
+    {"name":"p","value":0.2144522616404968,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P4rows.sex","method":"probes.P4rows.sex","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4rows/sex"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4rows/sex"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":467},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ss","value":11.365327990181886,"tolerance":{"rel":1e-8}},
+    {"name":"F","value":15.41092307990984,"tolerance":{"rel":1e-8}},
+    {"name":"p","value":0.00038687934305460287,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P4","method":"probes.P4","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":462},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"error.ss","value":10.315460758841128,"tolerance":{"rel":1e-8}},
+    {"name":"B.ss","value":7.273553338821051,"tolerance":{"rel":1e-8}},
+    {"name":"B.F","value":4.230670936877192,"tolerance":{"rel":1e-8}},
+    {"name":"B.p","value":0.040689542406675716,"tolerance":{"rel":1e-8}},
+    {"name":"A:B.ss","value":1.186930639103327,"tolerance":{"rel":1e-8}},
+    {"name":"A:B.F","value":0.6903796157157815,"tolerance":{"rel":1e-8}},
+    {"name":"A:B.p","value":0.5202390391605682,"tolerance":{"rel":1e-8}},
+    {"name":"meansB.t0","value":22.636197932300064,"tolerance":{"rel":1e-9}},
+    {"name":"meansB.t1","value":23.771246203642754,"tolerance":{"rel":1e-9}},
+    {"name":"meansB.t2","value":23.834230051521516,"tolerance":{"rel":1e-9}},
+    {"name":"sedB","value":0.46357893877510964,"tolerance":{"rel":1e-8}},
+    {"name":"sedB (2)","value":0.46357893877510964,"tolerance":{"rel":1e-8}},
+    {"name":"sedB (3)","value":0.46357893877510964,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"probes.P4noA","method":"probes.P4noA","data":{"storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4noA"},"reference":{"kind":"SciPy","tool":"SciPy, Python, NumPy, pandas, statsmodels","version":"SciPy 1.18.1, Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, statsmodels 0.15.0","call":"versions: {\"python\":\"3.13.18\",\"numpy\":\"2.5.3\",\"pandas\":\"3.0.5\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"docs/jobs/splitplot-units/reference-output.json","at":"/probes/P4noA"},"test":{"file":"engine/lm/test/splitplot-units.test.mjs","line":462},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"error.ss","value":11.502391397944455,"tolerance":{"rel":1e-8}},
+    {"name":"B.ss","value":7.273553338821051,"tolerance":{"rel":1e-8}},
+    {"name":"B.F","value":4.426459821289522,"tolerance":{"rel":1e-8}},
+    {"name":"B.p","value":0.03238205469757923,"tolerance":{"rel":1e-8}}
+   ]}
+ ]}

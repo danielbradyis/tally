@@ -1,0 +1,171 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C38, then C32 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: One value per plate, then on log values, the additive model: the sides compared, allowing for the repeat of the experiment and the start day (no interaction)
+Reason: Each well is read 3 times at one go; those readings are one well read again, not more wells, so they are averaged within each well first (the geometric mean, as the comparison is on the log scale), and a well counts if at least 2 of its 3 readings worked (Statistics policy 5.2; Vaux, Fidler and Cumming 2012, EMBO Rep 13:291). Measure is always above zero and is not a share, a log reading, a temperature or a score, so it is compared on the log scale and the answer is a ratio (Statistics policy 9.2; Keene 1995, Stat Med 14:811). Readings are pooled inside each plate, 3 wells to a pool, and the wells in a plate share compound X, so the plate still counts as one: its value is the mean of its pooled readings. The wells in a plate share what was given, so each plate, not each well, is one independent unit. Tally takes one value per plate (the mean of its wells) and compares those. To be allowed for, but not asked about: the repeat of the experiment and the start day. The additive model compares the sides with the repeat of the experiment and the start day as further terms and no interaction: the differences between the levels of the repeat of the experiment and the start day are taken out of the comparison, which makes it more sensitive and keeps its false-alarm rate right (Kahan and Morris 2012, Stat Med 31:328), and it gives one effect of what was given across every level (Karp and Reavey 2019, Br J Pharmacol 176:4107; Festing and Altman 2002, ILAR J 43:244). It does not test whether the effect differs between the levels: that is the interaction, and its own question. What is allowed for is the same for a whole plate, so it is a term for the plates, never for the wells inside them. The 1 result shown as well is tested too, Holm among themselves, and labelled secondary: supporting only, never a finding on its own.
+Not asked in this tester, and what was used instead:
+- Whether averages or a tendency to be larger matter: not asked; averages.
+- Pooled readings from each plate: 2. Each pool holds wells of one plate and one sex only.
+- How many levels of the repeat of the experiment: not asked; 2 used, with every side in each.
+- How many levels of the start day: not asked; 2 used, with every side in each.
+SEX AND GENDER (what the trialist chose, the wording with its source, and Tally's rules; nothing here is a test)
+- Cells: the sex of the donor is not known; recorded as such for the methods.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Several results, each by its own test; two-sided, 5% level, 95% intervals not adjusted.
+Assumptions of the test: 
+1. result 1: test: One value per plate, then on log values, the additive model: the sides compared, allowing for the repeat of the experiment and the start day (no interaction)
+2. result 1: repeat readings at one go: the geometric mean of the valid ones within each subject, at least 2 of 3 needed; readings without enough: 0, 8
+3. result 1: scale: natural log of each value; a difference of logs, turned back (exp), is a ratio
+4. result 1: subjects left out for want of a value: 0
+5. result 1: one value per holder (mean), number of holders by side: side A: 2; side B: 2
+6. result 1: n by side: side A: 2; side B: 2
+7. result 1: mean by side: side A: 3.08847; side B: 3.41712
+8. result 1: n by repeat: repeat 1: 2; repeat 2: 2
+9. result 1: n by start day: start day 1: 4
+10. result 1: allowed for but with one level only in the data, so no term: start day
+11. result 1: difference between the levels of repeat that the model allows for, repeat 2 minus repeat 1 (an estimate, not tested): -0.158863
+12. result 1: adjusted difference, side B minus side A: 0.32865
+13. result 1: 95% interval: -0.228926, 0.886226
+14. result 1: t: 7.48937
+15. result 1: df: 1
+16. result 1: p: 0.0845033
+17. result 1: geometric mean by side: side A: 21.9435; side B: 30.4815
+18. result 1: ratio (adjusted), side B to side A: 1.38909
+19. result 1: 95% interval of the ratio: 0.795387, 2.42596
+20. result 1: check on the values as they are, not the result (Statistics policy 9.2): adjusted difference, side B minus side A: 8.79917
+21. result 1: check on the values as they are: p: 0.126779
+22. also 1 (secondary): test: One value per plate, then the additive model: the sides compared, allowing for the repeat of the experiment and the start day (no interaction)
+23. also 1 (secondary): one value per holder (mean), number of holders by side: side A: 2; side B: 2
+24. also 1 (secondary): n by side: side A: 2; side B: 2
+25. also 1 (secondary): mean by side: side A: 9.8025; side B: 13.07
+26. also 1 (secondary): n by repeat: repeat 1: 2; repeat 2: 2
+27. also 1 (secondary): n by start day: start day 1: 4
+28. also 1 (secondary): allowed for but with one level only in the data, so no term: start day
+29. also 1 (secondary): difference between the levels of repeat that the model allows for, repeat 2 minus repeat 1 (an estimate, not tested): -0.3625
+30. also 1 (secondary): adjusted difference, side B minus side A: 3.2675
+31. also 1 (secondary): 95% interval: 2.21924, 4.31576
+32. also 1 (secondary): t: 39.6061
+33. also 1 (secondary): df: 1
+34. also 1 (secondary): p, not corrected: 0.0160704
+35. secondary results (also 1), Holm-adjusted p among themselves (1); supporting only, never a finding on their own: 0.0160704
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1).
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above, one value per holder first. 
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 0.9 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A 2 plates of 2, side B 2 plates of 2; the smallest difference that would matter +0.215111 (a natural-log ratio; exp of it is the ratio); SD 0.211824; share of the variation between plates 0.2 (a default); share of the variation that lies between the levels of what is allowed for (repeat, start day) 0.2 in all (a default, not the trialist's; see THE DATASET). Sizes of differences are as marked; the SD is that of the natural-log values. Everything else as stated under THE DATASET.
+P1. Power at the smallest difference that would matter (+0.215111 (a natural-log ratio; exp of it is the ratio)): 9.4%. In plain words: a study like this would find it about 1 time in 10, so it would miss it more often than find it.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): 5.2%
+P3. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 0.158868: 12.1%; SD 0.317737: 7.1%
+P4. Power if the share of the variation between plates is lower or higher (the cautious range around the default): 0.05: 11.3%; 0.5: 8.2%
+P5. Power if the share of each reading that is technical noise is lower or higher than the default 0.2 (no measured source): 0.05: 8.9%; 0.5: 10.8%
+P6. Power if the SD stated is that of single wells, not of pooled readings: pooled readings then vary less (SD 0.122, the SD over the square root of 3). OPTIMISTIC: it takes the error of measuring to be nil, and that error does not shrink by pooling (Kendziorski and others 2005): 8.9%, about 1 time in 10
+P7. Power if what is allowed for matters not at all, or twice as much as assumed (its share of the variation; the total spread stays the same): 0: 8.7%; 0.4: 10.5%
+P8. Power curve (size of the difference (a natural-log ratio; exp of it is the ratio): power): +0.0537778: 3.3%; +0.107556: 5.5%; +0.161334: 7.8%; +0.215111: 9.4%; +0.268889: 11.3%; +0.322667: 14.2%; +0.430223: 18.7%; +0.645334: 27.5%; +0.860446: 36.2%; +1.29067: 53.4%; +1.72089: 68.5%
+P9. Smallest difference found in 80 of 100 studies like this one (8 times in 10): larger than +1.72089 (a natural-log ratio; exp of it is the ratio), the largest size tried
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Cells in culture
+- The study uses 24 wells.
+- Half the plates will get compound X, in DMSO.
+- The others will get the same DMSO, without compound X.
+- You will measure gene expression (qPCR) and cytokine in the medium (ELISA) once, at the end of 2 days.
+- Does compound X change gene expression (qPCR) in wells,
+- either way?
+- Gene expression (qPCR) comes first. Also shown: cytokine in the medium (ELISA).
+- Gene expression (qPCR) is always above zero, so the change is given as a percentage (for example 10% higher).
+- The readings are pooled inside each plate, and the wells in a plate share compound X, so each plate counts as one. You will have 2 plates with compound X and 2 without.
+- Tally picks at random which plates get compound X.
+- The person measuring sees only a code for each, until the end.
+- The result will apply to the 24 wells from a donor of unrecorded sex (all that are available).
+- It can show only a change larger than +1.72089 (a natural-log ratio; exp of it is the ratio), the largest size tried in gene expression (qpcr), 8 times in 10 (P9 above, from the same simulation).
+Main result: Gene expression (qPCR) (fold change)
+Sides in the dataset:
+- side A: without compound X (in the dataset: 4 rows, 2 values of the column "holder", 2 rows each)
+- side B: compound X (in the dataset: 4 rows, 2 values of the column "holder", 2 rows each)
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Gene expression (qPCR)
+- also 1: Cytokine in the medium (ELISA)
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 8 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between plates: 0.2 (a default).
+- Several results for each one: 2, each in its own column.
+- On the log scale: the typical value 25 taken as the geometric mean; the SD of the natural-log values 0.2118, (ln 35 - ln 15) / 4; the smallest difference 6 as the ratio (typical + smallest) / typical = 1.24.
+- Each row is one pooled reading; each plate gives 2.
+- The made-up effect: side B +0.215111 against side A (natural-log ratio).
+- Each of repeat, start day has two levels and a made-up effect: 0.1 of the variation lies between its levels, so level 2 is 0.632 SDs above level 1 (A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source).
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the effect of what was given is the same at every level.
+- Here a holder is a plate: every line that says "holder" means one plate.
+- Each reading is taken 3 times at one go. A fifth of the part of a reading that is the well's own is technical noise, new for each repeat, and each repeat fails (a blank) with chance 0.05: DEFAULTS OF THIS TESTER, NOT THE TRIALIST'S, with no measured source (both reviewers). The analysis averages the valid ones within each well and needs at least 2.
+- Several results: result 1, also 1. Only the main result's numbers come from the trialist; each of the others is made with the tester's illustrative numbers for its kind and the same standardised effect as the main result (1.02 SDs; for a yes or no, SDs of the hidden bell-shaped value), in the direction of the question; a time takes its illustrative smallest difference instead, as it has no spread; two results of one well are linked with correlation 0.5 between readings taken at the same time (when one result is allowed for its start value and another is not, the values the analysis uses correlate somewhat less, about 0.75 x r / sqrt(1 - rho + rho^2); for a count less again, as its own noise is not bell-shaped; times are made independently): A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, ILLUSTRATION ONLY.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	holder	repeat	start day	result 1 r1	result 1 r2	result 1 r3	also 1
+S001	side A	H01	repeat 1	start day 1	24.14	23.49	22.02	11.24
+S002	side A	H01	repeat 1	start day 1	22.28	23.55	24.06	8.81
+S003	side A	H02	repeat 2	start day 1	24.44	24.8	24.18	10.57
+S004	side A	H02	repeat 2	start day 1	16.17	16.92	19.72	8.59
+S005	side B	H03	repeat 1	start day 1	36.13	35.71	33.46	13.93
+S006	side B	H03	repeat 1	start day 1	34.26	34.8	28.63	12.49
+S007	side B	H04	repeat 2	start day 1	23.76	22.42	23.48	12.74
+S008	side B	H04	repeat 2	start day 1	36.48	27.75	34.48	13.12
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+11. <agree or disagree>; your value; how you computed it (function and options)
+12. <agree or disagree>; your value; how you computed it (function and options)
+13. <agree or disagree>; your value; how you computed it (function and options)
+14. <agree or disagree>; your value; how you computed it (function and options)
+15. <agree or disagree>; your value; how you computed it (function and options)
+16. <agree or disagree>; your value; how you computed it (function and options)
+17. <agree or disagree>; your value; how you computed it (function and options)
+18. <agree or disagree>; your value; how you computed it (function and options)
+19. <agree or disagree>; your value; how you computed it (function and options)
+20. <agree or disagree>; your value; how you computed it (function and options)
+21. <agree or disagree>; your value; how you computed it (function and options)
+22. <agree or disagree>; your value; how you computed it (function and options)
+23. <agree or disagree>; your value; how you computed it (function and options)
+24. <agree or disagree>; your value; how you computed it (function and options)
+25. <agree or disagree>; your value; how you computed it (function and options)
+26. <agree or disagree>; your value; how you computed it (function and options)
+27. <agree or disagree>; your value; how you computed it (function and options)
+28. <agree or disagree>; your value; how you computed it (function and options)
+29. <agree or disagree>; your value; how you computed it (function and options)
+30. <agree or disagree>; your value; how you computed it (function and options)
+31. <agree or disagree>; your value; how you computed it (function and options)
+32. <agree or disagree>; your value; how you computed it (function and options)
+33. <agree or disagree>; your value; how you computed it (function and options)
+34. <agree or disagree>; your value; how you computed it (function and options)
+35. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P9; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

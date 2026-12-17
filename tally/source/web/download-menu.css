@@ -1,0 +1,20 @@
+/* Tally's Download control (download-menu.js), drawn to the figures team's still (figure-editor-trial/menu-design-2026-11-19/
+   07-download-menu.png): a soft button with a small caret, a rounded menu under its right edge, the pointed-at type in soft
+   blue. Colours come from the page's own tokens, with plain fallbacks for a page that has none.
+   MIT License, Copyright (c) 2026 Daniel Brady. */
+.dlm { position: relative; display: inline-block; vertical-align: middle; }
+#shell .dlm-btn, .dlm-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--hover, #eef2f6); color: var(--ink, #1d2530); border: 0; }
+.dlm-btn:hover { filter: brightness(.97); }
+.dlm-i { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid currentColor; transition: transform .12s; }
+.dlm-btn[aria-expanded="true"] .dlm-i { transform: rotate(180deg); }
+.dlm-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 50; min-width: 100%; width: max-content; max-width: 280px; padding: 6px;
+  background: var(--bg, #fff); color: var(--ink, #1d2530); border: 1px solid var(--hair, #e3e8ee); border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(29, 37, 48, .14); }
+.dlm-menu[hidden] { display: none; }
+.dlm-item { display: block; width: 100%; min-width: 150px; text-align: left; padding: 8px 14px; border: 0; border-radius: 8px;
+  background: transparent; color: inherit; font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap; }
+.dlm-item:hover, .dlm-item:focus-visible { background: var(--accent-soft, #e8f0f8); color: var(--accent, #2f5f8a); font-weight: 600; outline: none; }
+.dlm-item:focus-visible { box-shadow: inset 0 0 0 2px var(--accent, #2f5f8a); }
+@media print { .dlm { display: none; } }
+.dlm-start .dlm-menu { left: 0; right: auto; }
+.dlm-up .dlm-menu { top: auto; bottom: calc(100% + 8px); }

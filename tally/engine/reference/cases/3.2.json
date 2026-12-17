@@ -1,0 +1,39 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"3.2","name":"One-way ANOVA"},
+ "cases": [
+  {"id":"anova","method":"anova","data":{"storedIn":"engine/results/test/refs-basic.json","at":"/anova"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/results/test/refs-basic.json","at":"/anova"},"test":{"file":"engine/results/test/basic.test.mjs","line":33},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":11.94361677744671,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.0013978082188894018,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"pairs.0.diff","value":1.3833333333333337,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"pairs.0.p","value":0.003557347049165105,"tolerance":{"asTested":0.000001}},
+    {"name":"pairs.0.ci.0","value":0.4941102940723652,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"pairs.0.ci.1","value":2.2725563725943023,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"pairs.1.diff","value":-0.07499999999999929,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"pairs.1.p","value":0.9775553796621553,"tolerance":{"asTested":0.000001}},
+    {"name":"pairs.1.ci.0","value":-1.0601021074422565,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"pairs.1.ci.1","value":0.9101021074422581,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"pairs.2.diff","value":-1.458333333333333,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"pairs.2.p","value":0.0038556370586499966,"tolerance":{"asTested":0.000001}},
+    {"name":"pairs.2.ci.0","value":-2.406248278185091,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"pairs.2.ci.1","value":-0.5104183884815751,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"eta2","value":0.6656192519926425,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"omega2","value":0.5933552463977035,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"welchF","value":10.897798485260715,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"welchP","value":0.005645355595697148,"tolerance":{"rel":1e-7,"relFloor":1}}
+   ]},
+  {"id":"cases.227","method":"anova","data":{"storedIn":"tests/refs.json","at":"/cases/227/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/227"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":23.12340695072841,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.000001040324363771296,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.230","method":"anova","data":{"storedIn":"tests/refs.json","at":"/cases/230/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/230"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":3.6357515855585474,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.041115935204358516,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"G1.anova.1","method":"anova","data":{"storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/8/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/8"},"test":{"file":"engine/lm/test/wrappers.test.mjs","line":25},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"F","value":12.951019184261476,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.0003274088249570055,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

@@ -1,0 +1,5 @@
+{
+ "o_sex": { "tap": ["[data-opt=both]"] },
+ "q_sex": { "tap": ["[data-opt=yes]"], "note": "Job 2c: sex is a second thing studied, and on the numbers screen females are said to vary more." },
+ "__visit": ["q_sex"]
+}

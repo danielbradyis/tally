@@ -1,0 +1,5 @@
+Test: Linear mixed model (ANCOVA form): end body weight ~ diet + sex + start body weight + random intercept for cage, diet effect tested with Kenward-Roger (or Satterthwaite) degrees of freedom; equivalently, ANCOVA on the 12 cage means (end mean ~ diet + sex + start mean).
+Reason: Diet was randomised to cages and the cage shares one portion, so the cage (n = 6 per arm) is the experimental unit; the mouse is a repeated observation within it, and the start weight and sex (both fixed) are adjusted for as prespecified.
+Assumptions: Independent cages; normal residuals and normal cage effects with equal variance in both arms; a linear, common slope of end on start weight in both arms; no diet by sex interaction assumed in the main model.
+Would you first ask the trialist anything? Are cages single-sex (the data show each cage is one sex), so sex is a cage-level factor that uses a cage degree of freedom?
+Confidence: high

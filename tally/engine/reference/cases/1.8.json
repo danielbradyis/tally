@@ -1,0 +1,142 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"1.8","name":"D'Agostino, Anderson-Darling, Lilliefors"},
+ "cases": [
+  {"id":"cases.normal8","method":"cases.normal8","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/normal8/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/normal8"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":0.160325342962219,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":0.1603253429622189,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":0.914516684719204,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"adLog.A2","value":0.152950027107646,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"adLog.p","value":0.928833991767479,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.122334984462541,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.12233498446254143,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillieLog.D","value":0.120957015171825,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.normal30","method":"cases.normal30","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/normal30/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/normal30"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":0.95338068010825,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":0.9533806801082498,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_scipy.A2","value":0.9533806801082534,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":0.0138291046551361,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"ad_statsmodels.p","value":0.01382910465513609,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"adLog.A2","value":0.670820681564663,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"adLog.p","value":0.071898796451307,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.170200361436011,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.17020036143601114,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie.p","value":0.0265742308607724,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_statsmodels.pApprox","value":0.026574230860771632,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_sim.p","value":0.025734,"tolerance":{"rel":0.15,"abs":0.00045373119795755727}},
+    {"name":"lillieLog.D","value":0.145991924423342,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.normal150","method":"cases.normal150","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/normal150/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/normal150"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":0.664451706268466,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":0.664451706268494,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":0.0812109572516194,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"ad_statsmodels.p","value":0.08121095725160622,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.0572646254199221,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.057264625419922055,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.skew20","method":"cases.skew20","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/skew20/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/skew20"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":0.817130623391773,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":0.8171306233917797,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":0.0284683232468497,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"ad_statsmodels.p","value":0.02846832324684848,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"adLog.A2","value":0.46291750008259,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"adLog.p","value":0.229850317221386,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.194399819238769,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.19439981923876914,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie.p","value":0.0460715948762603,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_statsmodels.pApprox","value":0.04607159487626015,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_sim.p","value":0.044565,"tolerance":{"rel":0.15,"abs":0.0005970929575870075}},
+    {"name":"lillieLog.D","value":0.165157817689163,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.skew60","method":"cases.skew60","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/skew60/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/skew60"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":3.73475973085409,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":3.7347597308533125,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_scipy.A2","value":3.734759730854101,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":1.97717778942708e-9,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"ad_statsmodels.p","value":1.977177789435802e-9,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"adLog.A2","value":0.253973906593814,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"adLog.p","value":0.720455722350542,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.193873510453011,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.19387351045301127,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie.p","value":0.00000669681698441296,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_statsmodels.pApprox","value":0.000006696816984412868,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillieLog.D","value":0.0656720753126748,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.heavy40","method":"cases.heavy40","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/heavy40/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/heavy40"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":0.245949831902657,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":0.2459498319026494,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":0.741675035694147,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"ad_statsmodels.p","value":0.7416750356941706,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.0779474326463997,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.uniform25","method":"cases.uniform25","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/uniform25/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/uniform25"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":0.498455623841405,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":0.49845562384140507,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":0.1914445792297,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"ad_statsmodels.p","value":0.19144457922970004,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"adLog.A2","value":0.976712610022485,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"adLog.p","value":0.0116697945647868,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.146071344643989,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.1460713446439893,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillieLog.D","value":0.176282756189313,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.bimodal120","method":"cases.bimodal120","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/bimodal120/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/bimodal120"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":4.47220680735006,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":4.472206807350062,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":3.68229993073162e-11,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"ad_statsmodels.p","value":3.6822999307316184e-11,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.144060540698827,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.1440605406988268,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie.p","value":0.00000202914161558039,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_statsmodels.pApprox","value":0.000002029141615580392,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"cases.ties12","method":"cases.ties12","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/ties12/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/ties12"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":0.48518334676276,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":0.183014059485964,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"ad_statsmodels.p","value":0.18301405948596353,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"adLog.A2","value":0.254822121286225,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"adLog.p","value":0.66195246762227,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.16879810136877,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.16879810136877021,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillieLog.D","value":0.155091333614972,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.small5","method":"cases.small5","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/small5/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/small5"},"test":{"file":"engine/results/test/normality.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lillie.D","value":0.352731060868082,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.3527310608680824,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie.p","value":0.04113438667554,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_statsmodels.pApprox","value":0.04113438667553999,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_sim.p","value":0.0373875,"tolerance":{"rel":0.15,"abs":0.0005469003565550126}},
+    {"name":"lillieLog.D","value":0.255432560221015,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.mild50","method":"cases.mild50","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/mild50/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/mild50"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":0.452178215987182,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":0.4521782159871819,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad.p","value":0.262070690150964,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"ad_statsmodels.p","value":0.26207069015096396,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"adLog.A2","value":0.563343563750593,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"adLog.p","value":0.137633129474412,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"lillie.D","value":0.119703382377152,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.11970338237715178,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie.p","value":0.0707345478892348,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_statsmodels.pApprox","value":0.07073454788923572,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lillie_sim.p","value":0.069418,"tolerance":{"rel":0.15,"abs":0.0007452140632060025}},
+    {"name":"lillieLog.D","value":0.0703907469246243,"tolerance":{"rel":1e-9,"abs":0}}
+   ]},
+  {"id":"cases.extreme300","method":"cases.extreme300","data":{"storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/extreme300/x"},"reference":{"kind":"R","tool":"R, nortest, NumPy, SciPy, statsmodels","version":"R 4.3.3, nortest 1.0.4, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0","call":"tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"nortest\":\"1.0.4\",\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"} | Rscript make_refs_1.8.R; python3 make_refs_1.8.py","storedIn":"docs/jobs/partly-finish/a/refs-1.8.json","at":"/cases/extreme300"},"test":{"file":"engine/results/test/normality.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ad.A2","value":39.9979484675293,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"ad_statsmodels.A2","value":39.99794846752934,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie.D","value":0.282355746392679,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"lillie_statsmodels.D","value":0.2823557463926792,"tolerance":{"rel":1e-9,"abs":0}}
+   ]}
+ ]}

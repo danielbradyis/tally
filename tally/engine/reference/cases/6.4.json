@@ -1,0 +1,170 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"6.4","name":"Probability of superiority"},
+ "cases": [
+  {"id":"continuous_5_5","method":"continuous_5_5","data":{"storedIn":"engine/results/test/refs-superiority.json","at":"/continuous_5_5"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority.json","at":"/continuous_5_5"},"test":{"file":"engine/results/test/superiority.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bm_t.0","value":0.02648293458303319,"tolerance":{"abs":1e-8}},
+    {"name":"bm_t.1","value":1.253517065416967,"tolerance":{"abs":1e-8}},
+    {"name":"df","value":4.257796257796258,"tolerance":{"abs":1e-8}},
+    {"name":"se","value":0.22627416997969527,"tolerance":{"abs":1e-8}},
+    {"name":"se_delong","value":0.2262741699796952,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.0","value":0.11032061575341111,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.1","value":0.9622467238535819,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.0","value":0.3004276888420389,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.1","value":0.8754770841908444,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"continuous_8_12","method":"continuous_8_12","data":{"storedIn":"engine/results/test/refs-superiority.json","at":"/continuous_8_12"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority.json","at":"/continuous_8_12"},"test":{"file":"engine/results/test/superiority.test.mjs","line":23},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":0.71875,"tolerance":{"abs":1e-12}},
+    {"name":"bm_t.0","value":0.4597590504999,"tolerance":{"abs":1e-8}},
+    {"name":"bm_t.1","value":0.9777409495000999,"tolerance":{"abs":1e-8}},
+    {"name":"df","value":13.762529406465056,"tolerance":{"abs":1e-8}},
+    {"name":"se","value":0.12055825907489223,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.0","value":0.4150997893930496,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.1","value":0.901983604910509,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.0","value":0.4553805597324093,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.1","value":0.8801890418104249,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"ties_five_point","method":"ties_five_point","data":{"storedIn":"engine/results/test/refs-superiority.json","at":"/ties_five_point"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority.json","at":"/ties_five_point"},"test":{"file":"engine/results/test/superiority.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bm_t.0","value":0.23734883140818536,"tolerance":{"abs":1e-8}},
+    {"name":"bm_t.1","value":0.7626511685918147,"tolerance":{"abs":1e-8}},
+    {"name":"df","value":19.98760391014416,"tolerance":{"abs":1e-8}},
+    {"name":"se","value":0.12590859456886783,"tolerance":{"abs":1e-8}},
+    {"name":"se_delong","value":0.12590859456886777,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.0","value":0.2591090036484482,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.1","value":0.7408909963515518,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.0","value":0.2814540080925597,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.1","value":0.7185459919074403,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"ties_poisson","method":"ties_poisson","data":{"storedIn":"engine/results/test/refs-superiority.json","at":"/ties_poisson"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority.json","at":"/ties_poisson"},"test":{"file":"engine/results/test/superiority.test.mjs","line":23},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":0.8428571428571429,"tolerance":{"abs":1e-12}},
+    {"name":"estimate (2)","value":0.8428571428571429,"tolerance":{"abs":1e-12}},
+    {"name":"bm_t.0","value":0.6671635646084373,"tolerance":{"abs":1e-8}},
+    {"name":"bm_t.1","value":1.0185507211058484,"tolerance":{"abs":1e-8}},
+    {"name":"df","value":12.946854750539988,"tolerance":{"abs":1e-8}},
+    {"name":"se","value":0.08129180542198454,"tolerance":{"abs":1e-8}},
+    {"name":"se_delong","value":0.08129180542198453,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.0","value":0.5873793267926183,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.1","value":0.952850841837403,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.0","value":0.5823562371674106,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.1","value":0.9489662650307638,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"ties_30_30","method":"ties_30_30","data":{"storedIn":"engine/results/test/refs-superiority.json","at":"/ties_30_30"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority.json","at":"/ties_30_30"},"test":{"file":"engine/results/test/superiority.test.mjs","line":23},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":0.5872222222222222,"tolerance":{"abs":1e-12}},
+    {"name":"bm_t.0","value":0.4387348219649204,"tolerance":{"abs":1e-8}},
+    {"name":"bm_t.1","value":0.735709622479524,"tolerance":{"abs":1e-8}},
+    {"name":"df","value":50.330639615656715,"tolerance":{"abs":1e-8}},
+    {"name":"se","value":0.07393935706222803,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.0","value":0.4353397795220264,"tolerance":{"abs":1e-8}},
+    {"name":"bm_logit.1","value":0.7241387956613298,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.0","value":0.44116073644409776,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.1","value":0.7171725891804684,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"separated","method":"separated","data":{"storedIn":"engine/results/test/refs-superiority.json","at":"/separated"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority.json","at":"/separated"},"test":{"file":"engine/results/test/superiority.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe_5.0","value":0.6654547706070858,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"separated_low","method":"separated_low","data":{"storedIn":"engine/results/test/refs-superiority.json","at":"/separated_low"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority.json","at":"/separated_low"},"test":{"file":"engine/results/test/superiority.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe_5.1","value":0.38847676920354507,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"all_equal","method":"all_equal","data":{"storedIn":"engine/results/test/refs-superiority.json","at":"/all_equal"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority.json","at":"/all_equal"},"test":{"file":"engine/results/test/superiority.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe_5.0","value":0.16686432682419472,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5.1","value":0.8331356731758053,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"continuous_5_5 (2)","method":"continuous_5_5","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/continuous_5_5"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/continuous_5_5"},"test":{"file":"engine/results/test/superiority.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kappa","value":1.5347690139604524,"tolerance":{"abs":1e-8}},
+    {"name":"df","value":4.257796257796257,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.0","value":0.17227368739044507,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.1","value":0.935060776018559,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.23115475222984802,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.908873670267486,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"continuous_8_12 (2)","method":"continuous_8_12","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/continuous_8_12"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/continuous_8_12"},"test":{"file":"engine/results/test/superiority.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kappa","value":1.0241969136602231,"tolerance":{"abs":1e-8}},
+    {"name":"df","value":13.76252940646505,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.0","value":0.4287703310584076,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.1","value":0.8903683819298649,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.47806835529400105,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.870999233401716,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"ties_five_point (2)","method":"ties_five_point","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/ties_five_point"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/ties_five_point"},"test":{"file":"engine/results/test/superiority.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"df","value":19.987603910144156,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.0","value":0.27065959291271907,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.1","value":0.729340407087281,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.3027820610793957,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.6972179389206044,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"ties_poisson (2)","method":"ties_poisson","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/ties_poisson"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/ties_poisson"},"test":{"file":"engine/results/test/superiority.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"df","value":12.946854750539986,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.0","value":0.5527999256135807,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.1","value":0.9539785980658304,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.6105507355611657,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.9436334801241557,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"ties_30_30 (2)","method":"ties_30_30","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/ties_30_30"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/ties_30_30"},"test":{"file":"engine/results/test/superiority.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kappa","value":1.0047950153804845,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.0","value":0.4373745811645438,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.1","value":0.7201781223808718,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.4614401437905781,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.7008076425940248,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"separated (2)","method":"separated","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/separated"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/separated"},"test":{"file":"engine/results/test/superiority.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"level90.0","value":0.7428457179727299,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"separated_low (2)","method":"separated_low","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/separated_low"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/separated_low"},"test":{"file":"engine/results/test/superiority.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe_5_bm.1","value":0.3884767692035452,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.3056241189858208,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"all_equal (2)","method":"all_equal","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/all_equal"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/all_equal"},"test":{"file":"engine/results/test/superiority.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"newcombe_5_bm.0","value":0.1668643268241947,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.19878717587270084,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.8012128241272992,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"near_ceiling_10_10","method":"near_ceiling_10_10","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/near_ceiling_10_10"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/near_ceiling_10_10"},"test":{"file":"engine/results/test/superiority.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"df","value":14.815999422403522,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.0","value":0.6667628624749273,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.1","value":0.9870390979128991,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.7275471676972602,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.9832811950572505,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"near_floor_12_6","method":"near_floor_12_6","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/near_floor_12_6"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/near_floor_12_6"},"test":{"file":"engine/results/test/superiority.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":0.10416666666666667,"tolerance":{"abs":1e-12}},
+    {"name":"df","value":7.834302325581397,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.0","value":0.019304808240695356,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.1","value":0.4449160322655384,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.02552905210439939,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.3693519490759988,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"sd_ratio_3_5_15","method":"sd_ratio_3_5_15","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/sd_ratio_3_5_15"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/sd_ratio_3_5_15"},"test":{"file":"engine/results/test/superiority.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":0.6933333333333334,"tolerance":{"abs":1e-12}},
+    {"name":"kappa","value":2.007886082368281,"tolerance":{"abs":1e-8}},
+    {"name":"df","value":4.2347075596361,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.0","value":0.22077212268006774,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.1","value":0.9428968590042246,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.2888359358745441,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.9204546496005382,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"one_group_constant","method":"one_group_constant","data":{"storedIn":"engine/results/test/refs-superiority-py.json","at":"/one_group_constant"},"reference":{"kind":"R","tool":"R, brunnermunzel, pROC, SciPy","version":"brunnermunzel 2.0, pROC 1.19.1","call":"Probability-of-superiority interval (superiority.mjs) against R: brunnermunzel 2.0 (Brunner-Munzel t interval and df), pROC 1.19.1 (DeLong standard error), and an independent R logit step and Newcombe (2006) method 5 (test/make_refs_superiority.R, synthetic seeded data). Tolerance 1e-8 absolute (estimate 1e-12). Default 'newcombe_5_bm' against test/make_refs_superiority.py (rank-form Brunner-Munze","storedIn":"engine/results/test/refs-superiority-py.json","at":"/one_group_constant"},"test":{"file":"engine/results/test/superiority.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kappa","value":1.218905472636816,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.0","value":0.287974189663556,"tolerance":{"abs":1e-8}},
+    {"name":"newcombe_5_bm.1","value":0.9527253095654915,"tolerance":{"abs":1e-8}},
+    {"name":"level90.0","value":0.3620884734950461,"tolerance":{"abs":1e-8}},
+    {"name":"level90.1","value":0.9353993190884701,"tolerance":{"abs":1e-8}}
+   ]}
+ ]}

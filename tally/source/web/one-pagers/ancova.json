@@ -1,0 +1,332 @@
+{
+ "id": "ancova",
+ "test": "Analysis of covariance (ANCOVA): the end value allowing for the start value",
+ "family": "parametric",
+ "for": "Do the groups differ in their end values once each one's start value is allowed for?",
+ "plain": "Compares the groups' end values as if every one had started at the same value. One that starts high tends to end high; allowing for that takes out noise, so a real difference is easier to see than with the end values alone, and fairer than comparing changes when the start values differ.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-groups",
+   "title": "Each group roughly bell-shaped, or large",
+   "plain": "Each group's values look like they came from a bell shape. With larger groups this matters less, because averages of many values are close to bell-shaped anyway."
+  },
+  {
+   "id": "equal-spread",
+   "title": "Groups equally variable",
+   "plain": "Every group spreads out by about the same amount. Welch's versions of the tests do not need this."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  },
+  {
+   "id": "same-slope",
+   "title": "The same slope in every group",
+   "plain": "Within each group, one that starts higher ends higher by about the same amount. If not, the difference between the groups changes with the start value, and one number cannot describe it."
+  }
+ ],
+ "notFor": "Not when the treatment could have changed the start value, or when the slope on the start value differs between groups. Not for comparing changes (end minus start) as well; the model already allows for the start.",
+ "example": {
+  "title": "Final body weight of mice by shipment, allowing for weight on arrival",
+  "question": "Does the body weight of outbred mice at the end of the study differ between three shipments, once each mouse's weight on arrival is allowed for?",
+  "source": "Parker et al., Nature Genetics 48:919 (2016); Dryad doi:10.5061/dryad.2rs41. CC0.",
+  "licence": "CC0",
+  "rows": "Male mice of the shipments (rounds) SW1, SW2 and SW3 with both weights, not flagged discard or mixup; the first mouse listed in each cage of four, so no two share a cage (34 cages). Final is the weighing at sacrifice.",
+  "dataSha": "2517b4e16f1a3dc32d1e3c3492dd661f37589db2207b82f1409640df8b39b915"
+ },
+ "result": {
+  "words": "Allowing for the weight on arrival, final weight did not differ significantly between the groups (F(2, 30) = 1.88, P = 0.17). Final weight did not differ significantly between the SW2 and SW1 groups (adjusted mean difference, SW2 minus SW1: 1.1 g, 95% CI −3.1 to 5.2 g; Hedges’ g = 0.19, 95% CI −0.57 to 0.96; t(30) = 0.52, Holm-adjusted P = 0.61). Final weight did not differ significantly between the SW3 and SW1 groups (adjusted mean difference, SW3 minus SW1: 3.4 g, 95% CI −0.2 to 7.0 g; Hedges’ g = 0.62, 95% CI −0.06 to 1.31; t(30) = 1.91, Holm-adjusted P = 0.13). Hedges’ g is each adjusted difference divided by the pooled within-group SD of final weight, which is not adjusted for the covariates; its 95% CI is approximate and, like that of the difference, is not adjusted for multiple comparisons.",
+  "head": [
+   "Shipment",
+   "n",
+   "Mean weight on arrival (g)",
+   "Mean (g)",
+   "SD (g)",
+   "Adjusted mean (95% CI) (g)"
+  ],
+  "rows": [
+   [
+    "SW1",
+    "11",
+    "22.8",
+    "36.6",
+    "3.5",
+    "37.7 (35.1 to 40.4)"
+   ],
+   [
+    "SW2",
+    "11",
+    "26.9",
+    "41.6",
+    "6.5",
+    "38.8 (35.9 to 41.7)"
+   ],
+   [
+    "SW3",
+    "12",
+    "22.4",
+    "39.6",
+    "5.4",
+    "41.1 (38.5 to 43.7)"
+   ],
+   [
+    "Term",
+    "df",
+    "F",
+    "P"
+   ],
+   [
+    "Shipment",
+    "2",
+    "1.88",
+    "0.1695"
+   ],
+   [
+    "Weight on arrival",
+    "1",
+    "18.35",
+    "< 0.001"
+   ],
+   [
+    "Residual",
+    "30",
+    "",
+    ""
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "ancova",
+   "scale": "raw",
+   "levels": [
+    "SW1",
+    "SW2",
+    "SW3"
+   ],
+   "groups": [
+    {
+     "name": "SW1",
+     "n": 11,
+     "mean": 36.61818181818182,
+     "sd": 3.495945703759766,
+     "median": 36.6
+    },
+    {
+     "name": "SW2",
+     "n": 11,
+     "mean": 41.57272727272727,
+     "sd": 6.5362207595966195,
+     "median": 42.7
+    },
+    {
+     "name": "SW3",
+     "n": 12,
+     "mean": 39.59166666666666,
+     "sd": 5.390978715887454,
+     "median": 39.85
+    }
+   ],
+   "adjustedMeans": {
+    "at": "covariates_at_mean",
+    "weights": "equal",
+    "rows": [
+     {
+      "name": "SW1",
+      "estimate": 37.733679924119016,
+      "se": 1.304629698293678
+     },
+     {
+      "name": "SW2",
+      "estimate": 38.78721946465795,
+      "se": 1.4342698077462739
+     },
+     {
+      "name": "SW3",
+      "estimate": 41.1225088936211,
+      "se": 1.275060214751922
+     }
+    ]
+   },
+   "test": {
+    "statistic": "F",
+    "value": 1.8841863339557086,
+    "df": [
+     2,
+     30
+    ],
+    "sided": null,
+    "alpha": 0.05,
+    "p": 0.16949888281403186,
+    "shown": "0.17",
+    "belowFloor": false
+   },
+   "effect": {
+    "kind": "difference",
+    "level": 0.95,
+    "method": "adjusted_means_contrast",
+    "family": {
+     "adjustment": "holm",
+     "size": 2,
+     "rule": "each_against_control",
+     "control": "SW1"
+    },
+    "contrasts": [
+     {
+      "estimate": 1.0535395405389427,
+      "se": 2.02432573771079,
+      "t": 0.5204397300853066,
+      "df": 30,
+      "p": 0.606577117168614,
+      "shown": "0.61",
+      "belowFloor": false,
+      "pHolm": 0.606577117168614,
+      "pHolmShown": "0.61",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 3.3888289695020943,
+      "se": 1.772482201512589,
+      "t": 1.9119114237706636,
+      "df": 30,
+      "p": 0.06548015658630611,
+      "shown": "0.065",
+      "belowFloor": false,
+      "pHolm": 0.13096031317261222,
+      "pHolmShown": "0.13",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "model": {
+    "terms": [
+     "group",
+     "start"
+    ],
+    "coding": "treatment",
+    "type": 2,
+    "rows": [
+     {
+      "term": "group",
+      "df": 2,
+      "ss": 67.74262433398826,
+      "F": 1.8841863339557086,
+      "p": 0.16949888281403186,
+      "shown": "0.17"
+     },
+     {
+      "term": "start",
+      "df": 1,
+      "ss": 329.82858238218046,
+      "F": 18.347636029231506,
+      "p": 0.0001743172227122992,
+      "shown": "0.00017"
+     }
+    ],
+    "residualDf": 30,
+    "sigma": 4.239885085324319,
+    "slopes": [
+     {
+      "term": "start",
+      "estimate": 0.9686470666833334,
+      "se": 0.22613902195576926,
+      "scale": "raw"
+     }
+    ]
+   },
+   "checks": [
+    {
+     "id": "homogeneity_of_slopes",
+     "term": "group:start",
+     "statistic": "F",
+     "value": 0.8517828383800033,
+     "df": [
+      2,
+      28
+     ],
+     "p": 0.4374135518968405,
+     "shown": "0.44",
+     "belowFloor": false,
+     "threshold": 0.05,
+     "outcome": "no_clear_difference",
+     "switchesTest": false
+    },
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "model_residuals",
+     "statistic": "W",
+     "value": 0.9757161553955019,
+     "p": 0.6344806546982615,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 34,
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_group",
+     "statistic": "smallest_n",
+     "value": 11,
+     "outcome": "unequal_groups",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     11,
+     11,
+     12
+    ],
+    "total": 34
+   },
+   "covariate": {
+    "name": "start",
+    "scale": "raw",
+    "meanByGroup": [
+     22.845454545454544,
+     26.87272727272727,
+     22.416666666666668
+    ],
+    "overallMean": 23.99705882352941
+   },
+   "blocks": {
+    "used": [],
+    "unused": []
+   },
+   "sensitivity": {
+    "id": "hc3",
+    "basis": "catalogue_3_10",
+    "result": {
+     "covariance": "HC3",
+     "contrasts": [
+      null,
+      null
+     ]
+    },
+    "sameClass": false
+   }
+  }
+ },
+ "report": {
+  "methods": "SW1, SW2 and SW3 were compared by analysis of covariance (ANCOVA) of final weight with weight on arrival as a covariate (Type II sums of squares; adjusted means at the mean weight on arrival), followed by t-tests of each group against SW1 with Holm's correction; the 95% confidence intervals are not adjusted (α = 0.05).",
+  "results": "Allowing for the weight on arrival, final weight did not differ significantly between the groups (F(2, 30) = 1.88, P = 0.17). Final weight did not differ significantly between the SW2 and SW1 groups (adjusted mean difference, SW2 minus SW1: 1.1 g, 95% CI −3.1 to 5.2 g; Hedges’ g = 0.19, 95% CI −0.57 to 0.96; t(30) = 0.52, Holm-adjusted P = 0.61). Final weight did not differ significantly between the SW3 and SW1 groups (adjusted mean difference, SW3 minus SW1: 3.4 g, 95% CI −0.2 to 7.0 g; Hedges’ g = 0.62, 95% CI −0.06 to 1.31; t(30) = 1.91, Holm-adjusted P = 0.13). Hedges’ g is each adjusted difference divided by the pooled within-group SD of final weight, which is not adjusted for the covariates; its 95% CI is approximate and, like that of the difference, is not adjusted for multiple comparisons."
+ },
+ "figure": {
+  "file": "ancova.svg",
+  "legend": "Final weight (g) by group (n = 11 to 12 mice per group). Small marks are single mice; large marks are adjusted means (weight on arrival at its mean, 24.0 g) with bars for their 95% CI.",
+  "svgSha": "e689e4732c57c01de3ac3641e818d0d337ba108ecb245949039742190dc1691e"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

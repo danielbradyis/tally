@@ -1,0 +1,35 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"1.1","name":"Descriptives, geometric mean/SD, CV"},
+ "cases": [
+  {"id":"1.1.harmonic.n10","method":"harmonicMean; Ordinary: n = 10 positive (lognormal, seed 20261124).","data":{"storedIn":"engine/results/test/refs-batch4.json","at":"/cases/0/args"},"reference":{"kind":"R","tool":"R, psych","version":"psych 2.6.9, R 4.3.3","call":"formula n / sum(1/x), asserted equal to psych::harmonic.mean (psych 2.6.9) where all 1/x are finite","storedIn":"engine/results/test/refs-batch4.json","at":"/cases/0"},"test":{"file":"engine/results/test/describe.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"harmonicMean","value":2.06469502341381,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"1.1.harmonic.n25","method":"harmonicMean; Ordinary: n = 25.","data":{"storedIn":"engine/results/test/refs-batch4.json","at":"/cases/1/args"},"reference":{"kind":"R","tool":"R, psych","version":"psych 2.6.9, R 4.3.3","call":"formula n / sum(1/x), asserted equal to psych::harmonic.mean (psych 2.6.9) where all 1/x are finite","storedIn":"engine/results/test/refs-batch4.json","at":"/cases/1"},"test":{"file":"engine/results/test/describe.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"harmonicMean","value":2.24704477310718,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"1.1.harmonic.n5","method":"harmonicMean; Edge n = 5.","data":{"storedIn":"engine/results/test/refs-batch4.json","at":"/cases/2/args"},"reference":{"kind":"R","tool":"R, psych","version":"psych 2.6.9, R 4.3.3","call":"formula n / sum(1/x), asserted equal to psych::harmonic.mean (psych 2.6.9) where all 1/x are finite","storedIn":"engine/results/test/refs-batch4.json","at":"/cases/2"},"test":{"file":"engine/results/test/describe.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"harmonicMean","value":2.72984455527052,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"1.1.weighted.n10","method":"weightedMean; Integer weights 1-5. expandedSD is sd() of the data repeated w times (frequency-weights reading, n-1 on sum(w)); it is NOT the SD of the unexpanded values.","data":{"storedIn":"engine/results/test/refs-batch4.json","at":"/cases/5/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R stats::weighted.mean(x, w); asserted equal to sum(w x)/sum(w) to 1e-13 and to mean(rep(x, w)) for integer weights","storedIn":"engine/results/test/refs-batch4.json","at":"/cases/5"},"test":{"file":"engine/results/test/describe.test.mjs","line":32},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"weightedMean","value":2.9637037037037,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"expandedSD","value":2.46222852177601,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"1.1.weighted.n25","method":"weightedMean; n = 25.","data":{"storedIn":"engine/results/test/refs-batch4.json","at":"/cases/6/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R stats::weighted.mean(x, w); asserted equal to sum(w x)/sum(w) to 1e-13 and to mean(rep(x, w)) for integer weights","storedIn":"engine/results/test/refs-batch4.json","at":"/cases/6"},"test":{"file":"engine/results/test/describe.test.mjs","line":32},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"weightedMean","value":2.67924675324675,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"expandedSD","value":1.38554740422849,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"1.1.weighted.n5","method":"weightedMean; Edge n = 5; weights 1,2,3,1,4.","data":{"storedIn":"engine/results/test/refs-batch4.json","at":"/cases/7/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R stats::weighted.mean(x, w); asserted equal to sum(w x)/sum(w) to 1e-13 and to mean(rep(x, w)) for integer weights","storedIn":"engine/results/test/refs-batch4.json","at":"/cases/7"},"test":{"file":"engine/results/test/describe.test.mjs","line":32},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"weightedMean","value":3.33245454545455,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"expandedSD","value":0.940854437587065,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"1.1.weighted.zeroweight","method":"weightedMean; A weight of 0 drops that value (mean over the rest).","data":{"storedIn":"engine/results/test/refs-batch4.json","at":"/cases/8/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R stats::weighted.mean(x, w); asserted equal to sum(w x)/sum(w) to 1e-13 and to mean(rep(x, w)) for integer weights","storedIn":"engine/results/test/refs-batch4.json","at":"/cases/8"},"test":{"file":"engine/results/test/describe.test.mjs","line":32},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"weightedMean","value":2.97476923076923,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"expandedSD","value":2.51030551619029,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

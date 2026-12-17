@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-seal-sign"
+description = "Enables the seal_sign command without any pre-configured scope."
+commands.allow = ["seal_sign"]
+
+[[permission]]
+identifier = "deny-seal-sign"
+description = "Denies the seal_sign command without any pre-configured scope."
+commands.deny = ["seal_sign"]

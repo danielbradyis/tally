@@ -1,0 +1,69 @@
+Runs per figure: 100000; variant: main {'siteshare_of': 'left', 'order': 'consecutive', 'clip': True}
+/usr/local/lib/python3.13/site-packages/scipy/stats/_axis_nan_policy.py:644: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, axis=axis, **kwds)
+
+P2 4x3 icc .05  Tally 52.8%  (SE 1.58 pp)
+   b_normal_tie_nocc             68.05%  (SE 0.15)  diff +15.25 pp  limit 4.76  DISAGREES
+   c_normal_tie_cc               54.70%  (SE 0.16)  diff  +1.90 pp  limit 4.76  agrees
+   a_exact_perm_absdev           50.14%  (SE 0.16)  diff  -2.66 pp  limit 4.76  agrees
+   a2_exact_perm_2xmin           50.14%  (SE 0.16)  diff  -2.66 pp  limit 4.76  agrees
+   d1_exact_U_ignoring_ties      50.14%  (SE 0.16)  diff  -2.66 pp  limit 4.76  agrees
+   d2_scipy_auto                 54.70%  (SE 0.16)  diff  +1.90 pp  limit 4.76  agrees
+   d3_R_wilcox_default           54.70%  (SE 0.16)  diff  +1.90 pp  limit 4.76  agrees
+   ref_student_t                 70.40%  (SE 0.14)  diff +17.60 pp  limit 4.76  DISAGREES
+   share of runs with tied values: 49.0%
+
+P3 6x2 icc .05  Tally 79.2%  (SE 1.28 pp)
+   b_normal_tie_nocc             77.25%  (SE 0.13)  diff  -1.95 pp  limit 3.87  agrees
+   c_normal_tie_cc               73.92%  (SE 0.14)  diff  -5.28 pp  limit 3.87  DISAGREES
+   a_exact_perm_absdev           77.06%  (SE 0.13)  diff  -2.14 pp  limit 3.87  agrees
+   a2_exact_perm_2xmin           77.06%  (SE 0.13)  diff  -2.14 pp  limit 3.87  agrees
+   d1_exact_U_ignoring_ties      73.91%  (SE 0.14)  diff  -5.30 pp  limit 3.87  DISAGREES
+   d2_scipy_auto                 73.92%  (SE 0.14)  diff  -5.28 pp  limit 3.87  DISAGREES
+   d3_R_wilcox_default           73.92%  (SE 0.14)  diff  -5.28 pp  limit 3.87  DISAGREES
+   ref_student_t                 81.35%  (SE 0.12)  diff  +2.15 pp  limit 3.87  agrees
+   share of runs with tied values: 91.6%
+
+P4 4x3 icc .01  Tally 56.0%  (SE 1.57 pp)
+   b_normal_tie_nocc             70.51%  (SE 0.14)  diff +14.51 pp  limit 4.73  DISAGREES
+   c_normal_tie_cc               57.17%  (SE 0.16)  diff  +1.17 pp  limit 4.73  agrees
+   a_exact_perm_absdev           52.44%  (SE 0.16)  diff  -3.56 pp  limit 4.73  agrees
+   a2_exact_perm_2xmin           52.44%  (SE 0.16)  diff  -3.56 pp  limit 4.73  agrees
+   d1_exact_U_ignoring_ties      52.44%  (SE 0.16)  diff  -3.56 pp  limit 4.73  agrees
+   d2_scipy_auto                 57.17%  (SE 0.16)  diff  +1.17 pp  limit 4.73  agrees
+   d3_R_wilcox_default           57.17%  (SE 0.16)  diff  +1.17 pp  limit 4.73  agrees
+   ref_student_t                 73.08%  (SE 0.14)  diff +17.08 pp  limit 4.73  DISAGREES
+   share of runs with tied values: 49.6%
+
+P5 4x3 icc .20  Tally 45.5%  (SE 1.57 pp)
+   b_normal_tie_nocc             58.95%  (SE 0.16)  diff +13.45 pp  limit 4.75  DISAGREES
+   c_normal_tie_cc               45.39%  (SE 0.16)  diff  -0.11 pp  limit 4.75  agrees
+   a_exact_perm_absdev           41.29%  (SE 0.16)  diff  -4.21 pp  limit 4.75  agrees
+   a2_exact_perm_2xmin           41.29%  (SE 0.16)  diff  -4.21 pp  limit 4.75  agrees
+   d1_exact_U_ignoring_ties      41.29%  (SE 0.16)  diff  -4.21 pp  limit 4.75  agrees
+   d2_scipy_auto                 45.39%  (SE 0.16)  diff  -0.11 pp  limit 4.75  agrees
+   d3_R_wilcox_default           45.39%  (SE 0.16)  diff  -0.11 pp  limit 4.75  agrees
+   ref_student_t                 61.13%  (SE 0.15)  diff +15.63 pp  limit 4.75  DISAGREES
+   share of runs with tied values: 47.3%
+
+P6 within-site, no site effect  Tally 77.1%  (SE 1.33 pp)
+   b_normal_tie_nocc             78.91%  (SE 0.13)  diff  +1.81 pp  limit 4.01  agrees
+   c_normal_tie_cc               77.74%  (SE 0.13)  diff  +0.64 pp  limit 4.01  agrees
+   a_exact_perm_absdev           78.88%  (SE 0.13)  diff  +1.78 pp  limit 4.01  agrees
+   a2_exact_perm_2xmin           78.88%  (SE 0.13)  diff  +1.78 pp  limit 4.01  agrees
+   d1_exact_U_ignoring_ties      76.56%  (SE 0.13)  diff  -0.54 pp  limit 4.01  agrees
+   d2_scipy_auto                 77.74%  (SE 0.13)  diff  +0.64 pp  limit 4.01  agrees
+   d3_R_wilcox_default           77.74%  (SE 0.13)  diff  +0.64 pp  limit 4.01  agrees
+   ref_student_t                 81.09%  (SE 0.12)  diff  +3.99 pp  limit 4.00  agrees
+   share of runs with tied values: 100.0%
+
+P6 within-site, site share .05  Tally 77.1%  (SE 1.33 pp)
+   b_normal_tie_nocc             79.96%  (SE 0.13)  diff  +2.86 pp  limit 4.00  agrees
+   c_normal_tie_cc               78.81%  (SE 0.13)  diff  +1.71 pp  limit 4.01  agrees
+   a_exact_perm_absdev           79.94%  (SE 0.13)  diff  +2.83 pp  limit 4.00  agrees
+   a2_exact_perm_2xmin           79.94%  (SE 0.13)  diff  +2.83 pp  limit 4.00  agrees
+   d1_exact_U_ignoring_ties      77.64%  (SE 0.13)  diff  +0.54 pp  limit 4.01  agrees
+   d2_scipy_auto                 78.81%  (SE 0.13)  diff  +1.71 pp  limit 4.01  agrees
+   d3_R_wilcox_default           78.81%  (SE 0.13)  diff  +1.71 pp  limit 4.01  agrees
+   ref_student_t                 81.95%  (SE 0.12)  diff  +4.85 pp  limit 4.00  DISAGREES
+   share of runs with tied values: 100.0%

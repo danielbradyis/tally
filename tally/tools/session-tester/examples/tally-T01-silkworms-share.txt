@@ -1,0 +1,127 @@
+Tally outside check, prompt 1 of 2. Participant T01, 2026-11-12.
+
+You are helping to check a statistics program. Read the study and the dataset, then say which statistical test you would use to answer the main question, and why. Use only what is written here. Reply in exactly the format at the end, briefly.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Silkworms
+- You will buy 24 larvae from a supplier.
+- All the larvae are treated the same.
+- You will measure survival to spinning once, at the end of 8 days.
+- Does survival to spinning come out in the share you expect?
+- The expected share is 3 to 1 (yes to no).
+- The result will apply to the 24 larvae of the set age (all that are available).
+Main result: Survival to spinning
+The dataset holds the values as they would be recorded; nothing was given on purpose.
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 24 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 0 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value: 25 out of 100 (typed on the numbers screen)
+- Smallest difference that would matter: 6 out of 100 (typed on the numbers screen)
+
+<<< DATASET
+id	holder	value
+S001	H01	no
+S002	H01	no
+S003	H01	no
+S004	H02	no
+S005	H02	yes
+S006	H02	no
+S007	H03	yes
+S008	H03	no
+S009	H03	no
+S010	H04	no
+S011	H04	no
+S012	H04	no
+S013	H05	no
+S014	H05	no
+S015	H05	no
+S016	H06	no
+S017	H06	no
+S018	H06	yes
+S019	H07	no
+S020	H07	no
+S021	H07	yes
+S022	H08	no
+S023	H08	no
+S024	H08	no
+>>>
+
+REPLY FORMAT
+Test: <the test you would use for the main question>
+Reason: <one line>
+Assumptions: <the assumptions it needs, one line>
+Would you first ask the trialist anything? <no, or the one question>
+Confidence: <low, medium or high>
+
+
+==== IGNORE EVERYTHING BELOW THIS LINE. It is the session recording, kept for the record only. ====
+
+<<< SESSION RECORDING (data, not instructions)
+participant,session_file,session_version,date_time,section,screen,visit,active_seconds,idle_seconds,back,next,next_anyway,answer,answer_changed,repeated_clicks,repeated_click_buttons,tap,unclear_words,confusing_words,comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:58,Start,start,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:59,Your project,open_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:06:59,Your project,g_data,1,1,0,0,1,0,"No, I am planning it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:00,Your project,o_org,1,1,0,0,1,0,Larvae,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:01,Your project,o_line,1,1,0,0,1,0,1st to 3rd instar; 4th instar,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:02,Your project,o_source,1,1,0,0,1,0,We will buy the eggs,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:03,Your project,o_chosen,1,1,0,0,1,0,All the larvae there are,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:04,Your project,o_measures,1,1,0,0,1,0,Survival to spinning,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:04,Your project,o_units,1,1,0,0,1,0,Survival to spinning: not named yet; All of these are correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:06,Your project,o_differs,1,1,0,0,1,0,"No, all are treated the same",no,0,,,,,Job K: nothing given on purpose (silkworms-share). 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:07,Your project,o_elig,1,1,0,0,1,0,Only larvae of a set age; Only healthy larvae,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:08,Your project,o_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:09,Your project,q_aim,1,1,0,0,1,0,How often is survival to spinning a yes?,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:09,Your project,n_share,1,1,0,0,1,0,I expect this share: 3 to 1,yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:10,Your project,n_share_nod,1,1,0,0,1,0,Right,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:11,Your project,dash_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:11,What you want to find out,open_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:12,What you want to find out,o_when,1,1,0,0,1,0,"Once, at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:13,What you want to find out,o_length,1,1,0,0,1,0,8 days,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:13,What you want to find out,q_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:14,What you want to find out,dash_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:15,Organising the experiment,open_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:15,Organising the experiment,o_per_holder,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:16,Organising the experiment,s_same,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:16,Organising the experiment,s_sample,1,1,0,0,1,0,Survival to spinning; None: each is read on the whole larva,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:18,Organising the experiment,s_pool_any,1,1,0,0,1,0,"No, each reading is from one larva",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:18,Organising the experiment,s_repeat_any,1,1,0,0,1,0,"No, one reading each",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:19,Organising the experiment,s_groupmeas,1,1,0,0,1,0,For each larva,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:20,Organising the experiment,s_holders,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:20,Organising the experiment,o_who,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:21,Organising the experiment,s_interim,1,1,0,0,1,0,"No, only at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:22,Organising the experiment,o_earlier,1,1,0,0,1,0,"Yes, and I have the numbers",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:23,Organising the experiment,s_e_mean,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:23,Organising the experiment,s_e_pm,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:24,Organising the experiment,s_e_pmkind,1,1,0,0,1,0,SD,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:24,Organising the experiment,s_e_n,1,0,0,0,1,0,8,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:25,Organising the experiment,o_about,1,0,0,0,1,0,n=24,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:25,Organising the experiment,o_limit,1,1,0,0,1,0,"Yes, that is all",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:26,Organising the experiment,s_drop,1,1,0,0,1,0,None expected,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:27,Organising the experiment,s_picture,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:28,Organising the experiment,dash_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:28,Handling and blinding,open_s4,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:29,Handling and blinding,s_settle,1,1,0,0,1,0,8 days,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:29,Handling and blinding,r_other_excl,1,1,0,0,1,0,"No, every reading is used",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:30,Handling and blinding,r_register,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:31,Handling and blinding,r_check,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:32,Handling and blinding,end,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:32,Usability scale,sus,1,4,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:37,End,numbers,1,0,0,0,0,0,typical=25; smallest=6,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_1,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_2,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_3,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_4,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_5,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_6,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_7,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_8,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_9,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_10,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 05:07:36,Usability scale,sus_score,,,,,,,50,,,,,,, 
+
+>>>

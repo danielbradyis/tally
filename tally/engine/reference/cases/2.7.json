@@ -1,0 +1,64 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.7","name":"Hodges-Lehmann with interval"},
+ "cases": [
+  {"id":"one.ties.60","method":"one.ties.60","data":{"storedIn":"engine/ranks/test/r_hl.json","at":"/cases/0/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"made\":\"2026-11-19\"}","storedIn":"engine/ranks/test/r_hl.json","at":"/cases/0"},"test":{"file":"engine/ranks/test/r_hl.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.0","value":0.200075041670883,"tolerance":{"abs":0.0002}},
+    {"name":"ci.1","value":0.749980499702489,"tolerance":{"abs":0.0002}}
+   ]},
+  {"id":"one.noties.80.c90","method":"one.noties.80.c90","data":{"storedIn":"engine/ranks/test/r_hl.json","at":"/cases/1/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"made\":\"2026-11-19\"}","storedIn":"engine/ranks/test/r_hl.json","at":"/cases/1"},"test":{"file":"engine/ranks/test/r_hl.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.0","value":0.323909046673904,"tolerance":{"abs":0.0002}},
+    {"name":"ci.1","value":0.981524537959514,"tolerance":{"abs":0.0002}}
+   ]},
+  {"id":"one.ties.12","method":"one.ties.12","data":{"storedIn":"engine/ranks/test/r_hl.json","at":"/cases/2/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"made\":\"2026-11-19\"}","storedIn":"engine/ranks/test/r_hl.json","at":"/cases/2"},"test":{"file":"engine/ranks/test/r_hl.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.0","value":0.250044855250882,"tolerance":{"abs":0.0002}},
+    {"name":"ci.1","value":1.84997212104258,"tolerance":{"abs":0.0002}}
+   ]},
+  {"id":"one.zeros.15","method":"one.zeros.15","data":{"storedIn":"engine/ranks/test/r_hl.json","at":"/cases/3/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"made\":\"2026-11-19\"}","storedIn":"engine/ranks/test/r_hl.json","at":"/cases/3"},"test":{"file":"engine/ranks/test/r_hl.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.0","value":0.450066400161261,"tolerance":{"abs":0.0002}},
+    {"name":"ci.1","value":2.10006352069394,"tolerance":{"abs":0.0002}}
+   ]},
+  {"id":"two.ties.55.60","method":"two.ties.55.60","data":{"storedIn":"engine/ranks/test/r_hl.json","at":"/cases/5/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"made\":\"2026-11-19\"}","storedIn":"engine/ranks/test/r_hl.json","at":"/cases/5"},"test":{"file":"engine/ranks/test/r_hl.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.0","value":-0.299994019201828,"tolerance":{"abs":0.0002}},
+    {"name":"ci.1","value":0.899995045321248,"tolerance":{"abs":0.0002}}
+   ]},
+  {"id":"two.ties.8.7","method":"two.ties.8.7","data":{"storedIn":"engine/ranks/test/r_hl.json","at":"/cases/6/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"made\":\"2026-11-19\"}","storedIn":"engine/ranks/test/r_hl.json","at":"/cases/6"},"test":{"file":"engine/ranks/test/r_hl.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.0","value":-0.69994812996627,"tolerance":{"abs":0.0002}},
+    {"name":"ci.1","value":3.20000876742461,"tolerance":{"abs":0.0002}}
+   ]},
+  {"id":"two.noties.51.40.c99","method":"two.noties.51.40.c99","data":{"storedIn":"engine/ranks/test/r_hl.json","at":"/cases/7/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"meta: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"made\":\"2026-11-19\"}","storedIn":"engine/ranks/test/r_hl.json","at":"/cases/7"},"test":{"file":"engine/ranks/test/r_hl.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.0","value":0.0540697049727919,"tolerance":{"abs":0.0002}},
+    {"name":"ci.1","value":1.22800787102097,"tolerance":{"abs":0.0002}}
+   ]},
+  {"id":"hl.two.90","method":"hodgesLehmann","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/44/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force distribution, order statistics of the differences","storedIn":"engine/ranks/test/reference.json","at":"/cases/44"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.0","value":0.019999999999999574,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"achievedConf","value":0.9120879120879121,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]},
+  {"id":"hl.two.small","method":"hodgesLehmann","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/45/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force (index clamps at 1)","storedIn":"engine/ranks/test/reference.json","at":"/cases/45"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":1.0900000000000003,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"ci.0","value":-0.7699999999999996,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]},
+  {"id":"hl.one.99","method":"hodgesLehmann","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/46/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force distribution, order statistics of the Walsh averages","storedIn":"engine/ranks/test/reference.json","at":"/cases/46"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.0","value":8.684999999999999,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"ci.1","value":12.645,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"achievedConf","value":0.9921875,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]},
+  {"id":"G1.hodgesLehmann.1","method":"hodgesLehmann; shift B - A; exact 95% CI from the order statistics of the differences (Lehmann 1975), using the quantile and indexing convention of R wilcox.test (named). Criterion proposed on 17 November under TA-G1-1 (MASTER_SPEC.md, two-agent consensus, pipeline/tally-v1/QUESTIONS.md); from the catalogue (reference values 2, batch C).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/22/args"},"reference":{"kind":"independent code","tool":"code written for the check (NumPy); no library routine is named","version":"NumPy 2.5.5","call":"NumPy 2.5.5 (formula coded here): median of the 56 differences; exact Mann-Whitney distribution by recursion","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/22"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":50},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ci.lo","value":0.9000000000000004,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"achievedConf","value":0.9599067599067599,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]},
+  {"id":"G1.hodgesLehmann.oneSample.1","method":"hodgesLehmann; seed 1508: 12 values from N(0.8, 1), 2 dp, no ties and no zeros; exact 95% CI by the convention of R wilcox.test (named). Criterion proposed on 17 November under TA-G1-2 (MASTER_SPEC.md, two-agent consensus, pipeline/tally-v1/QUESTIONS.md); from the catalogue (reference values 2, batch C).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/23/args"},"reference":{"kind":"independent code","tool":"code written for the check (NumPy); no library routine is named","version":"NumPy 2.5.5","call":"NumPy 2.5.5 (formula coded here): median of the 78 Walsh averages; exact signed-rank distribution","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/23"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":50},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":1.3175,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"achievedConf","value":0.95751953125,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]}
+ ]}

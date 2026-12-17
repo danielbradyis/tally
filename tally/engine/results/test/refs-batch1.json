@@ -1,0 +1,681 @@
+{
+ "made_by": "Copied unchanged from tally/docs/jobs/batch1/refs-batch1.json (R 4.3.3; car, PMCMRplus, DescTools; refs_batch1.R) and case C5.13.welchposthoc.1 of tally/docs/research/2026-11-16 R reference values/refs-step1.json",
+ "versions": {
+  "r": "R version 4.3.3 (2024-02-29)",
+  "car": "3.1.2",
+  "PMCMRplus": "1.9.12",
+  "DescTools": "0.99.60",
+  "jsonlite": "2.0.0"
+ },
+ "cases": [
+  {
+   "id": "B1.levene.1",
+   "template": "B1.levene",
+   "fn": "levene",
+   "args": {
+    "groups": [
+     [
+      4.1,
+      5.2,
+      6.3,
+      5.8,
+      4.9
+     ],
+     [
+      7.2,
+      9.9,
+      5.1,
+      12.4,
+      8.8,
+      6,
+      10.3
+     ],
+     [
+      5.5,
+      5.9,
+      6.1,
+      5.7
+     ]
+    ]
+   },
+   "expect": {
+    "F": 6.788963214483718,
+    "df1": 2,
+    "df2": 13,
+    "p": 0.009577334878321684,
+    "bfF": 5.604356597981299,
+    "bfDf1": 2,
+    "bfDf2": 13,
+    "bfP": 0.017571777905317065
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, car::leveneTest(center = mean) and (center = median), car 3.1.2",
+   "data": "constructed, fixed numbers",
+   "note": "3 groups, n = 5, 7, 4, clearly unequal spread. F, df1, df2, p are Levene (absolute deviations from the group mean, one-way ANOVA F); bf* are Brown-Forsythe (deviations from the group median)."
+  },
+  {
+   "id": "B1.bartlett.1",
+   "template": "B1.bartlett",
+   "fn": "bartlett",
+   "args": {
+    "groups": [
+     [
+      4.1,
+      5.2,
+      6.3,
+      5.8,
+      4.9
+     ],
+     [
+      7.2,
+      9.9,
+      5.1,
+      12.4,
+      8.8,
+      6,
+      10.3
+     ],
+     [
+      5.5,
+      5.9,
+      6.1,
+      5.7
+     ]
+    ]
+   },
+   "expect": {
+    "K2": 12.28275577495542,
+    "df": 2,
+    "p": 0.0021519564207301794
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, stats::bartlett.test",
+   "data": "constructed, fixed numbers",
+   "note": "3 groups, n = 5, 7, 4, clearly unequal spread. K-squared with Bartlett's correction factor 1 + (sum 1/(n_i-1) - 1/(N-k)) / (3(k-1))."
+  },
+  {
+   "id": "B1.levene.2",
+   "template": "B1.levene",
+   "fn": "levene",
+   "args": {
+    "groups": [
+     [
+      10,
+      12,
+      12,
+      15,
+      11,
+      12
+     ],
+     [
+      20,
+      20,
+      21,
+      20,
+      22,
+      20,
+      21,
+      20
+     ],
+     [
+      5,
+      9,
+      12,
+      12,
+      30
+     ],
+     [
+      14,
+      15,
+      15,
+      14,
+      16,
+      15,
+      15
+     ]
+    ]
+   },
+   "expect": {
+    "F": 6.265076621414425,
+    "df1": 3,
+    "df2": 22,
+    "p": 0.0030835814881078525,
+    "bfF": 3.113391471798554,
+    "bfDf1": 3,
+    "bfDf2": 22,
+    "bfP": 0.04698604192690982
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, car::leveneTest(center = mean) and (center = median), car 3.1.2",
+   "data": "constructed, fixed numbers",
+   "note": "4 groups, n = 6, 8, 5, 7; many ties, an outlier (30) and group 2 with a repeated median (20). F, df1, df2, p are Levene (absolute deviations from the group mean, one-way ANOVA F); bf* are Brown-Forsythe (deviations from the group median)."
+  },
+  {
+   "id": "B1.bartlett.2",
+   "template": "B1.bartlett",
+   "fn": "bartlett",
+   "args": {
+    "groups": [
+     [
+      10,
+      12,
+      12,
+      15,
+      11,
+      12
+     ],
+     [
+      20,
+      20,
+      21,
+      20,
+      22,
+      20,
+      21,
+      20
+     ],
+     [
+      5,
+      9,
+      12,
+      12,
+      30
+     ],
+     [
+      14,
+      15,
+      15,
+      14,
+      16,
+      15,
+      15
+     ]
+    ]
+   },
+   "expect": {
+    "K2": 44.820105148280554,
+    "df": 3,
+    "p": 1.01041270624632e-09
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, stats::bartlett.test",
+   "data": "constructed, fixed numbers",
+   "note": "4 groups, n = 6, 8, 5, 7; many ties, an outlier (30) and group 2 with a repeated median (20). K-squared with Bartlett's correction factor 1 + (sum 1/(n_i-1) - 1/(N-k)) / (3(k-1))."
+  },
+  {
+   "id": "B1.welchposthoc.2",
+   "template": "B1.welchposthoc",
+   "fn": "dunnettT3TamhaneT2",
+   "args": {
+    "groups": [
+     [
+      23.1,
+      25.4,
+      24.8,
+      26,
+      22.7,
+      24.1,
+      25.9,
+      23.8,
+      24.4
+     ],
+     [
+      30.2,
+      27.5,
+      33.8,
+      29.1,
+      35.6,
+      28
+     ],
+     [
+      24,
+      24,
+      24.5,
+      23.9,
+      24.2,
+      24.1,
+      24,
+      24.3,
+      24,
+      24.1,
+      23.8,
+      24.2
+     ],
+     [
+      40.1,
+      31.7,
+      45.9,
+      28.4,
+      38.8
+     ]
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "diff.1v2": 6.233333333333334,
+    "t.1v2": 4.462765676164373,
+    "df.1v2": 5.85590386733382,
+    "pT3.1v2": 0.021986209098496697,
+    "pT3wholeDf.1v2": 0.02093102936405722,
+    "pT2.1v2": 0.02687631892744058,
+    "pT2check.1v2": 0.02687631892744058,
+    "ciT3lo.1v2": 1.0715493510522638,
+    "ciT3hi.1v2": 11.395117315614405,
+    "ciT2lo.1v2": 0.8061656893841596,
+    "ciT2hi.1v2": 11.66050097728251,
+    "diff.1v3": -0.37499999999999645,
+    "t.1v3": -0.9519776482118513,
+    "df.1v3": 8.310620889890862,
+    "pT3.1v3": 0.9028318375700559,
+    "pT3wholeDf.1v3": 0.9023505777083666,
+    "pT2.1v3": 0.9362587984674068,
+    "pT2check.1v3": 0.9362587984674068,
+    "ciT3lo.1v3": -1.687945148296492,
+    "ciT3hi.1v3": 0.9379451482964991,
+    "ciT2lo.1v3": -1.7243655763293226,
+    "ciT2hi.1v3": 0.9743655763293297,
+    "diff.1v4": 12.513333333333332,
+    "t.1v4": 3.9855377620130312,
+    "df.1v4": 4.125950750775072,
+    "pT3.1v4": 0.06411948002205702,
+    "pT3wholeDf.1v4": 0.06722592682751727,
+    "pT2.1v4": 0.08869737043948955,
+    "pT2check.1v4": 0.08869737043948955,
+    "ciT3lo.1v4": -0.9732350164179202,
+    "ciT3hi.1v4": 25.999901683084584,
+    "ciT2lo.1v4": -2.3001924811618615,
+    "ciT2hi.1v4": 27.326859147828525,
+    "diff.2v3": -6.608333333333331,
+    "t.2v3": -4.923352812935517,
+    "df.2v3": 5.016398517484933,
+    "pT3.2v3": 0.020160582313201305,
+    "pT3wholeDf.2v3": 0.0203140839685918,
+    "pT2.2v3": 0.025793877693798373,
+    "pT2check.2v3": 0.025793877693798373,
+    "ciT3lo.2v3": -11.872829023000829,
+    "ciT3hi.2v3": -1.3438376436658315,
+    "ciT2lo.2v3": -12.232107498013225,
+    "ciT2hi.2v3": -0.9845591686534361,
+    "diff.2v4": 6.279999999999998,
+    "t.2v4": 1.8515436238623129,
+    "df.2v4": 5.469705111281072,
+    "pT3.2v4": 0.4351564745792751,
+    "pT3wholeDf.2v4": 0.442082897504425,
+    "pT2.2v4": 0.5301495398625597,
+    "pT2check.2v4": 0.5301495398625602,
+    "ciT3lo.2v4": -6.572099462545237,
+    "ciT3hi.2v4": 19.132099462545234,
+    "ciT2lo.2v4": -7.320198095426669,
+    "ciT2hi.2v4": 19.880198095426664,
+    "diff.3v4": 12.888333333333328,
+    "t.3v4": 4.13641483367804,
+    "df.3v4": 4.00243041373687,
+    "pT3.3v4": 0.059604987377318064,
+    "pT3wholeDf.3v4": 0.05966364516652023,
+    "pT2.3v4": 0.08335107114763851,
+    "pT2check.3v4": 0.08335107114763851,
+    "ciT3lo.3v4": -0.711229101114446,
+    "ciT3hi.3v4": 26.487895767781104,
+    "ciT2lo.3v4": -2.1287335873204185,
+    "ciT2hi.3v4": 27.905400253987075
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12,
+    "absByField": {
+     "pT3wholeDf.1v2": 0.0002,
+     "pT3wholeDf.1v3": 0.0002,
+     "pT3wholeDf.1v4": 0.0002,
+     "pT3wholeDf.2v3": 0.0002,
+     "pT3wholeDf.2v4": 0.0002,
+     "pT3wholeDf.3v4": 0.0002
+    }
+   },
+   "source": "R 4.3.3, PMCMRplus 1.9.12 tamhaneT2Test and dunnettT3Test; stats::t.test (Welch df); base R integrate (T3 and its critical value)",
+   "data": "constructed, fixed numbers",
+   "note": "4 groups, n = 9, 6, 12, 5; very unequal variances; group 3 has repeated values (24.0 x4). t = (mean_j - mean_i)/sqrt(s_i^2/n_i + s_j^2/n_j), Welch df, diff = mean_j - mean_i. pT2 (package) = Sidak: 1-(1-p_Welch)^m, m = number of pairs; pT2check is that formula by hand and equals pT2. T2 interval: diff +- qt((1+0.95^(1/m))/2, Welch df) * se. pT3: studentised maximum modulus (m pairs, fractional Welch df) by integration; ciT3: diff +- SMM 95% critical value * se (critical value solved from pT3 = 0.05). pT3wholeDf is the package value: it rounds df to a whole number and uses randomised integration, so it has its own tolerance (0.0002). PMCMRplus gives no intervals; ci* are own code on R base functions."
+  },
+  {
+   "id": "B1.ccc.1",
+   "template": "B1.ccc",
+   "fn": "linsCcc",
+   "args": {
+    "x": [
+     10.2,
+     11.5,
+     12.1,
+     13.8,
+     14.2,
+     15.9,
+     16.4,
+     17.7,
+     18.3,
+     19.8
+    ],
+    "y": [
+     10.9,
+     11.1,
+     12.9,
+     13.2,
+     15,
+     15.4,
+     17.5,
+     17.1,
+     19.2,
+     20.3
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "rhoC": 0.9722105761064707,
+    "lower": 0.895627350606453,
+    "upper": 0.9928140275126084,
+    "pearsonR": 0.9765094307237697,
+    "cb": 0.9955977336397941,
+    "seZ": 0.3476893846208184,
+    "handRhoC": 0.9722105761064707,
+    "handLower": 0.8956273506064533,
+    "handUpper": 0.9928140275126083
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, DescTools 0.99.60 CCC(ci = 'z-transform'); hand formula cross-check in base R",
+   "data": "constructed, fixed numbers",
+   "note": "n = 10, good agreement. rho_c = 2 s_xy / (s_x^2 + s_y^2 + (mean_x - mean_y)^2) with variances and covariance divided by n (Lin 1989). Interval: Fisher z of rho_c, variance from Lin's (1989) asymptotic formula (var(rho_c) = [(1-r^2) rho_c^2 (1-rho_c^2)/r^2 + 2 rho_c^3 (1-rho_c) u^2/r - rho_c^4 u^4/(2 r^2)]/(n-2), u = (mean_x-mean_y)/(s_x s_y)^(1/2), n-2 as in the 1992 erratum; the same formula as epiR::epi.ccc), z +- 1.96 se, back-transformed by tanh. hand* = same from own formulas; agree with DescTools to rounding. epiR::epi.ccc not installed; same method."
+  },
+  {
+   "id": "B1.ccc.2",
+   "template": "B1.ccc",
+   "fn": "linsCcc",
+   "args": {
+    "x": [
+     5,
+     7,
+     7,
+     9,
+     12,
+     12,
+     15,
+     18,
+     21,
+     24,
+     24
+    ],
+    "y": [
+     8,
+     9,
+     10,
+     9,
+     15,
+     17,
+     16,
+     24,
+     26,
+     33,
+     29
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "rhoC": 0.8426966292134832,
+    "lower": 0.6486532328192456,
+    "upper": 0.9338714008541434,
+    "pearsonR": 0.9790987895842372,
+    "cb": 0.8606860085807322,
+    "seZ": 0.2333891772540248,
+    "handRhoC": 0.8426966292134833,
+    "handLower": 0.6486532328192457,
+    "handUpper": 0.9338714008541436
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, DescTools 0.99.60 CCC(ci = 'z-transform'); hand formula cross-check in base R",
+   "data": "constructed, fixed numbers",
+   "note": "n = 11, tied x values (7, 12, 24), a tie across x and y (9), systematic bias (y higher) and scale shift. rho_c = 2 s_xy / (s_x^2 + s_y^2 + (mean_x - mean_y)^2) with variances and covariance divided by n (Lin 1989). Interval: Fisher z of rho_c, variance from Lin's (1989) asymptotic formula (var(rho_c) = [(1-r^2) rho_c^2 (1-rho_c^2)/r^2 + 2 rho_c^3 (1-rho_c) u^2/r - rho_c^4 u^4/(2 r^2)]/(n-2), u = (mean_x-mean_y)/(s_x s_y)^(1/2), n-2 as in the 1992 erratum; the same formula as epiR::epi.ccc), z +- 1.96 se, back-transformed by tanh. hand* = same from own formulas; agree with DescTools to rounding. epiR::epi.ccc not installed; same method."
+  },
+  {
+   "id": "B1.nnt.1",
+   "template": "B1.nnt",
+   "fn": "nntNewcombe",
+   "args": {
+    "eventsControl": 45,
+    "nControl": 120,
+    "eventsTreated": 27,
+    "nTreated": 150,
+    "conf": 0.95
+   },
+   "expect": {
+    "riskControl": 0.375,
+    "riskTreated": 0.18,
+    "rd": 0.195,
+    "rdLower": 0.08808810964367111,
+    "rdUpper": 0.2989077757283294,
+    "handRdLower": 0.08808810964367113,
+    "handRdUpper": 0.2989077757283294,
+    "nnt": 5.128205128205128,
+    "crossesZero": false,
+    "nntLower": 3.3455135034990784,
+    "nntUpper": 11.35226994931713
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, DescTools 0.99.60 BinomDiffCI(method = 'score'), which is Newcombe hybrid score (method 10, no continuity correction; 'scorecc' is method 11); hand check from Wilson intervals",
+   "data": "constructed, fixed numbers",
+   "note": "Control 45/120, treated 27/150 (unequal n); interval excludes 0. rd = p_control - p_treated (absolute risk reduction, positive = treatment benefit). NNT = 1/rd. Interval: (rdLower, rdUpper) from Newcombe 1998 method 10; handRd* rebuilds it from the two Wilson score intervals (l = rd - sqrt((p1-l1)^2 + (u2-p2)^2), u = rd + sqrt((u1-p1)^2 + (p2-l2)^2)). When it excludes 0 the NNT interval is 1/upper to 1/lower (Altman 1998). When it crosses 0 (crossesZero true) nntLower and nntUpper are null: the interval runs from NNT benefit 1/rdUpper (nntBenefitFrom) through infinity to NNT harm 1/|rdLower| (nntHarmFrom), i.e. NNTB from nntBenefitFrom upwards and NNTH from nntHarmFrom upwards."
+  },
+  {
+   "id": "B1.nnt.2",
+   "template": "B1.nnt",
+   "fn": "nntNewcombe",
+   "args": {
+    "eventsControl": 12,
+    "nControl": 80,
+    "eventsTreated": 8,
+    "nTreated": 90,
+    "conf": 0.95
+   },
+   "expect": {
+    "riskControl": 0.15,
+    "riskTreated": 0.08888888888888889,
+    "rd": 0.0611111111111111,
+    "rdLower": -0.037642014829331244,
+    "rdUpper": 0.16466561062926738,
+    "handRdLower": -0.03764201482933123,
+    "handRdUpper": 0.16466561062926738,
+    "nnt": 16.363636363636367,
+    "crossesZero": true,
+    "nntLower": null,
+    "nntUpper": null,
+    "nntBenefitFrom": 6.072913440629854,
+    "nntHarmFrom": 26.566059349745128
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, DescTools 0.99.60 BinomDiffCI(method = 'score'), which is Newcombe hybrid score (method 10, no continuity correction; 'scorecc' is method 11); hand check from Wilson intervals",
+   "data": "constructed, fixed numbers",
+   "note": "Control 12/80, treated 8/90; interval for the difference crosses 0. rd = p_control - p_treated (absolute risk reduction, positive = treatment benefit). NNT = 1/rd. Interval: (rdLower, rdUpper) from Newcombe 1998 method 10; handRd* rebuilds it from the two Wilson score intervals (l = rd - sqrt((p1-l1)^2 + (u2-p2)^2), u = rd + sqrt((u1-p1)^2 + (p2-l2)^2)). When it excludes 0 the NNT interval is 1/upper to 1/lower (Altman 1998). When it crosses 0 (crossesZero true) nntLower and nntUpper are null: the interval runs from NNT benefit 1/rdUpper (nntBenefitFrom) through infinity to NNT harm 1/|rdLower| (nntHarmFrom), i.e. NNTB from nntBenefitFrom upwards and NNTH from nntHarmFrom upwards."
+  },
+  {
+   "id": "B1.nnt.3",
+   "template": "B1.nnt",
+   "fn": "nntNewcombe",
+   "args": {
+    "eventsControl": 0,
+    "nControl": 25,
+    "eventsTreated": 5,
+    "nTreated": 30,
+    "conf": 0.95
+   },
+   "expect": {
+    "riskControl": 0,
+    "riskTreated": 0.16666666666666666,
+    "rd": -0.16666666666666666,
+    "rdLower": -0.3356435050641603,
+    "rdUpper": -0.004046564447150236,
+    "handRdLower": -0.3356435050641603,
+    "handRdUpper": -0.004046564447150236,
+    "nnt": -6,
+    "crossesZero": false,
+    "nntLower": -247.12321107458027,
+    "nntUpper": -2.979351558758284
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, DescTools 0.99.60 BinomDiffCI(method = 'score'), which is Newcombe hybrid score (method 10, no continuity correction; 'scorecc' is method 11); hand check from Wilson intervals",
+   "data": "constructed, fixed numbers",
+   "note": "Awkward: zero events in control (0/25), treated 5/30, so rd < 0 (harm; NNT negative = NNT harm); interval excludes 0. rd = p_control - p_treated (absolute risk reduction, positive = treatment benefit). NNT = 1/rd. Interval: (rdLower, rdUpper) from Newcombe 1998 method 10; handRd* rebuilds it from the two Wilson score intervals (l = rd - sqrt((p1-l1)^2 + (u2-p2)^2), u = rd + sqrt((u1-p1)^2 + (p2-l2)^2)). When it excludes 0 the NNT interval is 1/upper to 1/lower (Altman 1998). When it crosses 0 (crossesZero true) nntLower and nntUpper are null: the interval runs from NNT benefit 1/rdUpper (nntBenefitFrom) through infinity to NNT harm 1/|rdLower| (nntHarmFrom), i.e. NNTB from nntBenefitFrom upwards and NNTH from nntHarmFrom upwards."
+  },
+  {
+   "id": "C5.13.welchposthoc.1",
+   "template": "C5.13",
+   "fn": "dunnettT3TamhaneT2",
+   "args": {
+    "groups": [
+     [
+      10.09,
+      10.24,
+      10.24,
+      9.63,
+      9.77
+     ],
+     [
+      15.46,
+      8.9,
+      10.73,
+      13.9,
+      12.6,
+      6.59,
+      8.97,
+      10.1
+     ],
+     [
+      15.64,
+      16.25,
+      11.76,
+      11.32,
+      13.02,
+      12.41
+     ],
+     [
+      10.06,
+      10.39,
+      9.88,
+      10.75,
+      9.93,
+      10.9,
+      10.42
+     ]
+    ]
+   },
+   "expect": {
+    "t.1v2": 0.8774549574519019,
+    "df.1v2": 7.2044198787323515,
+    "pT3.1v2": 0.9279124302632096,
+    "pT3wholeDf.1v2": 0.9275468931594338,
+    "pT2.1v2": 0.9571917138480015,
+    "t.1v3": 4.000145974482156,
+    "df.1v3": 5.219825285448458,
+    "pT3.1v3": 0.04343037514139423,
+    "pT3wholeDf.1v3": 0.04663204899254165,
+    "pT2.1v3": 0.05542856054664802,
+    "t.1v4": 1.7331635050024068,
+    "df.1v4": 9.996392172099895,
+    "pT3.1v4": 0.46036479711933653,
+    "pT3wholeDf.1v4": 0.4603490257476605,
+    "pT2.1v4": 0.5154315342721347,
+    "t.2v3": 1.871992230590084,
+    "df.2v3": 11.985851591909244,
+    "pT3.2v3": 0.3759021616355604,
+    "pT3wholeDf.2v3": 0.37584334242791007,
+    "pT2.2v3": 0.41623277576384377,
+    "t.2v4": -0.5497620287717147,
+    "df.2v4": 7.296075919065939,
+    "pT3.2v4": 0.9915587015185385,
+    "pT3wholeDf.2v4": 0.9914278114918783,
+    "pT2.2v4": 0.9958360016195047,
+    "t.3v4": -3.585075965284638,
+    "df.3v4": 5.318887440133503,
+    "pT3.3v4": 0.06451800660699988,
+    "pT3wholeDf.3v4": 0.0700783533256213,
+    "pT2.3v4": 0.0822851802206146
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12,
+    "absByField": {
+     "pT3wholeDf.1v2": 0.0002,
+     "pT3wholeDf.1v3": 0.0002,
+     "pT3wholeDf.1v4": 0.0002,
+     "pT3wholeDf.2v3": 0.0002,
+     "pT3wholeDf.2v4": 0.0002,
+     "pT3wholeDf.3v4": 0.0002
+    }
+   },
+   "source": "own NumPy/SciPy code (Dunnett 1980; Tamhane 1979)",
+   "data": "constructed, NumPy default_rng seed 513",
+   "note": "All pairs of 4 groups with unequal n (5, 8, 6, 7) and unequal variances. t = (mean_j - mean_i) / sqrt(s_i^2/n_i + s_j^2/n_j) with Welch df. Tamhane T2: Sidak-adjusted Welch p, 1 - (1 - p)^m, m = 6 pairs. Dunnett T3 (Dunnett 1980): p from the studentised maximum modulus distribution with m = 6 and the pair's Welch df (not rounded), here by numerical integration; R: the same integral with base R integrate. Finding: PMCMRplus dunnettT3Test rounds the Welch df to a whole number (mvtnorm needs one), which moves p by up to 0.006 here. pT3 is the published method (fractional df); pT3wholeDf repeats it with the rounded df and is the value PMCMRplus gives (randomised integration, about 1e-4, so it carries its own tolerance). R: PMCMRplus tamhaneT2Test for pT2 and for t. Worst agreement with R: 1.2e-14 relative on the tight fields; 4.0e-05 absolute (pT3wholeDf.1v2) on the fields with their own tolerance (tol.absByField).",
+   "checks": [
+    {
+     "source": "R version 4.3.3 (2024-02-29) PMCMRplus tamhaneT2Test (t, pT2) and dunnettT3Test (pT3wholeDf); stats t.test (Welch df); base R integrate (pT3)",
+     "values": {
+      "t.1v2": 0.877454957451902,
+      "df.1v2": 7.20441987873235,
+      "pT3wholeDf.1v2": 0.927586681731205,
+      "pT3.1v2": 0.92791243026321,
+      "pT2.1v2": 0.957191713848002,
+      "t.1v3": 4.00014597448216,
+      "df.1v3": 5.21982528544846,
+      "pT3wholeDf.1v3": 0.0466263497929374,
+      "pT3.1v3": 0.0434303751413941,
+      "pT2.1v3": 0.055428560546648,
+      "t.1v4": 1.73316350500242,
+      "df.1v4": 9.9963921720999,
+      "pT3wholeDf.1v4": 0.460348999070986,
+      "pT3.1v4": 0.460364797119331,
+      "pT2.1v4": 0.515431534272129,
+      "t.2v3": 1.87199223059009,
+      "df.2v3": 11.9858515919092,
+      "pT3wholeDf.2v3": 0.375841867005661,
+      "pT3.2v3": 0.37590216163556,
+      "pT2.2v3": 0.416232775763843,
+      "t.2v4": -0.549762028771713,
+      "df.2v4": 7.29607591906594,
+      "pT3wholeDf.2v4": 0.991443017025202,
+      "pT3.2v4": 0.991558701518538,
+      "pT2.2v4": 0.995836001619505,
+      "t.3v4": -3.58507596528464,
+      "df.3v4": 5.3188874401335,
+      "pT3wholeDf.3v4": 0.0700743509082025,
+      "pT3.3v4": 0.0645180066069998,
+      "pT2.3v4": 0.0822851802206146
+     },
+     "maxRelDiff": 1.2058079066559934e-14,
+     "worstField": "pT3.1v4"
+    }
+   ],
+   "status": "ok"
+  }
+ ]
+}

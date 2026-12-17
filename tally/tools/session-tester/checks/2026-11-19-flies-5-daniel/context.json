@@ -1,0 +1,336 @@
+{
+ "note": "From the trial walk of test/flies-5-daniel.json (FILES=..., context-<tag>.json): the plan facts, the choice, the dataset spec.",
+ "sides": [
+  "side A",
+  "side B"
+ ],
+ "f2": "strain",
+ "choice": {
+  "follow": null,
+  "label": "C38, then row 17 with C33",
+  "row": 17,
+  "coverage": [
+   "C38",
+   "C33"
+  ],
+  "id": "twoway",
+  "name": "One value per pool, then Two-way ANOVA, allowing for sex and the repeat of the experiment (no interaction with them)",
+  "why": "Each reading is from 10 flies put together, so there is one reading for each pool and each pool counts as one: the flies in it are not separate units. Each fly is in one pool only, and a pool holds flies of one side and one sex. The flies in a pool share what was given, so each pool is one independent unit. Tally takes one value per pool (the share of its flies with a yes) and compares those shares as numbers. Two things were varied together, with different individuals in every combination. Two-way ANOVA reports, fixed before any data are seen: the effect of what was given averaged over the two levels of the genotype, each weighted equally (the result); the effect within each; and the difference between those two effects (the interaction), each with a 95% interval. No interaction p value decides what is reported (ICH E9, section 5.7; Gelman and Stern 2006, Am Stat 60:328). The words \"differs by the genotype\" are used only because the genotype was asked about before the data, only when the interval of the difference excludes zero, and then as exploratory: a study sized for the effect is not sized for that difference (a difference as large as the effect needs about four times the numbers). If the two effects point opposite ways, a warning says so. Sex and the repeat of the experiment are allowed for as further terms of the same model, with no interaction and not tested, so differences between their levels are taken out of the spread before the effects are judged (a randomised block factorial; Mead, Gilmour and Mead 2012). There are 2 main results and one change is enough: Holm's method across the 2 keeps the chance of a false alarm in any of them at 5% (Holm 1979; Statistics policy, rule 10).",
+  "cautions": [
+   "Age: all the flies will be the same age, so it cannot differ between the sides and needs no term.",
+   "Only the last reading is compared; the start value is not allowed for, as Tally has no method that allows for it with this kind of value.",
+   "A pooled reading averages the differences between the subjects in it, not the error of measuring: pooling more subjects narrows the spread only so far (Kendziorski and others 2005, PNAS 102:4252).",
+   "Each pool counts once, as the share of its flies with a yes, whatever its size. With only a few flies in a pool these shares are coarse, so treat a borderline result with care. If a combination of side and the second thing has fewer than 2 pools, whether it changes the effect is not tested, and it is allowed for instead."
+  ],
+  "assumed": [
+   "A yes or no read on 10 flies together is taken as scored for each one (how many of the 10 had a yes, as in a climbing test), so each pool's value is its share with a yes. If one test is run on the pooled material instead (any yes in the pool), that is a different measure (group testing) with no method here."
+  ],
+  "unsupported": "",
+  "k": 2,
+  "factors": "two",
+  "summary": "share",
+  "start": false,
+  "blocks": [
+   {
+    "col": "sex",
+    "label": "sex",
+    "sex": true
+   },
+   {
+    "col": "repeat",
+    "label": "the repeat of the experiment",
+    "levels": 3
+   }
+  ],
+  "sexWithin": false,
+  "planned2": true,
+  "log": false,
+  "slope": false,
+  "reps": null,
+  "period": false,
+  "a": {
+   "question": "compare",
+   "design": "independent",
+   "factors": "two",
+   "kind": "continuous",
+   "growth": "no",
+   "exposure": "no",
+   "covariates": false
+  },
+  "x": {
+   "k": 2,
+   "positive": true,
+   "outcomes": 2
+  },
+  "f2": "strain",
+  "f2levels": 2,
+  "f2name": "the genotype",
+  "twoBlocks": [
+   {
+    "col": "sex",
+    "label": "sex",
+    "sex": true
+   },
+   {
+    "col": "repeat",
+    "label": "the repeat of the experiment",
+    "levels": 3
+   }
+  ],
+  "unitCol": "pool",
+  "poolShare": true,
+  "family": {
+   "rule": "holm",
+   "items": [
+    {
+     "j": 0,
+     "role": "main",
+     "label": "result 1",
+     "choice": {
+      "follow": null,
+      "label": "C38, then row 17 with C33",
+      "row": 17,
+      "coverage": [
+       "C38",
+       "C33"
+      ],
+      "id": "twoway",
+      "name": "One value per pool, then Two-way ANOVA, allowing for sex and the repeat of the experiment (no interaction with them)",
+      "why": "Each reading is from 10 flies put together, so there is one reading for each pool and each pool counts as one: the flies in it are not separate units. Each fly is in one pool only, and a pool holds flies of one side and one sex. The flies in a pool share what was given, so each pool is one independent unit. Tally takes one value per pool (the share of its flies with a yes) and compares those shares as numbers. Two things were varied together, with different individuals in every combination. Two-way ANOVA reports, fixed before any data are seen: the effect of what was given averaged over the two levels of the genotype, each weighted equally (the result); the effect within each; and the difference between those two effects (the interaction), each with a 95% interval. No interaction p value decides what is reported (ICH E9, section 5.7; Gelman and Stern 2006, Am Stat 60:328). The words \"differs by the genotype\" are used only because the genotype was asked about before the data, only when the interval of the difference excludes zero, and then as exploratory: a study sized for the effect is not sized for that difference (a difference as large as the effect needs about four times the numbers). If the two effects point opposite ways, a warning says so. Sex and the repeat of the experiment are allowed for as further terms of the same model, with no interaction and not tested, so differences between their levels are taken out of the spread before the effects are judged (a randomised block factorial; Mead, Gilmour and Mead 2012).",
+      "cautions": [
+       "Age: all the flies will be the same age, so it cannot differ between the sides and needs no term.",
+       "Only the last reading is compared; the start value is not allowed for, as Tally has no method that allows for it with this kind of value.",
+       "A pooled reading averages the differences between the subjects in it, not the error of measuring: pooling more subjects narrows the spread only so far (Kendziorski and others 2005, PNAS 102:4252).",
+       "Each pool counts once, as the share of its flies with a yes, whatever its size. With only a few flies in a pool these shares are coarse, so treat a borderline result with care. If a combination of side and the second thing has fewer than 2 pools, whether it changes the effect is not tested, and it is allowed for instead."
+      ],
+      "assumed": [
+       "A yes or no read on 10 flies together is taken as scored for each one (how many of the 10 had a yes, as in a climbing test), so each pool's value is its share with a yes. If one test is run on the pooled material instead (any yes in the pool), that is a different measure (group testing) with no method here."
+      ],
+      "unsupported": "",
+      "k": 2,
+      "factors": "two",
+      "summary": "share",
+      "start": false,
+      "blocks": [
+       {
+        "col": "sex",
+        "label": "sex",
+        "sex": true
+       },
+       {
+        "col": "repeat",
+        "label": "the repeat of the experiment",
+        "levels": 3
+       }
+      ],
+      "sexWithin": false,
+      "planned2": true,
+      "log": false,
+      "slope": false,
+      "reps": null,
+      "period": false,
+      "a": {
+       "question": "compare",
+       "design": "independent",
+       "factors": "two",
+       "kind": "continuous",
+       "growth": "no",
+       "exposure": "no",
+       "covariates": false
+      },
+      "x": {
+       "k": 2,
+       "positive": true,
+       "outcomes": 2
+      },
+      "f2": "strain",
+      "f2levels": 2,
+      "f2name": "the genotype",
+      "twoBlocks": [
+       {
+        "col": "sex",
+        "label": "sex",
+        "sex": true
+       },
+       {
+        "col": "repeat",
+        "label": "the repeat of the experiment",
+        "levels": 3
+       }
+      ],
+      "unitCol": "pool",
+      "poolShare": true
+     }
+    },
+    {
+     "j": 1,
+     "role": "main",
+     "label": "result 2",
+     "choice": {
+      "follow": null,
+      "label": "C38, then row 17 with C35 with C33",
+      "row": 17,
+      "coverage": [
+       "C38",
+       "C33",
+       "C35"
+      ],
+      "id": "twoway",
+      "name": "One value per pool, then Two-way ANOVA with the start value as a further term (two-way analysis of covariance), allowing for sex and the repeat of the experiment (no interaction with them)",
+      "why": "Each reading is from 10 flies put together, so there is one reading for each pool and each pool counts as one: the flies in it are not separate units. Each fly is in one pool only, and a pool holds flies of one side and one sex. The flies in a pool share what was given, so each pool, not each fly, is one independent unit. Tally takes one value per pool (the mean of its flies) and compares those. Two things were varied together, with different individuals in every combination. Two-way ANOVA reports, fixed before any data are seen: the effect of what was given averaged over the two levels of the genotype, each weighted equally (the result); the effect within each; and the difference between those two effects (the interaction), each with a 95% interval. No interaction p value decides what is reported (ICH E9, section 5.7; Gelman and Stern 2006, Am Stat 60:328). The words \"differs by the genotype\" are used only because the genotype was asked about before the data, only when the interval of the difference excludes zero, and then as exploratory: a study sized for the effect is not sized for that difference (a difference as large as the effect needs about four times the numbers). If the two effects point opposite ways, a warning says so. Each was measured at the start and at the end, so the start value is one more term, with one slope for every combination (the two-way analysis of covariance; Vickers and Altman 2001, BMJ 323:1123); every effect above is read at the average start value. Sex and the repeat of the experiment are allowed for as further terms of the same model, with no interaction and not tested, so differences between their levels are taken out of the spread before the effects are judged (a randomised block factorial; Mead, Gilmour and Mead 2012).",
+      "cautions": [
+       "Age: all the flies will be the same age, so it cannot differ between the sides and needs no term.",
+       "A pooled reading averages the differences between the subjects in it, not the error of measuring: pooling more subjects narrows the spread only so far (Kendziorski and others 2005, PNAS 102:4252)."
+      ],
+      "assumed": [
+       "Whether the value can be zero or below zero: not asked; compared as it is (no log scale).",
+       "Whether averages or a tendency to be larger matter: not asked; averages.",
+       "A yes or no read on 10 flies together is taken as scored for each one (how many of the 10 had a yes, as in a climbing test), so each pool's value is its share with a yes. If one test is run on the pooled material instead (any yes in the pool), that is a different measure (group testing) with no method here."
+      ],
+      "unsupported": "",
+      "k": 2,
+      "factors": "two",
+      "summary": "mean",
+      "start": true,
+      "blocks": [
+       {
+        "col": "sex",
+        "label": "sex",
+        "sex": true
+       },
+       {
+        "col": "repeat",
+        "label": "the repeat of the experiment",
+        "levels": 3
+       }
+      ],
+      "sexWithin": false,
+      "planned2": true,
+      "log": false,
+      "slope": false,
+      "reps": null,
+      "period": false,
+      "a": {
+       "question": "compare",
+       "design": "independent",
+       "factors": "two",
+       "kind": "continuous",
+       "growth": "no",
+       "exposure": "no",
+       "covariates": false
+      },
+      "x": {
+       "k": 2,
+       "positive": true,
+       "outcomes": 2
+      },
+      "f2": "strain",
+      "f2levels": 2,
+      "f2name": "the genotype",
+      "twoBlocks": [
+       {
+        "col": "sex",
+        "label": "sex",
+        "sex": true
+       },
+       {
+        "col": "repeat",
+        "label": "the repeat of the experiment",
+        "levels": 3
+       }
+      ],
+      "unitCol": "pool",
+      "poolShare": true
+     }
+    }
+   ]
+  },
+  "weaker": false
+ },
+ "spec": {
+  "kind": "yesno",
+  "sides": [
+   "side A",
+   "side B"
+  ],
+  "effects": [
+   0,
+   20
+  ],
+  "sizes": [
+   500,
+   500
+  ],
+  "holders": [
+   50,
+   50
+  ],
+  "per": 10,
+  "sexes": true,
+  "sexesApart": true,
+  "holderCol": "pool",
+  "holderPrefix": "P",
+  "idPrefix": "S",
+  "sexShare": 0.2,
+  "blocks": [
+   {
+    "col": "repeat",
+    "share": 0.1,
+    "levels": 3
+   }
+  ],
+  "covariates": [],
+  "factor2": [
+   "strain 1",
+   "strain 2"
+  ],
+  "factor2col": "strain",
+  "sexCounts": [
+   500,
+   500
+  ],
+  "start": false,
+  "cross": false,
+  "typical": 30,
+  "log": false,
+  "slope": null,
+  "reps": null,
+  "period": 0,
+  "icc": 0.2,
+  "rho": 0.5,
+  "seed": 3544959528,
+  "tiedCols": [],
+  "rOut": 0.5,
+  "outcomes": [
+   {
+    "col": "result 1",
+    "role": "main",
+    "kind": "yesno",
+    "typical": 30,
+    "effects": [
+     0,
+     20
+    ],
+    "start": false,
+    "log": false,
+    "slope": null,
+    "reps": null
+   },
+   {
+    "col": "result 2",
+    "role": "main",
+    "kind": "number",
+    "typical": 10,
+    "sd": 2,
+    "start": true,
+    "log": false,
+    "reps": null,
+    "slope": null,
+    "effects": [
+     0,
+     1.0488010254160816
+    ]
+   }
+  ]
+ }
+}

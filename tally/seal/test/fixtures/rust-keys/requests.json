@@ -1,0 +1,22 @@
+{
+  "joinA2": {
+    "alg": "Ed25519",
+    "date": "2027-12-20",
+    "domain": "oscail-tally-join-v1",
+    "key": "q11MLU2la78ar5dUDeUwb/OkrpCXsr51EoTgCeexUzA=",
+    "keyId": "ed25519:71e459af0f2e9c6e284155c3a23e7e13",
+    "label": "lab PC",
+    "owner": "Aoife Ní Bhriain",
+    "sig": "iH06m/I9K49D+N83TMK8/FpiY9w3l+XPQlcBoWbEM1UOMFUCKr4toNX+OP9cvFn5utcRatq+H1Mxg1qhzKL9DQ=="
+  },
+  "joinB": {
+    "alg": "Ed25519",
+    "date": "2026-02-01",
+    "domain": "oscail-tally-join-v1",
+    "key": "guNa1fnA5LQhLrfLTrKwEJztDvgogEAinLDWEhhShwY=",
+    "keyId": "ed25519:66e59e9e9f8075a1b84fe97b9edf5f91",
+    "label": "laptop",
+    "owner": "Aoife Ní Bhriain",
+    "sig": "G8IwxZzec/5p8fBzA6wAJMLN1XcAQtFR10Ylzt4V8HZTwqWoqaD55j/eIDxKeifvWJ2lgGVDka6Cf6fU3ZHNBg=="
+  }
+}

@@ -1,0 +1,50 @@
+﻿								
+Compare cell means with others in its row and its column								
+								
+Number of families	5							
+Number of comparisons per row family	1							
+Number of comparisons per column family	3							
+Alpha	0.05							
+								
+Tukey's multiple comparisons test	Mean diff.	95.00% CI of diff.	Below threshold?	Summary	Adjusted P Value			
+								
+  Hap1								
+    Male vs. Female	-0.08779	-0.2986 to 0.1230	No	ns	0.4054			
+								
+  Hap1/2								
+    Male vs. Female	0.06089	-0.1499 to 0.2717	No	ns	0.5630			
+								
+  Hap2								
+    Male vs. Female	0.07779	-0.1330 to 0.2886	No	ns	0.4605			
+								
+  Female								
+    Hap1 vs. Hap2	0.4212	0.1675 to 0.6749	Yes	***	0.0007			
+    Hap1 vs. Hap1/2	-0.05374	-0.3075 to 0.2000	No	ns	0.8647			
+    Hap2 vs. Hap1/2	-0.4749	-0.7287 to -0.2212	Yes	***	0.0001			
+								
+  Male								
+    Hap1 vs. Hap2	0.2556	0.001874 to 0.5094	Yes	*	0.0480			
+    Hap1 vs. Hap1/2	-0.2024	-0.4562 to 0.05132	No	ns	0.1406			
+    Hap2 vs. Hap1/2	-0.4580	-0.7118 to -0.2043	Yes	***	0.0002			
+								
+								
+Test details	Mean 1	Mean 2	Mean diff.	SE of diff.	N1	N2	q	DF
+								
+  Hap1								
+    Male vs. Female	1.127	1.215	-0.08779	0.1044	8	8	1.189	42.00
+								
+  Hap1/2								
+    Male vs. Female	1.330	1.269	0.06089	0.1044	8	8	0.8246	42.00
+								
+  Hap2								
+    Male vs. Female	0.8717	0.7939	0.07779	0.1044	8	8	1.053	42.00
+								
+  Female								
+    Hap1 vs. Hap2	1.215	0.7939	0.4212	0.1044	8	8	5.703	42.00
+    Hap1 vs. Hap1/2	1.215	1.269	-0.05374	0.1044	8	8	0.7276	42.00
+    Hap2 vs. Hap1/2	0.7939	1.269	-0.4749	0.1044	8	8	6.431	42.00
+								
+  Male								
+    Hap1 vs. Hap2	1.127	0.8717	0.2556	0.1044	8	8	3.461	42.00
+    Hap1 vs. Hap1/2	1.127	1.330	-0.2024	0.1044	8	8	2.741	42.00
+    Hap2 vs. Hap1/2	0.8717	1.330	-0.4580	0.1044	8	8	6.202	42.00

@@ -1,0 +1,7868 @@
+{
+ "made_by": "test/make-strata-fixtures.mjs",
+ "date": "2026-11-12",
+ "cases": [
+  {
+   "name": "cmh",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C62",
+    "id": "cmh",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      "no"
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      "yes"
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      "no"
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      "yes"
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      "no"
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      "yes"
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      "yes"
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      "no"
+     ],
+     [
+      "S015",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S016",
+      "side A",
+      "male",
+      "no"
+     ],
+     [
+      "S017",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S018",
+      "side A",
+      "male",
+      "no"
+     ],
+     [
+      "S019",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S020",
+      "side A",
+      "male",
+      "no"
+     ],
+     [
+      "S021",
+      "side A",
+      "female",
+      "no"
+     ],
+     [
+      "S022",
+      "side A",
+      "male",
+      "no"
+     ],
+     [
+      "S023",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S024",
+      "side B",
+      "male",
+      "yes"
+     ],
+     [
+      "S025",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S026",
+      "side B",
+      "male",
+      "no"
+     ],
+     [
+      "S027",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S028",
+      "side B",
+      "male",
+      "yes"
+     ],
+     [
+      "S029",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S030",
+      "side B",
+      "male",
+      "yes"
+     ],
+     [
+      "S031",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S032",
+      "side B",
+      "male",
+      "no"
+     ],
+     [
+      "S033",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S034",
+      "side B",
+      "male",
+      "yes"
+     ],
+     [
+      "S035",
+      "side B",
+      "female",
+      "yes"
+     ],
+     [
+      "S036",
+      "side B",
+      "male",
+      "yes"
+     ],
+     [
+      "S037",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S038",
+      "side B",
+      "male",
+      "yes"
+     ],
+     [
+      "S039",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S040",
+      "side B",
+      "male",
+      "yes"
+     ],
+     [
+      "S041",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S042",
+      "side B",
+      "male",
+      "no"
+     ],
+     [
+      "S043",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S044",
+      "side B",
+      "male",
+      "no"
+     ],
+     [
+      "S045",
+      "side B",
+      "female",
+      "no"
+     ],
+     [
+      "S046",
+      "side B",
+      "male",
+      "no"
+     ]
+    ],
+    "seed": 3000,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Cochran-Mantel-Haenszel test (no continuity correction), with the Mantel-Haenszel common odds ratio, stratified by sex",
+    "id": "cmh",
+    "assumptions": "Independent individuals, each counted once; the odds ratio between the sides is the same in every stratum (not tested); large-sample chi-square over all strata together, not within each.",
+    "lines": [
+     [
+      "table, all strata together (rows: side B, side A; columns: yes, no)",
+      [
+       [
+        8,
+        16
+       ],
+       [
+        4,
+        18
+       ]
+      ]
+     ],
+     [
+      "table by stratum (sex), same rows and columns",
+      {
+       "female": [
+        [
+         1,
+         11
+        ],
+        [
+         1,
+         10
+        ]
+       ],
+       "male": [
+        [
+         7,
+         5
+        ],
+        [
+         3,
+         8
+        ]
+       ]
+      }
+     ],
+     [
+      "share with a yes, side B and side A",
+      [
+       0.3333333333333333,
+       0.18181818181818182
+      ]
+     ],
+     [
+      "common odds ratio, side B to side A (Mantel-Haenszel)",
+      2.5384615384615383
+     ],
+     [
+      "95% interval (Robins-Breslow-Greenland)",
+      [
+       0.5842432831310509,
+       11.02928723068113
+      ]
+     ],
+     [
+      "strata used",
+      2
+     ],
+     [
+      "chi-square (Cochran-Mantel-Haenszel, no continuity correction)",
+      1.5503875968992245
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.21307823020073513
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "cmh-block",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C62",
+    "id": "cmh",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     },
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "delivery",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S015",
+      "side A",
+      "female",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S016",
+      "side A",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S017",
+      "side A",
+      "female",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S018",
+      "side A",
+      "male",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S019",
+      "side A",
+      "female",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S020",
+      "side A",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S021",
+      "side A",
+      "female",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S022",
+      "side A",
+      "male",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S023",
+      "side A",
+      "female",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S024",
+      "side A",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S025",
+      "side A",
+      "female",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S026",
+      "side A",
+      "male",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S027",
+      "side B",
+      "female",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S028",
+      "side B",
+      "male",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S029",
+      "side B",
+      "female",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S030",
+      "side B",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S031",
+      "side B",
+      "female",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S032",
+      "side B",
+      "male",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S033",
+      "side B",
+      "female",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S034",
+      "side B",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S035",
+      "side B",
+      "female",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S036",
+      "side B",
+      "male",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S037",
+      "side B",
+      "female",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S038",
+      "side B",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S039",
+      "side B",
+      "female",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S040",
+      "side B",
+      "male",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S041",
+      "side B",
+      "female",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S042",
+      "side B",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S043",
+      "side B",
+      "female",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S044",
+      "side B",
+      "male",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S045",
+      "side B",
+      "female",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S046",
+      "side B",
+      "male",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S047",
+      "side B",
+      "female",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S048",
+      "side B",
+      "male",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S049",
+      "side B",
+      "female",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S050",
+      "side B",
+      "male",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S051",
+      "side B",
+      "female",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S052",
+      "side B",
+      "male",
+      "delivery 1",
+      "yes"
+     ]
+    ],
+    "seed": 3001,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Cochran-Mantel-Haenszel test (no continuity correction), with the Mantel-Haenszel common odds ratio, stratified by sex and the delivery",
+    "id": "cmh",
+    "assumptions": "Independent individuals, each counted once; the odds ratio between the sides is the same in every stratum (not tested); large-sample chi-square over all strata together, not within each.",
+    "lines": [
+     [
+      "table, all strata together (rows: side B, side A; columns: yes, no)",
+      [
+       [
+        16,
+        10
+       ],
+       [
+        12,
+        14
+       ]
+      ]
+     ],
+     [
+      "table by stratum (sex, delivery), same rows and columns",
+      {
+       "female | delivery 1": [
+        [
+         4,
+         3
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "male | delivery 1": [
+        [
+         4,
+         3
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       "female | delivery 2": [
+        [
+         3,
+         3
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       "male | delivery 2": [
+        [
+         5,
+         1
+        ],
+        [
+         6,
+         0
+        ]
+       ]
+      }
+     ],
+     [
+      "share with a yes, side B and side A",
+      [
+       0.6153846153846154,
+       0.46153846153846156
+      ]
+     ],
+     [
+      "common odds ratio, side B to side A (Mantel-Haenszel)",
+      2.0769230769230766
+     ],
+     [
+      "95% interval (Robins-Breslow-Greenland)",
+      [
+       0.6277333718738012,
+       6.87172239159339
+      ]
+     ],
+     [
+      "strata used",
+      4
+     ],
+     [
+      "chi-square (Cochran-Mantel-Haenszel, no continuity correction)",
+      1.4019607843137254
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.23639554717938138
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "gcmh-yesno-3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "C62 (generalised)",
+    "id": "gcmh",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "delivery",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S002",
+      "side A",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S003",
+      "side A",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S004",
+      "side A",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S005",
+      "side A",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S006",
+      "side A",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S007",
+      "side A",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S008",
+      "side A",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S009",
+      "side A",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S010",
+      "side A",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S011",
+      "side A",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S012",
+      "side A",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S013",
+      "side A",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S014",
+      "side A",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S015",
+      "side A",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S016",
+      "side A",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S017",
+      "side A",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S018",
+      "side A",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S019",
+      "side A",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S020",
+      "side A",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S021",
+      "side B",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S022",
+      "side B",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S023",
+      "side B",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S024",
+      "side B",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S025",
+      "side B",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S026",
+      "side B",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S027",
+      "side B",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S028",
+      "side B",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S029",
+      "side B",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S030",
+      "side B",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S031",
+      "side B",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S032",
+      "side B",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S033",
+      "side B",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S034",
+      "side B",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S035",
+      "side B",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S036",
+      "side B",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S037",
+      "side B",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S038",
+      "side B",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S039",
+      "side B",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S040",
+      "side B",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S041",
+      "side C",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S042",
+      "side C",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S043",
+      "side C",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S044",
+      "side C",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S045",
+      "side C",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S046",
+      "side C",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S047",
+      "side C",
+      "delivery 1",
+      "yes"
+     ],
+     [
+      "S048",
+      "side C",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S049",
+      "side C",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S050",
+      "side C",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S051",
+      "side C",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S052",
+      "side C",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S053",
+      "side C",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S054",
+      "side C",
+      "delivery 2",
+      "yes"
+     ],
+     [
+      "S055",
+      "side C",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S056",
+      "side C",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S057",
+      "side C",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S058",
+      "side C",
+      "delivery 2",
+      "no"
+     ],
+     [
+      "S059",
+      "side C",
+      "delivery 1",
+      "no"
+     ],
+     [
+      "S060",
+      "side C",
+      "delivery 2",
+      "yes"
+     ]
+    ],
+    "seed": 3002,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Generalised Cochran-Mantel-Haenszel test for general association, stratified by the delivery",
+    "id": "gcmh",
+    "assumptions": "Independent individuals, each counted once; the strata are fixed by the design; large-sample chi-square over all strata together.",
+    "lines": [
+     [
+      "table, all strata together (rows: side A, side B, side C; columns: no, yes)",
+      [
+       [
+        15,
+        5
+       ],
+       [
+        8,
+        12
+       ],
+       [
+        12,
+        8
+       ]
+      ]
+     ],
+     [
+      "table by stratum (delivery), same rows and columns",
+      {
+       "delivery 1": [
+        [
+         9,
+         1
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         9,
+         1
+        ]
+       ],
+       "delivery 2": [
+        [
+         6,
+         4
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         7
+        ]
+       ]
+      }
+     ],
+     [
+      "strata used",
+      2
+     ],
+     [
+      "chi-square (generalised Cochran-Mantel-Haenszel, general association)",
+      5.692307692307693
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.05806722742370335
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "gcmh-category",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C62 (generalised)",
+    "id": "gcmh",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      "type 2"
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      "type 1"
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      "type 2"
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      "type 1"
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      "type 2"
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      "type 3"
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      "type 3"
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      "type 3"
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      "type 1"
+     ],
+     [
+      "S015",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S016",
+      "side A",
+      "male",
+      "type 3"
+     ],
+     [
+      "S017",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S018",
+      "side A",
+      "male",
+      "type 3"
+     ],
+     [
+      "S019",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S020",
+      "side A",
+      "male",
+      "type 1"
+     ],
+     [
+      "S021",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S022",
+      "side A",
+      "male",
+      "type 2"
+     ],
+     [
+      "S023",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S024",
+      "side A",
+      "male",
+      "type 1"
+     ],
+     [
+      "S025",
+      "side A",
+      "female",
+      "type 3"
+     ],
+     [
+      "S026",
+      "side A",
+      "male",
+      "type 3"
+     ],
+     [
+      "S027",
+      "side A",
+      "female",
+      "type 2"
+     ],
+     [
+      "S028",
+      "side A",
+      "male",
+      "type 1"
+     ],
+     [
+      "S029",
+      "side A",
+      "female",
+      "type 1"
+     ],
+     [
+      "S030",
+      "side A",
+      "male",
+      "type 3"
+     ],
+     [
+      "S031",
+      "side B",
+      "female",
+      "type 2"
+     ],
+     [
+      "S032",
+      "side B",
+      "male",
+      "type 2"
+     ],
+     [
+      "S033",
+      "side B",
+      "female",
+      "type 1"
+     ],
+     [
+      "S034",
+      "side B",
+      "male",
+      "type 3"
+     ],
+     [
+      "S035",
+      "side B",
+      "female",
+      "type 2"
+     ],
+     [
+      "S036",
+      "side B",
+      "male",
+      "type 3"
+     ],
+     [
+      "S037",
+      "side B",
+      "female",
+      "type 2"
+     ],
+     [
+      "S038",
+      "side B",
+      "male",
+      "type 3"
+     ],
+     [
+      "S039",
+      "side B",
+      "female",
+      "type 1"
+     ],
+     [
+      "S040",
+      "side B",
+      "male",
+      "type 2"
+     ],
+     [
+      "S041",
+      "side B",
+      "female",
+      "type 3"
+     ],
+     [
+      "S042",
+      "side B",
+      "male",
+      "type 1"
+     ],
+     [
+      "S043",
+      "side B",
+      "female",
+      "type 1"
+     ],
+     [
+      "S044",
+      "side B",
+      "male",
+      "type 2"
+     ],
+     [
+      "S045",
+      "side B",
+      "female",
+      "type 1"
+     ],
+     [
+      "S046",
+      "side B",
+      "male",
+      "type 2"
+     ],
+     [
+      "S047",
+      "side B",
+      "female",
+      "type 1"
+     ],
+     [
+      "S048",
+      "side B",
+      "male",
+      "type 3"
+     ],
+     [
+      "S049",
+      "side B",
+      "female",
+      "type 3"
+     ],
+     [
+      "S050",
+      "side B",
+      "male",
+      "type 1"
+     ],
+     [
+      "S051",
+      "side B",
+      "female",
+      "type 1"
+     ],
+     [
+      "S052",
+      "side B",
+      "male",
+      "type 2"
+     ],
+     [
+      "S053",
+      "side B",
+      "female",
+      "type 2"
+     ],
+     [
+      "S054",
+      "side B",
+      "male",
+      "type 3"
+     ],
+     [
+      "S055",
+      "side B",
+      "female",
+      "type 2"
+     ],
+     [
+      "S056",
+      "side B",
+      "male",
+      "type 3"
+     ],
+     [
+      "S057",
+      "side B",
+      "female",
+      "type 1"
+     ],
+     [
+      "S058",
+      "side B",
+      "male",
+      "type 2"
+     ],
+     [
+      "S059",
+      "side B",
+      "female",
+      "type 2"
+     ],
+     [
+      "S060",
+      "side B",
+      "male",
+      "type 3"
+     ]
+    ],
+    "seed": 3003,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Generalised Cochran-Mantel-Haenszel test for general association, stratified by sex",
+    "id": "gcmh",
+    "assumptions": "Independent individuals, each counted once; the strata are fixed by the design; large-sample chi-square over all strata together.",
+    "lines": [
+     [
+      "table, all strata together (rows: side A, side B; columns: type 1, type 2, type 3)",
+      [
+       [
+        17,
+        5,
+        8
+       ],
+       [
+        9,
+        12,
+        9
+       ]
+      ]
+     ],
+     [
+      "table by stratum (sex), same rows and columns",
+      {
+       "female": [
+        [
+         11,
+         3,
+         1
+        ],
+        [
+         7,
+         6,
+         2
+        ]
+       ],
+       "male": [
+        [
+         6,
+         2,
+         7
+        ],
+        [
+         2,
+         6,
+         7
+        ]
+       ]
+      }
+     ],
+     [
+      "strata used",
+      2
+     ],
+     [
+      "chi-square (generalised Cochran-Mantel-Haenszel, general association)",
+      5.4391548193556805
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.06590259834296869
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "gcmh-category-3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "C62 (generalised)",
+    "id": "gcmh",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     },
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "delivery",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      "delivery 2",
+      "type 1"
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      "delivery 2",
+      "type 1"
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S015",
+      "side A",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S016",
+      "side A",
+      "male",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S017",
+      "side A",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S018",
+      "side A",
+      "male",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S019",
+      "side A",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S020",
+      "side A",
+      "male",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S021",
+      "side A",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S022",
+      "side A",
+      "male",
+      "delivery 1",
+      "type 3"
+     ],
+     [
+      "S023",
+      "side A",
+      "female",
+      "delivery 2",
+      "type 1"
+     ],
+     [
+      "S024",
+      "side A",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S025",
+      "side B",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S026",
+      "side B",
+      "male",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S027",
+      "side B",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S028",
+      "side B",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S029",
+      "side B",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S030",
+      "side B",
+      "male",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S031",
+      "side B",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S032",
+      "side B",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S033",
+      "side B",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S034",
+      "side B",
+      "male",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S035",
+      "side B",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S036",
+      "side B",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S037",
+      "side B",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S038",
+      "side B",
+      "male",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S039",
+      "side B",
+      "female",
+      "delivery 2",
+      "type 1"
+     ],
+     [
+      "S040",
+      "side B",
+      "male",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S041",
+      "side B",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S042",
+      "side B",
+      "male",
+      "delivery 1",
+      "type 3"
+     ],
+     [
+      "S043",
+      "side B",
+      "female",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S044",
+      "side B",
+      "male",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S045",
+      "side B",
+      "female",
+      "delivery 1",
+      "type 3"
+     ],
+     [
+      "S046",
+      "side B",
+      "male",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S047",
+      "side B",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S048",
+      "side B",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S049",
+      "side C",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S050",
+      "side C",
+      "male",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S051",
+      "side C",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S052",
+      "side C",
+      "male",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S053",
+      "side C",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S054",
+      "side C",
+      "male",
+      "delivery 1",
+      "type 3"
+     ],
+     [
+      "S055",
+      "side C",
+      "female",
+      "delivery 2",
+      "type 1"
+     ],
+     [
+      "S056",
+      "side C",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S057",
+      "side C",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S058",
+      "side C",
+      "male",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S059",
+      "side C",
+      "female",
+      "delivery 2",
+      "type 1"
+     ],
+     [
+      "S060",
+      "side C",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S061",
+      "side C",
+      "female",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S062",
+      "side C",
+      "male",
+      "delivery 1",
+      "type 3"
+     ],
+     [
+      "S063",
+      "side C",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S064",
+      "side C",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S065",
+      "side C",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S066",
+      "side C",
+      "male",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S067",
+      "side C",
+      "female",
+      "delivery 2",
+      "type 2"
+     ],
+     [
+      "S068",
+      "side C",
+      "male",
+      "delivery 2",
+      "type 3"
+     ],
+     [
+      "S069",
+      "side C",
+      "female",
+      "delivery 1",
+      "type 1"
+     ],
+     [
+      "S070",
+      "side C",
+      "male",
+      "delivery 1",
+      "type 2"
+     ],
+     [
+      "S071",
+      "side C",
+      "female",
+      "delivery 2",
+      "type 1"
+     ],
+     [
+      "S072",
+      "side C",
+      "male",
+      "delivery 2",
+      "type 1"
+     ]
+    ],
+    "seed": 3004,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Generalised Cochran-Mantel-Haenszel test for general association, stratified by sex and the delivery",
+    "id": "gcmh",
+    "assumptions": "Independent individuals, each counted once; the strata are fixed by the design; large-sample chi-square over all strata together.",
+    "lines": [
+     [
+      "table, all strata together (rows: side A, side B, side C; columns: type 1, type 2, type 3)",
+      [
+       [
+        11,
+        10,
+        3
+       ],
+       [
+        8,
+        9,
+        7
+       ],
+       [
+        10,
+        8,
+        6
+       ]
+      ]
+     ],
+     [
+      "table by stratum (sex, delivery), same rows and columns",
+      {
+       "female | delivery 1": [
+        [
+         6,
+         0,
+         0
+        ],
+        [
+         5,
+         0,
+         1
+        ],
+        [
+         5,
+         1,
+         0
+        ]
+       ],
+       "male | delivery 1": [
+        [
+         2,
+         3,
+         1
+        ],
+        [
+         2,
+         3,
+         1
+        ],
+        [
+         1,
+         3,
+         2
+        ]
+       ],
+       "female | delivery 2": [
+        [
+         3,
+         3,
+         0
+        ],
+        [
+         1,
+         4,
+         1
+        ],
+        [
+         3,
+         3,
+         0
+        ]
+       ],
+       "male | delivery 2": [
+        [
+         0,
+         4,
+         2
+        ],
+        [
+         0,
+         2,
+         4
+        ],
+        [
+         1,
+         1,
+         4
+        ]
+       ]
+      }
+     ],
+     [
+      "strata used",
+      4
+     ],
+     [
+      "chi-square (generalised Cochran-Mantel-Haenszel, general association)",
+      3.177505815717609
+     ],
+     [
+      "df",
+      4
+     ],
+     [
+      "p",
+      0.5285717872288731
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "vanelteren-score",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C63",
+    "id": "vanelteren",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      3
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      3
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      2
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      4
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      3
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      2
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      3
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      4
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      2
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      3
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      3
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      5
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      2
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      5
+     ],
+     [
+      "S015",
+      "side A",
+      "female",
+      1
+     ],
+     [
+      "S016",
+      "side B",
+      "male",
+      3
+     ],
+     [
+      "S017",
+      "side B",
+      "female",
+      5
+     ],
+     [
+      "S018",
+      "side B",
+      "male",
+      5
+     ],
+     [
+      "S019",
+      "side B",
+      "female",
+      4
+     ],
+     [
+      "S020",
+      "side B",
+      "male",
+      5
+     ],
+     [
+      "S021",
+      "side B",
+      "female",
+      4
+     ],
+     [
+      "S022",
+      "side B",
+      "male",
+      4
+     ],
+     [
+      "S023",
+      "side B",
+      "female",
+      4
+     ],
+     [
+      "S024",
+      "side B",
+      "male",
+      3
+     ],
+     [
+      "S025",
+      "side B",
+      "female",
+      3
+     ],
+     [
+      "S026",
+      "side B",
+      "male",
+      4
+     ],
+     [
+      "S027",
+      "side B",
+      "female",
+      3
+     ],
+     [
+      "S028",
+      "side B",
+      "male",
+      4
+     ],
+     [
+      "S029",
+      "side B",
+      "female",
+      3
+     ],
+     [
+      "S030",
+      "side B",
+      "male",
+      5
+     ],
+     [
+      "S031",
+      "side B",
+      "female",
+      3
+     ]
+    ],
+    "seed": 3005,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "van Elteren's stratified rank test, stratified by sex",
+    "id": "vanelteren",
+    "assumptions": "Independent values; only their order inside each stratum is used; the shift between the sides is in the same direction in every stratum (not tested); large-sample chi-square.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 15,
+       "side B": 16
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 3,
+       "side B": 4
+      }
+     ],
+     [
+      "strata used (combinations of sex) out of found",
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "chi-square (CMH mean scores, modified ridit scores: van Elteren's test)",
+      5.946166394779771
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.014749328084573705
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "vanelteren-count",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C63",
+    "id": "vanelteren",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     },
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "delivery",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      "delivery 1",
+      6
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      "delivery 1",
+      21
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      "delivery 2",
+      15
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      "delivery 2",
+      23
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      "delivery 1",
+      9
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      "delivery 1",
+      16
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      "delivery 2",
+      18
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      "delivery 2",
+      27
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      "delivery 1",
+      11
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      "delivery 1",
+      17
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      "delivery 2",
+      19
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      "delivery 2",
+      21
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      "delivery 1",
+      9
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      "delivery 1",
+      30
+     ],
+     [
+      "S015",
+      "side A",
+      "female",
+      "delivery 2",
+      16
+     ],
+     [
+      "S016",
+      "side A",
+      "male",
+      "delivery 2",
+      32
+     ],
+     [
+      "S017",
+      "side B",
+      "female",
+      "delivery 1",
+      22
+     ],
+     [
+      "S018",
+      "side B",
+      "male",
+      "delivery 1",
+      36
+     ],
+     [
+      "S019",
+      "side B",
+      "female",
+      "delivery 2",
+      23
+     ],
+     [
+      "S020",
+      "side B",
+      "male",
+      "delivery 2",
+      43
+     ],
+     [
+      "S021",
+      "side B",
+      "female",
+      "delivery 1",
+      7
+     ],
+     [
+      "S022",
+      "side B",
+      "male",
+      "delivery 1",
+      33
+     ],
+     [
+      "S023",
+      "side B",
+      "female",
+      "delivery 2",
+      21
+     ],
+     [
+      "S024",
+      "side B",
+      "male",
+      "delivery 2",
+      33
+     ],
+     [
+      "S025",
+      "side B",
+      "female",
+      "delivery 1",
+      18
+     ],
+     [
+      "S026",
+      "side B",
+      "male",
+      "delivery 1",
+      35
+     ],
+     [
+      "S027",
+      "side B",
+      "female",
+      "delivery 2",
+      39
+     ],
+     [
+      "S028",
+      "side B",
+      "male",
+      "delivery 2",
+      23
+     ],
+     [
+      "S029",
+      "side B",
+      "female",
+      "delivery 1",
+      19
+     ],
+     [
+      "S030",
+      "side B",
+      "male",
+      "delivery 1",
+      26
+     ],
+     [
+      "S031",
+      "side B",
+      "female",
+      "delivery 2",
+      31
+     ],
+     [
+      "S032",
+      "side B",
+      "male",
+      "delivery 2",
+      26
+     ],
+     [
+      "S033",
+      "side B",
+      "female",
+      "delivery 1",
+      21
+     ],
+     [
+      "S034",
+      "side B",
+      "male",
+      "delivery 1",
+      22
+     ]
+    ],
+    "seed": 3006,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "van Elteren's stratified rank test, stratified by sex and the delivery",
+    "id": "vanelteren",
+    "assumptions": "Independent values; only their order inside each stratum is used; the shift between the sides is in the same direction in every stratum (not tested); large-sample chi-square.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 16,
+       "side B": 18
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 17.5,
+       "side B": 24.5
+      }
+     ],
+     [
+      "strata used (combinations of sex, delivery) out of found",
+      [
+       4,
+       4
+      ]
+     ],
+     [
+      "chi-square (CMH mean scores, modified ridit scores: van Elteren's test)",
+      12.316571066615051
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.00044895467279994406
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "vanelteren-3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "C63",
+    "id": "vanelteren3",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      2
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      5
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      1
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      4
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      2
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      6
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      5
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      6
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      4
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      5
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      5
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      5
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      4
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      3
+     ],
+     [
+      "S015",
+      "side B",
+      "female",
+      4
+     ],
+     [
+      "S016",
+      "side B",
+      "male",
+      3
+     ],
+     [
+      "S017",
+      "side B",
+      "female",
+      4
+     ],
+     [
+      "S018",
+      "side B",
+      "male",
+      5
+     ],
+     [
+      "S019",
+      "side B",
+      "female",
+      4
+     ],
+     [
+      "S020",
+      "side B",
+      "male",
+      6
+     ],
+     [
+      "S021",
+      "side B",
+      "female",
+      2
+     ],
+     [
+      "S022",
+      "side B",
+      "male",
+      6
+     ],
+     [
+      "S023",
+      "side B",
+      "female",
+      4
+     ],
+     [
+      "S024",
+      "side B",
+      "male",
+      4
+     ],
+     [
+      "S025",
+      "side B",
+      "female",
+      3
+     ],
+     [
+      "S026",
+      "side B",
+      "male",
+      6
+     ],
+     [
+      "S027",
+      "side B",
+      "female",
+      3
+     ],
+     [
+      "S028",
+      "side B",
+      "male",
+      7
+     ],
+     [
+      "S029",
+      "side C",
+      "female",
+      4
+     ],
+     [
+      "S030",
+      "side C",
+      "male",
+      5
+     ],
+     [
+      "S031",
+      "side C",
+      "female",
+      3
+     ],
+     [
+      "S032",
+      "side C",
+      "male",
+      7
+     ],
+     [
+      "S033",
+      "side C",
+      "female",
+      6
+     ],
+     [
+      "S034",
+      "side C",
+      "male",
+      6
+     ],
+     [
+      "S035",
+      "side C",
+      "female",
+      1
+     ],
+     [
+      "S036",
+      "side C",
+      "male",
+      4
+     ],
+     [
+      "S037",
+      "side C",
+      "female",
+      6
+     ],
+     [
+      "S038",
+      "side C",
+      "male",
+      7
+     ],
+     [
+      "S039",
+      "side C",
+      "female",
+      5
+     ],
+     [
+      "S040",
+      "side C",
+      "male",
+      7
+     ],
+     [
+      "S041",
+      "side C",
+      "female",
+      3
+     ],
+     [
+      "S042",
+      "side C",
+      "male",
+      6
+     ]
+    ],
+    "seed": 3007,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Stratified rank test for three or more sides (CMH mean scores, modified ridit scores), stratified by sex",
+    "id": "vanelteren3",
+    "assumptions": "",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 14,
+       "side B": 14,
+       "side C": 14
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 4.5,
+       "side B": 4,
+       "side C": 5.5
+      }
+     ],
+     [
+      "strata used (combinations of sex) out of found",
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "chi-square (CMH mean scores, modified ridit scores)",
+      3.4878132509440443
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.17483604577847822
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "vanelteren-holders",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38, then C63",
+    "id": "vanelteren",
+    "summary": "mean",
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      "female",
+      5
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      "female",
+      15
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      "female",
+      14
+     ],
+     [
+      "S004",
+      "side A",
+      "H02",
+      "male",
+      18
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      "male",
+      20
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      "male",
+      23
+     ],
+     [
+      "S007",
+      "side A",
+      "H03",
+      "female",
+      11
+     ],
+     [
+      "S008",
+      "side A",
+      "H03",
+      "female",
+      18
+     ],
+     [
+      "S009",
+      "side A",
+      "H03",
+      "female",
+      11
+     ],
+     [
+      "S010",
+      "side A",
+      "H04",
+      "male",
+      21
+     ],
+     [
+      "S011",
+      "side A",
+      "H04",
+      "male",
+      24
+     ],
+     [
+      "S012",
+      "side A",
+      "H04",
+      "male",
+      24
+     ],
+     [
+      "S013",
+      "side A",
+      "H05",
+      "female",
+      13
+     ],
+     [
+      "S014",
+      "side A",
+      "H05",
+      "female",
+      8
+     ],
+     [
+      "S015",
+      "side A",
+      "H05",
+      "female",
+      9
+     ],
+     [
+      "S016",
+      "side A",
+      "H06",
+      "male",
+      20
+     ],
+     [
+      "S017",
+      "side A",
+      "H06",
+      "male",
+      23
+     ],
+     [
+      "S018",
+      "side A",
+      "H06",
+      "male",
+      17
+     ],
+     [
+      "S019",
+      "side B",
+      "H07",
+      "female",
+      34
+     ],
+     [
+      "S020",
+      "side B",
+      "H07",
+      "female",
+      28
+     ],
+     [
+      "S021",
+      "side B",
+      "H07",
+      "female",
+      17
+     ],
+     [
+      "S022",
+      "side B",
+      "H08",
+      "male",
+      28
+     ],
+     [
+      "S023",
+      "side B",
+      "H08",
+      "male",
+      43
+     ],
+     [
+      "S024",
+      "side B",
+      "H08",
+      "male",
+      28
+     ],
+     [
+      "S025",
+      "side B",
+      "H09",
+      "female",
+      21
+     ],
+     [
+      "S026",
+      "side B",
+      "H09",
+      "female",
+      17
+     ],
+     [
+      "S027",
+      "side B",
+      "H09",
+      "female",
+      20
+     ],
+     [
+      "S028",
+      "side B",
+      "H10",
+      "male",
+      25
+     ],
+     [
+      "S029",
+      "side B",
+      "H10",
+      "male",
+      31
+     ],
+     [
+      "S030",
+      "side B",
+      "H10",
+      "male",
+      34
+     ],
+     [
+      "S031",
+      "side B",
+      "H11",
+      "female",
+      18
+     ],
+     [
+      "S032",
+      "side B",
+      "H11",
+      "female",
+      18
+     ],
+     [
+      "S033",
+      "side B",
+      "H11",
+      "female",
+      28
+     ],
+     [
+      "S034",
+      "side B",
+      "H12",
+      "male",
+      24
+     ],
+     [
+      "S035",
+      "side B",
+      "H12",
+      "male",
+      26
+     ],
+     [
+      "S036",
+      "side B",
+      "H12",
+      "male",
+      31
+     ]
+    ],
+    "seed": 3008,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then van Elteren's stratified rank test, stratified by sex",
+    "id": "vanelteren",
+    "assumptions": "Independent values; only their order inside each stratum is used; the shift between the sides is in the same direction in every stratum (not tested); large-sample chi-square.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 16.666666666666668,
+       "side B": 26.666666666666664
+      }
+     ],
+     [
+      "strata used (combinations of sex) out of found",
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "chi-square (CMH mean scores, modified ridit scores: van Elteren's test)",
+      7.714285714285716
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.005478553242547364
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "vanelteren-holders-within",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38 with C32, then C63",
+    "id": "vanelteren",
+    "summary": "mean",
+    "blocks": [
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     }
+    ],
+    "sexWithin": true
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "sex",
+     "delivery",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      "female",
+      "delivery 1",
+      2
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      "male",
+      "delivery 1",
+      3
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      "female",
+      "delivery 1",
+      2
+     ],
+     [
+      "S004",
+      "side A",
+      "H01",
+      "male",
+      "delivery 1",
+      3
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      "female",
+      "delivery 2",
+      2
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      "male",
+      "delivery 2",
+      2
+     ],
+     [
+      "S007",
+      "side A",
+      "H02",
+      "female",
+      "delivery 2",
+      1
+     ],
+     [
+      "S008",
+      "side A",
+      "H02",
+      "male",
+      "delivery 2",
+      4
+     ],
+     [
+      "S009",
+      "side A",
+      "H03",
+      "female",
+      "delivery 1",
+      3
+     ],
+     [
+      "S010",
+      "side A",
+      "H03",
+      "male",
+      "delivery 1",
+      3
+     ],
+     [
+      "S011",
+      "side A",
+      "H03",
+      "female",
+      "delivery 1",
+      1
+     ],
+     [
+      "S012",
+      "side A",
+      "H03",
+      "male",
+      "delivery 1",
+      2
+     ],
+     [
+      "S013",
+      "side A",
+      "H04",
+      "female",
+      "delivery 2",
+      4
+     ],
+     [
+      "S014",
+      "side A",
+      "H04",
+      "male",
+      "delivery 2",
+      3
+     ],
+     [
+      "S015",
+      "side A",
+      "H04",
+      "female",
+      "delivery 2",
+      3
+     ],
+     [
+      "S016",
+      "side A",
+      "H04",
+      "male",
+      "delivery 2",
+      3
+     ],
+     [
+      "S017",
+      "side A",
+      "H05",
+      "female",
+      "delivery 1",
+      2
+     ],
+     [
+      "S018",
+      "side A",
+      "H05",
+      "male",
+      "delivery 1",
+      2
+     ],
+     [
+      "S019",
+      "side A",
+      "H05",
+      "female",
+      "delivery 1",
+      2
+     ],
+     [
+      "S020",
+      "side A",
+      "H05",
+      "male",
+      "delivery 1",
+      1
+     ],
+     [
+      "S021",
+      "side A",
+      "H06",
+      "female",
+      "delivery 2",
+      3
+     ],
+     [
+      "S022",
+      "side A",
+      "H06",
+      "male",
+      "delivery 2",
+      4
+     ],
+     [
+      "S023",
+      "side A",
+      "H06",
+      "female",
+      "delivery 2",
+      4
+     ],
+     [
+      "S024",
+      "side A",
+      "H06",
+      "male",
+      "delivery 2",
+      5
+     ],
+     [
+      "S025",
+      "side B",
+      "H07",
+      "female",
+      "delivery 1",
+      1
+     ],
+     [
+      "S026",
+      "side B",
+      "H07",
+      "male",
+      "delivery 1",
+      3
+     ],
+     [
+      "S027",
+      "side B",
+      "H07",
+      "female",
+      "delivery 1",
+      3
+     ],
+     [
+      "S028",
+      "side B",
+      "H07",
+      "male",
+      "delivery 1",
+      3
+     ],
+     [
+      "S029",
+      "side B",
+      "H08",
+      "female",
+      "delivery 2",
+      5
+     ],
+     [
+      "S030",
+      "side B",
+      "H08",
+      "male",
+      "delivery 2",
+      5
+     ],
+     [
+      "S031",
+      "side B",
+      "H08",
+      "female",
+      "delivery 2",
+      5
+     ],
+     [
+      "S032",
+      "side B",
+      "H08",
+      "male",
+      "delivery 2",
+      5
+     ],
+     [
+      "S033",
+      "side B",
+      "H09",
+      "female",
+      "delivery 1",
+      2
+     ],
+     [
+      "S034",
+      "side B",
+      "H09",
+      "male",
+      "delivery 1",
+      3
+     ],
+     [
+      "S035",
+      "side B",
+      "H09",
+      "female",
+      "delivery 1",
+      3
+     ],
+     [
+      "S036",
+      "side B",
+      "H09",
+      "male",
+      "delivery 1",
+      4
+     ],
+     [
+      "S037",
+      "side B",
+      "H10",
+      "female",
+      "delivery 2",
+      4
+     ],
+     [
+      "S038",
+      "side B",
+      "H10",
+      "male",
+      "delivery 2",
+      5
+     ],
+     [
+      "S039",
+      "side B",
+      "H10",
+      "female",
+      "delivery 2",
+      4
+     ],
+     [
+      "S040",
+      "side B",
+      "H10",
+      "male",
+      "delivery 2",
+      5
+     ],
+     [
+      "S041",
+      "side B",
+      "H11",
+      "female",
+      "delivery 1",
+      5
+     ],
+     [
+      "S042",
+      "side B",
+      "H11",
+      "male",
+      "delivery 1",
+      5
+     ],
+     [
+      "S043",
+      "side B",
+      "H11",
+      "female",
+      "delivery 1",
+      3
+     ],
+     [
+      "S044",
+      "side B",
+      "H11",
+      "male",
+      "delivery 1",
+      3
+     ],
+     [
+      "S045",
+      "side B",
+      "H12",
+      "female",
+      "delivery 2",
+      3
+     ],
+     [
+      "S046",
+      "side B",
+      "H12",
+      "male",
+      "delivery 2",
+      4
+     ],
+     [
+      "S047",
+      "side B",
+      "H12",
+      "female",
+      "delivery 2",
+      4
+     ],
+     [
+      "S048",
+      "side B",
+      "H12",
+      "male",
+      "delivery 2",
+      5
+     ]
+    ],
+    "seed": 3009,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage (the sexes averaged), then van Elteren's stratified rank test, stratified by the delivery",
+    "id": "vanelteren",
+    "assumptions": "Independent values; only their order inside each stratum is used; the shift between the sides is in the same direction in every stratum (not tested); large-sample chi-square.",
+    "lines": [
+     [
+      "one value per holder (the mean of each sex in the holder, then the plain mean of the two), number of holders by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 2.375,
+       "side B": 4
+      }
+     ],
+     [
+      "strata used (combinations of delivery) out of found",
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "chi-square (CMH mean scores, modified ridit scores: van Elteren's test)",
+      6.2745098039215685
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.012248700038386432
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "stratlogrank",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C64 (stratified)",
+    "id": "stratlogrank",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "time",
+     "event"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      12.4,
+      1
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      14.33,
+      1
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      7.59,
+      1
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      7.26,
+      1
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      2.69,
+      1
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      3.94,
+      1
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      5.71,
+      1
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      20,
+      0
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      17.91,
+      1
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      12.04,
+      1
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      20,
+      0
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      20,
+      0
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      4.35,
+      1
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      3.95,
+      1
+     ],
+     [
+      "S015",
+      "side A",
+      "female",
+      17.11,
+      1
+     ],
+     [
+      "S016",
+      "side A",
+      "male",
+      0.09,
+      1
+     ],
+     [
+      "S017",
+      "side A",
+      "female",
+      20,
+      0
+     ],
+     [
+      "S018",
+      "side A",
+      "male",
+      0.03,
+      1
+     ],
+     [
+      "S019",
+      "side A",
+      "female",
+      10.64,
+      1
+     ],
+     [
+      "S020",
+      "side A",
+      "male",
+      20,
+      0
+     ],
+     [
+      "S021",
+      "side B",
+      "female",
+      1.49,
+      1
+     ],
+     [
+      "S022",
+      "side B",
+      "male",
+      3.88,
+      1
+     ],
+     [
+      "S023",
+      "side B",
+      "female",
+      2.52,
+      1
+     ],
+     [
+      "S024",
+      "side B",
+      "male",
+      14.87,
+      1
+     ],
+     [
+      "S025",
+      "side B",
+      "female",
+      20,
+      0
+     ],
+     [
+      "S026",
+      "side B",
+      "male",
+      16.04,
+      1
+     ],
+     [
+      "S027",
+      "side B",
+      "female",
+      6.85,
+      1
+     ],
+     [
+      "S028",
+      "side B",
+      "male",
+      2.35,
+      1
+     ],
+     [
+      "S029",
+      "side B",
+      "female",
+      16.79,
+      1
+     ],
+     [
+      "S030",
+      "side B",
+      "male",
+      1.22,
+      1
+     ],
+     [
+      "S031",
+      "side B",
+      "female",
+      12.88,
+      1
+     ],
+     [
+      "S032",
+      "side B",
+      "male",
+      1.68,
+      1
+     ],
+     [
+      "S033",
+      "side B",
+      "female",
+      17.89,
+      1
+     ],
+     [
+      "S034",
+      "side B",
+      "male",
+      7.26,
+      1
+     ],
+     [
+      "S035",
+      "side B",
+      "female",
+      2.62,
+      1
+     ],
+     [
+      "S036",
+      "side B",
+      "male",
+      20,
+      0
+     ],
+     [
+      "S037",
+      "side B",
+      "female",
+      20,
+      0
+     ],
+     [
+      "S038",
+      "side B",
+      "male",
+      15.95,
+      1
+     ],
+     [
+      "S039",
+      "side B",
+      "female",
+      20,
+      0
+     ],
+     [
+      "S040",
+      "side B",
+      "male",
+      2.02,
+      1
+     ]
+    ],
+    "seed": 3010,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Stratified log-rank test, stratified by sex",
+    "id": "stratlogrank",
+    "assumptions": "Independent individuals; still event-free at the end counts as censored; censoring unrelated to the side; each stratum has its own pattern of events over time; the difference between the sides is in the same direction in every stratum (not tested).",
+    "lines": [
+     [
+      "events by side",
+      {
+       "side A": 15,
+       "side B": 16
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 20,
+       "side B": 20
+      }
+     ],
+     [
+      "expected events by side, summed over the strata",
+      {
+       "side A": 15.89919565728389,
+       "side B": 15.100804342716108
+      }
+     ],
+     [
+      "strata (combinations of sex)",
+      2
+     ],
+     [
+      "stratified log-rank chi-square",
+      0.10626741760641611
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.744434314525986
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "stratlogrank-3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "C64 (stratified)",
+    "id": "stratlogrank",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     },
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "delivery",
+     "time",
+     "event"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      "delivery 1",
+      10.48,
+      1
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      "delivery 1",
+      14.1,
+      1
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      "delivery 2",
+      6.95,
+      1
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      "delivery 2",
+      4.33,
+      1
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      "delivery 1",
+      2.32,
+      1
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      "delivery 1",
+      12.43,
+      1
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      "delivery 2",
+      20,
+      0
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      "delivery 2",
+      2.17,
+      1
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      "delivery 1",
+      3.2,
+      1
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      "delivery 2",
+      20,
+      0
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      "delivery 2",
+      0.24,
+      1
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      "delivery 1",
+      14.81,
+      1
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      "delivery 1",
+      15.95,
+      1
+     ],
+     [
+      "S015",
+      "side A",
+      "female",
+      "delivery 2",
+      10.04,
+      1
+     ],
+     [
+      "S016",
+      "side A",
+      "male",
+      "delivery 2",
+      0.31,
+      1
+     ],
+     [
+      "S017",
+      "side A",
+      "female",
+      "delivery 1",
+      19.33,
+      1
+     ],
+     [
+      "S018",
+      "side A",
+      "male",
+      "delivery 1",
+      0.45,
+      1
+     ],
+     [
+      "S019",
+      "side B",
+      "female",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S020",
+      "side B",
+      "male",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S021",
+      "side B",
+      "female",
+      "delivery 2",
+      20,
+      0
+     ],
+     [
+      "S022",
+      "side B",
+      "male",
+      "delivery 2",
+      13.03,
+      1
+     ],
+     [
+      "S023",
+      "side B",
+      "female",
+      "delivery 1",
+      5.76,
+      1
+     ],
+     [
+      "S024",
+      "side B",
+      "male",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S025",
+      "side B",
+      "female",
+      "delivery 2",
+      20,
+      0
+     ],
+     [
+      "S026",
+      "side B",
+      "male",
+      "delivery 2",
+      10.39,
+      1
+     ],
+     [
+      "S027",
+      "side B",
+      "female",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S028",
+      "side B",
+      "male",
+      "delivery 1",
+      3.23,
+      1
+     ],
+     [
+      "S029",
+      "side B",
+      "female",
+      "delivery 2",
+      0.44,
+      1
+     ],
+     [
+      "S030",
+      "side B",
+      "male",
+      "delivery 2",
+      1.89,
+      1
+     ],
+     [
+      "S031",
+      "side B",
+      "female",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S032",
+      "side B",
+      "male",
+      "delivery 1",
+      4.09,
+      1
+     ],
+     [
+      "S033",
+      "side B",
+      "female",
+      "delivery 2",
+      4.79,
+      1
+     ],
+     [
+      "S034",
+      "side B",
+      "male",
+      "delivery 2",
+      1.19,
+      1
+     ],
+     [
+      "S035",
+      "side B",
+      "female",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S036",
+      "side B",
+      "male",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S037",
+      "side C",
+      "female",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S038",
+      "side C",
+      "male",
+      "delivery 1",
+      12.19,
+      1
+     ],
+     [
+      "S039",
+      "side C",
+      "female",
+      "delivery 2",
+      2.3,
+      1
+     ],
+     [
+      "S040",
+      "side C",
+      "male",
+      "delivery 2",
+      14.62,
+      1
+     ],
+     [
+      "S041",
+      "side C",
+      "female",
+      "delivery 1",
+      2.7,
+      1
+     ],
+     [
+      "S042",
+      "side C",
+      "male",
+      "delivery 1",
+      7.32,
+      1
+     ],
+     [
+      "S043",
+      "side C",
+      "female",
+      "delivery 2",
+      19.37,
+      1
+     ],
+     [
+      "S044",
+      "side C",
+      "male",
+      "delivery 2",
+      13.3,
+      1
+     ],
+     [
+      "S045",
+      "side C",
+      "female",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S046",
+      "side C",
+      "male",
+      "delivery 1",
+      10.27,
+      1
+     ],
+     [
+      "S047",
+      "side C",
+      "female",
+      "delivery 2",
+      20,
+      0
+     ],
+     [
+      "S048",
+      "side C",
+      "male",
+      "delivery 2",
+      7.03,
+      1
+     ],
+     [
+      "S049",
+      "side C",
+      "female",
+      "delivery 1",
+      20,
+      0
+     ],
+     [
+      "S050",
+      "side C",
+      "male",
+      "delivery 1",
+      3.05,
+      1
+     ],
+     [
+      "S051",
+      "side C",
+      "female",
+      "delivery 2",
+      12.98,
+      1
+     ],
+     [
+      "S052",
+      "side C",
+      "male",
+      "delivery 2",
+      14.76,
+      1
+     ],
+     [
+      "S053",
+      "side C",
+      "female",
+      "delivery 1",
+      0.28,
+      1
+     ],
+     [
+      "S054",
+      "side C",
+      "male",
+      "delivery 1",
+      20,
+      0
+     ]
+    ],
+    "seed": 3011,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Stratified log-rank test, stratified by sex and the delivery",
+    "id": "stratlogrank",
+    "assumptions": "Independent individuals; still event-free at the end counts as censored; censoring unrelated to the side; each stratum has its own pattern of events over time; the difference between the sides is in the same direction in every stratum (not tested).",
+    "lines": [
+     [
+      "events by side",
+      {
+       "side A": 15,
+       "side B": 9,
+       "side C": 13
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 18,
+       "side B": 18,
+       "side C": 18
+      }
+     ],
+     [
+      "expected events by side, summed over the strata",
+      {
+       "side A": 9.593667443667442,
+       "side B": 12.038819513819517,
+       "side C": 15.367513042513039
+      }
+     ],
+     [
+      "strata (combinations of sex, delivery)",
+      4
+     ],
+     [
+      "stratified log-rank chi-square",
+      4.51580879940382
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.10456939095155728
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "nbreg",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C55",
+    "id": "nbreg",
+    "summary": null,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "exposure",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      1.47,
+      21
+     ],
+     [
+      "S002",
+      "side A",
+      1.02,
+      14
+     ],
+     [
+      "S003",
+      "side A",
+      1.37,
+      26
+     ],
+     [
+      "S004",
+      "side A",
+      0.84,
+      15
+     ],
+     [
+      "S005",
+      "side A",
+      1.01,
+      10
+     ],
+     [
+      "S006",
+      "side A",
+      1.18,
+      11
+     ],
+     [
+      "S007",
+      "side A",
+      1.37,
+      29
+     ],
+     [
+      "S008",
+      "side A",
+      0.61,
+      19
+     ],
+     [
+      "S009",
+      "side A",
+      0.56,
+      5
+     ],
+     [
+      "S010",
+      "side A",
+      0.79,
+      7
+     ],
+     [
+      "S011",
+      "side A",
+      1.47,
+      33
+     ],
+     [
+      "S012",
+      "side A",
+      1.16,
+      17
+     ],
+     [
+      "S013",
+      "side A",
+      0.62,
+      29
+     ],
+     [
+      "S014",
+      "side A",
+      0.7,
+      11
+     ],
+     [
+      "S015",
+      "side A",
+      0.64,
+      10
+     ],
+     [
+      "S016",
+      "side A",
+      0.55,
+      10
+     ],
+     [
+      "S017",
+      "side A",
+      0.71,
+      11
+     ],
+     [
+      "S018",
+      "side A",
+      0.74,
+      16
+     ],
+     [
+      "S019",
+      "side A",
+      0.81,
+      11
+     ],
+     [
+      "S020",
+      "side A",
+      0.64,
+      11
+     ],
+     [
+      "S021",
+      "side B",
+      0.75,
+      28
+     ],
+     [
+      "S022",
+      "side B",
+      1.49,
+      29
+     ],
+     [
+      "S023",
+      "side B",
+      0.58,
+      10
+     ],
+     [
+      "S024",
+      "side B",
+      0.81,
+      33
+     ],
+     [
+      "S025",
+      "side B",
+      0.82,
+      22
+     ],
+     [
+      "S026",
+      "side B",
+      1.13,
+      4
+     ],
+     [
+      "S027",
+      "side B",
+      1.42,
+      25
+     ],
+     [
+      "S028",
+      "side B",
+      0.85,
+      31
+     ],
+     [
+      "S029",
+      "side B",
+      0.96,
+      34
+     ],
+     [
+      "S030",
+      "side B",
+      1.45,
+      44
+     ],
+     [
+      "S031",
+      "side B",
+      1.16,
+      43
+     ],
+     [
+      "S032",
+      "side B",
+      1.41,
+      38
+     ],
+     [
+      "S033",
+      "side B",
+      1,
+      16
+     ],
+     [
+      "S034",
+      "side B",
+      1.39,
+      35
+     ],
+     [
+      "S035",
+      "side B",
+      1,
+      24
+     ],
+     [
+      "S036",
+      "side B",
+      0.95,
+      33
+     ],
+     [
+      "S037",
+      "side B",
+      1.16,
+      13
+     ],
+     [
+      "S038",
+      "side B",
+      1.08,
+      19
+     ],
+     [
+      "S039",
+      "side B",
+      0.81,
+      20
+     ],
+     [
+      "S040",
+      "side B",
+      1.07,
+      30
+     ]
+    ],
+    "seed": 3012,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Negative binomial regression with the exposure as an offset (likelihood-ratio test, rate ratio)",
+    "id": "nbreg",
+    "assumptions": "Independent individuals; each count from a process whose rate is the same per unit of exposure within a side and stratum; variance mu + alpha mu squared (negative binomial); the rate ratio is the same at every level of what is allowed for (not tested).",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 20,
+       "side B": 20
+      }
+     ],
+     [
+      "total count by side",
+      {
+       "side A": 316,
+       "side B": 531
+      }
+     ],
+     [
+      "total exposure by side",
+      {
+       "side A": 18.259999999999998,
+       "side B": 21.289999999999996
+      }
+     ],
+     [
+      "alpha (extra spread, variance mu + alpha mu squared)",
+      0.12422239260699604
+     ],
+     [
+      "rate ratio, side B to side A",
+      1.4450329119050433
+     ],
+     [
+      "95% interval (Wald, log scale)",
+      [
+       1.1124802730334478,
+       1.8769951855370903
+      ]
+     ],
+     [
+      "likelihood-ratio chi-square for side",
+      6.92685511493022
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.008491086814010104
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "nbreg-sex-block",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C55 with C32",
+    "id": "nbreg",
+    "summary": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     },
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     }
+    ],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "delivery",
+     "exposure",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      "delivery 1",
+      0.64,
+      8
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      "delivery 1",
+      0.53,
+      5
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      "delivery 2",
+      1.05,
+      15
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      "delivery 2",
+      1.39,
+      20
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      "delivery 1",
+      1.4,
+      11
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      "delivery 1",
+      0.52,
+      8
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      "delivery 2",
+      0.81,
+      9
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      "delivery 2",
+      0.61,
+      11
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      "delivery 1",
+      0.94,
+      16
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      "delivery 1",
+      1.11,
+      15
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      "delivery 2",
+      1.32,
+      26
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      "delivery 2",
+      0.82,
+      13
+     ],
+     [
+      "S013",
+      "side A",
+      "female",
+      "delivery 1",
+      1.18,
+      23
+     ],
+     [
+      "S014",
+      "side A",
+      "male",
+      "delivery 1",
+      1.15,
+      16
+     ],
+     [
+      "S015",
+      "side A",
+      "female",
+      "delivery 2",
+      0.54,
+      8
+     ],
+     [
+      "S016",
+      "side A",
+      "male",
+      "delivery 2",
+      1.21,
+      17
+     ],
+     [
+      "S017",
+      "side A",
+      "female",
+      "delivery 1",
+      1.11,
+      2
+     ],
+     [
+      "S018",
+      "side A",
+      "male",
+      "delivery 1",
+      1.02,
+      11
+     ],
+     [
+      "S019",
+      "side A",
+      "female",
+      "delivery 2",
+      0.56,
+      13
+     ],
+     [
+      "S020",
+      "side A",
+      "male",
+      "delivery 2",
+      1.15,
+      15
+     ],
+     [
+      "S021",
+      "side A",
+      "female",
+      "delivery 1",
+      1.26,
+      14
+     ],
+     [
+      "S022",
+      "side A",
+      "male",
+      "delivery 1",
+      1.29,
+      25
+     ],
+     [
+      "S023",
+      "side A",
+      "female",
+      "delivery 2",
+      1.47,
+      12
+     ],
+     [
+      "S024",
+      "side A",
+      "male",
+      "delivery 2",
+      1.28,
+      21
+     ],
+     [
+      "S025",
+      "side B",
+      "female",
+      "delivery 1",
+      0.77,
+      19
+     ],
+     [
+      "S026",
+      "side B",
+      "male",
+      "delivery 1",
+      0.9,
+      11
+     ],
+     [
+      "S027",
+      "side B",
+      "female",
+      "delivery 2",
+      1.35,
+      32
+     ],
+     [
+      "S028",
+      "side B",
+      "male",
+      "delivery 2",
+      1.38,
+      38
+     ],
+     [
+      "S029",
+      "side B",
+      "female",
+      "delivery 1",
+      0.59,
+      13
+     ],
+     [
+      "S030",
+      "side B",
+      "male",
+      "delivery 1",
+      0.7,
+      12
+     ],
+     [
+      "S031",
+      "side B",
+      "female",
+      "delivery 2",
+      0.92,
+      20
+     ],
+     [
+      "S032",
+      "side B",
+      "male",
+      "delivery 2",
+      1.29,
+      35
+     ],
+     [
+      "S033",
+      "side B",
+      "female",
+      "delivery 1",
+      1.3,
+      25
+     ],
+     [
+      "S034",
+      "side B",
+      "male",
+      "delivery 1",
+      1.14,
+      13
+     ],
+     [
+      "S035",
+      "side B",
+      "female",
+      "delivery 2",
+      0.69,
+      11
+     ],
+     [
+      "S036",
+      "side B",
+      "male",
+      "delivery 2",
+      0.64,
+      38
+     ],
+     [
+      "S037",
+      "side B",
+      "female",
+      "delivery 1",
+      0.79,
+      10
+     ],
+     [
+      "S038",
+      "side B",
+      "male",
+      "delivery 1",
+      0.52,
+      16
+     ],
+     [
+      "S039",
+      "side B",
+      "female",
+      "delivery 2",
+      1.43,
+      11
+     ],
+     [
+      "S040",
+      "side B",
+      "male",
+      "delivery 2",
+      1.17,
+      27
+     ],
+     [
+      "S041",
+      "side B",
+      "female",
+      "delivery 1",
+      1.41,
+      28
+     ],
+     [
+      "S042",
+      "side B",
+      "male",
+      "delivery 1",
+      1.41,
+      28
+     ],
+     [
+      "S043",
+      "side B",
+      "female",
+      "delivery 2",
+      0.56,
+      7
+     ],
+     [
+      "S044",
+      "side B",
+      "male",
+      "delivery 2",
+      1.21,
+      21
+     ],
+     [
+      "S045",
+      "side B",
+      "female",
+      "delivery 1",
+      0.83,
+      21
+     ],
+     [
+      "S046",
+      "side B",
+      "male",
+      "delivery 1",
+      0.77,
+      36
+     ],
+     [
+      "S047",
+      "side B",
+      "female",
+      "delivery 2",
+      1.16,
+      19
+     ],
+     [
+      "S048",
+      "side B",
+      "male",
+      "delivery 2",
+      1.1,
+      27
+     ]
+    ],
+    "seed": 3013,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Negative binomial regression with the exposure as an offset (likelihood-ratio test, rate ratio), allowing for sex and the delivery",
+    "id": "nbreg",
+    "assumptions": "Independent individuals; each count from a process whose rate is the same per unit of exposure within a side and stratum; variance mu + alpha mu squared (negative binomial); the rate ratio is the same at every level of what is allowed for (not tested).",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 24,
+       "side B": 24
+      }
+     ],
+     [
+      "total count by side",
+      {
+       "side A": 334,
+       "side B": 518
+      }
+     ],
+     [
+      "total exposure by side",
+      {
+       "side A": 24.36,
+       "side B": 24.029999999999998
+      }
+     ],
+     [
+      "terms allowed for (not tested)",
+      [
+       "sex",
+       "delivery"
+      ]
+     ],
+     [
+      "alpha (extra spread, variance mu + alpha mu squared)",
+      0.08740649503574177
+     ],
+     [
+      "rate ratio, side B to side A, allowing for sex, delivery",
+      1.5866258159297988
+     ],
+     [
+      "95% interval (Wald, log scale)",
+      [
+       1.2735235918810623,
+       1.9767058072764818
+      ]
+     ],
+     [
+      "likelihood-ratio chi-square for side",
+      14.582331400924204
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.00013416663940446716
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "nbreg-3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "C55",
+    "id": "nbreg",
+    "summary": null,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "exposure",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      1.43,
+      18
+     ],
+     [
+      "S002",
+      "side A",
+      1.12,
+      28
+     ],
+     [
+      "S003",
+      "side A",
+      0.97,
+      11
+     ],
+     [
+      "S004",
+      "side A",
+      0.68,
+      14
+     ],
+     [
+      "S005",
+      "side A",
+      0.81,
+      10
+     ],
+     [
+      "S006",
+      "side A",
+      0.94,
+      25
+     ],
+     [
+      "S007",
+      "side A",
+      0.87,
+      12
+     ],
+     [
+      "S008",
+      "side A",
+      1.04,
+      15
+     ],
+     [
+      "S009",
+      "side A",
+      0.98,
+      2
+     ],
+     [
+      "S010",
+      "side A",
+      1.37,
+      23
+     ],
+     [
+      "S011",
+      "side A",
+      1.1,
+      23
+     ],
+     [
+      "S012",
+      "side A",
+      1.44,
+      24
+     ],
+     [
+      "S013",
+      "side A",
+      1.26,
+      38
+     ],
+     [
+      "S014",
+      "side A",
+      1.42,
+      36
+     ],
+     [
+      "S015",
+      "side A",
+      0.58,
+      26
+     ],
+     [
+      "S016",
+      "side A",
+      0.68,
+      12
+     ],
+     [
+      "S017",
+      "side A",
+      0.58,
+      18
+     ],
+     [
+      "S018",
+      "side A",
+      0.54,
+      7
+     ],
+     [
+      "S019",
+      "side B",
+      1.24,
+      15
+     ],
+     [
+      "S020",
+      "side B",
+      0.91,
+      26
+     ],
+     [
+      "S021",
+      "side B",
+      0.52,
+      10
+     ],
+     [
+      "S022",
+      "side B",
+      1.01,
+      14
+     ],
+     [
+      "S023",
+      "side B",
+      1.15,
+      22
+     ],
+     [
+      "S024",
+      "side B",
+      1.44,
+      40
+     ],
+     [
+      "S025",
+      "side B",
+      0.52,
+      11
+     ],
+     [
+      "S026",
+      "side B",
+      0.9,
+      24
+     ],
+     [
+      "S027",
+      "side B",
+      1.21,
+      19
+     ],
+     [
+      "S028",
+      "side B",
+      1.01,
+      25
+     ],
+     [
+      "S029",
+      "side B",
+      1.23,
+      30
+     ],
+     [
+      "S030",
+      "side B",
+      0.51,
+      20
+     ],
+     [
+      "S031",
+      "side B",
+      0.89,
+      4
+     ],
+     [
+      "S032",
+      "side B",
+      0.64,
+      20
+     ],
+     [
+      "S033",
+      "side B",
+      0.85,
+      26
+     ],
+     [
+      "S034",
+      "side B",
+      1.24,
+      33
+     ],
+     [
+      "S035",
+      "side B",
+      1.33,
+      53
+     ],
+     [
+      "S036",
+      "side B",
+      1.26,
+      4
+     ],
+     [
+      "S037",
+      "side C",
+      0.68,
+      31
+     ],
+     [
+      "S038",
+      "side C",
+      1.19,
+      25
+     ],
+     [
+      "S039",
+      "side C",
+      0.57,
+      19
+     ],
+     [
+      "S040",
+      "side C",
+      0.87,
+      43
+     ],
+     [
+      "S041",
+      "side C",
+      0.84,
+      33
+     ],
+     [
+      "S042",
+      "side C",
+      0.61,
+      11
+     ],
+     [
+      "S043",
+      "side C",
+      1.4,
+      35
+     ],
+     [
+      "S044",
+      "side C",
+      0.55,
+      16
+     ],
+     [
+      "S045",
+      "side C",
+      1.21,
+      27
+     ],
+     [
+      "S046",
+      "side C",
+      1.39,
+      27
+     ],
+     [
+      "S047",
+      "side C",
+      0.67,
+      18
+     ],
+     [
+      "S048",
+      "side C",
+      0.61,
+      21
+     ],
+     [
+      "S049",
+      "side C",
+      0.68,
+      16
+     ],
+     [
+      "S050",
+      "side C",
+      0.92,
+      15
+     ],
+     [
+      "S051",
+      "side C",
+      1.18,
+      8
+     ],
+     [
+      "S052",
+      "side C",
+      1.14,
+      30
+     ],
+     [
+      "S053",
+      "side C",
+      1.34,
+      32
+     ],
+     [
+      "S054",
+      "side C",
+      1.22,
+      39
+     ]
+    ],
+    "seed": 3014,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Negative binomial regression with the exposure as an offset (likelihood-ratio test, rate ratio)",
+    "id": "nbreg",
+    "assumptions": "Independent individuals; each count from a process whose rate is the same per unit of exposure within a side and stratum; variance mu + alpha mu squared (negative binomial); the rate ratio is the same at every level of what is allowed for (not tested).",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 18,
+       "side B": 18,
+       "side C": 18
+      }
+     ],
+     [
+      "total count by side",
+      {
+       "side A": 342,
+       "side B": 396,
+       "side C": 446
+      }
+     ],
+     [
+      "total exposure by side",
+      {
+       "side A": 17.809999999999995,
+       "side B": 17.860000000000003,
+       "side C": 17.07
+      }
+     ],
+     [
+      "alpha (extra spread, variance mu + alpha mu squared)",
+      0.16908323332426484
+     ],
+     [
+      "rate ratio, side B to side A",
+      1.1527142660576015
+     ],
+     [
+      "95% interval (Wald, log scale)",
+      [
+       0.8470256145211971,
+       1.5687249079519576
+      ]
+     ],
+     [
+      "rate ratio, side C to side A",
+      1.3886476964033567
+     ],
+     [
+      "95% interval (Wald, log scale)",
+      [
+       1.0224641229621856,
+       1.8859756361325808
+      ]
+     ],
+     [
+      "likelihood-ratio chi-square for side",
+      4.293673409121482
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.11685321498928593
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "cross-holders-t",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38, then row 5",
+    "id": "pairedt",
+    "summary": "mean",
+    "blocks": [],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "holder",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      "H01",
+      56.94,
+      59.44
+     ],
+     [
+      "S002",
+      "side B",
+      "H01",
+      57.89,
+      48.21
+     ],
+     [
+      "S003",
+      "side B",
+      "H01",
+      52.41,
+      54.9
+     ],
+     [
+      "S004",
+      "side A",
+      "H02",
+      49.03,
+      50.09
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      49.2,
+      40.7
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      52.79,
+      49.25
+     ],
+     [
+      "S007",
+      "side B",
+      "H03",
+      54.37,
+      50.11
+     ],
+     [
+      "S008",
+      "side B",
+      "H03",
+      53.04,
+      58.54
+     ],
+     [
+      "S009",
+      "side B",
+      "H03",
+      53.07,
+      50.9
+     ],
+     [
+      "S010",
+      "side A",
+      "H04",
+      45.62,
+      53.04
+     ],
+     [
+      "S011",
+      "side A",
+      "H04",
+      46.41,
+      46.79
+     ],
+     [
+      "S012",
+      "side A",
+      "H04",
+      45.83,
+      50.71
+     ],
+     [
+      "S013",
+      "side B",
+      "H05",
+      55.19,
+      53.27
+     ],
+     [
+      "S014",
+      "side B",
+      "H05",
+      53.37,
+      49.23
+     ],
+     [
+      "S015",
+      "side B",
+      "H05",
+      48.59,
+      49.36
+     ],
+     [
+      "S016",
+      "side A",
+      "H06",
+      58.65,
+      58.83
+     ],
+     [
+      "S017",
+      "side A",
+      "H06",
+      57.78,
+      51.26
+     ],
+     [
+      "S018",
+      "side A",
+      "H06",
+      48.93,
+      48.9
+     ],
+     [
+      "S019",
+      "side B",
+      "H07",
+      60.05,
+      57.51
+     ],
+     [
+      "S020",
+      "side B",
+      "H07",
+      45.41,
+      51.65
+     ],
+     [
+      "S021",
+      "side B",
+      "H07",
+      57.31,
+      51.68
+     ],
+     [
+      "S022",
+      "side A",
+      "H08",
+      48.22,
+      51.02
+     ],
+     [
+      "S023",
+      "side A",
+      "H08",
+      48.16,
+      54.63
+     ],
+     [
+      "S024",
+      "side A",
+      "H08",
+      52.73,
+      45.62
+     ]
+    ],
+    "seed": 3015,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each holder has both conditions, one after the other, the order alternating between holders; every one in it has one reading under each. Share of the variation between holders: 0.2; how closely the two readings of one follow each other: 0.5 (defaults)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage under each condition, then Paired t test",
+    "id": "pairedt",
+    "assumptions": "Pairs from the same one; the differences roughly bell-shaped, or enough of them.",
+    "lines": [
+     [
+      "one value per holder under each condition (mean), holders",
+      8
+     ],
+     [
+      "mean by condition",
+      {
+       "side A": 51.485,
+       "side B": 52.124583333333334
+      }
+     ],
+     [
+      "mean difference, side B minus side A",
+      0.6395833333333352
+     ],
+     [
+      "95% interval",
+      [
+       -1.3357236138817072,
+       2.6148902805483774
+      ]
+     ],
+     [
+      "t",
+      0.7656401264860804
+     ],
+     [
+      "df",
+      7
+     ],
+     [
+      "p",
+      0.46891485724651993
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "cross-holders-wilcoxon",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38, then row 7",
+    "id": "wilcoxon",
+    "summary": "mean",
+    "blocks": [],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "holder",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      "H01",
+      5,
+      4
+     ],
+     [
+      "S002",
+      "side B",
+      "H01",
+      7,
+      6
+     ],
+     [
+      "S003",
+      "side B",
+      "H01",
+      7,
+      7
+     ],
+     [
+      "S004",
+      "side A",
+      "H02",
+      5,
+      2
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      2,
+      1
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      4,
+      4
+     ],
+     [
+      "S007",
+      "side B",
+      "H03",
+      3,
+      1
+     ],
+     [
+      "S008",
+      "side B",
+      "H03",
+      6,
+      5
+     ],
+     [
+      "S009",
+      "side B",
+      "H03",
+      7,
+      7
+     ],
+     [
+      "S010",
+      "side A",
+      "H04",
+      6,
+      4
+     ],
+     [
+      "S011",
+      "side A",
+      "H04",
+      5,
+      3
+     ],
+     [
+      "S012",
+      "side A",
+      "H04",
+      6,
+      4
+     ],
+     [
+      "S013",
+      "side B",
+      "H05",
+      7,
+      3
+     ],
+     [
+      "S014",
+      "side B",
+      "H05",
+      2,
+      3
+     ],
+     [
+      "S015",
+      "side B",
+      "H05",
+      6,
+      4
+     ],
+     [
+      "S016",
+      "side A",
+      "H06",
+      4,
+      4
+     ],
+     [
+      "S017",
+      "side A",
+      "H06",
+      3,
+      3
+     ],
+     [
+      "S018",
+      "side A",
+      "H06",
+      7,
+      5
+     ],
+     [
+      "S019",
+      "side B",
+      "H07",
+      7,
+      4
+     ],
+     [
+      "S020",
+      "side B",
+      "H07",
+      7,
+      6
+     ],
+     [
+      "S021",
+      "side B",
+      "H07",
+      6,
+      4
+     ],
+     [
+      "S022",
+      "side A",
+      "H08",
+      5,
+      4
+     ],
+     [
+      "S023",
+      "side A",
+      "H08",
+      5,
+      4
+     ],
+     [
+      "S024",
+      "side A",
+      "H08",
+      1,
+      1
+     ],
+     [
+      "S025",
+      "side B",
+      "H09",
+      5,
+      3
+     ],
+     [
+      "S026",
+      "side B",
+      "H09",
+      2,
+      1
+     ],
+     [
+      "S027",
+      "side B",
+      "H09",
+      6,
+      6
+     ],
+     [
+      "S028",
+      "side A",
+      "H10",
+      5,
+      3
+     ],
+     [
+      "S029",
+      "side A",
+      "H10",
+      4,
+      3
+     ],
+     [
+      "S030",
+      "side A",
+      "H10",
+      5,
+      3
+     ]
+    ],
+    "seed": 3016,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each holder has both conditions, one after the other, the order alternating between holders; every one in it has one reading under each. Share of the variation between holders: 0.2; how closely the two readings of one follow each other: 0.5 (defaults)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage under each condition, then Wilcoxon signed-rank test",
+    "id": "wilcoxon",
+    "assumptions": "Pairs from the same one; the differences roughly symmetric; only their ranked sizes are used.",
+    "lines": [
+     [
+      "one value per holder under each condition (mean), holders",
+      10
+     ],
+     [
+      "mean by condition",
+      {
+       "side A": 3.7333333333333334,
+       "side B": 5
+      }
+     ],
+     [
+      "W+ (sum of ranks of positive differences)",
+      55
+     ],
+     [
+      "method",
+      "exact (every sign flip)"
+     ],
+     [
+      "p",
+      0.001953125
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "cross-holders-share",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38, then row 5",
+    "id": "pairedt",
+    "summary": "share",
+    "blocks": [],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "holder",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      "H01",
+      "no",
+      "no"
+     ],
+     [
+      "S002",
+      "side B",
+      "H01",
+      "no",
+      "no"
+     ],
+     [
+      "S003",
+      "side B",
+      "H01",
+      "no",
+      "no"
+     ],
+     [
+      "S004",
+      "side B",
+      "H01",
+      "no",
+      "no"
+     ],
+     [
+      "S005",
+      "side B",
+      "H01",
+      "yes",
+      "no"
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      "no",
+      "no"
+     ],
+     [
+      "S007",
+      "side A",
+      "H02",
+      "no",
+      "no"
+     ],
+     [
+      "S008",
+      "side A",
+      "H02",
+      "no",
+      "no"
+     ],
+     [
+      "S009",
+      "side A",
+      "H02",
+      "yes",
+      "yes"
+     ],
+     [
+      "S010",
+      "side A",
+      "H02",
+      "yes",
+      "no"
+     ],
+     [
+      "S011",
+      "side B",
+      "H03",
+      "yes",
+      "no"
+     ],
+     [
+      "S012",
+      "side B",
+      "H03",
+      "yes",
+      "yes"
+     ],
+     [
+      "S013",
+      "side B",
+      "H03",
+      "no",
+      "no"
+     ],
+     [
+      "S014",
+      "side B",
+      "H03",
+      "yes",
+      "yes"
+     ],
+     [
+      "S015",
+      "side B",
+      "H03",
+      "no",
+      "no"
+     ],
+     [
+      "S016",
+      "side A",
+      "H04",
+      "yes",
+      "no"
+     ],
+     [
+      "S017",
+      "side A",
+      "H04",
+      "yes",
+      "yes"
+     ],
+     [
+      "S018",
+      "side A",
+      "H04",
+      "yes",
+      "no"
+     ],
+     [
+      "S019",
+      "side A",
+      "H04",
+      "yes",
+      "no"
+     ],
+     [
+      "S020",
+      "side A",
+      "H04",
+      "no",
+      "no"
+     ],
+     [
+      "S021",
+      "side B",
+      "H05",
+      "no",
+      "no"
+     ],
+     [
+      "S022",
+      "side B",
+      "H05",
+      "yes",
+      "no"
+     ],
+     [
+      "S023",
+      "side B",
+      "H05",
+      "no",
+      "no"
+     ],
+     [
+      "S024",
+      "side B",
+      "H05",
+      "no",
+      "no"
+     ],
+     [
+      "S025",
+      "side B",
+      "H05",
+      "yes",
+      "no"
+     ],
+     [
+      "S026",
+      "side A",
+      "H06",
+      "no",
+      "no"
+     ],
+     [
+      "S027",
+      "side A",
+      "H06",
+      "yes",
+      "no"
+     ],
+     [
+      "S028",
+      "side A",
+      "H06",
+      "yes",
+      "yes"
+     ],
+     [
+      "S029",
+      "side A",
+      "H06",
+      "yes",
+      "yes"
+     ],
+     [
+      "S030",
+      "side A",
+      "H06",
+      "yes",
+      "yes"
+     ],
+     [
+      "S031",
+      "side B",
+      "H07",
+      "yes",
+      "yes"
+     ],
+     [
+      "S032",
+      "side B",
+      "H07",
+      "yes",
+      "yes"
+     ],
+     [
+      "S033",
+      "side B",
+      "H07",
+      "yes",
+      "yes"
+     ],
+     [
+      "S034",
+      "side B",
+      "H07",
+      "yes",
+      "yes"
+     ],
+     [
+      "S035",
+      "side B",
+      "H07",
+      "yes",
+      "no"
+     ],
+     [
+      "S036",
+      "side A",
+      "H08",
+      "yes",
+      "no"
+     ],
+     [
+      "S037",
+      "side A",
+      "H08",
+      "no",
+      "no"
+     ],
+     [
+      "S038",
+      "side A",
+      "H08",
+      "no",
+      "yes"
+     ],
+     [
+      "S039",
+      "side A",
+      "H08",
+      "yes",
+      "no"
+     ],
+     [
+      "S040",
+      "side A",
+      "H08",
+      "no",
+      "no"
+     ]
+    ],
+    "seed": 3017,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each holder has both conditions, one after the other, the order alternating between holders; every one in it has one reading under each. Share of the variation between holders: 0.2; how closely the two readings of one follow each other: 0.5 (defaults)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage under each condition, then Paired t test",
+    "id": "pairedt",
+    "assumptions": "Pairs from the same one; the differences roughly bell-shaped, or enough of them.",
+    "lines": [
+     [
+      "one value per holder under each condition (share), holders",
+      8
+     ],
+     [
+      "mean by condition",
+      {
+       "side A": 0.3,
+       "side B": 0.575
+      }
+     ],
+     [
+      "mean difference, side B minus side A",
+      0.275
+     ],
+     [
+      "95% interval",
+      [
+       0.1505961058731899,
+       0.39940389412681016
+      ]
+     ],
+     [
+      "t",
+      5.227100596426405
+     ],
+     [
+      "df",
+      7
+     ],
+     [
+      "p",
+      0.0012163045351376584
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "crossover3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "C16 (individual, period and condition)",
+    "id": "crossover3",
+    "summary": null,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "order",
+     "side A",
+     "side B",
+     "side C"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A, side B, side C",
+      43.7,
+      50.56,
+      52.57
+     ],
+     [
+      "S002",
+      "side B, side C, side A",
+      44.4,
+      49.28,
+      47.48
+     ],
+     [
+      "S003",
+      "side C, side A, side B",
+      57.37,
+      51.22,
+      52.57
+     ],
+     [
+      "S004",
+      "side A, side C, side B",
+      50.03,
+      49.87,
+      50.92
+     ],
+     [
+      "S005",
+      "side B, side A, side C",
+      52.53,
+      54.41,
+      53.08
+     ],
+     [
+      "S006",
+      "side C, side B, side A",
+      40.86,
+      45.68,
+      45.01
+     ],
+     [
+      "S007",
+      "side A, side B, side C",
+      45.09,
+      49.98,
+      50.62
+     ],
+     [
+      "S008",
+      "side B, side C, side A",
+      48.8,
+      47.06,
+      46.9
+     ],
+     [
+      "S009",
+      "side C, side A, side B",
+      52.31,
+      52.65,
+      56.57
+     ],
+     [
+      "S010",
+      "side A, side C, side B",
+      50.08,
+      46.51,
+      45.92
+     ],
+     [
+      "S011",
+      "side B, side A, side C",
+      39.49,
+      43.23,
+      39.97
+     ],
+     [
+      "S012",
+      "side C, side B, side A",
+      53.01,
+      56.43,
+      54.72
+     ],
+     [
+      "S013",
+      "side A, side B, side C",
+      50.96,
+      53.95,
+      55.57
+     ],
+     [
+      "S014",
+      "side B, side C, side A",
+      54.99,
+      56.25,
+      53.29
+     ],
+     [
+      "S015",
+      "side C, side A, side B",
+      52.17,
+      50.35,
+      49.26
+     ],
+     [
+      "S016",
+      "side A, side C, side B",
+      57.12,
+      54.12,
+      50.63
+     ],
+     [
+      "S017",
+      "side B, side A, side C",
+      45.65,
+      45.98,
+      49.44
+     ],
+     [
+      "S018",
+      "side C, side B, side A",
+      45.69,
+      44.1,
+      50.3
+     ]
+    ],
+    "seed": 3018,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each one has every condition, one after the other, in one of the six orders of a Williams square (column order); one reading under each. How closely the readings of one follow each other: 0.6 (a default). No period effect and no carry-over are simulated."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Linear model with the individual, the period and the condition (F test for the condition)",
+    "id": "crossover3",
+    "assumptions": "Every one had every condition once; no carry-over from one period to the next; the readings roughly bell-shaped around the model, equally spread.",
+    "lines": [
+     [
+      "individuals",
+      18
+     ],
+     [
+      "periods",
+      3
+     ],
+     [
+      "mean by condition",
+      {
+       "side A": 49.125,
+       "side B": 50.090555555555554,
+       "side C": 50.26777777777778
+      }
+     ],
+     [
+      "F for condition (adjusted for individual and period)",
+      1.0719952322102553
+     ],
+     [
+      "df",
+      [
+       2,
+       32
+      ]
+     ],
+     [
+      "p",
+      0.35430006320853713
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "friedman3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "row 16",
+    "id": "friedman",
+    "summary": null,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "order",
+     "side A",
+     "side B",
+     "side C"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A, side B, side C",
+      3,
+      3,
+      6
+     ],
+     [
+      "S002",
+      "side B, side C, side A",
+      5,
+      5,
+      3
+     ],
+     [
+      "S003",
+      "side C, side A, side B",
+      5,
+      4,
+      4
+     ],
+     [
+      "S004",
+      "side A, side C, side B",
+      5,
+      4,
+      6
+     ],
+     [
+      "S005",
+      "side B, side A, side C",
+      4,
+      6,
+      4
+     ],
+     [
+      "S006",
+      "side C, side B, side A",
+      6,
+      6,
+      3
+     ],
+     [
+      "S007",
+      "side A, side B, side C",
+      3,
+      4,
+      4
+     ],
+     [
+      "S008",
+      "side B, side C, side A",
+      5,
+      4,
+      5
+     ],
+     [
+      "S009",
+      "side C, side A, side B",
+      2,
+      2,
+      5
+     ],
+     [
+      "S010",
+      "side A, side C, side B",
+      4,
+      4,
+      3
+     ],
+     [
+      "S011",
+      "side B, side A, side C",
+      5,
+      6,
+      4
+     ],
+     [
+      "S012",
+      "side C, side B, side A",
+      3,
+      2,
+      2
+     ],
+     [
+      "S013",
+      "side A, side B, side C",
+      5,
+      6,
+      5
+     ],
+     [
+      "S014",
+      "side B, side C, side A",
+      3,
+      6,
+      6
+     ],
+     [
+      "S015",
+      "side C, side A, side B",
+      5,
+      6,
+      5
+     ],
+     [
+      "S016",
+      "side A, side C, side B",
+      2,
+      2,
+      5
+     ],
+     [
+      "S017",
+      "side B, side A, side C",
+      6,
+      6,
+      5
+     ],
+     [
+      "S018",
+      "side C, side B, side A",
+      3,
+      3,
+      4
+     ]
+    ],
+    "seed": 3019,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each one has every condition, one after the other, in one of the six orders of a Williams square (column order); one reading under each. How closely the readings of one follow each other: 0.5 (a default). No period effect and no carry-over are simulated."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Friedman test",
+    "id": "friedman",
+    "assumptions": "Every one had every condition; only the order of each one's readings is used; the periods are not allowed for (the order was drawn by lot and balanced).",
+    "lines": [
+     [
+      "individuals",
+      18
+     ],
+     [
+      "median by condition",
+      {
+       "side A": 4.5,
+       "side B": 4,
+       "side C": 4.5
+      }
+     ],
+     [
+      "chi-square (Friedman, tie-corrected)",
+      0.42857142857142855
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.8071177470053893
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "cochranq3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "row 27",
+    "id": "cochranq",
+    "summary": null,
+    "blocks": [],
+    "sexWithin": false
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "order",
+     "side A",
+     "side B",
+     "side C"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A, side B, side C",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S002",
+      "side B, side C, side A",
+      "no",
+      "yes",
+      "yes"
+     ],
+     [
+      "S003",
+      "side C, side A, side B",
+      "no",
+      "no",
+      "no"
+     ],
+     [
+      "S004",
+      "side A, side C, side B",
+      "yes",
+      "no",
+      "no"
+     ],
+     [
+      "S005",
+      "side B, side A, side C",
+      "no",
+      "yes",
+      "yes"
+     ],
+     [
+      "S006",
+      "side C, side B, side A",
+      "no",
+      "no",
+      "no"
+     ],
+     [
+      "S007",
+      "side A, side B, side C",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S008",
+      "side B, side C, side A",
+      "no",
+      "yes",
+      "yes"
+     ],
+     [
+      "S009",
+      "side C, side A, side B",
+      "no",
+      "yes",
+      "no"
+     ],
+     [
+      "S010",
+      "side A, side C, side B",
+      "no",
+      "no",
+      "no"
+     ],
+     [
+      "S011",
+      "side B, side A, side C",
+      "no",
+      "no",
+      "no"
+     ],
+     [
+      "S012",
+      "side C, side B, side A",
+      "no",
+      "no",
+      "no"
+     ],
+     [
+      "S013",
+      "side A, side B, side C",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S014",
+      "side B, side C, side A",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S015",
+      "side C, side A, side B",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S016",
+      "side A, side C, side B",
+      "no",
+      "yes",
+      "no"
+     ],
+     [
+      "S017",
+      "side B, side A, side C",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S018",
+      "side C, side B, side A",
+      "yes",
+      "yes",
+      "yes"
+     ],
+     [
+      "S019",
+      "side A, side B, side C",
+      "no",
+      "no",
+      "no"
+     ],
+     [
+      "S020",
+      "side B, side C, side A",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S021",
+      "side C, side A, side B",
+      "no",
+      "no",
+      "no"
+     ],
+     [
+      "S022",
+      "side A, side C, side B",
+      "no",
+      "no",
+      "no"
+     ],
+     [
+      "S023",
+      "side B, side A, side C",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S024",
+      "side C, side B, side A",
+      "yes",
+      "yes",
+      "yes"
+     ],
+     [
+      "S025",
+      "side A, side B, side C",
+      "no",
+      "yes",
+      "yes"
+     ],
+     [
+      "S026",
+      "side B, side C, side A",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S027",
+      "side C, side A, side B",
+      "no",
+      "yes",
+      "yes"
+     ],
+     [
+      "S028",
+      "side A, side C, side B",
+      "no",
+      "no",
+      "yes"
+     ],
+     [
+      "S029",
+      "side B, side A, side C",
+      "yes",
+      "yes",
+      "no"
+     ],
+     [
+      "S030",
+      "side C, side B, side A",
+      "no",
+      "no",
+      "yes"
+     ]
+    ],
+    "seed": 3020,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each one has every condition, one after the other, in one of the six orders of a Williams square (column order); one reading under each. How closely the readings of one follow each other: 0.5 (a default). No period effect and no carry-over are simulated."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Cochran's Q test",
+    "id": "cochranq",
+    "assumptions": "Every one had every condition; a yes or no each time; the periods are not allowed for (the order was drawn by lot and balanced).",
+    "lines": [
+     [
+      "individuals",
+      30
+     ],
+     [
+      "share with a yes by condition",
+      {
+       "side A": 0.13333333333333333,
+       "side B": 0.3333333333333333,
+       "side C": 0.6
+      }
+     ],
+     [
+      "Cochran's Q",
+      14.8
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.0006112527611295724
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  }
+ ]
+}

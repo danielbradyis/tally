@@ -1,0 +1,3909 @@
+{
+  "format": "tally-reference-cases/1",
+  "statistic": {
+    "id": "8.2",
+    "name": "HC and clustered errors"
+  },
+  "cases": [
+    {
+      "id": "Q88e.base.c0.HC0",
+      "method": "HC0 sandwich covariance and leverage; no offset (control); ties and one high-leverage point",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ x, na.action = na.omit), type = \"HC0\"); hatvalues(fit)"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.047591138336652697,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.007120758342910539,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0022083117559293522,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 0.0e+00 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.base.c0.HC2",
+      "method": "HC2 sandwich covariance and leverage; no offset (control); ties and one high-leverage point",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ x, na.action = na.omit), type = \"HC2\"); hatvalues(fit)"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.055954012770816144,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.009134160235560275,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0030865222046312824,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 0.0e+00 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.base.c0.HC3",
+      "method": "HC3 sandwich covariance and leverage; no offset (control); ties and one high-leverage point",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ x, na.action = na.omit), type = \"HC3\"); hatvalues(fit)"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.068129914807974201,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.0128829359660695,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0048917277638213762,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "h[1]",
+          "value": 0.19123161234496677,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.1560426882030575,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.12777617536775315,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.12777617536775315,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.10643207383905398,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 0.092010383616959943,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[7]",
+          "value": 0.084511104701471038,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[8]",
+          "value": 0.083934237092587266,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[9]",
+          "value": 0.083934237092587266,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[10]",
+          "value": 0.10354773579463515,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[11]",
+          "value": 0.22584366887799251,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[12]",
+          "value": 0.6169599077011827,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 0.0e+00 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1",
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5",
+          "h[7]": "leverage.6",
+          "h[8]": "leverage.7",
+          "h[9]": "leverage.8",
+          "h[10]": "leverage.9",
+          "h[11]": "leverage.10",
+          "h[12]": "leverage.11"
+        }
+      }
+    },
+    {
+      "id": "Q88e.base.c0.HC4",
+      "method": "HC4 sandwich covariance and leverage; no offset (control); ties and one high-leverage point",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ x, na.action = na.omit), type = \"HC4\"); hatvalues(fit)"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.089609041973572556,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.028333478267759206,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.013714876631598899,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.7e+00; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 0.0e+00 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [0, 0.5, 1, 1, 1.5, 2, 2.5, 3, 3, 4, 6, 9]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.tiny.c1.HC0",
+      "method": "HC0 sandwich covariance and leverage; tiny spread (deviations / 1024) on offset 1",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [1, 1.00048828125, 1.0009765625, 1.0009765625, 1.00146484375, 1.001953125, 1.00244140625, 1.0029296875, 1.0029296875, 1.00390625, 1.005859375, 1.0087890625]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 1), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(1); A %*% sandwich::vcovHC(fit, type = \"HC0\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 2330.213612009994,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -2322.874364328517,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 2315.5827077853764,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 8.4e+02; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 1.7e-10 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [1, 1.00048828125, 1.0009765625, 1.0009765625, 1.00146484375, 1.001953125, 1.00244140625, 1.0029296875, 1.0029296875, 1.00390625, 1.005859375, 1.0087890625]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.tiny.c1.HC2",
+      "method": "HC2 sandwich covariance and leverage; tiny spread (deviations / 1024) on offset 1",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [1, 1.00048828125, 1.0009765625, 1.0009765625, 1.00146484375, 1.001953125, 1.00244140625, 1.0029296875, 1.0029296875, 1.00390625, 1.005859375, 1.0087890625]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 1), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(1); A %*% sandwich::vcovHC(fit, type = \"HC2\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 3255.2158214186497,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -3245.8064873246653,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 3236.4531072434515,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 8.4e+02; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 3.1e-11 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [1, 1.00048828125, 1.0009765625, 1.0009765625, 1.00146484375, 1.001953125, 1.00244140625, 1.0029296875, 1.0029296875, 1.00390625, 1.005859375, 1.0087890625]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.tiny.c1.HC3",
+      "method": "HC3 sandwich covariance and leverage; tiny spread (deviations / 1024) on offset 1",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [1, 1.00048828125, 1.0009765625, 1.0009765625, 1.00146484375, 1.001953125, 1.00244140625, 1.0029296875, 1.0029296875, 1.00390625, 1.005859375, 1.0087890625]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 1), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(1); A %*% sandwich::vcovHC(fit, type = \"HC3\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 5155.8007144500816,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -5142.5404581060184,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 5129.3483316767633,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "h[1]",
+          "value": 0.19123161234496677,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.1560426882030575,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.12777617536775315,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.12777617536775315,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.10643207383905398,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 0.092010383616959943,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[7]",
+          "value": 0.084511104701471038,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[8]",
+          "value": 0.083934237092587266,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[9]",
+          "value": 0.083934237092587266,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[10]",
+          "value": 0.10354773579463515,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[11]",
+          "value": 0.22584366887799251,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[12]",
+          "value": 0.6169599077011827,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 8.4e+02; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 2.7e-11 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [1, 1.00048828125, 1.0009765625, 1.0009765625, 1.00146484375, 1.001953125, 1.00244140625, 1.0029296875, 1.0029296875, 1.00390625, 1.005859375, 1.0087890625]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1",
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5",
+          "h[7]": "leverage.6",
+          "h[8]": "leverage.7",
+          "h[9]": "leverage.8",
+          "h[10]": "leverage.9",
+          "h[11]": "leverage.10",
+          "h[12]": "leverage.11"
+        }
+      }
+    },
+    {
+      "id": "Q88e.tiny.c1.HC4",
+      "method": "HC4 sandwich covariance and leverage; tiny spread (deviations / 1024) on offset 1",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [1, 1.00048828125, 1.0009765625, 1.0009765625, 1.00146484375, 1.001953125, 1.00244140625, 1.0029296875, 1.0029296875, 1.00390625, 1.005859375, 1.0087890625]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 1), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(1); A %*% sandwich::vcovHC(fit, type = \"HC4\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 14439.207051389792,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -14410.103960601633,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 14381.090478855447,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 8.4e+02; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 2.3e-11 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [1, 1.00048828125, 1.0009765625, 1.0009765625, 1.00146484375, 1.001953125, 1.00244140625, 1.0029296875, 1.0029296875, 1.00390625, 1.005859375, 1.0087890625]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.jd.2460000.HC0",
+      "method": "HC0 sandwich covariance and leverage; predictor on a Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC0\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 13363854456.360708,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -5432.4540403445499,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0022083117559293522,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 8.4e-05 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.jd.2460000.HC2",
+      "method": "HC2 sandwich covariance and leverage; predictor on a Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC2\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 18678442713.670982,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -7592.85375755319,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0030865222046312824,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 9.6e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.jd.2460000.HC3",
+      "method": "HC3 sandwich covariance and leverage; predictor on a Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC3\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 29602843119.654522,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -12033.66318193655,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0048917277638213762,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[1]",
+          "value": 0.19123161234496677,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.1560426882030575,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.12777617536775315,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.12777617536775315,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.10643207383905398,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 0.092010383616959943,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[7]",
+          "value": 0.084511104701471038,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[8]",
+          "value": 0.083934237092587266,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[9]",
+          "value": 0.083934237092587266,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[10]",
+          "value": 0.10354773579463515,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[11]",
+          "value": 0.22584366887799251,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "h[12]",
+          "value": 0.6169599077011827,
+          "tolerance": {
+            "abs": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 1.6e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1",
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5",
+          "h[7]": "leverage.6",
+          "h[8]": "leverage.7",
+          "h[9]": "leverage.8",
+          "h[10]": "leverage.9",
+          "h[11]": "leverage.10",
+          "h[12]": "leverage.11"
+        }
+      }
+    },
+    {
+      "id": "Q88e.jd.2460000.HC4",
+      "method": "HC4 sandwich covariance and leverage; predictor on a Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC4\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 82997086824.586578,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -33738.624847211555,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.013714876631598899,
+          "tolerance": {
+            "rel": 2.8498376252414189e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.0e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.8e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 8.5e-05 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.e8.HC0",
+      "method": "HC0 sandwich covariance and leverage; predictor on offset 1e8",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 100000000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(100000000); A %*% sandwich::vcovHC(fit, type = \"HC0\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 22083118983445.242,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -220831.18271369359,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0022083117559293522,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 8.2e+07; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.2e-06. R's lm on the stored columns drops a predictor as aliased (tol 1e-07). If lm.fit's documented rank rule reports x aliased at this ratio, that is the expected outcome (cov NaN for x, pReason 'aliased') and this case belongs in the JS test only; a finite number outside the tolerance is the failure.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.e8.HC2",
+      "method": "HC2 sandwich covariance and leverage; predictor on offset 1e8",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 100000000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(100000000); A %*% sandwich::vcovHC(fit, type = \"HC2\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 30865223873144.926,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -308652.22959728847,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0030865222046312824,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 8.2e+07; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.2e-06. R's lm on the stored columns drops a predictor as aliased (tol 1e-07). If lm.fit's documented rank rule reports x aliased at this ratio, that is the expected outcome (cov NaN for x, pReason 'aliased') and this case belongs in the JS test only; a finite number outside the tolerance is the failure.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.e8.HC3",
+      "method": "HC3 sandwich covariance and leverage; predictor on offset 1e8",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 100000000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(100000000); A %*% sandwich::vcovHC(fit, type = \"HC3\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 48917280214801.023,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -489172.7892650736,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0048917277638213762,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[1]",
+          "value": 0.19123161234496677,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.1560426882030575,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.12777617536775315,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.12777617536775315,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.10643207383905398,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 0.092010383616959943,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[7]",
+          "value": 0.084511104701471038,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[8]",
+          "value": 0.083934237092587266,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[9]",
+          "value": 0.083934237092587266,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[10]",
+          "value": 0.10354773579463515,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[11]",
+          "value": 0.22584366887799251,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "h[12]",
+          "value": 0.6169599077011827,
+          "tolerance": {
+            "abs": 1.1584692973577227e-06
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 8.2e+07; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.2e-06. R's lm on the stored columns drops a predictor as aliased (tol 1e-07). If lm.fit's documented rank rule reports x aliased at this ratio, that is the expected outcome (cov NaN for x, pReason 'aliased') and this case belongs in the JS test only; a finite number outside the tolerance is the failure.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1",
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5",
+          "h[7]": "leverage.6",
+          "h[8]": "leverage.7",
+          "h[9]": "leverage.8",
+          "h[10]": "leverage.9",
+          "h[11]": "leverage.10",
+          "h[12]": "leverage.11"
+        }
+      }
+    },
+    {
+      "id": "Q88e.e8.HC4",
+      "method": "HC4 sandwich covariance and leverage; predictor on offset 1e8",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 100000000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(100000000); A %*% sandwich::vcovHC(fit, type = \"HC4\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 137148771982684.75,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -1371487.6914933682,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.013714876631598899,
+          "tolerance": {
+            "rel": 1.1584692973577227e-06
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 8.2e+07; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.2e-06. R's lm on the stored columns drops a predictor as aliased (tol 1e-07). If lm.fit's documented rank rule reports x aliased at this ratio, that is the expected outcome (cov NaN for x, pReason 'aliased') and this case belongs in the JS test only; a finite number outside the tolerance is the failure.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [100000000, 100000000.5, 100000001, 100000001, 100000001.5, 100000002, 100000002.5, 100000003, 100000003, 100000004, 100000006, 100000009]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.ulp.2p52.HC0",
+      "method": "HC0 sandwich covariance and leverage; predictor values are adjacent doubles (2^52 + 0..11)",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [4503599627370496, 4503599627370497, 4503599627370498, 4503599627370499, 4503599627370500, 4503599627370501, 4503599627370502, 4503599627370503, 4503599627370504, 4503599627370505, 4503599627370506, 4503599627370507]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ 1), type = \"HC0\"); hatvalues(fit); asserted first that lm(y ~ x) on the stored columns reports the predictor aliased"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.12068006727430554,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: x reported aliased (cov NaN in its row and column, pReason 'aliased'); the numbers are those of the intercept-only fit, as R gives after dropping x. Condition number of the column-scaled stored design: 2.9e+15; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns drops a predictor as aliased (tol 1e-07).",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [4503599627370496, 4503599627370497, 4503599627370498, 4503599627370499, 4503599627370500, 4503599627370501, 4503599627370502, 4503599627370503, 4503599627370504, 4503599627370505, 4503599627370506, 4503599627370507]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0"
+        }
+      }
+    },
+    {
+      "id": "Q88e.ulp.2p52.HC3",
+      "method": "HC3 sandwich covariance and leverage; predictor values are adjacent doubles (2^52 + 0..11)",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [4503599627370496, 4503599627370497, 4503599627370498, 4503599627370499, 4503599627370500, 4503599627370501, 4503599627370502, 4503599627370503, 4503599627370504, 4503599627370505, 4503599627370506, 4503599627370507]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ 1), type = \"HC3\"); hatvalues(fit); asserted first that lm(y ~ x) on the stored columns reports the predictor aliased"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.14361925361570249,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "h[1]",
+          "value": 0.083333333333333329,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[7]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[8]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[9]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[10]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[11]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[12]",
+          "value": 0.083333333333333356,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        }
+      ],
+      "note": "Expected outcome: x reported aliased (cov NaN in its row and column, pReason 'aliased'); the numbers are those of the intercept-only fit, as R gives after dropping x. Condition number of the column-scaled stored design: 2.9e+15; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns drops a predictor as aliased (tol 1e-07).",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [4503599627370496, 4503599627370497, 4503599627370498, 4503599627370499, 4503599627370500, 4503599627370501, 4503599627370502, 4503599627370503, 4503599627370504, 4503599627370505, 4503599627370506, 4503599627370507]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5",
+          "h[7]": "leverage.6",
+          "h[8]": "leverage.7",
+          "h[9]": "leverage.8",
+          "h[10]": "leverage.9",
+          "h[11]": "leverage.10",
+          "h[12]": "leverage.11"
+        }
+      }
+    },
+    {
+      "id": "Q88e.lev1.c0.HC0",
+      "method": "HC0 sandwich covariance and leverage; one point of leverage one, no offset",
+      "data": {
+        "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+        "x": [0, 0, 0, 0, 0, 4]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ x, na.action = na.omit), type = \"HC0\"); hatvalues(fit)"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 0.020144531250000021,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -0.0050361328125000035,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0012590332031250009,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 1.5e+00; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+            "x": [0, 0, 0, 0, 0, 4]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.lev1.c0.HC2",
+      "method": "HC2 sandwich covariance and leverage; one point of leverage one, no offset",
+      "data": {
+        "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+        "x": [0, 0, 0, 0, 0, 4]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ x, na.action = na.omit), type = \"HC2\"); hatvalues(fit)"
+      },
+      "expected": [
+        {
+          "name": "h[1]",
+          "value": 0.20000000000000012,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.20000000000000001,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        }
+      ],
+      "note": "Expected outcome: refusal. defined is false with reason 'leverage-one' (robust.mjs lines 160 and 177), leverageOne = [5] (zero-based); no covariance is expected. Only the leverages are numbers; the leverage-one row must be within 1e-10 of 1 for the refusal to fire. Condition number of the column-scaled stored design: 1.5e+00; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+            "x": [0, 0, 0, 0, 0, 4]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5"
+        }
+      }
+    },
+    {
+      "id": "Q88e.lev1.c0.HC3",
+      "method": "HC3 sandwich covariance and leverage; one point of leverage one, no offset",
+      "data": {
+        "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+        "x": [0, 0, 0, 0, 0, 4]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ x, na.action = na.omit), type = \"HC3\"); hatvalues(fit)"
+      },
+      "expected": [
+        {
+          "name": "h[1]",
+          "value": 0.20000000000000012,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.20000000000000001,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        }
+      ],
+      "note": "Expected outcome: refusal. defined is false with reason 'leverage-one' (robust.mjs lines 160 and 177), leverageOne = [5] (zero-based); no covariance is expected. Only the leverages are numbers; the leverage-one row must be within 1e-10 of 1 for the refusal to fire. Condition number of the column-scaled stored design: 1.5e+00; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+            "x": [0, 0, 0, 0, 0, 4]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5"
+        }
+      }
+    },
+    {
+      "id": "Q88e.lev1.c0.HC4",
+      "method": "HC4 sandwich covariance and leverage; one point of leverage one, no offset",
+      "data": {
+        "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+        "x": [0, 0, 0, 0, 0, 4]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "sandwich::vcovHC(fit <- lm(y ~ x, na.action = na.omit), type = \"HC4\"); hatvalues(fit)"
+      },
+      "expected": [
+        {
+          "name": "h[1]",
+          "value": 0.20000000000000012,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.20000000000000001,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        }
+      ],
+      "note": "Expected outcome: refusal. defined is false with reason 'leverage-one' (robust.mjs lines 160 and 177), leverageOne = [5] (zero-based); no covariance is expected. Only the leverages are numbers; the leverage-one row must be within 1e-10 of 1 for the refusal to fire. Condition number of the column-scaled stored design: 1.5e+00; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+            "x": [0, 0, 0, 0, 0, 4]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5"
+        }
+      }
+    },
+    {
+      "id": "Q88e.lev1.serial45000.HC0",
+      "method": "HC0 sandwich covariance and leverage; one point of leverage one, on a date-serial offset",
+      "data": {
+        "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+        "x": [45000, 45000, 45000, 45000, 45000, 45004]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 45000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(45000); A %*% sandwich::vcovHC(fit, type = \"HC0\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 2549995.5084257829,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -56.661530273437542,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0012590332031250009,
+          "tolerance": {
+            "rel": 1e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 6.0e+04; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+            "x": [45000, 45000, 45000, 45000, 45000, 45004]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.lev1.serial45000.HC2",
+      "method": "HC2 sandwich covariance and leverage; one point of leverage one, on a date-serial offset",
+      "data": {
+        "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+        "x": [45000, 45000, 45000, 45000, 45000, 45004]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 45000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(45000); A %*% sandwich::vcovHC(fit, type = \"HC2\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "h[1]",
+          "value": 0.20000000000000012,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.20000000000000001,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        }
+      ],
+      "note": "Expected outcome: refusal. defined is false with reason 'leverage-one' (robust.mjs lines 160 and 177), leverageOne = [5] (zero-based); no covariance is expected. Only the leverages are numbers; the leverage-one row must be within 1e-10 of 1 for the refusal to fire. Condition number of the column-scaled stored design: 6.0e+04; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+            "x": [45000, 45000, 45000, 45000, 45000, 45004]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5"
+        }
+      }
+    },
+    {
+      "id": "Q88e.lev1.serial45000.HC3",
+      "method": "HC3 sandwich covariance and leverage; one point of leverage one, on a date-serial offset",
+      "data": {
+        "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+        "x": [45000, 45000, 45000, 45000, 45000, 45004]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 45000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(45000); A %*% sandwich::vcovHC(fit, type = \"HC3\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "h[1]",
+          "value": 0.20000000000000012,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.20000000000000001,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        }
+      ],
+      "note": "Expected outcome: refusal. defined is false with reason 'leverage-one' (robust.mjs lines 160 and 177), leverageOne = [5] (zero-based); no covariance is expected. Only the leverages are numbers; the leverage-one row must be within 1e-10 of 1 for the refusal to fire. Condition number of the column-scaled stored design: 6.0e+04; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+            "x": [45000, 45000, 45000, 45000, 45000, 45004]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5"
+        }
+      }
+    },
+    {
+      "id": "Q88e.lev1.serial45000.HC4",
+      "method": "HC4 sandwich covariance and leverage; one point of leverage one, on a date-serial offset",
+      "data": {
+        "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+        "x": [45000, 45000, 45000, 45000, 45000, 45004]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 45000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(45000); A %*% sandwich::vcovHC(fit, type = \"HC4\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "h[1]",
+          "value": 0.20000000000000012,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.20000000000000001,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.20000000000000007,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1e-10
+          }
+        }
+      ],
+      "note": "Expected outcome: refusal. defined is false with reason 'leverage-one' (robust.mjs lines 160 and 177), leverageOne = [5] (zero-based); no covariance is expected. Only the leverages are numbers; the leverage-one row must be within 1e-10 of 1 for the refusal to fire. Condition number of the column-scaled stored design: 6.0e+04; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.0e-08. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [2.25, 1.546875, 2.09375, 2.515625, 2.046875, 2.78125],
+            "x": [45000, 45000, 45000, 45000, 45000, 45004]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5"
+        }
+      }
+    },
+    {
+      "id": "Q88e.n3.jd.HC0",
+      "method": "HC0 sandwich covariance and leverage; n = 3 on a Julian-day offset",
+      "data": {
+        "y": [1.59375, 2.234375, 2.234375],
+        "x": [2460000, 2460001, 2460003]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC0\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 25342689991.375816,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -10301.896928525857,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0041877590880101973,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 3.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 5.6e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 9.1e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [1.59375, 2.234375, 2.234375],
+            "x": [2460000, 2460001, 2460003]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.n3.jd.HC2",
+      "method": "HC2 sandwich covariance and leverage; n = 3 on a Julian-day offset",
+      "data": {
+        "y": [1.59375, 2.234375, 2.234375],
+        "x": [2460000, 2460001, 2460003]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC2\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 152056022212.29666,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -61811.35764110327,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.025126554528061205,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 3.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 5.6e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 1.2e-03 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [1.59375, 2.234375, 2.234375],
+            "x": [2460000, 2460001, 2460003]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.n3.jd.HC3",
+      "method": "HC3 sandwich covariance and leverage; n = 3 on a Julian-day offset",
+      "data": {
+        "y": [1.59375, 2.234375, 2.234375],
+        "x": [2460000, 2460001, 2460003]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC3\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 1475505838070.6726,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -599798.94807278551,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.24382064023526145,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "h[1]",
+          "value": 0.7142857142857143,
+          "tolerance": {
+            "abs": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.35714285714285732,
+          "tolerance": {
+            "abs": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.92857142857142883,
+          "tolerance": {
+            "abs": 5.6058668046743532e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 3.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 5.6e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 5.0e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [1.59375, 2.234375, 2.234375],
+            "x": [2460000, 2460001, 2460003]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1",
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2"
+        }
+      }
+    },
+    {
+      "id": "Q88e.n3.jd.HC4",
+      "method": "HC4 sandwich covariance and leverage; n = 3 on a Julian-day offset",
+      "data": {
+        "y": [1.59375, 2.234375, 2.234375],
+        "x": [2460000, 2460001, 2460003]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC4\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 321543297032.03448,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -130708.61136487183,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.053133563170603582,
+          "tolerance": {
+            "rel": 5.6058668046743532e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 3.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 5.6e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 1.2e-03 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [1.59375, 2.234375, 2.234375],
+            "x": [2460000, 2460001, 2460003]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.n2.jd.HC0",
+      "method": "HC0 sandwich covariance and leverage; n = 2 on a Julian-day offset",
+      "data": {
+        "y": [1.890625, 1.6875],
+        "x": [2460000, 2460001]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC0\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "h[1]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1.3983483879957621e-07
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1.3983483879957621e-07
+          }
+        }
+      ],
+      "note": "Expected outcome: refusal. defined is false with reason 'no-residual-df' for every type (robust.mjs line 175); no covariance is expected. Only the leverages are numbers. Condition number of the column-scaled stored design: 9.8e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.4e-07. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [1.890625, 1.6875],
+            "x": [2460000, 2460001]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.n2.jd.HC3",
+      "method": "HC3 sandwich covariance and leverage; n = 2 on a Julian-day offset",
+      "data": {
+        "y": [1.890625, 1.6875],
+        "x": [2460000, 2460001]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC3\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "h[1]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1.3983483879957621e-07
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 1,
+          "tolerance": {
+            "abs": 1.3983483879957621e-07
+          }
+        }
+      ],
+      "note": "Expected outcome: refusal. defined is false with reason 'no-residual-df' for every type (robust.mjs line 175); no covariance is expected. Only the leverages are numbers. Condition number of the column-scaled stored design: 9.8e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 1.4e-07. R's lm on the stored columns keeps every predictor.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ]
+          },
+          {
+            "y": [1.890625, 1.6875],
+            "x": [2460000, 2460001]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.w.jd.HC0",
+      "method": "HC0 sandwich covariance and leverage; case weights, Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "w": [1, 2, 0.5, 1, 4, 1, 2, 1, 0.5, 2, 1, 0.25]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), weights = w, na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC0\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 66559262050.374374,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -27056.584012748048,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.010998600583722854,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 4.1e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 4.5e-05 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ],
+            "weights": "w"
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "w": [1, 2, 0.5, 1, 4, 1, 2, 1, 0.5, 2, 1, 0.25]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.w.jd.HC2",
+      "method": "HC2 sandwich covariance and leverage; case weights, Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "w": [1, 2, 0.5, 1, 4, 1, 2, 1, 0.5, 2, 1, 0.25]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), weights = w, na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC2\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 93884606167.98761,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -38164.437371569111,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.015513984020801614,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 4.1e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 1.7e-03 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ],
+            "weights": "w"
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "w": [1, 2, 0.5, 1, 4, 1, 2, 1, 0.5, 2, 1, 0.25]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.w.jd.HC3",
+      "method": "HC3 sandwich covariance and leverage; case weights, Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "w": [1, 2, 0.5, 1, 4, 1, 2, 1, 0.5, 2, 1, 0.25]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), weights = w, na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC3\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 133559145302.15135,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -54292.28438225518,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.022070013526794555,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[1]",
+          "value": 0.16438791732909364,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.24689984101748816,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.046422893481717027,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.09284578696343404,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.29030206677265508,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 0.062639109697933237,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[7]",
+          "value": 0.12607313195548492,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[8]",
+          "value": 0.073767885532591421,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[9]",
+          "value": 0.03688394276629571,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[10]",
+          "value": 0.25246422893481718,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[11]",
+          "value": 0.35516693163751978,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "h[12]",
+          "value": 0.25214626391096973,
+          "tolerance": {
+            "abs": 4.0519001270565508e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 4.1e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 9.7e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ],
+            "weights": "w"
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "w": [1, 2, 0.5, 1, 4, 1, 2, 1, 0.5, 2, 1, 0.25]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1",
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5",
+          "h[7]": "leverage.6",
+          "h[8]": "leverage.7",
+          "h[9]": "leverage.8",
+          "h[10]": "leverage.9",
+          "h[11]": "leverage.10",
+          "h[12]": "leverage.11"
+        }
+      }
+    },
+    {
+      "id": "Q88e.w.jd.HC4",
+      "method": "HC4 sandwich covariance and leverage; case weights, Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "w": [1, 2, 0.5, 1, 4, 1, 2, 1, 0.5, 2, 1, 0.25]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), weights = w, na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC4\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 128468453597.82918,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -52222.900542453906,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.021228801816252335,
+          "tolerance": {
+            "rel": 4.0519001270565508e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 4.1e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 1.6e-03 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ],
+            "weights": "w"
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, 3.34375, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "w": [1, 2, 0.5, 1, 4, 1, 2, 1, 0.5, 2, 1, 0.25]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.two.jd.HC0",
+      "method": "HC0 sandwich covariance and leverage; two predictors on different offsets",
+      "data": {
+        "y": [2.703125, 2.03125, 2.484375, 1.90625, 3.515625, 3.328125, 4.015625, 4.234375, 3.46875, 5.59375, 4.328125, 6.203125],
+        "x1": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "x2": [45002, 45000.5, 45003, 45001, 45000, 45002.5, 45004, 45001.5, 45000.5, 45003.5, 45001, 45002]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x1 - 2460000) + I(x2 - 45000), na.action = na.omit); A <- diag(3); A[1, -1] <- -c(2460000, 45000); A %*% sandwich::vcovHC(fit, type = \"HC0\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 12612026901.224228,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x1)",
+          "value": -5060.4145294931332,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x2)",
+          "value": -3630.751048341569,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "var(x1)",
+          "value": 0.0020371473909738674,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov(x1,x2)",
+          "value": 0.0010894044623238949,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "var(x2)",
+          "value": 0.021128335398945087,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.5e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 3.5e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 7.6e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x1",
+              "x2"
+            ]
+          },
+          {
+            "y": [2.703125, 2.03125, 2.484375, 1.90625, 3.515625, 3.328125, 4.015625, 4.234375, 3.46875, 5.59375, 4.328125, 6.203125],
+            "x1": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "x2": [45002, 45000.5, 45003, 45001, 45000, 45002.5, 45004, 45001.5, 45000.5, 45003.5, 45001, 45002]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x1)": "cov.0.1",
+          "cov((Intercept),x2)": "cov.0.2",
+          "var(x1)": "cov.1.1",
+          "cov(x1,x2)": "cov.1.2",
+          "var(x2)": "cov.2.2"
+        }
+      }
+    },
+    {
+      "id": "Q88e.two.jd.HC2",
+      "method": "HC2 sandwich covariance and leverage; two predictors on different offsets",
+      "data": {
+        "y": [2.703125, 2.03125, 2.484375, 1.90625, 3.515625, 3.328125, 4.015625, 4.234375, 3.46875, 5.59375, 4.328125, 6.203125],
+        "x1": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "x2": [45002, 45000.5, 45003, 45001, 45000, 45002.5, 45004, 45001.5, 45000.5, 45003.5, 45001, 45002]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x1 - 2460000) + I(x2 - 45000), na.action = na.omit); A <- diag(3); A[1, -1] <- -c(2460000, 45000); A %*% sandwich::vcovHC(fit, type = \"HC2\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 19133273250.907795,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x1)",
+          "value": -7689.0704106684025,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x2)",
+          "value": -4847.2849149856656,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "var(x1)",
+          "value": 0.0030991132580906796,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov(x1,x2)",
+          "value": 0.0014497712862842661,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "var(x2)",
+          "value": 0.028462052667975968,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.5e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 3.5e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 3.1e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x1",
+              "x2"
+            ]
+          },
+          {
+            "y": [2.703125, 2.03125, 2.484375, 1.90625, 3.515625, 3.328125, 4.015625, 4.234375, 3.46875, 5.59375, 4.328125, 6.203125],
+            "x1": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "x2": [45002, 45000.5, 45003, 45001, 45000, 45002.5, 45004, 45001.5, 45000.5, 45003.5, 45001, 45002]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x1)": "cov.0.1",
+          "cov((Intercept),x2)": "cov.0.2",
+          "var(x1)": "cov.1.1",
+          "cov(x1,x2)": "cov.1.2",
+          "var(x2)": "cov.2.2"
+        }
+      }
+    },
+    {
+      "id": "Q88e.two.jd.HC3",
+      "method": "HC3 sandwich covariance and leverage; two predictors on different offsets",
+      "data": {
+        "y": [2.703125, 2.03125, 2.484375, 1.90625, 3.515625, 3.328125, 4.015625, 4.234375, 3.46875, 5.59375, 4.328125, 6.203125],
+        "x1": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "x2": [45002, 45000.5, 45003, 45001, 45000, 45002.5, 45004, 45001.5, 45000.5, 45003.5, 45001, 45002]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x1 - 2460000) + I(x2 - 45000), na.action = na.omit); A <- diag(3); A[1, -1] <- -c(2460000, 45000); A %*% sandwich::vcovHC(fit, type = \"HC3\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 31898916599.352409,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x1)",
+          "value": -12849.307102219676,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x2)",
+          "value": -6434.9838596699601,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "var(x1)",
+          "value": 0.0051882888350242452,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov(x1,x2)",
+          "value": 0.001913308531570468,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "var(x2)",
+          "value": 0.038403786786645779,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[1]",
+          "value": 0.19754291291118889,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.23646592800964478,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.22217939360140407,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.1565695914969697,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.27740234391018015,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 0.123465345722651,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[7]",
+          "value": 0.36512264932380911,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[8]",
+          "value": 0.089085809419927359,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[9]",
+          "value": 0.18018501964193451,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[10]",
+          "value": 0.25917922137567356,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[11]",
+          "value": 0.27556937006388754,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "h[12]",
+          "value": 0.61723241452272981,
+          "tolerance": {
+            "abs": 3.4993861383710843e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.5e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 3.5e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 3.3e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x1",
+              "x2"
+            ]
+          },
+          {
+            "y": [2.703125, 2.03125, 2.484375, 1.90625, 3.515625, 3.328125, 4.015625, 4.234375, 3.46875, 5.59375, 4.328125, 6.203125],
+            "x1": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "x2": [45002, 45000.5, 45003, 45001, 45000, 45002.5, 45004, 45001.5, 45000.5, 45003.5, 45001, 45002]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x1)": "cov.0.1",
+          "cov((Intercept),x2)": "cov.0.2",
+          "var(x1)": "cov.1.1",
+          "cov(x1,x2)": "cov.1.2",
+          "var(x2)": "cov.2.2",
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5",
+          "h[7]": "leverage.6",
+          "h[8]": "leverage.7",
+          "h[9]": "leverage.8",
+          "h[10]": "leverage.9",
+          "h[11]": "leverage.10",
+          "h[12]": "leverage.11"
+        }
+      }
+    },
+    {
+      "id": "Q88e.two.jd.HC4",
+      "method": "HC4 sandwich covariance and leverage; two predictors on different offsets",
+      "data": {
+        "y": [2.703125, 2.03125, 2.484375, 1.90625, 3.515625, 3.328125, 4.015625, 4.234375, 3.46875, 5.59375, 4.328125, 6.203125],
+        "x1": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+        "x2": [45002, 45000.5, 45003, 45001, 45000, 45002.5, 45004, 45001.5, 45000.5, 45003.5, 45001, 45002]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x1 - 2460000) + I(x2 - 45000), na.action = na.omit); A <- diag(3); A[1, -1] <- -c(2460000, 45000); A %*% sandwich::vcovHC(fit, type = \"HC4\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 35111867382.063324,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x1)",
+          "value": -14187.950994976563,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x2)",
+          "value": -4654.767996445381,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "var(x1)",
+          "value": 0.0057425055617787062,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "cov(x1,x2)",
+          "value": 0.0013637934553929025,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        },
+        {
+          "name": "var(x2)",
+          "value": 0.028884002170356894,
+          "tolerance": {
+            "rel": 3.4993861383710843e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 2.5e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 3.5e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 1.7e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x1",
+              "x2"
+            ]
+          },
+          {
+            "y": [2.703125, 2.03125, 2.484375, 1.90625, 3.515625, 3.328125, 4.015625, 4.234375, 3.46875, 5.59375, 4.328125, 6.203125],
+            "x1": [2460000, 2460000.5, 2460001, 2460001, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009],
+            "x2": [45002, 45000.5, 45003, 45001, 45000, 45002.5, 45004, 45001.5, 45000.5, 45003.5, 45001, 45002]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x1)": "cov.0.1",
+          "cov((Intercept),x2)": "cov.0.2",
+          "var(x1)": "cov.1.1",
+          "cov(x1,x2)": "cov.1.2",
+          "var(x2)": "cov.2.2"
+        }
+      }
+    },
+    {
+      "id": "Q88e.na.jd.HC0",
+      "method": "HC0 sandwich covariance and leverage; missing x and missing y, Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, null, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, null, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC0\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 11925530936.884115,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -4847.7699704684201,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0019706354216856756,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 1.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.7e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 3.8e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ],
+            "missing": "drop"
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, null, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, null, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC0"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.na.jd.HC2",
+      "method": "HC2 sandwich covariance and leverage; missing x and missing y, Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, null, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, null, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC2\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 16125558571.147505,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -6555.0964488278933,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0026646698323002671,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 1.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.7e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 1.1e-03 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ],
+            "missing": "drop"
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, null, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, null, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC2"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    },
+    {
+      "id": "Q88e.na.jd.HC3",
+      "method": "HC3 sandwich covariance and leverage; missing x and missing y, Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, null, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, null, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC3\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 24054184330.150814,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -9778.1120130269155,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0039748375262769484,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[1]",
+          "value": 0.22662786467806467,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[2]",
+          "value": 0.18734085121862498,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[3]",
+          "value": 0.15532921062204438,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[4]",
+          "value": 0.13059294288832302,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[5]",
+          "value": 0.11313204801746091,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[6]",
+          "value": 0.10294652600945799,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[7]",
+          "value": 0.1000363768643143,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[8]",
+          "value": 0.11604219716260458,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[9]",
+          "value": 0.23535831211349584,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "h[10]",
+          "value": 0.63259367042560932,
+          "tolerance": {
+            "abs": 2.6670333647366682e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 1.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.7e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 2.5e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ],
+            "missing": "drop"
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, null, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, null, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC3"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1",
+          "h[1]": "leverage.0",
+          "h[2]": "leverage.1",
+          "h[3]": "leverage.2",
+          "h[4]": "leverage.3",
+          "h[5]": "leverage.4",
+          "h[6]": "leverage.5",
+          "h[7]": "leverage.6",
+          "h[8]": "leverage.7",
+          "h[9]": "leverage.8",
+          "h[10]": "leverage.9"
+        }
+      }
+    },
+    {
+      "id": "Q88e.na.jd.HC4",
+      "method": "HC4 sandwich covariance and leverage; missing x and missing y, Julian-day offset",
+      "data": {
+        "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, null, 4.71875, 4.078125, 5.703125],
+        "x": [2460000, 2460000.5, 2460001, null, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R (stats), sandwich",
+        "version": "R version 4.3.3 (2024-02-29), sandwich 3.1.0",
+        "call": "fit <- lm(y ~ I(x - 2460000), na.action = na.omit); A <- diag(2); A[1, -1] <- -c(2460000); A %*% sandwich::vcovHC(fit, type = \"HC4\") %*% t(A); hatvalues(fit)  [the subtraction is exact, asserted]"
+      },
+      "expected": [
+        {
+          "name": "var((Intercept))",
+          "value": 38466798998.938179,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "cov((Intercept),x)",
+          "value": -15636.894987737011,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        },
+        {
+          "name": "var(x)",
+          "value": 0.0063564552086721564,
+          "tolerance": {
+            "rel": 2.6670333647366682e-08
+          }
+        }
+      ],
+      "note": "Expected outcome: finite numbers within the tolerance. Condition number of the column-scaled stored design: 1.9e+06; covariance tolerance rel = max(1e-8, 64 x condition x machine epsilon) = 2.7e-08. R's lm on the stored columns keeps every predictor. sandwich::vcovHC called on the stored (offset) columns differs from this centred reference by 1.2e-04 on the correlation scale, which is why the centred fit is the reference.",
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/reference/call.mjs",
+        "fn": "robustVcov",
+        "args": [
+          {
+            "response": "y",
+            "terms": [
+              "x"
+            ],
+            "missing": "drop"
+          },
+          {
+            "y": [2.203125, 1.90625, 1.734375, 1.65625, 3.515625, 2.703125, 3.015625, 3.859375, null, 4.71875, 4.078125, 5.703125],
+            "x": [2460000, 2460000.5, 2460001, null, 2460001.5, 2460002, 2460002.5, 2460003, 2460003, 2460004, 2460006, 2460009]
+          },
+          {
+            "type": "HC4"
+          }
+        ],
+        "read": {
+          "var((Intercept))": "cov.0.0",
+          "cov((Intercept),x)": "cov.0.1",
+          "var(x)": "cov.1.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"13.10","name":"Gamma, Somers d, tau-b, tau-c"},
+ "cases": [
+  {"id":"tau.ties.both.8","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/0/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/0"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.pLess","value":0.971428571428571,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"tau.ties.both.8.cor","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/1/args"},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"R function cor.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/1"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB","value":0.565217391304348,"tolerance":{"abs":1e-10}},
+    {"name":"z","value":1.75443929560913,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"tau.ties.both.10","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/2/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/2"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.pLess","value":0.738809523809524,"tolerance":{"abs":1e-12}},
+    {"name":"test.pGreater","value":0.311190476190476,"tolerance":{"abs":1e-12}},
+    {"name":"test.p","value":0.622380952380952,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"tau.ties.both.10.cor","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/3/args"},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"R function cor.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/3"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB","value":0.171428571428571,"tolerance":{"abs":1e-10}},
+    {"name":"z","value":0.597927454946928,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"tau.ties.both.11","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/4/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/4"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.pLess","value":0.513708513708514,"tolerance":{"abs":1e-12}},
+    {"name":"test.pGreater","value":0.551226551226551,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"tau.ties.both.11.cor","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/5/args"},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"R function cor.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/5"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB","value":-0.025334729596907,"tolerance":{"abs":1e-10}},
+    {"name":"z","value":-0.0904309852466582,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"tau.ties.y.9","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/6/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/6"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.pLess","value":0.968121693121693,"tolerance":{"abs":1e-12}},
+    {"name":"test.pGreater","value":0.0526455026455026,"tolerance":{"abs":1e-12}},
+    {"name":"test.p","value":0.105291005291005,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"tau.ties.y.9.cor","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/7/args"},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"R function cor.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/7"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB","value":0.486864495560148,"tolerance":{"abs":1e-10}},
+    {"name":"z","value":1.73205080756888,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"tau.ties.x.10","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/8/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/8"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.pLess","value":0.355555555555556,"tolerance":{"abs":1e-12}},
+    {"name":"test.pGreater","value":0.733333333333333,"tolerance":{"abs":1e-12}},
+    {"name":"test.p","value":0.711111111111111,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"tau.ties.x.10.cor","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/9/args"},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"R function cor.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/9"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB","value":-0.149071198499986,"tolerance":{"abs":1e-10}},
+    {"name":"z","value":-0.522232967867094,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"tau.ties.strong.10","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/10/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/10"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.pGreater","value":0.000317460317460317,"tolerance":{"abs":1e-12}},
+    {"name":"test.p","value":0.000634920634920635,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"tau.ties.strong.10.cor","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/11/args"},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"R function cor.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/11"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB","value":0.883787916347062,"tolerance":{"abs":1e-10}},
+    {"name":"z","value":3.2190914557988,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"tau.exact.12","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/0/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R function cor.test","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/0"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB.estimate","value":0.818181818181818,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"test.p","value":0.0000441292889210576,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"tau.ties.20","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/1/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R function cor.test","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/1"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB.estimate","value":0.160032009603201,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"test.p","value":0.399431475513833,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"tau.normal.60","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/2/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R function cor.test","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/2"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB.estimate","value":0.474576271186441,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"test.p","value":8.44002529164597e-8,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"assoc.3x3","method":"ordinalAssociation","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/3/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R delta","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/3"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma.estimate","value":0.672794117647059,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"gamma.ase1","value":0.125457445860486,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"tauB.estimate","value":0.479061284956711,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"tauB.ase1","value":0.10542893704716,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.colGivenRow.estimate","value":0.480946123521682,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.colGivenRow.ase1","value":0.105296137460662,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.rowGivenCol.estimate","value":0.477183833116037,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.rowGivenCol.ase1","value":0.105826046255766,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.colGivenRow.estimate (2)","value":0.480946123521682,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"assoc.2x4","method":"ordinalAssociation","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/4/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R delta","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/4"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma.estimate","value":0.698064516129032,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"gamma.ase1","value":0.114358776035795,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"tauB.estimate","value":0.461898764417589,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"tauB.ase1","value":0.0910807124162548,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.colGivenRow.estimate","value":0.56827731092437,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.colGivenRow.ase1","value":0.111843077054413,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.rowGivenCol.estimate","value":0.375433726578765,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.rowGivenCol.ase1","value":0.0744505350903515,"tolerance":{"rel":0.000001,"relFloor":1}}
+   ]},
+  {"id":"assoc.4x3.neg","method":"ordinalAssociation","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/5/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R delta","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/5"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma.estimate","value":-0.657093124456049,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"gamma.ase1","value":0.0942926120060577,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"tauB.estimate","value":-0.490817079032281,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"tauB.ase1","value":0.0800959180821032,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.colGivenRow.estimate","value":-0.462339252908757,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.colGivenRow.ase1","value":0.0754417490337814,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.rowGivenCol.estimate","value":-0.521048999309869,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"somersD.rowGivenCol.ase1","value":0.085093092374582,"tolerance":{"rel":0.000001,"relFloor":1}}
+   ]},
+  {"id":"sp.tau.ties.25","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/reference2.json","at":"/cases/0/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy kendalltau","storedIn":"engine/ranks/test/reference2.json","at":"/cases/0"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB.estimate","value":-0.2134654162705433,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"test.p","value":0.18828682673905595,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"sp.tau.exact.9","method":"kendallTauB","data":{"storedIn":"engine/ranks/test/reference2.json","at":"/cases/1/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy kendalltau","storedIn":"engine/ranks/test/reference2.json","at":"/cases/1"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB.estimate","value":0.6666666666666666,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"test.p","value":0.012665343915343916,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]}
+ ]}

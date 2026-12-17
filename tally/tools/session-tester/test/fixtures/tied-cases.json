@@ -1,0 +1,4406 @@
+{
+ "made_by": "test/make-tied-fixtures.mjs",
+ "date": "2026-11-12",
+ "cases": [
+  {
+   "name": "number",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": null,
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "room 1",
+      19.44
+     ],
+     [
+      "S002",
+      "side A",
+      "room 1",
+      20.82
+     ],
+     [
+      "S003",
+      "side A",
+      "room 1",
+      19.34
+     ],
+     [
+      "S004",
+      "side A",
+      "room 1",
+      18.72
+     ],
+     [
+      "S005",
+      "side A",
+      "room 1",
+      22.77
+     ],
+     [
+      "S006",
+      "side A",
+      "room 1",
+      19.96
+     ],
+     [
+      "S007",
+      "side A",
+      "room 1",
+      20.91
+     ],
+     [
+      "S008",
+      "side A",
+      "room 1",
+      18.39
+     ],
+     [
+      "S009",
+      "side A",
+      "room 1",
+      19.62
+     ],
+     [
+      "S010",
+      "side A",
+      "room 1",
+      20.49
+     ],
+     [
+      "S011",
+      "side A",
+      "room 1",
+      24.21
+     ],
+     [
+      "S012",
+      "side B",
+      "room 2",
+      18.9
+     ],
+     [
+      "S013",
+      "side B",
+      "room 2",
+      18.56
+     ],
+     [
+      "S014",
+      "side B",
+      "room 2",
+      23.63
+     ],
+     [
+      "S015",
+      "side B",
+      "room 2",
+      21.59
+     ],
+     [
+      "S016",
+      "side B",
+      "room 2",
+      21.48
+     ],
+     [
+      "S017",
+      "side B",
+      "room 2",
+      21.38
+     ],
+     [
+      "S018",
+      "side B",
+      "room 2",
+      23.3
+     ],
+     [
+      "S019",
+      "side B",
+      "room 2",
+      23.95
+     ],
+     [
+      "S020",
+      "side B",
+      "room 2",
+      22.4
+     ],
+     [
+      "S021",
+      "side B",
+      "room 2",
+      20.94
+     ],
+     [
+      "S022",
+      "side B",
+      "room 2",
+      21.66
+     ],
+     [
+      "S023",
+      "side B",
+      "room 2",
+      20.86
+     ],
+     [
+      "S024",
+      "side B",
+      "room 2",
+      16.93
+     ]
+    ],
+    "seed": 3000,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 11,
+       "side B": 13
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 20.424545454545456,
+       "side B": 21.198461538461537
+      }
+     ],
+     [
+      "SD by side (n - 1)",
+      {
+       "side A": 1.7401342685917294,
+       "side B": 2.050763460087674
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 19.96,
+       "side B": 21.48
+      }
+     ],
+     [
+      "lowest and highest by side",
+      {
+       "side A": [
+        18.39,
+        24.21
+       ],
+       "side B": [
+        16.93,
+        23.95
+       ]
+      }
+     ],
+     [
+      "difference in means, side B minus side A (described, not tested)",
+      0.773916083916081
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "number-3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": null,
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "room 1",
+      4.57
+     ],
+     [
+      "S002",
+      "side A",
+      "room 1",
+      4.17
+     ],
+     [
+      "S003",
+      "side A",
+      "room 1",
+      4.81
+     ],
+     [
+      "S004",
+      "side A",
+      "room 1",
+      3.24
+     ],
+     [
+      "S005",
+      "side A",
+      "room 1",
+      5.97
+     ],
+     [
+      "S006",
+      "side A",
+      "room 1",
+      3.93
+     ],
+     [
+      "S007",
+      "side A",
+      "room 1",
+      4.83
+     ],
+     [
+      "S008",
+      "side A",
+      "room 1",
+      4.56
+     ],
+     [
+      "S009",
+      "side A",
+      "room 1",
+      4.54
+     ],
+     [
+      "S010",
+      "side A",
+      "room 1",
+      5.13
+     ],
+     [
+      "S011",
+      "side B",
+      "room 2",
+      4.7
+     ],
+     [
+      "S012",
+      "side B",
+      "room 2",
+      5.73
+     ],
+     [
+      "S013",
+      "side B",
+      "room 2",
+      4.89
+     ],
+     [
+      "S014",
+      "side B",
+      "room 2",
+      6.08
+     ],
+     [
+      "S015",
+      "side B",
+      "room 2",
+      5.3
+     ],
+     [
+      "S016",
+      "side B",
+      "room 2",
+      6.45
+     ],
+     [
+      "S017",
+      "side B",
+      "room 2",
+      4.42
+     ],
+     [
+      "S018",
+      "side B",
+      "room 2",
+      6.33
+     ],
+     [
+      "S019",
+      "side B",
+      "room 2",
+      5.79
+     ],
+     [
+      "S020",
+      "side B",
+      "room 2",
+      5.14
+     ],
+     [
+      "S021",
+      "side B",
+      "room 2",
+      6.5
+     ],
+     [
+      "S022",
+      "side B",
+      "room 2",
+      6.22
+     ],
+     [
+      "S023",
+      "side C",
+      "room 3",
+      9.17
+     ],
+     [
+      "S024",
+      "side C",
+      "room 3",
+      5.46
+     ],
+     [
+      "S025",
+      "side C",
+      "room 3",
+      7.32
+     ],
+     [
+      "S026",
+      "side C",
+      "room 3",
+      5.92
+     ],
+     [
+      "S027",
+      "side C",
+      "room 3",
+      6.05
+     ],
+     [
+      "S028",
+      "side C",
+      "room 3",
+      7.97
+     ],
+     [
+      "S029",
+      "side C",
+      "room 3",
+      7.56
+     ],
+     [
+      "S030",
+      "side C",
+      "room 3",
+      7.34
+     ],
+     [
+      "S031",
+      "side C",
+      "room 3",
+      7.82
+     ]
+    ],
+    "seed": 3001,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 10,
+       "side B": 12,
+       "side C": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 4.575,
+       "side B": 5.629166666666666,
+       "side C": 7.178888888888888
+      }
+     ],
+     [
+      "SD by side (n - 1)",
+      {
+       "side A": 0.7255687424358908,
+       "side B": 0.7218090698608141,
+       "side C": 1.1729390909638535
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 4.5649999999999995,
+       "side B": 5.76,
+       "side C": 7.34
+      }
+     ],
+     [
+      "lowest and highest by side",
+      {
+       "side A": [
+        3.24,
+        5.97
+       ],
+       "side B": [
+        4.42,
+        6.5
+       ],
+       "side C": [
+        5.46,
+        9.17
+       ]
+      }
+     ],
+     [
+      "difference in means, side B minus side A (described, not tested)",
+      1.0541666666666663
+     ],
+     [
+      "difference in means, side C minus side A (described, not tested)",
+      2.6038888888888883
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "number-start",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": null,
+    "start": true,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "room",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "room 1",
+      23.88,
+      23.13
+     ],
+     [
+      "S002",
+      "side A",
+      "room 1",
+      24.56,
+      24.55
+     ],
+     [
+      "S003",
+      "side A",
+      "room 1",
+      28.21,
+      25.53
+     ],
+     [
+      "S004",
+      "side A",
+      "room 1",
+      24.14,
+      22.86
+     ],
+     [
+      "S005",
+      "side A",
+      "room 1",
+      27.4,
+      25.54
+     ],
+     [
+      "S006",
+      "side A",
+      "room 1",
+      29.77,
+      24.23
+     ],
+     [
+      "S007",
+      "side A",
+      "room 1",
+      23.11,
+      23.41
+     ],
+     [
+      "S008",
+      "side A",
+      "room 1",
+      26.06,
+      25.04
+     ],
+     [
+      "S009",
+      "side A",
+      "room 1",
+      26.99,
+      23.55
+     ],
+     [
+      "S010",
+      "side A",
+      "room 1",
+      23.38,
+      21.7
+     ],
+     [
+      "S011",
+      "side A",
+      "room 1",
+      24.05,
+      24.32
+     ],
+     [
+      "S012",
+      "side A",
+      "room 1",
+      28.43,
+      24.4
+     ],
+     [
+      "S013",
+      "side B",
+      "room 2",
+      23.19,
+      26.83
+     ],
+     [
+      "S014",
+      "side B",
+      "room 2",
+      24.03,
+      23.88
+     ],
+     [
+      "S015",
+      "side B",
+      "room 2",
+      25.38,
+      28.99
+     ],
+     [
+      "S016",
+      "side B",
+      "room 2",
+      23.59,
+      27.01
+     ],
+     [
+      "S017",
+      "side B",
+      "room 2",
+      27.72,
+      29.61
+     ],
+     [
+      "S018",
+      "side B",
+      "room 2",
+      25.87,
+      26.04
+     ],
+     [
+      "S019",
+      "side B",
+      "room 2",
+      28.22,
+      29.02
+     ],
+     [
+      "S020",
+      "side B",
+      "room 2",
+      28.72,
+      27.98
+     ],
+     [
+      "S021",
+      "side B",
+      "room 2",
+      22.43,
+      25.99
+     ],
+     [
+      "S022",
+      "side B",
+      "room 2",
+      25.49,
+      30.87
+     ],
+     [
+      "S023",
+      "side B",
+      "room 2",
+      25.48,
+      25.68
+     ],
+     [
+      "S024",
+      "side B",
+      "room 2",
+      27.69,
+      29.52
+     ]
+    ],
+    "seed": 3002,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.6 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 12,
+       "side B": 12
+      }
+     ],
+     [
+      "mean end value by side",
+      {
+       "side A": 24.02166666666667,
+       "side B": 27.618333333333332
+      }
+     ],
+     [
+      "SD end value by side (n - 1)",
+      {
+       "side A": 1.1403096336548513,
+       "side B": 2.044944246109652
+      }
+     ],
+     [
+      "median end value by side",
+      {
+       "side A": 24.275,
+       "side B": 27.495
+      }
+     ],
+     [
+      "lowest and highest end value by side",
+      {
+       "side A": [
+        21.7,
+        25.54
+       ],
+       "side B": [
+        23.88,
+        30.87
+       ]
+      }
+     ],
+     [
+      "difference in means end value, side B minus side A (described, not tested)",
+      3.596666666666664
+     ],
+     [
+      "mean start value by side",
+      {
+       "side A": 25.831666666666667,
+       "side B": 25.650833333333335
+      }
+     ],
+     [
+      "mean change (end minus start) by side",
+      {
+       "side A": -1.8099999999999996,
+       "side B": 1.9674999999999998
+      }
+     ],
+     [
+      "difference in mean change, side B minus side A (described, not tested)",
+      3.7774999999999994
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "holders-mean",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": "mean",
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      "room 1",
+      7.86
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      "room 1",
+      10.11
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      "room 1",
+      11.11
+     ],
+     [
+      "S004",
+      "side A",
+      "H01",
+      "room 1",
+      7.23
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      "room 1",
+      10.85
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      "room 1",
+      11.8
+     ],
+     [
+      "S007",
+      "side A",
+      "H02",
+      "room 1",
+      7.2
+     ],
+     [
+      "S008",
+      "side A",
+      "H02",
+      "room 1",
+      10.79
+     ],
+     [
+      "S009",
+      "side A",
+      "H03",
+      "room 1",
+      10.94
+     ],
+     [
+      "S010",
+      "side A",
+      "H03",
+      "room 1",
+      7.55
+     ],
+     [
+      "S011",
+      "side A",
+      "H03",
+      "room 1",
+      8.66
+     ],
+     [
+      "S012",
+      "side A",
+      "H03",
+      "room 1",
+      10.01
+     ],
+     [
+      "S013",
+      "side A",
+      "H04",
+      "room 1",
+      10.22
+     ],
+     [
+      "S014",
+      "side A",
+      "H04",
+      "room 1",
+      12.05
+     ],
+     [
+      "S015",
+      "side A",
+      "H04",
+      "room 1",
+      9.72
+     ],
+     [
+      "S016",
+      "side A",
+      "H04",
+      "room 1",
+      8.85
+     ],
+     [
+      "S017",
+      "side A",
+      "H05",
+      "room 1",
+      9.22
+     ],
+     [
+      "S018",
+      "side A",
+      "H05",
+      "room 1",
+      8.89
+     ],
+     [
+      "S019",
+      "side A",
+      "H05",
+      "room 1",
+      7.23
+     ],
+     [
+      "S020",
+      "side A",
+      "H05",
+      "room 1",
+      13.26
+     ],
+     [
+      "S021",
+      "side B",
+      "H06",
+      "room 2",
+      12.63
+     ],
+     [
+      "S022",
+      "side B",
+      "H06",
+      "room 2",
+      10.02
+     ],
+     [
+      "S023",
+      "side B",
+      "H06",
+      "room 2",
+      10.71
+     ],
+     [
+      "S024",
+      "side B",
+      "H06",
+      "room 2",
+      12.97
+     ],
+     [
+      "S025",
+      "side B",
+      "H07",
+      "room 2",
+      9.54
+     ],
+     [
+      "S026",
+      "side B",
+      "H07",
+      "room 2",
+      9.32
+     ],
+     [
+      "S027",
+      "side B",
+      "H07",
+      "room 2",
+      11.64
+     ],
+     [
+      "S028",
+      "side B",
+      "H07",
+      "room 2",
+      12.63
+     ],
+     [
+      "S029",
+      "side B",
+      "H08",
+      "room 2",
+      12.71
+     ],
+     [
+      "S030",
+      "side B",
+      "H08",
+      "room 2",
+      11.5
+     ],
+     [
+      "S031",
+      "side B",
+      "H08",
+      "room 2",
+      10.87
+     ],
+     [
+      "S032",
+      "side B",
+      "H08",
+      "room 2",
+      9.81
+     ],
+     [
+      "S033",
+      "side B",
+      "H09",
+      "room 2",
+      9.8
+     ],
+     [
+      "S034",
+      "side B",
+      "H09",
+      "room 2",
+      11.15
+     ],
+     [
+      "S035",
+      "side B",
+      "H09",
+      "room 2",
+      10.46
+     ],
+     [
+      "S036",
+      "side B",
+      "H09",
+      "room 2",
+      10.84
+     ],
+     [
+      "S037",
+      "side B",
+      "H10",
+      "room 2",
+      9.54
+     ],
+     [
+      "S038",
+      "side B",
+      "H10",
+      "room 2",
+      12.84
+     ],
+     [
+      "S039",
+      "side B",
+      "H10",
+      "room 2",
+      13.12
+     ],
+     [
+      "S040",
+      "side B",
+      "H10",
+      "room 2",
+      7.82
+     ]
+    ],
+    "seed": 3003,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 9.6775,
+       "side B": 10.996
+      }
+     ],
+     [
+      "SD by side (n - 1)",
+      {
+       "side A": 0.5067728781219455,
+       "side B": 0.4050756102260414
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 9.65,
+       "side B": 10.83
+      }
+     ],
+     [
+      "lowest and highest by side",
+      {
+       "side A": [
+        9.0775,
+        10.21
+       ],
+       "side B": [
+        10.5625,
+        11.5825
+       ]
+      }
+     ],
+     [
+      "difference in means, side B minus side A (described, not tested)",
+      1.3185000000000002
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "holders-share",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": "share",
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      "room 1",
+      "no"
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S004",
+      "side A",
+      "H01",
+      "room 1",
+      "no"
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      "room 1",
+      "no"
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      "room 1",
+      "no"
+     ],
+     [
+      "S007",
+      "side A",
+      "H02",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S008",
+      "side A",
+      "H02",
+      "room 1",
+      "no"
+     ],
+     [
+      "S009",
+      "side A",
+      "H03",
+      "room 1",
+      "no"
+     ],
+     [
+      "S010",
+      "side A",
+      "H03",
+      "room 1",
+      "no"
+     ],
+     [
+      "S011",
+      "side A",
+      "H03",
+      "room 1",
+      "no"
+     ],
+     [
+      "S012",
+      "side A",
+      "H03",
+      "room 1",
+      "no"
+     ],
+     [
+      "S013",
+      "side A",
+      "H04",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S014",
+      "side A",
+      "H04",
+      "room 1",
+      "no"
+     ],
+     [
+      "S015",
+      "side A",
+      "H04",
+      "room 1",
+      "no"
+     ],
+     [
+      "S016",
+      "side A",
+      "H04",
+      "room 1",
+      "no"
+     ],
+     [
+      "S017",
+      "side A",
+      "H05",
+      "room 1",
+      "no"
+     ],
+     [
+      "S018",
+      "side A",
+      "H05",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S019",
+      "side A",
+      "H05",
+      "room 1",
+      "no"
+     ],
+     [
+      "S020",
+      "side A",
+      "H05",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S021",
+      "side B",
+      "H06",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S022",
+      "side B",
+      "H06",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S023",
+      "side B",
+      "H06",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S024",
+      "side B",
+      "H06",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S025",
+      "side B",
+      "H07",
+      "room 2",
+      "no"
+     ],
+     [
+      "S026",
+      "side B",
+      "H07",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S027",
+      "side B",
+      "H07",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S028",
+      "side B",
+      "H07",
+      "room 2",
+      "no"
+     ],
+     [
+      "S029",
+      "side B",
+      "H08",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S030",
+      "side B",
+      "H08",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S031",
+      "side B",
+      "H08",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S032",
+      "side B",
+      "H08",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S033",
+      "side B",
+      "H09",
+      "room 2",
+      "no"
+     ],
+     [
+      "S034",
+      "side B",
+      "H09",
+      "room 2",
+      "no"
+     ],
+     [
+      "S035",
+      "side B",
+      "H09",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S036",
+      "side B",
+      "H09",
+      "room 2",
+      "no"
+     ],
+     [
+      "S037",
+      "side B",
+      "H10",
+      "room 2",
+      "no"
+     ],
+     [
+      "S038",
+      "side B",
+      "H10",
+      "room 2",
+      "no"
+     ],
+     [
+      "S039",
+      "side B",
+      "H10",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S040",
+      "side B",
+      "H10",
+      "room 2",
+      "no"
+     ]
+    ],
+    "seed": 3004,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "one value per holder (share), number of holders by side",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 0.3,
+       "side B": 0.6
+      }
+     ],
+     [
+      "SD by side (n - 1)",
+      {
+       "side A": 0.2091650066335189,
+       "side B": 0.37914377220257756
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 0.25,
+       "side B": 0.5
+      }
+     ],
+     [
+      "lowest and highest by side",
+      {
+       "side A": [
+        0,
+        0.5
+       ],
+       "side B": [
+        0.25,
+        1
+       ]
+      }
+     ],
+     [
+      "difference in means, side B minus side A (described, not tested)",
+      0.3
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "holders-median",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": "mean",
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      "room 1",
+      25
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      "room 1",
+      27
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      "room 1",
+      18
+     ],
+     [
+      "S004",
+      "side A",
+      "H01",
+      "room 1",
+      15
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      "room 1",
+      24
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      "room 1",
+      22
+     ],
+     [
+      "S007",
+      "side A",
+      "H02",
+      "room 1",
+      12
+     ],
+     [
+      "S008",
+      "side A",
+      "H02",
+      "room 1",
+      26
+     ],
+     [
+      "S009",
+      "side A",
+      "H03",
+      "room 1",
+      25
+     ],
+     [
+      "S010",
+      "side A",
+      "H03",
+      "room 1",
+      26
+     ],
+     [
+      "S011",
+      "side A",
+      "H03",
+      "room 1",
+      20
+     ],
+     [
+      "S012",
+      "side A",
+      "H03",
+      "room 1",
+      22
+     ],
+     [
+      "S013",
+      "side A",
+      "H04",
+      "room 1",
+      12
+     ],
+     [
+      "S014",
+      "side A",
+      "H04",
+      "room 1",
+      13
+     ],
+     [
+      "S015",
+      "side A",
+      "H04",
+      "room 1",
+      25
+     ],
+     [
+      "S016",
+      "side A",
+      "H04",
+      "room 1",
+      21
+     ],
+     [
+      "S017",
+      "side A",
+      "H05",
+      "room 1",
+      20
+     ],
+     [
+      "S018",
+      "side A",
+      "H05",
+      "room 1",
+      23
+     ],
+     [
+      "S019",
+      "side A",
+      "H05",
+      "room 1",
+      29
+     ],
+     [
+      "S020",
+      "side A",
+      "H05",
+      "room 1",
+      17
+     ],
+     [
+      "S021",
+      "side B",
+      "H06",
+      "room 2",
+      20
+     ],
+     [
+      "S022",
+      "side B",
+      "H06",
+      "room 2",
+      18
+     ],
+     [
+      "S023",
+      "side B",
+      "H06",
+      "room 2",
+      21
+     ],
+     [
+      "S024",
+      "side B",
+      "H06",
+      "room 2",
+      21
+     ],
+     [
+      "S025",
+      "side B",
+      "H07",
+      "room 2",
+      21
+     ],
+     [
+      "S026",
+      "side B",
+      "H07",
+      "room 2",
+      27
+     ],
+     [
+      "S027",
+      "side B",
+      "H07",
+      "room 2",
+      30
+     ],
+     [
+      "S028",
+      "side B",
+      "H07",
+      "room 2",
+      30
+     ],
+     [
+      "S029",
+      "side B",
+      "H08",
+      "room 2",
+      23
+     ],
+     [
+      "S030",
+      "side B",
+      "H08",
+      "room 2",
+      32
+     ],
+     [
+      "S031",
+      "side B",
+      "H08",
+      "room 2",
+      23
+     ],
+     [
+      "S032",
+      "side B",
+      "H08",
+      "room 2",
+      23
+     ],
+     [
+      "S033",
+      "side B",
+      "H09",
+      "room 2",
+      29
+     ],
+     [
+      "S034",
+      "side B",
+      "H09",
+      "room 2",
+      34
+     ],
+     [
+      "S035",
+      "side B",
+      "H09",
+      "room 2",
+      35
+     ],
+     [
+      "S036",
+      "side B",
+      "H09",
+      "room 2",
+      24
+     ],
+     [
+      "S037",
+      "side B",
+      "H10",
+      "room 2",
+      23
+     ],
+     [
+      "S038",
+      "side B",
+      "H10",
+      "room 2",
+      26
+     ],
+     [
+      "S039",
+      "side B",
+      "H10",
+      "room 2",
+      17
+     ],
+     [
+      "S040",
+      "side B",
+      "H10",
+      "room 2",
+      25
+     ]
+    ],
+    "seed": 3005,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 21.1,
+       "side B": 25.1
+      }
+     ],
+     [
+      "SD by side (n - 1)",
+      {
+       "side A": 2.073644135332772,
+       "side B": 4.010143388957557
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 21.25,
+       "side B": 25.25
+      }
+     ],
+     [
+      "lowest and highest by side",
+      {
+       "side A": [
+        17.75,
+        23.25
+       ],
+       "side B": [
+        20,
+        30.5
+       ]
+      }
+     ],
+     [
+      "difference in means, side B minus side A (described, not tested)",
+      4
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "yesno",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": null,
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S002",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S003",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S004",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S005",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S006",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S007",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S008",
+      "side A",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S009",
+      "side A",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S010",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S011",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S012",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S013",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S014",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S015",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S016",
+      "side A",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S017",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S018",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S019",
+      "side A",
+      "room 1",
+      "yes"
+     ],
+     [
+      "S020",
+      "side A",
+      "room 1",
+      "no"
+     ],
+     [
+      "S021",
+      "side B",
+      "room 2",
+      "no"
+     ],
+     [
+      "S022",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S023",
+      "side B",
+      "room 2",
+      "no"
+     ],
+     [
+      "S024",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S025",
+      "side B",
+      "room 2",
+      "no"
+     ],
+     [
+      "S026",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S027",
+      "side B",
+      "room 2",
+      "no"
+     ],
+     [
+      "S028",
+      "side B",
+      "room 2",
+      "no"
+     ],
+     [
+      "S029",
+      "side B",
+      "room 2",
+      "no"
+     ],
+     [
+      "S030",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S031",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S032",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S033",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S034",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S035",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S036",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S037",
+      "side B",
+      "room 2",
+      "no"
+     ],
+     [
+      "S038",
+      "side B",
+      "room 2",
+      "no"
+     ],
+     [
+      "S039",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S040",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S041",
+      "side B",
+      "room 2",
+      "yes"
+     ],
+     [
+      "S042",
+      "side B",
+      "room 2",
+      "yes"
+     ]
+    ],
+    "seed": 3006,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "table (rows: side A, side B; columns: no, yes)",
+      [
+       [
+        15,
+        5
+       ],
+       [
+        8,
+        14
+       ]
+      ]
+     ],
+     [
+      "share with a yes by side",
+      {
+       "side A": 0.25,
+       "side B": 0.6363636363636364
+      }
+     ],
+     [
+      "difference in shares, side B minus side A (described, not tested)",
+      0.38636363636363635
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "category",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": null,
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S002",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S003",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S004",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S005",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S006",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S007",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S008",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S009",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S010",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S011",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S012",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S013",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S014",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S015",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S016",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S017",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S018",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S019",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S020",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S021",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S022",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S023",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S024",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S025",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S026",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S027",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S028",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S029",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S030",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S031",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S032",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S033",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S034",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S035",
+      "side A",
+      "room 1",
+      "type 2"
+     ],
+     [
+      "S036",
+      "side A",
+      "room 1",
+      "type 3"
+     ],
+     [
+      "S037",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S038",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S039",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S040",
+      "side A",
+      "room 1",
+      "type 1"
+     ],
+     [
+      "S041",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S042",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S043",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S044",
+      "side B",
+      "room 2",
+      "type 1"
+     ],
+     [
+      "S045",
+      "side B",
+      "room 2",
+      "type 1"
+     ],
+     [
+      "S046",
+      "side B",
+      "room 2",
+      "type 1"
+     ],
+     [
+      "S047",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S048",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S049",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S050",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S051",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S052",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S053",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S054",
+      "side B",
+      "room 2",
+      "type 1"
+     ],
+     [
+      "S055",
+      "side B",
+      "room 2",
+      "type 1"
+     ],
+     [
+      "S056",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S057",
+      "side B",
+      "room 2",
+      "type 1"
+     ],
+     [
+      "S058",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S059",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S060",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S061",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S062",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S063",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S064",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S065",
+      "side B",
+      "room 2",
+      "type 1"
+     ],
+     [
+      "S066",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S067",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S068",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S069",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S070",
+      "side B",
+      "room 2",
+      "type 1"
+     ],
+     [
+      "S071",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S072",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S073",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S074",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S075",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S076",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S077",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S078",
+      "side B",
+      "room 2",
+      "type 3"
+     ],
+     [
+      "S079",
+      "side B",
+      "room 2",
+      "type 2"
+     ],
+     [
+      "S080",
+      "side B",
+      "room 2",
+      "type 1"
+     ]
+    ],
+    "seed": 3007,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "table (rows: side A, side B; columns: type 1, type 2, type 3)",
+      [
+       [
+        19,
+        10,
+        11
+       ],
+       [
+        9,
+        17,
+        14
+       ]
+      ]
+     ],
+     [
+      "share of type 1 by side",
+      {
+       "side A": 0.475,
+       "side B": 0.225
+      }
+     ],
+     [
+      "share of type 2 by side",
+      {
+       "side A": 0.25,
+       "side B": 0.425
+      }
+     ],
+     [
+      "share of type 3 by side",
+      {
+       "side A": 0.275,
+       "side B": 0.35
+      }
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "time",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": null,
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "room",
+     "time",
+     "event"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "room 1",
+      1.86,
+      1
+     ],
+     [
+      "S002",
+      "side A",
+      "room 1",
+      14.82,
+      1
+     ],
+     [
+      "S003",
+      "side A",
+      "room 1",
+      4.21,
+      1
+     ],
+     [
+      "S004",
+      "side A",
+      "room 1",
+      20,
+      0
+     ],
+     [
+      "S005",
+      "side A",
+      "room 1",
+      1.36,
+      1
+     ],
+     [
+      "S006",
+      "side A",
+      "room 1",
+      6.64,
+      1
+     ],
+     [
+      "S007",
+      "side A",
+      "room 1",
+      13.87,
+      1
+     ],
+     [
+      "S008",
+      "side A",
+      "room 1",
+      6.58,
+      1
+     ],
+     [
+      "S009",
+      "side A",
+      "room 1",
+      20,
+      0
+     ],
+     [
+      "S010",
+      "side A",
+      "room 1",
+      20,
+      0
+     ],
+     [
+      "S011",
+      "side A",
+      "room 1",
+      12.34,
+      1
+     ],
+     [
+      "S012",
+      "side A",
+      "room 1",
+      6.99,
+      1
+     ],
+     [
+      "S013",
+      "side A",
+      "room 1",
+      20,
+      0
+     ],
+     [
+      "S014",
+      "side A",
+      "room 1",
+      20,
+      0
+     ],
+     [
+      "S015",
+      "side A",
+      "room 1",
+      5.9,
+      1
+     ],
+     [
+      "S016",
+      "side A",
+      "room 1",
+      20,
+      0
+     ],
+     [
+      "S017",
+      "side A",
+      "room 1",
+      20,
+      0
+     ],
+     [
+      "S018",
+      "side A",
+      "room 1",
+      20,
+      0
+     ],
+     [
+      "S019",
+      "side A",
+      "room 1",
+      2.8,
+      1
+     ],
+     [
+      "S020",
+      "side A",
+      "room 1",
+      20,
+      0
+     ],
+     [
+      "S021",
+      "side B",
+      "room 2",
+      15.48,
+      1
+     ],
+     [
+      "S022",
+      "side B",
+      "room 2",
+      18.97,
+      1
+     ],
+     [
+      "S023",
+      "side B",
+      "room 2",
+      10.21,
+      1
+     ],
+     [
+      "S024",
+      "side B",
+      "room 2",
+      17.59,
+      1
+     ],
+     [
+      "S025",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S026",
+      "side B",
+      "room 2",
+      11.72,
+      1
+     ],
+     [
+      "S027",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S028",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S029",
+      "side B",
+      "room 2",
+      13.05,
+      1
+     ],
+     [
+      "S030",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S031",
+      "side B",
+      "room 2",
+      14.12,
+      1
+     ],
+     [
+      "S032",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S033",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S034",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S035",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S036",
+      "side B",
+      "room 2",
+      10.19,
+      1
+     ],
+     [
+      "S037",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S038",
+      "side B",
+      "room 2",
+      4.95,
+      1
+     ],
+     [
+      "S039",
+      "side B",
+      "room 2",
+      20,
+      0
+     ],
+     [
+      "S040",
+      "side B",
+      "room 2",
+      20,
+      0
+     ]
+    ],
+    "seed": 3008,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 20,
+       "side B": 20
+      }
+     ],
+     [
+      "events by side",
+      {
+       "side A": 11,
+       "side B": 9
+      }
+     ],
+     [
+      "share in which it happened before the end of follow-up, by side",
+      {
+       "side A": 0.55,
+       "side B": 0.45
+      }
+     ],
+     [
+      "median of the recorded times by side (those still without it at the end count at the end)",
+      {
+       "side A": 14.344999999999999,
+       "side B": 20
+      }
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "cross-number",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": null,
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      51.31,
+      49.84
+     ],
+     [
+      "S002",
+      "side A",
+      50.95,
+      47.13
+     ],
+     [
+      "S003",
+      "side B",
+      43.48,
+      43.57
+     ],
+     [
+      "S004",
+      "side A",
+      54.02,
+      53.99
+     ],
+     [
+      "S005",
+      "side B",
+      44.05,
+      44.8
+     ],
+     [
+      "S006",
+      "side A",
+      53.4,
+      46.11
+     ],
+     [
+      "S007",
+      "side B",
+      48.37,
+      49.74
+     ],
+     [
+      "S008",
+      "side A",
+      49.19,
+      52.16
+     ],
+     [
+      "S009",
+      "side B",
+      47.31,
+      43
+     ],
+     [
+      "S010",
+      "side A",
+      51.46,
+      53.29
+     ],
+     [
+      "S011",
+      "side B",
+      39.95,
+      44.55
+     ],
+     [
+      "S012",
+      "side A",
+      51.45,
+      59.57
+     ],
+     [
+      "S013",
+      "side B",
+      51.55,
+      50.48
+     ],
+     [
+      "S014",
+      "side A",
+      52.71,
+      48.56
+     ]
+    ],
+    "seed": 3009,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.6 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "pairs",
+      14
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 49.05642857142857,
+       "side B": 49.22857142857143
+      }
+     ],
+     [
+      "SD by side (n - 1)",
+      {
+       "side A": 4.6689129143942925,
+       "side B": 4.164435241316748
+      }
+     ],
+     [
+      "mean of the differences within one, side B minus side A (described, not tested)",
+      0.17214285714285762
+     ],
+     [
+      "SD of the differences (n - 1)",
+      4.001332813665251
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "cross-yesno",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": null,
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S002",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S003",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S004",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S005",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S006",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S007",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S008",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S009",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S010",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S011",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S012",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S013",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S014",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S015",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S016",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S017",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S018",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S019",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S020",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S021",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S022",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S023",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S024",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S025",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S026",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S027",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S028",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S029",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S030",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S031",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S032",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S033",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S034",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S035",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S036",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S037",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S038",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S039",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S040",
+      "side A",
+      "yes",
+      "yes"
+     ]
+    ],
+    "seed": 3010,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.5 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "pairs",
+      40
+     ],
+     [
+      "share with a yes by side",
+      {
+       "side A": 0.35,
+       "side B": 0.725
+      }
+     ],
+     [
+      "difference in shares, side B minus side A (described, not tested)",
+      0.375
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "score",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "no test (tied to one side)",
+    "id": null,
+    "describe": true,
+    "summary": null,
+    "start": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "room 1",
+      2
+     ],
+     [
+      "S002",
+      "side A",
+      "room 1",
+      2
+     ],
+     [
+      "S003",
+      "side A",
+      "room 1",
+      3
+     ],
+     [
+      "S004",
+      "side A",
+      "room 1",
+      1
+     ],
+     [
+      "S005",
+      "side A",
+      "room 1",
+      4
+     ],
+     [
+      "S006",
+      "side A",
+      "room 1",
+      4
+     ],
+     [
+      "S007",
+      "side A",
+      "room 1",
+      4
+     ],
+     [
+      "S008",
+      "side A",
+      "room 1",
+      2
+     ],
+     [
+      "S009",
+      "side A",
+      "room 1",
+      3
+     ],
+     [
+      "S010",
+      "side A",
+      "room 1",
+      3
+     ],
+     [
+      "S011",
+      "side A",
+      "room 1",
+      4
+     ],
+     [
+      "S012",
+      "side A",
+      "room 1",
+      1
+     ],
+     [
+      "S013",
+      "side A",
+      "room 1",
+      3
+     ],
+     [
+      "S014",
+      "side A",
+      "room 1",
+      1
+     ],
+     [
+      "S015",
+      "side A",
+      "room 1",
+      4
+     ],
+     [
+      "S016",
+      "side B",
+      "room 2",
+      5
+     ],
+     [
+      "S017",
+      "side B",
+      "room 2",
+      4
+     ],
+     [
+      "S018",
+      "side B",
+      "room 2",
+      3
+     ],
+     [
+      "S019",
+      "side B",
+      "room 2",
+      4
+     ],
+     [
+      "S020",
+      "side B",
+      "room 2",
+      5
+     ],
+     [
+      "S021",
+      "side B",
+      "room 2",
+      2
+     ],
+     [
+      "S022",
+      "side B",
+      "room 2",
+      2
+     ],
+     [
+      "S023",
+      "side B",
+      "room 2",
+      4
+     ],
+     [
+      "S024",
+      "side B",
+      "room 2",
+      5
+     ],
+     [
+      "S025",
+      "side B",
+      "room 2",
+      5
+     ],
+     [
+      "S026",
+      "side B",
+      "room 2",
+      4
+     ],
+     [
+      "S027",
+      "side B",
+      "room 2",
+      3
+     ],
+     [
+      "S028",
+      "side B",
+      "room 2",
+      4
+     ],
+     [
+      "S029",
+      "side B",
+      "room 2",
+      4
+     ]
+    ],
+    "seed": 3011,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "describeOnly": true,
+    "id": null,
+    "test": "No test. The readings described by side",
+    "assumptions": "",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 15,
+       "side B": 14
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 2.7333333333333334,
+       "side B": 3.857142857142857
+      }
+     ],
+     [
+      "SD by side (n - 1)",
+      {
+       "side A": 1.1629191512658792,
+       "side B": 1.027105182026191
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 3,
+       "side B": 4
+      }
+     ],
+     [
+      "lowest and highest by side",
+      {
+       "side A": [
+        1,
+        4
+       ],
+       "side B": [
+        2,
+        5
+       ]
+      }
+     ],
+     [
+      "difference in means, side B minus side A (described, not tested)",
+      1.1238095238095238
+     ]
+    ],
+    "two": "NOT SEPARABLE FROM THE ROOM: every figure below describes this dataset only, and any difference could come from the room alone",
+    "tied": "the room"
+   }
+  },
+  {
+   "name": "unit",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38, then row 1",
+    "id": "welch",
+    "describe": false,
+    "summary": "mean",
+    "start": false,
+    "unitCol": "room",
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      9.51
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      13.34
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      10.73
+     ],
+     [
+      "S004",
+      "side A",
+      "H01",
+      4.83
+     ],
+     [
+      "S005",
+      "side A",
+      "H01",
+      8.88
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      10.43
+     ],
+     [
+      "S007",
+      "side A",
+      "H02",
+      6.33
+     ],
+     [
+      "S008",
+      "side A",
+      "H02",
+      11.61
+     ],
+     [
+      "S009",
+      "side A",
+      "H02",
+      7.56
+     ],
+     [
+      "S010",
+      "side A",
+      "H02",
+      10.2
+     ],
+     [
+      "S011",
+      "side A",
+      "H03",
+      13.83
+     ],
+     [
+      "S012",
+      "side A",
+      "H03",
+      12.24
+     ],
+     [
+      "S013",
+      "side A",
+      "H03",
+      10.29
+     ],
+     [
+      "S014",
+      "side A",
+      "H03",
+      12.38
+     ],
+     [
+      "S015",
+      "side A",
+      "H03",
+      10.7
+     ],
+     [
+      "S016",
+      "side A",
+      "H04",
+      6.99
+     ],
+     [
+      "S017",
+      "side A",
+      "H04",
+      10.52
+     ],
+     [
+      "S018",
+      "side A",
+      "H04",
+      9.41
+     ],
+     [
+      "S019",
+      "side A",
+      "H04",
+      7.69
+     ],
+     [
+      "S020",
+      "side A",
+      "H04",
+      9.53
+     ],
+     [
+      "S021",
+      "side B",
+      "H05",
+      12.01
+     ],
+     [
+      "S022",
+      "side B",
+      "H05",
+      12.7
+     ],
+     [
+      "S023",
+      "side B",
+      "H05",
+      13.83
+     ],
+     [
+      "S024",
+      "side B",
+      "H05",
+      13.47
+     ],
+     [
+      "S025",
+      "side B",
+      "H05",
+      7.14
+     ],
+     [
+      "S026",
+      "side B",
+      "H06",
+      8.96
+     ],
+     [
+      "S027",
+      "side B",
+      "H06",
+      10.5
+     ],
+     [
+      "S028",
+      "side B",
+      "H06",
+      6.05
+     ],
+     [
+      "S029",
+      "side B",
+      "H06",
+      8.99
+     ],
+     [
+      "S030",
+      "side B",
+      "H06",
+      8.81
+     ],
+     [
+      "S031",
+      "side B",
+      "H07",
+      10.73
+     ],
+     [
+      "S032",
+      "side B",
+      "H07",
+      11.44
+     ],
+     [
+      "S033",
+      "side B",
+      "H07",
+      9.45
+     ],
+     [
+      "S034",
+      "side B",
+      "H07",
+      9.2
+     ],
+     [
+      "S035",
+      "side B",
+      "H07",
+      11.57
+     ],
+     [
+      "S036",
+      "side B",
+      "H08",
+      11.24
+     ],
+     [
+      "S037",
+      "side B",
+      "H08",
+      11.16
+     ],
+     [
+      "S038",
+      "side B",
+      "H08",
+      8.77
+     ],
+     [
+      "S039",
+      "side B",
+      "H08",
+      11.63
+     ],
+     [
+      "S040",
+      "side B",
+      "H08",
+      12.47
+     ]
+    ],
+    "seed": 3012,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.1 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per room, then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 4,
+       "side B": 4
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 4,
+       "side B": 4
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 9.85,
+       "side B": 10.506
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 1.3833495581377835,
+       "side B": 1.3483817461436256
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      0.6560000000000006
+     ],
+     [
+      "95% interval",
+      [
+       -1.7078279770050346,
+       3.019827977005036
+      ]
+     ],
+     [
+      "t",
+      0.6791649665292617
+     ],
+     [
+      "df (Welch)",
+      5.996071331102612
+     ],
+     [
+      "p",
+      0.5223712850054131
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "partial",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C32",
+    "id": "additive",
+    "describe": false,
+    "summary": null,
+    "start": false,
+    "unitCol": null,
+    "blocks": [
+     {
+      "col": "room",
+      "label": "the room"
+     }
+    ]
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "room",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "room 1",
+      19.48
+     ],
+     [
+      "S002",
+      "side A",
+      "room 2",
+      16.86
+     ],
+     [
+      "S003",
+      "side A",
+      "room 1",
+      20.38
+     ],
+     [
+      "S004",
+      "side A",
+      "room 2",
+      25.04
+     ],
+     [
+      "S005",
+      "side A",
+      "room 1",
+      16.8
+     ],
+     [
+      "S006",
+      "side A",
+      "room 2",
+      20.46
+     ],
+     [
+      "S007",
+      "side A",
+      "room 1",
+      19.36
+     ],
+     [
+      "S008",
+      "side A",
+      "room 2",
+      20.74
+     ],
+     [
+      "S009",
+      "side A",
+      "room 1",
+      18.81
+     ],
+     [
+      "S010",
+      "side A",
+      "room 2",
+      22.23
+     ],
+     [
+      "S011",
+      "side A",
+      "room 1",
+      18.69
+     ],
+     [
+      "S012",
+      "side A",
+      "room 2",
+      23.64
+     ],
+     [
+      "S013",
+      "side A",
+      "room 1",
+      20.3
+     ],
+     [
+      "S014",
+      "side A",
+      "room 2",
+      21.34
+     ],
+     [
+      "S015",
+      "side A",
+      "room 1",
+      20.29
+     ],
+     [
+      "S016",
+      "side A",
+      "room 2",
+      20.85
+     ],
+     [
+      "S017",
+      "side B",
+      "room 1",
+      21.03
+     ],
+     [
+      "S019",
+      "side B",
+      "room 1",
+      21.57
+     ],
+     [
+      "S021",
+      "side B",
+      "room 1",
+      20.4
+     ],
+     [
+      "S023",
+      "side B",
+      "room 1",
+      21.47
+     ],
+     [
+      "S025",
+      "side B",
+      "room 1",
+      18.03
+     ],
+     [
+      "S027",
+      "side B",
+      "room 1",
+      17.25
+     ],
+     [
+      "S029",
+      "side B",
+      "room 1",
+      20.93
+     ],
+     [
+      "S031",
+      "side B",
+      "room 1",
+      19.4
+     ]
+    ],
+    "seed": 3013,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "the additive model: the sides compared, allowing for the room (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 16,
+       "side B": 8
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 20.329375,
+       "side B": 20.009999999999998
+      }
+     ],
+     [
+      "n by room",
+      {
+       "room 1": 16,
+       "room 2": 8
+      }
+     ],
+     [
+      "difference between the levels of room that the model allows for, room 2 minus room 1 (an estimate, not tested)",
+      2.131250000000001
+     ],
+     [
+      "adjusted difference, side B minus side A",
+      0.746249999999999
+     ],
+     [
+      "95% interval",
+      [
+       -1.148656240117224,
+       2.6411562401172217
+      ]
+     ],
+     [
+      "t",
+      0.8189913562858002
+     ],
+     [
+      "df",
+      21
+     ],
+     [
+      "p",
+      0.42198882453923436
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  }
+ ]
+}

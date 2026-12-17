@@ -1,0 +1,176 @@
+{
+ "id": "mainlandgart",
+ "test": "Mainland-Gart test",
+ "family": "counts",
+ "for": "Each individual had both conditions in turn with a yes or no answer each time: is a yes more likely under one condition?",
+ "plain": "Looks only at the individuals who said yes once and no once, and asks whether the yes tends to come with one condition, whichever came first.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "yes-no",
+   "title": "Each individual counted once",
+   "plain": "Every individual adds one to exactly one box of the table. If the same individual is counted twice, the test thinks it has more evidence than it does."
+  },
+  {
+   "id": "no-carry-over",
+   "title": "No carry-over between periods",
+   "plain": "The effect of the first condition must have worn off before the second starts; otherwise part of it is counted under the wrong condition."
+  }
+ ],
+ "notFor": "Not for measurements or scores, or when the effect may last into the next period. Only those whose answer changed count, so few changes give little power.",
+ "example": {
+  "title": "Sputum over 1 mL with and without the lung flute",
+  "question": "Does the Lung Flute ECO make a sputum sample over 1 mL more likely than video instruction alone, when each person tries both, in a random order?",
+  "source": "Mbuli C, Vuchas C, Konso J, et al. Data from: Use of the lung flute ECO to assist in sputum collection for tuberculosis testing: a randomized crossover trial. Zenodo 10853589 (Dryad doi:10.5061/dryad.b8gtht7m7). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "All 85 people at site 8 who were not screen failures and had both sputum volumes read by the blinded local reader. Yes when the sample was over 1 mL.",
+  "dataSha": "f02d8dc4870981b7a5a12279e9990862eb6a8069099aadc5c3fe0607a9cb4295"
+ },
+ "result": {
+  "words": "Sputum over 1 mL did not differ significantly between video only and lung flute (odds ratio, lung flute against video only: 3.53, 95% CI 0.86 to 29.71; Mainland-Gart test, Fisher's exact test on the 15 whose answer changed, P = 0.089).",
+  "head": [
+   "Condition",
+   "n",
+   "Yes (%)"
+  ],
+  "rows": [
+   [
+    "video only",
+    "85",
+    "59 (69)"
+   ],
+   [
+    "lung flute",
+    "85",
+    "68 (80)"
+   ],
+   [
+    "Order",
+    "n",
+    "Yes the first time only",
+    "Yes the second time only",
+    "Unchanged"
+   ],
+   [
+    "video only first",
+    "40",
+    "2",
+    "4",
+    "34"
+   ],
+   [
+    "lung flute first",
+    "45",
+    "8",
+    "1",
+    "36"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "mainland_gart",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "video only",
+     "n": 85,
+     "mean": 0.6941176470588235,
+     "sd": 0.46351476608124353,
+     "median": 1
+    },
+    {
+     "name": "lung flute",
+     "n": 85,
+     "mean": 0.8,
+     "sd": 0.40237390808147794,
+     "median": 1
+    }
+   ],
+   "table": [
+    [
+     8,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "counts": {
+    "byGroup": [
+     85,
+     85
+    ],
+    "total": 85,
+    "unit": "unit_with_every_reading",
+    "byOrder": [
+     45,
+     40
+    ],
+    "orderMeaning": [
+     "group_2_first",
+     "group_1_first"
+    ]
+   },
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   },
+   "effect": {
+    "kind": "odds_ratio",
+    "estimate": 3.5345880045560123,
+    "ci": [
+     0.8643059176062715,
+     29.71214834370503
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "square_root_of_conditional_odds_ratio_of_the_changed_answers",
+    "table": {
+     "estimate": 12.493312361951252,
+     "ci": [
+      0.747024719209219,
+      882.8117591983337
+     ],
+     "method": "conditional_mle_exact"
+    }
+   },
+   "test": {
+    "statistic": "fisher_exact",
+    "method": "exact",
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.08891108891108891,
+    "shown": "0.089",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "changed_answers",
+     "statistic": "n_changed",
+     "value": 15,
+     "outcome": "counted",
+     "switchesTest": false
+    }
+   ]
+  }
+ },
+ "report": {
+  "methods": "Both method conditions (video only and lung flute) were given to each person in turn, and sputum over 1 mL (yes or no) was compared with the Mainland-Gart test: Fisher's exact test on the people whose answer changed, by order, the odds ratio the square root of the table's conditional odds ratio (two-sided, α = 0.05). Carry-over was assumed absent, not tested.",
+  "results": "Sputum over 1 mL did not differ significantly between video only and lung flute (odds ratio, lung flute against video only: 3.53, 95% CI 0.86 to 29.71; Mainland-Gart test, Fisher's exact test on the 15 whose answer changed, P = 0.089)."
+ },
+ "figure": {
+  "file": "mainlandgart.svg",
+  "legend": "The people whose answer changed, by the order they had video only and lung flute (n = 85 people). Bars: how many said yes the first time only and the second time only.",
+  "svgSha": "7e1843fb1b7702f74449c51ced0b264852fe7ba472c29734b190e8dfd67b90c8"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

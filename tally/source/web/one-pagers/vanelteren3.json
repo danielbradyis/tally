@@ -1,0 +1,173 @@
+{
+ "id": "vanelteren3",
+ "test": "Stratified rank test (CMH mean scores)",
+ "family": "nonparametric",
+ "for": "Do the values (scores or counts) of some of three or more groups tend to be higher, once something known, such as sex, batch or day, is taken into account?",
+ "plain": "Ranks the values batch by batch and adds the batches up, so differences between the batches do not look like differences between the groups.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "ordered",
+   "title": "Values that can be put in order",
+   "plain": "You can say which of two values is larger, even if the gaps between values are not equal (scores, ratings, counts, measurements)."
+  },
+  {
+   "id": "no-interaction",
+   "title": "The same effect at every level of what is allowed for",
+   "plain": "The groups differ by about the same amount in each batch, each sex or each day. If one batch shows the opposite, the average difference can mislead."
+  }
+ ],
+ "notFor": "Not for two groups (use van Elteren's test) or for measurements where the mean makes sense (use the additive model). It says whether some groups differ, not which.",
+ "example": {
+  "title": "Chronic diseases by age band, women and men apart",
+  "question": "Does the number of chronic diseases differ between three age bands, once sex is taken into account?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 5,000-person sample. Patel et al. 2016, Zenodo 4998455.",
+  "licence": "CC0",
+  "rows": "Every 10th adult (20 years or older) in the 5,000-person sample with the value, at most 400. These are survey data: the groups were not given anything, so the result describes them and says nothing of cause.",
+  "dataSha": "281f2dd38ac79b913c635ca6be4ab04fc487c43f8bf7bcaae75d3f681677e46b"
+ },
+ "result": {
+  "words": "Chronic disease count differed between the 3 groups, in a stratified analysis with 2 strata (Cochran-Mantel-Haenszel mean-score test, χ²(2) = 75.19, P < 0.001). Relative to 20 to 39, the probability of a higher value was 0.71 (95% CI 0.62 to 0.78) for 40 to 59; 0.84 (95% CI 0.76 to 0.89) for 60 or over. The 95% CIs are not adjusted for multiple comparisons.",
+  "head": [
+   "Age band",
+   "n",
+   "Median"
+  ],
+  "rows": [
+   [
+    "20 to 39",
+    "92",
+    "0"
+   ],
+   [
+    "40 to 59",
+    "80",
+    "0.5"
+   ],
+   [
+    "60 or over",
+    "76",
+    "1"
+   ],
+   [
+    "Estimate",
+    "Value"
+   ],
+   [
+    "Probability that a value in 40 to 59 is higher than one in 20 to 39, inside a stratum",
+    "0.71 (95% CI 0.62 to 0.78)"
+   ],
+   [
+    "Probability that a value in 60 or over is higher than one in 20 to 39, inside a stratum",
+    "0.84 (95% CI 0.76 to 0.89)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "vanelteren3",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "20 to 39",
+     "n": 92,
+     "median": 0
+    },
+    {
+     "name": "40 to 59",
+     "n": 80,
+     "median": 0.5
+    },
+    {
+     "name": "60 or over",
+     "n": 76,
+     "median": 1
+    }
+   ],
+   "strata": [
+    {
+     "key": "female",
+     "n": 129,
+     "used": true
+    },
+    {
+     "key": "male",
+     "n": 119,
+     "used": true
+    }
+   ],
+   "effect": null,
+   "test": {
+    "statistic": "chi2",
+    "value": 75.19423505399581,
+    "df": 2,
+    "sided": null,
+    "alpha": 0.05,
+    "p": 4.696554026256332e-17,
+    "shown": "1e-15",
+    "belowFloor": true
+   },
+   "resultClass": "C0_difference",
+   "resultClassBasis": "p",
+   "checks": [
+    {
+     "id": "strata_used",
+     "method": "count",
+     "on": "strata",
+     "value": 2,
+     "of": 2,
+     "outcome": "ok",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   },
+   "counts": {
+    "byGroup": [
+     92,
+     80,
+     76
+    ],
+    "total": 248,
+    "strata": 2
+   },
+   "each": [
+    {
+     "group": 1,
+     "effect": {
+      "kind": "probability_of_superiority",
+      "measure": "van_elteren_weighted",
+      "estimate": 0.7060944790046655,
+      "level": 0.95,
+      "method": "weights_1_over_n_plus_1"
+     }
+    },
+    {
+     "group": 2,
+     "effect": {
+      "kind": "probability_of_superiority",
+      "measure": "van_elteren_weighted",
+      "estimate": 0.8387618100447539,
+      "level": 0.95,
+      "method": "weights_1_over_n_plus_1"
+     }
+    }
+   ]
+  }
+ },
+ "report": {
+  "methods": "Chronic disease count was compared between the age band groups 20 to 39, 40 to 59 and 60 or over inside each sex with the stratified rank test (Cochran-Mantel-Haenszel mean scores, modified ridit scores; α = 0.05); each group was set against 20 to 39 by van Elteren's test, with 95% intervals that are not adjusted.",
+  "results": "Chronic disease count differed between the 3 groups, in a stratified analysis with 2 strata (Cochran-Mantel-Haenszel mean-score test, χ²(2) = 75.19, P < 0.001). Relative to 20 to 39, the probability of a higher value was 0.71 (95% CI 0.62 to 0.78) for 40 to 59; 0.84 (95% CI 0.76 to 0.89) for 60 or over. The 95% CIs are not adjusted for multiple comparisons."
+ },
+ "figure": {
+  "file": "vanelteren3.svg",
+  "legend": "chronic disease count of each person by group (20 to 39 n = 92, 40 to 59 n = 80, 60 or over n = 76), over all 2 strata; the line is the median. The test compares the groups inside each stratum.",
+  "svgSha": "e16854b14ee236afe530d7991befa553bf5cb561edd2e7383b7d52e3e3271b36"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

@@ -1,0 +1,91 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"7.1","name":"Cluster summary (one value per holder)"},
+ "cases": [
+  {"id":"holder.3","method":"holder.3","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/3/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/3"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":135},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.1","value":0.3333333333333333,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.0","value":0.5277777777777778,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.2","value":0.7111111111111111,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.0","method":"holder.0","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/0/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/0"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":5.481833333333334,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":5.942622222222222,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.2","value":6.455066666666667,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.1","method":"holder.1","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/1/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/1"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":5.170888888888889,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":4.508166666666667,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.2","value":8.374972222222224,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.2","method":"holder.2","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/2/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/2"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":0.4444444444444444,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":0.6666666666666666,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.4","method":"holder.4","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/4/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/4"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":5.051777777777778,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":4.94965,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.2","value":7.049302083333334,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.5","method":"holder.5","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/5/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/5"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":4.994666666666666,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":5.634220000000001,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.2","value":6.889212499999999,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.6","method":"holder.6","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/6/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/6"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":0.5333333333333333,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":0.4666666666666666,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.7","method":"holder.7","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/7/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/7"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":0.06666666666666667,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":0.22666666666666666,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.8","method":"holder.8","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/8/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/8"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":5.167666666666666,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":6.630541666666667,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.9","method":"holder.9","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/9/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/9"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":4.9611875,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":6.517041666666667,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.10","method":"holder.10","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/10/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/10"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.1","value":0.40277777777777773,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.11","method":"holder.11","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/11/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/11"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.1","value":0.5694444444444444,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.12","method":"holder.12","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/12/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/12"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":4.85465,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":6.6483,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.2","value":7.647809523809523,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.3","value":8.538556666666668,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.13","method":"holder.13","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/13/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/13"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":4.942468333333333,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.1","value":5.124233333333333,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.2","value":6.445047619047619,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.3","value":5.027333333333333,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.14","method":"holder.14","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/14/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/14"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":0.6950000000000001,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.2","value":0.3190476190476191,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]},
+  {"id":"holder.15","method":"holder.15","data":{"storedIn":"engine/plotdata/test/refs.json","at":"/holder/15/groups"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels","version":"SciPy 1.18.1, NumPy 2.5.3, statsmodels 0.15.0","call":"versions: {\"numpy\":\"2.5.3\",\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/plotdata/test/refs.json","at":"/holder/15"},"test":{"file":"engine/plotdata/test/plotdata.test.mjs","line":379},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"at.0","value":0.38166666666666665,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.2","value":0.4857142857142857,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}},
+    {"name":"at.3","value":0.29666666666666663,"tolerance":{"rel":1e-9,"abs":1e-12,"relFloor":1}}
+   ]}
+ ]}

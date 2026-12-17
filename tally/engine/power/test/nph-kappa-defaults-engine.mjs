@@ -1,0 +1,14 @@
+import { loadPower } from '../power.mjs';
+const P = await loadPower();
+const k=(o)=>console.log('kappa',JSON.stringify(o),JSON.stringify(P.kappaN(o)));
+k({kappa0:0.4,kappa1:0.6,prevalence:0.5});
+k({kappa0:0.4,kappa1:0.6,prevalence:0.5,sides:1});
+k({kappa0:0.4,kappa1:0.6,prevalence:0.2});
+k({kappa0:0,kappa1:0.6,prevalence:0.5});
+const l=Math.LN2, T=2, eta=-Math.log(0.9)/T;
+const b={controlHazards:[l],delay:0.25,hazardRatio:0.5,accrual:1,duration:T,dropoutHazard:eta};
+const q=(o)=>{const r=P.nphN(o);console.log('nph',JSON.stringify(o.test||'logrank'),JSON.stringify(r));};
+q(b); q({...b,test:'maxcombo'}); q({...b,test:'fh',rho:0,gamma:1});
+const {delay,hazardRatio,...b2}=b; q({...b2,hazardRatios:[0.5]});
+console.log('eta',eta);
+const r=P.nphN(b); console.log('sim power at n', JSON.stringify(P.nphPower({...b,n:r.n,method:'simulation',reps:4000})));

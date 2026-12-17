@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "version": 1,
+  "id": "education",
+  "name": "School classes",
+  "field": "Social sciences: education",
+  "words": {
+    "falls_ill": "is absent",
+    "lost_item": "piece of work",
+    "subject": "pupil",
+    "subjects": "pupils",
+    "holder": "class",
+    "holders": "classes",
+    "shared_say": "the pupils in a class are taught it together",
+    "place": "school",
+    "places": "schools",
+    "line": "Year or level",
+    "line_examples": "Year 7, first class",
+    "sample_eg": "a piece of written work",
+    "same_conditions": "timetable, room and teaching hours",
+    "pick_bias": "the keenest-looking classes"
+  },
+  "features": {
+    "sexes": true, "sexes_apart": false,
+    "housing": "always",
+    "social": false,
+    "origin": false,
+    "age": true,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": true,
+    "length": true
+  },
+  "measures": [
+    {
+      "id": "test",
+      "label": "A test score", "noun": "test score",
+      "kind": "number",
+      "unit": "points"
+    },
+    {
+      "id": "read",
+      "label": "Reading age",
+      "kind": "number",
+      "unit": "months"
+    },
+    {
+      "id": "att",
+      "label": "Attendance",
+      "kind": "number",
+      "unit": "%"
+    },
+    {
+      "id": "survey",
+      "label": "A questionnaire total", "noun": "questionnaire total",
+      "kind": "number",
+      "unit": "points"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "teach",
+      "label": "A new way of teaching",
+      "reach": true,
+      "usual": [
+        "The usual teaching",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "support",
+      "label": "Extra support or materials",
+      "reach": true,
+      "usual": [
+        "The usual support",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "class",
+      "label": "A change to the class (size, setting)",
+      "reach": true,
+      "usual": [
+        "The usual class",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "age_units": [
+    "years"
+  ],
+  "length_units": [
+    "weeks",
+    "months",
+    "years"
+  ],
+  "overrides": {
+    "o_differs": {
+      "text": "Will some of the {subjects} be taught or given something the others are not?",
+      "text_done": "Were some of the {subjects} taught or given something the others were not?",
+      "options": {
+        "no": "No, all are taught the same"
+      }
+    },
+    "s_holders": {
+      "text": "At most, how many {holders} could take part?"
+    },
+    "s_place": {
+      "text": "How many {places} will the {holders} be in?",
+      "options": {
+        "own": "{Given} needs a {place} of its own"
+      }
+    },
+    "s_start": {
+      "text": "Will all the {holders} start in the same week?",
+      "options": {
+        "same": "Yes, the same week",
+        "several": "No, spread over longer"
+      }
+    },
+    "o_reach": {
+      "text": "Does {given} reach a whole {holder} together, or each {subject} separately?",
+      "options": {
+        "shared": "A whole {holder} together",
+        "each": "Each {subject} separately"
+      }
+    }
+  },
+  "default_per_holder": 25,
+  "large_n": 1000,
+  "holder_diff_options": [
+    {"id": "none", "label": "Nothing"},
+    {"id": "place", "label": "School"},
+    {"id": "teacher", "label": "Teacher"},
+    {"id": "time", "label": "Time of day"},
+    {"id": "room", "label": "Room"}
+  ]
+}

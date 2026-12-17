@@ -1,0 +1,254 @@
+{
+ "id": "crossovertime",
+ "test": "Cox model stratified by each one, with the condition and the period",
+ "family": "nonparametric",
+ "for": "Each individual had every condition in turn and was timed to an event that can happen again: does the event come sooner under one condition? Gives hazard ratios with 95% confidence intervals.",
+ "plain": "Compares how soon the event happens under each condition within the same individual, as hazard ratios: above 1, the event comes sooner. Individuals with no event in any period add nothing.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "censoring",
+   "title": "Censoring unrelated to the event",
+   "plain": "Individuals whose event you did not see (still alive at the end, lost, removed) must have left for reasons that have nothing to do with how soon the event was coming."
+  },
+  {
+   "id": "proportional-hazards",
+   "title": "Hazard ratios that stay the same over time",
+   "plain": "If one group has the event twice as often early on, it should also have it about twice as often later. If not, one hazard ratio cannot describe the difference."
+  },
+  {
+   "id": "no-carry-over",
+   "title": "No carry-over between periods",
+   "plain": "The effect of the first condition must have worn off before the second starts; otherwise part of it is counted under the wrong condition."
+  }
+ ],
+ "notFor": "Not for an event that can happen only once, such as death, or when the effect may last into the next period. Units with no event in any period add nothing.",
+ "example": {
+  "title": "Time to exhaustion after hydrogen-rich water and placebo in trained runners",
+  "question": "Does drinking hydrogen-rich water before running at maximal aerobic speed change how soon runners reach exhaustion, compared with placebo, when each runner has both in turn?",
+  "source": "Valenta M, Botek M, Krejčí J, McKune A, Sládečková B, Neuls F, Bajgar R, Klimešová I (2022) Acute pre-exercise hydrogen rich water intake does not improve running performance at maximal aerobic speed in trained track and field runners: A randomized, double-blind, placebo-controlled crossover study. PLoS ONE 17(12): e0279307, doi:10.1371/journal.pone.0279307. S2 File. CC BY 4.0; time to exhaustion converted from the minutes:seconds Excel keeps as a time of day to seconds.",
+  "licence": "CC BY 4.0",
+  "rows": "All 24 runners, two tests each (the test number is the period). Every runner ran to exhaustion, so no time is censored.",
+  "dataSha": "2fee20f38b4650193d99b3e42eef16c1f5831b5d687987192180f298650515a6"
+ },
+ "result": {
+  "words": "Time to exhaustion did not differ significantly between placebo and hydrogen water (hazard ratio, hydrogen water versus placebo, 1.46, 95% CI 0.62 to 3.69; Cox model stratified by runner with period as a covariate, LR χ²(1) = 0.76, P = 0.38).",
+  "head": [
+   "Condition",
+   "Rows",
+   "Events",
+   "Censored"
+  ],
+  "rows": [
+   [
+    "placebo",
+    "24",
+    "24",
+    "0"
+   ],
+   [
+    "hydrogen water",
+    "24",
+    "24",
+    "0"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "crossovertime",
+   "scale": "log",
+   "groups": [
+    {
+     "name": "placebo",
+     "n": 24,
+     "events": 24,
+     "censored": 0
+    },
+    {
+     "name": "hydrogen water",
+     "n": 24,
+     "events": 24,
+     "censored": 0
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     24,
+     24
+    ],
+    "total": 48,
+    "events": [
+     24,
+     24
+    ],
+    "subjects": 24,
+    "periods": 2,
+    "uninformative": {
+     "onePeriod": 0,
+     "noEvent": 0
+    },
+    "informativeSubjects": 24,
+    "unit": "subject"
+   },
+   "level": 0.95,
+   "order": [
+    "placebo",
+    "hydrogen water"
+   ],
+   "periods": [
+    "1",
+    "2"
+   ],
+   "effect": {
+    "kind": "ratio",
+    "measure": "hazard_ratio",
+    "of": [
+     1,
+     0
+    ],
+    "estimate": 1.4638501094228,
+    "coefficient": 0.3810700260234485,
+    "modelSe": 0.443650083765795,
+    "level": 0.95,
+    "method": "cox_efron_profile",
+    "adjusted": false,
+    "p": 0.384583777107226,
+    "lr": {
+     "statistic": 0.7559982235029992,
+     "df": 1,
+     "p": 0.384583777107226
+    },
+    "ci": [
+     0.6220929619468307,
+     3.6888618424300463
+    ],
+    "open": [
+     false,
+     false
+    ],
+    "failed": [
+     false,
+     false
+    ],
+    "pShown": "0.38",
+    "pHolm": 0.384583777107226,
+    "pHolmShown": "0.38",
+    "resultClass": "C0_inconclusive"
+   },
+   "test": {
+    "statistic": "chi_squared",
+    "value": 0.7559982235029956,
+    "df": 1,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "likelihood_ratio",
+    "p": 0.3845837771072272,
+    "shown": "0.38",
+    "belowFloor": false
+   },
+   "wald": {
+    "statistic": "chi_squared",
+    "value": 0.7377826595331641,
+    "df": 1,
+    "information": true,
+    "p": 0.3903720984320261,
+    "shown": "0.39",
+    "belowFloor": false
+   },
+   "follow": null,
+   "cluster": null,
+   "warnings": [],
+   "cautions": [
+    {
+     "id": "carry_over_assumed_not_testable"
+    },
+    {
+     "id": "hazard_ratio_cause_specific_survivors"
+    },
+    {
+     "id": "hazard_ratio_conditional",
+     "on": "subject"
+    }
+   ],
+   "cox": {
+    "ties": "efron",
+    "strata": "subject",
+    "nStrata": 24,
+    "names": [
+     "condition:hydrogen water",
+     "period:2"
+    ],
+    "coefficients": [
+     0.3810700260234485,
+     -0.7175422626446614
+    ],
+    "se": [
+     0.443650083765795,
+     0.443650083765795
+    ],
+    "logLik": -14.898340927324012,
+    "logLikReduced": -15.27634003907551,
+    "logLikNull": -16.635532333438686,
+    "nEvents": 48,
+    "lrAll": {
+     "statistic": 3.474382812229347,
+     "df": 2,
+     "p": 0.17601405905945494
+    },
+    "periodEffects": [
+     {
+      "estimate": 0.48795003647426655,
+      "coefficient": -0.7175422626446614,
+      "modelSe": 0.443650083765795,
+      "p": 0.10580041815538516
+     }
+    ]
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "proportional_hazards",
+     "method": "score_test_rank_time",
+     "on": "cox",
+     "statistic": "chi_squared",
+     "value": 0.38235474878485237,
+     "df": 2,
+     "p": 0.8259860663802961,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_fixed_in_advance"
+   },
+   "curves": [
+    {
+     "name": "placebo",
+     "n": 24,
+     "curve": {}
+    },
+    {
+     "name": "hydrogen water",
+     "n": 24,
+     "curve": {}
+    }
+   ]
+  }
+ },
+ "report": {
+  "methods": "Both water conditions (placebo and hydrogen water) were given to each runner in turn, and the time to exhaustion was analysed with a Cox proportional-hazards model stratified by runner, with the condition and the period as terms (Efron's method for ties); the condition was tested by a likelihood-ratio test and its hazard ratio given with a profile-likelihood 95% confidence interval (two-sided, α = 0.05). Carry-over was assumed absent, not tested.",
+  "results": "Time to exhaustion did not differ significantly between placebo and hydrogen water (hazard ratio, hydrogen water versus placebo, 1.46, 95% CI 0.62 to 3.69; Cox model stratified by runner with period as a covariate, LR χ²(1) = 0.76, P = 0.38)."
+ },
+ "figure": {
+  "file": "crossovertime.svg",
+  "legend": "Kaplan-Meier curves of the time to the event under each condition (n = 24 runners, each timed under every condition; none censored). Each step down is an event. Shaded: 95% CI.",
+  "svgSha": "57bb3a16e7a831a2a6cae06576501544a7555cc107777c9cd3f5e3e7614d6a77"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

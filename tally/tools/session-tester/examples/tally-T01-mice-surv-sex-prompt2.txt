@@ -1,0 +1,117 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C64 (stratified) ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: Stratified log-rank test, stratified by sex
+Reason: To be allowed for, but not asked about: sex. The log-rank test is worked out inside each stratum (each combination of the levels of what is allowed for) and the strata added up, so each stratum keeps its own pattern of events over time (Peto and Peto 1972; as R survdiff with strata()). Tally gives no hazard ratio here. What is allowed for is not tested, and the effect of what was given is taken to be the same in every stratum (agreed by two independent subagents, 12 November 2026).
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy mice take part.
+- The mice come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Stratified log-rank test, stratified by sex; two-sided, 5% level, 95% intervals.
+Assumptions of the test: Independent individuals; still event-free at the end counts as censored; censoring unrelated to the side; each stratum has its own pattern of events over time; the difference between the sides is in the same direction in every stratum (not tested).
+1. events by side: side A: 12; side B: 8
+2. n by side: side A: 12; side B: 12
+3. expected events by side, summed over the strata: side A: 6.41706; side B: 13.5829
+4. strata (combinations of sex): 2
+5. stratified log-rank chi-square: 8.29636
+6. df: 1
+7. p: 0.00397246
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- The person measuring knew which had what (readings may lean towards the expected result, most for scores read by eye); the person analysing knew which had what (exclusions and choices may lean towards the expected result); the people who care for them knew which had what (care and handling may differ between the sides). Effects measured without blinding come out larger on average: in animal studies non-blinded assessors exaggerated odds ratios by 59% on average (Bello and others 2014, J Clin Epidemiol 67:973, mostly subjective outcomes), and across 83 matched pairs of evolutionary biology studies the non-blind one had the larger effect in 63% (Holman and others 2015, PLoS Biol 13:e1002190). Read the size of the difference as possibly overstated.
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1), with the blinding limit above in the same sentence.
+- No confident wording: never "clearly", "strongly" or "proves"; the size is read as possibly overstated.
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above. 
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 0.8 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A n 12, side B n 12; the smallest difference that would matter +6 (in the typical time until it happens); share of the variation that lies between the levels of what is allowed for (sex) 0.2 in all (a default, not the trialist's; see THE DATASET). Sizes of differences are as marked. Everything else as stated under THE DATASET.
+Direction: with two sides, a made-up study counts as found only when its estimate goes the way of the question; a result the other way is not power. So each power figure is also that of a one-sided test at 0.025 (Tally's Statistics policy 4.5). The run with no effect counts both directions: it is the false-alarm rate of the two-sided test that is run. A formula for the two-sided test counts the other way too: the difference is the chance of a significant result the wrong way, at most 2.5 points, and below 0.1 point wherever the power is 50% or more (for t, z and F tests; for exact tests of tables the one-sided figure is close, not equal).
+P1. Power at the smallest difference that would matter (+6 (in the typical time until it happens)): 7.2%. In plain words: a study like this would find it about 1 time in 10, so it would miss it more often than find it.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): 6.1%
+P3. Power if what is allowed for matters not at all, or twice as much as assumed (its share of the variation; the total spread stays the same): 0: 6.4%; 0.4: 7.7%
+P4. Power curve (size of the difference (in the typical time until it happens): power): +1.5: 3.6%; +3: 4.8%; +4.5: 5.7%; +6: 7.2%; +7.5: 8.2%; +9: 9.5%; +12: 11.3%; +18: 17.6%; +24: 23.7%; +36: 36.4%; +48: 47.8%
+P5. Smallest difference found in 80 of 100 studies like this one (8 times in 10): larger than +48 (in the typical time until it happens), the largest size tried
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Mice
+- You will buy 24 mice from a supplier.
+- Half are female and half male, 12 of each.
+- Each will live alone.
+- Half the mice will get the new programme (a different food).
+- The others will get the usual food.
+- You will measure survival once, at the end of 8 days.
+- Does the new programme change survival in mice,
+- either way?
+- Sex is taken into account.
+- You will have 12 mice with the new programme and 12 without.
+- Tally picks at random which mice get the new programme.
+- The person measuring will know who had what.
+- The result will apply to the 24 mice of the set age (all that are available).
+- It can show only a change larger than +48 (in the typical time until it happens), the largest size tried in survival, 8 times in 10 (P5 above, from the same simulation).
+Main result: Survival
+Sides in the dataset:
+- side A: without the new programme (in the dataset: 12 rows)
+- side B: the new programme (in the dataset: 12 rows)
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 24 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 1 decimal places when made; every result uses the rounded values.
+- The made-up effect: side B +6 against side A (in the typical time until it happens).
+- Each is followed for 50 (twice the typical time); event 1 means it happened, 0 means still not at the end.
+- Sex has a made-up effect as well: 0.2 of the variation lies between the sexes, so males are 0.894 SDs above females on every side (A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source for its size: sex changes more than half of the numeric traits of mice (Karp and others 2017, Nat Commun 8:15475), so an effect of sex is the realistic case, and a clear one shows whether sex is handled).
+- For a time until it happens, "above" means sooner: the typical time of each one is multiplied by exp(-x/2), where x is its position in SDs as above (half the gap either way), so males and level 2 reach it sooner.
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the effect of what was given is the same at every level.
+- How the sexes are spread: they alternate female, male through all the subjects in the order they are made, the first side first.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+
+<<< DATASET
+id	side	sex	time	event
+S001	side A	female	48.2	1
+S002	side A	male	20.1	1
+S003	side A	female	28.7	1
+S004	side A	male	8.2	1
+S005	side A	female	19.9	1
+S006	side A	male	25.4	1
+S007	side A	female	25.5	1
+S008	side A	male	30	1
+S009	side A	female	8.4	1
+S010	side A	male	14.4	1
+S011	side A	female	10.2	1
+S012	side A	male	30.7	1
+S013	side B	female	50	0
+S014	side B	male	50	0
+S015	side B	female	29.4	1
+S016	side B	male	42	1
+S017	side B	female	50	0
+S018	side B	male	41	1
+S019	side B	female	50	0
+S020	side B	male	31	1
+S021	side B	female	41.9	1
+S022	side B	male	7.1	1
+S023	side B	female	24.5	1
+S024	side B	male	17.8	1
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P5; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

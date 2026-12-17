@@ -1,0 +1,24 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"12.14","name":"Shared frailty"},
+ "cases": [
+  {"id":"frailtyFly","method":"frailtyFly","data":{"storedIn":"engine/results/test/refs-survival2.json","at":"/frailtyFly"},"reference":{"kind":"R","tool":"R, survival, cmprsk, interval","version":"R 4.3.3, survival 3.5.8, cmprsk 2.2.12, interval 1.1.1.0","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"cmprsk\":\"2.2.12\",\"interval\":\"1.1.1.0\"}","storedIn":"engine/results/test/refs-survival2.json","at":"/frailtyFly"},"test":{"file":"engine/results/test/survival2.test.mjs","line":94},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef","value":1.16796163255413,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"se","value":0.189134477805406,"tolerance":{"rel":0.0001,"abs":0}},
+    {"name":"scaledSe","value":0.149386586476909,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"scaledCi.0","value":2.2585392990236,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"scaledCi.1","value":4.57773606494219,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"scaledP","value":0.000105512685656799,"tolerance":{"rel":0.000001,"abs":0}}
+   ]},
+  {"id":"frailtySim","method":"frailtySim","data":{"storedIn":"engine/results/test/refs-survival2.json","at":"/frailtySim/data"},"reference":{"kind":"R","tool":"R, survival, cmprsk, interval","version":"R 4.3.3, survival 3.5.8, cmprsk 2.2.12, interval 1.1.1.0","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"cmprsk\":\"2.2.12\",\"interval\":\"1.1.1.0\"}","storedIn":"engine/results/test/refs-survival2.json","at":"/frailtySim"},"test":{"file":"engine/results/test/survival2.test.mjs","line":122},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"theta","value":0.733364958774415,"tolerance":{"rel":0.0001,"abs":0}},
+    {"name":"coef","value":0.705680886062971,"tolerance":{"rel":0.00001,"abs":0}},
+    {"name":"se","value":0.441813357691159,"tolerance":{"rel":0.0001,"abs":0}},
+    {"name":"il","value":-478.829561223308,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"coxLoglik","value":-499.660612607353,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"stat","value":41.6621027680897,"tolerance":{"rel":0.000001,"abs":0}},
+    {"name":"p","value":5.42458511843583e-11,"tolerance":{"rel":0.0001,"abs":0}},
+    {"name":"scaledCi.0","value":0.682806457702649,"tolerance":{"rel":1e-7,"abs":0}},
+    {"name":"scaledCi.1","value":3.35925564693796,"tolerance":{"rel":1e-7,"abs":0}}
+   ]}
+ ]}

@@ -1,0 +1,34 @@
+Choice: agree, randomised two-group comparison of a continuous outcome with sex balanced and to be allowed for: the additive linear model side + sex (no interaction), two-sided, with Holm across the 2 co-primary results, is what I chose blind in prompt 1.
+1. agree; additive model side + sex, no interaction; statsmodels.formula.api.ols('r1 ~ C(side) + C(sex)')
+2. agree; side A 12, side B 12; pandas groupby('side').count()
+3. agree; side A 25.0658, side B 30.0567; pandas groupby('side').mean()
+4. agree; female 12, male 12; pandas groupby('sex').count()
+5. agree; 3.21417; OLS coefficient C(sex)[T.male] in r1 ~ C(side) + C(sex)
+6. agree; 4.99083; OLS coefficient C(side)[T.side B]
+7. agree; 0.728146, 9.25352; OLS conf_int(alpha=0.05) for the side coefficient
+8. agree; 2.43485; OLS tvalues for the side coefficient
+9. agree; 21; OLS df_resid (24 - 3)
+10. agree; 0.0239028; OLS pvalues (two-sided t, 21 df)
+11. agree; additive model side + sex, no interaction; ols('r2 ~ C(side) + C(sex)')
+12. agree; side A 12, side B 12; pandas groupby count
+13. agree; side A 10.8033, side B 12.3808; pandas groupby mean
+14. agree; female 12, male 12; pandas groupby count
+15. agree; 0.600833; OLS coefficient C(sex)[T.male] for r2
+16. agree; 1.5775; OLS coefficient C(side)[T.side B] for r2
+17. agree; 0.222548, 2.93245; OLS conf_int(alpha=0.05)
+18. agree; 2.42119; OLS tvalues
+19. agree; 21; OLS df_resid
+20. agree; 0.0246113; OLS pvalues (two-sided)
+21. agree; 0.0239028, 0.0246113; the two OLS side p values above
+22. agree; 0.0478057, 0.0478057; statsmodels.stats.multitest.multipletests(method='holm')
+23. agree; 0.0478057; min of the Holm-adjusted p values
+Power: own simulation, 50,000 runs per figure (MCSE at most 0.22 points), common random numbers across figures, NumPy default_rng seed 20261112 (not Tally's generator); each study: 12 per side, sexes alternating F, M (6 per sex per side), males +2*sqrt(share)*SD above females, residual SD sqrt(1 - share)*SD, effect added to side B, values rounded to 2 dp, analysed by the same OLS side + sex model; result 2 made on an illustrative scale (mean 11, SD 1.5) with residual correlation 0.5 to result 1 (P3 at 0 and 0.8); family success = Holm rejects at least one (min p < 0.025). Cross-checked by exact noncentral t on 21 df (ncp = effect / (residual SD * sqrt(1/6))). Tolerance 3 x sqrt(SE1^2 + SE2^2) with Tally's 1000 runs.
+P1 agree; 80.03% (exact 80.10%); Tally 78.5%, difference 1.53 points, tolerance 3.9
+P2 agree; 4.67%; Tally 5.2%, difference 0.53, tolerance 2.1; Tally's 5.2% lies within 3 of its own SEs (2.1 points) of 5%
+P3 agree; 87.47% (lower of r 0: 96.05% and r 0.8: 87.47%); Tally 86.4%, difference 1.07, tolerance 3.3
+P4 agree; SD 3.75: 96.99% (exact 96.92%), Tally 96.7%; SD 7.5: 42.78% (exact 42.81%), Tally 43.4%; differences 0.29 and 0.62, within tolerance (1.7 and 4.7)
+P5 agree; share 0: 69.89% (exact 69.86%), Tally 68.5%; share 0.4: 90.64% (exact 90.67%), Tally 89.1%; differences 1.39 and 1.54, within tolerance (4.4 and 3.0)
+P6 agree; +1.5: 7.31%; +3: 24.16%; +4.5: 52.96%; +6: 80.03%; +7.5: 94.75%; +9: 99.09%; +12: 99.99% (exact 7.24, 24.35, 53.01, 80.10, 94.67, 99.14, 100.0); every point within tolerance of Tally's (largest 1.53 at +6, tolerance 3.9)
+P7 agree; about +6.00 by the same probit interpolation of my curve (exact root of the noncentral t power at 80%: +5.99); Tally +6.11, the gap follows from Tally's P1 of 78.5% sitting 1.2 of its SEs below the exact 80.1%, within Monte Carlo error
+Largest difference found: 1.54 percentage points (P5 at share 0.4: mine 90.64%, Tally 89.1%); numbered results 1 to 23 agree to all quoted figures; P7 differs by 0.11 g.
+Verdict: pass

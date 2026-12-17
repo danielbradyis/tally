@@ -1,0 +1,1 @@
+{ "private": true, "type": "module", "scripts": { "test": "node --test test/linalg.test.mjs test/r_check.test.mjs test/rank_rule.test.mjs" } }

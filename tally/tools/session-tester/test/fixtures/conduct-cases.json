@@ -1,0 +1,3101 @@
+{
+ "made_by": "test/make-conduct-fixtures.mjs",
+ "date": "2026-11-12",
+ "cases": [
+  {
+   "name": "welch-lost",
+   "test": "welch",
+   "summary": null,
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value",
+     "status"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      19.44,
+      "measured"
+     ],
+     [
+      "S002",
+      "side A",
+      20.82,
+      "measured"
+     ],
+     [
+      "S003",
+      "side A",
+      "",
+      "lost"
+     ],
+     [
+      "S004",
+      "side A",
+      18.72,
+      "measured"
+     ],
+     [
+      "S005",
+      "side A",
+      22.77,
+      "measured"
+     ],
+     [
+      "S006",
+      "side A",
+      19.96,
+      "measured"
+     ],
+     [
+      "S007",
+      "side A",
+      20.91,
+      "measured"
+     ],
+     [
+      "S008",
+      "side A",
+      18.39,
+      "measured"
+     ],
+     [
+      "S009",
+      "side A",
+      19.62,
+      "measured"
+     ],
+     [
+      "S010",
+      "side A",
+      20.49,
+      "measured"
+     ],
+     [
+      "S011",
+      "side A",
+      24.21,
+      "measured"
+     ],
+     [
+      "S012",
+      "side A",
+      17.4,
+      "measured"
+     ],
+     [
+      "S013",
+      "side B",
+      18.56,
+      "measured"
+     ],
+     [
+      "S014",
+      "side B",
+      "",
+      "lost"
+     ],
+     [
+      "S015",
+      "side B",
+      21.59,
+      "measured"
+     ],
+     [
+      "S016",
+      "side B",
+      21.48,
+      "measured"
+     ],
+     [
+      "S017",
+      "side B",
+      21.38,
+      "measured"
+     ],
+     [
+      "S018",
+      "side B",
+      23.3,
+      "measured"
+     ],
+     [
+      "S019",
+      "side B",
+      23.95,
+      "measured"
+     ],
+     [
+      "S020",
+      "side B",
+      22.4,
+      "measured"
+     ],
+     [
+      "S021",
+      "side B",
+      20.94,
+      "measured"
+     ],
+     [
+      "S022",
+      "side B",
+      21.66,
+      "measured"
+     ],
+     [
+      "S023",
+      "side B",
+      20.86,
+      "measured"
+     ],
+     [
+      "S024",
+      "side B",
+      "",
+      "lost"
+     ]
+    ],
+    "seed": 3000,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "rule": null,
+   "smallest": 2,
+   "tally": {
+    "primary": [
+     [
+      "n by side",
+      {
+       "side A": 11,
+       "side B": 10
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 20.24818181818182,
+       "side B": 21.612
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 1.947053251361237,
+       "side B": 1.4659983325744648
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      1.3638181818181785
+     ],
+     [
+      "95% interval",
+      [
+       -0.2052517126955271,
+       2.932888076331884
+      ]
+     ],
+     [
+      "t",
+      1.823206566417252
+     ],
+     [
+      "df (Welch)",
+      18.407244623558604
+     ],
+     [
+      "p",
+      0.08455521827982782
+     ]
+    ],
+    "lines": [
+     [
+      "subjects planned by side",
+      {
+       "side A": 12,
+       "side B": 12
+      }
+     ],
+     [
+      "lost by side (left out: complete case)",
+      {
+       "side A": 1,
+       "side B": 2
+      }
+     ],
+     [
+      "analysed by side",
+      {
+       "side A": 11,
+       "side B": 10
+      }
+     ],
+     [
+      "sensitivity (losses possibly linked to what is given): delta-adjusted analysis, w = sum over sides of lost share / planned on that side",
+      0.25
+     ],
+     [
+      "sensitivity: result class of the primary analysis (policy 4.2)",
+      "C4 (inconclusive)"
+     ],
+     [
+      "sensitivity, the missing shifted by delta against the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       3.7315523053275363,
+       1.8657761526637682,
+       "C5 (inconclusive about a difference; large differences unlikely)"
+      ]
+     ],
+     [
+      "sensitivity, the missing shifted by delta with the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       0.8210068507821084,
+       0.4105034253910542,
+       "C2 (difference; its size is uncertain)"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "welch-look",
+   "test": "welch",
+   "summary": null,
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      19.29
+     ],
+     [
+      "S002",
+      "side A",
+      18.62
+     ],
+     [
+      "S003",
+      "side A",
+      19.69
+     ],
+     [
+      "S004",
+      "side A",
+      17.06
+     ],
+     [
+      "S005",
+      "side A",
+      21.61
+     ],
+     [
+      "S006",
+      "side A",
+      18.22
+     ],
+     [
+      "S007",
+      "side A",
+      19.72
+     ],
+     [
+      "S008",
+      "side A",
+      19.27
+     ],
+     [
+      "S009",
+      "side A",
+      19.24
+     ],
+     [
+      "S010",
+      "side A",
+      20.21
+     ],
+     [
+      "S011",
+      "side B",
+      19.84
+     ],
+     [
+      "S012",
+      "side B",
+      21.54
+     ],
+     [
+      "S013",
+      "side B",
+      20.16
+     ],
+     [
+      "S014",
+      "side B",
+      22.13
+     ],
+     [
+      "S015",
+      "side B",
+      20.83
+     ],
+     [
+      "S016",
+      "side B",
+      22.75
+     ],
+     [
+      "S017",
+      "side B",
+      19.36
+     ],
+     [
+      "S018",
+      "side B",
+      22.54
+     ],
+     [
+      "S019",
+      "side B",
+      21.65
+     ],
+     [
+      "S020",
+      "side B",
+      20.56
+     ]
+    ],
+    "seed": 3001,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "rule": {
+    "kind": "sequential",
+    "why": "stop",
+    "look": [
+     5,
+     5
+    ],
+    "planned": [
+     10,
+     10
+    ],
+    "t": 0.5,
+    "z": [
+     2.9625880427275364,
+     1.9685951218947602
+    ],
+    "p": [
+     0.003050645515978223,
+     0.04899960319584484
+    ]
+   },
+   "smallest": 2,
+   "tally": {
+    "primary": [
+     [
+      "n by side",
+      {
+       "side A": 10,
+       "side B": 10
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 19.293,
+       "side B": 21.136
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 1.2084521780636035,
+       "side B": 1.1644474130581328
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      1.843
+     ],
+     [
+      "95% interval",
+      [
+       0.7279566240020001,
+       2.958043375998
+      ]
+     ],
+     [
+      "t",
+      3.4728522422371437
+     ],
+     [
+      "df (Welch)",
+      17.975289705756882
+     ],
+     [
+      "p",
+      0.0027199995235975207
+     ]
+    ],
+    "lines": [
+     [
+      "look: units measured by then on each side (planned)",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "look: share of the planned units (information fraction t)",
+      0.5
+     ],
+     [
+      "thresholds, two-sided p (look, end), from z",
+      [
+       0.003050645515978223,
+       0.04899960319584484,
+       2.9625880427275364,
+       1.9685951218947602
+      ]
+     ],
+     [
+      "look: p",
+      0.09910805743832843
+     ],
+     [
+      "look: below its threshold",
+      "no: the study goes on"
+     ],
+     [
+      "end: p, against the end threshold",
+      0.0027199995235975207
+     ],
+     [
+      "end: below its threshold",
+      "yes"
+     ],
+     [
+      "adjusted difference at the end: median-unbiased, with its 95% interval (stagewise ordering, normal approximation: z from the end p with the sign of the difference; theta x difference / z)",
+      [
+       1.8117526636381551,
+       0.5633032914266101,
+       3.0296726783481804
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "welch-look-lost",
+   "test": "welch",
+   "summary": null,
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value",
+     "status"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      18.39,
+      "measured"
+     ],
+     [
+      "S002",
+      "side A",
+      20.2,
+      "measured"
+     ],
+     [
+      "S003",
+      "side A",
+      "",
+      "lost"
+     ],
+     [
+      "S004",
+      "side A",
+      19.83,
+      "measured"
+     ],
+     [
+      "S005",
+      "side A",
+      19.51,
+      "measured"
+     ],
+     [
+      "S006",
+      "side A",
+      19.49,
+      "measured"
+     ],
+     [
+      "S007",
+      "side A",
+      23.95,
+      "measured"
+     ],
+     [
+      "S008",
+      "side A",
+      20.24,
+      "measured"
+     ],
+     [
+      "S009",
+      "side A",
+      15.99,
+      "measured"
+     ],
+     [
+      "S010",
+      "side A",
+      17.25,
+      "measured"
+     ],
+     [
+      "S011",
+      "side A",
+      22,
+      "measured"
+     ],
+     [
+      "S012",
+      "side A",
+      19.99,
+      "measured"
+     ],
+     [
+      "S013",
+      "side A",
+      20.82,
+      "measured"
+     ],
+     [
+      "S014",
+      "side B",
+      23.98,
+      "measured"
+     ],
+     [
+      "S015",
+      "side B",
+      21.04,
+      "measured"
+     ],
+     [
+      "S016",
+      "side B",
+      24.03,
+      "measured"
+     ],
+     [
+      "S017",
+      "side B",
+      25.27,
+      "measured"
+     ],
+     [
+      "S018",
+      "side B",
+      16.52,
+      "measured"
+     ],
+     [
+      "S019",
+      "side B",
+      19.94,
+      "measured"
+     ],
+     [
+      "S020",
+      "side B",
+      19.75,
+      "measured"
+     ],
+     [
+      "S021",
+      "side B",
+      20.22,
+      "measured"
+     ],
+     [
+      "S022",
+      "side B",
+      "",
+      "lost"
+     ],
+     [
+      "S023",
+      "side B",
+      23.48,
+      "measured"
+     ],
+     [
+      "S024",
+      "side B",
+      21.86,
+      "measured"
+     ]
+    ],
+    "seed": 3002,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "rule": {
+    "kind": "sequential",
+    "why": "stop",
+    "look": [
+     7,
+     6
+    ],
+    "planned": [
+     13,
+     11
+    ],
+    "t": 0.5416666666666666,
+    "z": [
+     2.8305784417454145,
+     1.9729577430300713
+    ],
+    "p": [
+     0.004646391619568924,
+     0.0485003769484722
+    ]
+   },
+   "smallest": 1,
+   "tally": {
+    "primary": [
+     [
+      "n by side",
+      {
+       "side A": 12,
+       "side B": 10
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 19.805,
+       "side B": 21.609
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 2.06001103262712,
+       "side B": 2.642429227476532
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      1.804000000000002
+     ],
+     [
+      "95% interval",
+      [
+       -0.3610057139876188,
+       3.969005713987623
+      ]
+     ],
+     [
+      "t",
+      1.7589494698502786
+     ],
+     [
+      "df (Welch)",
+      16.881954617069006
+     ],
+     [
+      "p",
+      0.0966965839315609
+     ]
+    ],
+    "lines": [
+     [
+      "subjects planned by side",
+      {
+       "side A": 13,
+       "side B": 11
+      }
+     ],
+     [
+      "lost by side (left out: complete case)",
+      {
+       "side A": 1,
+       "side B": 1
+      }
+     ],
+     [
+      "analysed by side",
+      {
+       "side A": 12,
+       "side B": 10
+      }
+     ],
+     [
+      "look: units measured by then on each side (planned)",
+      {
+       "side A": 7,
+       "side B": 6
+      }
+     ],
+     [
+      "look: share of the planned units (information fraction t)",
+      0.5416666666666666
+     ],
+     [
+      "thresholds, two-sided p (look, end), from z",
+      [
+       0.004646391619568924,
+       0.0485003769484722,
+       2.8305784417454145,
+       1.9729577430300713
+      ]
+     ],
+     [
+      "look: p",
+      0.34116076931778394
+     ],
+     [
+      "look: below its threshold",
+      "no: the study goes on"
+     ],
+     [
+      "end: p, against the end threshold",
+      0.0966965839315609
+     ],
+     [
+      "end: below its threshold",
+      "no"
+     ],
+     [
+      "adjusted difference at the end: median-unbiased, with its 95% interval (stagewise ordering, normal approximation: z from the end p with the sign of the difference; theta x difference / z)",
+      [
+       1.8012595101458344,
+       -0.32974448819966884,
+       3.930786598838096
+      ]
+     ],
+     [
+      "sensitivity (losses possibly linked to what is given): delta-adjusted analysis, w = sum over sides of lost share / planned on that side",
+      0.16783216783216784
+     ],
+     [
+      "sensitivity: result class of the primary analysis (policy 4.2)",
+      "C4 (inconclusive)"
+     ],
+     [
+      "sensitivity, the missing shifted by delta against the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       23.64865904584292,
+       11.82432952292146,
+       "C2 (difference; its size is uncertain), in the other direction"
+      ]
+     ],
+     [
+      "sensitivity, the missing shifted by delta with the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       2.1509923791762287,
+       1.0754961895881143,
+       "C2 (difference; its size is uncertain)"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "fisher-lost",
+   "test": "fisher",
+   "summary": null,
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value",
+     "status"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S002",
+      "side A",
+      "yes",
+      "measured"
+     ],
+     [
+      "S003",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S004",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S005",
+      "side A",
+      "yes",
+      "measured"
+     ],
+     [
+      "S006",
+      "side A",
+      "yes",
+      "measured"
+     ],
+     [
+      "S007",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S008",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S009",
+      "side A",
+      "yes",
+      "measured"
+     ],
+     [
+      "S010",
+      "side A",
+      "",
+      "lost"
+     ],
+     [
+      "S011",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S012",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S013",
+      "side A",
+      "yes",
+      "measured"
+     ],
+     [
+      "S014",
+      "side A",
+      "yes",
+      "measured"
+     ],
+     [
+      "S015",
+      "side A",
+      "",
+      "lost"
+     ],
+     [
+      "S016",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S017",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S018",
+      "side A",
+      "no",
+      "measured"
+     ],
+     [
+      "S019",
+      "side A",
+      "yes",
+      "measured"
+     ],
+     [
+      "S020",
+      "side A",
+      "yes",
+      "measured"
+     ],
+     [
+      "S021",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S022",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S023",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S024",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S025",
+      "side B",
+      "",
+      "lost"
+     ],
+     [
+      "S026",
+      "side B",
+      "no",
+      "measured"
+     ],
+     [
+      "S027",
+      "side B",
+      "no",
+      "measured"
+     ],
+     [
+      "S028",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S029",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S030",
+      "side B",
+      "no",
+      "measured"
+     ],
+     [
+      "S031",
+      "side B",
+      "no",
+      "measured"
+     ],
+     [
+      "S032",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S033",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S034",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S035",
+      "side B",
+      "no",
+      "measured"
+     ],
+     [
+      "S036",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S037",
+      "side B",
+      "no",
+      "measured"
+     ],
+     [
+      "S038",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S039",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S040",
+      "side B",
+      "yes",
+      "measured"
+     ],
+     [
+      "S041",
+      "side B",
+      "no",
+      "measured"
+     ],
+     [
+      "S042",
+      "side B",
+      "yes",
+      "measured"
+     ]
+    ],
+    "seed": 3003,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "rule": null,
+   "smallest": 0,
+   "tally": {
+    "primary": [
+     [
+      "table (rows: side B, side A; columns: yes, no)",
+      [
+       [
+        14,
+        7
+       ],
+       [
+        8,
+        10
+       ]
+      ]
+     ],
+     [
+      "share with a yes, side B and side A",
+      [
+       0.6666666666666666,
+       0.4444444444444444
+      ]
+     ],
+     [
+      "odds ratio, side B to side A (conditional maximum likelihood)",
+      2.4397568931731497
+     ],
+     [
+      "95% interval",
+      [
+       0.5720011110165997,
+       11.165353538192349
+      ]
+     ],
+     [
+      "p",
+      0.20565976819785628
+     ]
+    ],
+    "lines": [
+     [
+      "subjects planned by side",
+      {
+       "side A": 20,
+       "side B": 22
+      }
+     ],
+     [
+      "lost by side (left out: complete case)",
+      {
+       "side A": 2,
+       "side B": 1
+      }
+     ],
+     [
+      "analysed by side",
+      {
+       "side A": 18,
+       "side B": 21
+      }
+     ],
+     [
+      "sensitivity (losses possibly linked): every lost side B a no and every lost side A a yes; table (rows side B, side A; columns yes, no) and Fisher p",
+      [
+       [
+        [
+         14,
+         8
+        ],
+        [
+         10,
+         10
+        ]
+       ],
+       0.5334859969169155
+      ]
+     ],
+     [
+      "sensitivity: every lost side B a yes and every lost side A a no; table and Fisher p",
+      [
+       [
+        [
+         15,
+         7
+        ],
+        [
+         8,
+         12
+        ]
+       ],
+       0.11988908443505926
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "mannwhitney-lost",
+   "test": "mannwhitney",
+   "summary": null,
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value",
+     "status"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      2,
+      "measured"
+     ],
+     [
+      "S002",
+      "side A",
+      3,
+      "measured"
+     ],
+     [
+      "S003",
+      "side A",
+      1,
+      "measured"
+     ],
+     [
+      "S004",
+      "side A",
+      3,
+      "measured"
+     ],
+     [
+      "S005",
+      "side A",
+      4,
+      "measured"
+     ],
+     [
+      "S006",
+      "side A",
+      3,
+      "measured"
+     ],
+     [
+      "S007",
+      "side A",
+      3,
+      "measured"
+     ],
+     [
+      "S008",
+      "side A",
+      5,
+      "measured"
+     ],
+     [
+      "S009",
+      "side A",
+      2,
+      "measured"
+     ],
+     [
+      "S010",
+      "side A",
+      3,
+      "measured"
+     ],
+     [
+      "S011",
+      "side A",
+      "",
+      "lost"
+     ],
+     [
+      "S012",
+      "side A",
+      3,
+      "measured"
+     ],
+     [
+      "S013",
+      "side A",
+      3,
+      "measured"
+     ],
+     [
+      "S014",
+      "side A",
+      3,
+      "measured"
+     ],
+     [
+      "S015",
+      "side A",
+      4,
+      "measured"
+     ],
+     [
+      "S016",
+      "side B",
+      4,
+      "measured"
+     ],
+     [
+      "S017",
+      "side B",
+      3,
+      "measured"
+     ],
+     [
+      "S018",
+      "side B",
+      4,
+      "measured"
+     ],
+     [
+      "S019",
+      "side B",
+      4,
+      "measured"
+     ],
+     [
+      "S020",
+      "side B",
+      4,
+      "measured"
+     ],
+     [
+      "S021",
+      "side B",
+      3,
+      "measured"
+     ],
+     [
+      "S022",
+      "side B",
+      5,
+      "measured"
+     ],
+     [
+      "S023",
+      "side B",
+      4,
+      "measured"
+     ],
+     [
+      "S024",
+      "side B",
+      5,
+      "measured"
+     ],
+     [
+      "S025",
+      "side B",
+      4,
+      "measured"
+     ],
+     [
+      "S026",
+      "side B",
+      2,
+      "measured"
+     ],
+     [
+      "S027",
+      "side B",
+      4,
+      "measured"
+     ],
+     [
+      "S028",
+      "side B",
+      4,
+      "measured"
+     ],
+     [
+      "S029",
+      "side B",
+      "",
+      "lost"
+     ]
+    ],
+    "seed": 3004,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "rule": null,
+   "smallest": 0,
+   "tally": {
+    "primary": [
+     [
+      "n by side",
+      {
+       "side A": 14,
+       "side B": 13
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 3,
+       "side B": 3.8461538461538463
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 3,
+       "side B": 4
+      }
+     ],
+     [
+      "U (pairs in which side B is larger; ties count a half)",
+      139
+     ],
+     [
+      "method",
+      "normal approximation with continuity correction"
+     ],
+     [
+      "p",
+      0.014934151224823434
+     ]
+    ],
+    "lines": [
+     [
+      "subjects planned by side",
+      {
+       "side A": 15,
+       "side B": 14
+      }
+     ],
+     [
+      "lost by side (left out: complete case)",
+      {
+       "side A": 1,
+       "side B": 1
+      }
+     ],
+     [
+      "analysed by side",
+      {
+       "side A": 14,
+       "side B": 13
+      }
+     ],
+     [
+      "sensitivity (losses possibly linked): worst-case placement, the lost of side B given 0 and of side A 6 (beyond every measured value, against the difference); Mann-Whitney p",
+      0.12676018019194768
+     ],
+     [
+      "sensitivity: below 0.05 (primary, worst case)",
+      [
+       "yes",
+       "no"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "logrank-lost",
+   "test": "kaplanmeier",
+   "summary": null,
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "time",
+     "event",
+     "status"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      17.38,
+      1,
+      "measured"
+     ],
+     [
+      "S002",
+      "side A",
+      2.85,
+      0,
+      "lost"
+     ],
+     [
+      "S003",
+      "side A",
+      9.15,
+      1,
+      "measured"
+     ],
+     [
+      "S004",
+      "side A",
+      5.66,
+      1,
+      "measured"
+     ],
+     [
+      "S005",
+      "side A",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S006",
+      "side A",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S007",
+      "side A",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S008",
+      "side A",
+      10.93,
+      1,
+      "measured"
+     ],
+     [
+      "S009",
+      "side A",
+      0.44,
+      0,
+      "lost"
+     ],
+     [
+      "S010",
+      "side A",
+      0.85,
+      0,
+      "lost"
+     ],
+     [
+      "S011",
+      "side A",
+      4.72,
+      1,
+      "measured"
+     ],
+     [
+      "S012",
+      "side A",
+      1.94,
+      1,
+      "measured"
+     ],
+     [
+      "S013",
+      "side A",
+      3.95,
+      1,
+      "measured"
+     ],
+     [
+      "S014",
+      "side A",
+      1.16,
+      1,
+      "measured"
+     ],
+     [
+      "S015",
+      "side A",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S016",
+      "side A",
+      12.19,
+      1,
+      "measured"
+     ],
+     [
+      "S017",
+      "side A",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S018",
+      "side A",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S019",
+      "side A",
+      16.79,
+      1,
+      "measured"
+     ],
+     [
+      "S020",
+      "side A",
+      11.27,
+      1,
+      "measured"
+     ],
+     [
+      "S021",
+      "side B",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S022",
+      "side B",
+      9.18,
+      1,
+      "measured"
+     ],
+     [
+      "S023",
+      "side B",
+      6.88,
+      1,
+      "measured"
+     ],
+     [
+      "S024",
+      "side B",
+      4.01,
+      1,
+      "measured"
+     ],
+     [
+      "S025",
+      "side B",
+      2.81,
+      1,
+      "measured"
+     ],
+     [
+      "S026",
+      "side B",
+      14.76,
+      1,
+      "measured"
+     ],
+     [
+      "S027",
+      "side B",
+      12.95,
+      1,
+      "measured"
+     ],
+     [
+      "S028",
+      "side B",
+      6.36,
+      1,
+      "measured"
+     ],
+     [
+      "S029",
+      "side B",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S030",
+      "side B",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S031",
+      "side B",
+      11,
+      1,
+      "measured"
+     ],
+     [
+      "S032",
+      "side B",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S033",
+      "side B",
+      3.99,
+      1,
+      "measured"
+     ],
+     [
+      "S034",
+      "side B",
+      16.11,
+      1,
+      "measured"
+     ],
+     [
+      "S035",
+      "side B",
+      9.56,
+      1,
+      "measured"
+     ],
+     [
+      "S036",
+      "side B",
+      6.38,
+      0,
+      "lost"
+     ],
+     [
+      "S037",
+      "side B",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S038",
+      "side B",
+      20,
+      0,
+      "measured"
+     ],
+     [
+      "S039",
+      "side B",
+      14.67,
+      1,
+      "measured"
+     ],
+     [
+      "S040",
+      "side B",
+      2.1,
+      1,
+      "measured"
+     ]
+    ],
+    "seed": 3005,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "rule": null,
+   "smallest": 0,
+   "tally": {
+    "primary": [
+     [
+      "events by side",
+      {
+       "side A": 11,
+       "side B": 13
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 20,
+       "side B": 20
+      }
+     ],
+     [
+      "log-rank chi-square",
+      0.027959852871750103
+     ],
+     [
+      "df",
+      1
+     ],
+     [
+      "p",
+      0.8672032428858958
+     ]
+    ],
+    "lines": [
+     [
+      "n planned by side",
+      {
+       "side A": 20,
+       "side B": 20
+      }
+     ],
+     [
+      "lost by side (followed to the time shown, then censored)",
+      {
+       "side A": 3,
+       "side B": 1
+      }
+     ],
+     [
+      "sensitivity (losses possibly linked): every early censoring counted as the event at its time; log-rank p",
+      0.7937032278538809
+     ]
+    ]
+   }
+  },
+  {
+   "name": "xoverrank-lost",
+   "test": "xoverrank",
+   "summary": null,
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B",
+     "side A",
+     "status"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      4,
+      5,
+      "measured"
+     ],
+     [
+      "S002",
+      "side A",
+      6,
+      5,
+      "measured"
+     ],
+     [
+      "S003",
+      "side B",
+      7,
+      5,
+      "measured"
+     ],
+     [
+      "S004",
+      "side A",
+      5,
+      5,
+      "measured"
+     ],
+     [
+      "S005",
+      "side B",
+      "",
+      "",
+      "lost"
+     ],
+     [
+      "S006",
+      "side A",
+      4,
+      3,
+      "measured"
+     ],
+     [
+      "S007",
+      "side B",
+      4,
+      4,
+      "measured"
+     ],
+     [
+      "S008",
+      "side A",
+      "",
+      "",
+      "lost"
+     ],
+     [
+      "S009",
+      "side B",
+      4,
+      5,
+      "measured"
+     ],
+     [
+      "S010",
+      "side A",
+      7,
+      5,
+      "measured"
+     ],
+     [
+      "S011",
+      "side B",
+      3,
+      3,
+      "measured"
+     ],
+     [
+      "S012",
+      "side A",
+      3,
+      3,
+      "measured"
+     ],
+     [
+      "S013",
+      "side B",
+      7,
+      4,
+      "measured"
+     ],
+     [
+      "S014",
+      "side A",
+      2,
+      2,
+      "measured"
+     ],
+     [
+      "S015",
+      "side B",
+      7,
+      5,
+      "measured"
+     ],
+     [
+      "S016",
+      "side A",
+      7,
+      7,
+      "measured"
+     ],
+     [
+      "S017",
+      "side B",
+      4,
+      4,
+      "measured"
+     ],
+     [
+      "S018",
+      "side A",
+      6,
+      6,
+      "measured"
+     ],
+     [
+      "S019",
+      "side B",
+      6,
+      5,
+      "measured"
+     ],
+     [
+      "S020",
+      "side A",
+      6,
+      3,
+      "measured"
+     ]
+    ],
+    "seed": 3006,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.5 (a default)."
+    ]
+   },
+   "rule": null,
+   "smallest": 0,
+   "tally": {
+    "primary": [
+     [
+      "subjects by order (side B first, side A first)",
+      [
+       9,
+       9
+      ]
+     ],
+     [
+      "median period difference (first minus second) by order",
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "U (pairs in which the side B-first difference is larger; ties count a half)",
+      61.5
+     ],
+     [
+      "method",
+      "exact (every relabelling)"
+     ],
+     [
+      "p",
+      0.0669683257918552
+     ]
+    ],
+    "lines": [
+     [
+      "pairs planned, lost, analysed",
+      [
+       20,
+       2,
+       18
+      ]
+     ],
+     [
+      "sensitivity (losses possibly linked): worst-case placement, the lost of each order given a period difference of -4 (side B first) or 4 (side A first), beyond every measured one and against the difference; Mann-Whitney p on the period differences",
+      0.3929723527246747
+     ]
+    ]
+   }
+  },
+  {
+   "name": "xover-look-lost",
+   "test": "xover",
+   "summary": null,
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B",
+     "side A",
+     "status"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      49.22,
+      41.25,
+      "measured"
+     ],
+     [
+      "S002",
+      "side A",
+      48.14,
+      52.63,
+      "measured"
+     ],
+     [
+      "S003",
+      "side B",
+      57.23,
+      54.08,
+      "measured"
+     ],
+     [
+      "S004",
+      "side A",
+      57.44,
+      53.15,
+      "measured"
+     ],
+     [
+      "S005",
+      "side B",
+      49.41,
+      54.78,
+      "measured"
+     ],
+     [
+      "S006",
+      "side A",
+      45.76,
+      44.87,
+      "measured"
+     ],
+     [
+      "S007",
+      "side B",
+      53.08,
+      44.1,
+      "measured"
+     ],
+     [
+      "S008",
+      "side A",
+      55.18,
+      50.99,
+      "measured"
+     ],
+     [
+      "S009",
+      "side B",
+      50.83,
+      47.07,
+      "measured"
+     ],
+     [
+      "S010",
+      "side A",
+      55.01,
+      53.32,
+      "measured"
+     ],
+     [
+      "S011",
+      "side B",
+      50.49,
+      50.72,
+      "measured"
+     ],
+     [
+      "S012",
+      "side A",
+      44.02,
+      46.59,
+      "measured"
+     ],
+     [
+      "S013",
+      "side B",
+      "",
+      "",
+      "lost"
+     ],
+     [
+      "S014",
+      "side A",
+      51.3,
+      52.33,
+      "measured"
+     ],
+     [
+      "S015",
+      "side B",
+      57.17,
+      51.89,
+      "measured"
+     ],
+     [
+      "S016",
+      "side A",
+      46.44,
+      48.2,
+      "measured"
+     ]
+    ],
+    "seed": 3007,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.6 (a default)."
+    ]
+   },
+   "rule": {
+    "kind": "sequential",
+    "why": "stop",
+    "look": [
+     8
+    ],
+    "planned": [
+     16
+    ],
+    "t": 0.5,
+    "z": [
+     2.9625880427275364,
+     1.9685951218947602
+    ],
+    "p": [
+     0.003050645515978223,
+     0.04899960319584484
+    ]
+   },
+   "smallest": 2,
+   "tally": {
+    "primary": [
+     [
+      "subjects by order (side B first, side A first)",
+      [
+       7,
+       8
+      ]
+     ],
+     [
+      "mean period difference (first minus second) by order",
+      [
+       3.362857142857142,
+       -0.15124999999999833
+      ]
+     ],
+     [
+      "difference, side B minus side A, allowing for the period",
+      1.7570535714285702
+     ],
+     [
+      "95% interval",
+      [
+       -0.5226710218011545,
+       4.036778164658295
+      ]
+     ],
+     [
+      "t",
+      1.6650622951181138
+     ],
+     [
+      "df",
+      13
+     ],
+     [
+      "p",
+      0.11980214314194543
+     ],
+     [
+      "period: second minus first reading (an estimate, not tested)",
+      -1.6058035714285719
+     ]
+    ],
+    "lines": [
+     [
+      "pairs planned, lost, analysed",
+      [
+       16,
+       1,
+       15
+      ]
+     ],
+     [
+      "look: units measured by then on each side (planned)",
+      [
+       8
+      ]
+     ],
+     [
+      "look: share of the planned units (information fraction t)",
+      0.5
+     ],
+     [
+      "thresholds, two-sided p (look, end), from z",
+      [
+       0.003050645515978223,
+       0.04899960319584484,
+       2.9625880427275364,
+       1.9685951218947602
+      ]
+     ],
+     [
+      "look: p",
+      0.25207818560555406
+     ],
+     [
+      "look: below its threshold",
+      "no: the study goes on"
+     ],
+     [
+      "end: p, against the end threshold",
+      0.11980214314194543
+     ],
+     [
+      "end: below its threshold",
+      "no"
+     ],
+     [
+      "adjusted difference at the end: median-unbiased, with its 95% interval (stagewise ordering, normal approximation: z from the end p with the sign of the difference; theta x difference / z)",
+      [
+       1.7556699330575303,
+       -0.4593638894152164,
+       3.9699224851637878
+      ]
+     ],
+     [
+      "sensitivity (losses possibly linked to what is given): delta-adjusted analysis, w = sum over sides of lost share / planned on that side",
+      0.0625
+     ],
+     [
+      "sensitivity: result class of the primary analysis (policy 4.2)",
+      "C4 (inconclusive)"
+     ],
+     [
+      "sensitivity, the missing shifted by delta against the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       64.58845063453272,
+       12.917690126906544,
+       "C2 (difference; its size is uncertain), in the other direction"
+      ]
+     ],
+     [
+      "sensitivity, the missing shifted by delta with the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       8.362736348818473,
+       1.6725472697636945,
+       "C2 (difference; its size is uncertain)"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "holders-lost",
+   "test": "welch",
+   "summary": "mean",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "value",
+     "status"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      5.98,
+      "measured"
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      8.43,
+      "measured"
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      7.91,
+      "measured"
+     ],
+     [
+      "S004",
+      "side A",
+      "H01",
+      9.72,
+      "measured"
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      10.26,
+      "measured"
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      10.64,
+      "measured"
+     ],
+     [
+      "S007",
+      "side A",
+      "H02",
+      9.11,
+      "measured"
+     ],
+     [
+      "S008",
+      "side A",
+      "H02",
+      11.59,
+      "measured"
+     ],
+     [
+      "S009",
+      "side A",
+      "H03",
+      13.56,
+      "measured"
+     ],
+     [
+      "S010",
+      "side A",
+      "H03",
+      "",
+      "lost"
+     ],
+     [
+      "S011",
+      "side A",
+      "H03",
+      10.62,
+      "measured"
+     ],
+     [
+      "S012",
+      "side A",
+      "H03",
+      9.79,
+      "measured"
+     ],
+     [
+      "S013",
+      "side A",
+      "H04",
+      12.32,
+      "measured"
+     ],
+     [
+      "S014",
+      "side A",
+      "H04",
+      10.71,
+      "measured"
+     ],
+     [
+      "S015",
+      "side A",
+      "H04",
+      10.59,
+      "measured"
+     ],
+     [
+      "S016",
+      "side A",
+      "H04",
+      12.23,
+      "measured"
+     ],
+     [
+      "S017",
+      "side A",
+      "H05",
+      "",
+      "lost"
+     ],
+     [
+      "S018",
+      "side A",
+      "H05",
+      12.62,
+      "measured"
+     ],
+     [
+      "S019",
+      "side A",
+      "H05",
+      9.25,
+      "measured"
+     ],
+     [
+      "S020",
+      "side A",
+      "H05",
+      10.95,
+      "measured"
+     ],
+     [
+      "S021",
+      "side B",
+      "H06",
+      7.12,
+      "measured"
+     ],
+     [
+      "S022",
+      "side B",
+      "H06",
+      10.32,
+      "measured"
+     ],
+     [
+      "S023",
+      "side B",
+      "H06",
+      8.14,
+      "measured"
+     ],
+     [
+      "S024",
+      "side B",
+      "H06",
+      "",
+      "lost"
+     ],
+     [
+      "S025",
+      "side B",
+      "H07",
+      10.98,
+      "measured"
+     ],
+     [
+      "S026",
+      "side B",
+      "H07",
+      9.3,
+      "measured"
+     ],
+     [
+      "S027",
+      "side B",
+      "H07",
+      11.42,
+      "measured"
+     ],
+     [
+      "S028",
+      "side B",
+      "H07",
+      10.22,
+      "measured"
+     ],
+     [
+      "S029",
+      "side B",
+      "H08",
+      10.38,
+      "measured"
+     ],
+     [
+      "S030",
+      "side B",
+      "H08",
+      11.79,
+      "measured"
+     ],
+     [
+      "S031",
+      "side B",
+      "H08",
+      10.92,
+      "measured"
+     ],
+     [
+      "S032",
+      "side B",
+      "H08",
+      11.74,
+      "measured"
+     ],
+     [
+      "S033",
+      "side B",
+      "H09",
+      8.71,
+      "measured"
+     ],
+     [
+      "S034",
+      "side B",
+      "H09",
+      7.8,
+      "measured"
+     ],
+     [
+      "S035",
+      "side B",
+      "H09",
+      9.26,
+      "measured"
+     ],
+     [
+      "S036",
+      "side B",
+      "H09",
+      9.38,
+      "measured"
+     ],
+     [
+      "S037",
+      "side B",
+      "H10",
+      11.26,
+      "measured"
+     ],
+     [
+      "S038",
+      "side B",
+      "H10",
+      11.99,
+      "measured"
+     ],
+     [
+      "S039",
+      "side B",
+      "H10",
+      10.64,
+      "measured"
+     ],
+     [
+      "S040",
+      "side B",
+      "H10",
+      11.21,
+      "measured"
+     ]
+    ],
+    "seed": 3008,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "rule": {
+    "kind": "sequential",
+    "why": "stop",
+    "look": [
+     3,
+     3
+    ],
+    "planned": [
+     5,
+     5
+    ],
+    "t": 0.6,
+    "z": [
+     2.668630142908965,
+     1.9809642545931938
+    ],
+    "p": [
+     0.007616126621978969,
+     0.04759528236064203
+    ]
+   },
+   "smallest": 1.5,
+   "tally": {
+    "primary": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 10.427166666666666,
+       "side B": 10.055333333333333
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 1.412573941034199,
+       "side B": 1.3171597968946498
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      -0.371833333333333
+     ],
+     [
+      "95% interval",
+      [
+       -2.3653237900975244,
+       1.6216571234308585
+      ]
+     ],
+     [
+      "t",
+      -0.43048982719240514
+     ],
+     [
+      "df (Welch)",
+      7.9611883348862635
+     ],
+     [
+      "p",
+      0.6782562184787105
+     ]
+    ],
+    "lines": [
+     [
+      "subjects planned by side",
+      {
+       "side A": 20,
+       "side B": 20
+      }
+     ],
+     [
+      "lost by side (left out: complete case)",
+      {
+       "side A": 2,
+       "side B": 1
+      }
+     ],
+     [
+      "analysed by side",
+      {
+       "side A": 18,
+       "side B": 19
+      }
+     ],
+     [
+      "holders with at least one measured, by side",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "look: units measured by then on each side (planned)",
+      {
+       "side A": 3,
+       "side B": 3
+      }
+     ],
+     [
+      "look: share of the planned units (information fraction t)",
+      0.6
+     ],
+     [
+      "thresholds, two-sided p (look, end), from z",
+      [
+       0.007616126621978969,
+       0.04759528236064203,
+       2.668630142908965,
+       1.9809642545931938
+      ]
+     ],
+     [
+      "look: p",
+      0.9059754911770884
+     ],
+     [
+      "look: below its threshold",
+      "no: the study goes on"
+     ],
+     [
+      "end: p, against the end threshold",
+      0.6782562184787105
+     ],
+     [
+      "end: below its threshold",
+      "no"
+     ],
+     [
+      "adjusted difference at the end: median-unbiased, with its 95% interval (stagewise ordering, normal approximation: z from the end p with the sign of the difference; theta x difference / z)",
+      [
+       -0.3718159606137143,
+       -2.128577854361538,
+       1.384950278112012
+      ]
+     ],
+     [
+      "sensitivity (losses possibly linked to what is given): delta-adjusted analysis, w = sum over sides of lost share / planned on that side",
+      0.15000000000000002
+     ],
+     [
+      "sensitivity: result class of the primary analysis (policy 4.2)",
+      "C4 (inconclusive)"
+     ],
+     [
+      "sensitivity, the missing shifted by delta against the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       15.768825267316826,
+       7.884412633658413,
+       "C2 (difference; its size is uncertain), in the other direction"
+      ]
+     ],
+     [
+      "sensitivity, the missing shifted by delta with the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       10.811047489539055,
+       5.4055237447695275,
+       "C2 (difference; its size is uncertain)"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "name": "ancova-lost",
+   "test": "ancova",
+   "summary": null,
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "start",
+     "end",
+     "status"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      25.12,
+      24.94,
+      "measured"
+     ],
+     [
+      "S002",
+      "side A",
+      24.98,
+      "",
+      "lost"
+     ],
+     [
+      "S003",
+      "side A",
+      21.99,
+      22.43,
+      "measured"
+     ],
+     [
+      "S004",
+      "side A",
+      26.21,
+      26.6,
+      "measured"
+     ],
+     [
+      "S005",
+      "side A",
+      22.22,
+      22.92,
+      "measured"
+     ],
+     [
+      "S006",
+      "side A",
+      25.96,
+      23.45,
+      "measured"
+     ],
+     [
+      "S007",
+      "side A",
+      23.95,
+      24.9,
+      "measured"
+     ],
+     [
+      "S008",
+      "side A",
+      24.27,
+      25.86,
+      "measured"
+     ],
+     [
+      "S009",
+      "side A",
+      23.52,
+      22.2,
+      "measured"
+     ],
+     [
+      "S010",
+      "side A",
+      25.18,
+      26.31,
+      "measured"
+     ],
+     [
+      "S011",
+      "side A",
+      20.58,
+      22.82,
+      "measured"
+     ],
+     [
+      "S012",
+      "side A",
+      25.18,
+      28.83,
+      "measured"
+     ],
+     [
+      "S013",
+      "side B",
+      25.22,
+      27.19,
+      "measured"
+     ],
+     [
+      "S014",
+      "side B",
+      25.68,
+      26.42,
+      "measured"
+     ],
+     [
+      "S015",
+      "side B",
+      22.82,
+      24.54,
+      "measured"
+     ],
+     [
+      "S016",
+      "side B",
+      26.04,
+      29.91,
+      "measured"
+     ],
+     [
+      "S017",
+      "side B",
+      23.04,
+      24.77,
+      "measured"
+     ],
+     [
+      "S018",
+      "side B",
+      31.57,
+      32.17,
+      "measured"
+     ],
+     [
+      "S019",
+      "side B",
+      22.23,
+      23.76,
+      "measured"
+     ],
+     [
+      "S020",
+      "side B",
+      25.46,
+      26.32,
+      "measured"
+     ],
+     [
+      "S021",
+      "side B",
+      25.38,
+      25.77,
+      "measured"
+     ],
+     [
+      "S022",
+      "side B",
+      24.08,
+      "",
+      "lost"
+     ],
+     [
+      "S023",
+      "side B",
+      23.69,
+      28.77,
+      "measured"
+     ],
+     [
+      "S024",
+      "side B",
+      22.21,
+      23.84,
+      "measured"
+     ]
+    ],
+    "seed": 3009,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.6 (a default), within holders when there are holders."
+    ]
+   },
+   "rule": null,
+   "smallest": 1,
+   "tally": {
+    "primary": [
+     [
+      "n by side",
+      {
+       "side A": 11,
+       "side B": 11
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 24.66,
+       "side B": 26.67818181818182
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "side A": 24.016363636363636,
+       "side B": 24.849090909090908
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.8283857037039664
+     ],
+     [
+      "adjusted difference in the end value, side B minus side A",
+      1.3283624503701534
+     ],
+     [
+      "95% interval",
+      [
+       -0.07026799869334832,
+       2.726992899433655
+      ]
+     ],
+     [
+      "t",
+      1.9878693213487024
+     ],
+     [
+      "df",
+      19
+     ],
+     [
+      "p",
+      0.06143077942250783
+     ]
+    ],
+    "lines": [
+     [
+      "subjects planned by side",
+      {
+       "side A": 12,
+       "side B": 12
+      }
+     ],
+     [
+      "lost by side (left out: complete case)",
+      {
+       "side A": 1,
+       "side B": 1
+      }
+     ],
+     [
+      "analysed by side",
+      {
+       "side A": 11,
+       "side B": 11
+      }
+     ],
+     [
+      "sensitivity (losses possibly linked to what is given): delta-adjusted analysis (approximate for this model: exact only when what is missing is balanced across its other terms), w = sum over sides of lost share / planned on that side",
+      0.16666666666666666
+     ],
+     [
+      "sensitivity: result class of the primary analysis (policy 4.2)",
+      "C4 (inconclusive)"
+     ],
+     [
+      "sensitivity, the missing shifted by delta against the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       16.361957396601934,
+       8.180978698300967,
+       "C2 (difference; its size is uncertain), in the other direction"
+      ]
+     ],
+     [
+      "sensitivity, the missing shifted by delta with the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it",
+      [
+       0.42160799216008993,
+       0.21080399608004496,
+       "C2 (difference; its size is uncertain)"
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

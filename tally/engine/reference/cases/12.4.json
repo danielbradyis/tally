@@ -1,0 +1,99 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"12.4","name":"Firth Cox"},
+ "cases": [
+  {"id":"firthTied","method":"firthTied","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firthTied"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firthTied"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":23},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef","value":-3.81656571578652,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"lower","value":0.000171739951497036,"tolerance":{"rel":1e-7,"abs":1e-12}},
+    {"name":"upper","value":0.16629915389227,"tolerance":{"rel":1e-7,"abs":1e-12}},
+    {"name":"p","value":0.00000185089284188145,"tolerance":{"rel":0.000001,"abs":1e-12}}
+   ]},
+  {"id":"firthUntied","method":"firthUntied","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firthUntied"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firthUntied"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":32},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef","value":-3.80463529948565,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"lower","value":0.000173901350291491,"tolerance":{"rel":1e-7,"abs":1e-12}},
+    {"name":"upper","value":0.167816506746031,"tolerance":{"rel":1e-7,"abs":1e-12}},
+    {"name":"p","value":0.0000019073150818727,"tolerance":{"rel":0.000001,"abs":1e-12}}
+   ]},
+  {"id":"firth3.coef","method":"firth3.coef","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firth3/coef"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firth3/coef"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":-0.129651075655282,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"1","value":-3.89879142804523,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]},
+  {"id":"firth3.lower","method":"firth3.lower","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firth3/lower"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firth3/lower"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.398546290716585,"tolerance":{"rel":1e-7,"abs":1e-12}},
+    {"name":"1","value":0.0000482802368913281,"tolerance":{"rel":1e-7,"abs":1e-12}}
+   ]},
+  {"id":"firth3.upper","method":"firth3.upper","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firth3/upper"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firth3/upper"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":1.98465787425498,"tolerance":{"rel":1e-7,"abs":1e-12}},
+    {"name":"1","value":0.187694158829799,"tolerance":{"rel":1e-7,"abs":1e-12}}
+   ]},
+  {"id":"firth3.p","method":"firth3.p","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firth3/p"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/firth3/p"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.714700826349683,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"1","value":7.37504405989853e-7,"tolerance":{"rel":0.000001,"abs":1e-12}}
+   ]},
+  {"id":"ixFirth.coef","method":"ixFirth.coef","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth/coef"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth/coef"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":71},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":-0.350703080272899,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"1","value":-0.0372577550146862,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"2","value":-3.12470920536398,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]},
+  {"id":"ixFirth.lower","method":"ixFirth.lower","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth/lower"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth/lower"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":72},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"2","value":0.000330999553482442,"tolerance":{"rel":1e-7,"abs":1e-12}}
+   ]},
+  {"id":"ixFirth.upper","method":"ixFirth.upper","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth/upper"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth/upper"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":72},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"2","value":0.39509911045524,"tolerance":{"rel":1e-7,"abs":1e-12}}
+   ]},
+  {"id":"ixFirth.p","method":"ixFirth.p","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth/p"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth/p"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":73},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"2","value":0.00213540662574829,"tolerance":{"rel":0.000001,"abs":1e-12}}
+   ]},
+  {"id":"ixFirth2.coef","method":"ixFirth2.coef","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth2/coef"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth2/coef"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":74},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"1","value":-0.0372577550146007,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"2","value":-3.16196696033492,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]},
+  {"id":"ixFirth2.lower","method":"ixFirth2.lower","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth2/lower"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth2/lower"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":74},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"1","value":0.445972881607453,"tolerance":{"rel":1e-7,"abs":1e-12}},
+    {"name":"2","value":0.000330610145056411,"tolerance":{"rel":1e-7,"abs":1e-12}}
+   ]},
+  {"id":"ixFirth2.upper","method":"ixFirth2.upper","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth2/upper"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth2/upper"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":75},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"1","value":2.04296465805249,"tolerance":{"rel":1e-7,"abs":1e-12}},
+    {"name":"2","value":0.319823430056439,"tolerance":{"rel":1e-7,"abs":1e-12}}
+   ]},
+  {"id":"ixFirth2.p","method":"ixFirth2.p","data":{"storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth2/p"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/results/test/refs-survival-ladder-r.json","at":"/ixFirth2/p"},"test":{"file":"engine/results/test/survival-ladder.test.mjs","line":75},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"1","value":0.922639258708551,"tolerance":{"rel":0.000001,"abs":1e-12}},
+    {"name":"2","value":0.000268440619861421,"tolerance":{"rel":0.000001,"abs":1e-12}}
+   ]},
+  {"id":"firth","method":"firth","data":{"storedIn":"engine/survival/test/cox2-r.json","at":"/firth/data"},"reference":{"kind":"R","tool":"R, survival, coxphf","version":"R 4.3.3, survival 3.5.8, coxphf 1.13.4","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\",\"coxphf\":\"1.13.4\"}","storedIn":"engine/survival/test/cox2-r.json","at":"/firth"},"test":{"file":"engine/survival/test/cox2-r.test.mjs","line":107},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z.var.0.0","value":2.17767693643415,"tolerance":{"rel":1e-7,"abs":1e-10}},
+    {"name":"z.loglik.0","value":-53.5878002815416,"tolerance":{"rel":1e-10,"abs":1e-10}},
+    {"name":"z.loglik.1","value":-41.2059389192475,"tolerance":{"rel":1e-10,"abs":1e-10}},
+    {"name":"xz.coef.0","value":0.194812218399599,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"xz.coef.1","value":-3.91402734035811,"tolerance":{"rel":1e-8,"abs":1e-10}},
+    {"name":"xz.var.0.0","value":0.0577200234554344,"tolerance":{"rel":1e-7,"abs":1e-10}},
+    {"name":"xz.var.0.1","value":-0.0410744228232585,"tolerance":{"rel":1e-7,"abs":1e-10}},
+    {"name":"xz.var.1.1","value":2.18694417082536,"tolerance":{"rel":1e-7,"abs":1e-10}},
+    {"name":"xz.loglik.0","value":-52.088095557663,"tolerance":{"rel":1e-10,"abs":1e-10}},
+    {"name":"xz.loglik.1","value":-39.3695006923043,"tolerance":{"rel":1e-10,"abs":1e-10}},
+    {"name":"xz.lower.0","value":0.777746944911449,"tolerance":{"rel":1e-7,"abs":1e-10}},
+    {"name":"xz.lower.1","value":0.000155612719527226,"tolerance":{"rel":1e-7,"abs":1e-10}},
+    {"name":"xz.upper.0","value":2.00020478416476,"tolerance":{"rel":1e-7,"abs":1e-10}},
+    {"name":"xz.upper.1","value":0.150969657551279,"tolerance":{"rel":1e-7,"abs":1e-10}},
+    {"name":"xz.prob.0","value":0.403034717815831,"tolerance":{"rel":0.000001,"abs":1e-15}},
+    {"name":"xz.prob.1","value":5.37617220630615e-7,"tolerance":{"rel":0.000001,"abs":1e-15}},
+    {"name":"xz.wald_prob.0","value":0.417438497010269,"tolerance":{"rel":1e-7,"abs":1e-15}},
+    {"name":"xz.wald_prob.1","value":0.00812810013147269,"tolerance":{"rel":1e-7,"abs":1e-15}},
+    {"name":"x_only.var.0.0","value":0.0449321775716849,"tolerance":{"rel":1e-7,"abs":1e-10}},
+    {"name":"x_only.loglik.0","value":-53.4572207194796,"tolerance":{"rel":1e-10,"abs":1e-10}},
+    {"name":"x_only.loglik.1","value":-53.2988649666933,"tolerance":{"rel":1e-10,"abs":1e-10}}
+   ]}
+ ]}

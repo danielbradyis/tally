@@ -1,0 +1,91 @@
+{
+ "loss_groups_10": {
+  "ok": true,
+  "perGroup": 17,
+  "perGroupFinal": 19,
+  "totalFinal": 38,
+  "total": 34,
+  "totalSubjects": 34
+ },
+ "loss_groups_15_90": {
+  "ok": true,
+  "perGroup": 50,
+  "perGroupFinal": 59,
+  "totalFinal": 177,
+  "total": 150,
+  "totalSubjects": 150
+ },
+ "loss_paired_20": {
+  "ok": true,
+  "perGroup": 34,
+  "perGroupFinal": 43,
+  "totalFinal": 43,
+  "total": 34,
+  "totalSubjects": 34
+ },
+ "loss_props_10": {
+  "ok": true,
+  "perGroup": 103,
+  "perGroupFinal": 115,
+  "totalFinal": 230,
+  "total": 206,
+  "totalSubjects": 206
+ },
+ "holders_props": {
+  "ok": true,
+  "perGroup": 10,
+  "perGroupFinal": 10,
+  "totalFinal": 20,
+  "total": 20,
+  "totalSubjects": 500,
+  "deff": 2.2,
+  "perGroupIndividual": 103
+ },
+ "holders_props_cv": {
+  "ok": true,
+  "perGroup": 10,
+  "perGroupFinal": 10,
+  "totalFinal": 20,
+  "total": 20,
+  "totalSubjects": 500,
+  "deff": 2.4000000000000004,
+  "perGroupIndividual": 103
+ },
+ "holders_survival": {
+  "ok": true,
+  "perGroup": 19,
+  "perGroupFinal": 19,
+  "totalFinal": 38,
+  "total": 38,
+  "totalSubjects": 228,
+  "deff": 2,
+  "perGroupIndividual": 55
+ },
+ "three_level_props": {
+  "ok": true,
+  "perGroup": 20,
+  "perGroupFinal": 20,
+  "totalFinal": 40,
+  "total": 40,
+  "totalSubjects": 800,
+  "deff": 3.7,
+  "perGroupIndividual": 107
+ },
+ "holders_floor": {
+  "ok": true,
+  "perGroup": 4,
+  "perGroupFinal": 4,
+  "totalFinal": 8,
+  "total": 8,
+  "totalSubjects": 40,
+  "floorApplied": 4
+ },
+ "holders_loss": {
+  "ok": true,
+  "perGroup": 8,
+  "perGroupFinal": 9,
+  "totalFinal": 18,
+  "total": 16,
+  "totalSubjects": 64
+ }
+}

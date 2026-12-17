@@ -1,0 +1,2528 @@
+{
+ "tool": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "made_by": "docs/jobs/dixon-noec/make_refs_noec.py",
+ "alpha": 0.05,
+ "checks": {
+  "scipy_stats_dunnett_p_max_abs_difference_from_integral": 0.000216024833808115
+ },
+ "existing": {
+  "dunnett": [
+   {
+    "n0": 6,
+    "n": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "df": 20,
+    "t": [
+     0.3,
+     -1.1,
+     2.4,
+     -3.2,
+     5.0
+    ],
+    "p": {
+     "two-sided": [
+      0.9985819016721686,
+      0.7391783875035669,
+      0.10479646376321194,
+      0.01967704030385653,
+      0.00032476871412889796
+     ],
+     "greater": [
+      0.7686309554227951,
+      0.9924806114684889,
+      0.052584368839772244,
+      0.9999950923124986,
+      0.00016239263754080913
+     ],
+     "less": [
+      0.9303057882293253,
+      0.4075932305057125,
+      0.9999151350004409,
+      0.009844835463020174,
+      0.9999999861301316
+     ]
+    },
+    "critical": {
+     "two-sided": 2.7662227602643807,
+     "one-sided": 2.425725107257991
+    }
+   },
+   {
+    "n0": 5,
+    "n": [
+     5,
+     5
+    ],
+    "df": 12,
+    "t": [
+     2.0,
+     -2.5
+    ],
+    "p": {
+     "two-sided": [
+      0.11992069901129632,
+      0.05021196015284646
+     ],
+     "greater": [
+      0.06009083509300761,
+      0.9972122915324267
+     ],
+     "less": [
+      0.9914358210549316,
+      0.02512769110374169
+     ]
+    },
+    "critical": {
+     "two-sided": 2.5023667598414674,
+     "one-sided": 2.1080572523395533
+    }
+   },
+   {
+    "n0": 10,
+    "n": [
+     3,
+     7,
+     5,
+     4
+    ],
+    "df": 24,
+    "t": [
+     1.5,
+     2.2,
+     -0.4,
+     3.1
+    ],
+    "p": {
+     "two-sided": [
+      0.42770903305107655,
+      0.12910380691966306,
+      0.9877447378136353,
+      0.01824311113332444
+     ],
+     "greater": [
+      0.22242881421299654,
+      0.06501799746912784,
+      0.9422268018380626,
+      0.009130614268364479
+     ],
+     "less": [
+      0.9981462169806123,
+      0.9998688090980355,
+      0.7117645901427231,
+      0.9999962488864554
+     ]
+    },
+    "critical": {
+     "two-sided": 2.6559117688626515,
+     "one-sided": 2.3305516379835027
+    }
+   },
+   {
+    "n0": 4,
+    "n": [
+     4
+    ],
+    "df": 6,
+    "t": [
+     2.3
+    ],
+    "p": {
+     "two-sided": [
+      0.061100466129798026
+     ],
+     "greater": [
+      0.03055023306489424
+     ],
+     "less": [
+      0.9694497669350962
+     ]
+    },
+    "critical": {
+     "two-sided": 2.446911851144824,
+     "one-sided": 1.9431802805151102
+    }
+   }
+  ],
+  "jonckheere": [
+   {
+    "groups": [
+     [
+      1,
+      2.5,
+      3
+     ],
+     [
+      2,
+      4,
+      5.5
+     ],
+     [
+      5,
+      6,
+      7,
+      8
+     ]
+    ],
+    "exact": {
+     "statistic": 30.0,
+     "arrangements": 4200,
+     "pLess": 0.9980952380952381,
+     "pGreater": 0.004285714285714286,
+     "p": 0.008571428571428572
+    },
+    "normal": {
+     "statistic": 30.0,
+     "mean": 16.5,
+     "variance": 27.25,
+     "z": 2.5861309700971087,
+     "pLess": 0.9951469978894538,
+     "pGreater": 0.004853002110546169,
+     "p": 0.009706004221092338
+    }
+   },
+   {
+    "groups": [
+     [
+      5.1,
+      6.2,
+      7.3
+     ],
+     [
+      2.4,
+      4.5,
+      5.6
+     ],
+     [
+      1.7,
+      2.8,
+      3.9
+     ]
+    ],
+    "exact": {
+     "statistic": 3.0,
+     "arrangements": 1680,
+     "pLess": 0.010714285714285714,
+     "pGreater": 0.9952380952380953,
+     "p": 0.02142857142857143
+    },
+    "normal": {
+     "statistic": 3.0,
+     "mean": 13.5,
+     "variance": 20.25,
+     "z": -2.3333333333333335,
+     "pLess": 0.009815328628645334,
+     "pGreater": 0.9901846713713547,
+     "p": 0.019630657257290667
+    }
+   },
+   {
+    "groups": [
+     [
+      30.94,
+      32.462,
+      34.869
+     ],
+     [
+      32.627,
+      30.093,
+      29.083
+     ],
+     [
+      21.307,
+      23.502,
+      24.832
+     ],
+     [
+      17.806,
+      22.308
+     ]
+    ],
+    "exact": {
+     "statistic": 3.0,
+     "arrangements": 92400,
+     "pLess": 0.00036796536796536797,
+     "pGreater": 0.9998593073593074,
+     "p": 0.0007359307359307359
+    },
+    "normal": {
+     "statistic": 3.0,
+     "mean": 22.5,
+     "variance": 38.25,
+     "z": -3.1529631254723287,
+     "pLess": 0.0008081111075299929,
+     "pGreater": 0.99919188889247,
+     "p": 0.0016162222150599857
+    }
+   },
+   {
+    "groups": [
+     [
+      12,
+      14,
+      13,
+      12,
+      15
+     ],
+     [
+      13,
+      12,
+      14,
+      12
+     ],
+     [
+      11,
+      12,
+      10,
+      12
+     ],
+     [
+      8,
+      9,
+      7,
+      9
+     ],
+     [
+      4,
+      6,
+      5,
+      5
+     ]
+    ],
+    "normal": {
+     "statistic": 12.0,
+     "mean": 88.0,
+     "variance": 254.0842105263158,
+     "z": -4.767873820052359,
+     "pLess": 9.309016182389026e-07,
+     "pGreater": 0.9999990690983818,
+     "p": 1.8618032364778051e-06
+    }
+   }
+  ]
+ },
+ "cases": {
+  "reproduction_falls": {
+   "concentrations": [
+    0,
+    1,
+    3.2,
+    10,
+    32,
+    100
+   ],
+   "groups": [
+    [
+     97.35,
+     94.96,
+     104.51,
+     90.97,
+     92.31,
+     98.73
+    ],
+    [
+     97.08,
+     95.22,
+     96.0,
+     102.95
+    ],
+    [
+     90.2,
+     93.6,
+     105.86,
+     95.75
+    ],
+    [
+     85.19,
+     86.27,
+     78.92,
+     83.53
+    ],
+    [
+     61.39,
+     74.44,
+     59.2,
+     51.1
+    ],
+    [
+     33.95,
+     23.97,
+     32.2,
+     34.41
+    ]
+   ],
+   "dunnett": {
+    "table": {
+     "n": [
+      6,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "means": [
+      96.47166666666665,
+      97.8125,
+      96.3525,
+      83.47749999999999,
+      61.53249999999999,
+      31.1325
+     ],
+     "sds": [
+      4.906307844669624,
+      3.5088780258082513,
+      6.737583023607204,
+      3.2405902240178386,
+      9.676457254594782,
+      4.8689928801207625
+     ],
+     "df": 20,
+     "mse": 33.85040291666667,
+     "se": [
+      3.755573797518977,
+      3.755573797518977,
+      3.755573797518977,
+      3.755573797518977,
+      3.755573797518977
+     ],
+     "t": [
+      0.3570248930320946,
+      -0.03173061510477252,
+      -3.459968400900794,
+      -9.303283213273113,
+      -17.397918451191472
+     ],
+     "p": {
+      "two-sided": [
+       0.9967876756823785,
+       0.9999999786635528,
+       0.011030762726032095,
+       5.132370783922369e-08,
+       7.368550214437164e-13
+      ],
+      "greater": [
+       0.7465806990219457,
+       0.8741436632526184,
+       0.9999980112618334,
+       0.999999999999584,
+       1.0
+      ],
+      "less": [
+       0.9392078579614458,
+       0.8571012573485217,
+       0.005517591956010648,
+       2.5661980540547802e-08,
+       3.6348701826227625e-13
+      ]
+     },
+     "critical": {
+      "two-sided": {
+       "0.9": 2.4240196432701056,
+       "0.95": 2.7662227602643807,
+       "0.99": 3.503561164661448
+      },
+      "one-sided": {
+       "0.9": 2.056602014444786,
+       "0.95": 2.425725107257991,
+       "0.99": 3.1929015645963394
+      }
+     }
+    },
+    "two-sided": {
+     "noec": 3.2,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    },
+    "decrease": {
+     "noec": 3.2,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    },
+    "increase": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    }
+   },
+   "jtNormal": {
+    "two-sided": {
+     "noec": 3.2,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 6,
+       "statistic": 30.0,
+       "p": 7.981067499901666e-07,
+       "significant": true,
+       "z": -4.9358298296621355
+      },
+      {
+       "highest": 32,
+       "groups": 5,
+       "statistic": 30.0,
+       "p": 0.00013398946586357829,
+       "significant": true,
+       "z": -3.8190079115617745
+      },
+      {
+       "highest": 10,
+       "groups": 4,
+       "statistic": 30.0,
+       "p": 0.01794347074631965,
+       "significant": true,
+       "z": -2.3667825736719763
+      },
+      {
+       "highest": 3.2,
+       "groups": 3,
+       "statistic": 30.0,
+       "p": 0.8136637157667919,
+       "significant": false,
+       "z": -0.23570226039551587
+      }
+     ]
+    },
+    "decrease": {
+     "noec": 3.2,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 6,
+       "statistic": 30.0,
+       "p": 3.990533749950833e-07,
+       "significant": true,
+       "z": -4.9358298296621355
+      },
+      {
+       "highest": 32,
+       "groups": 5,
+       "statistic": 30.0,
+       "p": 6.699473293178914e-05,
+       "significant": true,
+       "z": -3.8190079115617745
+      },
+      {
+       "highest": 10,
+       "groups": 4,
+       "statistic": 30.0,
+       "p": 0.008971735373159826,
+       "significant": true,
+       "z": -2.3667825736719763
+      },
+      {
+       "highest": 3.2,
+       "groups": 3,
+       "statistic": 30.0,
+       "p": 0.40683185788339593,
+       "significant": false,
+       "z": -0.23570226039551587
+      }
+     ]
+    },
+    "increase": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 6,
+       "statistic": 30.0,
+       "p": 0.999999600946625,
+       "significant": false,
+       "z": -4.9358298296621355
+      }
+     ]
+    }
+   }
+  },
+  "unequal_n": {
+   "concentrations": [
+    0,
+    0.5,
+    1,
+    2,
+    4
+   ],
+   "groups": [
+    [
+     19.05,
+     19.66,
+     19.91,
+     21.89,
+     15.89,
+     17.78
+    ],
+    [
+     23.35,
+     23.06,
+     18.12,
+     19.77
+    ],
+    [
+     20.56,
+     17.02,
+     20.56,
+     16.73
+    ],
+    [
+     15.41,
+     15.5,
+     15.2
+    ],
+    [
+     11.23,
+     10.98,
+     14.17,
+     9.52
+    ]
+   ],
+   "dunnett": {
+    "table": {
+     "n": [
+      6,
+      4,
+      4,
+      3,
+      4
+     ],
+     "means": [
+      19.03,
+      21.075,
+      18.7175,
+      15.37,
+      11.475000000000001
+     ],
+     "sds": [
+      2.0383032159126864,
+      2.5528350253525325,
+      2.1308273041239163,
+      0.15394804318340694,
+      1.948512252976614
+     ],
+     "df": 16,
+     "mse": 4.086442187499999,
+     "se": [
+      1.3048694359175046,
+      1.3048694359175046,
+      1.429412849302118,
+      1.3048694359175046
+     ],
+     "t": [
+      1.5672066060479675,
+      -0.23948756204889501,
+      -2.560491884333433,
+      -5.789851300094085
+     ],
+     "p": {
+      "two-sided": [
+       0.3865287072586596,
+       0.9980161961084226,
+       0.07091483015596356,
+       0.00010554855027755661
+      ],
+      "greater": [
+       0.19878823296419323,
+       0.8978419553250818,
+       0.9998770496778618,
+       0.9999999824997765
+      ],
+      "less": [
+       0.997154212472661,
+       0.7536524308328261,
+       0.0355796860887978,
+       5.27802138465816e-05
+      ]
+     },
+     "critical": {
+      "two-sided": {
+       "0.9": 2.37856911480169,
+       "0.95": 2.7404806693912267,
+       "0.99": 3.53432753625955
+      },
+      "one-sided": {
+       "0.9": 1.9954199776434778,
+       "0.95": 2.3811700957826094,
+       "0.99": 3.197666438311938
+      }
+     }
+    },
+    "two-sided": {
+     "noec": 2,
+     "loec": 4,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    },
+    "decrease": {
+     "noec": 1,
+     "loec": 2,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    },
+    "increase": {
+     "noec": 4,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    }
+   },
+   "jtNormal": {
+    "two-sided": {
+     "noec": 2,
+     "loec": 4,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 4,
+       "groups": 5,
+       "statistic": 34.0,
+       "p": 0.0010006562627133243,
+       "significant": true,
+       "z": -3.2903421526582384
+      },
+      {
+       "highest": 2,
+       "groups": 4,
+       "statistic": 34.0,
+       "p": 0.1017473149860918,
+       "significant": false,
+       "z": -1.6364410442973456
+      }
+     ]
+    },
+    "decrease": {
+     "noec": 2,
+     "loec": 4,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 4,
+       "groups": 5,
+       "statistic": 34.0,
+       "p": 0.0005003281313566622,
+       "significant": true,
+       "z": -3.2903421526582384
+      },
+      {
+       "highest": 2,
+       "groups": 4,
+       "statistic": 34.0,
+       "p": 0.0508736574930459,
+       "significant": false,
+       "z": -1.6364410442973456
+      }
+     ]
+    },
+    "increase": {
+     "noec": 4,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 4,
+       "groups": 5,
+       "statistic": 34.0,
+       "p": 0.9994996718686433,
+       "significant": false,
+       "z": -3.2903421526582384
+      }
+     ]
+    }
+   }
+  },
+  "no_effect": {
+   "concentrations": [
+    0,
+    1,
+    10,
+    100
+   ],
+   "groups": [
+    [
+     45.14,
+     46.36,
+     56.09,
+     42.89
+    ],
+    [
+     55.52,
+     54.53,
+     50.77,
+     48.78
+    ],
+    [
+     50.45,
+     56.16,
+     55.09,
+     48.25
+    ],
+    [
+     43.94,
+     60.65,
+     53.42,
+     45.97
+    ]
+   ],
+   "dunnett": {
+    "table": {
+     "n": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "means": [
+      47.620000000000005,
+      52.400000000000006,
+      52.4875,
+      50.995
+     ],
+     "sds": [
+      5.826714340003293,
+      3.163995364514093,
+      3.758016985947065,
+      7.618470975202308
+     ],
+     "df": 12,
+     "mse": 29.031314583333337,
+     "se": [
+      3.809941901350553,
+      3.809941901350553,
+      3.809941901350553
+     ],
+     "t": [
+      1.2546123074227407,
+      1.277578536899619,
+      0.8858402798225397
+     ],
+     "p": {
+      "two-sided": [
+       0.47783598077981915,
+       0.46434774732678274,
+       0.7119093540684006
+      ],
+      "greater": [
+       0.24503195301536995,
+       0.2377738286312765,
+       0.3799974787749264
+      ],
+      "less": [
+       0.9778400560613147,
+       0.9789912076137752,
+       0.9495033898461245
+      ]
+     },
+     "critical": {
+      "two-sided": {
+       "0.9": 2.285852302810027,
+       "0.95": 2.6828700628371003,
+       "0.99": 3.5772650456356616
+      },
+      "one-sided": {
+       "0.9": 1.8691144888480518,
+       "0.95": 2.287342054407777,
+       "0.99": 3.193490604610049
+      }
+     }
+    },
+    "two-sided": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    },
+    "decrease": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    },
+    "increase": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    }
+   },
+   "jtNormal": {
+    "two-sided": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 55.0,
+       "p": 0.513304171034827,
+       "significant": false,
+       "z": 0.6537014466829248
+      }
+     ]
+    },
+    "decrease": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 55.0,
+       "p": 0.7433479144825865,
+       "significant": false,
+       "z": 0.6537014466829248
+      }
+     ]
+    },
+    "increase": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 55.0,
+       "p": 0.2566520855174135,
+       "significant": false,
+       "z": 0.6537014466829248
+      }
+     ]
+    }
+   }
+  },
+  "effect_at_lowest": {
+   "concentrations": [
+    0,
+    1,
+    10,
+    100
+   ],
+   "groups": [
+    [
+     49.45,
+     54.98,
+     46.54,
+     45.65
+    ],
+    [
+     25.69,
+     33.3,
+     26.94,
+     33.54
+    ],
+    [
+     19.46,
+     25.85,
+     25.99,
+     34.27
+    ],
+    [
+     4.22,
+     0.8,
+     6.93,
+     17.57
+    ]
+   ],
+   "dunnett": {
+    "table": {
+     "n": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "means": [
+      49.155,
+      29.8675,
+      26.3925,
+      7.38
+     ],
+     "sds": [
+      4.208756744376339,
+      4.134854894672845,
+      6.070993191672459,
+      7.24156060528392
+     ],
+     "df": 12,
+     "mse": 31.026954166666666,
+     "se": [
+      3.938715156409934,
+      3.938715156409934,
+      3.938715156409934
+     ],
+     "t": [
+      -4.896901460013219,
+      -5.7791688649929185,
+      -10.6062506023099
+     ],
+     "p": {
+      "two-sided": [
+       0.0010008208902368976,
+       0.00024096631046555128,
+       5.315214559598047e-07
+      ],
+      "greater": [
+       0.9999946122138976,
+       0.9999989270376407,
+       0.9999999984544896
+      ],
+      "less": [
+       0.0005004924927677346,
+       0.00012049646115896984,
+       2.6577321976528623e-07
+      ]
+     },
+     "critical": {
+      "two-sided": {
+       "0.9": 2.285852302810027,
+       "0.95": 2.6828700628371003,
+       "0.99": 3.5772650456356616
+      },
+      "one-sided": {
+       "0.9": 1.8691144888480518,
+       "0.95": 2.287342054407777,
+       "0.99": 3.193490604610049
+      }
+     }
+    },
+    "two-sided": {
+     "noec": null,
+     "loec": 1,
+     "status": "below_lowest_tested_concentration",
+     "notSignificantAboveLoec": []
+    },
+    "decrease": {
+     "noec": null,
+     "loec": 1,
+     "status": "below_lowest_tested_concentration",
+     "notSignificantAboveLoec": []
+    },
+    "increase": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    }
+   },
+   "jtNormal": {
+    "two-sided": {
+     "noec": null,
+     "loec": 1,
+     "status": "below_lowest_tested_concentration",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 6.0,
+       "p": 8.774094798586514e-05,
+       "significant": true,
+       "z": -3.9222086800975493
+      },
+      {
+       "highest": 10,
+       "groups": 3,
+       "statistic": 6.0,
+       "p": 0.00841545873800215,
+       "significant": true,
+       "z": -2.6349301969610397
+      },
+      {
+       "highest": 1,
+       "groups": 2,
+       "statistic": 0.0,
+       "p": 0.020921335337794014,
+       "significant": true,
+       "z": -2.3094010767585034
+      }
+     ]
+    },
+    "decrease": {
+     "noec": null,
+     "loec": 1,
+     "status": "below_lowest_tested_concentration",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 6.0,
+       "p": 4.387047399293257e-05,
+       "significant": true,
+       "z": -3.9222086800975493
+      },
+      {
+       "highest": 10,
+       "groups": 3,
+       "statistic": 6.0,
+       "p": 0.004207729369001075,
+       "significant": true,
+       "z": -2.6349301969610397
+      },
+      {
+       "highest": 1,
+       "groups": 2,
+       "statistic": 0.0,
+       "p": 0.010460667668897007,
+       "significant": true,
+       "z": -2.3094010767585034
+      }
+     ]
+    },
+    "increase": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 6.0,
+       "p": 0.9999561295260071,
+       "significant": false,
+       "z": -3.9222086800975493
+      }
+     ]
+    }
+   }
+  },
+  "not_monotone": {
+   "concentrations": [
+    0,
+    1,
+    2,
+    4,
+    8
+   ],
+   "groups": [
+    [
+     54.07,
+     46.85,
+     51.51,
+     53.33,
+     44.76
+    ],
+    [
+     48.11,
+     44.98,
+     51.2,
+     45.64,
+     61.54
+    ],
+    [
+     27.5,
+     21.38,
+     25.95,
+     33.25,
+     29.13
+    ],
+    [
+     42.61,
+     53.76,
+     43.68,
+     44.95,
+     47.29
+    ],
+    [
+     48.44,
+     46.75,
+     47.97,
+     45.91,
+     50.27
+    ]
+   ],
+   "dunnett": {
+    "table": {
+     "n": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "means": [
+      50.104,
+      50.294,
+      27.442,
+      46.458,
+      47.868
+     ],
+     "sds": [
+      4.100607272100072,
+      6.74465566207794,
+      4.346247807016991,
+      4.4387464446620495,
+      1.6726386340151318
+     ],
+     "df": 20,
+     "mse": 20.739084000000002,
+     "se": [
+      2.880214158704175,
+      2.880214158704175,
+      2.880214158704175,
+      2.880214158704175
+     ],
+     "t": [
+      0.0659673168489248,
+      -7.868164918054483,
+      -1.2658780906904357,
+      -0.7763311603905129
+     ],
+     "p": {
+      "two-sided": [
+       0.999984981491228,
+       5.779351620605055e-07,
+       0.5363847778637463,
+       0.8518780653863182
+      ],
+      "greater": [
+       0.7778824227133861,
+       0.9999999998938665,
+       0.988164699459473,
+       0.9581693840811378
+      ],
+      "less": [
+       0.8207267733021871,
+       2.8896787018783954e-07,
+       0.27591098226719235,
+       0.47904556276550536
+      ]
+     },
+     "critical": {
+      "two-sided": {
+       "0.9": 2.3038086004633826,
+       "0.95": 2.651029589572607,
+       "0.99": 3.3953848690599537
+      },
+      "one-sided": {
+       "0.9": 1.9272700301778363,
+       "0.95": 2.304427589196381,
+       "0.99": 3.0821504716986476
+      }
+     }
+    },
+    "two-sided": {
+     "noec": 1,
+     "loec": 2,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": [
+      4,
+      8
+     ]
+    },
+    "decrease": {
+     "noec": 1,
+     "loec": 2,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": [
+      4,
+      8
+     ]
+    },
+    "increase": {
+     "noec": 8,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    }
+   },
+   "jtNormal": {
+    "two-sided": {
+     "noec": 8,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 8,
+       "groups": 5,
+       "statistic": 112.0,
+       "p": 0.534258278219364,
+       "significant": false,
+       "z": -0.6215188768538846
+      }
+     ]
+    },
+    "decrease": {
+     "noec": 8,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 8,
+       "groups": 5,
+       "statistic": 112.0,
+       "p": 0.267129139109682,
+       "significant": false,
+       "z": -0.6215188768538846
+      }
+     ]
+    },
+    "increase": {
+     "noec": 8,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 8,
+       "groups": 5,
+       "statistic": 112.0,
+       "p": 0.732870860890318,
+       "significant": false,
+       "z": -0.6215188768538846
+      }
+     ]
+    }
+   }
+  },
+  "growth_rises": {
+   "concentrations": [
+    0,
+    5,
+    50,
+    500
+   ],
+   "groups": [
+    [
+     11.32,
+     7.98,
+     8.76,
+     8.15
+    ],
+    [
+     11.28,
+     11.2,
+     11.29,
+     9.01
+    ],
+    [
+     14.03,
+     14.09,
+     12.61,
+     12.76
+    ],
+    [
+     16.99,
+     17.61,
+     19.02,
+     18.62
+    ]
+   ],
+   "dunnett": {
+    "table": {
+     "n": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "means": [
+      9.0525,
+      10.694999999999999,
+      13.372499999999999,
+      18.06
+     ],
+     "sds": [
+      1.5483189809166156,
+      1.1240551587889267,
+      0.7965916980067852,
+      0.9278290072349904
+     ],
+     "df": 12,
+     "mse": 1.289054166666667,
+     "se": [
+      0.8028244411658962,
+      0.8028244411658962,
+      0.8028244411658962
+     ],
+     "t": [
+      2.0459018382832106,
+      5.38100209521064,
+      11.219763049215242
+     ],
+     "p": {
+      "two-sided": [
+       0.14953298219877809,
+       0.00045233500653596437,
+       2.8698042930930256e-07
+      ],
+      "greater": [
+       0.07506970983216155,
+       0.00022619682319280354,
+       1.4349666732638156e-07
+      ],
+      "less": [
+       0.9967310413576103,
+       0.9999978234928274,
+       0.9999999991841156
+      ]
+     },
+     "critical": {
+      "two-sided": {
+       "0.9": 2.285852302810027,
+       "0.95": 2.6828700628371003,
+       "0.99": 3.5772650456356616
+      },
+      "one-sided": {
+       "0.9": 1.8691144888480518,
+       "0.95": 2.287342054407777,
+       "0.99": 3.193490604610049
+      }
+     }
+    },
+    "two-sided": {
+     "noec": 5,
+     "loec": 50,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    },
+    "decrease": {
+     "noec": 500,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    },
+    "increase": {
+     "noec": 5,
+     "loec": 50,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    }
+   },
+   "jtNormal": {
+    "two-sided": {
+     "noec": 5,
+     "loec": 50,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 500,
+       "groups": 4,
+       "statistic": 92.0,
+       "p": 3.974095891257888e-05,
+       "significant": true,
+       "z": 4.108980522006957
+      },
+      {
+       "highest": 50,
+       "groups": 3,
+       "statistic": 44.0,
+       "p": 0.0034147911781178164,
+       "significant": true,
+       "z": 2.9277002188455996
+      },
+      {
+       "highest": 5,
+       "groups": 2,
+       "statistic": 12.0,
+       "p": 0.24821307898992362,
+       "significant": false,
+       "z": 1.1547005383792517
+      }
+     ]
+    },
+    "decrease": {
+     "noec": 500,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 500,
+       "groups": 4,
+       "statistic": 92.0,
+       "p": 0.9999801295205437,
+       "significant": false,
+       "z": 4.108980522006957
+      }
+     ]
+    },
+    "increase": {
+     "noec": 5,
+     "loec": 50,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 500,
+       "groups": 4,
+       "statistic": 92.0,
+       "p": 1.987047945628944e-05,
+       "significant": true,
+       "z": 4.108980522006957
+      },
+      {
+       "highest": 50,
+       "groups": 3,
+       "statistic": 44.0,
+       "p": 0.0017073955890589082,
+       "significant": true,
+       "z": 2.9277002188455996
+      },
+      {
+       "highest": 5,
+       "groups": 2,
+       "statistic": 12.0,
+       "p": 0.12410653949496181,
+       "significant": false,
+       "z": 1.1547005383792517
+      }
+     ]
+    }
+   }
+  },
+  "one_concentration": {
+   "concentrations": [
+    0,
+    10
+   ],
+   "groups": [
+    [
+     55.55,
+     56.94,
+     47.86,
+     52.57,
+     47.3
+    ],
+    [
+     41.56,
+     38.46,
+     42.26,
+     32.81
+    ]
+   ],
+   "dunnett": {
+    "table": {
+     "n": [
+      5,
+      4
+     ],
+     "means": [
+      52.044,
+      38.7725
+     ],
+     "sds": [
+      4.374669130345745,
+      4.304334056119095
+     ],
+     "df": 7,
+     "mse": 18.876113571428565,
+     "se": [
+      2.914489853669567
+     ],
+     "t": [
+      -4.553627106743966
+     ],
+     "p": {
+      "two-sided": [
+       0.0026247389958072853
+      ],
+      "greater": [
+       0.9986876305020916
+      ],
+      "less": [
+       0.0013123694978989242
+      ]
+     },
+     "critical": {
+      "two-sided": {
+       "0.9": 1.89457860508994,
+       "0.95": 2.3646242515926494,
+       "0.99": 3.4994832973497214
+      },
+      "one-sided": {
+       "0.9": 1.4149239276504457,
+       "0.95": 1.8945786050898754,
+       "0.99": 2.9979515668678167
+      }
+     }
+    },
+    "two-sided": {
+     "noec": null,
+     "loec": 10,
+     "status": "below_lowest_tested_concentration",
+     "notSignificantAboveLoec": []
+    },
+    "decrease": {
+     "noec": null,
+     "loec": 10,
+     "status": "below_lowest_tested_concentration",
+     "notSignificantAboveLoec": []
+    },
+    "increase": {
+     "noec": 10,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    }
+   },
+   "jtNormal": {
+    "two-sided": {
+     "noec": null,
+     "loec": 10,
+     "status": "below_lowest_tested_concentration",
+     "steps": [
+      {
+       "highest": 10,
+       "groups": 2,
+       "statistic": 0.0,
+       "p": 0.014305878435429648,
+       "significant": true,
+       "z": -2.449489742783178
+      }
+     ]
+    },
+    "decrease": {
+     "noec": null,
+     "loec": 10,
+     "status": "below_lowest_tested_concentration",
+     "steps": [
+      {
+       "highest": 10,
+       "groups": 2,
+       "statistic": 0.0,
+       "p": 0.007152939217714824,
+       "significant": true,
+       "z": -2.449489742783178
+      }
+     ]
+    },
+    "increase": {
+     "noec": 10,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 10,
+       "groups": 2,
+       "statistic": 0.0,
+       "p": 0.9928470607822851,
+       "significant": false,
+       "z": -2.449489742783178
+      }
+     ]
+    }
+   }
+  },
+  "counts_with_ties": {
+   "concentrations": [
+    0,
+    1,
+    2,
+    4,
+    8
+   ],
+   "groups": [
+    [
+     12,
+     14,
+     13,
+     12,
+     15
+    ],
+    [
+     13,
+     12,
+     14,
+     12
+    ],
+    [
+     11,
+     12,
+     10,
+     12
+    ],
+    [
+     8,
+     9,
+     7,
+     9
+    ],
+    [
+     4,
+     6,
+     5,
+     5
+    ]
+   ],
+   "dunnett": {
+    "table": {
+     "n": [
+      5,
+      4,
+      4,
+      4,
+      4
+     ],
+     "means": [
+      13.2,
+      12.75,
+      11.25,
+      8.25,
+      5.0
+     ],
+     "sds": [
+      1.3038404810405297,
+      0.9574271077563381,
+      0.9574271077563381,
+      0.9574271077563381,
+      0.816496580927726
+     ],
+     "df": 16,
+     "mse": 1.065625,
+     "se": [
+      0.692481949223227,
+      0.692481949223227,
+      0.692481949223227,
+      0.692481949223227
+     ],
+     "t": [
+      -0.6498364332886578,
+      -2.815957877584187,
+      -7.148200766175246,
+      -11.841463895482226
+     ],
+     "p": {
+      "two-sided": [
+       0.9192634060967942,
+       0.041800591524907005,
+       8.798399053211448e-06,
+       9.621527463643531e-09
+      ],
+      "greater": [
+       0.9519796702869953,
+       0.9999056059989212,
+       0.9999999978602889,
+       0.9999999999986572
+      ],
+      "less": [
+       0.5555676554781226,
+       0.02092523148281422,
+       4.399317611092357e-06,
+       4.810812637146e-09
+      ]
+     },
+     "critical": {
+      "two-sided": {
+       "0.9": 2.3608487830505154,
+       "0.95": 2.7247683724568517,
+       "0.99": 3.52188958981169
+      },
+      "one-sided": {
+       "0.9": 1.9732373507398642,
+       "0.95": 2.362436349776479,
+       "0.99": 3.1837484839237877
+      }
+     }
+    },
+    "two-sided": {
+     "noec": 1,
+     "loec": 2,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    },
+    "decrease": {
+     "noec": 1,
+     "loec": 2,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    },
+    "increase": {
+     "noec": 8,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    }
+   },
+   "jtNormal": {
+    "two-sided": {
+     "noec": 1,
+     "loec": 2,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 8,
+       "groups": 5,
+       "statistic": 12.0,
+       "p": 1.8618032364778051e-06,
+       "significant": true,
+       "z": -4.767873820052359
+      },
+      {
+       "highest": 4,
+       "groups": 4,
+       "statistic": 12.0,
+       "p": 0.00022823591319809302,
+       "significant": true,
+       "z": -3.685520272110963
+      },
+      {
+       "highest": 2,
+       "groups": 3,
+       "statistic": 12.0,
+       "p": 0.027217698116163643,
+       "significant": true,
+       "z": -2.2083813879678207
+      },
+      {
+       "highest": 1,
+       "groups": 2,
+       "statistic": 8.0,
+       "p": 0.6055766163353464,
+       "significant": false,
+       "z": -0.5163977794943222
+      }
+     ]
+    },
+    "decrease": {
+     "noec": 1,
+     "loec": 2,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 8,
+       "groups": 5,
+       "statistic": 12.0,
+       "p": 9.309016182389026e-07,
+       "significant": true,
+       "z": -4.767873820052359
+      },
+      {
+       "highest": 4,
+       "groups": 4,
+       "statistic": 12.0,
+       "p": 0.00011411795659904651,
+       "significant": true,
+       "z": -3.685520272110963
+      },
+      {
+       "highest": 2,
+       "groups": 3,
+       "statistic": 12.0,
+       "p": 0.013608849058081822,
+       "significant": true,
+       "z": -2.2083813879678207
+      },
+      {
+       "highest": 1,
+       "groups": 2,
+       "statistic": 8.0,
+       "p": 0.3027883081676732,
+       "significant": false,
+       "z": -0.5163977794943222
+      }
+     ]
+    },
+    "increase": {
+     "noec": 8,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 8,
+       "groups": 5,
+       "statistic": 12.0,
+       "p": 0.9999990690983818,
+       "significant": false,
+       "z": -4.767873820052359
+      }
+     ]
+    }
+   },
+   "permutation": {
+    "3": {
+     "statistic": 12.0,
+     "arrangements": 90090,
+     "pLess": 0.014874014874014874,
+     "pGreater": 0.9917304917304918,
+     "p": 0.029748029748029748
+    },
+    "2": {
+     "statistic": 8.0,
+     "arrangements": 126,
+     "pLess": 0.40476190476190477,
+     "pGreater": 0.7857142857142857,
+     "p": 0.8095238095238095
+    }
+   }
+  },
+  "small_exact": {
+   "concentrations": [
+    0,
+    1,
+    10,
+    100
+   ],
+   "groups": [
+    [
+     30.94,
+     32.462,
+     34.869
+    ],
+    [
+     32.627,
+     30.093,
+     29.083
+    ],
+    [
+     21.307,
+     23.502,
+     24.832
+    ],
+    [
+     17.806,
+     22.308
+    ]
+   ],
+   "dunnett": {
+    "table": {
+     "n": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "means": [
+      32.757,
+      30.601,
+      23.213666666666665,
+      20.057000000000002
+     ],
+     "sds": [
+      1.9810424023730526,
+      1.825796264647293,
+      1.780100652584942,
+      3.183394728901836
+     ],
+     "df": 7,
+     "mse": 4.4268058095238105,
+     "se": [
+      1.7179068289682864,
+      1.7179068289682864,
+      1.9206782242920968
+     ],
+     "t": [
+      -1.2550156758471096,
+      -5.555210080318918,
+      -6.6122476109608765
+     ],
+     "p": {
+      "two-sided": [
+       0.5013349546543728,
+       0.0022124784717422186,
+       0.0007843354044154704
+      ],
+      "greater": [
+       0.9764860668433185,
+       0.9999773307831811,
+       0.9999925665472239
+      ],
+      "less": [
+       0.26175012010540544,
+       0.0011091849340802984,
+       0.00039308265047555135
+      ]
+     },
+     "critical": {
+      "two-sided": {
+       "0.9": 2.48213846445893,
+       "0.95": 2.9825972084511534,
+       "0.99": 4.220139034244373
+      },
+      "one-sided": {
+       "0.9": 1.9918695517866447,
+       "0.95": 2.4885177578625126,
+       "0.99": 3.6724043490491263
+      }
+     }
+    },
+    "two-sided": {
+     "noec": 1,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    },
+    "decrease": {
+     "noec": 1,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "notSignificantAboveLoec": []
+    },
+    "increase": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration"
+    }
+   },
+   "jtNormal": {
+    "two-sided": {
+     "noec": 1,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 3.0,
+       "p": 0.0016162222150599857,
+       "significant": true,
+       "z": -3.1529631254723287
+      },
+      {
+       "highest": 10,
+       "groups": 3,
+       "statistic": 2.0,
+       "p": 0.010601843568486579,
+       "significant": true,
+       "z": -2.5555555555555554
+      },
+      {
+       "highest": 1,
+       "groups": 2,
+       "statistic": 2.0,
+       "p": 0.27523352407483426,
+       "significant": false,
+       "z": -1.091089451179962
+      }
+     ]
+    },
+    "decrease": {
+     "noec": 1,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 3.0,
+       "p": 0.0008081111075299929,
+       "significant": true,
+       "z": -3.1529631254723287
+      },
+      {
+       "highest": 10,
+       "groups": 3,
+       "statistic": 2.0,
+       "p": 0.005300921784243289,
+       "significant": true,
+       "z": -2.5555555555555554
+      },
+      {
+       "highest": 1,
+       "groups": 2,
+       "statistic": 2.0,
+       "p": 0.13761676203741713,
+       "significant": false,
+       "z": -1.091089451179962
+      }
+     ]
+    },
+    "increase": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 3.0,
+       "p": 0.99919188889247,
+       "significant": false,
+       "z": -3.1529631254723287
+      }
+     ]
+    }
+   },
+   "jtExact": {
+    "two-sided": {
+     "noec": 1,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 3.0,
+       "p": 0.0007359307359307359,
+       "significant": true
+      },
+      {
+       "highest": 10,
+       "groups": 3,
+       "statistic": 2.0,
+       "p": 0.009523809523809525,
+       "significant": true
+      },
+      {
+       "highest": 1,
+       "groups": 2,
+       "statistic": 2.0,
+       "p": 0.4,
+       "significant": false
+      }
+     ]
+    },
+    "decrease": {
+     "noec": 1,
+     "loec": 10,
+     "status": "between_tested_concentrations",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 3.0,
+       "p": 0.00036796536796536797,
+       "significant": true
+      },
+      {
+       "highest": 10,
+       "groups": 3,
+       "statistic": 2.0,
+       "p": 0.004761904761904762,
+       "significant": true
+      },
+      {
+       "highest": 1,
+       "groups": 2,
+       "statistic": 2.0,
+       "p": 0.2,
+       "significant": false
+      }
+     ]
+    },
+    "increase": {
+     "noec": 100,
+     "loec": null,
+     "status": "no_effect_at_any_tested_concentration",
+     "steps": [
+      {
+       "highest": 100,
+       "groups": 4,
+       "statistic": 3.0,
+       "p": 0.9998593073593074,
+       "significant": false
+      }
+     ]
+    }
+   }
+  }
+ },
+ "nested": {
+  "concentrations": [
+   0,
+   1,
+   10,
+   100
+  ],
+  "values": [
+   [
+    50.33,
+    50.54,
+    50.54,
+    50.75,
+    49.33,
+    48.85,
+    48.71,
+    49.09,
+    48.43,
+    48.83,
+    49.13,
+    48.3,
+    49.47,
+    50.24,
+    50.3,
+    48.7,
+    49.75,
+    50.06
+   ],
+   [
+    52.69,
+    50.22,
+    50.9,
+    50.0,
+    50.39,
+    49.02,
+    45.05,
+    44.03,
+    43.43,
+    44.16,
+    45.71,
+    45.53,
+    55.6,
+    54.31,
+    53.17,
+    55.0,
+    54.66,
+    55.29
+   ],
+   [
+    46.37,
+    45.8,
+    45.96,
+    47.22,
+    45.9,
+    47.16,
+    46.84,
+    47.08,
+    47.18,
+    46.34,
+    46.67,
+    45.51,
+    51.1,
+    51.1,
+    50.29,
+    50.59,
+    50.63,
+    48.66
+   ],
+   [
+    46.05,
+    47.05,
+    46.56,
+    46.55,
+    45.54,
+    46.19,
+    42.32,
+    43.14,
+    41.94,
+    41.0,
+    44.3,
+    41.35,
+    42.69,
+    41.83,
+    45.01,
+    43.5,
+    44.76,
+    43.88
+   ]
+  ],
+  "vessels": [
+   [
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v3",
+    "v3",
+    "v3",
+    "v3",
+    "v3",
+    "v3"
+   ],
+   [
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v3",
+    "v3",
+    "v3",
+    "v3",
+    "v3",
+    "v3"
+   ],
+   [
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v3",
+    "v3",
+    "v3",
+    "v3",
+    "v3",
+    "v3"
+   ],
+   [
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v1",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v2",
+    "v3",
+    "v3",
+    "v3",
+    "v3",
+    "v3",
+    "v3"
+   ]
+  ],
+  "vesselMeans": [
+   [
+    50.05666666666667,
+    48.748333333333335,
+    49.75333333333333
+   ],
+   [
+    50.53666666666666,
+    44.651666666666664,
+    54.671666666666674
+   ],
+   [
+    46.401666666666664,
+    46.60333333333333,
+    50.395
+   ],
+   [
+    46.32333333333332,
+    42.34166666666666,
+    43.61166666666667
+   ]
+  ],
+  "byVessel": {
+   "table": {
+    "n": [
+     3,
+     3,
+     3,
+     3
+    ],
+    "means": [
+     49.519444444444446,
+     49.95333333333334,
+     47.800000000000004,
+     44.092222222222226
+    ],
+    "sds": [
+     0.6848080293316062,
+     5.035405478542257,
+     2.2495968774674107,
+     2.0338676438236036
+    ],
+    "df": 8,
+    "mse": 8.755393518518531,
+    "se": [
+     2.415973719299464,
+     2.415973719299464,
+     2.415973719299464
+    ],
+    "t": [
+     0.1795917254491928,
+     -0.7116983230028726,
+     -2.246391249568682
+    ],
+    "p": {
+     "two-sided": [
+      0.9956094037057509,
+      0.8196834864170099,
+      0.1278151942342448
+     ],
+     "greater": [
+      0.682536775187748,
+      0.9250483064943572,
+      0.9969044562602787
+     ],
+     "less": [
+      0.8086708466515542,
+      0.4567881773156657,
+      0.06433831603789919
+     ]
+    },
+    "critical": {
+     "two-sided": {
+      "0.9": 2.4127302243197866,
+      "0.95": 2.879661505119645,
+      "0.99": 4.002256191073806
+     },
+     "one-sided": {
+      "0.9": 1.9443023157671537,
+      "0.95": 2.416455206887487,
+      "0.99": 3.5092742706496787
+     }
+    }
+   },
+   "two-sided": {
+    "noec": 100,
+    "loec": null,
+    "status": "no_effect_at_any_tested_concentration"
+   },
+   "decrease": {
+    "noec": 100,
+    "loec": null,
+    "status": "no_effect_at_any_tested_concentration"
+   },
+   "increase": {
+    "noec": 100,
+    "loec": null,
+    "status": "no_effect_at_any_tested_concentration"
+   }
+  },
+  "byOrganismWrong": {
+   "table": {
+    "n": [
+     18,
+     18,
+     18,
+     18
+    ],
+    "means": [
+     49.51944444444444,
+     49.95333333333333,
+     47.79999999999999,
+     44.09222222222222
+    ],
+    "sds": [
+     0.8053751206533014,
+     4.336245326248478,
+     2.0113823165995606,
+     1.9670956660714602
+    ],
+    "df": 68,
+    "mse": 6.8416941993464055,
+    "se": [
+     0.8718877475752385,
+     0.8718877475752385,
+     0.8718877475752385
+    ],
+    "t": [
+     0.497643062533635,
+     -1.972093826557726,
+     -6.224679997299634
+    ],
+    "p": {
+     "two-sided": [
+      0.9256704878300149,
+      0.13063228550502215,
+      1.0242347669997542e-07
+     ],
+     "greater": [
+      0.5432941042452559,
+      0.9981223348848222,
+      0.9999999999960407
+     ],
+     "less": [
+      0.893044436590924,
+      0.06534828108145496,
+      5.121173907163268e-08
+     ]
+    },
+    "critical": {
+     "two-sided": {
+      "0.9": 2.0988004891312655,
+      "0.95": 2.402627029701022,
+      "0.99": 3.016348111573665
+     },
+     "one-sided": {
+      "0.9": 1.7561110343044406,
+      "0.95": 2.098920369531587,
+      "0.99": 2.7642945536445422
+     }
+    }
+   },
+   "two-sided": {
+    "noec": 10,
+    "loec": 100,
+    "status": "between_tested_concentrations",
+    "notSignificantAboveLoec": []
+   },
+   "decrease": {
+    "noec": 10,
+    "loec": 100,
+    "status": "between_tested_concentrations",
+    "notSignificantAboveLoec": []
+   },
+   "increase": {
+    "noec": 100,
+    "loec": null,
+    "status": "no_effect_at_any_tested_concentration"
+   }
+  },
+  "jtNormalByVessel": {
+   "two-sided": {
+    "noec": 10,
+    "loec": 100,
+    "status": "between_tested_concentrations",
+    "steps": [
+     {
+      "highest": 100,
+      "groups": 4,
+      "statistic": 13.0,
+      "p": 0.04660488845237353,
+      "significant": true,
+      "z": -1.9898733526523642
+     },
+     {
+      "highest": 10,
+      "groups": 3,
+      "statistic": 12.0,
+      "p": 0.7388826803635273,
+      "significant": false,
+      "z": -0.3333333333333333
+     }
+    ]
+   },
+   "decrease": {
+    "noec": 10,
+    "loec": 100,
+    "status": "between_tested_concentrations",
+    "steps": [
+     {
+      "highest": 100,
+      "groups": 4,
+      "statistic": 13.0,
+      "p": 0.023302444226186766,
+      "significant": true,
+      "z": -1.9898733526523642
+     },
+     {
+      "highest": 10,
+      "groups": 3,
+      "statistic": 12.0,
+      "p": 0.36944134018176367,
+      "significant": false,
+      "z": -0.3333333333333333
+     }
+    ]
+   },
+   "increase": {
+    "noec": 100,
+    "loec": null,
+    "status": "no_effect_at_any_tested_concentration",
+    "steps": [
+     {
+      "highest": 100,
+      "groups": 4,
+      "statistic": 13.0,
+      "p": 0.9766975557738132,
+      "significant": false,
+      "z": -1.9898733526523642
+     }
+    ]
+   }
+  }
+ }
+}

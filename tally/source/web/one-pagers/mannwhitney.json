@@ -1,0 +1,183 @@
+{
+ "id": "mannwhitney",
+ "test": "Mann-Whitney test",
+ "family": "nonparametric",
+ "for": "Do values in one group tend to be larger than in the other? Gives the probability that a value from group 1 is larger than one from group 2.",
+ "plain": "Lines up every value from both groups from smallest to largest and asks whether one group's values sit further along the queue. It uses only the order, so odd shapes and extreme values matter little.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "ordered",
+   "title": "Values that can be put in order",
+   "plain": "You can say which of two values is larger, even if the gaps between values are not equal (scores, ratings, counts, measurements)."
+  },
+  {
+   "id": "same-shape",
+   "title": "Similar shapes, if you want to compare medians",
+   "plain": "The test tells you whether one group tends to have larger values. To describe that as 'a difference in medians', the groups must have similar shapes."
+  },
+  {
+   "id": "min-p",
+   "title": "Enough individuals for a small p value",
+   "plain": "Rank tests count arrangements, so with few individuals there are few arrangements, and the p value cannot go below a floor whatever the data. With 3 against 3, Mann-Whitney's smallest possible p is 0.1."
+  }
+ ],
+ "notFor": "Not for the same units measured twice or for three or more groups. When the groups have different shapes it compares more than their middles, so do not read it as a test of medians alone.",
+ "example": {
+  "title": "Going to a game in the cold: paid for or free ticket",
+  "question": "Do people who paid for a ticket rate going to a freezing game differently from people given it free? (1 stay at home, 9 go)",
+  "source": "Klein et al., Social Psychology 45:142 (2014), Many Labs 1, OSF wx7ck. Data CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Every 150th participant with an answer, the first 40; each was assigned at random to the paid or the free condition.",
+  "dataSha": "8eba91913e9666e298a008a080c418be7492caff857e003405271cde99120b86"
+ },
+ "result": {
+  "words": "Rating of going to the game was higher in the paid group than in the free group (medians, paid 9, free 8; Hodges-Lehmann estimate of the difference, free minus paid: 0, 95% CI −2 to 0; P = 0.046). Mann-Whitney U was 131.5.",
+  "head": [
+   "Ticket",
+   "People",
+   "Rating of going to the game, median"
+  ],
+  "rows": [
+   [
+    "paid",
+    "17",
+    "9"
+   ],
+   [
+    "free",
+    "23",
+    "8"
+   ],
+   [
+    "Mann-Whitney test, pair of tickets",
+    "P"
+   ],
+   [
+    "paid and free",
+    "0.046"
+   ],
+   [
+    "Pair of tickets",
+    "Rating of going to the game, typical difference (95% CI)"
+   ],
+   [
+    "free against paid",
+    "0 (−2 to 0)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "mann_whitney",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "paid",
+     "n": 17,
+     "mean": 8.352941176470589,
+     "sd": 1.3666188418222287,
+     "median": 9
+    },
+    {
+     "name": "free",
+     "n": 23,
+     "mean": 6.826086956521739,
+     "sd": 2.741137353744767,
+     "median": 8
+    }
+   ],
+   "effect": {
+    "kind": "shift",
+    "estimate": 0,
+    "ci": [
+     -2,
+     0
+    ],
+    "level": 0.95,
+    "achievedLevel": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "hodges_lehmann_normal"
+   },
+   "superiority": {
+    "estimate": 0.33631713554987214,
+    "of": [
+     1,
+     0
+    ],
+    "ties": "count_half",
+    "ci": [
+     0.19306411945064186,
+     0.5253227616106257
+    ],
+    "level": 0.95,
+    "method": "newcombe_5_bm",
+    "validation": "interval_validated_by_simulation_only"
+   },
+   "test": {
+    "statistic": "U",
+    "value": 131.5,
+    "method": "exact",
+    "ties": true,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.046319714083896506,
+    "shown": "0.046",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "smallest_possible_p",
+     "statistic": "p_min_two_sided_no_ties",
+     "value": 2.2539686493787758e-11,
+     "threshold": 0.05,
+     "outcome": "can_reach_alpha",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     17,
+     23
+    ],
+    "total": 40
+   },
+   "meanDifference": {
+    "estimate": -1.5268542199488495,
+    "ci": [
+     -2.8696003104602363,
+     -0.1841081294374627
+    ],
+    "level": 0.95,
+    "method": "welch_t"
+   },
+   "sensitivity": {
+    "id": null,
+    "reason": "counts_only"
+   },
+   "units": {
+    "stated": true,
+    "n": 40,
+    "rows": 40
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "Paid and free were compared with the Mann-Whitney U test (exact P value, two-sided, α = 0.05).",
+  "results": "Rating of going to the game was higher in the paid group than in the free group (medians, paid 9, free 8; Hodges-Lehmann estimate of the difference, free minus paid: 0, 95% CI −2 to 0; P = 0.046). Mann-Whitney U was 131.5."
+ },
+ "figure": {
+  "file": "mannwhitney.svg",
+  "legend": "Rating of the game by ticket type. Each dot is one person (n = 17 to 23 people per ticket type). Line in the box: median. Box: quartiles. Whiskers: the furthest values within 1.5 times the height of the box.",
+  "svgSha": "f6c621c8762c0780fe0a342a77cb6c0e77220760b617867cd17f84842c4552c3"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

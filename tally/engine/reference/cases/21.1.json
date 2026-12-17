@@ -1,0 +1,40 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"21.1","name":"Mann-Kendall (Hamed-Rao, Yue-Wang)"},
+ "cases": [
+  {"id":"mk.exact.15","method":"mannKendall","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/6/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R function cor.test","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/6"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0000100560004248074,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"mk.ties.30","method":"mannKendall","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/7/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R function cor.test","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/7"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.726534336929546,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"z","value":-0.349739326594142,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"mk.normal.70","method":"mannKendall","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/8/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R function cor.test","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/8"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":4.35489480737265e-18,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"z","value":-8.66911564544538,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"mk.ties.11","method":"mannKendall","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/12/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/12"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.pLess","value":0.999613395863396,"tolerance":{"abs":1e-12}},
+    {"name":"test.pGreater","value":0.000838143338143338,"tolerance":{"abs":1e-12}},
+    {"name":"test.p","value":0.00167628667628668,"tolerance":{"abs":1e-12}},
+    {"name":"test.p (2)","value":0.00167628667628668,"tolerance":{"abs":0.001248499920621354}}
+   ]},
+  {"id":"mk.ties.11.cor","method":"mannKendall","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/13/args"},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"R function cor.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/13"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB","value":0.72463156782665,"tolerance":{"abs":1e-10}},
+    {"name":"z","value":3.01044207821312,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"mk.ties.10","method":"mannKendall","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/14/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/14"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.pLess","value":0.999900793650794,"tolerance":{"abs":1e-12}},
+    {"name":"test.pGreater","value":0.000337301587301587,"tolerance":{"abs":1e-12}},
+    {"name":"test.p","value":0.000674603174603175,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"mk.ties.10.cor","method":"mannKendall","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/15/args"},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"R function cor.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/15"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"tauB","value":0.822206416791346,"tolerance":{"abs":1e-10}},
+    {"name":"z","value":3.14778833922667,"tolerance":{"abs":1e-10}}
+   ]}
+ ]}

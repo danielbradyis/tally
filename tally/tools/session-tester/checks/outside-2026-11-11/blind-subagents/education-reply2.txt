@@ -1,0 +1,13 @@
+Choice: agree, classes were randomised so the class is the unit; one sex-balanced value per class then Welch's t (4 v 4) is the cluster-level analysis I named as equivalent to my mixed model, and it removes the sex difference exactly here.
+1. agree; side A 4 holders, side B 4 holders (holder values A: 55.125, 58.975, 50.925, 64.900; B: 70.375, 59.550, 58.550, 68.275); pandas groupby(side, holder, sex).mean() then groupby(side, holder).mean()
+2. agree; side A 4, side B 4; len() of the holder values per side
+3. agree; side A 57.48125, side B 64.1875; numpy mean of holder values
+4. agree; side A 5.938728, side B 6.007790; numpy std(ddof=1) of holder values
+5. agree; 6.70625; mean B minus mean A
+6. agree; -3.629357, 17.041857; scipy.stats.ttest_ind(B, A, equal_var=False).confidence_interval(0.95)
+7. agree; 1.587728; scipy.stats.ttest_ind(B, A, equal_var=False), two-sided
+8. agree; 5.999198; same call, .df (Welch-Satterthwaite)
+9. agree; 0.163453; same call, .pvalue, two-sided
+Power: agree for P1 to P7. Own simulation, 20,000 runs per figure, own NumPy generator (not Tally's sfc32), same design: 4 v 4 holders of 3 (sex layout F,M,F / M,F,M as in the dataset), mean 60, SD 15 split into sex share 0.2 (male minus female = 2*sqrt(0.2*225) = 13.4), then holder share 0.25 of the rest, residual the remainder, values rounded to 1 dp, analysed as above (mean of sex means per holder, Welch, p < 0.05 two-sided). P1 13.9% (Tally 14.5); P2 4.0% (Tally 4.6; Tally's lies within 2.1 points of 5%: yes); P3 SD 11.25: 22.8% (22.4), SD 22.5: 8.3% (9.3); P4 0.05: 17.3% (17.5), 0.6: 11.1% (12.7); P5 0: 12.1% (12.8), 0.4: 17.8% (17.7); P6 +2: 4.7 (4.8), +4: 6.5 (6.7), +6: 9.8 (10.3), +8: 13.9 (14.5), +10: 19.8 (20.0), +12: 26.7 (28.9), +16: 44.5 (46.5), +24: 78.1 (80.4); P7 about +24.6 (Tally +23.9), same probit interpolation between +16 and +24. Every difference is within 3 x sqrt(SE1^2 + SE2^2) (e.g. +24: diff 2.3 vs allowance 3.9; P4 0.6: 1.6 vs 3.2; P6 +12: 2.2 vs 4.4). Formula check: noncentral t (statsmodels TTestIndPower, d = 8 / 9.779, n = 4 per side, holder-value SD sqrt(45 + 135 x 0.375)) gives 16.5% for P1 (Student df 6, so slightly above Welch).
+Largest difference found: power at +24 (P6): 78.1% v 80.4%, 2.3 points, within Monte Carlo allowance (3.9); for results 1 to 9 the largest difference is below 1e-5 relative (all match to 6 significant figures).
+Verdict: pass

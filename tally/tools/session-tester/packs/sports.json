@@ -1,0 +1,183 @@
+{
+  "format": 1,
+  "version": 1,
+  "id": "sports",
+  "name": "Sports science",
+  "field": "Sport and exercise",
+  "words": {
+    "falls_ill": "is injured or ill",
+    "subject": "player",
+    "subjects": "players",
+    "holder": "team",
+    "holders": "teams",
+    "place": "testing site",
+    "places": "testing sites",
+    "line": "Sport and level",
+    "line_examples": "youth football, club runners",
+    "live": "take part",
+    "live_done": "took part",
+    "alone": "on their own",
+    "together": "in teams",
+    "sample_eg": "blood or saliva",
+    "same_conditions": "training times, coach and facilities",
+    "pick_bias": "the fittest-looking players"
+  },
+  "features": {
+    "sexes": true,
+    "sexes_apart": false,
+    "housing": "choice",
+    "social": false,
+    "origin": false,
+    "age": true,
+    "reuse": false,
+    "crossover": true,
+    "endpoint": false,
+    "consent": true,
+    "length": true
+  },
+  "source_options": [
+    {
+      "id": "one",
+      "label": "From one club or squad"
+    },
+    {
+      "id": "several",
+      "label": "From several clubs"
+    },
+    {
+      "id": "open",
+      "label": "Anyone who signs up"
+    },
+    {
+      "id": "nd",
+      "label": "Not decided yet"
+    }
+  ],
+  "measures": [
+    {
+      "id": "jump",
+      "label": "Jump height",
+      "kind": "number",
+      "unit": "cm"
+    },
+    {
+      "id": "sprint",
+      "label": "Sprint time",
+      "kind": "number",
+      "unit": "s"
+    },
+    {
+      "id": "power",
+      "label": "Power",
+      "kind": "number",
+      "unit": "W"
+    },
+    {
+      "id": "tte",
+      "label": "Time to exhaustion",
+      "kind": "number",
+      "unit": "s"
+    },
+    {
+      "id": "rpe",
+      "label": "How hard it felt",
+      "kind": "score"
+    },
+    {
+      "id": "skill",
+      "label": "A skill score", "noun": "skill score",
+      "kind": "ask"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "prog",
+      "label": "A training programme",
+      "reach": true,
+      "usual": [
+        "Their usual training",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "supp",
+      "label": "A drink, food or supplement",
+      "usual": [
+        "A placebo that looks and tastes the same",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "kit",
+      "label": "A change of equipment or kit",
+      "usual": [
+        "Their usual kit",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "age_units": [
+    "years"
+  ],
+  "length_units": [
+    "days",
+    "weeks",
+    "months"
+  ],
+  "overrides": {
+    "o_together": {
+      "text": "Will the {subjects} train on their own or in {holders}?",
+      "text_done": "Did the {subjects} train on their own or in {holders}?",
+      "options": {
+        "alone": "On their own",
+        "together": "In {holders}"
+      }
+    },
+    "o_reach": {
+      "text": "Does {given} reach a whole {holder} together, or each {subject} separately?",
+      "options": {
+        "shared": "A whole {holder} together",
+        "each": "Each {subject} separately"
+      }
+    },
+    "o_differs": {
+      "text": "Will you give some of the {subjects} something, to see what it does?",
+      "text_done": "Did you give some of the {subjects} something, to see what it does?",
+      "options": {
+        "no": "No, I will measure them as they are"
+      },
+      "options_done": {
+        "no": "No, I measured them as they are"
+      }
+    },
+    "s_holders": {
+      "text": "At most, how many {holders} could take part?"
+    },
+    "s_place": {
+      "text": "How many {places} will the {subjects} be tested at?",
+      "options": {
+        "own": "{Given} needs a {place} of its own"
+      }
+    },
+    "s_start": {
+      "text": "Will all the {subjects} start in the same week?",
+      "options": {
+        "same": "Yes, the same week",
+        "several": "No, spread over longer"
+      }
+    }
+  },
+  "default_per_holder": 12,
+  "large_n": 200,
+  "holder_diff_options": [
+    {"id": "none", "label": "Nothing"},
+    {"id": "coach", "label": "Coach"},
+    {"id": "times", "label": "Training times"},
+    {"id": "facilities", "label": "Facilities"},
+    {"id": "place", "label": "Testing site"}
+  ]
+}

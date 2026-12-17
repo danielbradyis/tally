@@ -1,0 +1,97 @@
+subject,sex,diet,day,weight_mg
+M-C-1,Male,Control,3,101.8
+M-C-1,Male,Control,6,402.7
+M-C-1,Male,Control,9,1113.4
+M-C-1,Male,Control,12,2396.3
+M-C-2,Male,Control,3,96.6
+M-C-2,Male,Control,6,389.1
+M-C-2,Male,Control,9,1054.4
+M-C-2,Male,Control,12,2341.1
+M-C-3,Male,Control,3,104.7
+M-C-3,Male,Control,6,406.1
+M-C-3,Male,Control,9,1140.4
+M-C-3,Male,Control,12,2436.7
+M-C-4,Male,Control,3,106.5
+M-C-4,Male,Control,6,413.8
+M-C-4,Male,Control,9,1139.0
+M-C-4,Male,Control,12,2466.8
+M-C-5,Male,Control,3,92.7
+M-C-5,Male,Control,6,369.8
+M-C-5,Male,Control,9,1004.5
+M-C-5,Male,Control,12,2190.8
+M-C-6,Male,Control,3,94.6
+M-C-6,Male,Control,6,382.7
+M-C-6,Male,Control,9,1048.8
+M-C-6,Male,Control,12,2287.0
+M-X-1,Male,Compound X,3,110.5
+M-X-1,Male,Compound X,6,447.1
+M-X-1,Male,Compound X,9,1281.5
+M-X-1,Male,Compound X,12,2890.2
+M-X-2,Male,Compound X,3,99.5
+M-X-2,Male,Compound X,6,417.2
+M-X-2,Male,Compound X,9,1169.7
+M-X-2,Male,Compound X,12,2618.6
+M-X-3,Male,Compound X,3,97.7
+M-X-3,Male,Compound X,6,413.6
+M-X-3,Male,Compound X,9,1192.6
+M-X-3,Male,Compound X,12,2607.7
+M-X-4,Male,Compound X,3,97.3
+M-X-4,Male,Compound X,6,408.2
+M-X-4,Male,Compound X,9,1168.6
+M-X-4,Male,Compound X,12,2593.9
+M-X-5,Male,Compound X,3,100.2
+M-X-5,Male,Compound X,6,427.3
+M-X-5,Male,Compound X,9,1219.3
+M-X-5,Male,Compound X,12,2686.0
+M-X-6,Male,Compound X,3,105.1
+M-X-6,Male,Compound X,6,890.0
+M-X-6,Male,Compound X,9,1235.2
+M-X-6,Male,Compound X,12,2801.6
+F-C-1,Female,Control,3,95.9
+F-C-1,Female,Control,6,397.0
+F-C-1,Female,Control,9,1129.7
+F-C-1,Female,Control,12,2474.1
+F-C-2,Female,Control,3,100.8
+F-C-2,Female,Control,6,413.2
+F-C-2,Female,Control,9,1158.4
+F-C-2,Female,Control,12,2636.4
+F-C-3,Female,Control,3,106.1
+F-C-3,Female,Control,6,431.6
+F-C-3,Female,Control,9,1189.6
+F-C-3,Female,Control,12,2672.6
+F-C-4,Female,Control,3,109.2
+F-C-4,Female,Control,6,431.9
+F-C-4,Female,Control,9,1224.6
+F-C-4,Female,Control,12,2682.1
+F-C-5,Female,Control,3,107.8
+F-C-5,Female,Control,6,433.4
+F-C-5,Female,Control,9,1200.5
+F-C-5,Female,Control,12,2740.6
+F-C-6,Female,Control,3,108.0
+F-C-6,Female,Control,6,437.0
+F-C-6,Female,Control,9,1234.4
+F-C-6,Female,Control,12,2747.2
+F-X-1,Female,Compound X,3,105.7
+F-X-1,Female,Compound X,6,449.0
+F-X-1,Female,Compound X,9,1327.1
+F-X-1,Female,Compound X,12,2930.3
+F-X-2,Female,Compound X,3,103.8
+F-X-2,Female,Compound X,6,451.3
+F-X-2,Female,Compound X,9,1279.2
+F-X-2,Female,Compound X,12,2919.7
+F-X-3,Female,Compound X,3,101.0
+F-X-3,Female,Compound X,6,437.4
+F-X-3,Female,Compound X,9,1253.9
+F-X-3,Female,Compound X,12,2844.1
+F-X-4,Female,Compound X,3,106.3
+F-X-4,Female,Compound X,6,433.4
+F-X-4,Female,Compound X,9,1294.2
+F-X-4,Female,Compound X,12,2901.5
+F-X-5,Female,Compound X,3,95.4
+F-X-5,Female,Compound X,6,411.0
+F-X-5,Female,Compound X,9,1215.4
+F-X-5,Female,Compound X,12,2710.1
+F-X-6,Female,Compound X,3,98.2
+F-X-6,Female,Compound X,6,423.4
+F-X-6,Female,Compound X,9,1253.7
+F-X-6,Female,Compound X,12,2745.7

@@ -1,0 +1,48 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "26.6", "name": "Mean and SD from paper summaries"},
+ "cases": [
+  {"id": "median.quartiles.n40", "method": "mean and SD from a median with quartiles (Wan et al. 2014, scenario C2)", "data": {"min": 2, "q1": 5, "median": 7, "q3": 10, "max": 19, "n": 40}, "reference": {"kind": "R", "tool": "R, metafor", "version": "R 4.3.3, metafor 4.4.0", "call": "metafor::conv.fivenum(q1, median, q3, n, method = \"wan\", test = FALSE)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "median.quartiles.n40"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "planning", "args": ["sdFromSummary", {"form": "median_iqr", "q1": 5, "median": 7, "q3": 10, "n": 40}], "read": {"mean": "mean", "SD": "sd"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 7.33333333333333, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "SD", "value": 3.84464950739711, "tolerance": {"rel": 1e-09, "abs": 1e-12}}
+   ]},
+  {"id": "median.range.n40", "method": "mean and SD from a median with the range (Wan et al. 2014, scenario S1; metafor approximates xi(n), Tally uses its exact value: compared at 1%)", "data": {"min": 2, "q1": 5, "median": 7, "q3": 10, "max": 19, "n": 40}, "reference": {"kind": "R", "tool": "R, metafor", "version": "R 4.3.3, metafor 4.4.0", "call": "metafor::conv.fivenum(min, median, max, n, method = \"wan\", test = FALSE)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "median.range.n40"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "planning", "args": ["sdFromSummary", {"form": "median_range", "min": 2, "median": 7, "max": 19, "n": 40}], "read": {"mean": "mean", "SD": "sd"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 8.75, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "SD", "value": 3.94183574608525, "tolerance": {"rel": 0.01, "abs": 1e-12}}
+   ]},
+  {"id": "median.range.quartiles.n40", "method": "mean and SD from the five-number summary (Wan et al. 2014, scenario C3; the range part compared at 1% as above)", "data": {"min": 2, "q1": 5, "median": 7, "q3": 10, "max": 19, "n": 40}, "reference": {"kind": "R", "tool": "R, metafor", "version": "R 4.3.3, metafor 4.4.0", "call": "metafor::conv.fivenum(min, q1, median, q3, max, n, method = \"wan\", test = FALSE)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "median.range.quartiles.n40"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "planning", "args": ["sdFromSummary", {"form": "median_range_iqr", "min": 2, "q1": 5, "median": 7, "q3": 10, "max": 19, "n": 40}], "read": {"mean": "mean", "SD": "sd"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 8.125, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "SD", "value": 3.89324262674118, "tolerance": {"rel": 0.01, "abs": 1e-12}}
+   ]},
+  {"id": "median.quartiles.n9", "method": "mean and SD from a median with quartiles (Wan et al. 2014, scenario C2)", "data": {"min": 11.2, "q1": 14.0, "median": 15.5, "q3": 18.1, "max": 22.4, "n": 9}, "reference": {"kind": "R", "tool": "R, metafor", "version": "R 4.3.3, metafor 4.4.0", "call": "metafor::conv.fivenum(q1, median, q3, n, method = \"wan\", test = FALSE)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "median.quartiles.n9"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "planning", "args": ["sdFromSummary", {"form": "median_iqr", "q1": 14.0, "median": 15.5, "q3": 18.1, "n": 9}], "read": {"mean": "mean", "SD": "sd"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 15.8666666666667, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "SD", "value": 3.58618864184602, "tolerance": {"rel": 1e-09, "abs": 1e-12}}
+   ]},
+  {"id": "median.range.n9", "method": "mean and SD from a median with the range (Wan et al. 2014, scenario S1; metafor approximates xi(n), Tally uses its exact value: compared at 1%)", "data": {"min": 11.2, "q1": 14.0, "median": 15.5, "q3": 18.1, "max": 22.4, "n": 9}, "reference": {"kind": "R", "tool": "R, metafor", "version": "R 4.3.3, metafor 4.4.0", "call": "metafor::conv.fivenum(min, median, max, n, method = \"wan\", test = FALSE)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "median.range.n9"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "planning", "args": ["sdFromSummary", {"form": "median_range", "min": 11.2, "median": 15.5, "max": 22.4, "n": 9}], "read": {"mean": "mean", "SD": "sd"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 16.15, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "SD", "value": 3.74793802683335, "tolerance": {"rel": 0.01, "abs": 1e-12}}
+   ]},
+  {"id": "median.range.quartiles.n9", "method": "mean and SD from the five-number summary (Wan et al. 2014, scenario C3; the range part compared at 1% as above)", "data": {"min": 11.2, "q1": 14.0, "median": 15.5, "q3": 18.1, "max": 22.4, "n": 9}, "reference": {"kind": "R", "tool": "R, metafor", "version": "R 4.3.3, metafor 4.4.0", "call": "metafor::conv.fivenum(min, q1, median, q3, max, n, method = \"wan\", test = FALSE)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "median.range.quartiles.n9"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "planning", "args": ["sdFromSummary", {"form": "median_range_iqr", "min": 11.2, "q1": 14.0, "median": 15.5, "q3": 18.1, "max": 22.4, "n": 9}], "read": {"mean": "mean", "SD": "sd"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 16.1, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "SD", "value": 3.66706333433969, "tolerance": {"rel": 0.01, "abs": 1e-12}}
+   ]},
+  {"id": "median.quartiles.n400", "method": "mean and SD from a median with quartiles (Wan et al. 2014, scenario C2)", "data": {"min": 0.4, "q1": 2.2, "median": 3.1, "q3": 4.4, "max": 9.8, "n": 400}, "reference": {"kind": "R", "tool": "R, metafor", "version": "R 4.3.3, metafor 4.4.0", "call": "metafor::conv.fivenum(q1, median, q3, n, method = \"wan\", test = FALSE)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "median.quartiles.n400"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "planning", "args": ["sdFromSummary", {"form": "median_iqr", "q1": 2.2, "median": 3.1, "q3": 4.4, "n": 400}], "read": {"mean": "mean", "SD": "sd"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 3.23333333333333, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "SD", "value": 1.6368199284647, "tolerance": {"rel": 1e-09, "abs": 1e-12}}
+   ]},
+  {"id": "median.range.n400", "method": "mean and SD from a median with the range (Wan et al. 2014, scenario S1; metafor approximates xi(n), Tally uses its exact value: compared at 1%)", "data": {"min": 0.4, "q1": 2.2, "median": 3.1, "q3": 4.4, "max": 9.8, "n": 400}, "reference": {"kind": "R", "tool": "R, metafor", "version": "R 4.3.3, metafor 4.4.0", "call": "metafor::conv.fivenum(min, median, max, n, method = \"wan\", test = FALSE)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "median.range.n400"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "planning", "args": ["sdFromSummary", {"form": "median_range", "min": 0.4, "median": 3.1, "max": 9.8, "n": 400}], "read": {"mean": "mean", "SD": "sd"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 4.1, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "SD", "value": 1.59033100606834, "tolerance": {"rel": 0.01, "abs": 1e-12}}
+   ]},
+  {"id": "median.range.quartiles.n400", "method": "mean and SD from the five-number summary (Wan et al. 2014, scenario C3; the range part compared at 1% as above)", "data": {"min": 0.4, "q1": 2.2, "median": 3.1, "q3": 4.4, "max": 9.8, "n": 400}, "reference": {"kind": "R", "tool": "R, metafor", "version": "R 4.3.3, metafor 4.4.0", "call": "metafor::conv.fivenum(min, q1, median, q3, max, n, method = \"wan\", test = FALSE)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "median.range.quartiles.n400"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "planning", "args": ["sdFromSummary", {"form": "median_range_iqr", "min": 0.4, "q1": 2.2, "median": 3.1, "q3": 4.4, "max": 9.8, "n": 400}], "read": {"mean": "mean", "SD": "sd"}, "load": true},
+   "expected": [
+    {"name": "mean", "value": 3.7, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "SD", "value": 1.61357546726652, "tolerance": {"rel": 0.01, "abs": 1e-12}}
+   ]}
+ ]}

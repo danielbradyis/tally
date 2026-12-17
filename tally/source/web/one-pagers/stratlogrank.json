@@ -1,0 +1,243 @@
+{
+ "id": "stratlogrank",
+ "test": "Stratified log-rank test",
+ "family": "nonparametric",
+ "for": "Does the time to an event differ between groups, once something known, such as sex, batch or day, is taken into account?",
+ "plain": "Compares the groups' survival batch by batch (or sex by sex), so each batch keeps its own pattern of deaths over time, then adds the batches up into one answer.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "censoring",
+   "title": "Censoring unrelated to the event",
+   "plain": "Individuals whose event you did not see (still alive at the end, lost, removed) must have left for reasons that have nothing to do with how soon the event was coming."
+  },
+  {
+   "id": "proportional-hazards",
+   "title": "Hazard ratios that stay the same over time",
+   "plain": "If one group has the event twice as often early on, it should also have it about twice as often later. If not, one hazard ratio cannot describe the difference."
+  }
+ ],
+ "notFor": "Not when the time is a measurement taken once (use a test of groups), and not when the hazard ratio changes over time or curves cross. It takes into account only what you name and recorded.",
+ "example": {
+  "title": "Lifespan of fruit flies on two diets, females and males apart",
+  "question": "Do flies on a high-sugar diet die sooner than flies on a low-sugar diet, once sex is taken into account?",
+  "source": "Camilleri, Piper, Robker and Dowling, Sex-specific transgenerational effects of diet on offspring life history and physiology; Zenodo 10836193 (Dryad). CC0.",
+  "licence": "CC0",
+  "rows": "Every 5th fly of the file (second-generation flies), 566 flies; every fly was followed until it died, so none is censored. Flies of one vial share conditions, so the P value is optimistic.",
+  "dataSha": "b078bf9aa935f3e9fb533250b57df9b2c615aed6d1ad58983f1ab401cb0dca04"
+ },
+ "result": {
+  "words": "Survival was shorter in the high sugar group than in the low sugar group (median 49 d vs 56 d; log-rank test stratified over 2 strata, χ²(1) = 37.78, P < 0.001). The hazard was higher in the high sugar group than in the low sugar group (hazard ratio 1.76, 95% CI 1.46 to 2.13). In total, 566 flies were analysed.",
+  "head": [
+   "Own diet",
+   "n",
+   "Events",
+   "Censored",
+   "Median age at death (d), 95% CI"
+  ],
+  "rows": [
+   [
+    "low sugar",
+    "284",
+    "284",
+    "0",
+    "56 (53 to 61)"
+   ],
+   [
+    "high sugar",
+    "282",
+    "282",
+    "0",
+    "49 (46 to 51)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "stratlogrank",
+   "scale": "log",
+   "groups": [
+    {
+     "name": "low sugar",
+     "n": 284,
+     "events": 284,
+     "censored": 0,
+     "median": 56,
+     "medianCi": [
+      53,
+      61
+     ],
+     "medianFlatTo": null,
+     "medianReached": true,
+     "at": null,
+     "curve": {}
+    },
+    {
+     "name": "high sugar",
+     "n": 282,
+     "events": 282,
+     "censored": 0,
+     "median": 49,
+     "medianCi": [
+      46,
+      51
+     ],
+     "medianFlatTo": null,
+     "medianReached": true,
+     "at": null,
+     "curve": {}
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     284,
+     282
+    ],
+    "total": 566,
+    "events": [
+     284,
+     282
+    ],
+    "strata": 2,
+    "clusters": null
+   },
+   "level": 0.95,
+   "curveVariance": "greenwood",
+   "effect": {
+    "kind": "ratio",
+    "measure": "hazard_ratio",
+    "estimate": 1.7608976218042791,
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "adjusted": false,
+    "ci": [
+     1.4602889721659995,
+     2.1262838620943016
+    ],
+    "open": [
+     false,
+     false
+    ],
+    "failed": [
+     false,
+     false
+    ],
+    "method": "cox_efron_profile",
+    "resultClass": "C0_difference"
+   },
+   "test": {
+    "statistic": "chi_squared",
+    "value": 37.78270910807394,
+    "df": 1,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "stratified_log_rank",
+    "observed": [
+     284,
+     282
+    ],
+    "expected": [
+     344.644246080856,
+     221.35575391914406
+    ],
+    "p": 7.907959483802882e-10,
+    "shown": "7.9e-10",
+    "belowFloor": false
+   },
+   "logrank": null,
+   "cox": {
+    "ok": true,
+    "ties": "efron",
+    "rung": "planned",
+    "steps": [],
+    "tiesChanged": false,
+    "pMethodDiffers": false,
+    "coefficients": [
+     0.5658236914267404
+    ],
+    "se": [
+     0.09581145223954271
+    ],
+    "z": [
+     5.905595606797588
+    ],
+    "p": [
+     3.513749363408863e-9
+    ],
+    "lr": {
+     "statistic": 35.35439799188953,
+     "df": 1,
+     "p": 2.748472354986296e-9
+    },
+    "score": {
+     "statistic": 35.503788308395215,
+     "df": 1,
+     "p": 2.5455501533491453e-9
+    },
+    "wald": {
+     "statistic": 34.87605947102698,
+     "df": 1,
+     "p": 3.513749363408863e-9
+    },
+    "inference": "model",
+    "nEvents": 566,
+    "profile": [
+     {}
+    ],
+    "cluster": null
+   },
+   "resultClass": "C0_difference",
+   "checks": [
+    {
+     "id": "proportional_hazards",
+     "method": "score_test_rank_time",
+     "on": "cox",
+     "statistic": "chi_squared",
+     "value": 0.8280797614468897,
+     "df": 1,
+     "p": 0.36282837431552184,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "rmst_difference",
+    "basis": "royston_parmar_2013",
+    "information": true,
+    "assumesIndependence": true,
+    "result": {
+     "horizon": 87,
+     "horizonFrom": "largest_horizon_allowed_survrm2",
+     "weights": "stratum_size",
+     "groups": [
+      null,
+      null
+     ],
+     "differences": [
+      null
+     ],
+     "method": "normal_interval"
+    },
+    "sameClass": true,
+    "compares": "direction_only"
+   }
+  }
+ },
+ "report": {
+  "methods": "Survival (low sugar and high sugar) was compared inside each sex with the stratified log-rank test (α = 0.05); the hazard ratio is from a Cox proportional-hazards model stratified the same way (Efron's method for ties), with its profile-likelihood 95% interval.",
+  "results": "Survival was shorter in the high sugar group than in the low sugar group (median 49 d vs 56 d; log-rank test stratified over 2 strata, χ²(1) = 37.78, P < 0.001). The hazard was higher in the high sugar group than in the low sugar group (hazard ratio 1.76, 95% CI 1.46 to 2.13). In total, 566 flies were analysed."
+ },
+ "figure": {
+  "file": "stratlogrank.svg",
+  "legend": "Kaplan-Meier curves of the 2 groups (low sugar n = 284, high sugar n = 282), over all 2 strata; the test compares the groups inside each stratum. Each step down is an event; each tick is one or more flies censored at that time. Shaded: 95% CI.",
+  "svgSha": "5f6a55d3ef2346a1fbe86c6d27a950d7b04a72452415da9c565197b91c32089c"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

@@ -1,0 +1,3309 @@
+{
+ "made_by": "test/make-units-fixtures.mjs",
+ "date": "2026-11-12",
+ "cases": [
+  {
+   "name": "litter-mean",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38 with C32, then row 1",
+    "id": "welch",
+    "summary": "mean",
+    "start": false,
+    "sexWithin": true,
+    "unitCol": "litter",
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "litter",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "L01",
+      "female",
+      18.17
+     ],
+     [
+      "S002",
+      "side A",
+      "L01",
+      "male",
+      25.07
+     ],
+     [
+      "S003",
+      "side A",
+      "L01",
+      "female",
+      24.2
+     ],
+     [
+      "S004",
+      "side A",
+      "L01",
+      "male",
+      26.73
+     ],
+     [
+      "S005",
+      "side A",
+      "L02",
+      "female",
+      26.84
+     ],
+     [
+      "S006",
+      "side A",
+      "L02",
+      "male",
+      32.57
+     ],
+     [
+      "S007",
+      "side A",
+      "L02",
+      "female",
+      26.91
+     ],
+     [
+      "S008",
+      "side A",
+      "L02",
+      "male",
+      27.31
+     ],
+     [
+      "S009",
+      "side A",
+      "L03",
+      "female",
+      22.73
+     ],
+     [
+      "S010",
+      "side A",
+      "L03",
+      "male",
+      26.97
+     ],
+     [
+      "S011",
+      "side A",
+      "L03",
+      "female",
+      23.55
+     ],
+     [
+      "S012",
+      "side A",
+      "L03",
+      "male",
+      25.92
+     ],
+     [
+      "S013",
+      "side A",
+      "L04",
+      "female",
+      25.02
+     ],
+     [
+      "S014",
+      "side A",
+      "L04",
+      "male",
+      32.57
+     ],
+     [
+      "S015",
+      "side A",
+      "L04",
+      "female",
+      29.85
+     ],
+     [
+      "S016",
+      "side A",
+      "L04",
+      "male",
+      27.66
+     ],
+     [
+      "S017",
+      "side A",
+      "L05",
+      "female",
+      28.52
+     ],
+     [
+      "S018",
+      "side A",
+      "L05",
+      "male",
+      20.4
+     ],
+     [
+      "S019",
+      "side A",
+      "L05",
+      "female",
+      21.11
+     ],
+     [
+      "S020",
+      "side A",
+      "L05",
+      "male",
+      30.25
+     ],
+     [
+      "S021",
+      "side A",
+      "L06",
+      "female",
+      22.06
+     ],
+     [
+      "S022",
+      "side A",
+      "L06",
+      "male",
+      27.43
+     ],
+     [
+      "S023",
+      "side A",
+      "L06",
+      "female",
+      21.94
+     ],
+     [
+      "S024",
+      "side A",
+      "L06",
+      "male",
+      27.08
+     ],
+     [
+      "S025",
+      "side B",
+      "L07",
+      "female",
+      24.9
+     ],
+     [
+      "S026",
+      "side B",
+      "L07",
+      "male",
+      26.5
+     ],
+     [
+      "S027",
+      "side B",
+      "L07",
+      "female",
+      25.16
+     ],
+     [
+      "S028",
+      "side B",
+      "L07",
+      "male",
+      31.32
+     ],
+     [
+      "S029",
+      "side B",
+      "L08",
+      "female",
+      15.2
+     ],
+     [
+      "S030",
+      "side B",
+      "L08",
+      "male",
+      19.38
+     ],
+     [
+      "S031",
+      "side B",
+      "L08",
+      "female",
+      20.44
+     ],
+     [
+      "S032",
+      "side B",
+      "L08",
+      "male",
+      20.92
+     ],
+     [
+      "S033",
+      "side B",
+      "L09",
+      "female",
+      27.17
+     ],
+     [
+      "S034",
+      "side B",
+      "L09",
+      "male",
+      31.6
+     ],
+     [
+      "S035",
+      "side B",
+      "L09",
+      "female",
+      29.62
+     ],
+     [
+      "S036",
+      "side B",
+      "L09",
+      "male",
+      31.92
+     ],
+     [
+      "S037",
+      "side B",
+      "L10",
+      "female",
+      27.71
+     ],
+     [
+      "S038",
+      "side B",
+      "L10",
+      "male",
+      31.93
+     ],
+     [
+      "S039",
+      "side B",
+      "L10",
+      "female",
+      23.68
+     ],
+     [
+      "S040",
+      "side B",
+      "L10",
+      "male",
+      32.32
+     ],
+     [
+      "S041",
+      "side B",
+      "L11",
+      "female",
+      22.42
+     ],
+     [
+      "S042",
+      "side B",
+      "L11",
+      "male",
+      25.93
+     ],
+     [
+      "S043",
+      "side B",
+      "L11",
+      "female",
+      26.33
+     ],
+     [
+      "S044",
+      "side B",
+      "L11",
+      "male",
+      26.15
+     ],
+     [
+      "S045",
+      "side B",
+      "L12",
+      "female",
+      26.73
+     ],
+     [
+      "S046",
+      "side B",
+      "L12",
+      "male",
+      30.58
+     ],
+     [
+      "S047",
+      "side B",
+      "L12",
+      "female",
+      20.9
+     ],
+     [
+      "S048",
+      "side B",
+      "L12",
+      "male",
+      27.95
+     ]
+    ],
+    "seed": 5000,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between litters: 0.45 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per litter (the sexes averaged), then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (the mean of each sex in the holder, then the plain mean of the two), number of holders by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 25.869166666666665,
+       "side B": 26.115
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 2.1743962763642393,
+       "side B": 3.900911111522538
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      0.24583333333333357
+     ],
+     [
+      "95% interval",
+      [
+       -3.974159665186874,
+       4.465826331853541
+      ]
+     ],
+     [
+      "t",
+      0.1348336258731339
+     ],
+     [
+      "df (Welch)",
+      7.833493866065392
+     ],
+     [
+      "p",
+      0.8961433792675043
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "litter-ancova",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38 with C32, then C35",
+    "id": "ancova",
+    "summary": "mean",
+    "start": true,
+    "sexWithin": true,
+    "unitCol": "litter",
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "litter",
+     "sex",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "L01",
+      "female",
+      21.03,
+      22.18
+     ],
+     [
+      "S002",
+      "side A",
+      "L01",
+      "male",
+      26.65,
+      28.51
+     ],
+     [
+      "S003",
+      "side A",
+      "L01",
+      "female",
+      21.61,
+      25.71
+     ],
+     [
+      "S004",
+      "side A",
+      "L01",
+      "male",
+      26.25,
+      28.39
+     ],
+     [
+      "S005",
+      "side A",
+      "L02",
+      "female",
+      21.34,
+      23.64
+     ],
+     [
+      "S006",
+      "side A",
+      "L02",
+      "male",
+      24.14,
+      25.37
+     ],
+     [
+      "S007",
+      "side A",
+      "L02",
+      "female",
+      22.93,
+      23.5
+     ],
+     [
+      "S008",
+      "side A",
+      "L02",
+      "male",
+      23.1,
+      23.81
+     ],
+     [
+      "S009",
+      "side A",
+      "L03",
+      "female",
+      23.34,
+      20.95
+     ],
+     [
+      "S010",
+      "side A",
+      "L03",
+      "male",
+      30.56,
+      27.94
+     ],
+     [
+      "S011",
+      "side A",
+      "L03",
+      "female",
+      22.37,
+      25.33
+     ],
+     [
+      "S012",
+      "side A",
+      "L03",
+      "male",
+      28.28,
+      24.02
+     ],
+     [
+      "S013",
+      "side A",
+      "L04",
+      "female",
+      23.09,
+      25.35
+     ],
+     [
+      "S014",
+      "side A",
+      "L04",
+      "male",
+      22.96,
+      23.02
+     ],
+     [
+      "S015",
+      "side A",
+      "L04",
+      "female",
+      22.6,
+      23.08
+     ],
+     [
+      "S016",
+      "side A",
+      "L04",
+      "male",
+      27.03,
+      25.72
+     ],
+     [
+      "S017",
+      "side A",
+      "L05",
+      "female",
+      24.29,
+      23.41
+     ],
+     [
+      "S018",
+      "side A",
+      "L05",
+      "male",
+      26.95,
+      26.85
+     ],
+     [
+      "S019",
+      "side A",
+      "L05",
+      "female",
+      24.59,
+      24.61
+     ],
+     [
+      "S020",
+      "side A",
+      "L05",
+      "male",
+      24.3,
+      26.59
+     ],
+     [
+      "S021",
+      "side A",
+      "L06",
+      "female",
+      22.36,
+      19.87
+     ],
+     [
+      "S022",
+      "side A",
+      "L06",
+      "male",
+      21.83,
+      20.16
+     ],
+     [
+      "S023",
+      "side A",
+      "L06",
+      "female",
+      18.75,
+      22.97
+     ],
+     [
+      "S024",
+      "side A",
+      "L06",
+      "male",
+      27.09,
+      24.03
+     ],
+     [
+      "S025",
+      "side A",
+      "L07",
+      "female",
+      23.52,
+      22.5
+     ],
+     [
+      "S026",
+      "side A",
+      "L07",
+      "male",
+      26.35,
+      23.27
+     ],
+     [
+      "S027",
+      "side A",
+      "L07",
+      "female",
+      23.61,
+      20.49
+     ],
+     [
+      "S028",
+      "side A",
+      "L07",
+      "male",
+      26.38,
+      27.34
+     ],
+     [
+      "S029",
+      "side B",
+      "L08",
+      "female",
+      19.96,
+      23.33
+     ],
+     [
+      "S030",
+      "side B",
+      "L08",
+      "male",
+      30.11,
+      30.72
+     ],
+     [
+      "S031",
+      "side B",
+      "L08",
+      "female",
+      23.2,
+      24.56
+     ],
+     [
+      "S032",
+      "side B",
+      "L08",
+      "male",
+      28.14,
+      31.18
+     ],
+     [
+      "S033",
+      "side B",
+      "L09",
+      "female",
+      29.45,
+      29.27
+     ],
+     [
+      "S034",
+      "side B",
+      "L09",
+      "male",
+      29.98,
+      33.09
+     ],
+     [
+      "S035",
+      "side B",
+      "L09",
+      "female",
+      29.37,
+      28.51
+     ],
+     [
+      "S036",
+      "side B",
+      "L09",
+      "male",
+      30.95,
+      33.27
+     ],
+     [
+      "S037",
+      "side B",
+      "L10",
+      "female",
+      22.99,
+      26.07
+     ],
+     [
+      "S038",
+      "side B",
+      "L10",
+      "male",
+      20.93,
+      26.79
+     ],
+     [
+      "S039",
+      "side B",
+      "L10",
+      "female",
+      21.73,
+      21.5
+     ],
+     [
+      "S040",
+      "side B",
+      "L10",
+      "male",
+      21.33,
+      23.37
+     ],
+     [
+      "S041",
+      "side B",
+      "L11",
+      "female",
+      26.59,
+      25.06
+     ],
+     [
+      "S042",
+      "side B",
+      "L11",
+      "male",
+      25.83,
+      25.96
+     ],
+     [
+      "S043",
+      "side B",
+      "L11",
+      "female",
+      21.33,
+      24.22
+     ],
+     [
+      "S044",
+      "side B",
+      "L11",
+      "male",
+      24.17,
+      27.93
+     ],
+     [
+      "S045",
+      "side B",
+      "L12",
+      "female",
+      22.72,
+      25.75
+     ],
+     [
+      "S046",
+      "side B",
+      "L12",
+      "male",
+      27.4,
+      28.29
+     ],
+     [
+      "S047",
+      "side B",
+      "L12",
+      "female",
+      23.12,
+      25.99
+     ],
+     [
+      "S048",
+      "side B",
+      "L12",
+      "male",
+      27.51,
+      29.48
+     ],
+     [
+      "S049",
+      "side B",
+      "L13",
+      "female",
+      22.71,
+      24.22
+     ],
+     [
+      "S050",
+      "side B",
+      "L13",
+      "male",
+      25.07,
+      24.89
+     ],
+     [
+      "S051",
+      "side B",
+      "L13",
+      "female",
+      18.19,
+      21.55
+     ],
+     [
+      "S052",
+      "side B",
+      "L13",
+      "male",
+      21.94,
+      27.5
+     ],
+     [
+      "S053",
+      "side B",
+      "L14",
+      "female",
+      28.3,
+      31.44
+     ],
+     [
+      "S054",
+      "side B",
+      "L14",
+      "male",
+      24.09,
+      27.18
+     ],
+     [
+      "S055",
+      "side B",
+      "L14",
+      "female",
+      25.63,
+      29.14
+     ],
+     [
+      "S056",
+      "side B",
+      "L14",
+      "male",
+      30.88,
+      31.6
+     ]
+    ],
+    "seed": 5001,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between litters: 0.45 (a default).",
+     "How closely the end reading of one follows its start reading: 0.5 (a default), within litters when there are litters."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per litter (the sexes averaged), then Analysis of covariance (ANCOVA): the end value allowing for the start value",
+    "id": "ancova",
+    "assumptions": "Independent values; the end value depends on the start in a straight line with the same slope on each side; roughly bell-shaped, equally spread residuals; the start taken before anything was given.",
+    "lines": [
+     [
+      "one value per holder (the mean of each sex in the holder, then the plain mean of the two), number of holders by side",
+      {
+       "side A": 7,
+       "side B": 7
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 7,
+       "side B": 7
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 24.236071428571428,
+       "side B": 27.209285714285713
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "side A": 24.189285714285713,
+       "side B": 25.129285714285714
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.8006863492870231
+     ],
+     [
+      "adjusted difference in the end value, side B minus side A",
+      2.220569117384482
+     ],
+     [
+      "95% interval",
+      [
+       0.9273713763701088,
+       3.513766858398855
+      ]
+     ],
+     [
+      "t",
+      3.7793444260793208
+     ],
+     [
+      "df",
+      11
+     ],
+     [
+      "p",
+      0.003050542722267265
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "litter-share",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38, then row 1",
+    "id": "welch",
+    "summary": "share",
+    "start": false,
+    "sexWithin": false,
+    "unitCol": "litter",
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "litter",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "L01",
+      "no"
+     ],
+     [
+      "S002",
+      "side A",
+      "L01",
+      "no"
+     ],
+     [
+      "S003",
+      "side A",
+      "L01",
+      "no"
+     ],
+     [
+      "S004",
+      "side A",
+      "L01",
+      "no"
+     ],
+     [
+      "S005",
+      "side A",
+      "L01",
+      "no"
+     ],
+     [
+      "S006",
+      "side A",
+      "L02",
+      "no"
+     ],
+     [
+      "S007",
+      "side A",
+      "L02",
+      "yes"
+     ],
+     [
+      "S008",
+      "side A",
+      "L02",
+      "no"
+     ],
+     [
+      "S009",
+      "side A",
+      "L02",
+      "no"
+     ],
+     [
+      "S010",
+      "side A",
+      "L02",
+      "yes"
+     ],
+     [
+      "S011",
+      "side A",
+      "L03",
+      "no"
+     ],
+     [
+      "S012",
+      "side A",
+      "L03",
+      "no"
+     ],
+     [
+      "S013",
+      "side A",
+      "L03",
+      "no"
+     ],
+     [
+      "S014",
+      "side A",
+      "L03",
+      "no"
+     ],
+     [
+      "S015",
+      "side A",
+      "L03",
+      "no"
+     ],
+     [
+      "S016",
+      "side A",
+      "L04",
+      "no"
+     ],
+     [
+      "S017",
+      "side A",
+      "L04",
+      "no"
+     ],
+     [
+      "S018",
+      "side A",
+      "L04",
+      "yes"
+     ],
+     [
+      "S019",
+      "side A",
+      "L04",
+      "no"
+     ],
+     [
+      "S020",
+      "side A",
+      "L04",
+      "no"
+     ],
+     [
+      "S021",
+      "side A",
+      "L05",
+      "no"
+     ],
+     [
+      "S022",
+      "side A",
+      "L05",
+      "no"
+     ],
+     [
+      "S023",
+      "side A",
+      "L05",
+      "no"
+     ],
+     [
+      "S024",
+      "side A",
+      "L05",
+      "no"
+     ],
+     [
+      "S025",
+      "side A",
+      "L05",
+      "no"
+     ],
+     [
+      "S026",
+      "side A",
+      "L06",
+      "no"
+     ],
+     [
+      "S027",
+      "side A",
+      "L06",
+      "no"
+     ],
+     [
+      "S028",
+      "side A",
+      "L06",
+      "no"
+     ],
+     [
+      "S029",
+      "side A",
+      "L06",
+      "no"
+     ],
+     [
+      "S030",
+      "side A",
+      "L06",
+      "no"
+     ],
+     [
+      "S031",
+      "side A",
+      "L07",
+      "no"
+     ],
+     [
+      "S032",
+      "side A",
+      "L07",
+      "no"
+     ],
+     [
+      "S033",
+      "side A",
+      "L07",
+      "no"
+     ],
+     [
+      "S034",
+      "side A",
+      "L07",
+      "no"
+     ],
+     [
+      "S035",
+      "side A",
+      "L07",
+      "yes"
+     ],
+     [
+      "S036",
+      "side A",
+      "L08",
+      "no"
+     ],
+     [
+      "S037",
+      "side A",
+      "L08",
+      "no"
+     ],
+     [
+      "S038",
+      "side A",
+      "L08",
+      "no"
+     ],
+     [
+      "S039",
+      "side A",
+      "L08",
+      "no"
+     ],
+     [
+      "S040",
+      "side A",
+      "L08",
+      "no"
+     ],
+     [
+      "S041",
+      "side B",
+      "L09",
+      "no"
+     ],
+     [
+      "S042",
+      "side B",
+      "L09",
+      "yes"
+     ],
+     [
+      "S043",
+      "side B",
+      "L09",
+      "no"
+     ],
+     [
+      "S044",
+      "side B",
+      "L09",
+      "yes"
+     ],
+     [
+      "S045",
+      "side B",
+      "L09",
+      "yes"
+     ],
+     [
+      "S046",
+      "side B",
+      "L10",
+      "no"
+     ],
+     [
+      "S047",
+      "side B",
+      "L10",
+      "no"
+     ],
+     [
+      "S048",
+      "side B",
+      "L10",
+      "no"
+     ],
+     [
+      "S049",
+      "side B",
+      "L10",
+      "no"
+     ],
+     [
+      "S050",
+      "side B",
+      "L10",
+      "no"
+     ],
+     [
+      "S051",
+      "side B",
+      "L11",
+      "no"
+     ],
+     [
+      "S052",
+      "side B",
+      "L11",
+      "no"
+     ],
+     [
+      "S053",
+      "side B",
+      "L11",
+      "no"
+     ],
+     [
+      "S054",
+      "side B",
+      "L11",
+      "no"
+     ],
+     [
+      "S055",
+      "side B",
+      "L11",
+      "yes"
+     ],
+     [
+      "S056",
+      "side B",
+      "L12",
+      "no"
+     ],
+     [
+      "S057",
+      "side B",
+      "L12",
+      "no"
+     ],
+     [
+      "S058",
+      "side B",
+      "L12",
+      "yes"
+     ],
+     [
+      "S059",
+      "side B",
+      "L12",
+      "no"
+     ],
+     [
+      "S060",
+      "side B",
+      "L12",
+      "no"
+     ],
+     [
+      "S061",
+      "side B",
+      "L13",
+      "yes"
+     ],
+     [
+      "S062",
+      "side B",
+      "L13",
+      "no"
+     ],
+     [
+      "S063",
+      "side B",
+      "L13",
+      "yes"
+     ],
+     [
+      "S064",
+      "side B",
+      "L13",
+      "yes"
+     ],
+     [
+      "S065",
+      "side B",
+      "L13",
+      "yes"
+     ],
+     [
+      "S066",
+      "side B",
+      "L14",
+      "yes"
+     ],
+     [
+      "S067",
+      "side B",
+      "L14",
+      "yes"
+     ],
+     [
+      "S068",
+      "side B",
+      "L14",
+      "no"
+     ],
+     [
+      "S069",
+      "side B",
+      "L14",
+      "yes"
+     ],
+     [
+      "S070",
+      "side B",
+      "L14",
+      "no"
+     ],
+     [
+      "S071",
+      "side B",
+      "L15",
+      "no"
+     ],
+     [
+      "S072",
+      "side B",
+      "L15",
+      "yes"
+     ],
+     [
+      "S073",
+      "side B",
+      "L15",
+      "no"
+     ],
+     [
+      "S074",
+      "side B",
+      "L15",
+      "no"
+     ],
+     [
+      "S075",
+      "side B",
+      "L15",
+      "no"
+     ],
+     [
+      "S076",
+      "side B",
+      "L16",
+      "no"
+     ],
+     [
+      "S077",
+      "side B",
+      "L16",
+      "no"
+     ],
+     [
+      "S078",
+      "side B",
+      "L16",
+      "no"
+     ],
+     [
+      "S079",
+      "side B",
+      "L16",
+      "yes"
+     ],
+     [
+      "S080",
+      "side B",
+      "L16",
+      "no"
+     ]
+    ],
+    "seed": 5002,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between litters: 0.45 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per litter, then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (share), number of holders by side",
+      {
+       "side A": 8,
+       "side B": 8
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 8,
+       "side B": 8
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 0.1,
+       "side B": 0.35
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 0.15118578920369094,
+       "side B": 0.27774602993176545
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      0.24999999999999997
+     ],
+     [
+      "95% interval",
+      [
+       0.0034032036756612982,
+       0.4965967963243386
+      ]
+     ],
+     [
+      "t",
+      2.2360679774997894
+     ],
+     [
+      "df (Welch)",
+      10.813366960907945
+     ],
+     [
+      "p",
+      0.04742107654857121
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "litter-3",
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "choice": {
+    "label": "C38, then row 8",
+    "id": "welchanova",
+    "summary": "mean",
+    "start": false,
+    "sexWithin": false,
+    "unitCol": "litter",
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "litter",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "L01",
+      11.09
+     ],
+     [
+      "S002",
+      "side A",
+      "L01",
+      10.79
+     ],
+     [
+      "S003",
+      "side A",
+      "L01",
+      10.03
+     ],
+     [
+      "S004",
+      "side A",
+      "L02",
+      11.84
+     ],
+     [
+      "S005",
+      "side A",
+      "L02",
+      8.25
+     ],
+     [
+      "S006",
+      "side A",
+      "L02",
+      9.14
+     ],
+     [
+      "S007",
+      "side A",
+      "L03",
+      9.13
+     ],
+     [
+      "S008",
+      "side A",
+      "L03",
+      11.77
+     ],
+     [
+      "S009",
+      "side A",
+      "L03",
+      12.44
+     ],
+     [
+      "S010",
+      "side A",
+      "L04",
+      18.04
+     ],
+     [
+      "S011",
+      "side A",
+      "L04",
+      10.66
+     ],
+     [
+      "S012",
+      "side A",
+      "L04",
+      10.83
+     ],
+     [
+      "S013",
+      "side A",
+      "L05",
+      9.59
+     ],
+     [
+      "S014",
+      "side A",
+      "L05",
+      8.07
+     ],
+     [
+      "S015",
+      "side A",
+      "L05",
+      6.41
+     ],
+     [
+      "S016",
+      "side B",
+      "L06",
+      9.32
+     ],
+     [
+      "S017",
+      "side B",
+      "L06",
+      11.84
+     ],
+     [
+      "S018",
+      "side B",
+      "L06",
+      8.6
+     ],
+     [
+      "S019",
+      "side B",
+      "L07",
+      11.17
+     ],
+     [
+      "S020",
+      "side B",
+      "L07",
+      9.67
+     ],
+     [
+      "S021",
+      "side B",
+      "L07",
+      8.65
+     ],
+     [
+      "S022",
+      "side B",
+      "L08",
+      11.09
+     ],
+     [
+      "S023",
+      "side B",
+      "L08",
+      12.6
+     ],
+     [
+      "S024",
+      "side B",
+      "L08",
+      12.14
+     ],
+     [
+      "S025",
+      "side B",
+      "L09",
+      14.45
+     ],
+     [
+      "S026",
+      "side B",
+      "L09",
+      12.74
+     ],
+     [
+      "S027",
+      "side B",
+      "L09",
+      8.71
+     ],
+     [
+      "S028",
+      "side B",
+      "L10",
+      10.25
+     ],
+     [
+      "S029",
+      "side B",
+      "L10",
+      7.71
+     ],
+     [
+      "S030",
+      "side B",
+      "L10",
+      8.3
+     ],
+     [
+      "S031",
+      "side C",
+      "L11",
+      10.39
+     ],
+     [
+      "S032",
+      "side C",
+      "L11",
+      14.03
+     ],
+     [
+      "S033",
+      "side C",
+      "L11",
+      12.7
+     ],
+     [
+      "S034",
+      "side C",
+      "L12",
+      8.84
+     ],
+     [
+      "S035",
+      "side C",
+      "L12",
+      11.26
+     ],
+     [
+      "S036",
+      "side C",
+      "L12",
+      11.74
+     ],
+     [
+      "S037",
+      "side C",
+      "L13",
+      11.72
+     ],
+     [
+      "S038",
+      "side C",
+      "L13",
+      8.95
+     ],
+     [
+      "S039",
+      "side C",
+      "L13",
+      12.6
+     ],
+     [
+      "S040",
+      "side C",
+      "L14",
+      10.86
+     ],
+     [
+      "S041",
+      "side C",
+      "L14",
+      12.84
+     ],
+     [
+      "S042",
+      "side C",
+      "L14",
+      14.15
+     ],
+     [
+      "S043",
+      "side C",
+      "L15",
+      9.47
+     ],
+     [
+      "S044",
+      "side C",
+      "L15",
+      9.52
+     ],
+     [
+      "S045",
+      "side C",
+      "L15",
+      10.27
+     ]
+    ],
+    "seed": 5003,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between litters: 0.45 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per litter, then Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 5,
+       "side B": 5,
+       "side C": 5
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 5,
+       "side B": 5,
+       "side C": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 10.538666666666666,
+       "side B": 10.482666666666667,
+       "side C": 11.289333333333333
+      }
+     ],
+     [
+      "F (Welch)",
+      0.5216873651367643
+     ],
+     [
+      "df",
+      [
+       2,
+       7.772121870703288
+      ]
+     ],
+     [
+      "p",
+      0.6129210874264074
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "father-count",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38, then row 3",
+    "id": "mannwhitney",
+    "summary": "mean",
+    "start": false,
+    "sexWithin": false,
+    "unitCol": "father",
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "father",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "F01",
+      20
+     ],
+     [
+      "S002",
+      "side A",
+      "F01",
+      22
+     ],
+     [
+      "S003",
+      "side A",
+      "F01",
+      24
+     ],
+     [
+      "S004",
+      "side A",
+      "F01",
+      27
+     ],
+     [
+      "S005",
+      "side A",
+      "F02",
+      26
+     ],
+     [
+      "S006",
+      "side A",
+      "F02",
+      21
+     ],
+     [
+      "S007",
+      "side A",
+      "F02",
+      23
+     ],
+     [
+      "S008",
+      "side A",
+      "F02",
+      16
+     ],
+     [
+      "S009",
+      "side A",
+      "F03",
+      21
+     ],
+     [
+      "S010",
+      "side A",
+      "F03",
+      25
+     ],
+     [
+      "S011",
+      "side A",
+      "F03",
+      31
+     ],
+     [
+      "S012",
+      "side A",
+      "F03",
+      26
+     ],
+     [
+      "S013",
+      "side A",
+      "F04",
+      24
+     ],
+     [
+      "S014",
+      "side A",
+      "F04",
+      10
+     ],
+     [
+      "S015",
+      "side A",
+      "F04",
+      14
+     ],
+     [
+      "S016",
+      "side A",
+      "F04",
+      19
+     ],
+     [
+      "S017",
+      "side A",
+      "F05",
+      11
+     ],
+     [
+      "S018",
+      "side A",
+      "F05",
+      17
+     ],
+     [
+      "S019",
+      "side A",
+      "F05",
+      23
+     ],
+     [
+      "S020",
+      "side A",
+      "F05",
+      26
+     ],
+     [
+      "S021",
+      "side A",
+      "F06",
+      21
+     ],
+     [
+      "S022",
+      "side A",
+      "F06",
+      19
+     ],
+     [
+      "S023",
+      "side A",
+      "F06",
+      23
+     ],
+     [
+      "S024",
+      "side A",
+      "F06",
+      23
+     ],
+     [
+      "S025",
+      "side B",
+      "F07",
+      28
+     ],
+     [
+      "S026",
+      "side B",
+      "F07",
+      28
+     ],
+     [
+      "S027",
+      "side B",
+      "F07",
+      20
+     ],
+     [
+      "S028",
+      "side B",
+      "F07",
+      25
+     ],
+     [
+      "S029",
+      "side B",
+      "F08",
+      26
+     ],
+     [
+      "S030",
+      "side B",
+      "F08",
+      22
+     ],
+     [
+      "S031",
+      "side B",
+      "F08",
+      21
+     ],
+     [
+      "S032",
+      "side B",
+      "F08",
+      21
+     ],
+     [
+      "S033",
+      "side B",
+      "F09",
+      22
+     ],
+     [
+      "S034",
+      "side B",
+      "F09",
+      29
+     ],
+     [
+      "S035",
+      "side B",
+      "F09",
+      26
+     ],
+     [
+      "S036",
+      "side B",
+      "F09",
+      28
+     ],
+     [
+      "S037",
+      "side B",
+      "F10",
+      24
+     ],
+     [
+      "S038",
+      "side B",
+      "F10",
+      19
+     ],
+     [
+      "S039",
+      "side B",
+      "F10",
+      19
+     ],
+     [
+      "S040",
+      "side B",
+      "F10",
+      17
+     ],
+     [
+      "S041",
+      "side B",
+      "F11",
+      16
+     ],
+     [
+      "S042",
+      "side B",
+      "F11",
+      21
+     ],
+     [
+      "S043",
+      "side B",
+      "F11",
+      17
+     ],
+     [
+      "S044",
+      "side B",
+      "F11",
+      20
+     ],
+     [
+      "S045",
+      "side B",
+      "F12",
+      23
+     ],
+     [
+      "S046",
+      "side B",
+      "F12",
+      34
+     ],
+     [
+      "S047",
+      "side B",
+      "F12",
+      22
+     ],
+     [
+      "S048",
+      "side B",
+      "F12",
+      31
+     ]
+    ],
+    "seed": 5004,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Share of the variation that lies between fathers: 0.45 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per father, then Mann-Whitney U test",
+    "id": "mannwhitney",
+    "assumptions": "Independent values; only their order is used.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 21.333333333333332,
+       "side B": 23.291666666666668
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 21.5,
+       "side B": 23.875
+      }
+     ],
+     [
+      "U (pairs in which side B is larger; ties count a half)",
+      24
+     ],
+     [
+      "method",
+      "exact (every relabelling)"
+     ],
+     [
+      "p",
+      0.3722943722943723
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "pool-welch",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "one value per pool, then row 1",
+    "id": "welch",
+    "summary": null,
+    "start": false,
+    "sexWithin": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "P001",
+      "side A",
+      16.36
+     ],
+     [
+      "P002",
+      "side A",
+      21.74
+     ],
+     [
+      "P003",
+      "side A",
+      18.5
+     ],
+     [
+      "P004",
+      "side A",
+      19.78
+     ],
+     [
+      "P005",
+      "side A",
+      21.85
+     ],
+     [
+      "P006",
+      "side A",
+      17.3
+     ],
+     [
+      "P007",
+      "side B",
+      21.37
+     ],
+     [
+      "P008",
+      "side B",
+      16.41
+     ],
+     [
+      "P009",
+      "side B",
+      23.26
+     ],
+     [
+      "P010",
+      "side B",
+      18.93
+     ],
+     [
+      "P011",
+      "side B",
+      20.3
+     ],
+     [
+      "P012",
+      "side B",
+      24.3
+     ]
+    ],
+    "seed": 5005,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "One reading per pool, then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 19.255,
+       "side B": 20.761666666666667
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 2.2785060895244498,
+       "side B": 2.8857125058928985
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      1.5066666666666677
+     ],
+     [
+      "95% interval",
+      [
+       -1.8624358798550347,
+       4.87576921318837
+      ]
+     ],
+     [
+      "t",
+      1.0037410807769644
+     ],
+     [
+      "df (Welch)",
+      9.489449692741243
+     ],
+     [
+      "p",
+      0.3404106521388087
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "pool-mw",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "one value per pool, then row 3",
+    "id": "mannwhitney",
+    "summary": null,
+    "start": false,
+    "sexWithin": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "P001",
+      "side A",
+      3
+     ],
+     [
+      "P002",
+      "side A",
+      3
+     ],
+     [
+      "P003",
+      "side A",
+      3
+     ],
+     [
+      "P004",
+      "side A",
+      3
+     ],
+     [
+      "P005",
+      "side A",
+      4
+     ],
+     [
+      "P006",
+      "side B",
+      5
+     ],
+     [
+      "P007",
+      "side B",
+      2
+     ],
+     [
+      "P008",
+      "side B",
+      4
+     ],
+     [
+      "P009",
+      "side B",
+      5
+     ],
+     [
+      "P010",
+      "side B",
+      5
+     ]
+    ],
+    "seed": 5006,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "One reading per pool, then Mann-Whitney U test",
+    "id": "mannwhitney",
+    "assumptions": "Independent values; only their order is used.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 3.2,
+       "side B": 4.2
+      }
+     ],
+     [
+      "median by side",
+      {
+       "side A": 3,
+       "side B": 5
+      }
+     ],
+     [
+      "U (pairs in which side B is larger; ties count a half)",
+      19.5
+     ],
+     [
+      "method",
+      "exact (every relabelling)"
+     ],
+     [
+      "p",
+      0.18253968253968253
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "whole-c32-start",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C43, then C32 with C35",
+    "id": "additive",
+    "summary": null,
+    "start": true,
+    "sexWithin": false,
+    "unitCol": null,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ]
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "H001",
+      "side A",
+      "female",
+      25.61,
+      25.08
+     ],
+     [
+      "H002",
+      "side A",
+      "male",
+      25.2,
+      24.83
+     ],
+     [
+      "H003",
+      "side A",
+      "female",
+      22.11,
+      24.38
+     ],
+     [
+      "H004",
+      "side A",
+      "male",
+      22.51,
+      21.29
+     ],
+     [
+      "H005",
+      "side A",
+      "female",
+      25.28,
+      25.34
+     ],
+     [
+      "H006",
+      "side A",
+      "male",
+      23.44,
+      25.31
+     ],
+     [
+      "H007",
+      "side B",
+      "female",
+      25.47,
+      25.57
+     ],
+     [
+      "H008",
+      "side B",
+      "male",
+      24.62,
+      24.89
+     ],
+     [
+      "H009",
+      "side B",
+      "female",
+      24.2,
+      24.23
+     ],
+     [
+      "H010",
+      "side B",
+      "male",
+      25.49,
+      25.6
+     ],
+     [
+      "H011",
+      "side B",
+      "female",
+      22.91,
+      22.99
+     ],
+     [
+      "H012",
+      "side B",
+      "male",
+      26.59,
+      29.8
+     ]
+    ],
+    "seed": 5007,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.5 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One reading per cage, then the additive model: the sides compared, allowing for sex and the start value (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals. The end value depends on the start in a straight line with the same slope everywhere; the start taken before anything was given.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 24.371666666666666,
+       "side B": 25.513333333333335
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 6,
+       "male": 6
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "side A": 24.025,
+       "side B": 24.88
+      }
+     ],
+     [
+      "common slope of end on start",
+      1.0114932504969263
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      0.30565172022866405
+     ],
+     [
+      "adjusted difference in the end value, side B minus side A",
+      0.27683993749179553
+     ],
+     [
+      "95% interval",
+      [
+       -1.803427487653869,
+       2.35710736263746
+      ]
+     ],
+     [
+      "t",
+      0.3068807562571148
+     ],
+     [
+      "df",
+      8
+     ],
+     [
+      "p",
+      0.7667700358552509
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "whole-mixed",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C43, then row 1",
+    "id": "welch",
+    "summary": null,
+    "start": false,
+    "sexWithin": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "H001",
+      "side A",
+      23.81
+     ],
+     [
+      "H002",
+      "side A",
+      24.81
+     ],
+     [
+      "H003",
+      "side A",
+      27.94
+     ],
+     [
+      "H004",
+      "side A",
+      24.23
+     ],
+     [
+      "H005",
+      "side A",
+      25.46
+     ],
+     [
+      "H006",
+      "side A",
+      26.79
+     ],
+     [
+      "H007",
+      "side A",
+      22.68
+     ],
+     [
+      "H008",
+      "side B",
+      27.01
+     ],
+     [
+      "H009",
+      "side B",
+      25.85
+     ],
+     [
+      "H010",
+      "side B",
+      26.45
+     ],
+     [
+      "H011",
+      "side B",
+      26.31
+     ],
+     [
+      "H012",
+      "side B",
+      28.57
+     ],
+     [
+      "H013",
+      "side B",
+      29.52
+     ],
+     [
+      "H014",
+      "side B",
+      27.49
+     ]
+    ],
+    "seed": 5008,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "One reading per team, then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "side A": 7,
+       "side B": 7
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 25.102857142857143,
+       "side B": 27.314285714285713
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 1.7987376525933805,
+       "side B": 1.3206798393612427
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      2.21142857142857
+     ],
+     [
+      "95% interval",
+      [
+       0.35530000316243626,
+       4.067557139694704
+      ]
+     ],
+     [
+      "t",
+      2.6219380310814646
+     ],
+     [
+      "df (Welch)",
+      11.012377689845648
+     ],
+     [
+      "p",
+      0.023726751259609487
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "whole-yesno",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C43, then row 24",
+    "id": "fisher",
+    "summary": null,
+    "start": false,
+    "sexWithin": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "H001",
+      "side A",
+      "yes"
+     ],
+     [
+      "H002",
+      "side A",
+      "no"
+     ],
+     [
+      "H003",
+      "side A",
+      "no"
+     ],
+     [
+      "H004",
+      "side A",
+      "no"
+     ],
+     [
+      "H005",
+      "side A",
+      "no"
+     ],
+     [
+      "H006",
+      "side A",
+      "no"
+     ],
+     [
+      "H007",
+      "side A",
+      "no"
+     ],
+     [
+      "H008",
+      "side A",
+      "yes"
+     ],
+     [
+      "H009",
+      "side A",
+      "no"
+     ],
+     [
+      "H010",
+      "side A",
+      "no"
+     ],
+     [
+      "H011",
+      "side A",
+      "no"
+     ],
+     [
+      "H012",
+      "side A",
+      "no"
+     ],
+     [
+      "H013",
+      "side B",
+      "yes"
+     ],
+     [
+      "H014",
+      "side B",
+      "yes"
+     ],
+     [
+      "H015",
+      "side B",
+      "yes"
+     ],
+     [
+      "H016",
+      "side B",
+      "no"
+     ],
+     [
+      "H017",
+      "side B",
+      "yes"
+     ],
+     [
+      "H018",
+      "side B",
+      "yes"
+     ],
+     [
+      "H019",
+      "side B",
+      "yes"
+     ],
+     [
+      "H020",
+      "side B",
+      "yes"
+     ],
+     [
+      "H021",
+      "side B",
+      "no"
+     ],
+     [
+      "H022",
+      "side B",
+      "no"
+     ],
+     [
+      "H023",
+      "side B",
+      "yes"
+     ],
+     [
+      "H024",
+      "side B",
+      "yes"
+     ]
+    ],
+    "seed": 5009,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "One reading per cage, then Fisher's exact test",
+    "id": "fisher",
+    "assumptions": "Independent individuals, each counted once.",
+    "lines": [
+     [
+      "table (rows: side B, side A; columns: yes, no)",
+      [
+       [
+        9,
+        3
+       ],
+       [
+        2,
+        10
+       ]
+      ]
+     ],
+     [
+      "share with a yes, side B and side A",
+      [
+       0.75,
+       0.16666666666666666
+      ]
+     ],
+     [
+      "odds ratio, side B to side A (conditional maximum likelihood)",
+      12.925120617735526
+     ],
+     [
+      "95% interval",
+      [
+       1.5447702235764065,
+       190.98096177220236
+      ]
+     ],
+     [
+      "p",
+      0.012278137799742283
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "poolheld",
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "choice": {
+    "label": "C38, then row 1",
+    "id": "welch",
+    "summary": "mean",
+    "start": false,
+    "sexWithin": false,
+    "unitCol": null,
+    "blocks": []
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      19.12
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      21.37
+     ],
+     [
+      "S003",
+      "side A",
+      "H02",
+      24.87
+     ],
+     [
+      "S004",
+      "side A",
+      "H02",
+      17.92
+     ],
+     [
+      "S005",
+      "side A",
+      "H03",
+      19.89
+     ],
+     [
+      "S006",
+      "side A",
+      "H03",
+      19.44
+     ],
+     [
+      "S007",
+      "side A",
+      "H04",
+      19.19
+     ],
+     [
+      "S008",
+      "side A",
+      "H04",
+      17.32
+     ],
+     [
+      "S009",
+      "side A",
+      "H05",
+      17.67
+     ],
+     [
+      "S010",
+      "side A",
+      "H05",
+      17.17
+     ],
+     [
+      "S011",
+      "side A",
+      "H06",
+      16.52
+     ],
+     [
+      "S012",
+      "side A",
+      "H06",
+      18.69
+     ],
+     [
+      "S013",
+      "side B",
+      "H07",
+      19.67
+     ],
+     [
+      "S014",
+      "side B",
+      "H07",
+      21.7
+     ],
+     [
+      "S015",
+      "side B",
+      "H08",
+      20.44
+     ],
+     [
+      "S016",
+      "side B",
+      "H08",
+      25.03
+     ],
+     [
+      "S017",
+      "side B",
+      "H09",
+      21.33
+     ],
+     [
+      "S018",
+      "side B",
+      "H09",
+      23.72
+     ],
+     [
+      "S019",
+      "side B",
+      "H10",
+      20.25
+     ],
+     [
+      "S020",
+      "side B",
+      "H10",
+      19.07
+     ],
+     [
+      "S021",
+      "side B",
+      "H11",
+      23.49
+     ],
+     [
+      "S022",
+      "side B",
+      "H11",
+      18.46
+     ],
+     [
+      "S023",
+      "side B",
+      "H12",
+      20.02
+     ],
+     [
+      "S024",
+      "side B",
+      "H12",
+      25.02
+     ]
+    ],
+    "seed": 5010,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 6,
+       "side B": 6
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 19.0975,
+       "side B": 21.516666666666666
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 1.5917718115358122,
+       "side B": 1.26016136532853
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      2.4191666666666656
+     ],
+     [
+      "95% interval",
+      [
+       0.5591567698602593,
+       4.279176563473072
+      ]
+     ],
+     [
+      "t",
+      2.918776890061659
+     ],
+     [
+      "df (Welch)",
+      9.49986147885094
+     ],
+     [
+      "p",
+      0.016145033428577045
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  }
+ ]
+}

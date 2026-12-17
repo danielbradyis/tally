@@ -1,0 +1,297 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"9.1","name":"Fixed effects (within), CR1"},
+ "cases": [
+  {"id":"hc2way.coef","method":"hc2way.coef","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/coef"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/coef"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.374547891731507,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc2way.HC0","method":"hc2way.HC0","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/HC0"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/HC0"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0796812690931489,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0784303144813795,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc2way.HC1","method":"hc2way.HC1","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/HC1"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/HC1"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0906966592800312,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0892727687535662,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc2way.HC2","method":"hc2way.HC2","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/HC2"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/HC2"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0912895628349949,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0895886349091047,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc2way.HC3","method":"hc2way.HC3","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/HC3"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2way/HC3"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.104683135177224,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.102412561675505,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc2wayW.coef","method":"hc2wayW.coef","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/coef"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/coef"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.376550326940808,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc2wayW.HC0","method":"hc2wayW.HC0","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/HC0"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/HC0"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0781514389236529,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0796695828017461,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc2wayW.HC1","method":"hc2wayW.HC1","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/HC1"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/HC1"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0889553405583515,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.090683357438812,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc2wayW.HC2","method":"hc2wayW.HC2","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/HC2"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/HC2"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0900215209420138,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0918336343067297,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc2wayW.HC3","method":"hc2wayW.HC3","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/HC3"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc2wayW/HC3"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.103967062042521,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.106226002921685,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc3way.coef","method":"hc3way.coef","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/coef"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/coef"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.3508347791496,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc3way.HC0","method":"hc3way.HC0","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/HC0"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/HC0"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0755403731675423,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0812842660071035,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"0 (2)","value":0.0755403731675423,"tolerance":{"rel":1e-10,"abs":1e-14}}
+   ]},
+  {"id":"hc3way.HC1","method":"hc3way.HC1","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/HC1"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/HC1"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0916323275584104,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0985998106150238,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc3way.HC2","method":"hc3way.HC2","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/HC2"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/HC2"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0924246125391341,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0986849696815545,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hc3way.HC3","method":"hc3way.HC3","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/HC3"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hc3way/HC3"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.113284060119844,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.120099026418,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"hetero","method":"hetero","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/hetero"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/hetero"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":44},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0906966592704375,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0892727687484342,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"heteroW","method":"heteroW","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/heteroW"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/heteroW"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.0889553405179153,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0906833573822331,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"cr2_unit","method":"cr2_unit","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/cr2_unit"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/cr2_unit"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":53},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"se.0","value":0.0894183607617774,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"df.0","value":31.5193206899708,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"se.1","value":0.0931995112559527,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"df.1","value":26.9710351848657,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"gF","value":0.209440931911707,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"gdf2","value":30.6989721578586,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"gp","value":0.812186807574204,"tolerance":{"rel":1e-7,"abs":1e-14}}
+   ]},
+  {"id":"cr2_time","method":"cr2_time","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/cr2_time"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/cr2_time"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":53},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"se.0","value":0.0943920684425148,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"df.0","value":4.83575016134548,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"se.1","value":0.0672967220937861,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"df.1","value":4.7769907454578,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"gF","value":0.146578630187211,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"gdf2","value":3.83317138370886,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"gp","value":0.868277542366846,"tolerance":{"rel":1e-7,"abs":1e-14}}
+   ]},
+  {"id":"cr2_cl","method":"cr2_cl","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/cr2_cl"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/cr2_cl"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":53},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"se.0","value":0.0887431973497157,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"df.0","value":4.89474855821505,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"se.1","value":0.0718124057111948,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"df.1","value":4.82306068586051,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"gF","value":0.325941044500918,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"gdf2","value":3.86873396405315,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"gp","value":0.739913865865841,"tolerance":{"rel":1e-7,"abs":1e-14}}
+   ]},
+  {"id":"type3.F","method":"type3.F","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/type3/F"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/type3/F"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":66},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":8.85387749438126,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":1.40242961121529,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"2","value":1.17786015475039,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"3","value":1.08326876782815,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"type3.p","method":"type3.p","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/type3/p"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/type3/p"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":66},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.00339383596444931,"tolerance":{"rel":1e-7,"abs":1e-14}},
+    {"name":"1","value":0.249102317274398,"tolerance":{"rel":1e-7,"abs":1e-14}},
+    {"name":"2","value":0.279477136957296,"tolerance":{"rel":1e-7,"abs":1e-14}},
+    {"name":"3","value":0.341035806697848,"tolerance":{"rel":1e-7,"abs":1e-14}}
+   ]},
+  {"id":"type3HC3.F","method":"type3HC3.F","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/type3HC3/F"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/type3HC3/F"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":67},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":6.63194718335616,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":1.12812032495363,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"2","value":0.918222238791139,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"3","value":0.762226986292681,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"type3HC3.p","method":"type3HC3.p","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/type3HC3/p"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/type3HC3/p"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":67},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":0.010951639999522,"tolerance":{"rel":1e-7,"abs":1e-14}},
+    {"name":"1","value":0.326283558857615,"tolerance":{"rel":1e-7,"abs":1e-14}},
+    {"name":"2","value":0.339434468276055,"tolerance":{"rel":1e-7,"abs":1e-14}},
+    {"name":"3","value":0.468367019391227,"tolerance":{"rel":1e-7,"abs":1e-14}}
+   ]},
+  {"id":"fixef2.unit.values","method":"fixef2.unit.values","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2/unit/values"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2/unit/values"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":79},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":-2.17070149711805,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.0462796154836293,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"2","value":-0.431844529667128,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"3","value":-0.216667516800301,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"4","value":-0.291596794955118,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"5","value":-0.037651976220417,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"6","value":-0.454935480980637,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"7","value":-0.330983921730291,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"8","value":0.190592762406355,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"9","value":-0.5610651425591,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"10","value":-1.85185405163802,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"11","value":-0.696487940931359,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"12","value":-1.01379092029011,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"13","value":-1.14557128748071,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"14","value":0.829878781578603,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"15","value":0.0317809400942716,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"16","value":-0.682004476948528,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"17","value":-0.500968726903131,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"18","value":-0.926893018535026,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"19","value":-0.928836352955348,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"20","value":-0.949349935358755,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"21","value":-0.249943680919439,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"22","value":-0.435388925608123,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"23","value":-0.940677383295383,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"24","value":-2.0379345338927,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"25","value":-0.597740157101653,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"26","value":-0.0203273293957045,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"27","value":-1.16040404859633,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"28","value":-1.11825487544733,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"29","value":-0.782340645810494,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"30","value":-1.01112427439064,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"31","value":-1.43766987040807,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"32","value":-0.303413906246179,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"33","value":-0.574223963428084,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"34","value":-1.19158389778812,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"35","value":-0.677722404616891,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"36","value":-1.32150948034986,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"37","value":-1.1276372466325,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"38","value":-0.198692144499806,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"39","value":-0.375061517860801,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"fixef2.time.values","method":"fixef2.time.values","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2/time/values"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2/time/values"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":79},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"1","value":1.43622705322148,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"2","value":0.809045734963363,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"3","value":-0.0914942688706981,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"4","value":0.866510510569339,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"5","value":1.75215780325476,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"fixef2Shuffled.unit.values","method":"fixef2Shuffled.unit.values","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2Shuffled/unit/values"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2Shuffled/unit/values"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":79},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":-1.30419098654872,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.912790126052968,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"2","value":0.434665980902211,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"3","value":0.649842993769038,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"4","value":0.574913715614221,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"5","value":0.828858534348922,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"6","value":0.411575029588702,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"7","value":0.535526588839048,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"8","value":1.05710327297569,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"9","value":0.305445368010239,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"10","value":-0.985343541068679,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"11","value":0.17002256963798,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"12","value":-0.14728040972077,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"13","value":-0.27906077691137,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"14","value":1.69638929214794,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"15","value":0.898291450663611,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"16","value":0.184506033620811,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"17","value":0.365541783666208,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"18","value":-0.0603825079656872,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"19","value":-0.062325842386009,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"20","value":-0.0828394247894153,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"21","value":0.6165668296499,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"22","value":0.431121584961216,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"23","value":-0.0741668727260444,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"24","value":-1.17142402332336,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"25","value":0.268770353467685,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"26","value":0.846183181173635,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"27","value":-0.293893538026987,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"28","value":-0.251744364877995,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"29","value":0.0841698647588456,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"30","value":-0.144613763821303,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"31","value":-0.571159359838734,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"32","value":0.56309660432316,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"33","value":0.292286547141254,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"34","value":-0.325073387218778,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"35","value":0.188788105952448,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"36","value":-0.454998969780525,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"37","value":-0.261126736063165,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"38","value":0.667818366069533,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"39","value":0.491448992708537,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"fixef2Shuffled.time.values","method":"fixef2Shuffled.time.values","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2Shuffled/time/values"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2Shuffled/time/values"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":79},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":-0.866510510569339,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":0.569716542652145,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"2","value":-0.0574647756059754,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"3","value":-0.958004779440037,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"5","value":0.885647292685424,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"fixef2W.time.values","method":"fixef2W.time.values","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2W/time/values"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2W/time/values"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":79},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"0","value":-2.2047296074419,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"1","value":-0.84015259607876,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"2","value":-1.42524724198455,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"3","value":-2.37890265640917,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"4","value":-1.32474561567553,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"5","value":-0.418935124543075,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]},
+  {"id":"fixef2W.unit.values","method":"fixef2W.unit.values","data":{"storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2W/unit/values"},"reference":{"kind":"R","tool":"R, sandwich, clubSandwich, car, fixest","version":"fixest 0.14","call":"Robust errors, type 3 tests and fixed-effect estimates on fits with absorbed fixed effects (absorb.mjs, lm-7) against (1) R (lm7-refs.json, made by lm7-refs.R: sandwich and clubSandwich on the dummy-variable lm, car::Anova type 3, fixest 0.14 feols vcov \"hetero\" and fixef) at 1e-8, and (2) the dummy path in JavaScript at 1e-10. Run: node --test test/lm7.test.mjs (opening comment of the test file)","storedIn":"engine/lm/test/lm7-refs.json","at":"/fixef2W/unit/values"},"test":{"file":"engine/lm/test/lm7.test.mjs","line":79},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"1","value":2.2305034147043,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"2","value":1.82995120107898,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"3","value":2.16613713350203,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"4","value":1.9280227719483,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"5","value":2.21832955915721,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"6","value":1.81611442454539,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"7","value":1.82792947421891,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"8","value":2.44727452033695,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"9","value":1.72373162545877,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"10","value":0.405066384564463,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"11","value":1.52750825510703,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"12","value":1.10055152836601,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"13","value":1.14204524750348,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"14","value":3.19173260443027,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"15","value":2.20179087143372,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"16","value":1.55893454096151,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"17","value":1.72155693487177,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"18","value":1.37165519791823,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"19","value":1.32252559512341,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"20","value":1.2574678496435,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"21","value":1.92458688526287,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"22","value":1.8179528362277,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"23","value":1.28254440775186,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"24","value":0.156770518345023,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"25","value":1.72723347574827,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"26","value":2.26209729224252,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"27","value":1.05173446425136,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"28","value":1.14734377462262,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"29","value":1.41368610403702,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"30","value":1.17802360428002,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"31","value":0.669105289440693,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"32","value":1.91030536796103,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"33","value":1.62929968499019,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"34","value":1.06415003988545,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"35","value":1.5316764183571,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"36","value":0.856429816521976,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"37","value":1.03654683396653,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"38","value":2.10044758382789,"tolerance":{"rel":1e-8,"abs":1e-14}},
+    {"name":"39","value":2.02600323760255,"tolerance":{"rel":1e-8,"abs":1e-14}}
+   ]}
+ ]}

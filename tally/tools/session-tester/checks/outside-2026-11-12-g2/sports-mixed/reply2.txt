@@ -1,0 +1,25 @@
+Choice: agree, teams were randomised so the team is the unit; one sex-balanced value per team then Welch's t test is a valid cluster-level analysis (my own choice was a mixed model with a random team intercept, which gives a similar answer here: difference 6.06, SE 2.07; the cluster-level test is the more robust choice with only 8 teams).
+1. agree; One value per team (mean of each sex in the team, then the plain mean of the two), then Welch's t test; pandas groupby(side, holder, sex).mean(), then mean over the two sexes, then scipy.stats.ttest_ind(B, A, equal_var=False)
+2. agree; 4 team values on side A, 4 on side B (A: 24.475, 23.1625, 25.46, 24.2725; B: 33.5225, 26.4175, 30.85, 33.8125); pandas groupby as in 1
+3. agree; side A 4, side B 4; count of team values
+4. agree; side A 24.3425, side B 31.1506 (31.150625); numpy mean of team values
+5. agree; side A 0.942278, side B 3.42560; numpy std(ddof=1) of team values
+6. agree; 6.808125 (Tally's 6.80813 and my printed 6.80812 are the same number rounded at the half); B mean minus A mean
+7. agree; 1.55089, 12.0654; scipy ttest_ind(B, A, equal_var=False).confidence_interval(0.95)
+8. agree; 3.8325; scipy ttest_ind(B, A, equal_var=False).statistic
+9. agree; 3.45139; Welch-Satterthwaite formula by hand from the two variances and n = 4
+10. agree; 0.0243579; scipy ttest_ind(B, A, equal_var=False).pvalue, two-sided
+11. agree; One value per team (sexes averaged), then Welch's t test; as in 1 on also 1
+12. agree; 4 and 4 team values (A: 10.5725, 10.075, 12.3325, 9.31; B: 13.9375, 12.18, 10.86, 13.7475); as in 2
+13. agree; side A 4, side B 4; count
+14. agree; side A 10.5725, side B 12.6813 (12.68125); numpy mean
+15. agree; side A 1.28310, side B 1.44721; numpy std(ddof=1)
+16. agree; 2.10875; B mean minus A mean
+17. agree; -0.265795, 4.48329; scipy ttest_ind(..., equal_var=False).confidence_interval(0.95)
+18. agree; 2.1806; scipy ttest_ind(..., equal_var=False).statistic
+19. agree; 5.91513; Welch-Satterthwaite formula by hand
+20. agree; 0.0726493; scipy ttest_ind(..., equal_var=False).pvalue, two-sided
+21. agree; 0.0726493; statsmodels multipletests([p], method='holm') (one test, so unchanged)
+Power: agree for P1 to P7, all within the stated tolerance 3 x sqrt(SE1^2 + SE2^2); own vectorised NumPy simulation, 20,000 runs per figure (P7 also a root search with 40,000 runs per evaluation), model: total SD split as sex share x SD^2 (males 2 x sqrt(share) x SD above females, sexes alternating F, M in creation order), then holder share of the rest as a team random effect and the remainder as player noise, mean 25 plus the effect on side B, rounded to 2 dp, then the same team value and Welch test. P1 56.1% (Tally 60.3, difference 4.2, tolerance 4.8); P2 4.0% (Tally 4.5; Tally's 4.5 is within 3 of its own SEs of 5%, 0.5 below vs 2.1 allowed; mine too); P3 SD 3.75 80.9%, SD 7.5 28.7% (Tally 82.4, 30.0); P4 0.05 65.2%, 0.5 44.0% (Tally 68.3, 46.7); P5 0 47.3%, 0.4 68.8% (Tally 49.5, 71.6); P6 +1.5 6.9%, +3 17.5%, +4.5 35.3%, +6 56.1%, +7.5 75.6%, +9 88.7%, +12 98.7%; P7 about +7.93 (probit interpolation between +7.5 and +9 on my curve: 7.93; root search: 7.93) against Tally's +7.65, a difference of 0.28, within the Monte Carlo error of Tally's 1000-run curve (about 0.15 to 0.2 per SE at that slope). Note: Tally's figures are higher than mine on 12 of 14 points (by 0.2 to 4.2 points); P1 at 200,000 runs is 56.1%, and over 200 batches of 1000 runs the SD was 1.5 points, so Tally's 60.3% sits about 2.8 SDs high. With common random numbers one high draw of noise would shift all figures together, so this is consistent with chance, but it is near the edge; a re-run of Tally with 10,000 or more runs would settle it. For reference a noncentral t (Student, df 6, team-mean SD sqrt(10)) gives 61.2%, but the Welch test is less powerful than that at n = 4 per side, so the simulation, not that formula, is the right check.
+Largest difference found: power P1, 60.3% (Tally) against 56.1% (mine), 4.2 percentage points (tolerance 4.8); among the numbered results, none beyond rounding (largest 0.000005 on result 6).
+Verdict: pass

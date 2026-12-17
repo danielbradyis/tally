@@ -1,0 +1,175 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"13.8","name":"CMH, Breslow-Day, generalised CMH"},
+ "cases": [
+  {"id":"tables: cmh: pooled OR, interval and chi-square against statsmodels and R mantelhaen.test; exact beside it","method":"cmh: pooled OR, interval and chi-square against statsmodels and R mantelhaen.test; exact beside it","data":{"storedIn":"engine/results/test/tables.test.mjs","at":"test \"cmh: pooled OR, interval and chi-square against statsmodels and R mantelhaen.test; exact beside it\""},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, R","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results/tables.mjs against SciPy 1.18.1, statsmodels 0.15.0 and R (base, mantelhaen.test, fisher.test). (comment at line 1)","storedIn":"engine/results/test/tables.test.mjs","at":"line 9"},"test":{"file":"engine/results/test/tables.test.mjs","line":142},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"or","value":2.8891537544696066,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"chi2","value":7.739251663247416,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"R chi2","value":7.73925166324742,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.005403318857133854,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"exact p","value":0.00582235397853713,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"exact or","value":2.91730919585365,"tolerance":{"rel":0.0001,"relFloor":1}}
+   ]},
+  {"id":"tables: gcmh: general association against R mantelhaen.test for a 3 x 3 x 3 table","method":"gcmh: general association against R mantelhaen.test for a 3 x 3 x 3 table","data":{"storedIn":"engine/results/test/tables.test.mjs","at":"test \"gcmh: general association against R mantelhaen.test for a 3 x 3 x 3 table\""},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, R","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results/tables.mjs against SciPy 1.18.1, statsmodels 0.15.0 and R (base, mantelhaen.test, fisher.test). (comment at line 1)","storedIn":"engine/results/test/tables.test.mjs","at":"line 9"},"test":{"file":"engine/results/test/tables.test.mjs","line":166},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"Q","value":13.5245114834422,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.00897795849678497,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"cmh.1","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/27/args"},"reference":{"kind":"Python","tool":"statsmodels, SciPy","version":"statsmodels 0.15.0, SciPy 1.18.1","call":"statsmodels 0.15.0 StratifiedTable (chi2, pooled odds ratio, interval); exact part: SciPy hypergeom convolved, brentq","storedIn":"engine/ranks/test/reference.json","at":"/cases/27"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":6.063289135432146,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"p","value":0.013802039176096237,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"oddsRatio","value":4.06083650190114,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"ci.0","value":1.441081758193358,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"ci.1","value":11.44306560083462,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pLess","value":0.9987161608394455,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pGreater","value":0.006094454713433249,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.p","value":0.007943150153628419,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pDoubled","value":0.012188909426866498,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.oddsRatio","value":4.005622805929339,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.ci.0","value":1.3043145126758904,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.ci.1","value":13.458656552832844,"tolerance":{"rel":1e-8,"abs":1e-300}}
+   ]},
+  {"id":"cmh.uncorrected.1","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/28/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0 test_null_odds(correction=False)","storedIn":"engine/ranks/test/reference.json","at":"/cases/28"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":7.312941344394573,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"p","value":0.006845977986562057,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"cmh.2","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/29/args"},"reference":{"kind":"Python","tool":"statsmodels, SciPy","version":"statsmodels 0.15.0, SciPy 1.18.1","call":"statsmodels 0.15.0 StratifiedTable (chi2, pooled odds ratio, interval); exact part: SciPy hypergeom convolved, brentq","storedIn":"engine/ranks/test/reference.json","at":"/cases/29"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":0.50682261208577,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"p","value":0.47651756742492934,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"oddsRatio","value":1.9655172413793103,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"ci.0","value":0.51789113232566,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"ci.1","value":7.4595948550245526,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pLess","value":0.9266060280046295,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pGreater","value":0.23509218054672607,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.p","value":0.4701843610934522,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pDoubled","value":0.47018436109345213,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.oddsRatio","value":2.16005145553554,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.ci.0","value":0.4219096760781506,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.ci.1","value":12.084724140231026,"tolerance":{"rel":1e-8,"abs":1e-300}}
+   ]},
+  {"id":"cmh.uncorrected.2","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/30/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0 test_null_odds(correction=False)","storedIn":"engine/ranks/test/reference.json","at":"/cases/30"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":1.1403508771929824,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"p","value":0.2855781976173082,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"cmh.3","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/31/args"},"reference":{"kind":"Python","tool":"statsmodels, SciPy","version":"statsmodels 0.15.0, SciPy 1.18.1","call":"statsmodels 0.15.0 StratifiedTable (chi2, pooled odds ratio, interval); exact part: SciPy hypergeom convolved, brentq","storedIn":"engine/ranks/test/reference.json","at":"/cases/31"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":4.563576285303863,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"p","value":0.03265880890153061,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"oddsRatio","value":2.3569291271266137,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"ci.0","value":1.1238853020677615,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"ci.1","value":4.942777434741194,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pLess","value":0.9942133595899627,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pGreater","value":0.015796887005871074,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.p","value":0.025857929403892196,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pDoubled","value":0.03159377401174215,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.oddsRatio","value":2.3896612470209755,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.ci.0","value":1.072380650015793,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.ci.1","value":5.441592239759683,"tolerance":{"rel":1e-8,"abs":1e-300}}
+   ]},
+  {"id":"cmh.uncorrected.3","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/32/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0 test_null_odds(correction=False)","storedIn":"engine/ranks/test/reference.json","at":"/cases/32"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":5.388235460946179,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"p","value":0.020272961211132423,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"cmh.4","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/33/args"},"reference":{"kind":"Python","tool":"statsmodels, SciPy","version":"statsmodels 0.15.0, SciPy 1.18.1","call":"statsmodels 0.15.0 StratifiedTable (chi2, pooled odds ratio, interval); exact part: SciPy hypergeom convolved, brentq","storedIn":"engine/ranks/test/reference.json","at":"/cases/33"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":7.225231481481481,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"p","value":0.007188590228324077,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"oddsRatio","value":0.034482758620689655,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"ci.0","value":0.0026986893373176714,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"ci.1","value":0.4406067143966259,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pLess","value":0.0023892191724359554,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pGreater","value":0.9999161677483355,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.p","value":0.00477843834487191,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.pDoubled","value":0.004778438344871911,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.oddsRatio","value":0.050227862687629826,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.ci.0","value":0.0009243415825758808,"tolerance":{"rel":1e-8,"abs":1e-300}},
+    {"name":"exact.ci.1","value":0.5094329380174087,"tolerance":{"rel":1e-8,"abs":1e-300}}
+   ]},
+  {"id":"cmh.uncorrected.4","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/34/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0 test_null_odds(correction=False)","storedIn":"engine/ranks/test/reference.json","at":"/cases/34"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":9.437037037037037,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"p","value":0.0021264676464243237,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"cmh.single.1","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/35/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 fisher_exact and contingency.odds_ratio(kind='conditional')","storedIn":"engine/ranks/test/reference.json","at":"/cases/35"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"exact.pGreater","value":0.024475524475524483,"tolerance":{"rel":1e-7,"abs":1e-300}},
+    {"name":"exact.pLess","value":0.9991258741258742,"tolerance":{"rel":1e-7,"abs":1e-300}},
+    {"name":"exact.oddsRatio","value":15.465819716921013,"tolerance":{"rel":1e-7,"abs":1e-300}},
+    {"name":"exact.ci.0","value":1.0088492079476723,"tolerance":{"rel":1e-7,"abs":1e-300}},
+    {"name":"exact.ci.1","value":1059.6394950862782,"tolerance":{"rel":1e-7,"abs":1e-300}}
+   ]},
+  {"id":"cmh.single.2","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/36/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 fisher_exact and contingency.odds_ratio(kind='conditional')","storedIn":"engine/ranks/test/reference.json","at":"/cases/36"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"exact.pGreater","value":0.024426555843105636,"tolerance":{"rel":1e-7,"abs":1e-300}},
+    {"name":"exact.pLess","value":0.9959309280922668,"tolerance":{"rel":1e-7,"abs":1e-300}},
+    {"name":"exact.oddsRatio","value":4.586730434376699,"tolerance":{"rel":1e-7,"abs":1e-300}},
+    {"name":"exact.ci.0","value":1.0063298166860701,"tolerance":{"rel":1e-7,"abs":1e-300}},
+    {"name":"exact.ci.1","value":24.264482923282195,"tolerance":{"rel":1e-7,"abs":1e-300}}
+   ]},
+  {"id":"cmh.2strata","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/13/args"},"reference":{"kind":"R","tool":"R","version":"R 4.6.2","call":"R stats::mantelhaen.test (correct = TRUE; exact tails); exact estimate and interval re-solved in R with uniroot tol 1e-13 (R's own agree to 1e-3); doubled = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/13"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":2.07844574780059,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"p","value":0.149392225309538,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"oddsRatio","value":6.15555555555556,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.pLess","value":0.990992340992341,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.pGreater","value":0.0695138195138195,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.pDoubled","value":0.139027639027639,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.oddsRatio","value":5.06533435483371,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.ci.0","value":0.677316939548867,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.ci.1","value":48.7163067039212,"tolerance":{"rel":0.000001,"relFloor":1e-12}}
+   ]},
+  {"id":"cmh.3strata","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/14/args"},"reference":{"kind":"R","tool":"R","version":"R 4.6.2","call":"R stats::mantelhaen.test (correct = TRUE; exact tails); exact estimate and interval re-solved in R with uniroot tol 1e-13 (R's own agree to 1e-3); doubled = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/14"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":4.80012657122905,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"p","value":0.0284576461712343,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"oddsRatio","value":5.28669724770642,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.pLess","value":0.998063672570983,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.pGreater","value":0.0125201654860807,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.pDoubled","value":0.0250403309721614,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.oddsRatio","value":5.10487040142828,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.ci.0","value":1.18553561126843,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.ci.1","value":27.0307938873883,"tolerance":{"rel":0.000001,"relFloor":1e-12}}
+   ]},
+  {"id":"cmh.4strata","method":"mantelHaenszel","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/15/args"},"reference":{"kind":"R","tool":"R","version":"R 4.6.2","call":"R stats::mantelhaen.test (correct = TRUE; exact tails); exact estimate and interval re-solved in R with uniroot tol 1e-13 (R's own agree to 1e-3); doubled = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/15"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":1.33567725606563,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"p","value":0.247797733817104,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"oddsRatio","value":2.17073170731707,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.pLess","value":0.958421143785176,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.pGreater","value":0.121975777440592,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.pDoubled","value":0.243951554881185,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.oddsRatio","value":2.24327404027588,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.ci.0","value":0.643016578006256,"tolerance":{"rel":0.000001,"relFloor":1e-12}},
+    {"name":"exact.ci.1","value":8.12600640408358,"tolerance":{"rel":0.000001,"relFloor":1e-12}}
+   ]},
+  {"id":"bd.3","method":"breslowDay","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/21/args"},"reference":{"kind":"R","tool":"R, epiR","version":"R 4.3.3, epiR 2.0.67","call":"R function epiR::epi.2by2 bOR.homog","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/21"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bOR","value":0.105565212134364,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"p.bOR","value":0.948586206954919,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"bd.5","method":"breslowDay","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/22/args"},"reference":{"kind":"R","tool":"R, epiR","version":"R 4.3.3, epiR 2.0.67","call":"R function epiR::epi.2by2 bOR.homog","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/22"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bOR","value":18.2574260952646,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"p.bOR","value":0.00109901738900919,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"sm.bd.3","method":"breslowDay","data":{"storedIn":"engine/ranks/test/reference2.json","at":"/cases/5/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels test_equal_odds","storedIn":"engine/ranks/test/reference2.json","at":"/cases/5"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":0.1055652121343641,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.9485862069549192,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"chi2Tarone","value":0.10554641660422762,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"pTarone","value":0.9485951215871279,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"oddsRatioMH","value":3.405449369662464,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"sm.bd.4.hetero","method":"breslowDay","data":{"storedIn":"engine/ranks/test/reference2.json","at":"/cases/6/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels test_equal_odds","storedIn":"engine/ranks/test/reference2.json","at":"/cases/6"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":35.28825178885214,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":1.0588407817202494e-7,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"chi2Tarone","value":35.276496754357154,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"pTarone","value":1.0649143400431882e-7,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"oddsRatioMH","value":1.1852242302543508,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]}
+ ]}

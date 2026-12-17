@@ -1,0 +1,47 @@
+== result 1: share per pool ~ side * strain + sex + repeat (OLS, Type III)
+ok  side: F, df, p F: tester 49.45197604, statsmodels 49.45197604
+ok  side: F, df, p p: tester 3.364572077e-10, statsmodels 3.364572077e-10
+ok  strain: F, df, p F: tester 0.550823615, statsmodels 0.550823615
+ok  strain: F, df, p p: tester 0.4598517195, statsmodels 0.4598517195
+ok  interaction: F, df, p F: tester 1.45554358, statsmodels 1.45554358
+ok  interaction: F, df, p p: tester 0.2307005805, statsmodels 0.2307005805
+ok  residual df: tester 93, statsmodels 93
+ok  averaged effect: tester 0.2748397436, statsmodels 0.2748397436
+ok  averaged effect, lower 95%: tester 0.197228684, statsmodels 0.197228684
+ok  averaged effect, upper 95%: tester 0.3524508032, statsmodels 0.3524508032
+ok  effect within strain 1: tester 0.3220095549, statsmodels 0.3220095549
+ok  within strain 1, lower 95%: tester 0.2122302346, statsmodels 0.2122302346
+ok  effect within strain 2: tester 0.2276699323, statsmodels 0.2276699323
+ok  within strain 2, lower 95%: tester 0.117890612, statsmodels 0.117890612
+ok  interaction estimate: tester 0.09433962264, statsmodels 0.09433962264
+ok  interaction p: tester 0.2307005805, statsmodels 0.2307005805
+== result 2: end per pool ~ side * strain + sex + repeat + start (OLS, Type III)
+ok  side: F, df, p F: tester 242.5081711, statsmodels 242.5081711
+ok  side: F, df, p p: tester 1.579431598e-27, statsmodels 1.579431598e-27
+ok  strain: F, df, p F: tester 0.500754405, statsmodels 0.500754405
+ok  strain: F, df, p p: tester 0.48095766, statsmodels 0.48095766
+ok  interaction: F, df, p F: tester 2.663997768, statsmodels 2.663997768
+ok  interaction: F, df, p p: tester 0.1060608135, statsmodels 0.1060608135
+ok  residual df: tester 92, statsmodels 92
+ok  slope of end on start: tester 0.9279311129, statsmodels 0.9279311129
+ok  averaged effect: tester 1.234796349, statsmodels 1.234796349
+ok  averaged effect, lower 95%: tester 1.077314586, statsmodels 1.077314586
+ok  averaged effect, upper 95%: tester 1.392278112, statsmodels 1.392278112
+ok  effect within strain 1: tester 1.109868112, statsmodels 1.109868112
+ok  within strain 1, lower 95%: tester 0.8899202668, statsmodels 0.8899202668
+ok  effect within strain 2: tester 1.359724586, statsmodels 1.359724586
+ok  within strain 2, lower 95%: tester 1.141912242, statsmodels 1.141912242
+ok  interaction estimate: tester -0.2498564732, statsmodels -0.2498564732
+ok  interaction p: tester 0.1060608135, statsmodels 0.1060608135
+ok  Holm p, result 1: tester 3.364572077e-10, statsmodels 3.364572077e-10
+ok  Holm p, result 2: tester 3.158863195e-27, statsmodels 3.158863195e-27
+== the catalogue's method for the climbing shares (8.12), not in the tester: quasi-binomial GLM, pool as unit, logit link
+                                  chi2        P>chi2  df constraint
+Intercept                    18.697757  1.531626e-05              1
+C(side, Sum)                 44.936460  2.035327e-11              1
+C(strain, Sum)                0.837074  3.602348e-01              1
+C(sex, Sum)                  58.609052  1.923296e-14              1
+C(rep, Sum)                  34.392369  3.402451e-08              2
+C(side, Sum):C(strain, Sum)   1.823373  1.769123e-01              1
+dispersion (Pearson chi-square / df): 1.972
+0 mismatch(es)

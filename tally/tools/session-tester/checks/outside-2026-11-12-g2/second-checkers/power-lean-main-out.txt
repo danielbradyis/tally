@@ -1,0 +1,34 @@
+file                diff  Tally    mine myMCSE z(TallySE)
+education            1.5    7.1    7.03   0.11       0.08
+education              3   17.1   16.99   0.17       0.09
+education            4.5   35.8   34.14   0.21       1.09
+education              6   56.7   53.92   0.11       1.78
+education            7.5   75.9   72.99   0.20       2.15
+education              9   88.5   86.98   0.15       1.51
+education             12   98.5   98.32   0.06       0.47
+education-places     1.5    6.6    6.71   0.11      -0.14
+education-places       3   16.4   16.61   0.17      -0.18
+education-places     4.5   34.0   32.81   0.21       0.80
+education-places       6   55.3   52.80   0.11       1.59
+education-places     7.5   74.1   71.20   0.20       2.09
+education-places       9   86.6   84.60   0.16       1.85
+education-places      12   96.9   97.08   0.08      -0.32
+sports-mixed         1.5    7.3    7.23   0.12       0.09
+sports-mixed           3   17.2   17.90   0.17      -0.58
+sports-mixed         4.5   37.1   35.88   0.21       0.80
+sports-mixed           6   60.3   56.37   0.11       2.54
+sports-mixed         7.5   78.6   75.60   0.19       2.31
+sports-mixed           9   89.8   88.74   0.14       1.11
+sports-mixed          12   98.9   98.74   0.05       0.49
+mice-m               0.5   11.1   11.19   0.14      -0.09
+mice-m                 1   30.8   30.22   0.21       0.40
+mice-m               1.5   58.3   57.50   0.22       0.51
+mice-m                 2   82.7   81.21   0.09       1.24
+mice-m               2.5   94.4   93.90   0.11       0.69
+mice-m                 3   98.9   98.46   0.05       1.32
+mice-m                 4  100.0   99.93   0.01        nan
+mice-m SD0.776         2  100.0  100.00   0.00        nan
+mice-m SD1.897         2   95.5   95.11   0.10       0.59
+mice 6 cages, 500k: 81.0458
+mice 5 cages, 500k: 69.736
+mice SD0.776 min p check, 200k: 100.0

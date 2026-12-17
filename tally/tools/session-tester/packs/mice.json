@@ -1,0 +1,300 @@
+{
+  "format": 1,
+  "version": 1,
+  "id": "mice",
+  "name": "Mice",
+  "field": "Laboratory animals",
+  "words": {
+    "line_one": "strain",
+    "line_each": "in each strain or line",
+    "line_all": "the strains or lines",
+    "subject": "mouse",
+    "subjects": "mice",
+    "holder": "cage",
+    "holders": "cages",
+    "place": "room",
+    "places": "rooms",
+    "origin": "litter",
+    "origins": "litters",
+    "line": "Strain or line",
+    "line_examples": "C57BL/6J, BALB/c, CD-1",
+    "leave": "taken out of the study early",
+    "people": "the people who care for them",
+    "pick_bias": "the healthier-looking mice",
+    "line_q": "Which strain or line of mice?",
+    "sample_eg": "blood or a tissue",
+    "same_conditions": "temperature, humidity, light, bedding, food and water",
+    "welfare_check": "Weighing mice for their welfare",
+    "falls_ill": "falls ill",
+    "lost_item": "sample"
+  },
+  "features": {
+    "sexes": true,
+    "sexes_apart": true,
+    "housing": "choice",
+    "social": true,
+    "origin": true,
+    "age": true,
+    "reuse": true,
+    "crossover": false,
+    "endpoint": true,
+    "consent": false,
+    "length": true,
+    "settle": true
+  },
+  "source_options": [
+    {
+      "id": "buy",
+      "label": "We will buy them from a supplier"
+    },
+    {
+      "id": "have",
+      "label": "We already have them"
+    },
+    {
+      "id": "breed",
+      "label": "We will breed them"
+    },
+    {
+      "id": "nd",
+      "label": "Not decided yet"
+    }
+  ],
+  "related_options": [
+    {
+      "id": "one",
+      "label": "All from one litter"
+    },
+    {
+      "id": "same",
+      "label": "Same parents, over several litters"
+    },
+    {
+      "id": "several",
+      "label": "From several litters"
+    },
+    {
+      "id": "some",
+      "label": "Some related, some not"
+    },
+    {
+      "id": "none",
+      "label": "Not related"
+    },
+    {
+      "id": "dk",
+      "label": "Don't know"
+    }
+  ],
+  "measures": [
+    {
+      "id": "bw",
+      "label": "Body weight",
+      "kind": "number",
+      "unit": "g"
+    },
+    {
+      "id": "glu",
+      "label": "Blood glucose",
+      "kind": "number",
+      "unit": "mmol/L",
+      "sample": true,
+      "sample_of": "blood"
+    },
+    {
+      "id": "liver",
+      "label": "Liver weight",
+      "kind": "number",
+      "unit": "g"
+    },
+    {
+      "id": "food",
+      "label": "Food eaten",
+      "kind": "number",
+      "unit": "g",
+      "auto": true
+    },
+    {
+      "id": "act",
+      "label": "Activity",
+      "kind": "ask",
+      "auto": true
+    },
+    {
+      "id": "surv",
+      "label": "Survival",
+      "kind": "time"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "food",
+      "label": "A different diet that replaces an ingredient",
+      "reach": true,
+      "made": true,
+      "food": true,
+      "replaces": true,
+      "replaces_eg": "wheat flour",
+      "usual_name": "the usual diet",
+      "give_q": "Who will feed the {subjects} each day?",
+      "usual": [
+        "The usual diet",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "mixed",
+      "label": "Something added to the food",
+      "reach": true,
+      "made": true,
+      "food": true,
+      "vehicle_is": "food",
+      "give_q": "Who will feed the {subjects} each day?",
+      "usual": [
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "add_water",
+      "label": "Something added to the water",
+      "reach": true,
+      "made": true,
+      "vehicle_is": "water",
+      "give_q": "Who will give the {subjects} their water each day?",
+      "usual": [
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "pill",
+      "label": "A tablet or supplement",
+      "usual": [
+        "The same tablet or supplement without the active part",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "inj",
+      "label": "An injection",
+      "usual": [
+        "An injection of saline or the carrier",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ],
+      "vehicle": true
+    },
+    {
+      "id": "live",
+      "label": "Live bacteria, yeast or cells",
+      "live": true,
+      "usual": [
+        "The same liquid without the live cells",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "age_units": [
+    "days",
+    "weeks",
+    "months"
+  ],
+  "length_units": [
+    "days",
+    "weeks",
+    "months"
+  ],
+  "social_why": "Mice are social animals. Housing them alone can change how much they eat and how much fat they carry, so it can change what you measure. Comparing {given} across your {your_n} does not need them alone.",
+  "default_per_origin": 4,
+  "default_per_origin_note": "Offspring measured from each {origin} when the number of parents is not given: a default of the session tester with no measured source (12 November 2026).",
+  "default_per_holder": 4,
+  "related_known_options": [
+    {
+      "id": "known",
+      "label": "Yes, I know which litter each is from"
+    },
+    {
+      "id": "unknown",
+      "label": "No, I don't know"
+    }
+  ],
+  "max_one_origin": 20,
+  "max_one_origin_note": "Provisional: no sourced litter size in species.json yet; the warning states no number.",
+  "large_n": 100,
+  "social_more": "Studies of single housing in male mice report changes in fat and food intake, though not always in the same direction: in one, fat rose and food intake fell while body weight stayed the same (Sun and others 2014, PMC4897244); in another, the direction of food intake depended on how it was measured (Benfato and others 2022, PMC8516156). Your licence sets the housing rules.",
+  "records_options": [
+    {
+      "id": "birth",
+      "label": "Date of birth"
+    },
+    {
+      "id": "parents",
+      "label": "Parents or litter"
+    },
+    {
+      "id": "weight",
+      "label": "Weights from before the study"
+    },
+    {
+      "id": "health",
+      "label": "Health report"
+    },
+    {
+      "id": "treat",
+      "label": "Earlier treatments or studies"
+    }
+  ],
+  "records_more": "Mice lose weight in transport and need time to settle: most measures settle within 1 to 7 days, longer for young or stressed animals (Obernier and Baldwin 2006, ILAR Journal 47: 364). A weight taken after they settle is the better starting point.",
+  "line_options": [
+    {
+      "id": "l0",
+      "label": "C57BL/6J"
+    },
+    {
+      "id": "l1",
+      "label": "BALB/c"
+    },
+    {
+      "id": "l2",
+      "label": "CD-1"
+    },
+    {
+      "id": "l3",
+      "label": "A genetically modified line"
+    }
+  ],
+  "overrides": {},
+  "holder_diff_options": [
+    {
+      "id": "none",
+      "label": "Nothing"
+    },
+    {
+      "id": "place",
+      "label": "Room"
+    },
+    {
+      "id": "rack",
+      "label": "Rack or shelf"
+    },
+    {
+      "id": "light",
+      "label": "Light"
+    },
+    {
+      "id": "temp",
+      "label": "Temperature"
+    },
+    {
+      "id": "bedding",
+      "label": "Bedding or enrichment"
+    }
+  ]
+}

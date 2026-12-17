@@ -1,0 +1,5 @@
+Test: Linear mixed model of test score on programme plus sex, with a random intercept for school, two-sided, using small-sample (Kenward-Roger or Satterthwaite) degrees of freedom; equivalently, with balanced data, a two-sample t-test on the 6 sex-adjusted school means (4 df).
+Reason: Schools, not pupils, were randomised (3 per arm, 4 pupils each), so pupils within a school are not independent and the effective sample size is 6 clusters; sex was named as a factor to adjust for.
+Assumptions: Approximately normal residuals and school effects, equal variance across arms, independence between schools, additive sex effect with no programme-by-sex interaction.
+Would you first ask the trialist anything? Is the unit randomised the school or the class (the study says both), and is there one class per school?
+Confidence: medium

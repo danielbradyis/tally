@@ -1,0 +1,222 @@
+{
+ "id": "logwelchanova",
+ "test": "Welch's ANOVA on log values",
+ "family": "parametric",
+ "for": "Do three or more groups differ by a factor? Pairwise results as ratios of geometric means.",
+ "plain": "For data made by percentages: compares the groups on a log scale, where the shapes are closer to bells, and reports how many times larger each group is than another.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "positive",
+   "title": "Every value above zero",
+   "plain": "A log scale needs every value to be above zero. Tally never adds a small number to zeros silently, because that changes the answer."
+  },
+  {
+   "id": "lognormal-groups",
+   "title": "Each group roughly bell-shaped on a log scale",
+   "plain": "After taking logarithms, each group's values look like they came from a bell shape. Typical of growth, concentrations and expression levels."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not for values of zero or below, for the same units measured more than once, or for units that share a cage or class and are counted as separate.",
+ "example": {
+  "title": "Body weight of mice on arrival, by shipment",
+  "question": "Does the body weight of outbred mice on arrival differ between three shipments?",
+  "source": "Parker et al., Nature Genetics 48:919 (2016); Dryad doi:10.5061/dryad.2rs41. CC0.",
+  "licence": "CC0",
+  "rows": "The first 12 male mice with a weight, not flagged discard or mixup, from each of the shipments (rounds) SW1, SW2 and SW3.",
+  "dataSha": "783442d5053c7867e58d747e4f2a4391f05bdd0db4884ed68d0554f8b3f7c6c5"
+ },
+ "result": {
+  "words": "Body weight on arrival differed among the 3 shipments (Welch's F(2, 18.30) = 8.92, P = 0.0020), and all 3 pairs differed significantly (ratios of geometric means: SW2 over SW1, 1.16, Holm-adjusted P = 0.012; SW3 over SW1, 0.86, Holm-adjusted P = 0.028; SW3 over SW2, 0.74, Holm-adjusted P = 0.0013).",
+  "head": [
+   "Shipment",
+   "Mice",
+   "Body weight on arrival (g), geometric mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "SW1",
+    "12",
+    "22.6 (21.6 to 23.6)"
+   ],
+   [
+    "SW2",
+    "12",
+    "26.2 (23.8 to 28.8)"
+   ],
+   [
+    "SW3",
+    "12",
+    "19.5 (17.2 to 22.1)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "welch_anova",
+   "scale": "log",
+   "groups": [
+    {
+     "name": "SW1",
+     "n": 12,
+     "mean": 22.61666666666667,
+     "sd": 1.4540434739863948,
+     "median": 22.9,
+     "geometricMean": 22.571276686721397
+    },
+    {
+     "name": "SW2",
+     "n": 12,
+     "mean": 26.45833333333333,
+     "sd": 3.8362999061200846,
+     "median": 26.05,
+     "geometricMean": 26.197132990216694
+    },
+    {
+     "name": "SW3",
+     "n": 12,
+     "mean": 19.84166666666667,
+     "sd": 3.8852771828891157,
+     "median": 19.4,
+     "geometricMean": 19.49820846723192
+    }
+   ],
+   "leftOut": [],
+   "test": {
+    "statistic": "F",
+    "value": 8.915307105637915,
+    "df": [
+     2,
+     18.300434124248714
+    ],
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.00198084487228797,
+    "shown": "0.0020",
+    "belowFloor": false
+   },
+   "effect": {
+    "kind": "ratio",
+    "level": 0.95,
+    "family": {
+     "adjustment": "holm",
+     "size": 3,
+     "of": "all_pairs",
+     "control": null
+    },
+    "pairs": [
+     {
+      "estimate": 1.160640284279018,
+      "simultaneous": "bonferroni",
+      "t": 3.16682701691235,
+      "df": 15.327908795619825,
+      "p": 0.006243594815802841,
+      "shown": "0.0062",
+      "belowFloor": false,
+      "pHolm": 0.012487189631605682,
+      "pHolmShown": "0.012",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 0.8638504918378254,
+      "simultaneous": "bonferroni",
+      "t": -2.4555937231550105,
+      "df": 13.571672984789139,
+      "p": 0.028219498626268113,
+      "shown": "0.028",
+      "belowFloor": false,
+      "pHolm": 0.028219498626268113,
+      "pHolmShown": "0.028",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": 0.7442878758722764,
+      "simultaneous": "bonferroni",
+      "t": -4.171451719100729,
+      "df": 20.53375000761667,
+      "p": 0.00044906710285515765,
+      "shown": "0.00045",
+      "belowFloor": false,
+      "pHolm": 0.001347201308565473,
+      "pHolmShown": "0.0013",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "residuals_standardised_within_group",
+     "statistic": "W",
+     "value": 0.9624452203064445,
+     "p": 0.25546011350612874,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 36,
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_group",
+     "on": "games_howell",
+     "statistic": "smallest_n",
+     "value": 12,
+     "threshold": 6,
+     "outcome": "at_or_above_threshold",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "games_howell",
+    "basis": "TA-G1-3",
+    "result": {
+     "pairs": [
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "counts": {
+    "byGroup": [
+     12,
+     12,
+     12
+    ],
+    "total": 36
+   },
+   "units": {
+    "stated": true,
+    "n": 36,
+    "rows": 36
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "SW1, SW2 and SW3 were compared with Welch's one-way ANOVA on natural-log-transformed values, followed by Welch's t-test of each pair with Holm's correction (α = 0.05); differences are given as ratios of geometric means.",
+  "results": "Body weight on arrival differed among the 3 shipments (Welch's F(2, 18.30) = 8.92, P = 0.0020), and all 3 pairs differed significantly (ratios of geometric means: SW2 over SW1, 1.16, Holm-adjusted P = 0.012; SW3 over SW1, 0.86, Holm-adjusted P = 0.028; SW3 over SW2, 0.74, Holm-adjusted P = 0.0013)."
+ },
+ "figure": {
+  "file": "logwelchanova.svg",
+  "legend": "Body weight on arrival of mice (Mus musculus) on three shipments. Each dot is one mouse (n = 12 mice per shipment). Bold mark: geometric mean.",
+  "svgSha": "cb3cfc960e13da6b87a975599538d6ad71c5b91234647da3d34dc1c770685704"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

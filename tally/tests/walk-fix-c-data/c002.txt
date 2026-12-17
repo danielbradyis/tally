@@ -1,0 +1,25 @@
+Subject	Condition	Weight (g)
+S1	Before	8.62
+S1	After	9.27
+S2	Before	8.61
+S2	After	9.04
+S3	Before	9.59
+S3	After	11.14
+S4	Before	11.34
+S4	After	11.47
+S5	Before	11.55
+S5	After	14.05
+S6	Before	10.92
+S6	After	10.61
+S7	Before	9.83
+S7	After	10.47
+S8	Before	12.18
+S8	After	10.91
+S9	Before	10.09
+S9	After	11.2
+S10	Before	8.93
+S10	After	9.05
+S11	Before	9.15
+S11	After	9.02
+S12	Before	10.62
+S12	After	11.21

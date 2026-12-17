@@ -1,0 +1,23 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "26.3", "name": "Cluster design effect"},
+ "cases": [
+  {"id": "design.effect.m.20.icc.0.05", "method": "cluster design effect 1 + (m - 1) ICC, equal cluster sizes", "data": {"m": 20, "icc": 0.05}, "reference": {"kind": "R", "tool": "R, sjstats", "version": "R 4.3.3, sjstats 0.18.2", "call": "sjstats::design_effect(n = m, icc)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "design.effect.m.20.icc.0.05"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "power", "args": ["designEffect", {"m": 20, "icc": 0.05}], "read": {"design effect": "deff"}, "load": true},
+   "expected": [
+    {"name": "design effect", "value": 1.95, "tolerance": {"rel": 1e-12, "abs": 1e-12}}
+   ]},
+  {"id": "design.effect.m.5.icc.0.2", "method": "cluster design effect 1 + (m - 1) ICC, equal cluster sizes", "data": {"m": 5, "icc": 0.2}, "reference": {"kind": "R", "tool": "R, sjstats", "version": "R 4.3.3, sjstats 0.18.2", "call": "sjstats::design_effect(n = m, icc)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "design.effect.m.5.icc.0.2"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "power", "args": ["designEffect", {"m": 5, "icc": 0.2}], "read": {"design effect": "deff"}, "load": true},
+   "expected": [
+    {"name": "design effect", "value": 1.8, "tolerance": {"rel": 1e-12, "abs": 1e-12}}
+   ]},
+  {"id": "design.effect.m.1.icc.0.3", "method": "cluster design effect 1 + (m - 1) ICC, equal cluster sizes", "data": {"m": 1, "icc": 0.3}, "reference": {"kind": "R", "tool": "R, sjstats", "version": "R 4.3.3, sjstats 0.18.2", "call": "sjstats::design_effect(n = m, icc)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "design.effect.m.1.icc.0.3"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "power", "args": ["designEffect", {"m": 1, "icc": 0.3}], "read": {"design effect": "deff"}, "load": true},
+   "expected": [
+    {"name": "design effect", "value": 1.0, "tolerance": {"rel": 1e-12, "abs": 1e-12}}
+   ]},
+  {"id": "design.effect.m.250.icc.0.01", "method": "cluster design effect 1 + (m - 1) ICC, equal cluster sizes", "data": {"m": 250, "icc": 0.01}, "reference": {"kind": "R", "tool": "R, sjstats", "version": "R 4.3.3, sjstats 0.18.2", "call": "sjstats::design_effect(n = m, icc)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "design.effect.m.250.icc.0.01"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "power", "args": ["designEffect", {"m": 250, "icc": 0.01}], "read": {"design effect": "deff"}, "load": true},
+   "expected": [
+    {"name": "design effect", "value": 3.49, "tolerance": {"rel": 1e-12, "abs": 1e-12}}
+   ]},
+  {"id": "design.effect.m.12.5.icc.0.1", "method": "cluster design effect 1 + (m - 1) ICC, equal cluster sizes", "data": {"m": 12.5, "icc": 0.1}, "reference": {"kind": "R", "tool": "R, sjstats", "version": "R 4.3.3, sjstats 0.18.2", "call": "sjstats::design_effect(n = m, icc)", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "design.effect.m.12.5.icc.0.1"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "power", "args": ["designEffect", {"m": 12.5, "icc": 0.1}], "read": {"design effect": "deff"}, "load": true},
+   "expected": [
+    {"name": "design effect", "value": 2.15, "tolerance": {"rel": 1e-12, "abs": 1e-12}}
+   ]}
+ ]}

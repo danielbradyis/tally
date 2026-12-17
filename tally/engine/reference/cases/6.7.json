@@ -1,0 +1,21 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"6.7","name":"Epsilon squared, Kendall W"},
+ "cases": [
+  {"id":"kendallW.1","method":"kendallW","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/64/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 friedmanchisquare (tie-corrected); W = chi2 / (n (k - 1))","storedIn":"engine/ranks/test/reference.json","at":"/cases/64"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":1.8000000000000114,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.6149349357825349,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"W","value":0.10000000000000063,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]},
+  {"id":"kendallW.2","method":"kendallW","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/65/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 friedmanchisquare (tie-corrected); W = chi2 / (n (k - 1))","storedIn":"engine/ranks/test/reference.json","at":"/cases/65"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":3.17730496453902,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.5286043650629624,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"W","value":0.09929078014184438,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]},
+  {"id":"kendallW.3","method":"kendallW","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/66/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 friedmanchisquare (tie-corrected); W = chi2 / (n (k - 1))","storedIn":"engine/ranks/test/reference.json","at":"/cases/66"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":14.266094420600853,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.026800942266851577,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"W","value":0.4755364806866951,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]}
+ ]}

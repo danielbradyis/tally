@@ -1,0 +1,122 @@
+{
+ "made_by": "test/make-jobj-fixtures.mjs",
+ "power": [
+  {
+   "name": "logwelch",
+   "spec": {
+    "kind": "number",
+    "log": true,
+    "sides": [
+     "side A",
+     "side B"
+    ],
+    "effects": [
+     0,
+     0.22314355131420976
+    ],
+    "sizes": [
+     10,
+     10
+    ],
+    "typical": 5,
+    "sd": 0.25,
+    "digits": 6
+   },
+   "runs": 2000,
+   "power": 0.4655,
+   "null": 0.0465,
+   "failed": 0
+  },
+  {
+   "name": "reps",
+   "spec": {
+    "kind": "number",
+    "reps": {
+     "n": 3,
+     "fail": 0.05,
+     "tech": 0.2
+    },
+    "sides": [
+     "side A",
+     "side B"
+    ],
+    "effects": [
+     0,
+     1.6
+    ],
+    "sizes": [
+     10,
+     10
+    ],
+    "typical": 20,
+    "sd": 2,
+    "digits": 6
+   },
+   "runs": 2000,
+   "power": 0.4335,
+   "null": 0.0485,
+   "failed": 0
+  },
+  {
+   "name": "slope",
+   "spec": {
+    "kind": "number",
+    "slope": {
+     "times": [
+      0,
+      7,
+      14,
+      21
+     ],
+     "unit": "days"
+    },
+    "sides": [
+     "side A",
+     "side B"
+    ],
+    "effects": [
+     0,
+     0.08
+    ],
+    "sizes": [
+     10,
+     10
+    ],
+    "typical": 20,
+    "sd": 2,
+    "digits": 6
+   },
+   "runs": 2000,
+   "power": 0.549,
+   "null": 0.052,
+   "failed": 0
+  },
+  {
+   "name": "xover",
+   "spec": {
+    "kind": "number",
+    "cross": true,
+    "sides": [
+     "side A",
+     "side B"
+    ],
+    "effects": [
+     0,
+     1.6
+    ],
+    "sizes": [
+     12
+    ],
+    "typical": 50,
+    "sd": 2,
+    "rho": 0.5,
+    "period": 0.5,
+    "digits": 6
+   },
+   "runs": 2000,
+   "power": 0.7065,
+   "null": 0.0455,
+   "failed": 0
+  }
+ ]
+}

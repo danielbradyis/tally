@@ -1,0 +1,311 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l2]"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=avail]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=lw]",
+   "[data-opt=cw]"
+  ]
+ },
+ "q_main": {
+  "tap": [
+   "[data-opt=lw]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=env]"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "warmer rearing"
+  }
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=u0]"
+  ]
+ },
+ "o_amounts": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=healthy]"
+  ]
+ },
+ "o_summary": {
+  "note": "silkworm comment",
+  "tap": "[data-opt=right]"
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_lw]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=daily]"
+  ]
+ },
+ "o_length": {
+  "fill": {
+   "#n-in": 8
+  },
+  "tap": "[data-unit=days]"
+ },
+ "q_allow": {
+  "tap": [
+   "[data-opt=origin]"
+  ]
+ },
+ "q_second": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "q_dir": {
+  "tap": [
+   "[data-opt=either]"
+  ]
+ },
+ "q_summary": {
+  "tap": "[data-opt=right]"
+ },
+ "o_per_holder": {
+  "tap": "[data-nd]"
+ },
+ "o_reach": {
+  "tap": [
+   "[data-opt=shared]"
+  ]
+ },
+ "s_sample": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_parent": {
+  "tap": [
+   "[data-opt=self]"
+  ]
+ },
+ "s_groupmeas": {
+  "tap": [
+   "[data-opt=each]"
+  ]
+ },
+ "s_holders": {
+  "fill": {
+   "#n-in": 12
+  }
+ },
+ "s_amount": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_whenday": {
+  "tap": [
+   "[data-opt=all]"
+  ]
+ },
+ "s_place": {
+  "tap": [
+   "[data-opt=own]"
+  ],
+  "expect": [
+   "Warmer rearing needs a shelf of its own"
+  ]
+ },
+ "x_s_place": {
+  "tap": [
+   "[data-opt=fix]"
+  ],
+  "expect": [
+   "Then the shelf and warmer rearing cannot be told apart."
+  ]
+ },
+ "s_runs": {
+  "tap": "[data-opt=more]",
+  "fill2": {
+   "[data-typein=more]": "3"
+  }
+ },
+ "s_start": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=part]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=nohave]"
+  ]
+ },
+ "s_low": {
+  "fill": {
+   "#n-in": 3
+  }
+ },
+ "s_high": {
+  "fill": {
+   "#n-in": 5
+  }
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=n]": 600
+  },
+  "tap": [
+   "[data-fpill=related][data-v=several]"
+  ]
+ },
+ "o_limit_big": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "r_smallest": {
+  "fill": {
+   "#n-in": 0.3
+  },
+  "tap": [
+   ".numrow .pills .pill:first-child"
+  ]
+ },
+ "o_split": {
+  "tap": [
+   "[data-opt=half]"
+  ]
+ },
+ "s_drop": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_picture": {
+  "tap": "[data-opt=right]"
+ },
+ "r_number": {
+  "tap": "[data-opt=right]"
+ },
+ "s_live": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_giver": {
+  "tap": [
+   "[data-opt=else]"
+  ]
+ },
+ "r_pick": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_look2": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_look2_no": {
+  "tap": [
+   "[data-opt=ok]"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "s_settle": {
+  "fill": {
+   "#n-in": 1
+  },
+  "tap": "[data-unit=days]"
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_check": {
+  "tap": "[data-opt=right]"
+ },
+ "__visit": [
+  "x_s_place",
+  "r_look2_no"
+ ],
+ "__never": [
+  "o_sex",
+  "r3_one",
+  "r_leave"
+ ],
+ "s_differ": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ }
+}

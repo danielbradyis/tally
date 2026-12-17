@@ -1,0 +1,53 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"16.7","name":"Attribute agreement analysis"},
+ "cases": [
+  {"id":"16.7.fleiss.1","method":"fleissKappa; Ordinary: 30 subjects, 4 raters, 3 categories.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/26/args"},"reference":{"kind":"R","tool":"R, irr","version":"irr 0.85, R 4.3.3","call":"R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/26"},"test":{"file":"engine/results/test/batch3.test.mjs","line":52},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kappa","value":0.54990623046468,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"z","value":10.4326497695849,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"se","value":0.0527101208810691,"tolerance":{"rel":1e-9,"abs":1e-9}}
+   ]},
+  {"id":"16.7.fleiss.2raters","method":"fleissKappa; 2 raters, 4 unequally common categories (Fleiss kappa with m = 2 is not Cohen's kappa: it uses pooled marginals).","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/27/args"},"reference":{"kind":"R","tool":"R, irr","version":"irr 0.85, R 4.3.3","call":"R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/27"},"test":{"file":"engine/results/test/batch3.test.mjs","line":52},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kappa","value":0.207207207207207,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"z","value":1.52572369165532,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"se","value":0.135809130015147,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"kappaByCategory.0","value":0.393939393939394,"tolerance":{"rel":1e-9,"abs":1e-9}}
+   ]},
+  {"id":"16.7.fleiss.perfect","method":"fleissKappa; Edge: perfect agreement (kappa 1); only categories 1 and 2 occur.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/28/args"},"reference":{"kind":"R","tool":"R, irr","version":"irr 0.85, R 4.3.3","call":"R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/28"},"test":{"file":"engine/results/test/batch3.test.mjs","line":52},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z","value":7.34846922834953,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"se","value":0.136082763487954,"tolerance":{"rel":1e-9,"abs":1e-9}}
+   ]},
+  {"id":"16.7.fleiss.missing","method":"fleissKappa; Edge: ratings with missing values. Fleiss kappa needs complete ratings: irr silently drops any subject with a missing rating (24 subjects -> 21 used, see subjectsUsed). Do not impute. A builder should drop incomplete subjects and report how many.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/29/args"},"reference":{"kind":"R","tool":"R, irr","version":"irr 0.85, R 4.3.3","call":"R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/29"},"test":{"file":"engine/results/test/batch3.test.mjs","line":52},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kappa","value":0.281914893617021,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"z","value":3.15498801539086,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"se","value":0.0893552977829921,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"kappaByCategory.0","value":0.315217391304348,"tolerance":{"rel":1e-9,"abs":1e-9}}
+   ]},
+  {"id":"16.7.fleiss.unusedcat","method":"fleissKappa; Edge: category 4 never used. irr works on observed categories only (kappa as for 3 categories); a builder with a fixed category list must drop empty categories, otherwise the per-category kappa is 0/0.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/30/args"},"reference":{"kind":"R","tool":"R, irr","version":"irr 0.85, R 4.3.3","call":"R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/30"},"test":{"file":"engine/results/test/batch3.test.mjs","line":52},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"kappa","value":0.573536191793453,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"z","value":9.03188177990408,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"se","value":0.063501295274875,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"kappaByCategory.0","value":0.554367201426025,"tolerance":{"rel":1e-9,"abs":1e-9}}
+   ]},
+  {"id":"16.7.kripp.1","method":"krippendorffAlpha; Ordinary: 25 units, 4 raters, values 1 to 5, complete. Four metrics.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/31/args"},"reference":{"kind":"R","tool":"R, irr, krippendorff, Python","version":"irr 0.85, krippendorff 0.9.0, R 4.3.3","call":"R irr::kripp.alpha(t(ratings), method) irr 0.85; expected = independent coincidence-matrix formula (Krippendorff 2011), equal to irr to 1e-12 whenever any rating is missing or m = 2; with complete data and m > 2 raters irr differs (it uses mc = 1, not m - 1, so its n is too large by a factor m - 1; irrAlpha stored, DO NOT test against it); the python krippendorff 0.9.0 package agrees with the form","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/31"},"test":{"file":"engine/results/test/batch3.test.mjs","line":52},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"nominal.alpha","value":0.355893536121673,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"ordinal.alpha","value":0.266932649658687,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"interval.alpha","value":0.272419856621128,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"ratio.alpha","value":0.249519058099366,"tolerance":{"rel":1e-9,"abs":1e-9}}
+   ]},
+  {"id":"16.7.kripp.missing","method":"krippendorffAlpha; Edge: 20 random ratings missing and two units (5 and 6) with a single rating. Units with fewer than 2 ratings are not pairable and drop out of the coincidence matrix (unitsUsed). Krippendorff alpha handles this; Fleiss does not. n pairable = sum over units of m_u (units with m_u >= 2).","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/32/args"},"reference":{"kind":"R","tool":"R, irr, krippendorff, Python","version":"irr 0.85, krippendorff 0.9.0, R 4.3.3","call":"R irr::kripp.alpha(t(ratings), method) irr 0.85; expected = independent coincidence-matrix formula (Krippendorff 2011), equal to irr to 1e-12 whenever any rating is missing or m = 2; with complete data and m > 2 raters irr differs (it uses mc = 1, not m - 1, so its n is too large by a factor m - 1; irrAlpha stored, DO NOT test against it); the python krippendorff 0.9.0 package agrees with the form","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/32"},"test":{"file":"engine/results/test/batch3.test.mjs","line":52},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"nominal.alpha","value":0.22741273100616,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"ordinal.alpha","value":0.294459391983351,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"interval.alpha","value":0.282257037320087,"tolerance":{"rel":1e-9,"abs":1e-9}},
+    {"name":"ratio.alpha","value":0.29538285610145,"tolerance":{"rel":1e-9,"abs":1e-9}}
+   ]},
+  {"id":"16.7.kripp.2raters","method":"krippendorffAlpha; Edge: 2 raters, 2 values, 20 units, two disagreements (binary values 1 and 2, so ordinal, interval agree with nominal up to scaling).","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/33/args"},"reference":{"kind":"R","tool":"R, irr, krippendorff, Python","version":"irr 0.85, krippendorff 0.9.0, R 4.3.3","call":"R irr::kripp.alpha(t(ratings), method) irr 0.85; expected = independent coincidence-matrix formula (Krippendorff 2011), equal to irr to 1e-12 whenever any rating is missing or m = 2; with complete data and m > 2 raters irr differs (it uses mc = 1, not m - 1, so its n is too large by a factor m - 1; irrAlpha stored, DO NOT test against it); the python krippendorff 0.9.0 package agrees with the form","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/33"},"test":{"file":"engine/results/test/batch3.test.mjs","line":52},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"nominal.alpha","value":0.803030303030303,"tolerance":{"rel":1e-9,"abs":1e-9}}
+   ]}
+ ]}

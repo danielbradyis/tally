@@ -1,0 +1,276 @@
+{
+ "tool": "SciPy 1.18.1, statsmodels 0.15.0, NumPy 2.5.3",
+ "alpha": 0.05,
+ "cases": [
+  {
+   "design": "two",
+   "d": 0.8,
+   "n": 26,
+   "table": 80,
+   "ref": 0.8074866151465275,
+   "how": "statsmodels TTestIndPower"
+  },
+  {
+   "design": "two",
+   "d": 0.5,
+   "n": 64,
+   "table": 80,
+   "ref": 0.8014595579222542,
+   "how": "statsmodels TTestIndPower"
+  },
+  {
+   "design": "two",
+   "d": 0.8,
+   "n": 34,
+   "table": 90,
+   "ref": 0.9015019043807562,
+   "how": "statsmodels TTestIndPower"
+  },
+  {
+   "design": "two",
+   "d": 0.5,
+   "n": 86,
+   "table": 90,
+   "ref": 0.9032299799904954,
+   "how": "statsmodels TTestIndPower"
+  },
+  {
+   "design": "paired",
+   "d": 0.8,
+   "n": 15,
+   "table": 80,
+   "ref": 0.8213105387241096,
+   "how": "statsmodels TTestPower (dz; equals d at a link of 0.5)"
+  },
+  {
+   "design": "paired",
+   "d": 0.5,
+   "n": 34,
+   "table": 80,
+   "ref": 0.8077775012792737,
+   "how": "statsmodels TTestPower (dz; equals d at a link of 0.5)"
+  },
+  {
+   "design": "paired",
+   "d": 0.8,
+   "n": 19,
+   "table": 90,
+   "ref": 0.9092070366754809,
+   "how": "statsmodels TTestPower (dz; equals d at a link of 0.5)"
+  },
+  {
+   "design": "paired",
+   "d": 0.5,
+   "n": 44,
+   "table": 90,
+   "ref": 0.9000305933314601,
+   "how": "statsmodels TTestPower (dz; equals d at a link of 0.5)"
+  },
+  {
+   "design": "three",
+   "f": 0.4,
+   "n": 22,
+   "table": 80,
+   "ref": 0.8180744237014581,
+   "how": "statsmodels FTestAnovaPower (the classical F test; Tally runs Welch's ANOVA, checked against route 3)"
+  },
+  {
+   "design": "three",
+   "f": 0.25,
+   "n": 53,
+   "table": 80,
+   "ref": 0.8048872853010696,
+   "how": "statsmodels FTestAnovaPower (the classical F test; Tally runs Welch's ANOVA, checked against route 3)"
+  },
+  {
+   "design": "three",
+   "f": 0.4,
+   "n": 28,
+   "table": 90,
+   "ref": 0.9068361810431439,
+   "how": "statsmodels FTestAnovaPower (the classical F test; Tally runs Welch's ANOVA, checked against route 3)"
+  },
+  {
+   "design": "holders",
+   "d": 0.8,
+   "H": 11,
+   "m": 4,
+   "icc": 0.2,
+   "table": 80,
+   "ref": 0.8055354076953227,
+   "how": "SciPy noncentral t on the holder means"
+  },
+  {
+   "design": "holders",
+   "d": 0.5,
+   "H": 27,
+   "m": 4,
+   "icc": 0.2,
+   "table": 80,
+   "ref": 0.813466771416999,
+   "how": "SciPy noncentral t on the holder means"
+  },
+  {
+   "design": "holders",
+   "d": 0.8,
+   "H": 9,
+   "m": 4,
+   "icc": 0.05,
+   "table": 80,
+   "ref": 0.8438451263554153,
+   "how": "SciPy noncentral t on the holder means"
+  },
+  {
+   "design": "holders",
+   "d": 0.8,
+   "H": 7,
+   "m": 25,
+   "icc": 0.2,
+   "table": 80,
+   "ref": 0.8136465321941677,
+   "how": "SciPy noncentral t on the holder means"
+  },
+  {
+   "design": "holders",
+   "d": 0.8,
+   "H": 15,
+   "m": 4,
+   "icc": 0.2,
+   "table": 90,
+   "ref": 0.9166800245445937,
+   "how": "SciPy noncentral t on the holder means"
+  },
+  {
+   "design": "additive",
+   "d": 0.8,
+   "n": 22,
+   "share": 0.2,
+   "table": 80,
+   "ref": 0.8254602735508392,
+   "how": "SciPy noncentral t, residual df 2n - 3, SD within a sex"
+  },
+  {
+   "design": "additive",
+   "d": 0.5,
+   "n": 52,
+   "share": 0.2,
+   "table": 80,
+   "ref": 0.8060069299919886,
+   "how": "SciPy noncentral t, residual df 2n - 3, SD within a sex"
+  },
+  {
+   "design": "additive",
+   "d": 0.8,
+   "n": 30,
+   "share": 0.2,
+   "table": 90,
+   "ref": 0.9257996890241883,
+   "how": "SciPy noncentral t, residual df 2n - 3, SD within a sex"
+  },
+  {
+   "design": "additive-holders",
+   "d": 0.8,
+   "H": 10,
+   "m": 4,
+   "icc": 0.2,
+   "share": 0.2,
+   "table": 80,
+   "ref": 0.8460082490144518,
+   "how": "SciPy noncentral t on the holder means, residual df 2H - 3"
+  },
+  {
+   "design": "additive-holders",
+   "d": 0.8,
+   "H": 14,
+   "m": 4,
+   "icc": 0.2,
+   "share": 0.2,
+   "table": 90,
+   "ref": 0.9489188917395762,
+   "how": "SciPy noncentral t on the holder means, residual df 2H - 3"
+  }
+ ],
+ "delta80": [
+  {
+   "n": 4,
+   "ref": 2.3807542132712025
+  },
+  {
+   "n": 14,
+   "ref": 1.1000803940456771
+  },
+  {
+   "n": 26,
+   "ref": 0.7923467073145829
+  }
+ ],
+ "sims": [
+  {
+   "design": "two",
+   "runs": 20000,
+   "d": 0.8,
+   "n": 26,
+   "power": 0.8068,
+   "null": 0.04815
+  },
+  {
+   "design": "three",
+   "runs": 20000,
+   "effects": [
+    0,
+    0.49,
+    0.98
+   ],
+   "n": 22,
+   "power": 0.8068,
+   "null": 0.0508
+  },
+  {
+   "design": "holders",
+   "runs": 20000,
+   "d": 0.8,
+   "H": 11,
+   "m": 4,
+   "icc": 0.2,
+   "power": 0.804,
+   "null": 0.04965
+  },
+  {
+   "design": "ancova",
+   "runs": 20000,
+   "d": 0.8,
+   "n": 20,
+   "rho": 0.5,
+   "power": 0.79935,
+   "null": 0.05165
+  },
+  {
+   "design": "additive",
+   "runs": 20000,
+   "d": 0.8,
+   "n": 22,
+   "share": 0.2,
+   "power": 0.82725,
+   "null": 0.0504
+  },
+  {
+   "design": "additive-start",
+   "runs": 20000,
+   "d": 0.8,
+   "n": 20,
+   "rho": 0.5,
+   "share": 0.2,
+   "power": 0.87645,
+   "null": 0.04905
+  },
+  {
+   "design": "sex-ignored",
+   "runs": 20000,
+   "d": 0.8,
+   "n": 22,
+   "share": 0.2,
+   "power": 0.7561,
+   "null": 0.02715
+  }
+ ]
+}

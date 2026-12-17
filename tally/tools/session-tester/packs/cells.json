@@ -1,0 +1,216 @@
+{
+  "format": 1,
+  "version": 1,
+  "id": "cells",
+  "name": "Cells in culture",
+  "field": "Cell biology",
+  "words": {
+    "line_one": "kind of cell",
+    "line_each": "in each kind of cell",
+    "line_all": "the kinds of cells",
+    "subject": "well",
+    "subjects": "wells",
+    "holder": "plate",
+    "holders": "plates",
+    "place": "incubator",
+    "places": "incubators",
+    "donor": "animal or person",
+    "line_q": "Which cells will you use?",
+    "sample_eg": "the cells or the medium",
+    "same_conditions": "medium, seeding density and incubator settings",
+    "pick_bias": "the wells that look healthiest",
+    "lost_item": "sample",
+    "repeat_eg": "in duplicate qPCR wells"
+  },
+  "features": {
+    "sexes": false,
+    "donor_sex": true,
+    "housing": "always",
+    "social": false,
+    "origin": false,
+    "age": false,
+    "reuse": false,
+    "crossover": false,
+    "endpoint": false,
+    "consent": false,
+    "length": true
+  },
+  "line_options": [
+    {
+      "id": "l0",
+      "label": "A cell line"
+    },
+    {
+      "id": "l1",
+      "label": "Primary cells"
+    },
+    {
+      "id": "l2",
+      "label": "Stem cells"
+    }
+  ],
+  "source_options": [
+    {
+      "id": "bank",
+      "label": "We buy them from a cell bank"
+    },
+    {
+      "id": "have",
+      "label": "We already have them in the lab"
+    },
+    {
+      "id": "take",
+      "label": "We take them from animals or people"
+    },
+    {
+      "id": "nd",
+      "label": "Not decided yet"
+    }
+  ],
+  "measures": [
+    {
+      "id": "viab",
+      "label": "Cell viability",
+      "kind": "number",
+      "unit": "%"
+    },
+    {
+      "id": "expr",
+      "label": "Gene expression (qPCR)",
+      "kind": "number",
+      "unit": "fold change",
+      "sample": true,
+      "sample_of": "cells"
+    },
+    {
+      "id": "prot",
+      "label": "Protein level (western blot)",
+      "kind": "number",
+      "unit": "relative units",
+      "sample": true,
+      "sample_of": "cells"
+    },
+    {
+      "id": "count",
+      "label": "Cell count",
+      "kind": "count",
+      "unit": "cells per mL"
+    },
+    {
+      "id": "elisa",
+      "label": "Cytokine in the medium (ELISA)",
+      "kind": "number",
+      "unit": "pg/mL",
+      "sample": true,
+      "sample_of": "medium"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "drug",
+      "label": "A drug or compound added to the medium",
+      "made": true,
+      "vehicle": true,
+      "usual": [
+        "The same medium with the solvent only",
+        "Medium with nothing added",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "knock",
+      "label": "A gene knocked down or switched off",
+      "usual": [
+        "A control that targets nothing",
+        "Untreated cells",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "gas",
+      "label": "A change in growing conditions, such as oxygen or temperature",
+      "reach": true,
+      "usual": [
+        "The usual conditions",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "live",
+      "label": "Live bacteria, yeast or other cells",
+      "live": true,
+      "usual": [
+        "The same liquid without the live cells",
+        "Nothing at all",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "length_units": [
+    "hours",
+    "days",
+    "weeks"
+  ],
+  "default_per_holder": 6,
+  "large_n": 200,
+  "overrides": {
+    "o_source": {
+      "text": "Where do the cells come from?"
+    },
+    "s_place": {
+      "options": {
+        "own": "{Given} needs an {place} of its own, for example an oxygen or temperature setting"
+      }
+    },
+    "o_vehicle": {
+      "options": {
+        "food": "The medium",
+        "water": "A solvent, such as DMSO",
+        "saline": "Saline or PBS"
+      }
+    },
+    "o_elig": {
+      "text": "Which {subjects} will be used?",
+      "options": {
+        "age": "Only cells below a set passage number",
+        "healthy": "Only {subjects} that pass a quality check",
+        "any": "Any {subject} can be used"
+      }
+    },
+    "q_allow": {
+      "options": {
+        "age": "Passage number"
+      }
+    }
+  },
+  "holder_diff_options": [
+    {
+      "id": "none",
+      "label": "Nothing"
+    },
+    {
+      "id": "place",
+      "label": "Incubator"
+    },
+    {
+      "id": "shelf",
+      "label": "Shelf in the incubator"
+    },
+    {
+      "id": "seeded",
+      "label": "Day the cells were seeded"
+    },
+    {
+      "id": "passage",
+      "label": "Passage of the cells"
+    },
+    {
+      "id": "medium",
+      "label": "Batch of medium"
+    }
+  ]
+}

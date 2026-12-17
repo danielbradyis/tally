@@ -1,0 +1,1162 @@
+{
+  "format": "tally-reference-cases/1",
+  "statistic": {
+    "id": "6.9",
+    "name": "Cluster-trial Hedges g, Cox index"
+  },
+  "cases": [
+    {
+      "id": "6.9.g.unequal",
+      "method": "clusterG, cluster sizes given and unequal (Hedges 2007)",
+      "data": {
+        "input": {
+          "treatment": {
+            "mean": 52.3,
+            "sd": 9.8,
+            "clusterSizes": [12, 8, 15, 10, 5]
+          },
+          "control": {
+            "mean": 48.1,
+            "sd": 10.4,
+            "clusterSizes": [9, 11, 14, 6]
+          },
+          "icc": 0.15
+        }
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R (base): covariance-matrix algebra for the design terms, lgamma for J; Hedges (2007) composition written for this check",
+        "version": "R version 4.3.3 (2024-02-29)",
+        "call": "g = J(h) * (difference / sd) * sqrt(gamma); variance = J(h)^2 * (vD + d^2 / (2 h)); gamma = tr(M S) / (N - 2), h = tr(M S)^2 / tr((M S)^2), vD = c' S c, J by lgamma"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 0.405750185957789,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "d",
+          "value": 0.409892785008239,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.33355896365173,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "variance",
+          "value": 0.111261582232416,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 74.5011221927808,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "correction",
+          "value": 0.989893457016164,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "clusterCorrection",
+          "value": 0.982798069521173,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "designEffect",
+          "value": 2.49816666666667,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "sd",
+          "value": 10.0703209301573,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "clusterG",
+        "args": [
+          {
+            "treatment": {
+              "mean": 52.3,
+              "sd": 9.8,
+              "clusterSizes": [12, 8, 15, 10, 5]
+            },
+            "control": {
+              "mean": 48.1,
+              "sd": 10.4,
+              "clusterSizes": [9, 11, 14, 6]
+            },
+            "icc": 0.15
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "d": "d",
+          "se": "se",
+          "variance": "variance",
+          "df": "df",
+          "correction": "correction",
+          "clusterCorrection": "clusterCorrection",
+          "designEffect": "designEffect",
+          "sd": "sd"
+        }
+      },
+      "expectedWarnings": []
+    },
+    {
+      "id": "6.9.g.average.fraction",
+      "method": "clusterG, only the number of clusters known (n = N / M)",
+      "data": {
+        "input": {
+          "treatment": {
+            "n": 23
+          },
+          "control": {
+            "n": 27
+          },
+          "difference": 2.5e-09,
+          "sd": 1e-08,
+          "clusters": 7,
+          "icc": 0.1
+        }
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R (base): WWC handbook 5.0 E.20 to E.23 with Tally's exact J and d^2, written for this check",
+        "version": "R version 4.3.3 (2024-02-29)",
+        "call": "n = N / M; gamma = 1 - 2 (n - 1) icc / (N - 2); h as E.21; variance = J(h)^2 * ((1/nT + 1/nC)(1 + (n - 1) icc) + d^2 / (2 h))"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 0.242704549504236,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "d",
+          "value": 0.246779856590945,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.355473937249229,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "variance",
+          "value": 0.126361720063469,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 45.7080064133179,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "correction",
+          "value": 0.983486062667324,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "clusterCorrection",
+          "value": 0.987119426363782,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "designEffect",
+          "value": 1.61428571428571,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "clusterG",
+        "args": [
+          {
+            "treatment": {
+              "n": 23
+            },
+            "control": {
+              "n": 27
+            },
+            "difference": 2.5e-09,
+            "sd": 1e-08,
+            "clusters": 7,
+            "icc": 0.1
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "d": "d",
+          "se": "se",
+          "variance": "variance",
+          "df": "df",
+          "correction": "correction",
+          "clusterCorrection": "clusterCorrection",
+          "designEffect": "designEffect"
+        }
+      },
+      "expectedWarnings": ["cluster_sizes_not_given_average_size_used"],
+      "note": "For comparison only, not expected of Tally: the handbook's own convention as the engine header describes it (J approximated by 1 - 3/(4h - 1), g^2 in the second variance term) gives g = 0.242708299, SE = 0.3554497666."
+    },
+    {
+      "id": "6.9.g.icc0.metafor",
+      "method": "clusterG at ICC 0 equals the two-group Hedges g with exact J",
+      "data": {
+        "input": {
+          "treatment": {
+            "mean": 10.2,
+            "sd": 2.1,
+            "clusterSizes": [2, 2]
+          },
+          "control": {
+            "mean": 8.4,
+            "sd": 1.7,
+            "clusterSizes": [3, 1]
+          },
+          "icc": 0
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, metafor",
+        "version": "metafor 4.4.0, R version 4.3.3 (2024-02-29)",
+        "call": "metafor::escalc(measure = 'SMD', m1i = 10.2, sd1i = 2.1, n1i = 4, m2i = 8.4, sd2i = 1.7, n2i = 4)$yi"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 0.818387978776505,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "clusterG",
+        "args": [
+          {
+            "treatment": {
+              "mean": 10.2,
+              "sd": 2.1,
+              "clusterSizes": [2, 2]
+            },
+            "control": {
+              "mean": 8.4,
+              "sd": 1.7,
+              "clusterSizes": [3, 1]
+            },
+            "icc": 0
+          }
+        ],
+        "read": {
+          "estimate": "estimate"
+        }
+      },
+      "expectedWarnings": ["icc_zero_same_as_independent_individuals", "few_degrees_of_freedom_variance_runs_low"],
+      "note": "Only the estimate is compared. Variances differ by convention: metafor (vtype LS) gives 0.5418599302, Tally's documented J^2 (1/nT + 1/nC + d^2 / (2 (N - 2))) gives 0.4330694017."
+    },
+    {
+      "id": "6.9.g.one-cluster.icc99",
+      "method": "clusterG, one cluster in each arm, ICC near 1",
+      "data": {
+        "input": {
+          "treatment": {
+            "mean": 3.4,
+            "sd": 1.2,
+            "clusterSizes": [5]
+          },
+          "control": {
+            "mean": 2.9,
+            "sd": 1.1,
+            "clusterSizes": [5]
+          },
+          "icc": 0.99
+        }
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R (base): covariance-matrix algebra for the design terms, lgamma for J; Hedges (2007) composition written for this check",
+        "version": "R version 4.3.3 (2024-02-29)",
+        "call": "g = J(h) * (difference / sd) * sqrt(gamma); variance = J(h)^2 * (vD + d^2 / (2 h)); gamma = tr(M S) / (N - 2), h = tr(M S)^2 / tr((M S)^2), vD = c' S c, J by lgamma"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 0.0392109271598722,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "d",
+          "value": 0.043437224276307,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 1.27153636907226,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "variance",
+          "value": 1.61680473787347,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 8.00000000000002,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "correction",
+          "value": 0.90270333367641,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "clusterCorrection",
+          "value": 0.1,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "designEffect",
+          "value": 4.96,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "sd",
+          "value": 1.15108644332213,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "clusterG",
+        "args": [
+          {
+            "treatment": {
+              "mean": 3.4,
+              "sd": 1.2,
+              "clusterSizes": [5]
+            },
+            "control": {
+              "mean": 2.9,
+              "sd": 1.1,
+              "clusterSizes": [5]
+            },
+            "icc": 0.99
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "d": "d",
+          "se": "se",
+          "variance": "variance",
+          "df": "df",
+          "correction": "correction",
+          "clusterCorrection": "clusterCorrection",
+          "designEffect": "designEffect",
+          "sd": "sd"
+        }
+      },
+      "expectedWarnings": ["one_cluster_in_an_arm_effect_cannot_be_told_from_that_cluster", "few_degrees_of_freedom_variance_runs_low"],
+      "note": "A number with warnings, not a refusal. Tolerance widened for the cancellation in 1 - icc."
+    },
+    {
+      "id": "6.9.g.rows.missing-ties",
+      "method": "clusterG, row route with missing values and ties",
+      "data": {
+        "input": {
+          "values": [4, 4, 5, 5, 5, 7, 6, null, 6, 8, null, null, 5, 3, null, 4, 6],
+          "arm": ["placebo", "placebo", "placebo", "drug", "drug", "drug", "drug", "drug", "drug", "drug", "drug", "drug", "placebo", "placebo", "placebo", "placebo", "placebo"],
+          "cluster": ["d", "d", "d", "a", "a", "a", "b", "b", "b", "b", "c", "c", "e", "e", "e", "f", "f"],
+          "icc": 0.2,
+          "order": ["drug", "placebo"]
+        }
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R (base): covariance-matrix algebra for the design terms, lgamma for J; Hedges (2007) composition written for this check",
+        "version": "R version 4.3.3 (2024-02-29)",
+        "call": "complete rows only; mean(), var(), table() for difference, pooled SD and cluster sizes; g = J(h) * (difference / sd) * sqrt(gamma); variance = J(h)^2 * (vD + d^2 / (2 h)); gamma = tr(M S) / (N - 2), h = tr(M S)^2 / tr((M S)^2), vD = c' S c, J by lgamma"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 1.45870542115463,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "d",
+          "value": 1.57584132799009,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.678082997538701,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "variance",
+          "value": 0.45979655155107,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 10.3816617541624,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "correction",
+          "value": 0.925667702226809,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "clusterCorrection",
+          "value": 0.968329663731489,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "designEffect",
+          "value": 1.34725274725275,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "difference",
+          "value": 1.73809523809524,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "sd",
+          "value": 1.06803213467229,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "clusterG",
+        "args": [
+          {
+            "values": [4, 4, 5, 5, 5, 7, 6, null, 6, 8, null, null, 5, 3, null, 4, 6],
+            "arm": ["placebo", "placebo", "placebo", "drug", "drug", "drug", "drug", "drug", "drug", "drug", "drug", "drug", "placebo", "placebo", "placebo", "placebo", "placebo"],
+            "cluster": ["d", "d", "d", "a", "a", "a", "b", "b", "b", "b", "c", "c", "e", "e", "e", "f", "f"],
+            "icc": 0.2,
+            "order": ["drug", "placebo"]
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "d": "d",
+          "se": "se",
+          "variance": "variance",
+          "df": "df",
+          "correction": "correction",
+          "clusterCorrection": "clusterCorrection",
+          "designEffect": "designEffect",
+          "difference": "difference",
+          "sd": "sd"
+        }
+      },
+      "expectedWarnings": ["missing_values_left_out", "few_degrees_of_freedom_variance_runs_low"],
+      "note": "4 values are missing; cluster 'c' has no value left and must not count as a cluster. n must be [6, 7], clusters [2, 3]."
+    },
+    {
+      "id": "6.9.g.rows.offset",
+      "method": "clusterG, row route, values offset by 1e8",
+      "data": {
+        "input": {
+          "values": [100000001.3, 100000002.7, 100000000.4, 100000003.1, 100000002.2, 100000001.9, 100000004.6, 100000003.3, 100000000.2, 99999999.1, 100000001.5, 99999998.7, 100000000.9, 100000001.1, 99999999.6, 100000000.3],
+          "arm": ["T", "T", "T", "T", "T", "T", "T", "T", "C", "C", "C", "C", "C", "C", "C", "C"],
+          "cluster": ["a", "a", "a", "b", "b", "c", "c", "c", "d", "d", "d", "e", "e", "f", "f", "f"],
+          "icc": 0.05
+        }
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R (base): covariance-matrix algebra for the design terms, lgamma for J; Hedges (2007) composition written for this check",
+        "version": "R version 4.3.3 (2024-02-29)",
+        "call": "mean(), var(), table() for difference, pooled SD and cluster sizes; g = J(h) * (difference / sd) * sqrt(gamma); variance = J(h)^2 * (vD + d^2 / (2 h)); gamma = tr(M S) / (N - 2), h = tr(M S)^2 / tr((M S)^2), vD = c' S c, J by lgamma"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 1.84675088543465,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        },
+        {
+          "name": "d",
+          "value": 1.95406726231832,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.604224615608281,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        },
+        {
+          "name": "variance",
+          "value": 0.365087386106975,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        },
+        {
+          "name": "df",
+          "value": 13.9482770416657,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        },
+        {
+          "name": "correction",
+          "value": 0.945080510301191,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        },
+        {
+          "name": "clusterCorrection",
+          "value": 0.99373034571759,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        },
+        {
+          "name": "designEffect",
+          "value": 1.0875,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        },
+        {
+          "name": "difference",
+          "value": 2.26250000298023,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        },
+        {
+          "name": "sd",
+          "value": 1.15058214909152,
+          "tolerance": {
+            "rel": 1e-06,
+            "abs": 1e-09
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "clusterG",
+        "args": [
+          {
+            "values": [100000001.3, 100000002.7, 100000000.4, 100000003.1, 100000002.2, 100000001.9, 100000004.6, 100000003.3, 100000000.2, 99999999.1, 100000001.5, 99999998.7, 100000000.9, 100000001.1, 99999999.6, 100000000.3],
+            "arm": ["T", "T", "T", "T", "T", "T", "T", "T", "C", "C", "C", "C", "C", "C", "C", "C"],
+            "cluster": ["a", "a", "a", "b", "b", "c", "c", "c", "d", "d", "d", "e", "e", "f", "f", "f"],
+            "icc": 0.05
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "d": "d",
+          "se": "se",
+          "variance": "variance",
+          "df": "df",
+          "correction": "correction",
+          "clusterCorrection": "clusterCorrection",
+          "designEffect": "designEffect",
+          "difference": "difference",
+          "sd": "sd"
+        }
+      },
+      "expectedWarnings": ["few_degrees_of_freedom_variance_runs_low"],
+      "note": "Tolerance widened: the engine sums naively, R's mean() is compensated; at this offset the arm means can differ by about 1e-7."
+    },
+    {
+      "id": "6.9.cox.plain",
+      "method": "coxIndex, independent individuals",
+      "data": {
+        "input": {
+          "treatment": {
+            "events": 15,
+            "n": 40
+          },
+          "control": {
+            "events": 8,
+            "n": 42
+          }
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, metafor",
+        "version": "metafor 4.4.0, R version 4.3.3 (2024-02-29)",
+        "call": "metafor::escalc(measure = 'OR', ai = 15, bi = 25, ci = 8, di = 34, add = 1/2, to = 'only0'); estimate = yi / 1.65, variance = vi / 1.65^2"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 0.567329308588082,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.309671724863604,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "variance",
+          "value": 0.0958965771799996,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "logOddsRatio",
+          "value": 0.936093359170335,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "oddsRatio",
+          "value": 2.55,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "designEffect",
+          "value": 1,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "coxIndex",
+        "args": [
+          {
+            "treatment": {
+              "events": 15,
+              "n": 40
+            },
+            "control": {
+              "events": 8,
+              "n": 42
+            }
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "variance": "variance",
+          "logOddsRatio": "logOddsRatio",
+          "oddsRatio": "oddsRatio",
+          "designEffect": "designEffect"
+        }
+      },
+      "expectedWarnings": []
+    },
+    {
+      "id": "6.9.cox.zero-cell.n1",
+      "method": "coxIndex, zero cells, n of 1 in each arm",
+      "data": {
+        "input": {
+          "treatment": {
+            "events": 1,
+            "n": 1
+          },
+          "control": {
+            "events": 0,
+            "n": 1
+          }
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, metafor",
+        "version": "metafor 4.4.0, R version 4.3.3 (2024-02-29)",
+        "call": "metafor::escalc(measure = 'OR', ai = 1, bi = 0, ci = 0, di = 1, add = 1/2, to = 'only0'); estimate = yi / 1.65, variance = vi / 1.65^2"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": 1.33165125899165,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 1.39963701621727,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "variance",
+          "value": 1.9589837771656,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "logOddsRatio",
+          "value": 2.19722457733622,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "oddsRatio",
+          "value": 9,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "designEffect",
+          "value": 1,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "coxIndex",
+        "args": [
+          {
+            "treatment": {
+              "events": 1,
+              "n": 1
+            },
+            "control": {
+              "events": 0,
+              "n": 1
+            }
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "variance": "variance",
+          "logOddsRatio": "logOddsRatio",
+          "oddsRatio": "oddsRatio",
+          "designEffect": "designEffect"
+        }
+      },
+      "expectedWarnings": ["zero_cell_half_added_to_every_cell"],
+      "note": "continuity must be true; proportions stay the observed [1, 0]."
+    },
+    {
+      "id": "6.9.cox.proportion.cluster",
+      "method": "coxIndex, proportions given, variance times the design effect",
+      "data": {
+        "input": {
+          "treatment": {
+            "proportion": 0.07,
+            "n": 100
+          },
+          "control": {
+            "proportion": 0.29,
+            "n": 100
+          }
+        },
+        "options": {
+          "cluster": {
+            "icc": 0.05,
+            "sizes": [
+              [25, 25, 25, 25],
+              [25, 25, 25, 25]
+            ]
+          }
+        },
+        "alsoOptions": {
+          "cluster": {
+            "icc": 0.05,
+            "clusters": 8
+          }
+        }
+      },
+      "reference": {
+        "kind": "independent code",
+        "tool": "R: metafor for the log odds ratio and its variance (whole counts 7/100 and 29/100); base R matrix algebra for the design effect",
+        "version": "metafor 4.4.0, R version 4.3.3 (2024-02-29)",
+        "call": "metafor::escalc(measure = 'OR', ai = 7, bi = 93, ci = 29, di = 71, add = 1/2, to = 'only0'); variance = vi / 1.65^2 * c' S c / (1/nT + 1/nC)"
+      },
+      "expected": [
+        {
+          "name": "estimate",
+          "value": -1.02503351335946,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.404197268261931,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "variance",
+          "value": 0.163375431670407,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "logOddsRatio",
+          "value": -1.6913052970431,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "oddsRatio",
+          "value": 0.184278828327772,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "designEffect",
+          "value": 2.2,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "coxIndex",
+        "args": [
+          {
+            "treatment": {
+              "proportion": 0.07,
+              "n": 100
+            },
+            "control": {
+              "proportion": 0.29,
+              "n": 100
+            }
+          },
+          {
+            "cluster": {
+              "icc": 0.05,
+              "sizes": [
+                [25, 25, 25, 25],
+                [25, 25, 25, 25]
+              ]
+            }
+          }
+        ],
+        "read": {
+          "estimate": "estimate",
+          "se": "se",
+          "variance": "variance",
+          "logOddsRatio": "logOddsRatio",
+          "oddsRatio": "oddsRatio",
+          "designEffect": "designEffect"
+        }
+      },
+      "expectedWarnings": [],
+      "note": "0.07 * 100 is not exactly 7 in doubles; the reference uses the whole counts. The same numbers are expected with alsoOptions (clusters: 8), which adds the warning 'cluster_sizes_not_given_average_size_used'. Kind is 'independent code' because the design effect has no library source; estimate and logOddsRatio rest on metafor alone."
+    }
+  ],
+  "refusals": [
+    {
+      "id": "6.9.g.n3.refuse",
+      "method": "clusterG, three individuals",
+      "data": {
+        "input": {
+          "values": [1, 3, 2.5],
+          "arm": ["T", "T", "C"],
+          "cluster": ["a", "a", "b"],
+          "icc": 0.3
+        }
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "clusterG",
+        "args": [
+          {
+            "values": [1, 3, 2.5],
+            "arm": ["T", "T", "C"],
+            "cluster": ["a", "a", "b"],
+            "icc": 0.3
+          }
+        ]
+      },
+      "expectedOutcome": {
+        "ok": false,
+        "reason": "too_few_degrees_of_freedom"
+      },
+      "note": "Expected outcome: refusal, reason 'too_few_degrees_of_freedom'. R's matrix computation gives h = 1, which is not above 1, so J(h) does not exist. The refusal carries df; it should equal this h."
+    },
+    {
+      "id": "6.9.g.zero-spread.refuse",
+      "method": "clusterG, no spread inside the arms",
+      "data": {
+        "input": {
+          "values": [5, 5, 5, 5, 3, 3, 3, 3],
+          "arm": ["T", "T", "T", "T", "C", "C", "C", "C"],
+          "cluster": ["a", "a", "b", "b", "c", "c", "d", "d"],
+          "icc": 0.1
+        }
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "clusterG",
+        "args": [
+          {
+            "values": [5, 5, 5, 5, 3, 3, 3, 3],
+            "arm": ["T", "T", "T", "T", "C", "C", "C", "C"],
+            "cluster": ["a", "a", "b", "b", "c", "c", "d", "d"],
+            "icc": 0.1
+          }
+        ]
+      },
+      "expectedOutcome": {
+        "ok": false,
+        "reason": "sd_not_positive"
+      },
+      "note": "Expected outcome: refusal, reason 'sd_not_positive'. R gives a pooled SD of 0 and a difference of 2, so the standardised difference is not finite."
+    },
+    {
+      "id": "6.9.cox.clustered-no-icc.refuse",
+      "method": "coxIndex, cluster trial declared without an ICC",
+      "data": {
+        "input": {
+          "treatment": {
+            "events": 15,
+            "n": 40
+          },
+          "control": {
+            "events": 8,
+            "n": 42
+          }
+        },
+        "options": {
+          "clustered": true
+        }
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/clusterg.mjs",
+        "fn": "coxIndex",
+        "args": [
+          {
+            "treatment": {
+              "events": 15,
+              "n": 40
+            },
+            "control": {
+              "events": 8,
+              "n": 42
+            }
+          },
+          {
+            "clustered": true
+          }
+        ]
+      },
+      "expectedOutcome": {
+        "ok": false,
+        "reason": "icc_missing"
+      },
+      "note": "Expected outcome: refusal, reason 'icc_missing'. No outside number exists: without the ICC the variance cannot be stated."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+ "format": "tally-reference-refusals/1",
+ "statistic": {
+  "id": "1.24",
+  "name": "Mardia; Box M, Bartlett-Box"
+ },
+ "refusals": [
+  {
+   "id": "boxm.refuse.group.too.small",
+   "method": "Box's M with a group of 2 rows in 2 columns: R gives no answer",
+   "data": {
+    "rows": [
+     [
+      4.2,
+      2.1
+     ],
+     [
+      5.1,
+      2.9
+     ],
+     [
+      3.8,
+      1.7
+     ],
+     [
+      6,
+      3.3
+     ],
+     [
+      5.5,
+      2.4
+     ],
+     [
+      4.9,
+      2.6
+     ],
+     [
+      6.3,
+      3.9
+     ],
+     [
+      5,
+      2.2
+     ]
+    ],
+    "groups": [
+     "a",
+     "a",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b"
+    ]
+   },
+   "source": {
+    "tool": "R, heplots",
+    "version": "R version 4.3.3 (2024-02-29), heplots 1.8.7",
+    "call": "heplots::boxM(Y, group)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.24.R",
+    "says": "group excluded (n <= p); Chi-Sq NaN, p-value NA"
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "boxM",
+    "args": [
+     [
+      [
+       4.2,
+       2.1
+      ],
+      [
+       5.1,
+       2.9
+      ],
+      [
+       3.8,
+       1.7
+      ],
+      [
+       6,
+       3.3
+      ],
+      [
+       5.5,
+       2.4
+      ],
+      [
+       4.9,
+       2.6
+      ],
+      [
+       6.3,
+       3.9
+      ],
+      [
+       5,
+       2.2
+      ]
+     ],
+     [
+      "a",
+      "a",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b"
+     ]
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  }
+ ]
+}

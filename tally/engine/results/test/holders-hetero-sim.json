@@ -1,0 +1,1585 @@
+{
+ "made": "holders-hetero-sim.mjs",
+ "seed": 20261119,
+ "alpha": 0.05,
+ "line": 0.055,
+ "p": {
+  "main": "holders as built (holder counts differ: the larger of the model and Welch P)",
+  "model": "Kenward-Roger on the random-intercept model (the route before)",
+  "welch": "Welch t on holder means, any counts"
+ },
+ "cells": [
+  {
+   "mode": "null",
+   "holders": [
+    2,
+    8
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1876,
+   "main": 0.024,
+   "model": 0.053,
+   "welch": 0.092,
+   "mcse": 0.0024
+  },
+  {
+   "mode": "null",
+   "holders": [
+    2,
+    8
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2197,
+   "main": 0.025,
+   "model": 0.0638,
+   "welch": 0.0943,
+   "mcse": 0.0025
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    3
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.01,
+   "model": 0.01,
+   "welch": 0.0325,
+   "mcse": 0.0016
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    3
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.035,
+   "model": 0.035,
+   "welch": 0.0382,
+   "mcse": 0.0029
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    3
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.024,
+   "model": 0.024,
+   "welch": 0.0393,
+   "mcse": 0.0024
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    3
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0208,
+   "model": 0.0208,
+   "welch": 0.034,
+   "mcse": 0.0023
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1583,
+   "main": 0.0168,
+   "model": 0.024,
+   "welch": 0.0525,
+   "mcse": 0.002
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1858,
+   "main": 0.0255,
+   "model": 0.0395,
+   "welch": 0.0483,
+   "mcse": 0.0025
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2387,
+   "main": 0.031,
+   "model": 0.0498,
+   "welch": 0.0548,
+   "mcse": 0.0027
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1248,
+   "main": 0.0143,
+   "model": 0.0222,
+   "welch": 0.0425,
+   "mcse": 0.0019
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1898,
+   "main": 0.0253,
+   "model": 0.0467,
+   "welch": 0.0488,
+   "mcse": 0.0025
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2423,
+   "main": 0.034,
+   "model": 0.0695,
+   "welch": 0.0575,
+   "mcse": 0.0029
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    12
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2072,
+   "main": 0.0257,
+   "model": 0.0515,
+   "welch": 0.069,
+   "mcse": 0.0025
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    12
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2521,
+   "main": 0.0305,
+   "model": 0.0732,
+   "welch": 0.0707,
+   "mcse": 0.0027
+  },
+  {
+   "mode": "null",
+   "holders": [
+    3,
+    3
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0227,
+   "model": 0.0227,
+   "welch": 0.0335,
+   "mcse": 0.0024
+  },
+  {
+   "mode": "null",
+   "holders": [
+    4,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2082,
+   "main": 0.033,
+   "model": 0.0532,
+   "welch": 0.0655,
+   "mcse": 0.0028
+  },
+  {
+   "mode": "null",
+   "holders": [
+    4,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2782,
+   "main": 0.0352,
+   "model": 0.084,
+   "welch": 0.0622,
+   "mcse": 0.0029
+  },
+  {
+   "mode": "null",
+   "holders": [
+    4,
+    8
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1990,
+   "main": 0.0283,
+   "model": 0.0447,
+   "welch": 0.0505,
+   "mcse": 0.0026
+  },
+  {
+   "mode": "null",
+   "holders": [
+    4,
+    8
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2502,
+   "main": 0.0367,
+   "model": 0.058,
+   "welch": 0.0607,
+   "mcse": 0.003
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    5
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.028,
+   "model": 0.028,
+   "welch": 0.0465,
+   "mcse": 0.0026
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    5
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.043,
+   "model": 0.043,
+   "welch": 0.0418,
+   "mcse": 0.0032
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    5
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.037,
+   "model": 0.037,
+   "welch": 0.0418,
+   "mcse": 0.003
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    5
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0387,
+   "model": 0.0387,
+   "welch": 0.0452,
+   "mcse": 0.003
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1666,
+   "main": 0.0288,
+   "model": 0.0365,
+   "welch": 0.0573,
+   "mcse": 0.0026
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1999,
+   "main": 0.035,
+   "model": 0.0475,
+   "welch": 0.049,
+   "mcse": 0.0029
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2615,
+   "main": 0.039,
+   "model": 0.0635,
+   "welch": 0.054,
+   "mcse": 0.0031
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1020,
+   "main": 0.028,
+   "model": 0.0335,
+   "welch": 0.0495,
+   "mcse": 0.0026
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1949,
+   "main": 0.0345,
+   "model": 0.0508,
+   "welch": 0.0485,
+   "mcse": 0.0029
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2621,
+   "main": 0.0398,
+   "model": 0.085,
+   "welch": 0.0508,
+   "mcse": 0.0031
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    20
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2047,
+   "main": 0.0333,
+   "model": 0.0565,
+   "welch": 0.0573,
+   "mcse": 0.0028
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    20
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2900,
+   "main": 0.0357,
+   "model": 0.0835,
+   "welch": 0.056,
+   "mcse": 0.0029
+  },
+  {
+   "mode": "null",
+   "holders": [
+    5,
+    5
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0488,
+   "model": 0.0488,
+   "welch": 0.052,
+   "mcse": 0.0034
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    8
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0328,
+   "model": 0.0328,
+   "welch": 0.0488,
+   "mcse": 0.0028
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    8
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.049,
+   "model": 0.049,
+   "welch": 0.0467,
+   "mcse": 0.0034
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    8
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0478,
+   "model": 0.0478,
+   "welch": 0.0483,
+   "mcse": 0.0034
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    8
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0512,
+   "model": 0.0512,
+   "welch": 0.0527,
+   "mcse": 0.0035
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1719,
+   "main": 0.0343,
+   "model": 0.042,
+   "welch": 0.054,
+   "mcse": 0.0029
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2016,
+   "main": 0.0338,
+   "model": 0.0428,
+   "welch": 0.0465,
+   "mcse": 0.0029
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2969,
+   "main": 0.0435,
+   "model": 0.0628,
+   "welch": 0.0512,
+   "mcse": 0.0032
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 898,
+   "main": 0.0328,
+   "model": 0.0355,
+   "welch": 0.0517,
+   "mcse": 0.0028
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1891,
+   "main": 0.0367,
+   "model": 0.0493,
+   "welch": 0.0495,
+   "mcse": 0.003
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2701,
+   "main": 0.048,
+   "model": 0.0917,
+   "welch": 0.0535,
+   "mcse": 0.0034
+  },
+  {
+   "mode": "null",
+   "holders": [
+    8,
+    8
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0542,
+   "model": 0.0542,
+   "welch": 0.0517,
+   "mcse": 0.0036
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    20
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0488,
+   "model": 0.0488,
+   "welch": 0.0527,
+   "mcse": 0.0034
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    20
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0498,
+   "model": 0.0498,
+   "welch": 0.0498,
+   "mcse": 0.0034
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    20
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0517,
+   "model": 0.0517,
+   "welch": 0.052,
+   "mcse": 0.0035
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    20
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0467,
+   "model": 0.0467,
+   "welch": 0.0467,
+   "mcse": 0.0033
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1846,
+   "main": 0.0423,
+   "model": 0.0475,
+   "welch": 0.0537,
+   "mcse": 0.0032
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2038,
+   "main": 0.042,
+   "model": 0.0478,
+   "welch": 0.0485,
+   "mcse": 0.0032
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 3552,
+   "main": 0.0493,
+   "model": 0.0727,
+   "welch": 0.0503,
+   "mcse": 0.0034
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 386,
+   "main": 0.0297,
+   "model": 0.0302,
+   "welch": 0.0452,
+   "mcse": 0.0027
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 1922,
+   "main": 0.0467,
+   "model": 0.0548,
+   "welch": 0.056,
+   "mcse": 0.0033
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 2699,
+   "main": 0.0553,
+   "model": 0.0927,
+   "welch": 0.059,
+   "mcse": 0.0036
+  },
+  {
+   "mode": "null",
+   "holders": [
+    20,
+    20
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "n": 4000,
+   "refused": 0,
+   "welchRoute": 0,
+   "main": 0.0483,
+   "model": 0.0483,
+   "welch": 0.0485,
+   "mcse": 0.0034
+  },
+  {
+   "mode": "power",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "shift": 1.0616,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1044,
+   "main": 0.4585,
+   "model": 0.611,
+   "welch": 0.5365,
+   "cover": 0.9835,
+   "mcse": 0.0111
+  },
+  {
+   "mode": "power",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "shift": 1.3646,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1122,
+   "main": 0.507,
+   "model": 0.672,
+   "welch": 0.56,
+   "cover": 0.972,
+   "mcse": 0.0112
+  },
+  {
+   "mode": "power",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "shift": 1.2716,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1393,
+   "main": 0.4955,
+   "model": 0.741,
+   "welch": 0.5235,
+   "cover": 0.971,
+   "mcse": 0.0112
+  },
+  {
+   "mode": "power",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "shift": 1.1713,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 803,
+   "main": 0.481,
+   "model": 0.588,
+   "welch": 0.587,
+   "cover": 0.9775,
+   "mcse": 0.0112
+  },
+  {
+   "mode": "power",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": "3-15",
+   "shift": 1.2169,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1108,
+   "main": 0.484,
+   "model": 0.6425,
+   "welch": 0.546,
+   "cover": 0.9735,
+   "mcse": 0.0112
+  },
+  {
+   "mode": "power",
+   "holders": [
+    3,
+    6
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "shift": 1.0911,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1521,
+   "main": 0.4665,
+   "model": 0.756,
+   "welch": 0.4835,
+   "cover": 0.9645,
+   "mcse": 0.0112
+  },
+  {
+   "mode": "power",
+   "holders": [
+    4,
+    8
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "shift": 1.1817,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1195,
+   "main": 0.5925,
+   "model": 0.7205,
+   "welch": 0.628,
+   "cover": 0.966,
+   "mcse": 0.011
+  },
+  {
+   "mode": "power",
+   "holders": [
+    4,
+    8
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "shift": 1.1012,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1428,
+   "main": 0.596,
+   "model": 0.759,
+   "welch": 0.6185,
+   "cover": 0.968,
+   "mcse": 0.011
+  },
+  {
+   "mode": "power",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.8223,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1038,
+   "main": 0.6475,
+   "model": 0.731,
+   "welch": 0.695,
+   "cover": 0.9785,
+   "mcse": 0.0107
+  },
+  {
+   "mode": "power",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "shift": 1.057,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1186,
+   "main": 0.663,
+   "model": 0.7415,
+   "welch": 0.6865,
+   "cover": 0.965,
+   "mcse": 0.0106
+  },
+  {
+   "mode": "power",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.985,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1544,
+   "main": 0.655,
+   "model": 0.7925,
+   "welch": 0.67,
+   "cover": 0.96,
+   "mcse": 0.0106
+  },
+  {
+   "mode": "power",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.9073,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 753,
+   "main": 0.619,
+   "model": 0.6625,
+   "welch": 0.687,
+   "cover": 0.9695,
+   "mcse": 0.0109
+  },
+  {
+   "mode": "power",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": "3-15",
+   "shift": 0.9426,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1231,
+   "main": 0.613,
+   "model": 0.702,
+   "welch": 0.65,
+   "cover": 0.967,
+   "mcse": 0.0109
+  },
+  {
+   "mode": "power",
+   "holders": [
+    5,
+    10
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "shift": 0.8452,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1690,
+   "main": 0.6105,
+   "model": 0.8025,
+   "welch": 0.616,
+   "cover": 0.961,
+   "mcse": 0.0109
+  },
+  {
+   "mode": "power",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.6501,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1044,
+   "main": 0.7085,
+   "model": 0.7475,
+   "welch": 0.741,
+   "cover": 0.9635,
+   "mcse": 0.0102
+  },
+  {
+   "mode": "power",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.8356,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1233,
+   "main": 0.7235,
+   "model": 0.7655,
+   "welch": 0.7475,
+   "cover": 0.959,
+   "mcse": 0.01
+  },
+  {
+   "mode": "power",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.7787,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1634,
+   "main": 0.713,
+   "model": 0.802,
+   "welch": 0.7205,
+   "cover": 0.9445,
+   "mcse": 0.0101
+  },
+  {
+   "mode": "power",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.7173,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 593,
+   "main": 0.696,
+   "model": 0.7125,
+   "welch": 0.7485,
+   "cover": 0.964,
+   "mcse": 0.0103
+  },
+  {
+   "mode": "power",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": "3-15",
+   "shift": 0.7452,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1157,
+   "main": 0.6915,
+   "model": 0.75,
+   "welch": 0.7175,
+   "cover": 0.958,
+   "mcse": 0.0103
+  },
+  {
+   "mode": "power",
+   "holders": [
+    8,
+    16
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "shift": 0.6682,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1798,
+   "main": 0.6865,
+   "model": 0.8285,
+   "welch": 0.69,
+   "cover": 0.95,
+   "mcse": 0.0104
+  },
+  {
+   "mode": "power",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.05,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.4112,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1025,
+   "main": 0.7495,
+   "model": 0.7695,
+   "welch": 0.7685,
+   "cover": 0.9555,
+   "mcse": 0.0097
+  },
+  {
+   "mode": "power",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.5285,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1179,
+   "main": 0.7585,
+   "model": 0.7845,
+   "welch": 0.7755,
+   "cover": 0.9585,
+   "mcse": 0.0096
+  },
+  {
+   "mode": "power",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.4925,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1842,
+   "main": 0.7655,
+   "model": 0.82,
+   "welch": 0.7665,
+   "cover": 0.951,
+   "mcse": 0.0095
+  },
+  {
+   "mode": "power",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.05,
+    0.3
+   ],
+   "unitsPerHolder": 4,
+   "shift": 0.4537,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 285,
+   "main": 0.7265,
+   "model": 0.7285,
+   "welch": 0.785,
+   "cover": 0.9635,
+   "mcse": 0.01
+  },
+  {
+   "mode": "power",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.3,
+    0.3
+   ],
+   "unitsPerHolder": "3-15",
+   "shift": 0.4713,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1191,
+   "main": 0.7255,
+   "model": 0.754,
+   "welch": 0.7445,
+   "cover": 0.9635,
+   "mcse": 0.01
+  },
+  {
+   "mode": "power",
+   "holders": [
+    20,
+    40
+   ],
+   "icc": [
+    0.3,
+    0.05
+   ],
+   "unitsPerHolder": "3-15",
+   "shift": 0.4226,
+   "n": 2000,
+   "refused": 0,
+   "welchRoute": 1873,
+   "main": 0.7475,
+   "model": 0.8395,
+   "welch": 0.75,
+   "cover": 0.9405,
+   "mcse": 0.0097
+  }
+ ]
+}

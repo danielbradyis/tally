@@ -1,0 +1,33 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"3.6","name":"Randomised block"},
+ "cases": [
+  {"id":"G1.rcbd.1","method":"rcbd; seed 1501: 4 treatments x 5 blocks, block N(0, 1), effects 0, 0.8, 1.5, 0.4, error N(0, 0.5), 2 dp. Block fixed: trt.F, block.F, MSE (anova_lm). Block random (TA-G1-7, \"as mixed models\"): fields mixed.*, by own REML (Fisher scoring) with the Kenward-Roger F and denominator df, formulas coded here; balanced data, so the Kenward-Roger scale is 1 and the Satterthwaite df is the same. Balanced, so the mixed model gives the same treatment F, df (3 and 12) and P as the fixed-block ANOVA, the residual variance is MSE and the block variance is (MS block - MSE)/4: verified to 1e-8 in the check \"fixed-effects ANOVA\".","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/15/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0 anova_lm","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/15"},"test":{"file":"engine/lm/test/wrappers.test.mjs","line":25},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"trt.F","value":17.23426461905962,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"trt.p","value":0.00011998074948452067,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"block.F","value":20.31839928338265,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"block.p","value":0.00002824158849675496,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"MSE","value":0.12279916666666695,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"trt.SS","value":6.34906000000003,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}}
+   ]},
+  {"id":"rcbd","method":"rcbd","data":{"storedIn":"engine/lm/test/refs-group-doors-units.json","at":"/rcbd/data"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/docs/jobs/group-doors-units/reference.py | versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/lm/test/refs-group-doors-units.json","at":"/rcbd"},"test":{"file":"engine/lm/test/group-doors-units.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"fixedBlocksOnUnitMeans.F","value":21.956027422205995,"tolerance":{"rel":1e-9}},
+    {"name":"fixedBlocksOnUnitMeans.p","value":0.000036592922357324515,"tolerance":{"rel":1e-8}},
+    {"name":"fixedBlocksOnUnitMeans.mse","value":0.207870873951389,"tolerance":{"rel":1e-9}},
+    {"name":"mixedOnUnitMeans.waldChi2","value":65.86811464593083,"tolerance":{"rel":0.00002}},
+    {"name":"mixedOnUnitMeans.residualVariance","value":0.2078707717666511,"tolerance":{"rel":0.00002}},
+    {"name":"mixedOnUnitMeans.blockVariance","value":0.2945043167921015,"tolerance":{"rel":0.005}},
+    {"name":"fixedBlocksOnUnitMeans.means.0","value":10.612683333333333,"tolerance":{"rel":1e-10}},
+    {"name":"fixedBlocksOnUnitMeans.means.1","value":10.451476666666668,"tolerance":{"rel":1e-10}},
+    {"name":"fixedBlocksOnUnitMeans.means.2","value":11.246476666666666,"tolerance":{"rel":1e-10}},
+    {"name":"fixedBlocksOnUnitMeans.means.3","value":12.553533333333332,"tolerance":{"rel":1e-10}},
+    {"name":"mixedOnUnitMeans.seDifference.0","value":0.28835448445734363,"tolerance":{"rel":0.00002}},
+    {"name":"mixedOnUnitMeans.differences.1","value":0.6337933333333345,"tolerance":{"rel":1e-8}},
+    {"name":"mixedOnUnitMeans.seDifference.0 (2)","value":0.28835448445734363,"tolerance":{"rel":0.00002}},
+    {"name":"mixedOnUnitMeans.differences.2","value":1.940850000000001,"tolerance":{"rel":1e-8}},
+    {"name":"mixedOnUnitMeans.seDifference.0 (3)","value":0.28835448445734363,"tolerance":{"rel":0.00002}},
+    {"name":"fixedBlocksOnUnitMeans.F (2)","value":21.956027422205995,"tolerance":{"rel":1e-9}},
+    {"name":"fixedBlocksOnUnitMeans.p (2)","value":0.000036592922357324515,"tolerance":{"rel":1e-8}},
+    {"name":"fixedBlocksOnUnitMeans.mse (2)","value":0.207870873951389,"tolerance":{"rel":1e-9}}
+   ]}
+ ]}

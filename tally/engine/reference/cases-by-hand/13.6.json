@@ -1,0 +1,27 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "13.6", "name": "Risk difference, Newcombe"},
+ "cases": [
+  {"id": "risk.difference.7.10.vs.3.12", "method": "risk difference (second group minus first) with the Newcombe hybrid score interval", "data": {"yes": [3, 7], "n": [12, 10]}, "reference": {"kind": "R", "tool": "R, DescTools", "version": "R 4.3.3, DescTools 0.99.60", "call": "DescTools::BinomDiffCI(x2, n2, x1, n1, method = \"score\")", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "risk.difference.7.10.vs.3.12"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "fisher", "args": [[{"name": "g1", "values": [1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"name": "g2", "values": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0]}], {}], "read": {"risk difference": "other.riskDifference.estimate", "lower": "other.riskDifference.ci.0", "upper": "other.riskDifference.ci.1"}, "load": true},
+   "expected": [
+    {"name": "risk difference", "value": 0.45, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "lower", "value": 0.0357056674427617, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "upper", "value": 0.700766790195525, "tolerance": {"rel": 1e-08, "abs": 1e-10}}
+   ]},
+  {"id": "risk.difference.30.100.vs.15.120", "method": "risk difference (second group minus first) with the Newcombe hybrid score interval", "data": {"yes": [15, 30], "n": [120, 100]}, "reference": {"kind": "R", "tool": "R, DescTools", "version": "R 4.3.3, DescTools 0.99.60", "call": "DescTools::BinomDiffCI(x2, n2, x1, n1, method = \"score\")", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "risk.difference.30.100.vs.15.120"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "fisher", "args": [[{"name": "g1", "values": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"name": "g2", "values": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}], {}], "read": {"risk difference": "other.riskDifference.estimate", "lower": "other.riskDifference.ci.0", "upper": "other.riskDifference.ci.1"}, "load": true},
+   "expected": [
+    {"name": "risk difference", "value": 0.175, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "lower", "value": 0.067229575494561, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "upper", "value": 0.282090810361883, "tolerance": {"rel": 1e-08, "abs": 1e-10}}
+   ]},
+  {"id": "risk.difference.4.11.vs.0.9", "method": "risk difference (second group minus first) with the Newcombe hybrid score interval", "data": {"yes": [0, 4], "n": [9, 11]}, "reference": {"kind": "R", "tool": "R, DescTools", "version": "R 4.3.3, DescTools 0.99.60", "call": "DescTools::BinomDiffCI(x2, n2, x1, n1, method = \"score\")", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "risk.difference.4.11.vs.0.9"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "fisher", "args": [[{"name": "g1", "values": [0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"name": "g2", "values": [1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0]}], {}], "read": {"risk difference": "other.riskDifference.estimate", "lower": "other.riskDifference.ci.0", "upper": "other.riskDifference.ci.1"}, "load": true},
+   "expected": [
+    {"name": "risk difference", "value": 0.363636363636364, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "lower", "value": -0.0029966156971401, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "upper", "value": 0.646198825492151, "tolerance": {"rel": 1e-08, "abs": 1e-10}}
+   ]},
+  {"id": "risk.difference.2.14.vs.10.10", "method": "risk difference (second group minus first) with the Newcombe hybrid score interval", "data": {"yes": [10, 2], "n": [10, 14]}, "reference": {"kind": "R", "tool": "R, DescTools", "version": "R 4.3.3, DescTools 0.99.60", "call": "DescTools::BinomDiffCI(x2, n2, x1, n1, method = \"score\")", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "risk.difference.2.14.vs.10.10"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "fisher", "args": [[{"name": "g1", "values": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]}, {"name": "g2", "values": [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}], {}], "read": {"risk difference": "other.riskDifference.estimate", "lower": "other.riskDifference.ci.0", "upper": "other.riskDifference.ci.1"}, "load": true},
+   "expected": [
+    {"name": "risk difference", "value": -0.857142857142857, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "lower", "value": -0.959906078728535, "tolerance": {"rel": 1e-08, "abs": 1e-10}},
+    {"name": "upper", "value": -0.479193428326064, "tolerance": {"rel": 1e-08, "abs": 1e-10}}
+   ]}
+ ]}

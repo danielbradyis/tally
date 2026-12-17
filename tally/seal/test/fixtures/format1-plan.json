@@ -1,0 +1,47 @@
+{
+  "fingerprint": {
+    "bytes": 307,
+    "sha256": "c75e666c90b905db11fa020f50743d19e7d2891b9273d745360178e627a6f433",
+    "sha512": "3bdafb0f595fd07aaac29fc9958f4fbca56e705de39110822a64483a31215b1b765e99511af673c9746c29ecf37da067009a502e01a3fe2351d077a41e9e176b"
+  },
+  "format": "tally-seal",
+  "id": "TLY-20261118-0001-RXF6C-V4GQ4-2XP4F-T087N-0X1X3-75",
+  "record": {
+    "answers": {
+      "q_question": "Does treatment A change wing length?"
+    },
+    "date": "2026-11-18",
+    "derived": {
+      "n": 24,
+      "unit": "one fly"
+    },
+    "format": 1,
+    "installation": "ABCDEFGHJKMNPQRSTVWXYZ01",
+    "kind": "tally-plan",
+    "program": {
+      "name": "Tally",
+      "version": "0.4.0"
+    },
+    "questionSet": {
+      "id": "tally-core",
+      "version": "2026-11-18"
+    },
+    "serial": 1
+  },
+  "stamp": null,
+  "statement": [
+    {
+      "code": "sealed-locally",
+      "values": {}
+    },
+    {
+      "code": "no-outside-timestamp",
+      "values": {}
+    },
+    {
+      "code": "does-not-prove-science",
+      "values": {}
+    }
+  ],
+  "version": 2
+}

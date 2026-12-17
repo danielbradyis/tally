@@ -1,0 +1,80 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: no test (described) ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: NONE, ON PURPOSE. No test and no p value are given for this question.
+Reason: The larvae share rearing boxes, and the larvae of one rearing box (one cross, one litter) are not independent. A test of the share across rearing boxes that holds its false-alarm rate (a quasi-binomial test) is not in Tally: the t test on one share per rearing box gave 7% to 10% false alarms at realistic sizes (both reviewers' simulations, 12 November 2026). The share in each rearing box is described.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy larvae take part.
+- The larvae come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+No test; described only.
+1. n: 24
+2. yes: 4
+3. share with a yes: 0.166667
+4. share with a yes in each holder: 0, 0.333333, 0.333333, 0, 0, 0.333333, 0.333333, 0
+
+POWER AND PRECISION BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+No power statement: no test is planned.
+No precision statement for this kind of result.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Silkworms
+- You will buy 24 larvae from a supplier.
+- All the larvae are treated the same.
+- You will measure survival to spinning once, at the end of 8 days.
+- Does survival to spinning come out in the share you expect?
+- The expected share is 3 to 1 (yes to no).
+- The result will apply to the 24 larvae of the set age (all that are available).
+Main result: Survival to spinning
+The dataset holds the values as they would be recorded; nothing was given on purpose.
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 24 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 0 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value: 25 out of 100 (typed on the numbers screen)
+- Smallest difference that would matter: 6 out of 100 (typed on the numbers screen)
+
+<<< DATASET
+id	holder	value
+S001	H01	no
+S002	H01	no
+S003	H01	no
+S004	H02	no
+S005	H02	yes
+S006	H02	no
+S007	H03	yes
+S008	H03	no
+S009	H03	no
+S010	H04	no
+S011	H04	no
+S012	H04	no
+S013	H05	no
+S014	H05	no
+S015	H05	no
+S016	H06	no
+S017	H06	no
+S018	H06	yes
+S019	H07	no
+S020	H07	no
+S021	H07	yes
+S022	H08	no
+S023	H08	no
+S024	H08	no
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree that no test should be given>, <one line why; if you disagree, the test you would use and what it assumes>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

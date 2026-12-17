@@ -1,0 +1,261 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=online]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=invite]"
+  ],
+  "expect": [
+   "How will participants join the study?",
+   "Whole classes or clinics"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=total]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=msg]"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "a praise message"
+  }
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=u0]"
+  ]
+ },
+ "o_amounts": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_cross": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=agree]"
+  ]
+ },
+ "o_summary": {
+  "note": "people path comment",
+  "tap": "[data-opt=right]"
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_total]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=end]"
+  ]
+ },
+ "q_allow": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "q_second": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "q_dir": {
+  "tap": [
+   "[data-opt=up]"
+  ]
+ },
+ "q_summary": {
+  "tap": "[data-opt=right]"
+ },
+ "s_amount": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_whenday": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_place": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_runs": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_start": {
+  "tap": "[data-opt=several]",
+  "fill2": {
+   "[data-typein=several]": "3"
+  }
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=self_online]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=paper]"
+  ]
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=n]": 80
+  }
+ },
+ "r_smallest": {
+  "fill": {
+   "#n-in": 4
+  },
+  "tap": "[data-unit=points]"
+ },
+ "o_split": {
+  "tap": [
+   "[data-opt=half]"
+  ]
+ },
+ "s_drop": {
+  "tap": "[data-opt=some]",
+  "fill2": {
+   "[data-typein=some]": "8"
+  }
+ },
+ "s_picture": {
+  "tap": "[data-opt=right]"
+ },
+ "s_prep": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_prep_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_giver": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_mplace": {
+  "tap": [
+   "[data-opt=online]"
+  ]
+ },
+ "r_pick": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_look2": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_aware": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_stop": {
+  "tap": [
+   "[data-opt=keep]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": "[data-opt=other]",
+  "fill2": {
+   "[data-typein=other]": "Finished in under two minutes"
+  },
+  "expect": [
+   "A participant cannot finish for a reason unrelated to a praise message"
+  ]
+ },
+ "r_excl_link": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_missing": {
+  "tap": [
+   "[data-opt=ns]"
+  ]
+ },
+ "r_register": {
+  "tap": "[data-opt=yes]",
+  "fill2": {
+   "[data-typein=yes]": "OSF"
+  }
+ },
+ "r_check": {
+  "tap": "[data-opt=right]"
+ },
+ "__visit": [
+  "r_aware",
+  "r_stop",
+  "r_excl_link",
+  "r_missing",
+  "o_chosen",
+  "s_place"
+ ],
+ "__never": [
+  "o_sex",
+  "o_together",
+  "r_leave",
+  "r3_one",
+  "r_carers",
+  "s_pool_any",
+  "s_repeat_any",
+  "s_differ",
+  "s_parent"
+ ]
+}

@@ -1,0 +1,8 @@
+[
+ { "finding": "F1 Stop: thousands separators read as decimal commas", "severity": "Stop", "keys": ["414-welch", "415-welch"] },
+ { "finding": "F2 Moderate: Mann-Whitney Monte Carlo P floor reported as a value", "severity": "Moderate", "keys": ["067-mannwhitney", "068-mannwhitney"] },
+ { "finding": "F3 Minor: 17-digit number enters the calculation", "severity": "Minor", "keys": ["425-welch"] },
+ { "finding": "F4 Minor: NA in a yes/no column refused, though NA is missing elsewhere", "severity": "Minor", "keys": ["353-fisher", "357-fisher", "361-fisher", "366-chisq", "374-chisq", "383-mcnemar"] },
+ { "finding": "C1 convention: exact Mann-Whitney P with ties as twice the smaller tail", "severity": "convention", "keys": ["062-mannwhitney"] },
+ { "finding": "C2 convention: double-precision limit at offset 1e9 with spread 1e-3", "severity": "convention", "keys": ["041-student", "150-onesample", "187-welchanova", "209-anova"] }
+]

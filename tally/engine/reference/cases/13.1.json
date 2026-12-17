@@ -1,0 +1,36 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"13.1","name":"2x2 chi-square, Fisher, OR, RR"},
+ "cases": [
+  {"id":"tables: fisher: 30/100 against 15/120 gives the specification values (G7.fisher.1, G7.oddsRisk.1)","method":"fisher: 30/100 against 15/120 gives the specification values (G7.fisher.1, G7.oddsRisk.1)","data":{"storedIn":"engine/results/test/tables.test.mjs","at":"test \"fisher: 30/100 against 15/120 gives the specification values (G7.fisher.1, G7.oddsRisk.1)\""},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, R","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results/tables.mjs against SciPy 1.18.1, statsmodels 0.15.0 and R (base, mantelhaen.test, fisher.test). (comment at line 1)","storedIn":"engine/results/test/tables.test.mjs","at":"line 9"},"test":{"file":"engine/results/test/tables.test.mjs","line":21},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"cmle","value":2.9846603962906304,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.0022684416093305074,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"spec 2.98466","value":2.98466,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"spec lo","value":1.435572,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"spec hi","value":6.434331,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"spec p","value":0.002268442,"tolerance":{"rel":0.000001,"relFloor":1}}
+   ]},
+  {"id":"tables: fisher: small table (G7.fisher.small style) and a zero cell give 0 or Infinity ends, not a failure","method":"fisher: small table (G7.fisher.small style) and a zero cell give 0 or Infinity ends, not a failure","data":{"storedIn":"engine/results/test/tables.test.mjs","at":"test \"fisher: small table (G7.fisher.small style) and a zero cell give 0 or Infinity ends, not a failure\""},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, R","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results/tables.mjs against SciPy 1.18.1, statsmodels 0.15.0 and R (base, mantelhaen.test, fisher.test). (comment at line 1)","storedIn":"engine/results/test/tables.test.mjs","at":"line 9"},"test":{"file":"engine/results/test/tables.test.mjs","line":32},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"cmle","value":16.195700986601363,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.040559440559440565,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"tables: chisq: 2 x 2 (G7.chisq plain 10.26667, OR 3 with Woolf interval) and r x c against SciPy","method":"chisq: 2 x 2 (G7.chisq plain 10.26667, OR 3 with Woolf interval) and r x c against SciPy","data":{"storedIn":"engine/results/test/tables.test.mjs","at":"test \"chisq: 2 x 2 (G7.chisq plain 10.26667, OR 3 with Woolf interval) and r x c against SciPy\""},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, R","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results/tables.mjs against SciPy 1.18.1, statsmodels 0.15.0 and R (base, mantelhaen.test, fisher.test). (comment at line 1)","storedIn":"engine/results/test/tables.test.mjs","at":"line 9"},"test":{"file":"engine/results/test/tables.test.mjs","line":56},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":10.26666666666667,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"spec chi2","value":10.26667,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"p","value":0.0013545531402491151,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"spec woolf[0]","value":1.505264,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"spec woolf[1]","value":5.979019,"tolerance":{"rel":0.000001,"relFloor":1}},
+    {"name":"min expected","value":20.454545454545453,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"rxc chi2","value":8.360606060606061,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"rxc p","value":0.07922689331956534,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"V","value":0.26395400578835165,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"tables: chisq: small expected counts flag the rule and show the exact P beside it, never switching the test","method":"chisq: small expected counts flag the rule and show the exact P beside it, never switching the test","data":{"storedIn":"engine/results/test/tables.test.mjs","at":"test \"chisq: small expected counts flag the rule and show the exact P beside it, never switching the test\""},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, R","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results/tables.mjs against SciPy 1.18.1, statsmodels 0.15.0 and R (base, mantelhaen.test, fisher.test). (comment at line 1)","storedIn":"engine/results/test/tables.test.mjs","at":"line 9"},"test":{"file":"engine/results/test/tables.test.mjs","line":69},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":10.775,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"min","value":1.1111111111111112,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"Freeman-Halton p against R fisher.test","value":0.0331825037707388,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"chi-square p still the test","value":0.029212544830909404,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]}
+ ]}

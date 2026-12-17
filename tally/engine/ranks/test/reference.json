@@ -1,0 +1,2595 @@
+{
+"made_by": "test/make_reference.py",
+"versions": {
+"scipy": "1.18.1",
+"numpy": "2.5.5",
+"statsmodels": "0.15.0"
+},
+"cases": [
+{
+"id": "mw.brute.1",
+"fn": "mannWhitney",
+"args": [
+[
+1.0,
+3.0,
+4.0,
+4.0,
+4.0
+],
+[
+4.0,
+6.0,
+2.0,
+5.0,
+3.0,
+4.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.22077922077922077,
+"pGreater": 0.8225108225108225,
+"p": 0.44155844155844154,
+"statistic": 10.5
+},
+"tol": 1e-12,
+"source": "brute force, all subsets, exact fractions"
+},
+{
+"id": "mw.brute.2",
+"fn": "mannWhitney",
+"args": [
+[
+3.0,
+4.0,
+1.0,
+4.0
+],
+[
+2.0,
+5.0,
+4.0,
+2.0,
+5.0,
+4.0,
+4.0,
+3.0,
+4.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.21818181818181817,
+"pGreater": 0.8265734265734266,
+"p": 0.43636363636363634,
+"statistic": 12.5
+},
+"tol": 1e-12,
+"source": "brute force, all subsets, exact fractions"
+},
+{
+"id": "mw.brute.3",
+"fn": "mannWhitney",
+"args": [
+[
+1.0,
+2.0,
+5.0,
+5.0,
+4.0,
+6.0,
+6.0
+],
+[
+7.0,
+4.0,
+2.0,
+6.0,
+9.0,
+2.0,
+4.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.3554778554778555,
+"pGreater": 0.6745337995337995,
+"p": 0.710955710955711,
+"statistic": 21.0
+},
+"tol": 1e-12,
+"source": "brute force, all subsets, exact fractions"
+},
+{
+"id": "mw.brute.4",
+"fn": "mannWhitney",
+"args": [
+[
+3.0,
+1.0,
+3.0
+],
+[
+5.0,
+4.0,
+6.0,
+6.0,
+2.0,
+4.0,
+4.0,
+5.0,
+3.0,
+4.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.02097902097902098,
+"pGreater": 0.9895104895104895,
+"p": 0.04195804195804196,
+"statistic": 3.0
+},
+"tol": 1e-12,
+"source": "brute force, all subsets, exact fractions"
+},
+{
+"id": "mw.brute.5",
+"fn": "mannWhitney",
+"args": [
+[
+3.0,
+2.0,
+1.0,
+2.0,
+2.0,
+1.0,
+2.0,
+2.0
+],
+[
+4.0,
+2.0,
+2.0,
+4.0,
+3.0,
+2.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.05194805194805195,
+"pGreater": 0.9906759906759907,
+"p": 0.1038961038961039,
+"statistic": 11.0
+},
+"tol": 1e-12,
+"source": "brute force, all subsets, exact fractions"
+},
+{
+"id": "mw.brute.6",
+"fn": "mannWhitney",
+"args": [
+[
+12.0,
+29.0,
+26.0,
+10.0,
+12.0,
+5.0
+],
+[
+3.0,
+31.0,
+5.0,
+4.0,
+14.0,
+30.0,
+20.0,
+29.0,
+18.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.37902097902097903,
+"pGreater": 0.6473526473526473,
+"p": 0.7580419580419581,
+"statistic": 24.0
+},
+"tol": 1e-12,
+"source": "brute force, all subsets, exact fractions"
+},
+{
+"id": "mw.scipy.1",
+"fn": "mannWhitney",
+"args": [
+[
+-1.138,
+1.117,
+2.008,
+0.315,
+1.519,
+0.655,
+-0.968,
+1.599
+],
+[
+-0.759,
+-0.765,
+0.589,
+0.912,
+-0.15,
+0.668,
+0.09
+]
+],
+"options": {},
+"expect": {
+"statistic": 37.0,
+"pLess": 0.8595182595182594,
+"pGreater": 0.16783216783216787,
+"p": 0.33566433566433573
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 mannwhitneyu(method='exact')"
+},
+{
+"id": "mw.scipy.2",
+"fn": "mannWhitney",
+"args": [
+[
+-1.521,
+1.449,
+1.144,
+2.126,
+0.316,
+3.073,
+0.916,
+1.154,
+-1.487,
+0.31,
+2.541,
+0.644
+],
+[
+0.35,
+-0.877,
+2.447,
+-1.532,
+0.326,
+0.099,
+-1.177,
+-0.011,
+0.783,
+1.006,
+-0.098,
+0.79,
+0.711,
+0.047,
+-0.925
+]
+],
+"options": {},
+"expect": {
+"statistic": 127.0,
+"pLess": 0.9666599362857271,
+"pGreater": 0.037294766524810945,
+"p": 0.07458953304962189
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 mannwhitneyu(method='exact')"
+},
+{
+"id": "mw.scipy.3",
+"fn": "mannWhitney",
+"args": [
+[
+0.367,
+1.574,
+1.386,
+1.294,
+2.127
+],
+[
+1.612,
+-1.891,
+-0.493,
+1.001,
+-0.216,
+-1.061,
+-2.154,
+-0.322,
+-0.102,
+1.727,
+-0.156,
+-1.646,
+-0.02,
+-1.116,
+0.072,
+-0.606,
+0.596,
+1.843,
+1.015,
+1.644
+]
+],
+"options": {},
+"expect": {
+"statistic": 81.0,
+"pLess": 0.9855260681347638,
+"pGreater": 0.01756070016939582,
+"p": 0.03512140033879164
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 mannwhitneyu(method='exact')"
+},
+{
+"id": "sr.brute.1",
+"fn": "signedRank",
+"args": [
+[
+1.0,
+2.0,
+2.0,
+3.0,
+0.0,
+5.0,
+-1.0,
+2.0,
+4.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.99609375,
+"pGreater": 0.01171875,
+"p": 0.0234375,
+"statistic": 34.5
+},
+"tol": 1e-12,
+"source": "brute force, all sign patterns, exact fractions"
+},
+{
+"id": "sr.brute.2",
+"fn": "signedRank",
+"args": [
+[
+4.0,
+0.0,
+1.0,
+5.0,
+1.0,
+-1.0,
+-1.0,
+3.0,
+-5.0,
+7.0,
+5.0,
+5.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.96875,
+"pGreater": 0.05078125,
+"p": 0.1015625,
+"statistic": 52.5
+},
+"tol": 1e-12,
+"source": "brute force, all sign patterns, exact fractions"
+},
+{
+"id": "sr.brute.3",
+"fn": "signedRank",
+"args": [
+[
+0.0,
+0.0,
+0.0,
+3.0,
+2.0,
+-2.0,
+4.0,
+-1.0,
+2.0,
+2.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.953125,
+"pGreater": 0.078125,
+"p": 0.15625,
+"statistic": 23.5
+},
+"tol": 1e-12,
+"source": "brute force, all sign patterns, exact fractions"
+},
+{
+"id": "sr.brute.4",
+"fn": "signedRank",
+"args": [
+[
+-31.0,
+-9.0,
+-39.0,
+-31.0,
+20.0,
+40.0,
+0.0,
+-11.0,
+-2.0,
+-11.0,
+26.0,
+-2.0,
+-16.0,
+20.0
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.28466796875,
+"pGreater": 0.7276611328125,
+"p": 0.5693359375,
+"statistic": 37.0
+},
+"tol": 1e-12,
+"source": "brute force, all sign patterns, exact fractions"
+},
+{
+"id": "sr.scipy.1",
+"fn": "signedRank",
+"args": [
+[
+-0.722,
+1.809,
+0.5,
+1.989,
+1.943,
+0.957,
+2.157,
+-0.148,
+-0.37,
+0.552
+]
+],
+"options": {},
+"expect": {
+"statistic": 47.0,
+"pLess": 0.9814453125,
+"pGreater": 0.0244140625,
+"p": 0.048828125
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 wilcoxon(method='exact')"
+},
+{
+"id": "sr.brute.tied.2",
+"fn": "signedRank",
+"args": [
+[
+-0.838,
+1.234,
+0.525,
+0.227,
+0.85,
+-1.094,
+1.234,
+0.318,
+0.083,
+-0.814,
+-1.682,
+0.693,
+2.057,
+-0.854,
+0.949,
+0.661,
+0.051,
+0.347
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.8455810546875,
+"pGreater": 0.15970230102539062,
+"p": 0.31940460205078125,
+"statistic": 109.0
+},
+"tol": 1e-12,
+"source": "brute force, all sign patterns, exact fractions (SciPy's exact P ignores the tie in this sample)"
+},
+{
+"id": "sr.scipy.3",
+"fn": "signedRank",
+"args": [
+[
+-0.489,
+0.184,
+1.108,
+-0.111,
+-1.029,
+-0.993,
+0.402,
+0.16,
+0.467,
+0.055,
+-1.391,
+-0.266,
+0.378,
+-0.147,
+1.417,
+2.661,
+0.91,
+1.999,
+-1.31,
+1.195,
+-0.183,
+0.573,
+-0.726,
+-1.107,
+1.261
+]
+],
+"options": {},
+"expect": {
+"statistic": 193.0,
+"pLess": 0.7946174144744873,
+"pGreater": 0.21307098865509033,
+"p": 0.42614197731018066
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 wilcoxon(method='exact')"
+},
+{
+"id": "ffh.brute.1",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+3,
+1,
+2
+],
+[
+0,
+4,
+1
+],
+[
+2,
+2,
+5
+]
+]
+],
+"options": {},
+"expect": {
+"p": 0.1799183788347875,
+"pObserved": 0.002273268527138496
+},
+"tol": 1e-11,
+"source": "brute force, every table with the same margins, exact fractions"
+},
+{
+"id": "ffh.brute.2",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+5,
+0,
+2,
+1
+],
+[
+1,
+4,
+3,
+6
+]
+]
+],
+"options": {},
+"expect": {
+"p": 0.022469274791256214,
+"pObserved": 0.0013134440379022423
+},
+"tol": 1e-11,
+"source": "brute force, every table with the same margins, exact fractions"
+},
+{
+"id": "ffh.brute.3",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+2,
+3
+],
+[
+4,
+1
+],
+[
+0,
+5
+],
+[
+3,
+3
+]
+]
+],
+"options": {},
+"expect": {
+"p": 0.0924709964957643,
+"pObserved": 0.0034021705848331237
+},
+"tol": 1e-11,
+"source": "brute force, every table with the same margins, exact fractions"
+},
+{
+"id": "ffh.brute.4",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+4,
+2,
+0,
+3
+],
+[
+1,
+5,
+2,
+1
+],
+[
+0,
+2,
+6,
+3
+]
+]
+],
+"options": {},
+"expect": {
+"p": 0.02261435860525813,
+"pObserved": 8.80888277152041e-06
+},
+"tol": 1e-11,
+"source": "brute force, every table with the same margins, exact fractions"
+},
+{
+"id": "ffh.brute.5",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+1,
+0,
+0
+],
+[
+0,
+1,
+0
+],
+[
+0,
+0,
+1
+]
+]
+],
+"options": {},
+"expect": {
+"p": 1.0,
+"pObserved": 0.16666666666666666
+},
+"tol": 1e-11,
+"source": "brute force, every table with the same margins, exact fractions"
+},
+{
+"id": "ffh.brute.6",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+6,
+1,
+1
+],
+[
+1,
+5,
+2
+],
+[
+0,
+2,
+7
+],
+[
+2,
+2,
+2
+]
+]
+],
+"options": {},
+"expect": {
+"p": 0.007007836026449507,
+"pObserved": 2.3382103577860628e-06
+},
+"tol": 1e-11,
+"source": "brute force, every table with the same margins, exact fractions"
+},
+{
+"id": "ffh.brute.7",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+2,
+2,
+2
+],
+[
+2,
+2,
+2
+]
+]
+],
+"options": {},
+"expect": {
+"p": 1.0,
+"pObserved": 0.23376623376623376
+},
+"tol": 1e-11,
+"source": "brute force, every table with the same margins, exact fractions"
+},
+{
+"id": "ffh.brute.8",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+7,
+3,
+2,
+1,
+0
+],
+[
+1,
+2,
+3,
+5,
+6
+]
+]
+],
+"options": {},
+"expect": {
+"p": 0.005874923858037564,
+"pObserved": 4.008021052130576e-05
+},
+"tol": 1e-11,
+"source": "brute force, every table with the same margins, exact fractions"
+},
+{
+"id": "ffh.scipy.1",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+8,
+2
+],
+[
+1,
+5
+]
+]
+],
+"options": {},
+"expect": {
+"p": 0.034965034965034975
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 fisher_exact"
+},
+{
+"id": "ffh.scipy.2",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+12,
+5
+],
+[
+7,
+14
+]
+]
+],
+"options": {},
+"expect": {
+"p": 0.04885311168621127
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 fisher_exact"
+},
+{
+"id": "ffh.scipy.3",
+"fn": "fisherFreemanHalton",
+"args": [
+[
+[
+3,
+0
+],
+[
+0,
+4
+]
+]
+],
+"options": {},
+"expect": {
+"p": 0.028571428571428567
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 fisher_exact"
+},
+{
+"id": "cmh.1",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+10,
+5
+],
+[
+3,
+12
+]
+],
+[
+[
+8,
+6
+],
+[
+4,
+9
+]
+],
+[
+[
+2,
+7
+],
+[
+1,
+6
+]
+]
+]
+],
+"options": {},
+"expect": {
+"chi2": 6.063289135432146,
+"p": 0.013802039176096237,
+"oddsRatio": 4.06083650190114,
+"ci.0": 1.441081758193358,
+"ci.1": 11.44306560083462,
+"exact.pLess": 0.9987161608394455,
+"exact.pGreater": 0.006094454713433249,
+"exact.p": 0.007943150153628419,
+"exact.pDoubled": 0.012188909426866498,
+"exact.oddsRatio": 4.005622805929339,
+"exact.ci.0": 1.3043145126758904,
+"exact.ci.1": 13.458656552832844
+},
+"tol": 1e-08,
+"source": "statsmodels 0.15.0 StratifiedTable (chi2, pooled odds ratio, interval); exact part: SciPy hypergeom convolved, brentq"
+},
+{
+"id": "cmh.uncorrected.1",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+10,
+5
+],
+[
+3,
+12
+]
+],
+[
+[
+8,
+6
+],
+[
+4,
+9
+]
+],
+[
+[
+2,
+7
+],
+[
+1,
+6
+]
+]
+]
+],
+"options": {
+"correct": false
+},
+"expect": {
+"chi2": 7.312941344394573,
+"p": 0.006845977986562057
+},
+"tol": 1e-09,
+"source": "statsmodels 0.15.0 test_null_odds(correction=False)"
+},
+{
+"id": "cmh.2",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+3,
+4
+],
+[
+5,
+2
+]
+],
+[
+[
+6,
+1
+],
+[
+2,
+7
+]
+]
+]
+],
+"options": {},
+"expect": {
+"chi2": 0.50682261208577,
+"p": 0.47651756742492934,
+"oddsRatio": 1.9655172413793103,
+"ci.0": 0.51789113232566,
+"ci.1": 7.4595948550245526,
+"exact.pLess": 0.9266060280046295,
+"exact.pGreater": 0.23509218054672607,
+"exact.p": 0.4701843610934522,
+"exact.pDoubled": 0.47018436109345213,
+"exact.oddsRatio": 2.16005145553554,
+"exact.ci.0": 0.4219096760781506,
+"exact.ci.1": 12.084724140231026
+},
+"tol": 1e-08,
+"source": "statsmodels 0.15.0 StratifiedTable (chi2, pooled odds ratio, interval); exact part: SciPy hypergeom convolved, brentq"
+},
+{
+"id": "cmh.uncorrected.2",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+3,
+4
+],
+[
+5,
+2
+]
+],
+[
+[
+6,
+1
+],
+[
+2,
+7
+]
+]
+]
+],
+"options": {
+"correct": false
+},
+"expect": {
+"chi2": 1.1403508771929824,
+"p": 0.2855781976173082
+},
+"tol": 1e-09,
+"source": "statsmodels 0.15.0 test_null_odds(correction=False)"
+},
+{
+"id": "cmh.3",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+15,
+10
+],
+[
+9,
+21
+]
+],
+[
+[
+4,
+8
+],
+[
+6,
+5
+]
+],
+[
+[
+11,
+3
+],
+[
+7,
+9
+]
+],
+[
+[
+2,
+2
+],
+[
+1,
+5
+]
+]
+]
+],
+"options": {},
+"expect": {
+"chi2": 4.563576285303863,
+"p": 0.03265880890153061,
+"oddsRatio": 2.3569291271266137,
+"ci.0": 1.1238853020677615,
+"ci.1": 4.942777434741194,
+"exact.pLess": 0.9942133595899627,
+"exact.pGreater": 0.015796887005871074,
+"exact.p": 0.025857929403892196,
+"exact.pDoubled": 0.03159377401174215,
+"exact.oddsRatio": 2.3896612470209755,
+"exact.ci.0": 1.072380650015793,
+"exact.ci.1": 5.441592239759683
+},
+"tol": 1e-08,
+"source": "statsmodels 0.15.0 StratifiedTable (chi2, pooled odds ratio, interval); exact part: SciPy hypergeom convolved, brentq"
+},
+{
+"id": "cmh.uncorrected.3",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+15,
+10
+],
+[
+9,
+21
+]
+],
+[
+[
+4,
+8
+],
+[
+6,
+5
+]
+],
+[
+[
+11,
+3
+],
+[
+7,
+9
+]
+],
+[
+[
+2,
+2
+],
+[
+1,
+5
+]
+]
+]
+],
+"options": {
+"correct": false
+},
+"expect": {
+"chi2": 5.388235460946179,
+"p": 0.020272961211132423
+},
+"tol": 1e-09,
+"source": "statsmodels 0.15.0 test_null_odds(correction=False)"
+},
+{
+"id": "cmh.4",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+0,
+5
+],
+[
+6,
+3
+]
+],
+[
+[
+1,
+4
+],
+[
+7,
+2
+]
+]
+]
+],
+"options": {},
+"expect": {
+"chi2": 7.225231481481481,
+"p": 0.007188590228324077,
+"oddsRatio": 0.034482758620689655,
+"ci.0": 0.0026986893373176714,
+"ci.1": 0.4406067143966259,
+"exact.pLess": 0.0023892191724359554,
+"exact.pGreater": 0.9999161677483355,
+"exact.p": 0.00477843834487191,
+"exact.pDoubled": 0.004778438344871911,
+"exact.oddsRatio": 0.050227862687629826,
+"exact.ci.0": 0.0009243415825758808,
+"exact.ci.1": 0.5094329380174087
+},
+"tol": 1e-08,
+"source": "statsmodels 0.15.0 StratifiedTable (chi2, pooled odds ratio, interval); exact part: SciPy hypergeom convolved, brentq"
+},
+{
+"id": "cmh.uncorrected.4",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+0,
+5
+],
+[
+6,
+3
+]
+],
+[
+[
+1,
+4
+],
+[
+7,
+2
+]
+]
+]
+],
+"options": {
+"correct": false
+},
+"expect": {
+"chi2": 9.437037037037037,
+"p": 0.0021264676464243237
+},
+"tol": 1e-09,
+"source": "statsmodels 0.15.0 test_null_odds(correction=False)"
+},
+{
+"id": "cmh.single.1",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+8,
+2
+],
+[
+1,
+5
+]
+]
+]
+],
+"options": {},
+"expect": {
+"exact.p": 0.034965034965034975,
+"exact.pGreater": 0.024475524475524483,
+"exact.pLess": 0.9991258741258742,
+"exact.oddsRatio": 15.465819716921013,
+"exact.ci.0": 1.0088492079476723,
+"exact.ci.1": 1059.6394950862782
+},
+"tol": 1e-07,
+"source": "SciPy 1.18.1 fisher_exact and contingency.odds_ratio(kind='conditional')"
+},
+{
+"id": "cmh.single.2",
+"fn": "mantelHaenszel",
+"args": [
+[
+[
+[
+12,
+5
+],
+[
+7,
+14
+]
+]
+]
+],
+"options": {},
+"expect": {
+"exact.p": 0.04885311168621127,
+"exact.pGreater": 0.024426555843105636,
+"exact.pLess": 0.9959309280922668,
+"exact.oddsRatio": 4.586730434376699,
+"exact.ci.0": 1.0063298166860701,
+"exact.ci.1": 24.264482923282195
+},
+"tol": 1e-07,
+"source": "SciPy 1.18.1 fisher_exact and contingency.odds_ratio(kind='conditional')"
+},
+{
+"id": "hwe.1",
+"fn": "hardyWeinberg",
+"args": [
+57,
+14,
+50
+],
+"options": {},
+"expect": {
+"p": 5.562047311095335e-19,
+"pPoint": 5.102385397285215e-19,
+"pFewerHeterozygotes": 5.181720563376787e-19,
+"pMoreHeterozygotes": 1.0,
+"expectedHeterozygotes": 60.54771784232365
+},
+"tol": 1e-11,
+"source": "direct formula (Wigginton and others 2005, equation 1), exact fractions"
+},
+{
+"id": "hwe.2",
+"fn": "hardyWeinberg",
+"args": [
+1,
+19,
+80
+],
+"options": {},
+"expect": {
+"p": 1.0,
+"pPoint": 0.40635482407268325,
+"pFewerHeterozygotes": 0.6903963245160508,
+"pMoreHeterozygotes": 0.7159584995566324,
+"expectedHeterozygotes": 18.889447236180903
+},
+"tol": 1e-11,
+"source": "direct formula (Wigginton and others 2005, equation 1), exact fractions"
+},
+{
+"id": "hwe.3",
+"fn": "hardyWeinberg",
+"args": [
+30,
+40,
+30
+],
+"options": {},
+"expect": {
+"p": 0.04685521181344839,
+"pPoint": 0.019740444732244563,
+"pFewerHeterozygotes": 0.03153669538236782,
+"pMoreHeterozygotes": 0.9882037493498768,
+"expectedHeterozygotes": 50.25125628140704
+},
+"tol": 1e-11,
+"source": "direct formula (Wigginton and others 2005, equation 1), exact fractions"
+},
+{
+"id": "hwe.4",
+"fn": "hardyWeinberg",
+"args": [
+0,
+6,
+94
+],
+"options": {},
+"expect": {
+"p": 1.0,
+"pPoint": 0.9257690247410422,
+"pFewerHeterozygotes": 1.0,
+"pMoreHeterozygotes": 0.9257690247410422,
+"expectedHeterozygotes": 5.849246231155779
+},
+"tol": 1e-11,
+"source": "direct formula (Wigginton and others 2005, equation 1), exact fractions"
+},
+{
+"id": "hwe.5",
+"fn": "hardyWeinberg",
+"args": [
+5,
+3,
+2
+],
+"options": {},
+"expect": {
+"p": 0.47987616099071206,
+"pPoint": 0.26006191950464397,
+"pFewerHeterozygotes": 0.28173374613003094,
+"pMoreHeterozygotes": 0.978328173374613,
+"expectedHeterozygotes": 4.7894736842105265
+},
+"tol": 1e-11,
+"source": "direct formula (Wigginton and others 2005, equation 1), exact fractions"
+},
+{
+"id": "hwe.6",
+"fn": "hardyWeinberg",
+"args": [
+21,
+180,
+199
+],
+"options": {},
+"expect": {
+"p": 0.01746730363703538,
+"pPoint": 0.0050022627979479685,
+"pFewerHeterozygotes": 0.9954253138013974,
+"pMoreHeterozygotes": 0.009576948996550576,
+"expectedHeterozygotes": 160.59574468085106
+},
+"tol": 1e-11,
+"source": "direct formula (Wigginton and others 2005, equation 1), exact fractions"
+},
+{
+"id": "hwe.7",
+"fn": "hardyWeinberg",
+"args": [
+0,
+0,
+10
+],
+"options": {},
+"expect": {
+"p": 1.0,
+"pPoint": 1.0,
+"pFewerHeterozygotes": 1.0,
+"pMoreHeterozygotes": 1.0,
+"expectedHeterozygotes": 0.0
+},
+"tol": 1e-11,
+"source": "direct formula (Wigginton and others 2005, equation 1), exact fractions"
+},
+{
+"id": "hl.two.90",
+"fn": "hodgesLehmann",
+"args": [
+[
+9.77,
+10.04,
+10.42,
+10.6,
+10.18,
+12.62,
+12.67,
+8.58,
+8.79
+],
+[
+7.47,
+10.54,
+6.64,
+10.16,
+6.47,
+9.48
+]
+],
+"options": {
+"conf": 0.9
+},
+"expect": {
+"estimate": 2.14,
+"ci.0": 0.019999999999999574,
+"ci.1": 3.54,
+"achievedConf": 0.9120879120879121
+},
+"tol": 1e-12,
+"source": "brute force distribution, order statistics of the differences"
+},
+{
+"id": "hl.two.small",
+"fn": "hodgesLehmann",
+"args": [
+[
+9.77,
+10.04,
+10.42
+],
+[
+7.47,
+10.54
+]
+],
+"options": {},
+"expect": {
+"estimate": 1.0900000000000003,
+"ci.0": -0.7699999999999996,
+"ci.1": 2.95,
+"achievedConf": 0.8
+},
+"tol": 1e-12,
+"source": "brute force (index clamps at 1)"
+},
+{
+"id": "hl.one.99",
+"fn": "hodgesLehmann",
+"args": [
+[
+9.77,
+10.04,
+10.42,
+10.6,
+10.18,
+12.62,
+12.67,
+8.58,
+8.79
+]
+],
+"options": {
+"conf": 0.99
+},
+"expect": {
+"estimate": 10.3,
+"ci.0": 8.684999999999999,
+"ci.1": 12.645,
+"achievedConf": 0.9921875
+},
+"tol": 1e-12,
+"source": "brute force distribution, order statistics of the Walsh averages"
+},
+{
+"id": "jt.brute.1",
+"fn": "jonckheere",
+"args": [
+[
+[
+1.0,
+2.5,
+3.0
+],
+[
+2.0,
+4.0,
+5.5
+],
+[
+5.0,
+6.0,
+7.0,
+8.0
+]
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.9980952380952381,
+"pGreater": 0.004285714285714286,
+"p": 0.008571428571428572,
+"statistic": 30.0,
+"mean": 16.5,
+"variance": 27.25
+},
+"tol": 1e-12,
+"source": "brute force, every allocation to the groups, exact fractions"
+},
+{
+"id": "jt.brute.2",
+"fn": "jonckheere",
+"args": [
+[
+[
+3.1,
+4.2
+],
+[
+1.5,
+5.0,
+6.1
+],
+[
+2.2,
+7.0,
+8.5
+],
+[
+6.6,
+9.0
+]
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.9812698412698413,
+"pGreater": 0.030515873015873017,
+"p": 0.061031746031746034,
+"statistic": 29.0,
+"mean": 18.5,
+"variance": 28.916666666666668
+},
+"tol": 1e-12,
+"source": "brute force, every allocation to the groups, exact fractions"
+},
+{
+"id": "jt.brute.3",
+"fn": "jonckheere",
+"args": [
+[
+[
+5.0,
+9.0,
+7.0,
+3.0
+],
+[
+4.0,
+1.0,
+6.0
+],
+[
+2.0,
+8.0
+]
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.29365079365079366,
+"pGreater": 0.7777777777777778,
+"p": 0.5873015873015873,
+"statistic": 10.0,
+"mean": 13.0,
+"variance": 19.666666666666668
+},
+"tol": 1e-12,
+"source": "brute force, every allocation to the groups, exact fractions"
+},
+{
+"id": "jt.ties.moments.1",
+"fn": "jonckheere",
+"args": [
+[
+[
+1.0,
+2.0,
+2.0
+],
+[
+2.0,
+3.0,
+4.0
+],
+[
+3.0,
+4.0,
+4.0,
+5.0
+]
+]
+],
+"options": {},
+"expect": {
+"statistic": 29.5,
+"mean": 16.5,
+"variance": 25.65
+},
+"tol": 1e-12,
+"source": "brute force permutation mean and variance with ties (checks the tie-corrected variance formula)"
+},
+{
+"id": "jt.ties.mc.1",
+"fn": "jonckheere",
+"args": [
+[
+[
+1.0,
+2.0,
+2.0
+],
+[
+2.0,
+3.0,
+4.0
+],
+[
+3.0,
+4.0,
+4.0,
+5.0
+]
+]
+],
+"options": {
+"method": "montecarlo"
+},
+"expect": {
+"pLess": 0.9990476190476191,
+"pGreater": 0.006666666666666667,
+"p": 0.013333333333333334
+},
+"tol": "mc",
+"source": "brute force, exact fractions; the engine's Monte Carlo interval must cover it"
+},
+{
+"id": "jt.ties.moments.2",
+"fn": "jonckheere",
+"args": [
+[
+[
+1.0,
+1.0
+],
+[
+1.0,
+2.0,
+2.0
+],
+[
+2.0,
+2.0,
+3.0
+],
+[
+1.0,
+3.0
+]
+]
+],
+"options": {},
+"expect": {
+"statistic": 27.0,
+"mean": 18.5,
+"variance": 24.933333333333334
+},
+"tol": 1e-12,
+"source": "brute force permutation mean and variance with ties (checks the tie-corrected variance formula)"
+},
+{
+"id": "jt.ties.mc.2",
+"fn": "jonckheere",
+"args": [
+[
+[
+1.0,
+1.0
+],
+[
+1.0,
+2.0,
+2.0
+],
+[
+2.0,
+2.0,
+3.0
+],
+[
+1.0,
+3.0
+]
+]
+],
+"options": {
+"method": "montecarlo"
+},
+"expect": {
+"pLess": 0.9631746031746031,
+"pGreater": 0.04253968253968254,
+"p": 0.08507936507936507
+},
+"tol": "mc",
+"source": "brute force, exact fractions; the engine's Monte Carlo interval must cover it"
+},
+{
+"id": "ca.1",
+"fn": "cochranArmitage",
+"args": [
+[
+2,
+5,
+9
+],
+[
+20,
+20,
+20
+]
+],
+"options": {},
+"expect": {
+"chi2": 6.264204545454538,
+"z": 2.5028392967696784,
+"normal.p": 0.012320147121903945,
+"pLess": 0.9966742001599642,
+"pGreater": 0.009739065226547146,
+"p": 0.01947813045309429,
+"statistic": 23.0
+},
+"tol": 1e-10,
+"source": "chi2 = N r^2 from SciPy pearsonr on the unit records; exact part brute force over the multivariate hypergeometric"
+},
+{
+"id": "ca.2",
+"fn": "cochranArmitage",
+"args": [
+[
+1,
+3,
+3,
+8
+],
+[
+12,
+15,
+10,
+14
+]
+],
+"options": {
+"scores": [
+0,
+1,
+3,
+10
+]
+},
+"expect": {
+"chi2": 8.160659534446278,
+"z": 2.856686810703315,
+"normal.p": 0.004280880087439079,
+"pLess": 0.9976584230465281,
+"pGreater": 0.0030367044246421672,
+"p": 0.0060734088492843345,
+"statistic": 92.0
+},
+"tol": 1e-10,
+"source": "chi2 = N r^2 from SciPy pearsonr on the unit records; exact part brute force over the multivariate hypergeometric"
+},
+{
+"id": "ca.3",
+"fn": "cochranArmitage",
+"args": [
+[
+7,
+4,
+2,
+1,
+0
+],
+[
+9,
+9,
+8,
+9,
+7
+]
+],
+"options": {},
+"expect": {
+"chi2": 13.532380396732792,
+"z": -3.678638388960349,
+"normal.p": 0.00023448244836622937,
+"pLess": 9.976271559510238e-05,
+"pGreater": 0.9999697324429377,
+"p": 0.00019952543119020476,
+"statistic": 11.0
+},
+"tol": 1e-10,
+"source": "chi2 = N r^2 from SciPy pearsonr on the unit records; exact part brute force over the multivariate hypergeometric"
+},
+{
+"id": "ca.4",
+"fn": "cochranArmitage",
+"args": [
+[
+0,
+1,
+5
+],
+[
+6,
+30,
+12
+]
+],
+"options": {
+"scores": [
+1,
+2,
+4
+]
+},
+"expect": {
+"chi2": 11.622071050642475,
+"z": 3.4091158752149324,
+"normal.p": 0.0006517379016385738,
+"pLess": 0.9999247036550997,
+"pGreater": 0.0020114880709076436,
+"p": 0.004022976141815287,
+"statistic": 22.0
+},
+"tol": 1e-10,
+"source": "chi2 = N r^2 from SciPy pearsonr on the unit records; exact part brute force over the multivariate hypergeometric"
+},
+{
+"id": "page.brute.1",
+"fn": "page",
+"args": [
+[
+[
+1.0,
+2.0,
+2.0,
+4.0
+],
+[
+2.0,
+1.0,
+3.0,
+3.0
+],
+[
+1.0,
+1.0,
+2.0,
+5.0
+]
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.9994212962962963,
+"pGreater": 0.001736111111111111,
+"p": 0.003472222222222222,
+"statistic": 87.5
+},
+"tol": 1e-12,
+"source": "brute force with ties, every permutation in every block, exact fractions"
+},
+{
+"id": "page.brute.2",
+"fn": "page",
+"args": [
+[
+[
+3.0,
+1.0,
+2.0
+],
+[
+1.0,
+2.0,
+3.0
+],
+[
+1.0,
+3.0,
+3.0
+],
+[
+2.0,
+2.0,
+5.0
+],
+[
+1.0,
+2.0,
+4.0
+]
+]
+],
+"options": {},
+"expect": {
+"pLess": 0.9830246913580247,
+"pGreater": 0.0257201646090535,
+"p": 0.051440329218107,
+"statistic": 66.0
+},
+"tol": 1e-12,
+"source": "brute force with ties, every permutation in every block, exact fractions"
+},
+{
+"id": "page.scipy.1",
+"fn": "page",
+"args": [
+[
+[
+-0.47,
+1.589,
+2.266,
+2.153
+],
+[
+-0.332,
+-1.281,
+-0.825,
+0.307
+],
+[
+1.104,
+0.878,
+-0.032,
+1.323
+],
+[
+-0.035,
+-0.485,
+0.571,
+-0.722
+],
+[
+-0.806,
+-1.079,
+0.623,
+-0.04
+],
+[
+0.088,
+0.461,
+0.857,
+-0.502
+]
+]
+],
+"options": {},
+"expect": {
+"statistic": 157.0,
+"pGreater": 0.18311257486644264
+},
+"tol": 1e-09,
+"source": "SciPy 1.18.1 page_trend_test(method='exact')"
+},
+{
+"id": "page.scipy.2",
+"fn": "page",
+"args": [
+[
+[
+-0.868,
+1.354,
+0.038,
+1.448,
+2.968
+],
+[
+1.029,
+0.934,
+0.865,
+1.647,
+0.876
+],
+[
+-0.234,
+0.423,
+1.751,
+1.988,
+1.614
+],
+[
+-1.498,
+-0.149,
+1.034,
+-0.424,
+0.093
+],
+[
+0.163,
+0.049,
+-1.322,
+3.33,
+1.441
+],
+[
+0.547,
+0.215,
+2.926,
+1.823,
+1.916
+],
+[
+-1.282,
+-0.091,
+-0.017,
+2.974,
+0.698
+],
+[
+-0.598,
+1.541,
+0.254,
+3.711,
+1.509
+],
+[
+-1.141,
+-0.547,
+1.928,
+1.063,
+1.574
+],
+[
+0.564,
+-1.383,
+-0.145,
+1.767,
+2.365
+]
+]
+],
+"options": {},
+"expect": {
+"statistic": 508.0,
+"pGreater": 6.742961500695938e-05
+},
+"tol": 1e-09,
+"source": "SciPy 1.18.1 page_trend_test(method='exact')"
+},
+{
+"id": "page.scipy.3",
+"fn": "page",
+"args": [
+[
+[
+-0.256,
+0.664,
+1.667,
+-0.339,
+3.024,
+0.378,
+1.807
+],
+[
+-0.027,
+-1.24,
+0.868,
+2.686,
+1.133,
+0.319,
+3.289
+],
+[
+0.096,
+0.092,
+0.348,
+0.718,
+1.51,
+-0.794,
+2.688
+],
+[
+-0.603,
+0.826,
+0.676,
+1.762,
+1.959,
+3.041,
+0.847
+]
+]
+],
+"options": {},
+"expect": {
+"statistic": 513.0,
+"pGreater": 0.0016078956994564685
+},
+"tol": 1e-09,
+"source": "SciPy 1.18.1 page_trend_test(method='exact')"
+},
+{
+"id": "page.scipy.normal",
+"fn": "page",
+"args": [
+[
+[
+-0.058,
+0.56,
+0.458,
+-0.659,
+0.537,
+1.697
+],
+[
+1.067,
+-0.943,
+-0.218,
+1.03,
+0.104,
+2.321
+],
+[
+-0.396,
+-0.252,
+-0.739,
+0.117,
+-1.828,
+1.233
+],
+[
+0.544,
+-1.403,
+-0.097,
+-0.084,
+2.61,
+0.692
+],
+[
+-0.305,
+2.116,
+-0.488,
+2.104,
+0.928,
+1.732
+],
+[
+0.361,
+1.186,
+1.986,
+0.242,
+0.339,
+1.966
+],
+[
+-1.842,
+-0.927,
+1.93,
+-0.642,
+-0.71,
+1.996
+],
+[
+-0.662,
+1.445,
+1.593,
+-1.837,
+-0.511,
+0.147
+],
+[
+1.045,
+0.105,
+1.085,
+0.907,
+2.389,
+2.399
+],
+[
+-1.334,
+1.831,
+-1.041,
+-0.088,
+1.516,
+0.12
+],
+[
+-0.763,
+-0.751,
+0.179,
+0.181,
+1.183,
+0.121
+],
+[
+-1.425,
+0.309,
+0.238,
+-1.51,
+1.455,
+0.933
+],
+[
+0.624,
+0.897,
+-0.185,
+-0.618,
+-1.257,
+0.763
+],
+[
+-1.193,
+0.089,
+0.631,
+0.392,
+1.484,
+0.956
+],
+[
+0.1,
+-1.444,
+-0.529,
+0.155,
+1.384,
+1.269
+],
+[
+-0.594,
+0.067,
+-0.492,
+0.407,
+-0.807,
+1.652
+],
+[
+-0.658,
+1.368,
+-2.191,
+1.539,
+2.633,
+1.447
+],
+[
+0.604,
+-0.555,
+1.422,
+1.159,
+1.353,
+1.137
+],
+[
+-0.016,
+-0.43,
+-0.071,
+0.349,
+3.306,
+-0.005
+],
+[
+-0.194,
+-0.092,
+-0.358,
+1.091,
+1.803,
+0.898
+],
+[
+0.778,
+0.462,
+0.226,
+-0.26,
+2.75,
+1.77
+],
+[
+1.14,
+-0.784,
+-0.322,
+-0.745,
+0.534,
+0.053
+],
+[
+-0.803,
+-0.49,
+1.24,
+0.634,
+-0.517,
+1.71
+],
+[
+0.935,
+-0.768,
+-0.39,
+-0.006,
+-0.545,
+-0.114
+],
+[
+0.579,
+-1.242,
+0.654,
+0.931,
+0.631,
+2.093
+],
+[
+-1.254,
+3.048,
+1.023,
+1.253,
+0.607,
+1.297
+],
+[
+0.666,
+-1.091,
+-1.0,
+1.958,
+1.86,
+1.258
+],
+[
+-1.019,
+-0.904,
+1.027,
+-0.328,
+1.416,
+1.469
+],
+[
+-0.164,
+1.104,
+-0.663,
+0.774,
+1.638,
+0.252
+],
+[
+1.029,
+-0.501,
+1.998,
+-0.507,
+-0.512,
+1.269
+]
+]
+],
+"options": {},
+"expect": {
+"statistic": 2424.0,
+"normal.pGreater": 1.6198924593454323e-07
+},
+"tol": 1e-09,
+"source": "SciPy 1.18.1 page_trend_test(method='asymptotic')"
+},
+{
+"id": "kendallW.1",
+"fn": "kendallW",
+"args": [
+[
+[
+4.0,
+2.0,
+1.0,
+3.0
+],
+[
+3.0,
+1.0,
+2.0,
+4.0
+],
+[
+2.0,
+4.0,
+3.0,
+1.0
+],
+[
+3.0,
+2.0,
+4.0,
+1.0
+],
+[
+1.0,
+3.0,
+4.0,
+2.0
+],
+[
+4.0,
+2.0,
+3.0,
+1.0
+]
+]
+],
+"options": {},
+"expect": {
+"chi2": 1.8000000000000114,
+"p": 0.6149349357825349,
+"W": 0.10000000000000063
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 friedmanchisquare (tie-corrected); W = chi2 / (n (k - 1))"
+},
+{
+"id": "kendallW.2",
+"fn": "kendallW",
+"args": [
+[
+[
+1.0,
+2.0,
+2.0,
+3.0,
+3.0
+],
+[
+3.0,
+3.0,
+4.0,
+2.0,
+2.0
+],
+[
+4.0,
+1.0,
+3.0,
+2.0,
+1.0
+],
+[
+2.0,
+3.0,
+2.0,
+2.0,
+3.0
+],
+[
+4.0,
+1.0,
+2.0,
+1.0,
+4.0
+],
+[
+4.0,
+2.0,
+1.0,
+4.0,
+3.0
+],
+[
+4.0,
+3.0,
+3.0,
+2.0,
+4.0
+],
+[
+4.0,
+3.0,
+3.0,
+3.0,
+2.0
+]
+]
+],
+"options": {},
+"expect": {
+"chi2": 3.17730496453902,
+"p": 0.5286043650629624,
+"W": 0.09929078014184438
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 friedmanchisquare (tie-corrected); W = chi2 / (n (k - 1))"
+},
+{
+"id": "kendallW.3",
+"fn": "kendallW",
+"args": [
+[
+[
+1.0,
+1.0,
+2.0,
+3.0,
+2.0,
+2.0,
+1.0
+],
+[
+3.0,
+2.0,
+3.0,
+3.0,
+2.0,
+1.0,
+2.0
+],
+[
+3.0,
+1.0,
+3.0,
+3.0,
+1.0,
+3.0,
+1.0
+],
+[
+1.0,
+1.0,
+3.0,
+1.0,
+2.0,
+2.0,
+1.0
+],
+[
+1.0,
+1.0,
+3.0,
+3.0,
+1.0,
+2.0,
+2.0
+]
+]
+],
+"options": {},
+"expect": {
+"chi2": 14.266094420600853,
+"p": 0.026800942266851577,
+"W": 0.4755364806866951
+},
+"tol": 1e-10,
+"source": "SciPy 1.18.1 friedmanchisquare (tie-corrected); W = chi2 / (n (k - 1))"
+}
+]
+}

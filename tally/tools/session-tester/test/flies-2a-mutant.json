@@ -1,0 +1,259 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l0]",
+   "[data-opt=l3]"
+  ],
+  "note": "Can name only one mutant line; no screen for its name, how it was made or its background control (lipX[1] outcrossed 6 generations into w1118-iso)"
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=random]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=fat]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "note": "A mutant against its control is not 'nothing given': the genotype was made on purpose"
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=age]"
+  ]
+ },
+ "q_zero": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "q_zero_what": {
+  "tap": [
+   "[data-opt=neither]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=end]"
+  ]
+ },
+ "o_length": {
+  "fill": {
+   "#n-in": 7
+  },
+  "tap": [
+   "[data-unit]"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ]
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 5
+  },
+  "note": "5 flies from one vial make one sample; no two samples from the same vial"
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_pool_n": {
+  "fill": {
+   "#n-in": 5
+  }
+ },
+ "s_pool_per": {
+  "fill": {
+   "#n-in": 1
+  }
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_groupmeas": {
+  "tap": [
+   "[data-opt=whole]"
+  ]
+ },
+ "s_holders": {
+  "fill": {
+   "#n-in": 32
+  }
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "s_e_mean": {
+  "fill": {
+   "#n-in": 0.5
+  }
+ },
+ "s_e_pm": {
+  "fill": {
+   "#n-in": 0.085
+  }
+ },
+ "s_e_pmkind": {
+  "tap": [
+   "[data-opt=sd]"
+  ]
+ },
+ "s_e_n": {
+  "fill": {
+   "#n-in": 8
+  }
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=nf]": 80,
+   "[data-f=nm]": 80
+  }
+ },
+ "o_limit": {
+  "tap": [
+   "[data-opt=more]"
+  ]
+ },
+ "s_drop": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "__visit": [
+  "s_pool_n",
+  "s_pool_per",
+  "s_holders",
+  "s_runs",
+  "r_smallest",
+  "r_codes"
+ ],
+ "__never": [
+  "q_aim",
+  "n_groups",
+  "q_line"
+ ],
+ "o_mated": {
+  "tap": [
+   "[data-opt=mated]"
+  ]
+ },
+ "o_line_name": {
+  "fill": {
+   "#t-in": "lipX[1]"
+  }
+ },
+ "o_backcross_1": {
+  "tap": [
+   "[data-opt=n]"
+  ],
+  "fill2": {
+   "[data-typein=n]": "6"
+  },
+  "expect": [
+   "How many generations was lipX[1] crossed into w1118?",
+   "It was made in w1118"
+  ]
+ },
+ "o_line_more": {
+  "tap": [
+   "[data-opt=none]"
+  ],
+  "expect": "Besides lipX[1], will you use a rescue or a second allele?"
+ },
+ "o_age_set": {
+  "tap": [
+   "[data-opt=a57]"
+  ],
+  "expect": [
+   "How old will the flies be at the start?",
+   "Days after eclosion"
+  ]
+ },
+ "o_summary": {
+  "expect": [
+   "Age at the start: 5 to 7 days (days after eclosion).",
+   "The females will be mated.",
+   "lipX[1] is the mutant or transgenic line.",
+   "lipX[1] was crossed into w1118 for 6 generations.",
+   "There is no rescue or second allele of lipX[1]"
+  ],
+  "tap": [
+   "[data-opt]"
+  ]
+ },
+ "s_differ": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "o_unit_0": {
+  "tap": [
+   "[data-opt=other]"
+  ],
+  "fill2": {
+   "[data-typein=other]": "µg TAG per µg protein"
+  },
+  "expect": [
+   "Fat stores will be written in µg per fly. Correct?"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=codes]"
+  ],
+  "expect": "will you know which genotype each fly is?"
+ }
+}

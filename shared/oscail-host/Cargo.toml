@@ -1,0 +1,10 @@
+[package]
+name = "oscail-host"
+version = "0.1.0"
+edition = "2021"
+description = "The desktop host code Oscail Office programs share: the file scope, atomic saves, paths, link rules"
+license = "MIT"
+publish = false
+
+# No dependencies: plain Rust standard library, so it adds nothing to any program's licence list.
+[dependencies]

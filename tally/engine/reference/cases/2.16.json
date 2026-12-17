@@ -1,0 +1,91 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.16","name":"Tests from summary statistics"},
+ "cases": [
+  {"id":"2.16.twoGroup.1","method":"twoGroupSummaryT; Ordinary: n 12 and 15, unequal SDs. args hold summaries at full double precision; rawdata is for reference only.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/14/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R t.test(x1,x2,var.equal=TRUE) and t.test(x1,x2) on stored raw data; formula route from summaries asserted equal to 1e-10","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/14"},"test":{"file":"engine/results/test/summary.test.mjs","line":27},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"student.p","value":0.00432235741880446,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"student.se","value":0.765548358759915,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.df","value":22.8565021469279,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.p","value":0.00493861310490218,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.se","value":0.772163823263373,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"args.sd1","value":2.05809404326165,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"2.16.twoGroup.n2","method":"twoGroupSummaryT; Edge: n = 2 in group 1 (df pooled 10, Welch df small).","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/15/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R t.test(x1,x2,var.equal=TRUE) and t.test(x1,x2) on stored raw data; formula route from summaries asserted equal to 1e-10","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/15"},"test":{"file":"engine/results/test/summary.test.mjs","line":27},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"student.p","value":0.427440398513539,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"student.se","value":0.76961636157244,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.df","value":2.24150251997396,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.p","value":0.358799257238651,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.se","value":0.554695335797549,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"args.mean2","value":5.0134,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"2.16.twoGroup.sd0","method":"twoGroupSummaryT; Edge: group 1 has SD = 0 (5 identical values). R t.test works: pooled uses the pooled variance; Welch variance comes from group 2 alone and df = n2 - 1 exactly. Both SDs 0 gives an R error (data are essentially constant).","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/16/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R t.test(x1,x2,var.equal=TRUE) and t.test(x1,x2) on stored raw data; formula route from summaries asserted equal to 1e-10","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/16"},"test":{"file":"engine/results/test/summary.test.mjs","line":27},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"student.p","value":0.00653228795827019,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"student.se","value":0.461923221434039,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.p","value":0.00355362194357576,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.se","value":0.359112435138953,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"2.16.twoGroup.rounded2dp","method":"twoGroupSummaryT; Summaries rounded to 2 dp; expected from the rounded summaries. Raw-data t.test on rawdata is stored under rawResult for comparison only.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/17/args"},"reference":{"kind":"R","tool":"R, irr","version":"R 4.3.3, irr 0.85","call":"refs_batch3.R (Tally batch 3 reference values, 24 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"irr\":\"0.85\"}","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/17"},"test":{"file":"engine/results/test/summary.test.mjs","line":27},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"student.p","value":0.00472668297993553,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"student.se","value":1.09951098220982,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"student.pooledSD","value":2.83892514871386,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.df","value":21.7955982415623,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.p","value":0.00316906301278618,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.se","value":1.02836439715372,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"2.16.oneSample.1","method":"oneSampleSummaryT; Ordinary: n 14. lower/upper are the CI of (mean - mu0). R's own conf.int is for the mean: add mu0 back.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/18/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R t.test(x, mu=mu0) on stored raw data (CI shifted by -mu0 to a difference-from-mu0 interval); formula route asserted","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/18"},"test":{"file":"engine/results/test/summary.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"t","value":2.28035956020197,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.0400922659293806,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"se","value":1.76786030291648,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"diff","value":4.03135714285714,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"lower","value":0.21212715543156,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":7.85058713028272,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"2.16.oneSample.n2","method":"oneSampleSummaryT; Edge: n = 2, df = 1. lower/upper are the CI of (mean - mu0). R's own conf.int is for the mean: add mu0 back.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/19/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R t.test(x, mu=mu0) on stored raw data (CI shifted by -mu0 to a difference-from-mu0 interval); formula route asserted","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/19"},"test":{"file":"engine/results/test/summary.test.mjs","line":37},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"t","value":1.57142857142857,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.360791025453872,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"lower","value":-9.74292914415286,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"upper","value":12.4929291441529,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"2.16.anova.1","method":"anovaSummary; Ordinary: 4 groups, n 10,12,9,11, unequal SDs (Welch differs from classic).","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/20/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R aov(y~g) summary and oneway.test(y~g) (Welch) on stored raw data; formula routes from summaries asserted equal to 1e-10 (Welch formula route skipped when R gives non-finite)","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/20"},"test":{"file":"engine/results/test/summary.test.mjs","line":43},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"anova.F","value":5.55947004986487,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.p","value":0.00290241524049686,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.ssBetween","value":36.0585773599567,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.ssWithin","value":82.1556687590909,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.F","value":13.3741551659402,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.df2","value":17.7158244660847,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.p","value":0.0000835968910829547,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"2.16.anova.n2","method":"anovaSummary; Edge: n = 2 in group 2.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/21/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R aov(y~g) summary and oneway.test(y~g) (Welch) on stored raw data; formula routes from summaries asserted equal to 1e-10 (Welch formula route skipped when R gives non-finite)","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/21"},"test":{"file":"engine/results/test/summary.test.mjs","line":43},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"anova.F","value":2.94840845500516,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.p","value":0.0853907886409629,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.ssBetween","value":5.60266334453782,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.ssWithin","value":13.3016317142857,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.F","value":3.21875577305365,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.df2","value":3.04283836613469,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.p","value":0.177464068373152,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"2.16.anova.sd0","method":"anovaSummary; Edge: SD = 0 in group 2. Classic ANOVA fine; oneway.test weights n/s^2 = Inf so the Welch statistic is NaN (see expect.welch).","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/22/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R aov(y~g) summary and oneway.test(y~g) (Welch) on stored raw data; formula routes from summaries asserted equal to 1e-10 (Welch formula route skipped when R gives non-finite)","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/22"},"test":{"file":"engine/results/test/summary.test.mjs","line":43},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"anova.F","value":4.43033569840601,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.p","value":0.0294345252696328,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.ssBetween","value":6.2834651475564,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.ssWithin","value":11.3462555892857,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"2.16.anova.rounded2dp","method":"anovaSummary; Summaries rounded to 2 dp; expected from the rounded summaries only.","data":{"storedIn":"engine/results/test/refs-batch3.json","at":"/cases/23/args"},"reference":{"kind":"R","tool":"R, irr","version":"R 4.3.3, irr 0.85","call":"refs_batch3.R (Tally batch 3 reference values, 24 Nov 2026). Numbers only; packages never shipped. | versions: {\"r\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\",\"irr\":\"0.85\"}","storedIn":"engine/results/test/refs-batch3.json","at":"/cases/23"},"test":{"file":"engine/results/test/summary.test.mjs","line":43},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"anova.F","value":1.05807702477713,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.p","value":0.360594666812262,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.ssBetween","value":10.0101870967742,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.ssWithin","value":132.4503,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"anova.grandMean","value":5.77064516129032,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.F","value":1.96251589018517,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.df2","value":14.809535479728,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"welch.p","value":0.175370566536562,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

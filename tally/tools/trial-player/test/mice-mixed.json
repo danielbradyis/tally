@@ -1,0 +1,170 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=collected]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=female]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=bw]"
+  ],
+  "fill2": {
+   "[data-typed]": "IL-6 in serum, liver ALT"
+  }
+ },
+ "o_kind": {
+  "tap": [
+   "[data-opt=number]"
+  ]
+ },
+ "q_main": {
+  "tap": [
+   "[data-opt=bw]"
+  ],
+  "expect": [
+   "Changes in IL-6 in serum only"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=diet]"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "a low-salt diet"
+  }
+ },
+ "o_summary": {
+  "note": "mixed measures comment",
+  "tap": "[data-opt=right]"
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ]
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 4
+  }
+ },
+ "s_sample": {
+  "tap": [
+   "[data-opt=typed0]",
+   "[data-opt=typed1]"
+  ],
+  "expect": [
+   "IL-6 in serum",
+   "Liver ALT"
+  ]
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_pool_which": {
+  "tap": [
+   "[data-opt=typed0]"
+  ]
+ },
+ "s_pool_n": {
+  "fill": {
+   "#n-in": 4
+  }
+ },
+ "s_pool_per": {
+  "fill": {
+   "#n-in": 1
+  }
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_repeat_which": {
+  "tap": [
+   "[data-opt=typed0]",
+   "[data-opt=typed1]"
+  ]
+ },
+ "s_repeat_n": {
+  "tap": [
+   "[data-opt=two]"
+  ]
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=n]": 32
+  }
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_check": {
+  "tap": "[data-opt=right]"
+ },
+ "__visit": [
+  "s_pool_which",
+  "s_pool_n",
+  "s_pool_per",
+  "s_repeat_which",
+  "r_register",
+  "r_minread",
+  "o_unit_0",
+  "o_unitask_1",
+  "o_unitask_2"
+ ],
+ "__never": [
+  "r_posthoc",
+  "o_earlier",
+  "q_sex"
+ ],
+ "o_unitask_1": {
+  "tap": "[data-opt=unit]",
+  "fill2": {
+   "[data-typein=unit]": "pg/mL"
+  },
+  "expect": [
+   "Which unit will IL-6 in serum be written in?"
+  ]
+ },
+ "o_unitask_2": {
+  "tap": "[data-opt=unit]",
+  "fill2": {
+   "[data-typein=unit]": "U/L"
+  },
+  "expect": [
+   "Which unit will liver ALT be written in?"
+  ]
+ },
+ "o_replaces": {
+  "fill": {
+   "#t-in": "salt"
+  }
+ },
+ "o_usual_replace": {
+  "tap": [
+   "[data-opt=u0]"
+  ]
+ }
+}

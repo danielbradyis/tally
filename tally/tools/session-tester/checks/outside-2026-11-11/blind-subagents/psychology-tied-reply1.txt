@@ -1,0 +1,5 @@
+Test: Linear model (two-way ANOVA / ANCOVA without interaction) of the rating on side + sex, i.e. a sex-adjusted comparison of the two sides (two-sided); Welch t-test as the unadjusted check.
+Reason: Two independent randomised groups of 12, one continuous rating measured once, and the protocol says sex is taken into account (sex is balanced 6/6 within each side), so sex enters as a blocking covariate.
+Assumptions: Independent participants; residuals roughly normal with similar spread in both sides; no meaningful side-by-sex interaction; and side not confounded with anything else (but site 1 = all side A, site 2 = all side B, so the side effect cannot be separated from site).
+Would you first ask the trialist anything? Yes: were all side A participants really tested at site 1 and all side B at site 2? If so the side effect is fully confounded with site and no test can separate them; if "site" is just a label, analyse as above.
+Confidence: medium

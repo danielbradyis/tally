@@ -1,0 +1,19 @@
+{
+ "o_measures": {
+  "tap": [
+   "[data-opt=skill]"
+  ],
+  "note": "A skill passed or not: a yes or no."
+ },
+ "o_kind": {
+  "tap": [
+   "[data-opt=yesno]"
+  ]
+ },
+ "o_cross": {
+  "tap": [
+   "[data-opt=matched]"
+  ],
+  "note": "B3: players in matched partners, one of each with the new programme."
+ }
+}

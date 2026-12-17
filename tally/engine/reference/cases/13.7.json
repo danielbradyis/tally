@@ -1,0 +1,40 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"13.7","name":"Cochran-Armitage"},
+ "cases": [
+  {"id":"ca.1","method":"cochranArmitage","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/54/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"chi2 = N r^2 from SciPy pearsonr on the unit records; exact part brute force over the multivariate hypergeometric","storedIn":"engine/ranks/test/reference.json","at":"/cases/54"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":6.264204545454538,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"z","value":2.5028392967696784,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"normal.p","value":0.012320147121903945,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pLess","value":0.9966742001599642,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pGreater","value":0.009739065226547146,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.01947813045309429,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]},
+  {"id":"ca.2","method":"cochranArmitage","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/55/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"chi2 = N r^2 from SciPy pearsonr on the unit records; exact part brute force over the multivariate hypergeometric","storedIn":"engine/ranks/test/reference.json","at":"/cases/55"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":8.160659534446278,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"z","value":2.856686810703315,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"normal.p","value":0.004280880087439079,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pLess","value":0.9976584230465281,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pGreater","value":0.0030367044246421672,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.0060734088492843345,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]},
+  {"id":"ca.3","method":"cochranArmitage","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/56/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"chi2 = N r^2 from SciPy pearsonr on the unit records; exact part brute force over the multivariate hypergeometric","storedIn":"engine/ranks/test/reference.json","at":"/cases/56"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":13.532380396732792,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"z","value":-3.678638388960349,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"normal.p","value":0.00023448244836622937,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pLess","value":0.00009976271559510238,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pGreater","value":0.9999697324429377,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.00019952543119020476,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]},
+  {"id":"ca.4","method":"cochranArmitage","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/57/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"chi2 = N r^2 from SciPy pearsonr on the unit records; exact part brute force over the multivariate hypergeometric","storedIn":"engine/ranks/test/reference.json","at":"/cases/57"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":11.622071050642475,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"z","value":3.4091158752149324,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"normal.p","value":0.0006517379016385738,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pLess","value":0.9999247036550997,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pGreater","value":0.0020114880709076436,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.004022976141815287,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p (2)","value":0.004022976141815287,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]}
+ ]}

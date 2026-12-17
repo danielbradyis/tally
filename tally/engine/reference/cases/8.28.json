@@ -1,0 +1,20 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"8.28","name":"Simple slopes, Johnson-Neyman"},
+ "cases": [
+  {"id":"C8.28.simpleslopes.1","method":"simpleSlopes; y = b0 + b1 x + b2 m + b3 x m (n = 60). Simple slope of x at moderator value m0: b1 + b3 m0, se = sqrt(V11 + 2 m0 V13 + m0^2 V33), t on the residual df; taken at mean(m) - sd, mean(m), mean(m) + sd (sd with n - 1). Johnson-Neyman: the two moderator values where |t| = t(0.975, df), the roots of (b3^2 - tc^2 V33) m^2 + 2 (b1 b3 - tc^2 V13) m + (b1^2 - tc^2 V11) = 0 (Johnson and Neyman 1936; Bauer and Curran 2005); significantOutside = 1 means the slope differs from 0 below the lower and above the upper value. R: lm, emmeans emtrends for the simple slopes, and polyroot on the same quadratic built from vcov(lm). Worst agreement with R: 4.6e-14 relative (slope.low).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step2.json","at":"/cases/23/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels, patsy","version":"SciPy 1.18.1, NumPy 2.5.5, statsmodels 0.15.0, patsy 1.0.3","call":"NumPy and SciPy (NumPy 2.5.5, SciPy 1.18.1, statsmodels 0.15.0, patsy 1.0.3)","storedIn":"docs/research/2026-11-16 R reference values/refs-step2.json","at":"/cases/23"},"test":{"file":"engine/lm/test/lm2.test.mjs","line":33},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"slope.low","value":-0.06972572612928107,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"se.low","value":0.28425765034175315,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"t.low","value":-0.24529058776589563,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"p.low","value":0.8071281383877952,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"slope.mean","value":0.4936476913420663,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"se.mean","value":0.18186543946667227,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"t.mean","value":2.714356794725309,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"p.mean","value":0.00881028323241635,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"slope.high","value":1.057021108813414,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"se.high","value":0.24422177233099474,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"t.high","value":4.328119883516483,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"p.high","value":0.00006269430827170823,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"jn.lower","value":-2.1885969529450886,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"jn.upper","value":4.279195845230659,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]}
+ ]}

@@ -1,0 +1,13 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"3.23","name":"Lenth PSE"},
+ "cases": [
+  {"id":"lenth23","method":"lenth23","data":{"storedIn":"engine/lm/test/doe-refs.json","at":"/lenth23"},"reference":{"kind":"R","tool":"R, rsm, BsMD, unrepx, AlgDesign","version":"R 4.3.3, rsm 2.10.6","call":"---- Extra reference numbers, made by test/doe-refs.R (R 4.3.3; rsm 2.10.6, BsMD, unrepx, AlgDesign) ---- (comment at line 162)","storedIn":"engine/lm/test/doe-refs.json","at":"/lenth23"},"test":{"file":"engine/lm/test/doe.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"effect.A","value":12.725,"tolerance":{"rel":1e-9,"abs":1e-10}},
+    {"name":"effect.C","value":-0.224999999999996,"tolerance":{"rel":1e-9,"abs":1e-10}},
+    {"name":"effect.AC","value":0.275000000000002,"tolerance":{"rel":1e-9,"abs":1e-10}},
+    {"name":"effect.BC","value":-0.375000000000001,"tolerance":{"rel":1e-9,"abs":1e-10}},
+    {"name":"effect.ABC","value":-0.274999999999999,"tolerance":{"rel":1e-9,"abs":1e-10}},
+    {"name":"me","value":1.55270076723407,"tolerance":{"rel":1e-9,"abs":1e-10}},
+    {"name":"sme","value":3.71592668450231,"tolerance":{"rel":1e-9,"abs":1e-10}}
+   ]}
+ ]}

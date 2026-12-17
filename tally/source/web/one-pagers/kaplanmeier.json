@@ -1,0 +1,243 @@
+{
+ "id": "kaplanmeier",
+ "test": "Kaplan-Meier curves and the log-rank test",
+ "family": "nonparametric",
+ "for": "How does survival (time to an event) change over time in each group, what is the median time, and do the groups differ?",
+ "plain": "Follows each group through time and steps the curve down whenever an individual has the event. An individual still event-free at the end, or lost along the way, counts for as long as it was watched and then leaves the count without being treated as a death. The log-rank test asks whether the events fell in the groups as often as expected if survival were the same.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "censoring",
+   "title": "Censoring unrelated to the event",
+   "plain": "Individuals whose event you did not see (still alive at the end, lost, removed) must have left for reasons that have nothing to do with how soon the event was coming."
+  },
+  {
+   "id": "crossing",
+   "title": "Curves that do not cross",
+   "plain": "The log-rank test is best at spotting one group doing steadily better. If the curves cross, it can miss a difference that is real."
+  }
+ ],
+ "notFor": "Not for a measurement taken at one time (use a test of groups). Units that did not have the event must be marked as not having it, never deleted or counted as having it. Curves that cross make the log-rank test weak.",
+ "example": {
+  "title": "Lifespan of fruit flies on a control or a restricted diet",
+  "question": "Do flies on a restricted diet die at a different age from flies on the control diet? Some flies were removed or lost before they died.",
+  "source": "Chen et al. (2025), The role of genetic variation in shaping phenotypic responses to diet in aging Drosophila melanogaster, Dryad doi:10.5061/dryad.0zpc8679m. CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Every 20th fly of the file (99 inbred lines, three flasks per line and diet), 2,188 flies; \"Died\" is no for a fly removed or lost before death (censored). Curves are close until about day 20, then the restricted diet falls faster. Flies in the same flask share conditions, so the P value is optimistic.",
+  "dataSha": "9b46cfcd2ea86df5b90bbdca1d8f1ba9b20bab2811aa6b7b086557f6d0844882"
+ },
+ "result": {
+  "words": "Survival was shorter in the restricted group than in the control group (median 20 d vs 23 d; log-rank χ²(1) = 106.04, P < 0.001). The hazard was higher in the restricted group than in the control group (hazard ratio 1.72, 95% CI 1.56 to 1.90). In total, 2188 flies were analysed.",
+  "head": [
+   "Diet",
+   "n",
+   "Events",
+   "Censored",
+   "Median age at death or removal (d), 95% CI"
+  ],
+  "rows": [
+   [
+    "control",
+    "1079",
+    "785",
+    "294",
+    "23 (23 to 26)"
+   ],
+   [
+    "restricted",
+    "1109",
+    "969",
+    "140",
+    "20 (20 to 20)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "kaplanmeier",
+   "scale": "log",
+   "groups": [
+    {
+     "name": "control",
+     "n": 1079,
+     "events": 785,
+     "censored": 294,
+     "median": 23,
+     "medianCi": [
+      23,
+      26
+     ],
+     "medianFlatTo": null,
+     "medianReached": true,
+     "at": null,
+     "curve": {}
+    },
+    {
+     "name": "restricted",
+     "n": 1109,
+     "events": 969,
+     "censored": 140,
+     "median": 20,
+     "medianCi": [
+      20,
+      20
+     ],
+     "medianFlatTo": null,
+     "medianReached": true,
+     "at": null,
+     "curve": {}
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     1079,
+     1109
+    ],
+    "total": 2188,
+    "events": [
+     785,
+     969
+    ],
+    "strata": null,
+    "clusters": null
+   },
+   "level": 0.95,
+   "curveVariance": "greenwood",
+   "effect": {
+    "kind": "ratio",
+    "measure": "hazard_ratio",
+    "estimate": 1.7197701826620366,
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "adjusted": false,
+    "ci": [
+     1.55837332666678,
+     1.898870555103473
+    ],
+    "open": [
+     false,
+     false
+    ],
+    "failed": [
+     false,
+     false
+    ],
+    "method": "cox_efron_profile",
+    "resultClass": "C0_difference"
+   },
+   "test": {
+    "statistic": "chi_squared",
+    "value": 106.04139177165406,
+    "df": 1,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "log_rank",
+    "observed": [
+     785,
+     969
+    ],
+    "expected": [
+     973.991102208367,
+     780.008897791633
+    ],
+    "p": 7.221102762733297e-25,
+    "shown": "1e-15",
+    "belowFloor": true
+   },
+   "logrank": null,
+   "cox": {
+    "ok": true,
+    "ties": "efron",
+    "rung": "planned",
+    "steps": [],
+    "tiesChanged": false,
+    "pMethodDiffers": false,
+    "coefficients": [
+     0.5421906671667441
+    ],
+    "se": [
+     0.05040407266363276
+    ],
+    "z": [
+     10.756882103257942
+    ],
+    "p": [
+     5.4999614383950705e-27
+    ],
+    "lr": {
+     "statistic": 117.81753116744585,
+     "df": 1,
+     "p": 1.9009567630536245e-27
+    },
+    "score": {
+     "statistic": 118.32750837948903,
+     "df": 1,
+     "p": 1.4699733012226467e-27
+    },
+    "wald": {
+     "statistic": 115.710512583391,
+     "df": 1,
+     "p": 5.499961438394994e-27
+    },
+    "inference": "model",
+    "nEvents": 1754,
+    "profile": [
+     {}
+    ],
+    "cluster": null
+   },
+   "resultClass": "C0_difference",
+   "checks": [
+    {
+     "id": "proportional_hazards",
+     "method": "score_test_rank_time",
+     "on": "cox",
+     "statistic": "chi_squared",
+     "value": 77.05681712962672,
+     "df": 1,
+     "p": 1.6610984849855572e-18,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "rmst_difference",
+    "basis": "royston_parmar_2013",
+    "information": true,
+    "assumesIndependence": true,
+    "result": {
+     "horizon": 59,
+     "horizonFrom": "largest_horizon_allowed_survrm2",
+     "weights": null,
+     "groups": [
+      null,
+      null
+     ],
+     "differences": [
+      null
+     ],
+     "method": "normal_interval"
+    },
+    "sameClass": true,
+    "compares": "direction_only"
+   }
+  }
+ },
+ "report": {
+  "methods": "Survival (control and restricted) was estimated by the Kaplan-Meier method with Greenwood log-log 95% intervals, and the groups were compared with the log-rank test (α = 0.05); the hazard ratio is from a Cox proportional-hazards model (Efron ties, profile-likelihood interval).",
+  "results": "Survival was shorter in the restricted group than in the control group (median 20 d vs 23 d; log-rank χ²(1) = 106.04, P < 0.001). The hazard was higher in the restricted group than in the control group (hazard ratio 1.72, 95% CI 1.56 to 1.90). In total, 2188 flies were analysed."
+ },
+ "figure": {
+  "file": "kaplanmeier.svg",
+  "legend": "Kaplan-Meier curves of the 2 groups (control n = 1079, restricted n = 1109). Each step down is an event; each tick is one or more flies censored at that time. Shaded: 95% CI.",
+  "svgSha": "bd0b1fbbaf3de1e5d627cea713a8b80ecf35254b375969b1166db3bf20d94bfd"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

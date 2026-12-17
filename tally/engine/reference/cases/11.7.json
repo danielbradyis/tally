@@ -1,0 +1,28 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"11.7","name":"qPCR efficiency, normalisation, Welch on log2"},
+ "cases": [
+  {"id":"qpcr.two","method":"qpcr.two","data":{"storedIn":"docs/jobs/unit-polish/refs-unit-polish.json","at":"/qpcr/two"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, NumPy","version":"SciPy 1.18.1, statsmodels 0.15.0, NumPy 2.5.3","call":"tally/docs/jobs/unit-polish/reference.py | versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\",\"numpy\":\"2.5.3\"}","storedIn":"docs/jobs/unit-polish/refs-unit-polish.json","at":"/qpcr/two"},"test":{"file":"engine/results/test/unit-polish.test.mjs","line":86},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.t","value":17.367271688140796,"tolerance":{"rel":1e-10,"abs":1e-310}},
+    {"name":"test.df","value":3.8055695894145547,"tolerance":{"rel":1e-10,"abs":1e-310}},
+    {"name":"test.p","value":0.0000915072479539542,"tolerance":{"rel":1e-8,"abs":1e-308}},
+    {"name":"test.diff","value":1.7827777777777798,"tolerance":{"rel":1e-10,"abs":1e-310}},
+    {"name":"test.ci.0","value":1.491935761815514,"tolerance":{"rel":1e-8,"abs":1e-308}},
+    {"name":"test.ci.1","value":2.0736197937400456,"tolerance":{"rel":1e-8,"abs":1e-308}}
+   ]},
+  {"id":"qpcr.three","method":"qpcr.three","data":{"storedIn":"docs/jobs/unit-polish/refs-unit-polish.json","at":"/qpcr/three"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, NumPy","version":"SciPy 1.18.1, statsmodels 0.15.0, NumPy 2.5.3","call":"tally/docs/jobs/unit-polish/reference.py | versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\",\"numpy\":\"2.5.3\"}","storedIn":"docs/jobs/unit-polish/refs-unit-polish.json","at":"/qpcr/three"},"test":{"file":"engine/results/test/unit-polish.test.mjs","line":88},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"test.F","value":445.5507043294004,"tolerance":{"rel":1e-10,"abs":1e-310}},
+    {"name":"test.df.1","value":4.469082014875318,"tolerance":{"rel":1e-10,"abs":1e-310}},
+    {"name":"test.p","value":0.000007183754879320302,"tolerance":{"rel":1e-8,"abs":1e-308}}
+   ]},
+  {"id":"qpcr: efficiency: quantity (copies) and log10Quantity give the same answer; stored G5.pfaffl.1 values","method":"efficiency: quantity (copies) and log10Quantity give the same answer; stored G5.pfaffl.1 values","data":{"storedIn":"engine/results/test/qpcr.test.mjs","at":"test \"efficiency: quantity (copies) and log10Quantity give the same answer; stored G5.pfaffl.1 values\""},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"Catalogue 11.7 (batch D, 25 Nov 2026): qPCR amplification efficiency and reference-gene normalisation, ../qpcr.mjs. Reference answers: R 4.3.3 stats (lm, confint, t.test, oneway.test), tally/docs/jobs/partly-finish/d/refs-qpcr.json, made by make_refs_qpcr.R beside it. Tolerance 1e-9 relative: every number is a closed form in double arithmetic on well-conditioned data (Cq of 14 to 32, 5 to 17 points), so R's QR least squares and the centred sums used here agree to rounding; p values and t quantiles come from the engine's distribution module (1e-8). Run: node --test tally/engine/results/test/qpc (opening comment of the test file)","storedIn":"engine/results/test/qpcr.test.mjs","at":"line 42"},"test":{"file":"engine/results/test/qpcr.test.mjs","line":42},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"E","value":1.961025,"tolerance":{"rel":0.000001,"relFloor":1e-300}}
+   ]},
+  {"id":"qpcr: normalise, efficiency 2 for every gene: quantities, normalisation factor, log2 values and Welch t match R; fold is","method":"normalise, efficiency 2 for every gene: quantities, normalisation factor, log2 values and Welch t match R; fold is the stored G5.ddcq.1","data":{"storedIn":"engine/results/test/qpcr.test.mjs","at":"test \"normalise, efficiency 2 for every gene: quantities, normalisation factor, log2 values and Welch t match R; fold is the stored G5.ddcq.1\""},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"Catalogue 11.7 (batch D, 25 Nov 2026): qPCR amplification efficiency and reference-gene normalisation, ../qpcr.mjs. Reference answers: R 4.3.3 stats (lm, confint, t.test, oneway.test), tally/docs/jobs/partly-finish/d/refs-qpcr.json, made by make_refs_qpcr.R beside it. Tolerance 1e-9 relative: every number is a closed form in double arithmetic on well-conditioned data (Cq of 14 to 32, 5 to 17 points), so R's QR least squares and the centred sums used here agree to rounding; p values and t quantiles come from the engine's distribution module (1e-8). Run: node --test tally/engine/results/test/qpc (opening comment of the test file)","storedIn":"engine/results/test/qpcr.test.mjs","at":"line 120"},"test":{"file":"engine/results/test/qpcr.test.mjs","line":120},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"stored fold","value":3.44088,"tolerance":{"rel":0.000001,"relFloor":1e-300}},
+    {"name":"stored t","value":17.36727,"tolerance":{"rel":0.000001,"relFloor":1e-300}},
+    {"name":"stored df","value":3.80557,"tolerance":{"rel":0.000001,"relFloor":1e-300}}
+   ]}
+ ]}

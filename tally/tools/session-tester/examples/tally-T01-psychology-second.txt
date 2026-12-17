@@ -1,0 +1,229 @@
+Tally outside check, prompt 1 of 2. Participant T01, 2026-11-12.
+
+You are helping to check a statistics program. Read the study and the dataset, then say which statistical test you would use to answer the main question, and why. Use only what is written here. Reply in exactly the format at the end, briefly.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Psychology experiment
+- The study uses 80 participants.
+- Each will take part one at a time.
+- 30 participants will get a praise message (a message, picture or text).
+- The others will get a neutral message of the same length.
+- You will measure a questionnaire total at the start and at the end.
+- Does a praise message change a questionnaire total in participants?
+- You expect a rise. The test is two-sided, so a fall would also be reported.
+- Sex is taken into account.
+- Time of day also differs on purpose, in 2 versions, in every combination with a praise message.
+- The last reading counts, allowing for where each started.
+- You will have 30 participants with a praise message and 30 without.
+- Tally picks at random which participants get a praise message.
+- The person measuring sees only a code for each, until the end.
+Main result: A questionnaire total (points)
+Sides in the dataset:
+- side A: without a praise message
+- side B: a praise message
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 80 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- How closely the end reading of one follows its start reading: 0.65 (a default), within holders when there are holders.
+- The made-up effect: side B +6 against side A. Nothing else has an effect.
+- status: "lost" marks the 8 participants expected to be lost (their reading is blank); they were chosen at random, apart from the values.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	second	start	end	status
+S001	side A	level 1	21.26	22.09	measured
+S002	side A	level 2	21.55	28.5	measured
+S003	side A	level 1	28.66	19.56	measured
+S004	side A	level 2	19.84	22.01	measured
+S005	side A	level 1	30.47	26.95	measured
+S006	side A	level 2	22.87	20.76	measured
+S007	side A	level 1	25.42	27.6	measured
+S008	side A	level 2	19.64	17.8	measured
+S009	side A	level 1	23.79	22.77	measured
+S010	side A	level 2	14.72		lost
+S011	side A	level 1	27.98	28.87	measured
+S012	side A	level 2	38.19	35.08	measured
+S013	side A	level 1	22.66	26.65	measured
+S014	side A	level 2	25.62	16.74	measured
+S015	side A	level 1	20.82	29.29	measured
+S016	side A	level 2	33.78		lost
+S017	side A	level 1	20.9	19.55	measured
+S018	side A	level 2	16.29	21.65	measured
+S019	side A	level 1	23.98	26.15	measured
+S020	side A	level 2	30.27	31.12	measured
+S021	side A	level 1	31.68	33.51	measured
+S022	side A	level 2	28.19	29.13	measured
+S023	side A	level 1	19.84	28.19	measured
+S024	side A	level 2	29.54	38.34	measured
+S025	side A	level 1	20.25	25.5	measured
+S026	side A	level 2	27.49		lost
+S027	side A	level 1	23	23.65	measured
+S028	side A	level 2	24.57	21.4	measured
+S029	side A	level 1	25.02	31.12	measured
+S030	side A	level 2	26.02	16.52	measured
+S031	side A	level 1	25.97	25.54	measured
+S032	side A	level 2	24.34	23.68	measured
+S033	side A	level 1	19.17	18.92	measured
+S034	side A	level 2	27.88	25.16	measured
+S035	side A	level 1	27.39	27.84	measured
+S036	side A	level 2	26.62	30.36	measured
+S037	side A	level 1	22.19	22.2	measured
+S038	side A	level 2	25.33	24.43	measured
+S039	side A	level 1	17.84	17.82	measured
+S040	side A	level 2	28.98	31.03	measured
+S041	side A	level 1	24.43	28.19	measured
+S042	side A	level 2	24.7	23.6	measured
+S043	side A	level 1	24.17	24	measured
+S044	side A	level 2	31.96	29.91	measured
+S045	side A	level 1	15.67	19.67	measured
+S046	side A	level 2	25.43		lost
+S047	side A	level 1	27.18	26.97	measured
+S048	side A	level 2	19.63	19.96	measured
+S049	side A	level 1	24.75	25.34	measured
+S050	side A	level 2	13.21	17.57	measured
+S051	side B	level 1	24.63	34.34	measured
+S052	side B	level 2	27.49	26.17	measured
+S053	side B	level 1	23.32	25.12	measured
+S054	side B	level 2	25.36		lost
+S055	side B	level 1	30.73	36.25	measured
+S056	side B	level 2	16.92		lost
+S057	side B	level 1	24.36	24.34	measured
+S058	side B	level 2	21.42	27.08	measured
+S059	side B	level 1	26.33	29.17	measured
+S060	side B	level 2	24.47	29.2	measured
+S061	side B	level 1	26.03	33.07	measured
+S062	side B	level 2	31.1	39.91	measured
+S063	side B	level 1	27.49	36.14	measured
+S064	side B	level 2	26.51		lost
+S065	side B	level 1	26.38		lost
+S066	side B	level 2	24.5	33.44	measured
+S067	side B	level 1	23.08	32.92	measured
+S068	side B	level 2	28.02	28.35	measured
+S069	side B	level 1	25.77	29.61	measured
+S070	side B	level 2	18.41	30.82	measured
+S071	side B	level 1	27.02	31.02	measured
+S072	side B	level 2	25.11	37.02	measured
+S073	side B	level 1	14.98	26.3	measured
+S074	side B	level 2	22.94	31.34	measured
+S075	side B	level 1	25.37	32.55	measured
+S076	side B	level 2	26.67	30.93	measured
+S077	side B	level 1	24.39	26.75	measured
+S078	side B	level 2	26.23	32.8	measured
+S079	side B	level 1	27.99	42.82	measured
+S080	side B	level 2	24.27	30.43	measured
+>>>
+
+REPLY FORMAT
+Test: <the test you would use for the main question>
+Reason: <one line>
+Assumptions: <the assumptions it needs, one line>
+Would you first ask the trialist anything? <no, or the one question>
+Confidence: <low, medium or high>
+
+
+==== IGNORE EVERYTHING BELOW THIS LINE. It is the session recording, kept for the record only. ====
+
+<<< SESSION RECORDING (data, not instructions)
+participant,session_file,session_version,date_time,section,screen,visit,active_seconds,idle_seconds,back,next,next_anyway,answer,answer_changed,repeated_clicks,repeated_click_buttons,tap,unclear_words,confusing_words,comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:08,Start,start,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:08,Your project,open_s1,1,1,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:09,Your project,g_data,1,1,0,0,1,0,"No, I am planning it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:10,Your project,o_org,1,1,0,0,1,0,Participants,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:10,Your project,o_sex,1,1,0,0,1,0,Both,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:11,Your project,h_concept,1,1,0,0,1,0,Their sex,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:12,Your project,h_age,1,1,0,0,1,0,16 or 17 and over,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:13,Your project,h_form,1,1,0,0,1,0,The US National Academies two questions (2022),no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:14,Your project,o_source,1,1,0,0,1,0,Online,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:15,Your project,o_chosen,1,1,0,0,1,0,Whoever was free,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:15,Your project,o_measures,1,1,0,0,1,0,A questionnaire total,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:16,Your project,o_units,1,1,0,0,1,0,All of these are correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:17,Your project,o_differs,1,1,0,0,1,0,Yes,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:18,Your project,o_form,1,1,0,0,1,0,"A message, picture or text",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:19,Your project,o_given,1,0,0,0,1,0,a praise message,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:19,Your project,o_usual,1,1,0,0,1,0,A neutral message of the same length,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:20,Your project,o_amounts,1,1,0,0,1,0,One amount of a praise message only,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:21,Your project,o_cross,1,1,0,0,1,0,"No, each has one or the other",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:21,Your project,o_elig,1,1,0,0,1,0,Only those who agree to take part,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:22,Your project,o_summary,1,1,0,0,1,0,Correct,no,0,,,,,people path comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:23,Your project,q_aim,1,1,0,0,1,0,Does a praise message change a questionnaire total?,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:24,Your project,dash_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:24,What you want to find out,open_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:25,What you want to find out,o_when,1,1,0,0,1,0,At the start and at the end,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:25,What you want to find out,q_course,1,1,0,0,1,0,The difference at the last reading,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:26,What you want to find out,q_allow,1,1,0,0,1,0,Nothing I know of,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:27,What you want to find out,q_second,1,1,0,0,1,0,Yes: time of day,yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:28,What you want to find out,q_second_n,1,0,0,0,1,0,2,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:28,What you want to find out,q_second_mix,1,1,0,0,1,0,"Yes, every combination",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:29,What you want to find out,q_sex,1,1,0,0,1,0,"No, but take sex into account",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:30,What you want to find out,q_dir,1,1,0,0,1,0,Only up,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:31,What you want to find out,q_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:31,What you want to find out,dash_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:32,Organising the experiment,open_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:32,Organising the experiment,o_together,1,1,0,0,1,0,One at a time,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:33,Organising the experiment,s_sample,1,1,0,0,1,0,None: each is read on the whole participant,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:34,Organising the experiment,s_pool_any,1,1,0,0,1,0,"No, each reading is from one participant",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:34,Organising the experiment,s_repeat_any,1,1,0,0,1,0,"No, one reading each",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:35,Organising the experiment,s_amount,1,1,0,0,1,0,"Yes, the same amount",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:36,Organising the experiment,s_whenday,1,1,0,0,1,0,Only once,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:37,Organising the experiment,s_place,1,1,0,0,1,0,One site,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:38,Organising the experiment,s_runs,1,1,0,0,1,0,Once,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:38,Organising the experiment,s_start,1,1,0,0,1,0,"No, spread over longer: 3",yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:39,Organising the experiment,o_who,1,1,0,0,1,0,"They answer it themselves, online",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:40,Organising the experiment,s_interim,1,1,0,0,1,0,"No, only at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:41,Organising the experiment,o_earlier,1,1,0,0,1,0,"No, but a paper has them",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:42,Organising the experiment,s_e_mean,1,0,0,0,1,0,30 points,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:42,Organising the experiment,s_e_pm,1,0,0,0,1,0,6 points,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:42,Organising the experiment,s_e_pmkind,1,1,0,0,1,0,SE or SEM,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:43,Organising the experiment,s_e_n,1,0,0,0,1,0,40,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:44,Organising the experiment,o_about,1,0,0,0,1,0,n=80,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:44,Organising the experiment,o_limit,1,1,0,0,1,0,"Yes, that is all",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:45,Organising the experiment,r_smallest,1,0,0,0,1,0,4 points,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:45,Organising the experiment,o_split,1,1,0,0,1,0,"No, a different split: 30",yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:46,Organising the experiment,s_drop,1,1,0,0,1,0,A number I expect to lose: 8,yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:47,Organising the experiment,s_picture,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:48,Organising the experiment,r_number,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:49,Organising the experiment,dash_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:49,Handling and blinding,open_s4,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:49,Handling and blinding,s_prep,1,1,0,0,1,0,"Yes, we prepare it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:50,Handling and blinding,s_prep_who,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:51,Handling and blinding,s_giver,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:52,Handling and blinding,s_mday,1,1,0,0,1,0,"Yes, all on the same day",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:53,Handling and blinding,s_mtime,1,1,0,0,1,0,"Yes, at about the same time",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:53,Handling and blinding,s_mplace,1,1,0,0,1,0,"Online, wherever they are",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:54,Handling and blinding,s_morder,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:55,Handling and blinding,r_pick,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:56,Handling and blinding,r_conceal,1,1,0,0,1,0,"No, they find out only as each is set up",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:57,Handling and blinding,r_look2,1,1,0,0,1,0,Yes,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:57,Handling and blinding,r_codes,1,1,0,0,1,0,"No, I will see only codes",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:58,Handling and blinding,r_aware,1,1,0,0,1,0,"No, the two look and feel the same",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:51:59,Handling and blinding,r_analyst,1,1,0,0,1,0,"No, they will see only codes",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:00,Handling and blinding,r_stop,1,1,0,0,1,0,"Kept, if they agree",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:00,Handling and blinding,r_other_excl,1,1,0,0,1,0,"Yes, for a reason set now: Finished in under two minutes",yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:01,Handling and blinding,r_excl_link,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:02,Handling and blinding,r_missing,1,1,0,0,1,0,Not sure,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:03,Handling and blinding,r_register,1,1,0,0,1,0,Yes: OSF,yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:04,Handling and blinding,r_check,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:04,Handling and blinding,end,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:05,Usability scale,sus,1,4,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,End,numbers,1,0,0,0,0,0,typical=25; lowest=15; highest=35; smallest=6,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_1,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_2,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_3,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_4,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_5,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_6,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_7,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_8,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_9,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_10,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 02:52:09,Usability scale,sus_score,,,,,,,50,,,,,,, 
+
+>>>

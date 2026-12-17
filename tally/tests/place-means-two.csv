@@ -1,0 +1,23 @@
+Animal,Place,Group,Weight (g)
+M1,P1,Control,23.88
+M2,P1,Control,25.17
+M3,P1,Control,24.66
+M4,P1,Control,24.77
+M5,P2,Control,24.15
+M6,P2,Control,24.58
+M7,P2,Control,24.18
+M8,P3,Control,24.77
+M9,P3,Control,23.80
+M10,P3,Control,25.32
+M11,P3,Control,22.33
+M12,P3,Control,24.17
+M13,P4,Warm,28.10
+M14,P4,Warm,28.24
+M15,P5,Warm,23.46
+M16,P5,Warm,23.81
+M17,P5,Warm,24.44
+M18,P5,Warm,24.56
+M19,P6,Warm,24.14
+M20,P6,Warm,25.19
+M21,P6,Warm,25.91
+M22,P6,Warm,27.41

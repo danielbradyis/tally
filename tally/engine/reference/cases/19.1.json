@@ -1,0 +1,65 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"19.1","name":"Hardy-Weinberg exact"},
+ "cases": [
+  {"id":"hw.balanced","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/25/args"},"reference":{"kind":"R","tool":"R, HardyWeinberg","version":"R 4.6.2, HardyWeinberg 1.7.9","call":"R HardyWeinberg::HWExact, selome and midp P values (Wigginton, Cutler and Abecasis 2005)","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/25"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"midP","value":0.875798535450341,"tolerance":{"rel":1e-9,"relFloor":1e-12}}
+   ]},
+  {"id":"hw.deficit","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/26/args"},"reference":{"kind":"R","tool":"R, HardyWeinberg","version":"R 4.6.2, HardyWeinberg 1.7.9","call":"R HardyWeinberg::HWExact, selome and midp P values (Wigginton, Cutler and Abecasis 2005)","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/26"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":5.74846574138168e-9,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"midP","value":3.0990502084606e-9,"tolerance":{"rel":1e-9,"relFloor":1e-12}}
+   ]},
+  {"id":"hw.excess","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/27/args"},"reference":{"kind":"R","tool":"R, HardyWeinberg","version":"R 4.6.2, HardyWeinberg 1.7.9","call":"R HardyWeinberg::HWExact, selome and midp P values (Wigginton, Cutler and Abecasis 2005)","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/27"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0000450317753140984,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"midP","value":0.0000309264458910473,"tolerance":{"rel":1e-9,"relFloor":1e-12}}
+   ]},
+  {"id":"hw.rare","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/28/args"},"reference":{"kind":"R","tool":"R, HardyWeinberg","version":"R 4.6.2, HardyWeinberg 1.7.9","call":"R HardyWeinberg::HWExact, selome and midp P values (Wigginton, Cutler and Abecasis 2005)","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/28"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.386367182646348,"tolerance":{"rel":1e-9,"relFloor":1e-12}},
+    {"name":"midP","value":0.225905727533755,"tolerance":{"rel":1e-9,"relFloor":1e-12}}
+   ]},
+  {"id":"hwe.1","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/37/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"direct formula (Wigginton and others 2005, equation 1), exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/37"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":5.562047311095335e-19,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pPoint","value":5.102385397285215e-19,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pFewerHeterozygotes","value":5.181720563376787e-19,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"expectedHeterozygotes","value":60.54771784232365,"tolerance":{"rel":1e-11,"abs":1e-300}}
+   ]},
+  {"id":"hwe.2","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/38/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"direct formula (Wigginton and others 2005, equation 1), exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/38"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pPoint","value":0.40635482407268325,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pFewerHeterozygotes","value":0.6903963245160508,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pMoreHeterozygotes","value":0.7159584995566324,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"expectedHeterozygotes","value":18.889447236180903,"tolerance":{"rel":1e-11,"abs":1e-300}}
+   ]},
+  {"id":"hwe.3","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/39/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"direct formula (Wigginton and others 2005, equation 1), exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/39"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.04685521181344839,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pPoint","value":0.019740444732244563,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pFewerHeterozygotes","value":0.03153669538236782,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pMoreHeterozygotes","value":0.9882037493498768,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"expectedHeterozygotes","value":50.25125628140704,"tolerance":{"rel":1e-11,"abs":1e-300}}
+   ]},
+  {"id":"hwe.4","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/40/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"direct formula (Wigginton and others 2005, equation 1), exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/40"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pPoint","value":0.9257690247410422,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"expectedHeterozygotes","value":5.849246231155779,"tolerance":{"rel":1e-11,"abs":1e-300}}
+   ]},
+  {"id":"hwe.5","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/41/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"direct formula (Wigginton and others 2005, equation 1), exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/41"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.47987616099071206,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pPoint","value":0.26006191950464397,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pFewerHeterozygotes","value":0.28173374613003094,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pMoreHeterozygotes","value":0.978328173374613,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"expectedHeterozygotes","value":4.7894736842105265,"tolerance":{"rel":1e-11,"abs":1e-300}}
+   ]},
+  {"id":"hwe.6","method":"hardyWeinberg","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/42/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"direct formula (Wigginton and others 2005, equation 1), exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/42"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.01746730363703538,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pPoint","value":0.0050022627979479685,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pFewerHeterozygotes","value":0.9954253138013974,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"pMoreHeterozygotes","value":0.009576948996550576,"tolerance":{"rel":1e-11,"abs":1e-300}},
+    {"name":"expectedHeterozygotes","value":160.59574468085106,"tolerance":{"rel":1e-11,"abs":1e-300}}
+   ]}
+ ]}

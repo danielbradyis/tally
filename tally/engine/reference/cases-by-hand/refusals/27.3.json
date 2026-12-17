@@ -1,0 +1,50 @@
+{
+ "format": "tally-reference-refusals/1",
+ "statistic": {
+  "id": "27.3",
+  "name": "Missing outcome data (MAR-valid primary)"
+ },
+ "refusals": [
+  {
+   "id": "rubin.refuse.one.imputation",
+   "method": "Rubin's rules with one imputation: R gives B = NA",
+   "data": {
+    "estimates": [
+     1.2
+    ],
+    "variances": [
+     0.04
+    ]
+   },
+   "source": {
+    "tool": "R, mice",
+    "version": "R version 4.3.3 (2024-02-29), mice 3.16.0",
+    "call": "mice::pool.scalar(1.2, 0.04, n = 40, k = 2)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/27.3.R",
+    "says": "b and df are NA"
+   },
+   "engine": {
+    "module": "engine/results/index.mjs",
+    "load": true,
+    "fn": "rubin_pool",
+    "args": [
+     {
+      "estimates": [
+       1.2
+      ],
+      "variances": [
+       0.04
+      ]
+     },
+     {
+      "dfComplete": 38
+     }
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  }
+ ]
+}

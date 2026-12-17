@@ -1,0 +1,113 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"10.2","name":"IC50 rules, geometric mean, pIC50"},
+ "cases": [
+  {"id":"curves.full","method":"curves.full","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/curves/full/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/curves/full"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.b","value":1.311236447757864,"tolerance":{"abs":0.0000022282507727658678}},
+    {"name":"estimates.c","value":4.688721724936973,"tolerance":{"abs":0.000017940061516569465}},
+    {"name":"estimates.d","value":99.1444923431003,"tolerance":{"abs":0.00010999129765029087}},
+    {"name":"estimates.e","value":3.088048445202954,"tolerance":{"abs":0.000004921339865278101}},
+    {"name":"abs.estimate","value":3.285347151846292,"tolerance":{"abs":0.000004853894395611575}},
+    {"name":"abs.seLog","value":0.04774372908761845,"tolerance":{"abs":0.000004774372908761845}},
+    {"name":"abs.se","value":0.1568547243765283,"tolerance":{"abs":0.00001568547243765283}},
+    {"name":"abs.lower","value":2.969103751015476,"tolerance":{"abs":0.000029691037510154763}},
+    {"name":"abs.upper","value":3.635274080420063,"tolerance":{"abs":0.00003635274080420063}},
+    {"name":"abs20.estimate","value":10.808309975345983,"tolerance":{"abs":0.000019895370825967215}},
+    {"name":"abs20.seLog","value":0.08407476165421823,"tolerance":{"abs":0.000008407476165421824}},
+    {"name":"abs20.se","value":0.9087060850621229,"tolerance":{"abs":0.0000908706085062123}},
+    {"name":"abs20.lower","value":9.043848000991545,"tolerance":{"abs":0.00009043848000991546}},
+    {"name":"abs20.upper","value":12.917019891351078,"tolerance":{"abs":0.00012917019891351078}},
+    {"name":"estimates.e (2)","value":3.088048445202954,"tolerance":{"abs":0.000004921339865278101}}
+   ]},
+  {"id":"curves.rising","method":"curves.rising","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/curves/rising/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/curves/rising"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"abs.estimate","value":1.928746946395436,"tolerance":{"abs":0.0000028516868867687487}},
+    {"name":"abs.seLog","value":0.04785179010124478,"tolerance":{"abs":0.0000047851790101244785}},
+    {"name":"abs.se","value":0.09229399403733123,"tolerance":{"abs":0.000009229399403733124}},
+    {"name":"abs.lower","value":1.742688922375749,"tolerance":{"abs":0.00001742688922375749}},
+    {"name":"abs.upper","value":2.134669438397693,"tolerance":{"abs":0.000021346694383976932}}
+   ]},
+  {"id":"curves.five","method":"curves.five","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/curves/five/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/curves/five"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"abs.estimate","value":0.7747561068829325,"tolerance":{"abs":0.000001029896072663955}},
+    {"name":"abs.seLog","value":0.03293164952355451,"tolerance":{"abs":0.0000032931649523554514}},
+    {"name":"abs.se","value":0.02551399657810227,"tolerance":{"abs":0.0000025513996578102274}},
+    {"name":"abs.lower","value":0.7222390148564708,"tolerance":{"abs":0.000007222390148564708}},
+    {"name":"abs.upper","value":0.8310919415945479,"tolerance":{"abs":0.00000831091941594548}}
+   ]},
+  {"id":"runs.g4","method":"runs.g4","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/runs/g4/values"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/runs/g4"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":98},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pMean","value":5.698970004336019,"tolerance":{"abs":1e-12}},
+    {"name":"pSd","value":0.3010299956639813,"tolerance":{"abs":1e-12}},
+    {"name":"pSem","value":0.1737997490307515,"tolerance":{"abs":1e-12}},
+    {"name":"lower","value":0.3574621235894746,"tolerance":{"abs":3.5746212358947464e-10}},
+    {"name":"upper","value":11.18999674660294,"tolerance":{"abs":1.118999674660294e-8}},
+    {"name":"pLower","value":4.951170039739084,"tolerance":{"abs":1e-9}},
+    {"name":"pUpper","value":6.446769968932953,"tolerance":{"abs":1e-9}},
+    {"name":"pMean (2)","value":5.698970004336019,"tolerance":{"abs":0.000005}}
+   ]},
+  {"id":"runs.nM","method":"runs.nM","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/runs/nM/values"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/runs/nM"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":97},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"geometricMean","value":17.288544886370737,"tolerance":{"abs":1.7288544886370735e-11}},
+    {"name":"pMean","value":7.762241558166989,"tolerance":{"abs":1e-12}},
+    {"name":"pSd","value":0.1952053874455014,"tolerance":{"abs":1e-12}},
+    {"name":"pSem","value":0.08729850318046502,"tolerance":{"abs":1e-12}},
+    {"name":"lower","value":9.89416024736769,"tolerance":{"abs":9.894160247367691e-9}},
+    {"name":"upper","value":30.209110911416204,"tolerance":{"abs":3.0209110911416204e-8}},
+    {"name":"pLower","value":7.519862056320492,"tolerance":{"abs":1e-9}},
+    {"name":"pUpper","value":8.004621060013484,"tolerance":{"abs":1e-9}}
+   ]},
+  {"id":"runs.two","method":"runs.two","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/runs/two/values"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/runs/two"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":97},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"geometricMean","value":0.4266145801540309,"tolerance":{"abs":4.2661458015403093e-13}},
+    {"name":"pMean","value":3.369964306007462,"tolerance":{"abs":1e-12}},
+    {"name":"pSd","value":0.1215766160494253,"tolerance":{"abs":1e-12}},
+    {"name":"pSem","value":0.08596764964226188,"tolerance":{"abs":1e-12}},
+    {"name":"lower","value":0.0344915837997096,"tolerance":{"abs":3.4491583799709606e-11}},
+    {"name":"upper","value":5.276649546070782,"tolerance":{"abs":5.276649546070783e-9}},
+    {"name":"pLower","value":2.277641748965148,"tolerance":{"abs":1e-9}},
+    {"name":"pUpper","value":4.462286863049777,"tolerance":{"abs":1e-9}}
+   ]},
+  {"id":"ic50: 10.2 across runs: geometric mean, pIC50 mean and SD, limits (R; the stored worked check 1, 2, 4 uM)","method":"10.2 across runs: geometric mean, pIC50 mean and SD, limits (R; the stored worked check 1, 2, 4 uM)","data":{"storedIn":"engine/nls/test/ic50.test.mjs","at":"test \"10.2 across runs: geometric mean, pIC50 mean and SD, limits (R; the stored worked check 1, 2, 4 uM)\""},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"Catalogue 10.2: IC50 reporting rules, absolute IC50, and the across-runs summary (geometric mean, pIC50). Reference numbers: R 4.3.3 (nls, uniroot, qt), tally/docs/jobs/partly-finish/c/refs/make-ic50-refs.R -> refs-ic50.json. R finds the absolute IC50 by root-finding on the fitted curve and its gradient by finite differences; Tally uses the closed form with analytic derivatives. Tolerances: estimate 1e-6 of its value plus 1e-5 of its SE (R's nls stops at 1e-6); SE on the log scale 1e-4 (finite differences on the R side); limits 1e-5. The across-runs summary is closed form: 1e-12. (opening comment of the test file)","storedIn":"engine/nls/test/ic50.test.mjs","at":"line 104"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":104},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"worked check SD","value":0.30103,"tolerance":{"abs":0.000005}}
+   ]},
+  {"id":"ic50: 10.2 review 1: the bend constant is 4.6805, and each rule turns exactly at two concentrations","method":"10.2 review 1: the bend constant is 4.6805, and each rule turns exactly at two concentrations","data":{"storedIn":"engine/nls/test/ic50.test.mjs","at":"test \"10.2 review 1: the bend constant is 4.6805, and each rule turns exactly at two concentrations\""},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"Catalogue 10.2: IC50 reporting rules, absolute IC50, and the across-runs summary (geometric mean, pIC50). Reference numbers: R 4.3.3 (nls, uniroot, qt), tally/docs/jobs/partly-finish/c/refs/make-ic50-refs.R -> refs-ic50.json. R finds the absolute IC50 by root-finding on the fitted curve and its gradient by finite differences; Tally uses the closed form with analytic derivatives. Tolerances: estimate 1e-6 of its value plus 1e-5 of its SE (R's nls stops at 1e-6); SE on the log scale 1e-4 (finite differences on the R side); limits 1e-5. The across-runs summary is closed form: 1e-12. (opening comment of the test file)","storedIn":"engine/nls/test/ic50.test.mjs","at":"line 145"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":152},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"upper bend","value":4.6805,"tolerance":{"abs":0.2}}
+   ]},
+  {"id":"reparam.ll3","method":"reparam.ll3","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/ll3/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/ll3"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":179},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":1.985466645076989,"tolerance":{"abs":0.0000030564770333153447}},
+    {"name":"seLog","value":0.05394250217670246,"tolerance":{"abs":5.394250217670246e-7}},
+    {"name":"lower","value":1.7718872842008,"tolerance":{"abs":0.000017718872842008003}},
+    {"name":"upper","value":2.224790388115081,"tolerance":{"abs":0.000022247903881150813}}
+   ]},
+  {"id":"reparam.ll3at80","method":"reparam.ll3at80","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/ll3at80/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/ll3at80"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":179},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":0.7341971727991212,"tolerance":{"abs":0.000001370396799148377}},
+    {"name":"seLog","value":0.08665242116416079,"tolerance":{"abs":8.66524211641608e-7}},
+    {"name":"lower","value":0.6115257062733699,"tolerance":{"abs":0.000006115257062733699}},
+    {"name":"upper","value":0.881476417125879,"tolerance":{"abs":0.00000881476417125879}}
+   ]},
+  {"id":"reparam.fixedBoth","method":"reparam.fixedBoth","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/fixedBoth/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/fixedBoth"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":179},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":3.414601384926182,"tolerance":{"abs":0.000005364538713651047}},
+    {"name":"seLog","value":0.05710585538133083,"tolerance":{"abs":5.710585538133084e-7}},
+    {"name":"lower","value":3.028555615303709,"tolerance":{"abs":0.000030285556153037095}},
+    {"name":"upper","value":3.849855871565549,"tolerance":{"abs":0.00003849855871565549}}
+   ]},
+  {"id":"reparam.fixedC","method":"reparam.fixedC","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/fixedC/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/fixedC"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":179},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":3.358318148706062,"tolerance":{"abs":0.0000050621863392310554}},
+    {"name":"seLog","value":0.05073575864697284,"tolerance":{"abs":5.073575864697285e-7}},
+    {"name":"lower","value":3.01740503998825,"tolerance":{"abs":0.000030174050399882506}},
+    {"name":"upper","value":3.737748375992781,"tolerance":{"abs":0.00003737748375992781}}
+   ]},
+  {"id":"reparam.full","method":"reparam.full","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/full/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls, uniroot, qt\",\"command\":\"Rscript make-ic50-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-ic50.json","at":"/reparam/full"},"test":{"file":"engine/nls/test/ic50.test.mjs","line":179},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimate","value":3.285347121044115,"tolerance":{"abs":0.000004853894321654621}},
+    {"name":"seLog","value":0.04774372822169265,"tolerance":{"abs":4.774372822169265e-7}},
+    {"name":"lower","value":2.969103728628604,"tolerance":{"abs":0.000029691037286286046}},
+    {"name":"upper","value":3.6352740396639,"tolerance":{"abs":0.000036352740396639005}}
+   ]}
+ ]}

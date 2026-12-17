@@ -1,0 +1,131 @@
+{
+ "generate": {
+  "start": {
+   "readouts": [
+    "Larvae 400 Mean 100.1 SD 10.11 Median 100.2 Skewness −0.00 Shapiro-Wilk W = 0.951, p < 0.0001: departure from a bell shape detected"
+   ],
+   "notes": [],
+   "tips": []
+  }
+ },
+ "pictures": {
+  "start": {
+   "readouts": [
+    "n 30 Mean ± SD 99.45 ± 17.51 mg SEM 3.20 mg 95% CI of the mean 92.91 to 106.0 mg Median (IQR) 98.55 (89.80 to 110.3) mg Skewness −0.13 Shapiro-Wilk W = 0.981, p = 0.856: no departure detected (this does not show the shape is normal)"
+   ],
+   "notes": [],
+   "tips": []
+  }
+ },
+ "threed": {
+  "start": {
+   "readouts": [
+    "Larvae 800 Correlation (Pearson r) 0.58"
+   ],
+   "notes": [],
+   "tips": []
+  }
+ },
+ "param": {
+  "start": {
+   "readouts": [
+    "Control mean 98.76, SD 16.26 Compound X mean 117.0, SD 9.83 Welch's t test t = 2.71, df = 11.5, p = 0.02 Difference in means 18.20 mg (95% CI 3.50 to 32.90)",
+    "Mann-Whitney U U = 56, p = 0.01 (exact) P(Compound X larva heavier) 88% Smallest possible p 0.0002"
+   ],
+   "notes": [],
+   "tips": []
+  }
+ },
+ "squares": {
+  "start": {
+   "readouts": [
+    "Source Sum of squares df Mean square F p Between groups (signal) 848.5 2 424.2 2.28 0.145 Within groups (noise) 2,236.5 12 186.4 Total 3,085.0 14 Mean square = sum of squares ÷ df. F = 424.2 ÷ 186.4 = 2.28."
+   ],
+   "notes": [],
+   "tips": []
+  }
+ },
+ "pvalue": {
+  "start": {
+   "readouts": [
+    "Your result 19.18 mg Shuffles so far 0 At least as far from 0 – p by shuffling shuffle to see Student's t test p = 0.028 Welch's t test p = 0.03"
+   ],
+   "notes": [],
+   "tips": []
+  },
+  "after": {
+   "readouts": [
+    "Your result 19.18 mg Shuffles so far 1,000 At least as far from 0 36 (3.6%) p by shuffling 0.0360 Student's t test p = 0.028 Welch's t test p = 0.03"
+   ],
+   "notes": [],
+   "tips": []
+  }
+ },
+ "independence": {
+  "start": {
+   "readouts": [
+    "Every weighing counted as a larva (n = 18 per group) p = 0.107, SE of the difference 3.99 mg One value per larva (n = 6 per group) p = 0.371, SE of the difference 7.08 mg"
+   ],
+   "notes": [],
+   "tips": []
+  },
+  "after": {
+   "readouts": [
+    "Every weighing counted as a larva (n = 18 per group) p = 0.107, SE of the difference 3.99 mg One value per larva (n = 6 per group) p = 0.371, SE of the difference 7.08 mg"
+   ],
+   "notes": [
+    "1,000 experiments, none with a real difference."
+   ],
+   "tips": [
+    "290 of 1000 (29.0%); 95% interval 26.3% to 31.9%",
+    "47 of 1000 (4.7%); 95% interval 3.6% to 6.2%"
+   ]
+  }
+ },
+ "normality": {
+  "start": {
+   "readouts": [
+    "This sample Skewed (log-normal), n = 5 Shapiro-Wilk W = 0.794, p = 0.072: no departure detected, but with fewer than 6 values the test can rarely detect one"
+   ],
+   "notes": [],
+   "tips": []
+  },
+  "after": {
+   "readouts": [
+    "This sample Skewed (log-normal), n = 5 Shapiro-Wilk W = 0.794, p = 0.072: no departure detected, but with fewer than 6 values the test can rarely detect one"
+   ],
+   "notes": [
+    "1,000 samples of 5, every one truly not bell-shaped."
+   ],
+   "tips": [
+    "105 of 1000 (10.5%); 95% interval 8.7% to 12.6%"
+   ]
+  }
+ },
+ "variance": {
+  "start": {
+   "readouts": [],
+   "notes": [],
+   "tips": []
+  },
+  "after": {
+   "readouts": [],
+   "notes": [
+    "2,000 experiments: Control n = 20, Compound X n = 5, Compound X 3 × as variable."
+   ],
+   "tips": [
+    "563 of 2000 (28.2%); 95% interval 26.2% to 30.2%",
+    "96 of 2000 (4.8%); 95% interval 3.9% to 5.8%"
+   ]
+  }
+ },
+ "outliers": {
+  "start": {
+   "readouts": [
+    "Control mean 394.0, median 395.9, SD 16.44 mg Compound X mean 500.6, median 422.3, SD 191.3 mg Welch's t test p = 0.231 Mann-Whitney U test p = 0.009 Beyond 1.5 × IQR M-X-6 (Compound X): 890.0 mg"
+   ],
+   "notes": [],
+   "tips": []
+  }
+ }
+}

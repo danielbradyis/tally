@@ -1,0 +1,271 @@
+/* Tally right panel (panel.js), design key right-panel (pictures RP-1 to RP-13, released 26 Nov 2026) with Daniel's
+   layout points of 24 Nov: the cells small so more of the sheet shows (G1), the writing and the left list larger (G2),
+   one text size on a card (G4). Colours and font from look.css (DESIGN-SYSTEM.md "Look"); sizes in rem, so they
+   follow the page. MIT License, Copyright (c) 2026 Daniel Brady. */
+
+/* the datasheet page: the sheet on the left, compact resizable panel on the right */
+body.nlook.ondata #data { display: grid; grid-template-columns: minmax(0, 1fr) var(--rp-w, 23.5rem); grid-template-rows: auto auto minmax(0, 1fr); gap: .4rem .85rem; padding: .65rem .9rem .85rem 1rem; }
+body.nlook.ondata #data > .sample-note { grid-column: 1; grid-row: 1; display: flex; align-items: baseline; gap: .5rem; padding: .42rem .7rem; background: var(--nl-blue-f); border: 1px solid var(--nl-line); border-radius: 6px; font-size: .84rem; line-height: 1.35; color: var(--nl-ink); }
+body.nlook.ondata #data > .sample-note .sn-tag { flex: none; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--nl-blue); }
+body.nlook.ondata #data > .sample-note .sn-txt { flex: 1; min-width: 0; }
+body.nlook.ondata #data > .sample-note .sn-x { flex: none; border: 0; background: none; color: var(--nl-grey); font-size: 1rem; line-height: 1; cursor: pointer; padding: 0 .2rem; }
+body.nlook.ondata #data > .sample-note .sn-x:hover { color: var(--nl-ink); }
+body.nlook.ondata #data > .gwrap { grid-column: 1; grid-row: 3; min-width: 0; }
+/* the title above the sheet, the key of marks and the animals line are not drawn round the sheet (W3: "I just want
+   the spreadsheet to just be the spreadsheet"). Its small toolbar stays, in one slim line above it (W72: "A small menu
+   on the sheet holds the most useful actions; the larger, detailed menu for that thing opens on the right"), without
+   Undo and Redo, which are in the panel (W5: nothing doubled; W6). */
+body.nlook.ondata #data > .gtitle, body.nlook.ondata #data > .glegend, body.nlook.ondata #data > .gstrip { display: none; }
+body.nlook.ondata #data > .gtools { grid-column: 1; grid-row: 1; padding: 0; min-width: 0; }
+body.nlook.ondata #data > .gtools > button:nth-of-type(-n+2), body.nlook.ondata #data > .gtools > .sep { display: none; }
+body.nlook.ondata #data > .gtools > button { flex: none; white-space: nowrap; }
+body.nlook.ondata #data > .gtools .ginfo { margin-left: .4rem; min-width: 0; }
+/* the sheet fills the space between the left list and the panel; the cell in use is marked, not the whole sheet */
+body.nlook.ondata #data > .gwrap { grid-column: 1; grid-row: 2; min-width: 0; }
+body.nlook.ondata #data > .gwrap:focus, body.nlook.ondata #data > .gwrap:focus-visible { outline: none; box-shadow: none; }
+
+/* text size (W1: "Text size selectable on every screen"): the two A buttons in the left list (project.js) set --ts */
+/* the same root as look.css (floor 15 px, fixed part for zoom; results-r-1 A1), then times the chosen text size, so A- and A+ always change it */
+html { font-size: calc(15.5px * var(--ts, 1)); }   /* user-controlled 75% to 160% interface scale */
+#rail .railrow { display: flex; align-items: center; gap: .4rem; }
+
+/* the title row: wrapped title on line 1, unit/date cleanly on line 2 (Daniel, 13 Dec 2026) */
+.gwrap.m1 .gh.m1h.tl { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 44px; height: auto; padding: 5px 6px 5px 18px; }
+.gwrap.m1 .gh.m1h.tl span.n { flex: 0 1 auto; min-width: 0; width: 100%; height: auto; text-align: center; font-size: .84rem; font-weight: 600; line-height: 1.22; white-space: normal; overflow-wrap: normal; word-break: normal; overflow: visible; text-overflow: clip; }
+.gwrap.m1 .gh.m1h.tl span.w { flex: 0 0 auto; min-width: 0; width: 100%; height: auto; text-align: center; line-height: 1.15; font-size: .76rem; font-weight: 400; color: var(--nl-grey); white-space: normal; overflow-wrap: normal; word-break: normal; overflow: visible; text-overflow: clip; }
+.gwrap.m1 .gh.m1h.tl span.w:empty { display: none; }
+body.nowrap-heads .gwrap.m1 .gh.m1h.tl { flex-direction: row; min-height: 31px; padding: 0 .35rem 0 1.25rem; gap: .3rem; }
+body.nowrap-heads .gwrap.m1 .gh.m1h.tl span.n, body.nowrap-heads .gwrap.m1 .gh.m1h.tl span.w { width: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* row numbers in their own column, 1 to n, and the column letters: crisp at top-left so wrapped headers never collide */
+.gwrap.m1.tlm .gh.m1h .cl { top: 5px; left: 5px; transform: none; font-size: .74rem; line-height: 1; color: var(--nl-mid); }
+.gwrap.m1.tlm .gn { display: flex; align-items: center; justify-content: center; font-size: .82rem; font-weight: 400; color: var(--nl-grey); }
+
+/* the panel: calm desktop width and typography */
+#rpanel { position: relative; grid-column: 2; grid-row: 1 / 4; display: flex; flex-direction: column; min-height: 0; padding: .85rem 1rem 1rem; background: var(--nl-card); color: var(--nl-ink); border: 1px solid var(--nl-line); border-radius: 6px; box-shadow: 0 2px 10px rgba(29, 43, 58, .08); }
+#rpanel .rp-top { display: flex; align-items: center; gap: .3rem; flex: none; padding-bottom: .55rem; border-bottom: 1px solid var(--nl-hair); }
+#rpanel .rp-sw { display: flex; gap: .3rem; margin-right: auto; }
+#rpanel .rp-swb { height: 2.05rem; padding: 0 .65rem; border: 1px solid var(--nl-blue); border-radius: 5px; background: var(--nl-card); color: var(--nl-blue); font-size: .84rem; font-weight: 500; white-space: nowrap; cursor: pointer; }
+#rpanel .rp-swb[aria-pressed="true"] { background: var(--nl-blue); color: var(--nl-card); }
+#rpanel .rp-ur { display: flex; align-items: center; gap: .25rem; height: 2.05rem; padding: 0 .45rem; border: 1px solid var(--nl-line); border-radius: 5px; background: var(--nl-card); color: var(--nl-ink); font-size: .82rem; font-weight: 400; cursor: pointer; }
+#rpanel .rp-ur .i { width: .95rem; height: .95rem; }
+#rpanel .rp-ur[data-do="redo"] .i { transform: scaleX(-1); }
+/* one question at a time, large, with room round it; every line of a card in one size */
+/* Hide Plan-only chrome inside the compact right panel; lay out qflow cleanly without sticky overlaps */
+#rpanel .qf-name, #rpanel .qf-steps, #rpanel .qf-trans, #rpanel .qf-guide, #rpanel .where-bar { display: none !important; }
+#rpanel .qf-layout, #rpanel .qf-main { flex: 1; display: flex; flex-direction: column; min-height: 0; width: 100%; }
+#rpanel .qbody { flex: 1; min-height: 0; overflow-y: auto; padding-bottom: .4rem; }
+#rpanel .qfoot { flex: none; padding-top: .5rem; background: var(--nl-card); border-top: 1px solid var(--nl-hair); }
+#rpanel .qfoot .row { position: static; margin-top: 0; padding: 0; border-top: 0; }
+#rpanel .rp-body { flex: 1; min-height: 0; overflow: auto; display: flex; flex-direction: column; margin-top: .6rem; }
+#rpanel .rp-in { flex: 1; margin: .4rem 0 0; display: flex; flex-direction: column; gap: .75rem; min-height: 0; }
+#rpanel .rp-q, #rpanel .rp-cq { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+#rpanel .rp-q .pg.qf, #rpanel .rp-q #main, #rpanel .rp-q .fade, #rpanel .rp-cq .fade { flex: 1; display: flex; flex-direction: column; min-height: 100%; }
+#rpanel .rp-q .row, #rpanel .rp-cq > .row, #rpanel .rp-cq .fade > .row { margin-top: auto; position: sticky; bottom: 0; z-index: 2; padding: .65rem 0 .15rem; background: var(--nl-card); border-top: 1px solid var(--nl-hair); }
+#rpanel .rp-diag { margin-top: .9rem; }
+#rpanel .rp-q .ans { display: flex; align-items: center; gap: .5rem; }
+#rpanel .rp-q .ans:has(> .onote) { display: block; }
+#rpanel .rp-q .ans > .onote { display: block; margin-top: .22rem; line-height: 1.35; }
+#rpanel .rp-q .ans .qi-btn { margin-left: auto; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border: 0; border-radius: 50%; background: transparent; color: var(--nl-grey); cursor: pointer; padding: 0; }
+#rpanel .rp-q .ans .qi-btn:hover, #rpanel .rp-q .ans .qi-btn:focus-visible { background: var(--nl-blue-f); color: var(--nl-blue); }
+#rpanel .rp-q .ans .qi-btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+/* Distinct coloured square-bracket highlights for grouped containers on C12/C26 */
+.gwrap.m1 .grow.rp-set { position: relative; }
+.gwrap.m1 .grow.rp-set-0 .gn, .gwrap.m1 .grow.rp-set-0 .gc { background: rgba(0, 114, 178, .12); }
+.gwrap.m1 .grow.rp-set-1 .gn, .gwrap.m1 .grow.rp-set-1 .gc { background: rgba(213, 94, 0, .12); }
+.gwrap.m1 .grow.rp-set-2 .gn, .gwrap.m1 .grow.rp-set-2 .gc { background: rgba(0, 158, 115, .12); }
+.gwrap.m1 .grow.rp-set-3 .gn, .gwrap.m1 .grow.rp-set-3 .gc { background: rgba(204, 121, 167, .14); }
+.gwrap.m1 .grow.rp-set-4 .gn, .gwrap.m1 .grow.rp-set-4 .gc { background: rgba(230, 159, 0, .14); }
+.gwrap.m1 .grow.rp-set-5 .gn, .gwrap.m1 .grow.rp-set-5 .gc { background: rgba(86, 180, 233, .16); }
+.gwrap.m1 .grow.rp-set .gn { box-shadow: inset 4px 0 0 var(--grp-c, #0072B2); font-weight: 600; }
+.gwrap.m1 .grow.rp-set-0 .gn { --grp-c: #0072B2; color: #0072B2; }
+.gwrap.m1 .grow.rp-set-1 .gn { --grp-c: #D55E00; color: #D55E00; }
+.gwrap.m1 .grow.rp-set-2 .gn { --grp-c: #009E73; color: #009E73; }
+.gwrap.m1 .grow.rp-set-3 .gn { --grp-c: #CC79A7; color: #9a3e72; }
+.gwrap.m1 .grow.rp-set-4 .gn { --grp-c: #E69F00; color: #a66c00; }
+.gwrap.m1 .grow.rp-set-5 .gn { --grp-c: #56B4E9; color: #1672a8; }
+.gwrap.m1 .grow.rp-set.rp-set-t .gn { box-shadow: inset 4px 0 0 var(--grp-c, #0072B2), inset 0 2px 0 var(--grp-c, #0072B2); }
+.gwrap.m1 .grow.rp-set.rp-set-b .gn { box-shadow: inset 4px 0 0 var(--grp-c, #0072B2), inset 0 -2px 0 var(--grp-c, #0072B2); }
+.gwrap.m1 .grow.rp-set.rp-set-t.rp-set-b .gn { box-shadow: inset 4px 0 0 var(--grp-c, #0072B2), inset 0 2px 0 var(--grp-c, #0072B2), inset 0 -2px 0 var(--grp-c, #0072B2); }
+#rpanel .rp-card { display: flex; flex-direction: column; gap: .5rem; font-size: 1.0625rem; font-weight: 400; line-height: 1.3; }
+#rpanel .rp-card p { margin: 0; overflow-wrap: anywhere; }
+#rpanel .rp-card[hidden], #rpanel .rp-q[hidden] { display: none; }
+
+/* the question engine's own screen in the panel: calm, scannable desktop typography */
+#rpanel .rp-q .pg.qf { padding: 0; margin: 0; max-width: none; min-height: 0; height: auto; overflow: visible; }
+#rpanel .rp-q, #rpanel .rp-q *, #rpanel .rp-tick { font-size: .92rem; line-height: 1.35; }
+#rpanel .rp-q h1 { margin: 0 0 .85rem; font-size: 1.04rem; font-weight: 600; color: var(--nl-ink); text-wrap: balance; }
+#rpanel .rp-q h1:focus { outline: none; }
+#rpanel .rp-q .where, #rpanel .rp-q [data-act="change"] { display: none; }
+#rpanel .rp-q p { margin: 0 0 .55rem; }
+#rpanel .rp-q .soft, #rpanel .rp-q .onote { color: var(--nl-grey); font-weight: 400; font-size: .85rem; }
+#rpanel .rp-q .onote { display: block; margin-top: .15rem; }
+#rpanel .rp-q .answers { display: flex; flex-direction: column; gap: .38rem; margin: 0; font-weight: 400; }
+#rpanel .rp-q .answers + .answers { margin-top: .7rem; }
+#rpanel .rp-q .ans { position: relative; padding: .52rem .75rem; border: 1px solid var(--nl-head); border-radius: 5px; background: var(--nl-card); color: var(--nl-ink); font-weight: 400; cursor: pointer; }
+#rpanel .rp-q .ans:hover { background: var(--nl-soft); }
+#rpanel .rp-q .ans.on { border-color: var(--nl-blue); box-shadow: inset 0 0 0 1px var(--nl-blue); background: var(--nl-blue-f); }
+#rpanel .rp-q .ans:focus-visible, #rpanel .rp-q .btn:focus-visible, #rpanel .rp-swb:focus-visible, #rpanel .rp-ur:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+#rpanel .rp-q .tag { margin-left: .5rem; color: var(--nl-grey); font-size: .82rem; }
+#rpanel .rp-q .in { width: 100%; box-sizing: border-box; padding: .48rem .65rem; border: 1px solid var(--nl-head); border-radius: 5px; background: var(--nl-card); color: var(--nl-ink); font-family: inherit; font-weight: 400; }
+#rpanel .rp-q .in.big { margin-bottom: .55rem; }
+#rpanel .rp-q .in.num { width: 7rem; }
+#rpanel .rp-q .in.typein { margin-top: .2rem; }
+#rpanel .rp-q .numrow { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .55rem; }
+#rpanel .rp-q .pill { display: inline-flex; padding: .25rem .65rem; border: 1px solid var(--nl-head); border-radius: 5px; cursor: pointer; }
+#rpanel .rp-q .pill.on { border-color: var(--nl-blue); background: var(--nl-blue-f); }
+#rpanel .rp-q .row { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: auto; position: sticky; bottom: 0; z-index: 2; padding: .6rem 0 .2rem; background: var(--nl-card); border-top: 1px solid var(--nl-hair); }
+#rpanel .rp-q .grow { position: static; display: block; height: auto; flex: 1; }
+#rpanel .rp-q .btn { height: 2.2rem; padding: 0 .85rem; border: 1px solid var(--nl-line); border-radius: 5px; background: var(--nl-card); color: var(--nl-ink); font-weight: 500; font-size: .88rem; }
+#rpanel .rp-q .btn.ghost { border-color: transparent; background: none; color: var(--nl-blue); padding: 0 .5rem; }
+#rpanel .rp-q .btn.ghost:first-child { margin-left: 0; }
+#rpanel .rp-q .btn.primary { min-width: 5.5rem; justify-content: center; border-color: var(--nl-blue); background: var(--nl-blue); color: var(--nl-card); }
+#rpanel .rp-q .btn:disabled { opacity: .4; cursor: default; }
+#rpanel .rp-q .say { margin: 1rem 0 0; padding: .7rem 1rem; border-left: 3px solid var(--nl-blue); border-radius: .2rem; background: var(--nl-blue-f); color: var(--nl-ink); }
+#rpanel .rp-q ul, #rpanel .rp-q ol { margin: 0 0 .8rem; padding-left: 1.2rem; }
+/* an answer for one column, copied to the others */
+#rpanel .rp-tick { display: flex; align-items: center; gap: .6rem; font-weight: 400; color: var(--nl-ink); cursor: pointer; }
+#rpanel .rp-tick[hidden] { display: none; }
+#rpanel .rp-tick input { width: 1.3rem; height: 1.3rem; accent-color: var(--nl-blue); }
+/* the field chooser (qflow.js's own screen): each field on one line, so the eight fit without scrolling */
+#rpanel .rp-q #qf-pack .ans { display: flex; align-items: baseline; gap: .8rem; padding: .4rem 1rem; }
+#rpanel .rp-q #qf-pack .ans .onote { margin: 0 0 0 auto; text-align: right; }
+/* what a question about the columns points at on the sheet: the columns lit, the rows being selected, the sets made, the rows left out */
+.gwrap.m1 .gc.rp-lit, .gwrap.m1 .gh.rp-lit { background-color: var(--nl-blue-f); }
+.gwrap.m1 .grow.rp-cur .gc, .gwrap.m1 .grow.rp-cur .gn { background-color: var(--nl-blue-f); }
+.gwrap.m1 .grow.rp-set .gn { box-shadow: inset 4px 0 0 var(--grp-c, #0072B2); font-weight: 600; }
+.gwrap.m1 .grow.rp-set.rp-set-t .gn { box-shadow: inset 4px 0 0 var(--grp-c, #0072B2), inset 0 2px 0 var(--grp-c, #0072B2); }
+.gwrap.m1 .grow.rp-set.rp-set-b .gn { box-shadow: inset 4px 0 0 var(--grp-c, #0072B2), inset 0 -2px 0 var(--grp-c, #0072B2); }
+.gwrap.m1 .grow.rp-set.rp-set-t.rp-set-b .gn { box-shadow: inset 4px 0 0 var(--grp-c, #0072B2), inset 0 2px 0 var(--grp-c, #0072B2), inset 0 -2px 0 var(--grp-c, #0072B2); }
+.gwrap.m1 .grow.rp-out .gc .v { text-decoration: line-through; color: var(--nl-grey); }
+#rpanel .rp-cq .ans[aria-disabled="true"] { opacity: .4; cursor: default; }
+#rpanel .rp-cq .answers + .row { margin-top: 1.2rem; }
+
+/* ---- job right-panel-fix (27 Nov 2026): Daniel's points on the 11 question screens and the screen review ---- */
+/* a question's sentences each on a line of its own, a gap between them, then a gap, then the answers apart
+   ("Just break it up. Have that 2 spaces down and then another gap between the answers.") */
+#rpanel .rp-cq h1 .rp-line { display: block; }
+#rpanel .rp-cq h1 .rp-line + .rp-line { margin-top: 1.1rem; }
+#rpanel .rp-cq .answers { gap: .8rem; }
+/* the read-back: a little larger ("Just make the text a little bigger, make it look a bit nicer") */
+#rpanel .rp-cq[data-card="C17"], #rpanel .rp-cq[data-card="C17"] * { font-size: 1.2rem; }
+/* how to point at the sheet is a tip: grey, at the very bottom of the panel ("put that at the very, very bottom of the right column, because that's a tip") */
+#rpanel .rp-tip { flex: none; margin: .8rem 0 0; font-size: 1rem; line-height: 1.35; font-weight: 400; color: var(--nl-grey); }
+#rpanel .rp-tip[hidden] { display: none; }
+/* what is chosen, in words (never colour alone), and the sets made, each with its way back */
+#rpanel .rp-cq .rp-count { margin: .9rem 0 0; color: var(--nl-ink); }
+#rpanel .rp-cq .rp-count:empty { display: none; }
+#rpanel .rp-cq .rp-items { display: flex; flex-direction: column; gap: .5rem; margin: 0 0 .9rem; }
+#rpanel .rp-cq .rp-items:empty { display: none; }
+#rpanel .rp-cq .answers + .rp-items { margin-top: 1.2rem; }
+#rpanel .rp-cq .rp-item { display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
+#rpanel .rp-cq .rp-item span { overflow-wrap: anywhere; }
+#rpanel .rp-cq .btn.small { flex: none; height: 2.3rem; padding: 0 .7rem; color: var(--nl-blue); }
+#rpanel .rp-cq .rp-count + .answers, #rpanel .rp-cq .rp-items + .answers { margin-top: 1.2rem; }
+#rpanel .rp-cq .rp-lab { display: block; margin: 1.3rem 0 .4rem; }
+/* an answer of several that can hold at once: its box and its tick are drawn, so it is not told by colour alone */
+#rpanel .rp-cq .ans.chk { padding-left: 3rem; }
+#rpanel .rp-cq .ans.chk::before { content: ''; position: absolute; left: 1rem; top: 50%; width: 1.25rem; height: 1.25rem; margin-top: -.7rem; border: 1.5px solid var(--nl-ink); border-radius: .2rem; background: var(--nl-card); }
+#rpanel .rp-cq .ans.chk.on::after { content: ''; position: absolute; left: 1.42rem; top: 50%; width: .4rem; height: .8rem; margin-top: -.62rem; border: solid var(--nl-blue); border-width: 0 .18rem .18rem 0; transform: rotate(45deg); }
+/* on the sheet: a chosen column has a tick and a border; a chosen row a tick beside its number; a set its number; a
+   flagged row a flag; a row removed from the analysis a cross and its values struck through */
+.gwrap.m1 .gh.rp-lit { box-shadow: inset 0 0 0 2px var(--nl-blue); }
+.gwrap.m1 .gh.rp-lit::before { content: '\2713'; position: absolute; top: .05rem; right: .3rem; font-size: .9375rem; font-weight: 600; line-height: 1.1rem; color: var(--nl-blue); }
+.gwrap.m1.tlm .gn[data-tag] { gap: .2rem; }
+.gwrap.m1.tlm .gn[data-tag]::after { content: attr(data-tag); font-weight: 600; color: var(--nl-blue); }
+.gwrap.m1 .grow.rp-cur .gn { box-shadow: inset 0 0 0 2px var(--nl-blue); }
+.gwrap.m1 .grow.rp-set .gn[data-tag]::after { color: #00694d; }
+.gwrap.m1 .grow.rp-flag .gn[data-tag]::after, .gwrap.m1 .grow.rp-out .gn[data-tag]::after { color: var(--nl-ink); }
+/* the panel's left edge: dragged, or moved with the arrow keys, to make the panel wider or narrower */
+#rpanel .rp-size { position: absolute; left: -.85rem; top: 0; bottom: 0; width: .7rem; cursor: col-resize; touch-action: none; border-radius: 6px; }
+#rpanel .rp-size::before { content: ''; position: absolute; left: .25rem; top: 50%; width: .2rem; height: 2.6rem; margin-top: -1.3rem; border-radius: .1rem; background: var(--nl-head); }
+#rpanel .rp-size:hover::before, #rpanel .rp-size:focus-visible::before { background: var(--nl-blue); }
+#rpanel .rp-size:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: -1px; }
+/* the left project list hidden or shown: a small button on the sheet's left edge */
+#data > .rp-rail { display: none; }
+body.nlook.ondata #data > .rp-rail { display: none; }   /* no left list to fold since the top bar (8 Dec 2026) */
+/* the field chooser is a list of eight: a size at which all eight fit without scrolling */
+#rpanel .rp-q #qf-pack, #rpanel .rp-q #qf-pack * { font-size: 1.0625rem; }
+/* a narrow panel: Undo and Redo go under the switch rather than off the panel's side */
+#rpanel .rp-top { flex-wrap: wrap; row-gap: .4rem; }
+#rpanel .rp-sw { flex-wrap: wrap; }
+#rpanel .rp-swb { padding: 0 .9rem; }
+#rpanel .rp-ur { padding: 0 .55rem; }
+/* why no test is offered, above the question */
+#rpanel .rp-note { margin: 0; padding: .7rem 1rem; border-left: 3px solid var(--nl-blue); border-radius: .2rem; background: var(--nl-blue-f); color: var(--nl-ink); font-size: 1.2rem; line-height: 1.35; }
+#rpanel .rp-note[hidden] { display: none; }
+/* an empty cell the question is about: a frame and a question mark on the sheet; a tick once it is chosen */
+.gwrap.m1 .gc.rp-blank { box-shadow: inset 0 0 0 2px var(--nl-blue); cursor: pointer; }
+.gwrap.m1 .gc.rp-blank::after { content: '?'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-weight: 600; color: var(--nl-blue); }
+.gwrap.m1 .gc.rp-blank.rp-picked::after { content: '\2713'; }
+/* the switch, Undo and Redo on one line at the width the panel opens with */
+#rpanel .rp-swb { padding: 0 .7rem; }
+#rpanel .rp-ur { padding: 0 .4rem; gap: .25rem; }
+#rpanel .rp-sw { gap: .3rem; flex-wrap: nowrap; margin-right: 0; }
+#rpanel .rp-top { gap: .3rem; }
+#rpanel .rp-swb { padding: 0 .45rem; }
+#rpanel .rp-ur { padding: 0 .35rem; gap: .2rem; }
+#rpanel { padding-left: 1.25rem; padding-right: 1.25rem; }
+/* review 2: a button that cannot be pressed yet is still readable (its words at least 3:1 on its ground), never faded as a whole */
+#rpanel .rp-q .btn:disabled { opacity: 1; color: #5a6675; background: var(--nl-card); border-color: var(--nl-line); cursor: default; }
+#rpanel .rp-q .btn.primary:disabled { background: #e3e8ee; border-color: #b9c2cc; color: #4d5967; }
+/* targets of at least 24 px, whatever the page's size; the tip never under 13 px */
+#rpanel .rp-size { width: max(1.45rem, 24px); left: calc(-1 * max(1.2rem, 20px)); }
+#rpanel .rp-size::before { left: calc(50% - .1rem); }
+body.nlook.ondata #data > .rp-rail { width: max(1.45rem, 24px); height: max(1.9rem, 24px); left: 0; }
+#rpanel .rp-tip { font-size: max(1rem, 13px); }
+#rpanel .rp-q .btn[hidden] { display: none; }
+/* new data: which row holds the column names (panel.js drawArrive) */
+#rpanel .rp-cq .ans[role="radio"] { display: flex; align-items: baseline; justify-content: space-between; gap: .8rem; }
+#rpanel .rp-cq .ans .rp-raw { overflow-wrap: anywhere; }
+#rpanel .rp-cq .ans .rp-out { flex: none; font-size: .875rem; }
+#rpanel .rp-cq .row.rp-stick { position: sticky; bottom: 0; z-index: 1; padding: .6rem 0 .2rem; background: var(--nl-card); }
+#rail h2 .mk { display: none; }   /* the experiment marker shows on the dashboard; the top bar keeps the name only (8 Dec 2026) */
+/* polish review (5 Dec 2026): a card's Back, Leave and Next at the panel's normal button size (as Choose test, Undo), so the row is not
+   oversized; the question and its answers keep Daniel's 27 Nov size */
+#rpanel .rp-cq .row .btn, #rpanel .rp-cq .row .btn * { font-size: 1.0625rem; line-height: 1.2; }
+#rpanel .rp-cq .row .btn { height: 2.75rem; }
+/* and always in view: the row stays at the foot of the card while its list scrolls (as Confirm, .rp-stick) */
+#rpanel .rp-cq > .row, #rpanel .rp-cq .fade > .row { position: sticky; bottom: 0; z-index: 1; padding: .6rem 0 .2rem; background: var(--nl-card); }
+/* the summary of what the design or the sheet already said (8 Dec 2026, TASK 1): one line closed, a short list open, a small Change on each */
+#rpanel .rp-sum { margin: .85rem 0 0; font-size: .875rem; line-height: 1.35; border-top: 1px solid var(--nl-line); padding: .6rem .1rem 0 .2rem; }
+#rpanel .rp-sum[hidden] { display: none; }
+#rpanel .rp-sum summary { cursor: pointer; font-weight: 600; }
+#rpanel .rp-sum summary:focus-visible, #rpanel .rp-sum .rp-chg:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+#rpanel .rp-sum ul { list-style: none; margin: .4rem 0 0; padding: 0; display: flex; flex-direction: column; gap: .35rem; }
+#rpanel .rp-sum li { display: grid; grid-template-columns: 1fr auto; column-gap: .5rem; }
+#rpanel .rp-sum .rp-sq { grid-column: 1; overflow-wrap: anywhere; }
+#rpanel .rp-sum .rp-sa { grid-column: 1; font-weight: 600; overflow-wrap: anywhere; }
+#rpanel .rp-sum .rp-chg { grid-column: 2; grid-row: 1 / span 2; align-self: center; background: none; border: 0; padding: .25rem .4rem; min-height: 24px; color: var(--nl-blue); text-decoration: underline; cursor: pointer; font: inherit; }
+/* dockable panel: user can place the side panel on the left or right (9 Dec 2026) */
+/* Undo, Redo and the dock button stay together on one row; at the width the panel opens with, on the switch's row (10 Dec 2026) */
+#rpanel .rp-acts { display: flex; flex-wrap: nowrap; align-items: center; gap: .3rem; margin-left: auto; }
+#rpanel .rp-side { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.9rem; height: 2.75rem; padding: 0; border: 1px solid var(--nl-line); border-radius: 6px; background: var(--nl-card); color: var(--nl-ink); cursor: pointer; }
+#rpanel .rp-side:hover { background: var(--nl-soft); }
+#rpanel .rp-side:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+#rpanel .rp-side .i { width: 1.2rem; height: 1.2rem; }
+/* Recognizable desktop dropdown menus: crisp border, aligned icon gutter, right-aligned keyboard shortcuts */
+.popmenu { min-width: 230px; padding: 5px 0; background: var(--nl-card); border: 1px solid var(--nl-line); border-radius: 6px; box-shadow: 0 8px 24px -6px rgba(15, 23, 42, .32), 0 2px 6px rgba(15, 23, 42, .14); color: var(--nl-ink); }
+.popmenu button { display: flex; align-items: center; gap: 9px; width: 100%; min-height: 29px; padding: 4px 12px 4px 10px; border: 0; border-radius: 0; background: transparent; color: var(--nl-ink); font-size: .85rem; line-height: 1.25; text-align: left; cursor: pointer; }
+.popmenu button:hover, .popmenu button:focus-visible { background: var(--nl-blue-f); color: var(--nl-ink); outline: none; }
+.popmenu .pm-i { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; color: var(--nl-grey); }
+.popmenu .pm-i svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.popmenu button:hover .pm-i, .popmenu button:focus-visible .pm-i { color: var(--nl-blue); }
+.popmenu .pm-t { flex: 1; white-space: nowrap; }
+.popmenu .pm-k { flex: none; margin-left: 18px; font-size: .76rem; color: var(--nl-grey); font-variant-numeric: tabular-nums; }
+.popmenu .pm-hr { border: 0; border-top: 1px solid var(--nl-hair); margin: 4px 0; }
+#rpanel .rp-side { height: 2.05rem; width: 1.85rem; }
+#rpanel .rp-cq .row .btn, #rpanel .rp-cq .row .btn * { font-size: .88rem; line-height: 1.2; }
+#rpanel .rp-cq .row .btn { height: 2.2rem; }
+#rpanel .rp-cq[data-card="C17"], #rpanel .rp-cq[data-card="C17"] * { font-size: .95rem; }
+#rpanel .rp-tip { font-size: .82rem; }
+body.nlook.ondata.rp-left #data { grid-template-columns: var(--rp-w, 23.5rem) minmax(0, 1fr); }
+body.nlook.ondata.rp-left #data > .gtools,
+body.nlook.ondata.rp-left #data > .glbar,
+body.nlook.ondata.rp-left #data > .gwrap,
+body.nlook.ondata.rp-left #data > .glfoot { grid-column: 2; }
+body.nlook.ondata.rp-left #data > #rpanel,
+body.nlook.ondata.rp-left #data > #qpane { grid-column: 1; }
+body.rp-left #rpanel .rp-size { left: auto; right: calc(-1 * max(1.2rem, 20px)); }
+/* the dock button's window: the tile on the side the panel goes to is filled; mirrored for the right */
+.rp-side .i svg > :first-child, .qp-side .i svg > :first-child { fill: currentColor; }
+.rp-side.to-r .i, .qp-side.to-r .i { transform: scaleX(-1); }

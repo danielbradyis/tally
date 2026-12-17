@@ -1,0 +1,11 @@
+{"meta":{"R":"4.3.3","made":"2026-11-19"},"pairs":[
+{"id":"ratio.sesoi1.25.3g","of":[1,0],"direction":"toward","computableTo":16310.207821883818},
+{"id":"ratio.sesoi1.25.3g","of":[1,0],"direction":"apart","computableTo":1269.5010906642995},
+{"id":"ratio.sesoi1.25.3g","of":[2,0],"direction":"toward","computableTo":15059.869315041213},
+{"id":"ratio.sesoi1.25.3g","of":[2,0],"direction":"apart","computableTo":1222.2858044092691},
+{"id":"ratio.sesoi1.25.3g","of":[2,1],"direction":"toward","computableTo":1497.4208975633551},
+{"id":"ratio.sesoi1.25.3g","of":[2,1],"direction":"apart","computableTo": 7686.850094176536},
+{"id":"ratio.control.nosesoi.3g","of":[1,0],"direction":"toward","computableTo":5840.3534410029206},
+{"id":"ratio.control.nosesoi.3g","of":[1,0],"direction":"apart","computableTo": 1194.546489565837},
+{"id":"ratio.control.nosesoi.3g","of":[2,0],"direction":"toward","computableTo":4159.8833075039247},
+{"id":"ratio.control.nosesoi.3g","of":[2,0],"direction":"apart","computableTo":1687.1650576140539}]}

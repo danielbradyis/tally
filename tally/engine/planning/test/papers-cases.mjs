@@ -1,0 +1,21 @@
+// Plan-novice L2 step 2 (M1): cases for engine/planning/papers.mjs. Engine numbers: papers-engine.mjs; independent numbers: papers-ref.py (SciPy).
+export const CASES = {
+  diff_ci_95: { form: 'diff_ci', lower: 1.2, upper: 4.8, level: 0.95, n1: 12, n2: 15 },
+  diff_ci_90_unequal: { form: 'diff_ci', lower: -0.5, upper: 3.5, level: 0.9, n1: 30, n2: 8 },
+  pooled_equal: { form: 'pooled', groups: [{ n: 10, sd: 2.0 }, { n: 14, sd: 2.6 }, { n: 8, sd: 1.7 }] },
+  pooled_2x: { form: 'pooled', groups: [{ n: 10, sd: 1.0 }, { n: 12, sd: 2.5 }] },
+  paired_r_given: { form: 'paired_r', sd1: 4, sd2: 5, r: 0.7 },
+  paired_r_unknown: { form: 'paired_r', sd1: 4, sd2: 5 },
+  paired_t: { form: 'paired_t', meanDiff: 2.4, n: 14, t: 3.1 },
+  se_browne: { form: 'se', mean: 10, se: 1.5, n: 12 },
+  ci_browne: { form: 'ci', lower: 8, upper: 12, mean: 10, n: 20 },
+  median_iqr: { form: 'median_iqr', q1: 8, median: 10, q3: 13, n: 30 },
+  wells_counted: { form: 'se', mean: 10, se: 1.5, n: 36, counted: 'wells', unitsN: 12 },
+  wells_no_unit_n: { form: 'se', mean: 10, se: 1.5, n: 36, counted: 'wells' },
+  pct: { form: 'pct', percent: 35, n: 60 },
+  rate: { form: 'rate', count: 42, units: 7, time: 3 },
+  surv_median: { form: 'survival_median', median: 12, at: 24 },
+  surv_share: { form: 'survival_share', share: 0.4, at: 30 },
+  asym_ci: { form: 'diff_ci', lower: 0.2, upper: 4.8, estimate: 1.0, n1: 10, n2: 10 },
+  log_ci: { form: 'diff_ci', lower: 0.5, upper: 2.0, scale: 'log', n1: 10, n2: 10 },
+};

@@ -1,0 +1,9 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"22.12","name":"Multi-vari"},
+ "cases": [
+  {"id":"cases.multivari","method":"cases.multivari","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/multivari"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/multivari"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":48},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"grand","value":5.74583333333333,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"family_spread.0","value":0.891666666666667,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"family_max.1","value":0.399999999999999,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]}
+ ]}

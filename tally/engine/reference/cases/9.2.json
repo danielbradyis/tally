@@ -1,0 +1,42 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"9.2","name":"Random effects, Hausman"},
+ "cases": [
+  {"id":"C9.2.re.1","method":"randomEffectsPanel; Balanced panel, 20 units x 5 periods, two regressors. Random effects by feasible GLS with the Swamy-Arora (1972) variance components: sigma2.idiosyncratic = within RSS / (N(T - 1) - K); sigma_1^2 = T x (RSS of the regression on unit means) / (N - K - 1); sigma2.unit = (sigma_1^2 - sigma2.idiosyncratic) / T; theta = 1 - sqrt(sigma2.idiosyncratic / sigma_1^2); then least squares on y - theta ybar_i and x - theta xbar_i, with standard errors from that regression (NT - K - 1 df). Fixed effects = the within estimator. Hausman: (b_FE - b_RE)' (V_FE - V_RE)^-1 (b_FE - b_RE) on K = 2 df, slopes only. R: plm (model = 'random', random.method = 'swar'; model = 'within') and phtest. Worst agreement with R: 3.9e-13 relative (hausman.chi2).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step2.json","at":"/cases/24/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels, patsy","version":"SciPy 1.18.1, NumPy 2.5.5, statsmodels 0.15.0, patsy 1.0.3","call":"NumPy and SciPy (NumPy 2.5.5, SciPy 1.18.1, statsmodels 0.15.0, patsy 1.0.3)","storedIn":"docs/research/2026-11-16 R reference values/refs-step2.json","at":"/cases/24"},"test":{"file":"engine/mixed/test/hausman.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"re.coef.b0","value":0.5859196689862384,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.coef.x1","value":0.7853543592019144,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.coef.x2","value":-0.4486111673645715,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.se.b0","value":0.2627411303776689,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.se.x1","value":0.06359403669111997,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.se.x2","value":0.0620579525016848,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"fe.coef.x1","value":0.7811371501584277,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"fe.coef.x2","value":-0.45084915575628787,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"fe.se.x1","value":0.06435348213396275,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"fe.se.x2","value":0.06271562835935555,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"sigma2.idiosyncratic","value":0.35418016952558606,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"sigma2.unit","value":1.0137928320338756,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"theta","value":0.7444437307950384,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"hausman.chi2","value":0.2894849866512277,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"hausman.p","value":0.8652450708068509,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"checks.0.values.re.se.x1","value":0.06359403669112,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"fe.coef.x1 (2)","value":0.7811371501584277,"tolerance":{"rel":1e-7,"abs":1e-12}}
+   ]},
+  {"id":"C9.2.hausmannegative.1","method":"randomEffectsPanel; Balanced panel, 20 units x 5 periods, two regressors. Random effects by feasible GLS with the Swamy-Arora (1972) variance components: sigma2.idiosyncratic = within RSS / (N(T - 1) - K); sigma_1^2 = T x (RSS of the regression on unit means) / (N - K - 1); sigma2.unit = (sigma_1^2 - sigma2.idiosyncratic) / T; theta = 1 - sqrt(sigma2.idiosyncratic / sigma_1^2); then least squares on y - theta ybar_i and x - theta xbar_i, with standard errors from that regression (NT - K - 1 df). Fixed effects = the within estimator. Hausman: (b_FE - b_RE)' (V_FE - V_RE)^-1 (b_FE - b_RE) on K = 2 df, slopes only. R: plm (model = 'random', random.method = 'swar'; model = 'within') and phtest. In this data set the regressor x1 is tied more strongly to the unit effects, and V_FE - V_RE is not positive definite: the quadratic form is negative (hausman.quadraticForm), a known small-sample failure of the test. plm reports its absolute value (hausman.chi2Abs, hausman.pFromAbs); what Tally shows in this state is a design choice, not fixed here. Worst agreement with R: 1.9e-13 relative (hausman.pFromAbs).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step2.json","at":"/cases/25/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, statsmodels, patsy","version":"SciPy 1.18.1, NumPy 2.5.5, statsmodels 0.15.0, patsy 1.0.3","call":"NumPy and SciPy (NumPy 2.5.5, SciPy 1.18.1, statsmodels 0.15.0, patsy 1.0.3)","storedIn":"docs/research/2026-11-16 R reference values/refs-step2.json","at":"/cases/25"},"test":{"file":"engine/mixed/test/hausman.test.mjs","line":28},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"re.coef.b0","value":0.5882795810710034,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.coef.x1","value":0.7974032908796981,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.coef.x2","value":-0.4493666760522997,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.se.b0","value":0.24957548248058647,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.se.x1","value":0.06465390619196726,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"re.se.x2","value":0.06320940588655395,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"fe.coef.x1","value":0.7811614784386042,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"fe.coef.x2","value":-0.4508487063571982,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"fe.se.x1","value":0.0643551336684245,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"fe.se.x2","value":0.06271804066434396,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"sigma2.unit","value":0.8269847872952509,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"theta","value":0.7191059422773503,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"hausman.quadraticForm","value":-6.908510896085837,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"hausman.chi2Abs","value":6.908510896085837,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"hausman.pFromAbs","value":0.031610831502872756,"tolerance":{"rel":1e-8,"abs":1e-12}},
+    {"name":"sigma2.idiosyncratic","value":0.3541983553003745,"tolerance":{"rel":1e-8,"abs":1e-12}}
+   ]}
+ ]}

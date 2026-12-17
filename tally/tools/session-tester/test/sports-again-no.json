@@ -1,0 +1,7 @@
+{
+ "o_measures": { "tap": ["[data-opt=skill]"], "note": "A skill score, asked what kind: a time until an event." },
+ "o_kind": { "tap": ["[data-opt=time]"] },
+ "o_cross": { "tap": ["[data-opt=both]"], "note": "Each player has both programmes, one after the other." },
+ "o_again": { "tap": ["[data-opt=no]"], "note": "The event happens only once: no result (paired_time)." },
+ "__visit": ["o_kind", "o_cross", "o_again"]
+}

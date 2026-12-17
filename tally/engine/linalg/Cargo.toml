@@ -1,0 +1,22 @@
+[package]
+name = "tally-linalg"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "Tally's dense linear algebra: faer compiled to WebAssembly behind a small C interface."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+faer = { version = "0.24", default-features = false, features = ["std", "linalg"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[workspace]

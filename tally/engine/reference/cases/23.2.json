@@ -1,0 +1,100 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"23.2","name":"LOD and LOQ by one of two routes, fixed in the plan, with the convention printed"},
+ "cases": [
+  {"id":"23.2.ich.residual.low","method":"23.2.ich.residual.low","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/0/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/0"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sigma","value":3.67455148678478,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"slope","value":99.9443548387096,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lod","value":0.121327712064966,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":0.3676597335302,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"sigma (2)","value":3.67455148678478,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"slope (2)","value":99.9443548387096,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lod (2)","value":0.121327712064966,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"loq (2)","value":0.3676597335302,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"23.2.ich.blank.low","method":"23.2.ich.blank.low","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/1/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/1"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sigma","value":0.605530070819498,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"slope","value":99.9443548387096,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lod","value":0.019993617817926,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":0.0605867206603818,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"sigma (2)","value":0.605530070819498,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"slope (2)","value":99.9443548387096,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"lod (2)","value":0.019993617817926,"tolerance":{"rel":1e-9,"abs":1e-300}},
+    {"name":"loq (2)","value":0.0605867206603818,"tolerance":{"rel":1e-9,"abs":1e-300}}
+   ]},
+  {"id":"23.2.ich.intercepts.low","method":"23.2.ich.intercepts.low","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/2/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/2"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sigma","value":0.335037311355019,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"slope","value":99.9443548387096,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lod","value":0.0110623869577808,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":0.033522384720548,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"23.2.ich.residual.falling","method":"23.2.ich.residual.falling","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/3/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/3"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sigma","value":0.0423140188409962,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"slope","value":-0.405714285714286,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lod","value":0.344173885643313,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":1.0429511686161,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"23.2.ich.blank.falling","method":"23.2.ich.blank.falling","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/4/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/4"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lod","value":4.92526219575014,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":14.9250369568186,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"23.2.ich.intercepts.falling","method":"23.2.ich.intercepts.falling","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/5/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/5"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lod","value":2.72512742686652,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":8.25796189959553,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"23.2.ich.blank.low.weighted","method":"23.2.ich.blank.low.weighted","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/6/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/6"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"slope","value":100.103125,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lod","value":0.0199619066208407,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":0.0604906261237597,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"23.2.eurachem.n1.nbnone.kQ10","method":"23.2.eurachem.n1.nbnone.kQ10","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/7/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/7"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"s0","value":0.00634560215162176,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lod","value":0.0190368064548653,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":0.0634560215162176,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lodStudent","value":0.0232644107392582,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"studentMultiplier","value":3.66622586531247,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"s0 (2)","value":0.00634560215162176,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"lod (2)","value":0.0190368064548653,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]},
+  {"id":"23.2.eurachem.n3.nbnone.kQ10","method":"23.2.eurachem.n3.nbnone.kQ10","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/8/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/8"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sPrime0","value":0.00366363511040909,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lod","value":0.0109909053312273,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":0.0366363511040909,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lodStudent","value":0.0134317138028487,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"studentMultiplier","value":3.66622586531247,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"s0","value":0.00634560215162176,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"23.2.eurachem.n1.nb1.kQ10","method":"23.2.eurachem.n1.nb1.kQ10","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/9/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/9"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sPrime0","value":0.00897403662424738,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lod","value":0.0269221098727421,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":0.0897403662424738,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lodStudent","value":0.0329008451880772,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"studentMultiplier","value":3.66622586531247,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"s0","value":0.00634560215162176,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"23.2.eurachem.n2.nb2.kQ6","method":"23.2.eurachem.n2.nb2.kQ6","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/10/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/10"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"loq","value":0.0380736129097305,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lodStudent","value":0.0232644107392582,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"studentMultiplier","value":3.66622586531247,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"s0","value":0.00634560215162176,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq (2)","value":0.0380736129097305,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"lodStudent (2)","value":0.0232644107392582,"tolerance":{"rel":1e-8,"abs":1e-300}}
+   ]},
+  {"id":"23.2.eurachem.n2.nb5.kQ5","method":"23.2.eurachem.n2.nb5.kQ5","data":{"storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/11/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"23.2 | Rscript tally/docs/jobs/partly-finish/f/make_refs_23.2.R | tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"jsonlite\":\"2.0.0\"}","storedIn":"docs/jobs/partly-finish/f/refs-23.2.json","at":"/cases/11"},"test":{"file":"engine/calibration/test/lod.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sPrime0","value":0.00530911166455055,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lod","value":0.0159273349936516,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"loq","value":0.0265455583227527,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"lodStudent","value":0.0194644025064074,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"studentMultiplier","value":3.66622586531247,"tolerance":{"rel":1e-8,"relFloor":1e-300}}
+   ]}
+ ]}

@@ -1,0 +1,17 @@
+[package]
+name = "oscail-format"
+version = "0.1.0"
+edition = "2021"
+description = "Read and write .oscail project files (ZIP container with a JSON manifest)"
+license = "MIT"
+publish = false
+
+# All dependencies are MIT or Apache-2.0 (permissive, compatible with Oscail's MIT licence).
+[dependencies]
+zip = { version = "2", default-features = false, features = ["deflate"] }
+# Already used by `zip`; named here so the strict read can count the packed bytes an entry uses.
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+serde = { version = "1", features = ["derive"] }
+# raw_value: an unknown value is kept as the text it was read as, never re-written (C3).
+serde_json = { version = "1", features = ["raw_value"] }
+sha2 = "0.10"

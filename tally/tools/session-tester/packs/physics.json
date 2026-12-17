@@ -1,0 +1,178 @@
+{
+  "format": 1,
+  "version": 1,
+  "id": "physics",
+  "name": "Physics experiments",
+  "field": "Physical sciences and engineering: physics",
+  "words": {
+    "falls_ill": "fails or is damaged",
+    "lost_item": "sample",
+    "subject": "sample",
+    "subjects": "samples",
+    "holder": "batch",
+    "holders": "batches",
+    "place": "laboratory",
+    "places": "laboratories",
+    "line": "Material or device model",
+    "line_examples": "silicon wafer, detector model D4",
+    "sample_eg": "a thin film or a single crystal",
+    "same_conditions": "room, apparatus and cooling",
+    "pick_bias": "the samples that look the cleanest"
+  },
+  "features": {
+    "sexes": false,
+    "sexes_apart": false,
+    "housing": "choice",
+    "social": false,
+    "origin": false,
+    "age": false,
+    "reuse": false,
+    "crossover": true,
+    "endpoint": false,
+    "consent": false,
+    "length": true
+  },
+  "measures": [
+    {
+      "id": "voltage",
+      "label": "Voltage",
+      "kind": "number",
+      "unit": "V"
+    },
+    {
+      "id": "current",
+      "label": "Current",
+      "kind": "number",
+      "unit": "mA"
+    },
+    {
+      "id": "resistance",
+      "label": "Resistance",
+      "kind": "number",
+      "unit": "ohm"
+    },
+    {
+      "id": "temperature",
+      "label": "Temperature",
+      "kind": "number",
+      "unit": "K"
+    },
+    {
+      "id": "frequency",
+      "label": "Frequency",
+      "kind": "number",
+      "unit": "Hz"
+    },
+    {
+      "id": "wavelength",
+      "label": "Wavelength",
+      "kind": "number",
+      "unit": "nm"
+    },
+    {
+      "id": "count_rate",
+      "label": "Count rate",
+      "kind": "number",
+      "unit": "counts per second"
+    },
+    {
+      "id": "decay_time",
+      "label": "Decay time",
+      "kind": "number",
+      "unit": "ms"
+    },
+    {
+      "id": "fit_quality",
+      "label": "A fit quality score",
+      "noun": "fit quality score",
+      "kind": "score"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "field",
+      "label": "A change of voltage or field strength",
+      "reach": true,
+      "usual": [
+        "The usual voltage or field",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "material",
+      "label": "A different material or preparation",
+      "usual": [
+        "The usual material and preparation",
+        "A blank sample of the same shape",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "setting",
+      "label": "A change to the apparatus or its settings",
+      "reach": true,
+      "usual": [
+        "The usual apparatus and settings",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "length_units": [
+    "minutes",
+    "hours",
+    "days",
+    "weeks"
+  ],
+  "overrides": {
+    "o_differs": {
+      "text": "Will some of the {subjects} be measured with or given something the others are not?",
+      "text_done": "Were some of the {subjects} measured with or given something the others were not?",
+      "options": {
+        "no": "No, all are measured the same"
+      }
+    },
+    "s_holders": {
+      "text": "At most, how many {holders} could be run?"
+    },
+    "s_place": {
+      "text": "How many {places} will the {holders} be run in?",
+      "options": {
+        "own": "{Given} needs a {place} of its own"
+      }
+    },
+    "s_start": {
+      "text": "Will all the {holders} start on the same day?",
+      "options": {
+        "same": "Yes, the same day",
+        "several": "No, spread over longer"
+      }
+    },
+    "o_together": {
+      "text": "Will the {subjects} be run on their own or several together in one {holder}?",
+      "text_done": "Were the {subjects} run on their own or several together in one {holder}?",
+      "options": {
+        "alone": "On their own",
+        "together": "In one {holder}"
+      }
+    },
+    "o_reach": {
+      "text": "Does {given} reach a whole {holder} together, or each {subject} separately?",
+      "options": {
+        "shared": "A whole {holder} together",
+        "each": "Each {subject} separately"
+      }
+    }
+  },
+  "default_per_holder": 4,
+  "large_n": 200,
+  "holder_diff_options": [
+    {"id": "none", "label": "Nothing"},
+    {"id": "place", "label": "Laboratory"},
+    {"id": "time", "label": "Day or time"},
+    {"id": "operator", "label": "Operator"},
+    {"id": "detector", "label": "Detector or instrument"}
+  ]
+}

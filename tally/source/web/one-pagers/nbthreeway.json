@@ -1,0 +1,479 @@
+{
+ "id": "nbthreeway",
+ "test": "Negative binomial model with all three questions and every interaction (rate ratios)",
+ "family": "counts",
+ "for": "Does a count (for example eggs, offspring or cells) differ with a treatment, and does its effect depend on two other factors (for example sex and age)?",
+ "plain": "Compares counts as rate ratios: above 1, more. It allows counts that vary more than chance alone would make them, as most biological counts do. It gives the ratios as estimates only, with no P value, because its test finds an effect too often when there is none.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "overdispersion",
+   "title": "Counts that vary more than chance",
+   "plain": "Counts from animals usually vary more between individuals than pure chance would make them; this model expects that and allows for it."
+  }
+ ],
+ "notFor": "Not for measurements or for yes or no. It gives no P value: use it to describe how big the differences are, not to show that one exists. Not for animals sharing a cage or tank that received the treatment.",
+ "example": {
+  "title": "Nights without mating by adult noise, juvenile noise and sex in field crickets",
+  "question": "Does traffic noise heard as an adult change the number of nights a cricket goes without mating, and does that depend on the noise it heard as a juvenile and on its sex?",
+  "source": "Welsh et al., Consistent traffic noise impacts few fitness-related traits in a field cricket, BMC Ecology and Evolution; Zenodo 10426209 (Dryad doi:10.5061/dryad.9w0vt4bnx). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "All 111 crickets reared silent or at 70 dBA as juveniles and kept silent or at 70 dBA as adults, with a mating trial (the 50 and 60 dBA groups left out). The count is the nights without mating before the first mating, 0 to 4 (4: did not mate in the four nights tried), so it stops at 4. Crickets were reared in shared boxes, so they are not fully independent and the P values are optimistic.",
+  "dataSha": "77296b8c885e32c3b3dbe54584304b676fe82e7292170c41848769baa51f2d6e"
+ },
+ "result": {
+  "words": "Rate ratios from the negative binomial model with Adult noise × Juvenile noise × Sex and all interactions are given as estimates only, without P values or intervals, because the likelihood-ratio tests of the model reject a true null hypothesis too often at this sample size. In each combination of juvenile noise and sex, the rate ratio for 70 dBA against silent (above 1: more) was 1.09 in juvenile noise 70 dBA and female; 4.09 in juvenile noise 70 dBA and male; 1.15 in juvenile noise silent and female; 0.84 in juvenile noise silent and male.",
+  "head": [
+   "Adult noise",
+   "Juvenile noise",
+   "Sex",
+   "n",
+   "Mean nights without mating"
+  ],
+  "rows": [
+   [
+    "silent",
+    "70 dBA",
+    "female",
+    "16",
+    "1.06"
+   ],
+   [
+    "silent",
+    "70 dBA",
+    "male",
+    "9",
+    "0.11"
+   ],
+   [
+    "silent",
+    "silent",
+    "female",
+    "15",
+    "0.87"
+   ],
+   [
+    "silent",
+    "silent",
+    "male",
+    "15",
+    "0.73"
+   ],
+   [
+    "70 dBA",
+    "70 dBA",
+    "female",
+    "13",
+    "1.15"
+   ],
+   [
+    "70 dBA",
+    "70 dBA",
+    "male",
+    "11",
+    "0.45"
+   ],
+   [
+    "70 dBA",
+    "silent",
+    "female",
+    "19",
+    "1.00"
+   ],
+   [
+    "70 dBA",
+    "silent",
+    "male",
+    "13",
+    "0.62"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "nb_three_way",
+   "scale": "log",
+   "factors": {
+    "factor": "factor",
+    "by": [
+     "B",
+     "C"
+    ]
+   },
+   "levels": {
+    "factor": [
+     "silent",
+     "70 dBA"
+    ],
+    "B": [
+     "70 dBA",
+     "silent"
+    ],
+    "C": [
+     "female",
+     "male"
+    ]
+   },
+   "cells": [
+    {
+     "levels": {
+      "factor": "silent",
+      "B": "70 dBA",
+      "C": "female"
+     },
+     "n": 16,
+     "totalCount": 17,
+     "mean": 1.0625
+    },
+    {
+     "levels": {
+      "factor": "silent",
+      "B": "70 dBA",
+      "C": "male"
+     },
+     "n": 9,
+     "totalCount": 1,
+     "mean": 0.1111111111111111
+    },
+    {
+     "levels": {
+      "factor": "silent",
+      "B": "silent",
+      "C": "female"
+     },
+     "n": 15,
+     "totalCount": 13,
+     "mean": 0.8666666666666667
+    },
+    {
+     "levels": {
+      "factor": "silent",
+      "B": "silent",
+      "C": "male"
+     },
+     "n": 15,
+     "totalCount": 11,
+     "mean": 0.7333333333333333
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "B": "70 dBA",
+      "C": "female"
+     },
+     "n": 13,
+     "totalCount": 15,
+     "mean": 1.1538461538461537
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "B": "70 dBA",
+      "C": "male"
+     },
+     "n": 11,
+     "totalCount": 5,
+     "mean": 0.45454545454545453
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "B": "silent",
+      "C": "female"
+     },
+     "n": 19,
+     "totalCount": 19,
+     "mean": 1
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "B": "silent",
+      "C": "male"
+     },
+     "n": 13,
+     "totalCount": 8,
+     "mean": 0.6153846153846154
+    }
+   ],
+   "model": {
+    "family": "negative_binomial",
+    "link": "log",
+    "offset": null,
+    "theta": 0.7571770788017502,
+    "alpha": 1.320695023656187,
+    "seTheta": 0.26608335398747246,
+    "thetaInTests": "re_estimated",
+    "pearsonRatio": 0.9639674086962773,
+    "logLik": -132.4398567886028,
+    "deviance": 96.6031361857549,
+    "dfResidual": 103,
+    "fallback": null
+   },
+   "test": null,
+   "interaction": {
+    "term": "factor:B:C",
+    "statistic": "LR",
+    "value": 1.1692990805360068,
+    "df": 1,
+    "p": null,
+    "shown": null,
+    "present": null,
+    "twoWay": null,
+    "reason": "lr_liberal_small_samples"
+   },
+   "effect": {
+    "kind": "ratio",
+    "measure": "mean_count_ratio",
+    "level": 0.95,
+    "interval": null,
+    "report": "simple_effects",
+    "at": [
+     "B",
+     "C"
+    ],
+    "reason": "interaction_test_withheld",
+    "family": {
+     "adjustment": "holm",
+     "size": 4,
+     "rule": "each_against_control",
+     "control": "silent"
+    },
+    "contrasts": [
+     {
+      "estimate": 1.0859728506787325,
+      "logEstimate": 0.082476221824238,
+      "se": 0.5564400775946792,
+      "ci": null,
+      "ciOpen": null,
+      "interval": null,
+      "waldCi": null,
+      "p": null,
+      "shown": null,
+      "pHolm": null,
+      "pHolmShown": null,
+      "reason": "lr_liberal_small_samples",
+      "resultClass": "C7"
+     },
+     {
+      "estimate": 4.090909090909087,
+      "logEstimate": 1.4087672169719483,
+      "se": 1.211118109635099,
+      "ci": null,
+      "ciOpen": null,
+      "interval": null,
+      "waldCi": null,
+      "p": null,
+      "shown": null,
+      "pHolm": null,
+      "pHolmShown": null,
+      "reason": "lr_liberal_small_samples",
+      "resultClass": "C7"
+     },
+     {
+      "estimate": 1.1538461538461546,
+      "logEstimate": 0.143100843640674,
+      "se": 0.5358276357036978,
+      "ci": null,
+      "ciOpen": null,
+      "interval": null,
+      "waldCi": null,
+      "p": null,
+      "shown": null,
+      "pHolm": null,
+      "pHolmShown": null,
+      "reason": "lr_liberal_small_samples",
+      "resultClass": "C7"
+     },
+     {
+      "estimate": 0.8391608391608394,
+      "logEstimate": -0.17535288747786107,
+      "se": 0.6368259972049928,
+      "ci": null,
+      "ciOpen": null,
+      "interval": null,
+      "waldCi": null,
+      "p": null,
+      "shown": null,
+      "pHolm": null,
+      "pHolmShown": null,
+      "reason": "lr_liberal_small_samples",
+      "resultClass": "C7"
+     }
+    ]
+   },
+   "cautions": [
+    {
+     "id": "three_way_interaction_low_power",
+     "on": "interaction_test",
+     "smallestCell": 9
+    },
+    {
+     "id": "lr_liberal_small_samples",
+     "on": "interaction_test"
+    },
+    {
+     "id": "lr_liberal_small_samples",
+     "on": "effect"
+    }
+   ],
+   "checks": [
+    {
+     "id": "overdispersion",
+     "method": "pearson_chi_squared_over_df",
+     "on": "poisson_fit",
+     "statistic": "ratio",
+     "value": 1.9444877319520404,
+     "outcome": "shown",
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_cell",
+     "statistic": "smallest_n",
+     "value": 9,
+     "outcome": "unequal_cells",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "total": 111,
+    "byCell": [
+     16,
+     9,
+     15,
+     15,
+     13,
+     11,
+     19,
+     13
+    ],
+    "totalCount": 89
+   },
+   "sensitivity": {
+    "id": "type_2",
+    "basis": "catalogue_3_4",
+    "result": null,
+    "reason": "lr_liberal_small_samples"
+   },
+   "sensitivityFamily": {
+    "id": "quasi_poisson",
+    "basis": "ta_g11_1",
+    "result": null,
+    "reason": "lr_liberal_small_samples"
+   },
+   "testReason": "lr_liberal_small_samples",
+   "unadjusted": {
+    "basis": "information",
+    "reference": "chi_squared",
+    "anticonservative": true,
+    "reason": "lr_liberal_small_samples",
+    "test": {
+     "type": 3,
+     "coding": "sum_to_zero",
+     "statistic": "LR",
+     "method": "likelihood_ratio",
+     "rows": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "alpha": 0.05
+    },
+    "interaction": {
+     "term": "factor:B:C",
+     "statistic": "LR",
+     "value": 1.1692990805360068,
+     "df": 1,
+     "p": 0.2795453073885321,
+     "shown": "0.28",
+     "belowFloor": false,
+     "present": false,
+     "twoWay": {
+      "factor:B": false,
+      "factor:C": false,
+      "B:C": false
+     },
+     "thetaHeld": {
+      "statistic": "LR",
+      "value": 1.1751654157864664,
+      "df": 1,
+      "p": 0.27834242303808315,
+      "shown": "0.28",
+      "belowFloor": false,
+      "basis": "information",
+      "sameVerdict": true
+     }
+    },
+    "effect": {
+     "kind": "ratio",
+     "measure": "mean_count_ratio",
+     "level": 0.95,
+     "interval": "profile",
+     "report": "main_effect",
+     "at": [],
+     "reason": "no_interaction",
+     "family": {
+      "adjustment": "holm",
+      "size": 1,
+      "rule": "each_against_control",
+      "control": "silent"
+     },
+     "contrasts": [
+      null
+     ]
+    },
+    "cautions": [
+     {
+      "id": "three_way_interaction_low_power",
+      "on": "interaction_test",
+      "smallestCell": 9
+     },
+     {
+      "id": "lr_liberal_small_samples",
+      "on": "interaction_test"
+     }
+    ],
+    "sensitivity": {
+     "id": "type_2",
+     "basis": "catalogue_3_4",
+     "result": {
+      "type": 2
+     },
+     "sameClass": true
+    },
+    "sensitivityFamily": {
+     "id": "quasi_poisson",
+     "basis": "ta_g11_1",
+     "result": {
+      "dispersion": 1.9444877319520404,
+      "df": 103
+     },
+     "sameClass": true
+    }
+   },
+   "units": {
+    "stated": true,
+    "n": 111,
+    "rows": 111
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "Nights without mating was analysed with a negative binomial model (log link, dispersion by maximum likelihood) with adult noise, juvenile noise, sex and every interaction; rate ratios of adult noise in each combination of the other factors are given as estimates, without intervals or Holm-adjusted P values, because the model's likelihood-ratio test finds an effect too often when there is none.",
+  "results": "Rate ratios from the negative binomial model with Adult noise × Juvenile noise × Sex and all interactions are given as estimates only, without P values or intervals, because the likelihood-ratio tests of the model reject a true null hypothesis too often at this sample size. In each combination of juvenile noise and sex, the rate ratio for 70 dBA against silent (above 1: more) was 1.09 in juvenile noise 70 dBA and female; 4.09 in juvenile noise 70 dBA and male; 1.15 in juvenile noise silent and female; 0.84 in juvenile noise silent and male."
+ },
+ "figure": {
+  "file": "nbthreeway.svg",
+  "legend": "Nights without mating by adult noise within each level of juvenile noise; sex in colour (key). Dots are single crickets; the tick beside them is the mean (n = 9 to 19 crickets per group).",
+  "svgSha": "bc1f6dc5811ef5e20cba3ddf1fed6b49200c57d26e6dac7098ac8129e2595aa4"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

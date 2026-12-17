@@ -1,0 +1,57 @@
+{
+ "format": "tally-reference-refusals/1",
+ "statistic": {
+  "id": "12.1",
+  "name": "Kaplan-Meier"
+ },
+ "refusals": [
+  {
+   "id": "q88e.km.missing-time",
+   "method": "Kaplan-Meier: a missing time",
+   "data": {
+    "time": [
+     0.1,
+     null,
+     0.5
+    ],
+    "event": [
+     1,
+     1,
+     0
+    ]
+   },
+   "source": {
+    "tool": "R, survival",
+    "version": "survival 3.5.8, R version 4.3.3 (2024-02-29)",
+    "call": "see note",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q88-survival-ties.R",
+    "says": "Expected outcome: refusal. Tally throws a TypeError (km: time must be a finite number in every row); the caller drops the row and says so. R (survival 3.5.8, R version 4.3.3 (2024-02-29)) drops it silently and analyses 2 rows. No number is compared."
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "survival",
+    "args": [
+     "km",
+     {
+      "time": [
+       0.1,
+       null,
+       0.5
+      ],
+      "event": [
+       1,
+       1,
+       0
+      ]
+     }
+    ],
+    "throws": "time must be a finite number in every row"
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  }
+ ]
+}

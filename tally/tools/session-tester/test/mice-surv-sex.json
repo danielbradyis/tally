@@ -1,0 +1,6 @@
+{
+ "o_measures": { "tap": ["[data-opt=surv]"], "note": "Time until an event." },
+ "o_reach": { "tap": ["[data-opt=each]"], "note": "Each mouse gets its own dose, so the mouse is the unit." },
+ "q_sex": { "tap": ["[data-opt=allow]"], "note": "Sex taken into account with a time until: the stratified log-rank test (C64)." },
+ "__visit": ["q_sex"]
+}

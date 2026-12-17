@@ -1,0 +1,232 @@
+{
+ "id": "kruskal",
+ "test": "Kruskal-Wallis test",
+ "family": "nonparametric",
+ "for": "Do values in some groups tend to be larger than in others? Followed by pairwise Mann-Whitney tests with Holm's correction.",
+ "plain": "The many-group version of Mann-Whitney: lines every value up from smallest to largest and asks whether some groups sit further along the queue than others.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "ordered",
+   "title": "Values that can be put in order",
+   "plain": "You can say which of two values is larger, even if the gaps between values are not equal (scores, ratings, counts, measurements)."
+  },
+  {
+   "id": "same-shape",
+   "title": "Similar shapes, if you want to compare medians",
+   "plain": "The test tells you whether one group tends to have larger values. To describe that as 'a difference in medians', the groups must have similar shapes."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not for the same units measured more than once (use Friedman's test). It says that some group differs, not which; the pairs are compared afterwards.",
+ "example": {
+  "title": "Reading scores by class size",
+  "question": "Do kindergarten classes of different types differ in reading score? Pupils in one class are not independent, so the class is the unit.",
+  "source": "Achilles et al., Tennessee STAR project, Harvard Dataverse doi:10.7910/DVN/SIWH9F (2008); Finn and Achilles, Am Educ Res J 27:557 (1990). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Kindergarten, 1985. One value per class: the mean reading scaled score of its pupils. The first 15 classes of each type in teacher-code order (45 classes). Classes were assigned within 79 schools and the analysis ignores school, so classes of one school are not independent. Types: small; regular; aide is a regular class with a full-time aide.",
+  "dataSha": "277a04857f8d1d84f3c9211acf0e754569465b9ac8d7c83dd088af70dc081757"
+ },
+ "result": {
+  "words": "Reading score did not differ significantly among the 3 class types (Kruskal-Wallis H(2) = 1.26, P = 0.53). No pair differed significantly in Dunn's tests (small and regular, Holm-adjusted P = 0.92; small and aide, Holm-adjusted P = 0.92; regular and aide, Holm-adjusted P = 0.92).",
+  "head": [
+   "Class type",
+   "Classes",
+   "Reading score (scaled score), median"
+  ],
+  "rows": [
+   [
+    "small",
+    "15",
+    "429.5"
+   ],
+   [
+    "regular",
+    "15",
+    "430.8"
+   ],
+   [
+    "aide",
+    "15",
+    "429.3"
+   ],
+   [
+    "Dunn's test, pair of class types",
+    "P"
+   ],
+   [
+    "small and regular",
+    "0.9206"
+   ],
+   [
+    "regular and aide",
+    "0.9206"
+   ],
+   [
+    "small and aide",
+    "0.9206"
+   ],
+   [
+    "Pair of class types",
+    "Reading score (scaled score), typical difference (95% CI)"
+   ],
+   [
+    "regular against small",
+    "−0.3 (−20.9 to 10.4)"
+   ],
+   [
+    "aide against regular",
+    "−4.0 (−17.0 to 6.2)"
+   ],
+   [
+    "aide against small",
+    "−5.4 (−23.8 to 5.3)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "kruskal",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "small",
+     "n": 15,
+     "median": 429.5,
+     "meanRank": 24.8
+    },
+    {
+     "name": "regular",
+     "n": 15,
+     "median": 430.8,
+     "meanRank": 24.3
+    },
+    {
+     "name": "aide",
+     "n": 15,
+     "median": 429.3,
+     "meanRank": 19.9
+    }
+   ],
+   "effect": {
+    "kind": "epsilon_squared",
+    "estimate": 0.02873896429042013,
+    "ci": null,
+    "reason": "interval_not_built",
+    "method": "tomczak_tomczak_2014"
+   },
+   "test": {
+    "statistic": "H",
+    "value": 1.2645144287784857,
+    "rawH": 1.2643478260869472,
+    "df": 2,
+    "sided": "two",
+    "alpha": 0.05,
+    "ties": true,
+    "method": "chi_squared_approximation",
+    "p": 0.5313909828918847,
+    "shown": "0.53",
+    "belowFloor": false
+   },
+   "follow": {
+    "method": "dunn_joint_ranks",
+    "adjustment": "holm_monotone",
+    "family": "all_pairs",
+    "control": null,
+    "size": 3,
+    "pairs": [
+     {
+      "a": 0,
+      "b": 1,
+      "meanRankDifference": -0.5,
+      "se": 4.795515581975487,
+      "z": -0.10426407577097845,
+      "p": 0.9169597858716069,
+      "pHolm": 0.9206438319601222,
+      "pShown": "0.92",
+      "pHolmShown": "0.92",
+      "resultClass": "C0_inconclusive"
+     },
+     {
+      "a": 0,
+      "b": 2,
+      "meanRankDifference": -4.900000000000002,
+      "se": 4.795515581975487,
+      "z": -1.0217879425555891,
+      "p": 0.3068812773200407,
+      "pHolm": 0.9206438319601222,
+      "pShown": "0.31",
+      "pHolmShown": "0.92",
+      "resultClass": "C0_inconclusive"
+     },
+     {
+      "a": 1,
+      "b": 2,
+      "meanRankDifference": -4.400000000000002,
+      "se": 4.795515581975487,
+      "z": -0.9175238667846107,
+      "p": 0.35886819224978855,
+      "pHolm": 0.9206438319601222,
+      "pShown": "0.36",
+      "pHolmShown": "0.92",
+      "resultClass": "C0_inconclusive"
+     }
+    ]
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "units_per_group",
+     "value": 15,
+     "threshold": 5,
+     "outcome": "ok",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "pairwise_mann_whitney_holm",
+    "basis": "ta_g1_3",
+    "information": true,
+    "result": {
+     "pairs": [
+      null,
+      null,
+      null
+     ]
+    },
+    "sameClass": true
+   },
+   "counts": {
+    "byGroup": [
+     15,
+     15,
+     15
+    ],
+    "total": 45
+   },
+   "units": {
+    "stated": true,
+    "n": 45,
+    "rows": 45
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "Small, regular and aide were compared with the Kruskal-Wallis test (chi-square approximation, tie-corrected), followed by Dunn's test of each pair on the joint ranks with Holm's correction (α = 0.05).",
+  "results": "Reading score did not differ significantly among the 3 class types (Kruskal-Wallis H(2) = 1.26, P = 0.53). No pair differed significantly in Dunn's tests (small and regular, Holm-adjusted P = 0.92; small and aide, Holm-adjusted P = 0.92; regular and aide, Holm-adjusted P = 0.92)."
+ },
+ "figure": {
+  "file": "kruskal.svg",
+  "legend": "Reading score of classes on three class types. Each dot is one class (n = 15 classes per class type). Line in the box: median. Box: quartiles. Whiskers: the furthest values within 1.5 times the height of the box.",
+  "svgSha": "e416e4836d54a7276c251aa1af80c0bd68937da861f05f588c20c9cef6cecb54"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

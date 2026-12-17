@@ -1,0 +1,4 @@
+education 53.57
+education-places 52.79
+sports-mixed 56.1
+mice-m 81.12

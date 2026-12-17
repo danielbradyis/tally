@@ -1,0 +1,19 @@
+eachControl k=1 nLine 5 nControl 9000 d 1: 0.608449493565
+eachControl k=1 nLine 5 nControl 20000 d 1: 0.608630960346
+eachControl k=1 nLine 2 nControl 5000 d 2: 0.807126923699
+eachControl k=1 nLine 3 nControl 2000 d 1.5: 0.737262221054
+eachControl k=1 nLine 5 nControl 2e+09 d 1: 0.608779483160
+eachControl k=1 nLine 40 nControl 600000 d 0.5: 0.885357748186
+eachControl k=2 nLine 8 nControls 8,8 d 1.5,1.2: 0.573933296792
+eachControl k=2 nLine 10 nControls 30000,40000 d 1,1.2: 0.885268521620
+eachControl k=2 nLine 6 nControls 900,20000 d 1.4,1.6: 0.927550854081
+allContrasts k=1 df 50 ncp 2.5: 0.688569073327
+allContrasts k=1 df 50000 ncp 2.5: 0.705401444515
+allContrasts k=1 df 5e+08 ncp 2.5: 0.705417999458
+allContrasts k=1 df 2e+09 ncp 2.5: 0.705418000700
+allContrasts k=1 df Inf ncp 2.5: 0.705418001114
+eachControl Welch diff 1 sds 1,2 nLine 12 nControl 15: 0.364056822356
+eachControl Welch diff 1 sds 1,2 nLine 20001 nControl 30: 0.753830262221
+eachControl Welch diff 0.5 sds 1,1.5 nLine 30001 nControl 50001: 1.000000000000
+eachControl Welch diff 1 sds 2,1 nLine 8 nControl 40001: 0.232077505338
+R version 4.3.3 (2024-02-29) 

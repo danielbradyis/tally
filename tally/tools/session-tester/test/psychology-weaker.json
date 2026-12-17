@@ -1,0 +1,9 @@
+{
+ "o_measures": { "tap": ["[data-opt=total]"], "about": "A questionnaire total: a number, so the start value can be used." },
+ "o_when": { "tap": ["[data-opt=startend]"], "about": "A start value on both sides: with one site on each side as the only thing tied, the labelled weaker comparison is given (two figures, no test)." },
+ "o_cross": { "tap": ["[data-opt=one]"], "about": "Different participants on each side, so the site as the unit can be shown as a better set-up." },
+ "s_place": { "note": "test comment", "tap": ["[data-opt=own]"], "about": "Tied to one side: what is given needs a site of its own, and it cannot be moved. No test; the readings are described." },
+ "s_place_n": { "fill": { "[data-f=with]": 1, "[data-f=without]": 1 } },
+ "x_s_place": { "tap": ["[data-opt=cant]"] },
+ "__visit": ["s_place", "x_s_place", "r_number"]
+}

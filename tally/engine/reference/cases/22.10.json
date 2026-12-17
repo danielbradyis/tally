@@ -1,0 +1,157 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"22.10","name":"Tolerance intervals"},
+ "cases": [
+  {"id":"22.10.normal.k.table","method":"interval = mean +- k s (two-sided) or mean + k s / mean - k s (one-sided). Howe's k is slightly larger than exact at small n (n = 3: about 4% too large).","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/39/inputs"},"reference":{"kind":"R","tool":"R, tolerance","version":"tolerance 3.0.0, R 4.3.3","call":"own R integral (Odeh/Owen) and noncentral t; tolerance 3.0.0 K.factor as check","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/39"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"rows.0.k_two_sided_exact","value":5.78807355272204,"tolerance":{"rel":1e-8}},
+    {"name":"rows.0.k_one_sided_exact","value":4.25816493670852,"tolerance":{"rel":1e-8}},
+    {"name":"rows.0.k_two_sided_howe","value":5.85137162494682,"tolerance":{"rel":1e-8}},
+    {"name":"rows.1.k_two_sided_exact","value":9.78875240303188,"tolerance":{"rel":1e-8}},
+    {"name":"rows.1.k_one_sided_exact","value":7.65590013316685,"tolerance":{"rel":1e-8}},
+    {"name":"rows.1.k_two_sided_howe","value":9.99279924970406,"tolerance":{"rel":1e-8}},
+    {"name":"rows.2.k_two_sided_exact","value":12.6471062406063,"tolerance":{"rel":1e-8}},
+    {"name":"rows.2.k_one_sided_exact","value":10.5527301237426,"tolerance":{"rel":1e-8}},
+    {"name":"rows.2.k_two_sided_howe","value":13.1327643440905,"tolerance":{"rel":1e-8}},
+    {"name":"rows.3.k_two_sided_exact","value":28.5856951689166,"tolerance":{"rel":1e-8}},
+    {"name":"rows.3.k_one_sided_exact","value":23.8955633498683,"tolerance":{"rel":1e-8}},
+    {"name":"rows.3.k_two_sided_howe","value":29.6685390023251,"tolerance":{"rel":1e-8}},
+    {"name":"rows.4.k_two_sided_exact","value":3.4992630218658,"tolerance":{"rel":1e-8}},
+    {"name":"rows.4.k_one_sided_exact","value":2.74234820295574,"tolerance":{"rel":1e-8}},
+    {"name":"rows.4.k_two_sided_howe","value":3.49424997881717,"tolerance":{"rel":1e-8}},
+    {"name":"rows.5.k_two_sided_exact","value":5.0768745320594,"tolerance":{"rel":1e-8}},
+    {"name":"rows.5.k_one_sided_exact","value":4.20268074126019,"tolerance":{"rel":1e-8}},
+    {"name":"rows.5.k_two_sided_howe","value":5.09352589186128,"tolerance":{"rel":1e-8}},
+    {"name":"rows.6.k_two_sided_exact","value":6.59797673939655,"tolerance":{"rel":1e-8}},
+    {"name":"rows.6.k_one_sided_exact","value":5.74108451724529,"tolerance":{"rel":1e-8}},
+    {"name":"rows.6.k_two_sided_howe","value":6.69402772404526,"tolerance":{"rel":1e-8}},
+    {"name":"rows.7.k_two_sided_exact","value":10.2200903050426,"tolerance":{"rel":1e-8}},
+    {"name":"rows.7.k_one_sided_exact","value":8.93902493906885,"tolerance":{"rel":1e-8}},
+    {"name":"rows.7.k_two_sided_howe","value":10.3533153727536,"tolerance":{"rel":1e-8}},
+    {"name":"rows.8.k_two_sided_exact","value":2.5459416821513,"tolerance":{"rel":1e-8}},
+    {"name":"rows.8.k_one_sided_exact","value":2.06566832000289,"tolerance":{"rel":1e-8}},
+    {"name":"rows.8.k_two_sided_howe","value":2.53496936337565,"tolerance":{"rel":1e-8}},
+    {"name":"rows.9.k_two_sided_exact","value":3.39342947871261,"tolerance":{"rel":1e-8}},
+    {"name":"rows.9.k_one_sided_exact","value":2.91096341308103,"tolerance":{"rel":1e-8}},
+    {"name":"rows.9.k_two_sided_howe","value":3.38191349050902,"tolerance":{"rel":1e-8}},
+    {"name":"rows.10.k_two_sided_exact","value":4.43690872894854,"tolerance":{"rel":1e-8}},
+    {"name":"rows.10.k_one_sided_exact","value":3.98111784528185,"tolerance":{"rel":1e-8}},
+    {"name":"rows.10.k_two_sided_howe","value":4.44458772693456,"tolerance":{"rel":1e-8}},
+    {"name":"python.n3_P0.95_c0.95_k_one_sided_exact","value":7.655900133153338,"tolerance":{"statedIn":"engine/qc/test/tolerance.test.mjs:278"}},
+    {"name":"python.n3_P0.99_c0.95_k_one_sided_exact","value":10.552730123706517,"tolerance":{"statedIn":"engine/qc/test/tolerance.test.mjs:278"}},
+    {"name":"python.n5_P0.9_c0.9_k_one_sided_exact","value":2.7423482029512916,"tolerance":{"statedIn":"engine/qc/test/tolerance.test.mjs:278"}},
+    {"name":"python.n5_P0.99_c0.95_k_one_sided_exact","value":5.741084517227307,"tolerance":{"statedIn":"engine/qc/test/tolerance.test.mjs:278"}},
+    {"name":"python.n10_P0.95_c0.95_k_one_sided_exact","value":2.9109634130781665,"tolerance":{"statedIn":"engine/qc/test/tolerance.test.mjs:278"}},
+    {"name":"python.n20_P0.99_c0.95_k_one_sided_exact","value":3.2951569361708546,"tolerance":{"statedIn":"engine/qc/test/tolerance.test.mjs:278"}},
+    {"name":"python.n50_P0.99_c0.95_k_one_sided_exact","value":2.8624492638229597,"tolerance":{"statedIn":"engine/qc/test/tolerance.test.mjs:278"}}
+   ]},
+  {"id":"22.10.normal.n10","method":"normal data n = 10, P = .90, confidence .95","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/40/inputs"},"reference":{"kind":"R","tool":"R, tolerance","version":"tolerance 3.0.0, R 4.3.3","call":"own R integral; tolerance 3.0.0 normtol.int check","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/40"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":49},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean","value":10.222,"tolerance":{"rel":1e-8}},
+    {"name":"sd","value":0.403176277961776,"tolerance":{"rel":1e-8}},
+    {"name":"k_two_sided_exact","value":2.85631084857893,"tolerance":{"rel":1e-8}},
+    {"name":"lower_two_sided","value":9.07040322336811,"tolerance":{"rel":1e-8}},
+    {"name":"upper_two_sided","value":11.3735967766319,"tolerance":{"rel":1e-8}},
+    {"name":"k_two_sided_howe","value":2.83819127023668,"tolerance":{"rel":1e-8}},
+    {"name":"lower_howe","value":9.07770860752237,"tolerance":{"rel":1e-8}},
+    {"name":"upper_howe","value":11.3662913924776,"tolerance":{"rel":1e-8}},
+    {"name":"k_one_sided_exact","value":2.35464013183444,"tolerance":{"rel":1e-8}},
+    {"name":"upper_one_sided","value":11.1713350442924,"tolerance":{"rel":1e-8}},
+    {"name":"lower_one_sided","value":9.27266495570756,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"22.10.normal.n30","method":"normal data n = 30, P = .95, confidence .99","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/41/inputs"},"reference":{"kind":"R","tool":"R, tolerance","version":"tolerance 3.0.0, R 4.3.3","call":"own R integral; tolerance 3.0.0 normtol.int check","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/41"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":49},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean","value":99.7266666666667,"tolerance":{"rel":1e-8}},
+    {"name":"sd","value":5.01782569572157,"tolerance":{"rel":1e-8}},
+    {"name":"k_two_sided_exact","value":2.85092982047235,"tolerance":{"rel":1e-8}},
+    {"name":"lower_two_sided","value":85.4211977568016,"tolerance":{"rel":1e-8}},
+    {"name":"upper_two_sided","value":114.032135576532,"tolerance":{"rel":1e-8}},
+    {"name":"k_two_sided_howe","value":2.84159082729069,"tolerance":{"rel":1e-8}},
+    {"name":"lower_howe","value":85.4680591967607,"tolerance":{"rel":1e-8}},
+    {"name":"upper_howe","value":113.985274136573,"tolerance":{"rel":1e-8}},
+    {"name":"k_one_sided_exact","value":2.51548615490707,"tolerance":{"rel":1e-8}},
+    {"name":"upper_one_sided","value":112.348937731991,"tolerance":{"rel":1e-8}},
+    {"name":"lower_one_sided","value":87.1043956013421,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"22.10.normal.n2","method":"Computable; the builder may warn that n < 5 is of little use.","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/42/inputs"},"reference":{"kind":"R","tool":"R, tolerance","version":"tolerance 3.0.0, R 4.3.3","call":"own R integral; tolerance 3.0.0 normtol.int check","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/42"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":49},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"python.mean_sd.0","value":4.699999999999999,"tolerance":{"rel":1e-8}},
+    {"name":"sd","value":0.848528137423857,"tolerance":{"rel":1e-8}},
+    {"name":"k_two_sided_exact","value":15.5123259811268,"tolerance":{"rel":1e-8}},
+    {"name":"lower_two_sided","value":-8.46264507187723,"tolerance":{"rel":1e-8}},
+    {"name":"upper_two_sided","value":17.8626450718772,"tolerance":{"rel":1e-8}},
+    {"name":"k_two_sided_howe","value":16.0313898761728,"tolerance":{"rel":1e-8}},
+    {"name":"lower_howe","value":-8.90308539194456,"tolerance":{"rel":1e-8}},
+    {"name":"upper_howe","value":18.3030853919446,"tolerance":{"rel":1e-8}},
+    {"name":"k_one_sided_exact","value":10.2527140278737,"tolerance":{"rel":1e-8}},
+    {"name":"upper_one_sided","value":13.3997163376111,"tolerance":{"rel":1e-8}},
+    {"name":"lower_one_sided","value":-3.99971633761114,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"22.10.nonpar.nmin","method":"confidence(min, max) = 1 - n P^(n-1) + (n-1) P^n; one-sided: 1 - P^n.","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/45/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R pbeta (Wilks 1941); tolerance nptol.int as check","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/45"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":87},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"rows.0.confidence_at_n_min_two_sided","value":0.904704869924907,"tolerance":{"rel":1e-8}},
+    {"name":"rows.1.confidence_at_n_min_two_sided","value":0.950024204757384,"tolerance":{"rel":1e-8}},
+    {"name":"rows.2.confidence_at_n_min_two_sided","value":0.950202461180151,"tolerance":{"rel":1e-8}},
+    {"name":"rows.3.confidence_at_n_min_two_sided","value":0.990436850286945,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"22.10.nonpar.n100","method":"Rule: the widest-trimmed symmetric pair of order statistics [X(m+1), X(n-m)] whose confidence 1 - pbeta(P, n-2m, 2m+1) is still >= confidence (the tightest interval that meets the target). null = no interval reaches the target at this n.","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/46/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R pbeta; tolerance nptol.int as check","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/46"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":104},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"confidence_achieved_two_sided","value":0.992163512878816,"tolerance":{"rel":1e-8}},
+    {"name":"confidence_minmax","value":0.999678311946806,"tolerance":{"rel":1e-8}},
+    {"name":"confidence_achieved_one_sided","value":0.976288917336523,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"22.10.nonpar.ties","method":"Rule: the widest-trimmed symmetric pair of order statistics [X(m+1), X(n-m)] whose confidence 1 - pbeta(P, n-2m, 2m+1) is still >= confidence (the tightest interval that meets the target). null = no interval reaches the target at this n. Ties do not change the order-statistic rule; the interval may be shorter than the number of distinct values.","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/47/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R pbeta; tolerance nptol.int as check","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/47"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":104},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"confidence_achieved_two_sided","value":0.962918790672645,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"22.10.nonpar.toosmall","method":"Rule: the widest-trimmed symmetric pair of order statistics [X(m+1), X(n-m)] whose confidence 1 - pbeta(P, n-2m, 2m+1) is still >= confidence (the tightest interval that meets the target). null = no interval reaches the target at this n. Expected: no interval (null); the builder must say the sample is too small and give the confidence actually reached by (min, max).","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/48/inputs"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R pbeta; tolerance nptol.int as check","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/48"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":125},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"confidence_minmax","value":0.0861383558993166,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"22.10.onesided.n200.P0.95.g0.95","method":"22.10.onesided.n200.P0.95.g0.95","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/0/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/0"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":1.83723564412342,"tolerance":{"abs":1.83723564412342e-8}}
+   ]},
+  {"id":"22.10.onesided.n400.P0.9.g0.95","method":"22.10.onesided.n400.P0.9.g0.95","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/1/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/1"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":1.39787259965941,"tolerance":{"abs":1.39787259965941e-8}}
+   ]},
+  {"id":"22.10.onesided.n1000.P0.99.g0.99","method":"22.10.onesided.n1000.P0.99.g0.99","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/2/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/2"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":2.4745797060385,"tolerance":{"abs":2.4745797060385e-8}}
+   ]},
+  {"id":"22.10.onesided.n2000.P0.99.g0.99","method":"22.10.onesided.n2000.P0.99.g0.99","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/3/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/3"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":2.42973947591281,"tolerance":{"abs":2.4297394759128102e-8}}
+   ]},
+  {"id":"22.10.onesided.n5000.P0.99.g0.99","method":"22.10.onesided.n5000.P0.99.g0.99","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/4/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/4"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":2.39096385051008,"tolerance":{"abs":2.39096385051008e-8}}
+   ]},
+  {"id":"22.10.onesided.n2000.P0.99.g0.5","method":"22.10.onesided.n2000.P0.99.g0.5","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/5/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/5"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":2.32670969652795,"tolerance":{"abs":2.32670969652795e-8}}
+   ]},
+  {"id":"22.10.onesided.n1500.P0.999.g0.99","method":"22.10.onesided.n1500.P0.999.g0.99","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/6/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/6"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":3.2402936262826,"tolerance":{"abs":3.2402936262826e-8}}
+   ]},
+  {"id":"22.10.onesided.n5000.P0.95.g0.95","method":"22.10.onesided.n5000.P0.95.g0.95","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/7/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/7"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":1.68104536231871,"tolerance":{"abs":1.6810453623187102e-8}}
+   ]},
+  {"id":"22.10.onesided.n10000.P0.9.g0.9","method":"22.10.onesided.n10000.P0.9.g0.9","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/8/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/8"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":1.29898233767873,"tolerance":{"abs":1.29898233767873e-8}}
+   ]},
+  {"id":"22.10.onesided.n50000.P0.5.g0.95","method":"22.10.onesided.n50000.P0.5.g0.95","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/9/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/9"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":0.00735614534112004,"tolerance":{"abs":7.35614534112004e-11}}
+   ]},
+  {"id":"22.10.onesided.n100000.P0.99.g0.95","method":"22.10.onesided.n100000.P0.99.g0.95","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/10/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/10"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":2.33639620252672,"tolerance":{"abs":2.33639620252672e-8}}
+   ]},
+  {"id":"22.10.onesided.n1000000.P0.99.g0.99","method":"22.10.onesided.n1000000.P0.99.g0.99","data":{"storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/11/inputs"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"R 4.3.3","call":"base R: integrate + uniroot (own integral over S)","storedIn":"docs/jobs/batch6/refs-batch6-fix-b-tolerance.json","at":"/cases/11"},"test":{"file":"engine/qc/test/tolerance.test.mjs","line":262},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"k_one_sided","value":2.33083255123924,"tolerance":{"abs":2.3308325512392402e-8}}
+   ]}
+ ]}

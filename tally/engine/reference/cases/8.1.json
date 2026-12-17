@@ -1,0 +1,12 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"8.1","name":"Linear, multiple, polynomial"},
+ "cases": [
+  {"id":"G9.ols.nonrobust","method":"olsRobust; classical SE","data":{"storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/54/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0","storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/54"},"test":{"file":"engine/lm/test/lm.test.mjs","line":26},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"b0","value":0.6980967321017502,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"b1","value":0.5434977238702166,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"b2","value":-1.1409430257700526,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"se0","value":0.6259746392433168,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"se1","value":0.18087009498633064,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"se2","value":0.2953589617539113,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

@@ -1,0 +1,643 @@
+{
+ "made_by": "Copied unchanged: case C8.5.vif.1 of tally/docs/research/2026-11-16 R reference values/refs-step2.json and case B1.vif.1 of tally/docs/jobs/batch1/refs-batch1.json (R 4.3.3, car 3.1.2 vif; refs_batch1.R)",
+ "cases": [
+  {
+   "id": "C8.5.vif.1",
+   "template": "C8.5",
+   "fn": "collinearity",
+   "args": {
+    "columns": [
+     "x1",
+     "x2",
+     "x3",
+     "x4"
+    ],
+    "x": [
+     [
+      12.591,
+      3.318,
+      12.25,
+      2.925
+     ],
+     [
+      7.779,
+      5.943,
+      10.483,
+      1.223
+     ],
+     [
+      8.143,
+      5.398,
+      10.042,
+      2.856
+     ],
+     [
+      8.156,
+      8.366,
+      11.916,
+      3.002
+     ],
+     [
+      9.802,
+      6.178,
+      12.938,
+      0.828
+     ],
+     [
+      10.771,
+      4.506,
+      10.132,
+      1.221
+     ],
+     [
+      10.866,
+      4.964,
+      11.985,
+      0.912
+     ],
+     [
+      10.573,
+      5.155,
+      11.825,
+      3.512
+     ],
+     [
+      8.152,
+      8.816,
+      12.255,
+      1.781
+     ],
+     [
+      9.311,
+      5.498,
+      11.306,
+      1.832
+     ],
+     [
+      10.393,
+      2.221,
+      9.834,
+      2.462
+     ],
+     [
+      9.454,
+      6.129,
+      12.244,
+      1.265
+     ],
+     [
+      7.65,
+      5.023,
+      10.48,
+      1.597
+     ],
+     [
+      13.756,
+      5.45,
+      14.555,
+      2.335
+     ],
+     [
+      9.092,
+      4.269,
+      12.147,
+      2.009
+     ],
+     [
+      7.261,
+      1.968,
+      7.831,
+      1.901
+     ],
+     [
+      8.3,
+      8.633,
+      13.745,
+      2.454
+     ],
+     [
+      7.815,
+      6.07,
+      11.535,
+      1.754
+     ],
+     [
+      5.65,
+      4.833,
+      7.717,
+      0.453
+     ],
+     [
+      10.416,
+      5.296,
+      11.189,
+      0.128
+     ],
+     [
+      11.649,
+      4.017,
+      11.579,
+      3.901
+     ],
+     [
+      7.139,
+      6.043,
+      10.21,
+      1.125
+     ],
+     [
+      9.555,
+      4.594,
+      10.607,
+      2.549
+     ],
+     [
+      10.311,
+      6.369,
+      12.971,
+      3.25
+     ],
+     [
+      12.122,
+      3.504,
+      11.463,
+      2.982
+     ],
+     [
+      9.04,
+      7.161,
+      12.583,
+      1.692
+     ],
+     [
+      12.899,
+      9.166,
+      17.334,
+      2.764
+     ],
+     [
+      8.71,
+      2.916,
+      8.699,
+      3.161
+     ],
+     [
+      8.068,
+      3.706,
+      8.871,
+      2.356
+     ],
+     [
+      8.483,
+      6.861,
+      12.42,
+      1.707
+     ],
+     [
+      11.152,
+      4.012,
+      12.405,
+      2.71
+     ],
+     [
+      10.336,
+      0.993,
+      9.024,
+      1.806
+     ],
+     [
+      11.007,
+      2.654,
+      9.783,
+      2.732
+     ],
+     [
+      8.481,
+      5.403,
+      10.842,
+      3.079
+     ],
+     [
+      9.198,
+      7.913,
+      13.588,
+      0.957
+     ],
+     [
+      8.812,
+      5.004,
+      10.631,
+      0.964
+     ],
+     [
+      10.113,
+      4.227,
+      10.553,
+      3.439
+     ],
+     [
+      9.996,
+      4.966,
+      11.49,
+      1.902
+     ],
+     [
+      9.963,
+      5.5,
+      12.455,
+      1.099
+     ],
+     [
+      7.135,
+      4.01,
+      8.639,
+      2.542
+     ]
+    ],
+    "y": [
+     15.186,
+     10.075,
+     10.228,
+     10.316,
+     8.845,
+     9.213,
+     11.19,
+     12.259,
+     7.199,
+     9.226,
+     13.089,
+     10.063,
+     9.684,
+     14.192,
+     11.147,
+     10.758,
+     8.39,
+     7.003,
+     3.609,
+     8.951,
+     14.557,
+     8.571,
+     11.547,
+     13.054,
+     14.57,
+     9.105,
+     12.609,
+     10.442,
+     11.534,
+     8.91,
+     13.852,
+     12.84,
+     12.968,
+     11.172,
+     9.221,
+     9.73,
+     12.097,
+     10.461,
+     11.577,
+     9.839
+    ]
+   },
+   "expect": {
+    "vif.x1": 5.315508053280425,
+    "vif.x2": 6.766700237436043,
+    "vif.x3": 9.612424807967415,
+    "vif.x4": 1.1435747798216649,
+    "tolerance.x1": 0.18812877150714835,
+    "tolerance.x2": 0.14778251805327614,
+    "tolerance.x3": 0.10403202313438475,
+    "tolerance.x4": 0.8744509039941798,
+    "conditionIndex.0": 1.0,
+    "conditionIndex.1": 5.327499451243937,
+    "conditionIndex.2": 8.856837653965218,
+    "conditionIndex.3": 17.72638506613832,
+    "conditionIndex.4": 51.986845303264765,
+    "varianceProportion.intercept.0": 0.0009291391757216,
+    "varianceProportion.intercept.1": 0.00035883350733724104,
+    "varianceProportion.intercept.2": 0.039702227343782474,
+    "varianceProportion.intercept.3": 0.9579632112019939,
+    "varianceProportion.intercept.4": 0.0010465887711648132,
+    "varianceProportion.x1.0": 0.0002553014220282075,
+    "varianceProportion.x1.1": 0.00022864625614360336,
+    "varianceProportion.x1.2": 0.029295458671761553,
+    "varianceProportion.x1.3": 0.08779980778887515,
+    "varianceProportion.x1.4": 0.8824207858611914,
+    "varianceProportion.x2.0": 0.0006700233831385934,
+    "varianceProportion.x2.1": 0.03523636612362273,
+    "varianceProportion.x2.2": 0.09659220895253366,
+    "varianceProportion.x2.3": 0.0019061628268318617,
+    "varianceProportion.x2.4": 0.8655952387138731,
+    "varianceProportion.x3.0": 0.00011736829312942356,
+    "varianceProportion.x3.1": 0.0005382166829562775,
+    "varianceProportion.x3.2": 0.0007827803404213115,
+    "varianceProportion.x3.3": 0.01689941853723439,
+    "varianceProportion.x3.4": 0.9816622161462586,
+    "varianceProportion.x4.0": 0.005454786564334685,
+    "varianceProportion.x4.1": 0.49749620991278076,
+    "varianceProportion.x4.2": 0.4917378595499533,
+    "varianceProportion.x4.3": 2.525835683683468e-07,
+    "varianceProportion.x4.4": 0.0053108913893628795
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-10
+   },
+   "source": "statsmodels variance_inflation_factor; NumPy SVD (NumPy 2.5.5, SciPy 1.18.1, statsmodels 0.15.0, patsy 1.0.3)",
+   "data": "constructed, NumPy default_rng seed 85",
+   "note": "Four predictors, n = 40, x3 close to a linear mix of x1 and x2. vif_j = 1 / (1 - R_j^2) from regressing predictor j on the others with an intercept; tolerance = 1 / vif. Condition indices (Belsley, Kuh and Welsch 1980): the model matrix with its intercept column, each column scaled to unit length and not centred; index_k = largest singular value / singular value k (largest singular value first); varianceProportion.<term>.<k> = (v_jk^2 / d_k^2) / sum over k. The response y is stored but does not enter these values. R: car vif; base svd. The events-per-predictor part of the row is a warning and has no case. Worst agreement with R: 4.8e-12 relative (varianceProportion.x4.3).",
+   "checks": [
+    {
+     "source": "R version 4.3.3 (2024-02-29) car vif; base svd",
+     "values": {
+      "vif.x1": 5.31550805328043,
+      "vif.x2": 6.76670023743606,
+      "vif.x3": 9.61242480796743,
+      "vif.x4": 1.14357477982167,
+      "tolerance.x1": 0.188128771507148,
+      "tolerance.x2": 0.147782518053276,
+      "tolerance.x3": 0.104032023134385,
+      "tolerance.x4": 0.874450903994179,
+      "conditionIndex.0": 1,
+      "conditionIndex.1": 5.32749945124394,
+      "conditionIndex.2": 8.85683765396522,
+      "conditionIndex.3": 17.7263850661383,
+      "conditionIndex.4": 51.9868453032648,
+      "varianceProportion.intercept.0": 0.000929139175721601,
+      "varianceProportion.intercept.1": 0.000358833507337243,
+      "varianceProportion.intercept.2": 0.0397022273437826,
+      "varianceProportion.intercept.3": 0.957963211201994,
+      "varianceProportion.intercept.4": 0.00104658877116478,
+      "varianceProportion.x1.0": 0.000255301422028207,
+      "varianceProportion.x1.1": 0.000228646256143607,
+      "varianceProportion.x1.2": 0.0292954586717615,
+      "varianceProportion.x1.3": 0.0877998077888751,
+      "varianceProportion.x1.4": 0.882420785861192,
+      "varianceProportion.x2.0": 0.000670023383138592,
+      "varianceProportion.x2.1": 0.0352363661236227,
+      "varianceProportion.x2.2": 0.0965922089525334,
+      "varianceProportion.x2.3": 0.00190616282683187,
+      "varianceProportion.x2.4": 0.865595238713873,
+      "varianceProportion.x3.0": 0.000117368293129423,
+      "varianceProportion.x3.1": 0.000538216682956277,
+      "varianceProportion.x3.2": 0.000782780340421307,
+      "varianceProportion.x3.3": 0.0168994185372344,
+      "varianceProportion.x3.4": 0.981662216146259,
+      "varianceProportion.x4.0": 0.00545478656433468,
+      "varianceProportion.x4.1": 0.49749620991278,
+      "varianceProportion.x4.2": 0.491737859549954,
+      "varianceProportion.x4.3": 2.52583568369565e-07,
+      "varianceProportion.x4.4": 0.0053108913893627
+     },
+     "maxRelDiff": 4.822927337271537e-12,
+     "worstField": "varianceProportion.x4.3"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "B1.vif.1",
+   "template": "B1.vif",
+   "fn": "vifLinear",
+   "args": {
+    "columns": [
+     "x1",
+     "x2",
+     "x3",
+     "x4"
+    ],
+    "x": [
+     [
+      9.271,
+      7.625,
+      4.242,
+      3.42
+     ],
+     [
+      11.225,
+      11.535,
+      6.696,
+      7.142
+     ],
+     [
+      8.074,
+      6.812,
+      5.354,
+      4.729
+     ],
+     [
+      10.608,
+      9.794,
+      5.681,
+      4.141
+     ],
+     [
+      9.939,
+      8.643,
+      3.452,
+      3.253
+     ],
+     [
+      6.927,
+      6.36,
+      5.528,
+      4.011
+     ],
+     [
+      11.08,
+      8.231,
+      4.555,
+      5.987
+     ],
+     [
+      12.984,
+      11.5,
+      3.908,
+      5.778
+     ],
+     [
+      10.769,
+      10.559,
+      4.203,
+      3.304
+     ],
+     [
+      10.572,
+      9.372,
+      5.1,
+      4.925
+     ],
+     [
+      4.662,
+      4.418,
+      5.008,
+      4.515
+     ],
+     [
+      10.446,
+      9.305,
+      3.568,
+      4.313
+     ],
+     [
+      7.779,
+      7.054,
+      6.873,
+      5.202
+     ],
+     [
+      9.86,
+      9.355,
+      0.9,
+      3.838
+     ],
+     [
+      8.452,
+      9.081,
+      5.889,
+      5.051
+     ],
+     [
+      10.568,
+      8.472,
+      4.597,
+      3.316
+     ],
+     [
+      9.256,
+      7.808,
+      3.478,
+      3.543
+     ],
+     [
+      9.797,
+      7.763,
+      6.566,
+      4.449
+     ],
+     [
+      14.404,
+      12.436,
+      5.228,
+      5.377
+     ],
+     [
+      11.936,
+      10.345,
+      5.885,
+      4.392
+     ],
+     [
+      6.268,
+      7.411,
+      7.527,
+      4.301
+     ],
+     [
+      12.055,
+      12.403,
+      6.688,
+      6.127
+     ],
+     [
+      11.451,
+      11.431,
+      5.591,
+      3.144
+     ],
+     [
+      13.942,
+      12.425,
+      4.056,
+      4.193
+     ],
+     [
+      8.867,
+      9.007,
+      3.963,
+      4.782
+     ],
+     [
+      7.852,
+      7.155,
+      6.409,
+      5.049
+     ],
+     [
+      8.311,
+      7.002,
+      5.647,
+      5.542
+     ],
+     [
+      7.143,
+      6.348,
+      4.906,
+      3.586
+     ],
+     [
+      7.755,
+      6.746,
+      3.347,
+      3.28
+     ],
+     [
+      12.466,
+      12.033,
+      4.389,
+      3.515
+     ]
+    ],
+    "y": [
+     8.638,
+     10.775,
+     10.339,
+     8.165,
+     10.4,
+     8.308,
+     8.51,
+     8.858,
+     8.548,
+     7.833,
+     6.594,
+     8.334,
+     9.594,
+     4.727,
+     8.118,
+     8.53,
+     8.509,
+     11.772,
+     6.584,
+     9.211,
+     8.353,
+     12.484,
+     8.436,
+     9.739,
+     6.374,
+     11.925,
+     10.888,
+     8.635,
+     8.109,
+     7.204
+    ]
+   },
+   "expect": {
+    "vif.x1": 7.193261411830012,
+    "vif.x2": 6.935202779537078,
+    "vif.x3": 1.4330049463957841,
+    "vif.x4": 1.3630505526947894,
+    "handVif.x1": 7.193261411830013,
+    "handVif.x2": 6.935202779537084,
+    "handVif.x3": 1.433004946395784,
+    "handVif.x4": 1.363050552694789,
+    "r2x1": 0.8609810011415123,
+    "r2x2": 0.8558081094686104
+   },
+   "tol": {
+    "rel": 1e-08,
+    "abs": 1e-12
+   },
+   "source": "R 4.3.3, car 3.1.2 vif(lm(y ~ x1 + x2 + x3 + x4)); hand: 1/(1 - R^2_j) from base lm",
+   "data": "constructed, fixed numbers",
+   "note": "n = 30, 4 predictors; x1 and x2 highly correlated (r about 0.9). VIF_j = 1/(1 - R^2 of x_j on the other three); no GVIF scaling needed (all terms 1 df)."
+  }
+ ]
+}

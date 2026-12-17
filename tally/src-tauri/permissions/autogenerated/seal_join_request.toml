@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-seal-join-request"
+description = "Enables the seal_join_request command without any pre-configured scope."
+commands.allow = ["seal_join_request"]
+
+[[permission]]
+identifier = "deny-seal-join-request"
+description = "Denies the seal_join_request command without any pre-configured scope."
+commands.deny = ["seal_join_request"]

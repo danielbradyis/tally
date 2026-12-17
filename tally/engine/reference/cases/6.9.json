@@ -1,0 +1,176 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"6.9","name":"Cluster-trial Hedges g, Cox index"},
+ "cases": [
+  {"id":"equal_4x10","method":"equal_4x10","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/0"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/0"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma","value":0.9538461538461538,"tolerance":{"rel":1e-9}},
+    {"name":"df","value":59.443298969072245,"tolerance":{"rel":1e-9}},
+    {"name":"J","value":0.987320694720992,"tolerance":{"rel":1e-9}},
+    {"name":"d","value":0.3909873768119394,"tolerance":{"rel":1e-9}},
+    {"name":"g","value":0.3860299285011023,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.13772575747527552,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.3711142108236702,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-0.34134055886429593,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":1.1134004158665005,"tolerance":{"rel":1e-9}},
+    {"name":"designEffect","value":2.8000000000000003,"tolerance":{"rel":1e-9}},
+    {"name":"designEffect (2)","value":2.8000000000000003,"tolerance":{"rel":1e-12}}
+   ]},
+  {"id":"equal_6x25_vs_5x25","method":"equal_6x25_vs_5x25","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/1"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/1"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma","value":0.9824175824175821,"tolerance":{"rel":1e-9}},
+    {"name":"df","value":226.28425821064573,"tolerance":{"rel":1e-9}},
+    {"name":"J","value":0.9966813065961962,"tolerance":{"rel":1e-9}},
+    {"name":"d","value":-0.3171743376119203,"tolerance":{"rel":1e-9}},
+    {"name":"g","value":-0.31612173322983184,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.0497570443928888,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.22306287094200325,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-0.7533169265642643,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":0.12107346010460068,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"unequal_larvae_in_cages","method":"unequal_larvae_in_cages","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/2"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/2"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma","value":0.9671592210767471,"tolerance":{"rel":1e-9}},
+    {"name":"df","value":81.02552049963664,"tolerance":{"rel":1e-9}},
+    {"name":"J","value":0.9907102056672676,"tolerance":{"rel":1e-9}},
+    {"name":"d","value":0.6027551025422286,"tolerance":{"rel":1e-9}},
+    {"name":"g","value":0.5971556316066063,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.1059534432076012,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.32550490504384294,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-0.040822259070456,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":1.2351335222836686,"tolerance":{"rel":1e-9}},
+    {"name":"designEffect","value":2.5946464646464644,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"very_unequal","method":"very_unequal","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/3"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/3"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma","value":0.8636688453159044,"tolerance":{"rel":1e-9}},
+    {"name":"df","value":57.57666710015265,"tolerance":{"rel":1e-9}},
+    {"name":"J","value":0.9869075378315664,"tolerance":{"rel":1e-9}},
+    {"name":"d","value":0.27880135594797845,"tolerance":{"rel":1e-9}},
+    {"name":"g","value":0.27515115974272153,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.30273788151978165,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.5502162134286681,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-0.8032528022874715,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":1.3535551217729145,"tolerance":{"rel":1e-9}},
+    {"name":"designEffect","value":8.051931623931619,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"icc_zero","method":"icc_zero","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/4"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/4"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma","value":0.9999999999999998,"tolerance":{"rel":1e-9}},
+    {"name":"df","value":33.999999999999986,"tolerance":{"rel":1e-9}},
+    {"name":"J","value":0.9777501802563097,"tolerance":{"rel":1e-9}},
+    {"name":"d","value":0.5999999999999999,"tolerance":{"rel":1e-9}},
+    {"name":"g","value":0.5866501081537857,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.11128286497381759,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.3335908646438292,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-0.06717597211969561,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":1.240476188427267,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"high_icc_few_clusters","method":"high_icc_few_clusters","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/5"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/5"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma","value":0.7050847457627117,"tolerance":{"rel":1e-9}},
+    {"name":"df","value":9.950321987120525,"tolerance":{"rel":1e-9}},
+    {"name":"J","value":0.922348278481266,"tolerance":{"rel":1e-9}},
+    {"name":"d","value":0.4198466225190789,"tolerance":{"rel":1e-9}},
+    {"name":"g","value":0.38724480950664636,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.529314187350051,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.7275398183948772,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-1.0387070318661247,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":1.8131966508794173,"tolerance":{"rel":1e-9}},
+    {"name":"designEffect","value":18.399999999999988,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"one_cluster_in_an_arm","method":"one_cluster_in_an_arm","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/6"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cluster/6"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma","value":0.8561507936507936,"tolerance":{"rel":1e-9}},
+    {"name":"df","value":23.296599831086358,"tolerance":{"rel":1e-9}},
+    {"name":"J","value":0.9673979521356041,"tolerance":{"rel":1e-9}},
+    {"name":"d","value":0.4626420845672153,"tolerance":{"rel":1e-9}},
+    {"name":"g","value":0.44755900518207103,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.4151815556933696,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.6443458354745296,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-0.8153356259363782,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":1.7104536363005203,"tolerance":{"rel":1e-9}},
+    {"name":"designEffect","value":3.1611111111111088,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"raw_larvae_in_cages","method":"raw_larvae_in_cages","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/raw/values"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/raw"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"gamma","value":0.9532467532467531,"tolerance":{"rel":1e-9}},
+    {"name":"df","value":36.05755759477666,"tolerance":{"rel":1e-9}},
+    {"name":"J","value":0.9790301903003991,"tolerance":{"rel":1e-9}},
+    {"name":"d","value":1.7483922233417148,"tolerance":{"rel":1e-9}},
+    {"name":"g","value":1.711728771137977,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.21331814868352536,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.46186377719358485,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":0.8064924020749187,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":2.616965140201035,"tolerance":{"rel":1e-9}},
+    {"name":"designEffect","value":1.9818181818181824,"tolerance":{"rel":1e-9}},
+    {"name":"difference","value":2.01090909090909,"tolerance":{"rel":1e-9}},
+    {"name":"sd","value":1.1229391899129821,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"wwc","method":"wwc","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/wwc"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/wwc"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":66},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"full.se","value":0.3712291825902191,"tolerance":{"rel":1e-9}},
+    {"name":"full.df","value":59.44329896907216,"tolerance":{"rel":1e-9}},
+    {"name":"full.g","value":0.3860299285011023,"tolerance":{"rel":1e-14}}
+   ]},
+  {"id":"clusterg: rules that always hold: more ICC means a larger variance and fewer degrees of freedom; J below 1","method":"rules that always hold: more ICC means a larger variance and fewer degrees of freedom; J below 1","data":{"storedIn":"engine/results/test/clusterg.test.mjs","at":"test \"rules that always hold: more ICC means a larger variance and fewer degrees of freedom; J below 1\""},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1","call":"Cluster-trial Hedges' g and the Cox index (catalogue row 6.9), 26 November 2026, against docs/jobs/hedges-allelic/refs-clusterg.json (make_refs_clusterg.py: NumPy matrix algebra on the covariance of the individuals, not the closed formulas used by the engine; SciPy 1.18.1) and the worked examples printed in the WWC Procedures and Standards Handbook 5.0 (pages 171 to 173 and 179). Closed-form numbers: 1e-9 relative error. Printed handbook values: to their printed decimals. (opening comment of the test file)","storedIn":"engine/results/test/clusterg.test.mjs","at":"line 96"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":96},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"J(10)","value":0.9227456,"tolerance":{"rel":0.000001}}
+   ]},
+  {"id":"wwc_example_50_vs_40_percent","method":"wwc_example_50_vs_40_percent","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/0"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/0"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":158},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"d","value":0.24573642915646332,"tolerance":{"rel":1e-9}},
+    {"name":"logOddsRatio","value":0.40546510810816444,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.11019283746556474,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.3319530651546461,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-0.404879623104321,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":0.8963524814172477,"tolerance":{"rel":1e-9}},
+    {"name":"d (2)","value":0.24573642915646332,"tolerance":{"rel":1e-12}},
+    {"name":"se (2)","value":0.3319530651546461,"tolerance":{"rel":1e-12}},
+    {"name":"variance (2)","value":0.11019283746556474,"tolerance":{"rel":1e-12}}
+   ]},
+  {"id":"plain","method":"plain","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/1"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/1"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":158},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"d","value":0.580158656732008,"tolerance":{"rel":1e-9}},
+    {"name":"logOddsRatio","value":0.9572617836078131,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.054191405040044896,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.23279047454748852,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":0.12389771067494232,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":1.0364196027890735,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"negative","method":"negative","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/2"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/2"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":158},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"d","value":-1.1415557687764715,"tolerance":{"rel":1e-9}},
+    {"name":"logOddsRatio","value":-1.883567018481178,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.13548976866361237,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.3680893487505613,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-1.8629976354203752,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":-0.4201139021325677,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"zero_cell","method":"zero_cell","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/3"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/3"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":158},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"d","value":-1.6860690076965845,"tolerance":{"rel":1e-9}},
+    {"name":"logOddsRatio","value":-2.7820138626993645,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.8313067776885557,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.91176026327569,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-3.4730862862516947,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":0.10094827085852565,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"all_events_one_arm","method":"all_events_one_arm","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/4"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/4"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":158},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"d","value":2.3042261511557176,"tolerance":{"rel":1e-9}},
+    {"name":"logOddsRatio","value":3.8019731494069338,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.825077588131468,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.908337816085771,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":0.523916745831839,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":4.084535556479596,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"clustered","method":"clustered","data":{"storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/5"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3; matrix algebra on the individuals' covariance, not the closed formulas","storedIn":"docs/jobs/hedges-allelic/refs-clusterg.json","at":"/cox/5"},"test":{"file":"engine/results/test/clusterg.test.mjs","line":158},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"d","value":0.48332373010605123,"tolerance":{"rel":1e-9}},
+    {"name":"logOddsRatio","value":0.7974841546749845,"tolerance":{"rel":1e-9}},
+    {"name":"variance","value":0.09578812093333369,"tolerance":{"rel":1e-9}},
+    {"name":"se","value":0.309496560454771,"tolerance":{"rel":1e-9}},
+    {"name":"ci.0","value":-0.12327838172432337,"tolerance":{"rel":1e-9}},
+    {"name":"ci.1","value":1.089925841936426,"tolerance":{"rel":1e-9}},
+    {"name":"designEffect","value":1.5315488215488213,"tolerance":{"rel":1e-9}}
+   ]}
+ ]}

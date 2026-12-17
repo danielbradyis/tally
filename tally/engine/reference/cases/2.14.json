@@ -1,0 +1,86 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.14","name":"One-sample Z, known sigma"},
+ "cases": [
+  {"id":"z.normal_10_11.1.0.5.0.two-sided.0.95","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/16/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/16"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean","value":4.988589,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"statistic","value":-0.036084750380180865,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.9712147818430306,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":4.368793967695439,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":5.608384032304562,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.normal_10_11.2.5.0.0.greater.0.9","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/17/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/17"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":6.310121420184687,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":1.3940831867283795e-10,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":3.9754335284811244,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"mean","value":4.988589,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.normal_10_11.0.7.1.0.less.0.99","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/18/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/18"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":18.01860841470477,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":5.503548053830169,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.outliers_20_17.1.0.5.0.two-sided.0.95","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/19/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/19"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean","value":1.37123045,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"statistic","value":-16.228350776962642,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":3.178861766502172e-59,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":0.9329691797117093,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":1.8094917202882908,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.outliers_20_17.2.5.0.0.greater.0.9","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/20/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/20"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":2.4529315992141014,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.007084863993847285,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":0.6548213456927492,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"mean","value":1.37123045,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.outliers_20_17.0.7.1.0.less.0.99","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/21/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/21"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":2.3717043471938206,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.9911468737078697,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":1.7353614889967206,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.skewed_33_8.1.0.5.0.two-sided.0.95","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/22/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/22"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean","value":1.6117668787878787,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"statistic","value":-19.46391742587811,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":2.2213850615139867e-84,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":1.2705809426015564,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":1.952952814974201,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.skewed_33_8.2.5.0.0.greater.0.9","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/23/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/23"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":3.7035583227248137,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.00010629813790612402,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":1.0540431474969814,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"mean","value":1.6117668787878787,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.skewed_33_8.0.7.1.0.less.0.99","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/24/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/24"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":5.02047594324858,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.9999997422819679,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":1.895242508183264,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.fractional_g_7_13.1.0.5.0.two-sided.0.95","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/25/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/25"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean","value":-0.6204624285714286,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"statistic","value":-14.870345839182132,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":5.13474061532887e-50,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":-1.3612591831051752,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":0.12033432596231797,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.fractional_g_7_13.2.5.0.0.greater.0.9","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/26/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/26"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":-0.6566357135436709,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.7442924102796308,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":-1.831414833834466,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"mean","value":-0.6204624285714286,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"z.fractional_g_7_13.0.7.1.0.less.0.99","method":"zTest","data":{"storedIn":"engine/basictests/test/reference_means.json","at":"/cases/27/args"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"SciPy 1.18.1, statsmodels 0.15.0","storedIn":"engine/basictests/test/reference_means.json","at":"/cases/27"},"test":{"file":"engine/basictests/test/means.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":-6.124772278462526,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":4.540669697924692e-10,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":-0.004968634797840932,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]}
+ ]}

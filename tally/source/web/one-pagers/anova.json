@@ -1,0 +1,245 @@
+{
+ "id": "anova",
+ "test": "One-way ANOVA",
+ "family": "parametric",
+ "for": "Do the means of three or more independent groups differ, assuming equal spread? Followed by Tukey's comparison of every pair (Tukey-Kramer for unequal sizes).",
+ "plain": "Splits all the variation into signal (between groups) and noise (within groups) and asks whether the signal is larger than noise alone would make it. Assumes every group is equally variable.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-groups",
+   "title": "Each group roughly bell-shaped, or large",
+   "plain": "Each group's values look like they came from a bell shape. With larger groups this matters less, because averages of many values are close to bell-shaped anyway."
+  },
+  {
+   "id": "equal-spread",
+   "title": "Groups equally variable",
+   "plain": "Every group spreads out by about the same amount. Welch's versions of the tests do not need this."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not when the groups differ markedly in spread (use Welch's ANOVA), for the same units measured more than once, or for units that share a cage, class or litter and are counted as separate.",
+ "example": {
+  "title": "Reading scores by class size",
+  "question": "Do kindergarten classes of different types differ in reading score? Pupils in one class are not independent, so the class is the unit.",
+  "source": "Achilles et al., Tennessee STAR project, Harvard Dataverse doi:10.7910/DVN/SIWH9F (2008); Finn and Achilles, Am Educ Res J 27:557 (1990). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Kindergarten, 1985. One value per class: the mean reading scaled score of its pupils. The first 15 classes of each type in teacher-code order (45 classes). Classes were assigned within 79 schools and the analysis ignores school, so classes of one school are not independent. Types: small; regular; aide is a regular class with a full-time aide.",
+  "dataSha": "277a04857f8d1d84f3c9211acf0e754569465b9ac8d7c83dd088af70dc081757"
+ },
+ "result": {
+  "words": "Reading score did not differ significantly among the class types (one-way ANOVA, F(2, 42) = 1.27, P = 0.29). No pair differed significantly (mean differences: regular minus small, −2.4 scaled score, 95% CI −17.9 to 13.2, Tukey-Kramer-adjusted P = 0.93; aide minus small, −9.8 scaled score, 95% CI −25.4 to 5.8, Tukey-Kramer-adjusted P = 0.29; aide minus regular, −7.4 scaled score, 95% CI −23.0 to 8.1, Tukey-Kramer-adjusted P = 0.48). The 95% CIs and the P values are adjusted for all the pairs.",
+  "head": [
+   "Class type",
+   "Classes",
+   "Reading score (scaled score), mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "small",
+    "15",
+    "437.6 (426.7 to 448.5)"
+   ],
+   [
+    "regular",
+    "15",
+    "435.2 (423.8 to 446.7)"
+   ],
+   [
+    "aide",
+    "15",
+    "427.8 (422.1 to 433.6)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "anova",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "small",
+     "n": 15,
+     "mean": 437.6066666666666,
+     "sd": 19.72201332328445,
+     "median": 429.5
+    },
+    {
+     "name": "regular",
+     "n": 15,
+     "mean": 435.2333333333334,
+     "sd": 20.687424291330316,
+     "median": 430.8
+    },
+    {
+     "name": "aide",
+     "n": 15,
+     "mean": 427.8066666666666,
+     "sd": 10.373969254592867,
+     "median": 429.3
+    }
+   ],
+   "leftOut": [],
+   "test": {
+    "statistic": "F",
+    "value": 1.2722027240328695,
+    "df": [
+     2,
+     42
+    ],
+    "mse": 308.1821904761904,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.2907894188960796,
+    "shown": "0.29",
+    "belowFloor": false
+   },
+   "effect": {
+    "kind": "difference",
+    "level": 0.95,
+    "family": {
+     "adjustment": "tukey_kramer",
+     "size": 3,
+     "of": "all_pairs"
+    },
+    "pairs": [
+     {
+      "estimate": -2.373333333333221,
+      "se": 6.410222985993445,
+      "simultaneous": "tukey_kramer",
+      "q": 0.5236011594863136,
+      "df": 42,
+      "pUnadjusted": 0.7130628697117779,
+      "p": 0.9273564524970691,
+      "shown": "0.93",
+      "belowFloor": false,
+      "pAdjusted": 0.9273564524970691,
+      "resultClass": "C0_inconclusive"
+     },
+     {
+      "estimate": -9.800000000000011,
+      "se": 6.410222985993445,
+      "simultaneous": "tukey_kramer",
+      "q": 2.162060967541905,
+      "df": 42,
+      "pUnadjusted": 0.13380929800937763,
+      "p": 0.287979925881497,
+      "shown": "0.29",
+      "belowFloor": false,
+      "pAdjusted": 0.287979925881497,
+      "resultClass": "C0_inconclusive"
+     },
+     {
+      "estimate": -7.42666666666679,
+      "se": 6.410222985993445,
+      "simultaneous": "tukey_kramer",
+      "q": 1.6384598080555914,
+      "df": 42,
+      "pUnadjusted": 0.25317844413600243,
+      "p": 0.4841897759455895,
+      "shown": "0.48",
+      "belowFloor": false,
+      "pAdjusted": 0.4841897759455895,
+      "resultClass": "C0_inconclusive"
+     }
+    ]
+   },
+   "variance": {
+    "etaSquared": 0.05712065123491788,
+    "omegaSquared": 0.011953289162738641,
+    "omegaSquaredRaw": 0.011953289162738641,
+    "of": "population_eta_squared",
+    "ci": [
+     0,
+     0.2004275233257648
+    ],
+    "level": 0.95,
+    "lambda": [
+     0,
+     11.280076306746196
+    ],
+    "truncatedAtZero": true,
+    "method": "noncentral_f_inversion",
+    "conversion": "lambda_over_lambda_plus_n"
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "residuals_from_group_means",
+     "statistic": "W",
+     "value": 0.954720505438171,
+     "p": 0.07678509077273138,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 45,
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_group",
+     "statistic": "smallest_n",
+     "value": 15,
+     "threshold": 2,
+     "outcome": "at_or_above_threshold",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     15,
+     15,
+     15
+    ],
+    "total": 45
+   },
+   "sensitivity": {
+    "id": "welch_anova_games_howell",
+    "basis": "unequal_spread",
+    "result": {
+     "test": {
+      "statistic": "F",
+      "value": 1.814021002745479,
+      "sided": "two",
+      "alpha": 0.05,
+      "p": 0.18373286456426396,
+      "shown": "0.18",
+      "belowFloor": false
+     },
+     "pairs": [
+      null,
+      null,
+      null
+     ]
+    },
+    "sameClass": true
+   }
+  }
+ },
+ "report": {
+  "methods": "Small, regular and aide were compared with one-way ANOVA, followed by the Tukey-Kramer procedure for all pairs (α = 0.05).",
+  "results": "Reading score did not differ significantly among the class types (one-way ANOVA, F(2, 42) = 1.27, P = 0.29). No pair differed significantly (mean differences: regular minus small, −2.4 scaled score, 95% CI −17.9 to 13.2, Tukey-Kramer-adjusted P = 0.93; aide minus small, −9.8 scaled score, 95% CI −25.4 to 5.8, Tukey-Kramer-adjusted P = 0.29; aide minus regular, −7.4 scaled score, 95% CI −23.0 to 8.1, Tukey-Kramer-adjusted P = 0.48). The 95% CIs and the P values are adjusted for all the pairs."
+ },
+ "figure": {
+  "file": "anova.svg",
+  "legend": "Reading score of classes on three class types. Each dot is one class (n = 15 classes per class type). Bracket: mean and 95% CI.",
+  "svgSha": "11717dd689c0d04057706352dee587c0b92a3237fe4598ee9df220db0e911c1f"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

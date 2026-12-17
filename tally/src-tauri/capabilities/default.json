@@ -1,0 +1,41 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimal: the main window's own page may listen for Tally's events and call Tally's own commands in src/lib.rs, which check every path; the seal key commands (src/seal_key.rs) never return the secret key; the trail commands (src/trail.rs) read and append only the person's own trail file inside a project folder they chose in the system dialog; the seal network commands (src/seal_net.rs) call only the fixed timestamp services and trusted lists named there, and only after the person allowed that service in the system dialog Rust shows (src/net_consent.rs); the page can list and revoke those answers but never grant one. The project file commands (src/project_file.rs) open and save only .tally files the person chose in the system dialog, canonicalised and checked again before each save, never through read_file or write_file. Pages from anywhere else get nothing.",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "allow-ready",
+    "allow-open-dialog",
+    "allow-save-dialog",
+    "allow-read-file",
+    "allow-write-file",
+    "allow-ask",
+    "allow-set-title",
+    "allow-close-app",
+    "allow-seal-key-status",
+    "allow-seal-key-create",
+    "allow-seal-join-request",
+    "allow-seal-sign",
+    "allow-seal-key-rotate",
+    "allow-seal-key-import-list",
+    "allow-entry-session-start",
+    "allow-entry-session-end",
+    "allow-entry-session-touch",
+    "allow-project-folder-choose",
+    "allow-trail-read",
+    "allow-trail-append",
+    "allow-tsa-request",
+    "allow-trust-list-fetch",
+    "allow-seal-net-consents",
+    "allow-seal-net-revoke",
+    "allow-project-open",
+    "allow-project-save-as",
+    "allow-project-save",
+    "allow-project-close",
+    "allow-project-export"
+  ]
+}

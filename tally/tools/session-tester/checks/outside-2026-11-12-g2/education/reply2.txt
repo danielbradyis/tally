@@ -1,0 +1,33 @@
+Choice: agree, classes were randomised so one value per class is right, and with 3 pupils per class (2 of one sex, 1 of the other) the sex-balanced class mean removes the sex effect from the comparison; Welch on 4 v 4 class values is valid (my own first choice, a mixed model with sex and a class random intercept, gives a similar answer: difference 6.09, but its small-sample df are fragile with 8 classes, so the cluster-level test is a defensible and simpler choice).
+1. agree; one value per class (mean of each sex, then plain mean of the two), then Welch's t; pandas groupby(side, holder, sex).mean() then groupby(side, holder).mean(), scipy.stats.ttest_ind(equal_var=False)
+2. agree; 4 holders per side, holder values A: 24.2825, 23.0025, 25.1875, 24.1225; B: 33.4675, 26.095, 30.84, 33.3975; pandas groupby as in 1
+3. agree; side A 4, side B 4; count of holder values
+4. agree; side A 24.1487, side B 30.95; numpy mean of holder values
+5. agree; side A 0.896562, side B 3.45983; numpy std(ddof=1)
+6. agree; 6.80125; difference of means B minus A
+7. agree; 1.47528, 12.1272; scipy ttest_ind(B, A, equal_var=False).confidence_interval(0.95)
+8. agree; 3.80585; scipy ttest_ind(B, A, equal_var=False)
+9. agree; 3.4011; Welch-Satterthwaite df, from scipy result .df and checked by hand
+10. agree; 0.025521; scipy ttest_ind(B, A, equal_var=False), two-sided
+11. agree; same method as 1 on also 1
+12. agree; 4 holders per side, holder values A: 10.695, 10.09, 12.3175, 9.3175; B: 14.065, 11.9925, 10.795, 13.6325; pandas groupby as in 1
+13. agree; side A 4, side B 4; count
+14. agree; side A 10.605, side B 12.6212 (12.62125); numpy mean
+15. agree; side A 1.27327, side B 1.5097; numpy std(ddof=1)
+16. agree; 2.01625; difference of means
+17. agree; -0.416771, 4.44927; scipy ttest_ind(equal_var=False).confidence_interval(0.95)
+18. agree; 2.04183; scipy ttest_ind(equal_var=False)
+19. agree; 5.83398; Welch-Satterthwaite df, scipy and by hand
+20. agree; 0.0885638; scipy ttest_ind(equal_var=False), two-sided
+21. agree; 0.0885638; statsmodels multipletests([p], method='holm') (one test, so unchanged)
+Power: my own simulation, 40,000 studies per figure, common random numbers across figures (numpy default_rng seed 20261112): y = 25 + effect x side B + d x male + class effect + residual, rounded to 2 dp; total SD 5; sex share 0.2 of the variance (d = 2 sqrt(0.2) x 5 = 4.47); of the remaining 20, share 0.25 between classes; sexes alternating F, M in order of making; analysis as above, two-sided p < 0.05. Tolerance per the prompt, 3 x sqrt(SE1^2 + SE2^2).
+P1 agree; 53.6% (Tally 56.7%, difference 3.1, tolerance 4.8)
+P2 agree; 4.0% (Tally 4.6%); Tally's 4.6% lies within 3 SE (2.1 points) of 5%; my 4.0% is below 5%, as expected for Welch at 3 to 6 df (slightly conservative), so at or below 5% as required
+P3 agree; SD 3.75: 78.1% (Tally 80.4%); SD 7.5: 27.5% (Tally 28.6%)
+P4 agree; 0.05: 65.1% (Tally 68.3%); 0.6: 40.6% (Tally 44.1%)
+P5 agree; 0: 44.9% (Tally 46.6%); 0.4: 66.0% (Tally 69.1%)
+P6 agree; +1.5: 7.3%; +3: 17.0%; +4.5: 33.4%; +6: 53.6%; +7.5: 72.9%; +9: 86.9%; +12: 98.2% (all within tolerance; largest gap 3.1 at +6 and +7.5 (3.0))
+P7 agree, with a caveat; about +8.18 by Tally's own rule (probit line between +7.5 and +9), +8.20 by root-finding on the simulation (Tally +7.92). The prompt gives no tolerance for P7. In 300 independent blocks of 1000 studies under my model, P7 had mean 8.19 and SD 0.12, so 7.92 is about 2.3 SD low (0.7% of blocks reach it); likewise Tally's P1 of 56.7% is about 2 SD above my block mean (1.3% of blocks reach it). Within a 3-SE rule, but on the edge.
+Cross-check by formula: noncentral t (Student, 6 df, on sex-balanced class means, variance 5 + 15 x 3/8 per class) gives 58.7% for P1, an upper reference since Welch with 3 to 6 df has less power than Student.
+Largest difference found: 0 on results 1 to 21 (all match to 6 significant figures); power: 3.5 percentage points (P4 at 0.6: 40.6% v 44.1%), and 0.26 points of effect on P7 (8.18 v 7.92).
+Verdict: pass. Note: Tally's power figures are all 0 to 3.5 points above mine, in the same direction. With common random numbers in Tally's 1000-study set, one lucky set would shift every figure together, so this is consistent with chance, but a larger run in Tally (for example 10,000 studies) would settle it.

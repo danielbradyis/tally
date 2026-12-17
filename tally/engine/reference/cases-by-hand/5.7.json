@@ -1,0 +1,31 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "5.7", "name": "Fixed-sequence"},
+ "cases": [
+  {"id": "fixed.sequence.stops.at.third", "method": "fixed-sequence procedure: adjusted P of each hypothesis in the planned order (the graph that passes all weight to the next hypothesis)", "data": {"p in the planned order": [0.01, 0.03, 0.2, 0.001], "alpha": 0.05, "rejected by the reference (1 = yes)": [1, 1, 0, 0]}, "reference": {"kind": "R", "tool": "R, gMCPLite", "version": "R 4.3.3, gMCPLite 0.1.7", "call": "gMCPLite::gMCP(fixedSequence(m), pvalues, alpha = 0.05)@adjPValues", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "fixed.sequence.stops.at.third"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "fixed_sequence", "args": [[0.01, 0.03, 0.2, 0.001], {"alpha": 0.05}], "read": {"adjusted P 1": "adjusted.0", "adjusted P 2": "adjusted.1", "adjusted P 3": "adjusted.2", "adjusted P 4": "adjusted.3"}, "load": true},
+   "expected": [
+    {"name": "adjusted P 1", "value": 0.01, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 2", "value": 0.03, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 3", "value": 0.2, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 4", "value": 0.2, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "fixed.sequence.all.pass", "method": "fixed-sequence procedure: adjusted P of each hypothesis in the planned order (the graph that passes all weight to the next hypothesis)", "data": {"p in the planned order": [0.001, 0.02, 0.004, 0.049], "alpha": 0.05, "rejected by the reference (1 = yes)": [1, 1, 1, 1]}, "reference": {"kind": "R", "tool": "R, gMCPLite", "version": "R 4.3.3, gMCPLite 0.1.7", "call": "gMCPLite::gMCP(fixedSequence(m), pvalues, alpha = 0.05)@adjPValues", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "fixed.sequence.all.pass"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "fixed_sequence", "args": [[0.001, 0.02, 0.004, 0.049], {"alpha": 0.05}], "read": {"adjusted P 1": "adjusted.0", "adjusted P 2": "adjusted.1", "adjusted P 3": "adjusted.2", "adjusted P 4": "adjusted.3"}, "load": true},
+   "expected": [
+    {"name": "adjusted P 1", "value": 0.001, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 2", "value": 0.02, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 3", "value": 0.02, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 4", "value": 0.049, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "fixed.sequence.first.fails", "method": "fixed-sequence procedure: adjusted P of each hypothesis in the planned order (the graph that passes all weight to the next hypothesis)", "data": {"p in the planned order": [0.06, 0.001, 0.001], "alpha": 0.05, "rejected by the reference (1 = yes)": [0, 0, 0]}, "reference": {"kind": "R", "tool": "R, gMCPLite", "version": "R 4.3.3, gMCPLite 0.1.7", "call": "gMCPLite::gMCP(fixedSequence(m), pvalues, alpha = 0.05)@adjPValues", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "fixed.sequence.first.fails"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "fixed_sequence", "args": [[0.06, 0.001, 0.001], {"alpha": 0.05}], "read": {"adjusted P 1": "adjusted.0", "adjusted P 2": "adjusted.1", "adjusted P 3": "adjusted.2"}, "load": true},
+   "expected": [
+    {"name": "adjusted P 1", "value": 0.06, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 2", "value": 0.06, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 3", "value": 0.06, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "fixed.sequence.ties.and.one", "method": "fixed-sequence procedure: adjusted P of each hypothesis in the planned order (the graph that passes all weight to the next hypothesis)", "data": {"p in the planned order": [0.03, 0.03, 1, 0.01, 0.02], "alpha": 0.05, "rejected by the reference (1 = yes)": [1, 1, 0, 0, 0]}, "reference": {"kind": "R", "tool": "R, gMCPLite", "version": "R 4.3.3, gMCPLite 0.1.7", "call": "gMCPLite::gMCP(fixedSequence(m), pvalues, alpha = 0.05)@adjPValues", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "fixed.sequence.ties.and.one"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "fixed_sequence", "args": [[0.03, 0.03, 1, 0.01, 0.02], {"alpha": 0.05}], "read": {"adjusted P 1": "adjusted.0", "adjusted P 2": "adjusted.1", "adjusted P 3": "adjusted.2", "adjusted P 4": "adjusted.3", "adjusted P 5": "adjusted.4"}, "load": true},
+   "expected": [
+    {"name": "adjusted P 1", "value": 0.03, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 2", "value": 0.03, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 3", "value": 1.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 4", "value": 1.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "adjusted P 5", "value": 1.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]}
+ ]}

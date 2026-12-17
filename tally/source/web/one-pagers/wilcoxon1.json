@@ -1,0 +1,140 @@
+{
+ "id": "wilcoxon1",
+ "test": "Wilcoxon signed-rank test against a value",
+ "family": "nonparametric",
+ "for": "Do values lie mostly above or mostly below a known value, taking their distances from it into account?",
+ "plain": "Measures how far each value is from the value you named, ranks those distances by size, and checks whether the big ones mostly lie above or mostly below it.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "ordered",
+   "title": "Values that can be put in order",
+   "plain": "You can say which of two values is larger, even if the gaps between values are not equal (scores, ratings, counts, measurements)."
+  },
+  {
+   "id": "symmetric-differences",
+   "title": "Differences roughly symmetric about their middle",
+   "plain": "Large rises and large falls should be spread about evenly around the typical change, whatever that change is. A long tail on one side (a few very large changes in one direction) breaks this."
+  },
+  {
+   "id": "min-p",
+   "title": "Enough individuals for a small p value",
+   "plain": "Rank tests count arrangements, so with few individuals there are few arrangements, and the p value cannot go below a floor whatever the data. With 3 against 3, Mann-Whitney's smallest possible p is 0.1."
+  }
+ ],
+ "notFor": "Not for two groups, or for a reference value chosen after seeing the data. It assumes the values are roughly symmetric around their middle; strongly one-sided values make it misleading.",
+ "example": {
+  "title": "Rating against the middle of the scale",
+  "question": "Do people who paid for the ticket rate going to a freezing game differently from 5, the middle of the 1 to 9 scale?",
+  "source": "Klein et al., Social Psychology 45:142 (2014), Many Labs 1, OSF wx7ck. Data CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Every 40th participant in the paid condition with an answer, the first 40.",
+  "dataSha": "82a6b296916446d40ffbf034334726d46ef879f16e10600b6f8c3d37a9485f2d"
+ },
+ "result": {
+  "words": "Rating of going to the game was higher than the reference value of 5 (median shift from 5, Hodges-Lehmann estimate: 3.0, 95% CI 2.5 to 3.5; Wilcoxon V = 683, two-sided exact P < 0.001). Forty values were analysed.",
+  "head": [
+   "Measurement",
+   "n",
+   "Median"
+  ],
+  "rows": [
+   [
+    "Rating of going to the game",
+    "40",
+    "8.0"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "wilcoxon1",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "Rating (1 to 9)",
+     "n": 40,
+     "mean": 7.45,
+     "sd": 1.9735429549092147,
+     "median": 8
+    }
+   ],
+   "effect": {
+    "kind": "shift",
+    "estimate": 3,
+    "ci": [
+     2.5,
+     3.5
+    ],
+    "level": 0.95,
+    "achievedLevel": 0.95,
+    "of": [
+     "pseudomedian",
+     "fixed_value"
+    ],
+    "fixedValue": 5,
+    "pseudomedian": 8,
+    "method": "hodges_lehmann_one_sample_approximate",
+    "ties": true,
+    "zerosDropped": 2
+   },
+   "test": {
+    "statistic": "V",
+    "value": 683,
+    "n": 38,
+    "zeros": 2,
+    "method": "exact",
+    "ties": true,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 4.412795533426106e-7,
+    "shown": "4.4e-7",
+    "belowFloor": false,
+    "normal": {
+     "z": 4.6019401032631375,
+     "p": 0.000004185735890794781
+    }
+   },
+   "resultClass": "C0_difference",
+   "checks": [
+    {
+     "id": "smallest_possible_p",
+     "statistic": "p_min_two_sided",
+     "value": 7.275957614183426e-12,
+     "threshold": 0.05,
+     "outcome": "can_reach_alpha",
+     "switchesTest": false
+    },
+    {
+     "id": "ties_or_zeros",
+     "outcome": "present",
+     "note": "interval_confidence_approximate",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "counts_only"
+   },
+   "counts": {
+    "byGroup": [
+     40
+    ],
+    "total": 40
+   }
+  }
+ },
+ "report": {
+  "methods": "Rating was compared with the value 5 using the Wilcoxon signed-rank test (exact P value; values equal to 5 discarded; two-sided, α = 0.05).",
+  "results": "Rating of going to the game was higher than the reference value of 5 (median shift from 5, Hodges-Lehmann estimate: 3.0, 95% CI 2.5 to 3.5; Wilcoxon V = 683, two-sided exact P < 0.001). Forty values were analysed."
+ },
+ "figure": {
+  "file": "wilcoxon1.svg",
+  "legend": "Rating of going to the game of people (n = 40 people). Each dot is one person. Bracket: median and quartiles. Dashed line: the reference value, 5.",
+  "svgSha": "49173d99ba5964b5c28282ea7e1c9c17126ce00306cb35a9d9538535218ad16d"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

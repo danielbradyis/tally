@@ -1,0 +1,5 @@
+Test: Linear mixed model of test score with teaching (side) and sex as fixed effects and class (holder) as a random intercept, with small-sample degrees of freedom (Kenward-Roger or Satterthwaite, about 6 df); equivalently a sex-adjusted cluster-level analysis (two-sample t-test on the 8 class means of sex-adjusted scores, 4 v 4).
+Reason: Teaching was randomised by class, so pupils within a class are not independent; the class is the unit of randomisation, there are only 8 clusters, and sex was named as a covariate.
+Assumptions: Classes independent of each other; class effects and residuals roughly normal with equal variance across arms; sex effect the same in both arms (no interaction); exchangeable correlation within class; missingness none.
+Would you first ask the trialist anything? Is each "holder" (H01 to H08) one class of only 3 pupils, i.e. is the class truly the unit that was randomised?
+Confidence: medium

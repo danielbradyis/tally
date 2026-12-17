@@ -1,0 +1,232 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"28.1","name":"Bayes factors (JZS)"},
+ "cases": [
+  {"id":"cases.t22_a1","method":"cases.t22_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t22_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t22_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":1.3844193036073,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":1.10871342220227,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":0.715369674626431,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows (2)","value":0.715369674626431,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":0.730353473089878,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":0.164545714906494,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric (2)","value":0.164545714906494,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.t22_a2.5","method":"cases.t22_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t22_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t22_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":1.0145875685032,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":0.920400353443569,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":0.813916873041084,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":0.826914196637322,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns (2)","value":0.826914196637322,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":0.667798392301537,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.small22_a1","method":"cases.small22_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/small22_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/small22_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":1.18880736780566,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":0.965663816491448,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":0.649810867072974,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":0.714349388210547,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns (2)","value":0.714349388210547,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":0.34662460808523,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.small22_a2.5","method":"cases.small22_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/small22_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/small22_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":0.563587844265353,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":0.504747344242425,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":0.445804808608976,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows (2)","value":0.445804808608976,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":0.476576467275731,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns (2)","value":0.476576467275731,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":0.406191312456663,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric (2)","value":0.406191312456663,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.zero22_a1","method":"cases.zero22_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/zero22_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/zero22_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":3.68191078479784,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":3.45138712618601,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":3.10654663989428,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":3.17108516103185,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":2.76562005292369,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.zero22_a2.5","method":"cases.zero22_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/zero22_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/zero22_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":2.15768883771283,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":2.0948879364738,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":2.02155666338826,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":2.05517327418725,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":1.96192222884175,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial (2)","value":2.0948879364738,"tolerance":{"abs":1e-9}}
+   ]},
+  {"id":"cases.strong22_a1","method":"cases.strong22_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/strong22_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/strong22_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":11.8290645278412,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":11.5518537552567,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":11.1642402114812,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":11.1734019796427,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":10.6110944000416,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.strong22_a2.5","method":"cases.strong22_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/strong22_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/strong22_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":10.7920144569621,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":10.6965062377472,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":10.5950941007469,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":10.6031782191469,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":10.4548344793354,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.t23_a1","method":"cases.t23_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t23_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t23_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":4.11908755411827,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":3.6120363575686,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":3.04637160975372,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":2.95425632084593,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.t23_a2.5","method":"cases.t23_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t23_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t23_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":2.54685147632399,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":2.39974907835709,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":2.2877410912067,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":2.26894187221035,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.t32_a1","method":"cases.t32_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t32_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t32_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":-0.108194473499397,"tolerance":{"abs":1e-8}},
+    {"name":"poisson (2)","value":-0.108194473499397,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":-0.576717717574702,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial (2)","value":-0.576717717574702,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":-1.17889311992893,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":-0.860439388810383,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.t32_a2.5","method":"cases.t32_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t32_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t32_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":-0.598608424140828,"tolerance":{"abs":1e-8}},
+    {"name":"poisson (2)","value":-0.598608424140828,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":-0.722874102372273,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":-0.829059394786835,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":-0.692906011779424,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.t33_a1","method":"cases.t33_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t33_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t33_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":4.83847307802074,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":3.61220576480849,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":2.53045559918996,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":2.46661815989489,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.t33_a2.5","method":"cases.t33_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t33_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t33_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":3.02163382568757,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":2.6591946982264,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":2.46152746315101,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":2.41653884539471,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.t43_a1","method":"cases.t43_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t43_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t43_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":7.94599315523257,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":5.95562820692243,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":4.30763226707019,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":4.5105238491626,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.t43_a2.5","method":"cases.t43_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t43_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/t43_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":5.12200981416751,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":4.53900967034582,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":4.21721708347827,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":4.25715071159807,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.sparse33_a1","method":"cases.sparse33_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/sparse33_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/sparse33_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":3.07478873964831,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":2.20154386779398,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":1.42811585597323,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial (2)","value":2.20154386779398,"tolerance":{"abs":1e-9}}
+   ]},
+  {"id":"cases.sparse33_a2.5","method":"cases.sparse33_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/sparse33_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/sparse33_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":0.901609582353181,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":0.718609752333492,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":0.629784926430133,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.big22_a1","method":"cases.big22_a1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/big22_a1/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/big22_a1"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":11.3659866436383,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":11.078969685942,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":10.6786126046891,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":10.674170135263,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":10.0505867201232,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"cases.big22_a2.5","method":"cases.big22_a2.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/big22_a2.5/table"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"28.1 | R version 4.3.3 (2024-02-29) | Rscript make_refs_28.1.R | natural log of BF10 from contingencyTableBF(table, sampleType, priorConcentration[, fixedMargin]); table given by rows","storedIn":"docs/jobs/partly-finish/b/refs-28.1.json","at":"/cases/big22_a2.5"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"poisson","value":11.1155682523367,"tolerance":{"abs":1e-8}},
+    {"name":"joint_multinomial","value":11.0108702077191,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_rows","value":10.8981571929402,"tolerance":{"abs":1e-8}},
+    {"name":"independent_multinomial_columns","value":10.8937500822616,"tolerance":{"abs":1e-8}},
+    {"name":"hypergeometric","value":10.717991037895,"tolerance":{"abs":1e-8}}
+   ]},
+  {"id":"bfcontingency: the stored case G10.bayesContingency.1 (SciPy quadrature)","method":"the stored case G10.bayesContingency.1 (SciPy quadrature)","data":{"storedIn":"engine/resampling/test/bfcontingency.test.mjs","at":"test \"the stored case G10.bayesContingency.1 (SciPy quadrature)\""},"reference":{"kind":"R","tool":"R, BayesFactor, SciPy","version":"R 4.3.3, BayesFactor 0.9.12.4.7","call":"Bayes factor for a contingency table (catalogue 28.1; Gunel and Dickey 1974, Jamil et al. 2017) against docs/jobs/partly-finish/b/refs-28.1.json (R 4.3.3, BayesFactor 0.9.12.4.7: 20 tables x 4 or 5 sampling plans) and the stored case G10.bayesContingency.1 (SciPy quadrature, docs/research/2026-11-16 R reference values/ refs-bayes-misc.json). Tolerance: 1e-8 on the log Bayes factor, absolute (sums of log-gamma values up to about 1e4 in size, each good to about 1e-12). (opening comment of the test file)","storedIn":"engine/resampling/test/bfcontingency.test.mjs","at":"line 44"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":44},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"BF10","value":2.0449425059025654,"tolerance":{"abs":0.000002}},
+    {"name":"log BF10","value":0.7153696746264727,"tolerance":{"abs":0.000001}}
+   ]},
+  {"id":"bfcontingency: review 1: the hypergeometric plan with many possible tables neither throws nor hangs","method":"review 1: the hypergeometric plan with many possible tables neither throws nor hangs","data":{"storedIn":"engine/resampling/test/bfcontingency.test.mjs","at":"test \"review 1: the hypergeometric plan with many possible tables neither throws nor hangs\""},"reference":{"kind":"R","tool":"R, BayesFactor","version":"BayesFactor 0.34662460808522","call":"the running sum gives the same answer as before on an ordinary table (BayesFactor: 0.34662460808522) (comment at line 129)","storedIn":"engine/resampling/test/bfcontingency.test.mjs","at":"line 129"},"test":{"file":"engine/resampling/test/bfcontingency.test.mjs","line":130},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"small table","value":0.34662460808522,"tolerance":{"abs":1e-10}}
+   ]},
+  {"id":"28.1.anova.3x8","method":"Existing value from the 16 Nov Python quadrature stored beside the BayesFactor value.","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/67/inputs"},"reference":{"kind":"R","tool":"R, BayesFactor","version":"BayesFactor 0.9.12.4.7, R 4.3.3","call":"R BayesFactor 0.9.12.4.7 anovaBF and oneWayAOV.Fstat","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/67"},"test":{"file":"engine/resampling/test/bayesfactors.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bf10","value":1.88688964525955,"tolerance":{"rel":1e-8}},
+    {"name":"logbf10","value":0.634929783096834,"tolerance":{"abs":1e-8}},
+    {"name":"BayesFactor_bf10","value":1.88688970055411,"tolerance":{"rel":0.000001}},
+    {"name":"R2","value":0.255644208659781,"tolerance":{"rel":1e-8}},
+    {"name":"F","value":3.606157461467,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"28.1.anova.4x6","method":"4 groups of 6, rscale 1/2","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/68/inputs"},"reference":{"kind":"R","tool":"R, BayesFactor","version":"BayesFactor 0.9.12.4.7, R 4.3.3","call":"R BayesFactor 0.9.12.4.7 anovaBF and oneWayAOV.Fstat","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/68"},"test":{"file":"engine/resampling/test/bayesfactors.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bf10","value":0.545653147709833,"tolerance":{"rel":1e-8}},
+    {"name":"logbf10","value":-0.605771765705446,"tolerance":{"abs":1e-8}},
+    {"name":"BayesFactor_bf10","value":0.545653147719497,"tolerance":{"rel":0.000001}},
+    {"name":"R2","value":0.171077318386973,"tolerance":{"rel":1e-8}},
+    {"name":"F","value":1.37590089065217,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"28.1.anova.4x6.wide","method":"Wider prior lowers BF10 when the evidence is moderate.","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/69/inputs"},"reference":{"kind":"R","tool":"R, BayesFactor","version":"BayesFactor 0.9.12.4.7, R 4.3.3","call":"R BayesFactor 0.9.12.4.7 anovaBF and oneWayAOV.Fstat","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/69"},"test":{"file":"engine/resampling/test/bayesfactors.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bf10","value":0.399243336865285,"tolerance":{"rel":1e-8}},
+    {"name":"logbf10","value":-0.918184181155184,"tolerance":{"abs":1e-8}},
+    {"name":"BayesFactor_bf10","value":0.399243336877374,"tolerance":{"rel":0.000001}},
+    {"name":"R2","value":0.171077318386973,"tolerance":{"rel":1e-8}},
+    {"name":"F","value":1.37590089065217,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"28.1.anova.two","method":"The JZS t-test BF with the same rscale is stored for information only: it is NOT equal (the ANOVA prior is on the standardised effects of the two groups, a different scale).","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/70/inputs"},"reference":{"kind":"R","tool":"R, BayesFactor","version":"BayesFactor 0.9.12.4.7, R 4.3.3","call":"R BayesFactor 0.9.12.4.7 anovaBF and oneWayAOV.Fstat","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/70"},"test":{"file":"engine/resampling/test/bayesfactors.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bf10","value":25.4241959930334,"tolerance":{"rel":1e-8}},
+    {"name":"logbf10","value":3.23570131874173,"tolerance":{"abs":3.23570131874173e-8}},
+    {"name":"BayesFactor_bf10","value":25.4241959920309,"tolerance":{"rel":0.000001}},
+    {"name":"R2","value":0.539179104477612,"tolerance":{"rel":1e-8}},
+    {"name":"F","value":16.3805668016194,"tolerance":{"rel":1e-8}},
+    {"name":"ttestBF_same_rscale_bf10_for_information_NOT_equal","value":20.3426379629447,"tolerance":{"rel":0.000001}}
+   ]},
+  {"id":"28.1.anova.nullF","method":"awkward: three groups with identical means (F = 0): BF10 below 1","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/71/inputs"},"reference":{"kind":"R","tool":"R, BayesFactor","version":"BayesFactor 0.9.12.4.7, R 4.3.3","call":"R BayesFactor 0.9.12.4.7 anovaBF and oneWayAOV.Fstat","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/71"},"test":{"file":"engine/resampling/test/bayesfactors.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bf10","value":0.344320457581202,"tolerance":{"rel":1e-8}},
+    {"name":"logbf10","value":-1.06618249250797,"tolerance":{"abs":1.06618249250797e-8}},
+    {"name":"BayesFactor_bf10","value":0.34432046807355,"tolerance":{"rel":0.000001}}
+   ]},
+  {"id":"28.1.lm.2pred.n30","method":"REUSED: y ~ x1 + x2, n = 30 (G1.bayesLm.1)","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/73/inputs"},"reference":{"kind":"R","tool":"R, BayesFactor","version":"BayesFactor 0.9.12.4.7, R 4.3.3","call":"R BayesFactor 0.9.12.4.7 lmBF and linearReg.R2stat","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/73"},"test":{"file":"engine/resampling/test/bayesfactors.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bf10","value":4.07986597364577,"tolerance":{"rel":1e-8}},
+    {"name":"logbf10","value":1.40606413827988,"tolerance":{"abs":1.40606413827988e-8}},
+    {"name":"BayesFactor_bf10","value":4.07986597371875,"tolerance":{"rel":0.000001}},
+    {"name":"R2","value":0.26889724665845,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"28.1.lm.1pred.n25","method":"one predictor, n = 25","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/74/inputs"},"reference":{"kind":"R","tool":"R, BayesFactor","version":"BayesFactor 0.9.12.4.7, R 4.3.3","call":"R BayesFactor 0.9.12.4.7 lmBF and linearReg.R2stat","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/74"},"test":{"file":"engine/resampling/test/bayesfactors.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bf10","value":1027.96464337699,"tolerance":{"rel":1e-8}},
+    {"name":"logbf10","value":6.93533605182149,"tolerance":{"abs":6.93533605182149e-8}},
+    {"name":"BayesFactor_bf10","value":1027.96463970797,"tolerance":{"rel":0.000001}},
+    {"name":"R2","value":0.563945408038963,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"28.1.lm.3pred.n20","method":"BF10 compares the full model with intercept-only.","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/75/inputs"},"reference":{"kind":"R","tool":"R, BayesFactor","version":"BayesFactor 0.9.12.4.7, R 4.3.3","call":"R BayesFactor 0.9.12.4.7 lmBF and linearReg.R2stat","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/75"},"test":{"file":"engine/resampling/test/bayesfactors.test.mjs","line":39},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"bf10","value":25.3948132712918,"tolerance":{"rel":1e-8}},
+    {"name":"logbf10","value":3.23454495125479,"tolerance":{"abs":3.2345449512547905e-8}},
+    {"name":"BayesFactor_bf10","value":25.3948132710402,"tolerance":{"rel":0.000001}},
+    {"name":"R2","value":0.599162116724268,"tolerance":{"rel":1e-8}}
+   ]}
+ ]}

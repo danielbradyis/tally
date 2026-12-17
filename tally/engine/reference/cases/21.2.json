@@ -1,0 +1,83 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"21.2","name":"Theil-Sen with interval, seasonal Kendall"},
+ "cases": [
+  {"id":"cases.seasonal.0","method":"monthly_10y_trend","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/seasonal/0"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/seasonal/0"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"z","value":6.325872798805448,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"p","value":2.5180524332313325e-10,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"tau","value":0.45555555555555555,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"slope","value":0.23809642857142854,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"intercept","value":0.0964385416666671,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"cases.seasonal.1","method":"quarterly_15y_tied","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/seasonal/1"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/seasonal/1"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"varS","value":1514.3333333333333,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"z","value":1.4390546460326323,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"p","value":0.15013504063770244,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"tau","value":0.1357142857142857,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"cases.seasonal.2","method":"weekly_4y_down","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/seasonal/2"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/seasonal/2"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"varS","value":450.66666666666697,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"z","value":-6.924519080560136,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"p","value":4.374500761628042e-12,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"tau","value":-0.47435897435897434,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"slope","value":-0.5860000000000001,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"intercept","value":0.11786538461538476,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"cases.seasonal.3","method":"six_8y_flat","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/seasonal/3"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/seasonal/3"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"varS","value":391.99999999999994,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"z","value":-0.3535533905932738,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"p","value":0.7236736098317631,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"tau","value":-0.047619047619047616,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"slope","value":-0.027333333333333334,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"intercept","value":0.3020555555555556,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"cases.correlated.0","method":"monthly_10y_trend","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/correlated/0"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/correlated/0"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"varS","value":6873.333333333334,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"z","value":2.9672313168477213,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"p","value":0.003004947907435218,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"cases.correlated.1","method":"quarterly_15y_tied","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/correlated/1"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/correlated/1"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"varS","value":2306.333333333333,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"z","value":1.1868991470214196,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"p","value":0.23526740383025402,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"cases.correlated.2","method":"weekly_4y_down","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/correlated/2"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/correlated/2"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"varS","value":6893.333333333332,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"z","value":-1.782571979660077,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"p","value":0.07465600444895037,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"cases.correlated.3","method":"six_8y_flat","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/correlated/3"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/correlated/3"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.6891565167793516,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"ts.ties.25","method":"theilSen","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/9/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R formula","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/9"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"slope","value":0.454545454545455,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"ci.0","value":0.384615384615385,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"ts.ties.40.c90","method":"theilSen","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/10/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R formula","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/10"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"slope","value":0.194028520499109,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"ci.0","value":0.170833333333333,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"ci.1","value":0.213333333333333,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"sp.ts.30","method":"theilSen","data":{"storedIn":"engine/ranks/test/reference2.json","at":"/cases/3/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy theilslopes","storedIn":"engine/ranks/test/reference2.json","at":"/cases/3"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"slope","value":0.334571,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"intercept","value":0.7394310000000006,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"ci.0","value":0.25772838888888894,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"ci.1","value":0.40497642857142857,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"sp.ts.18.c90","method":"theilSen","data":{"storedIn":"engine/ranks/test/reference2.json","at":"/cases/4/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy theilslopes","storedIn":"engine/ranks/test/reference2.json","at":"/cases/4"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"slope","value":0.47084714285714285,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"intercept","value":-1.6336278571428577,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"ci.0","value":0.2919285714285714,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"ci.1","value":0.6788172,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]}
+ ]}

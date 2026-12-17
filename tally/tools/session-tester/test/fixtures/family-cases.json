@@ -1,0 +1,7550 @@
+{
+ "made_by": "test/make-family-fixtures.mjs",
+ "date": "2026-11-11",
+ "cases": [
+  {
+   "name": "f-welch-control",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "welchanova",
+    "follow": "control",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 11"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      4.66
+     ],
+     [
+      "S002",
+      "control",
+      5.49
+     ],
+     [
+      "S003",
+      "control",
+      4.61
+     ],
+     [
+      "S004",
+      "control",
+      4.23
+     ],
+     [
+      "S005",
+      "control",
+      6.66
+     ],
+     [
+      "S006",
+      "control",
+      4.98
+     ],
+     [
+      "S007",
+      "control",
+      5.55
+     ],
+     [
+      "S008",
+      "control",
+      4.04
+     ],
+     [
+      "S009",
+      "control",
+      4.77
+     ],
+     [
+      "S010",
+      "control",
+      5.3
+     ],
+     [
+      "S011",
+      "low",
+      8.53
+     ],
+     [
+      "S012",
+      "low",
+      4.44
+     ],
+     [
+      "S013",
+      "low",
+      4.24
+     ],
+     [
+      "S014",
+      "low",
+      7.28
+     ],
+     [
+      "S015",
+      "low",
+      6.05
+     ],
+     [
+      "S016",
+      "low",
+      5.99
+     ],
+     [
+      "S017",
+      "low",
+      5.93
+     ],
+     [
+      "S018",
+      "low",
+      7.08
+     ],
+     [
+      "S019",
+      "high",
+      8.47
+     ],
+     [
+      "S020",
+      "high",
+      7.54
+     ],
+     [
+      "S021",
+      "high",
+      6.67
+     ],
+     [
+      "S022",
+      "high",
+      7.1
+     ],
+     [
+      "S023",
+      "high",
+      6.62
+     ],
+     [
+      "S024",
+      "high",
+      4.26
+     ],
+     [
+      "S025",
+      "high",
+      7.37
+     ],
+     [
+      "S026",
+      "high",
+      8.03
+     ],
+     [
+      "S027",
+      "high",
+      8.37
+     ]
+    ],
+    "seed": 3000,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 10,
+       "low": 8,
+       "high": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 5.029,
+       "low": 6.1925,
+       "high": 7.158888888888889
+      }
+     ],
+     [
+      "F (Welch)",
+      9.69014147122469
+     ],
+     [
+      "df",
+      [
+       2,
+       13.553370112694804
+      ]
+     ],
+     [
+      "p",
+      0.0024375881839747513
+     ],
+     [
+      "follow-up low minus control: difference in means; 95% interval, not adjusted; Welch's t; df; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       1.1635,
+       -0.08721823048866018,
+       2.41421823048866,
+       2.0699479503593734,
+       10.101248689505821,
+       0.06501218658107985,
+       0.06501218658107985
+      ]
+     ],
+     [
+      "follow-up high minus control: difference in means; 95% interval, not adjusted; Welch's t; df; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       2.129888888888889,
+       1.0706863852229886,
+       3.189091392554789,
+       4.352264287703635,
+       12.766116125121036,
+       0.000816750887236464,
+       0.001633501774472928
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "welch",
+     "family": "control",
+     "size": 2,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.06501218658107985,
+       "adj": 0.06501218658107985,
+       "diff": 1.1635
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.000816750887236464,
+       "adj": 0.001633501774472928,
+       "diff": 2.129888888888889
+      }
+     ],
+     "minAdj": 0.001633501774472928
+    }
+   }
+  },
+  {
+   "name": "f-welch-control-equal",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "welchanova",
+    "follow": "control",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 11"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      4.64
+     ],
+     [
+      "S002",
+      "control",
+      4.31
+     ],
+     [
+      "S003",
+      "control",
+      4.84
+     ],
+     [
+      "S004",
+      "control",
+      3.53
+     ],
+     [
+      "S005",
+      "control",
+      5.8
+     ],
+     [
+      "S006",
+      "control",
+      4.11
+     ],
+     [
+      "S007",
+      "control",
+      4.86
+     ],
+     [
+      "S008",
+      "control",
+      4.64
+     ],
+     [
+      "S009",
+      "control",
+      4.62
+     ],
+     [
+      "S010",
+      "control",
+      5.11
+     ],
+     [
+      "S011",
+      "control",
+      3.92
+     ],
+     [
+      "S012",
+      "control",
+      4.77
+     ],
+     [
+      "S013",
+      "low",
+      4.88
+     ],
+     [
+      "S014",
+      "low",
+      5.86
+     ],
+     [
+      "S015",
+      "low",
+      5.21
+     ],
+     [
+      "S016",
+      "low",
+      6.18
+     ],
+     [
+      "S017",
+      "low",
+      4.48
+     ],
+     [
+      "S018",
+      "low",
+      6.07
+     ],
+     [
+      "S019",
+      "low",
+      5.63
+     ],
+     [
+      "S020",
+      "low",
+      5.08
+     ],
+     [
+      "S021",
+      "low",
+      6.21
+     ],
+     [
+      "S022",
+      "low",
+      5.99
+     ],
+     [
+      "S023",
+      "low",
+      7.61
+     ],
+     [
+      "S024",
+      "low",
+      4.52
+     ],
+     [
+      "S025",
+      "high",
+      6.47
+     ],
+     [
+      "S026",
+      "high",
+      5.3
+     ],
+     [
+      "S027",
+      "high",
+      5.4
+     ],
+     [
+      "S028",
+      "high",
+      7.01
+     ],
+     [
+      "S029",
+      "high",
+      6.66
+     ],
+     [
+      "S030",
+      "high",
+      6.48
+     ],
+     [
+      "S031",
+      "high",
+      6.89
+     ],
+     [
+      "S032",
+      "high",
+      4.88
+     ],
+     [
+      "S033",
+      "high",
+      7.27
+     ],
+     [
+      "S034",
+      "high",
+      7.36
+     ],
+     [
+      "S035",
+      "high",
+      5.47
+     ],
+     [
+      "S036",
+      "high",
+      7.15
+     ]
+    ],
+    "seed": 3001,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 12,
+       "low": 12,
+       "high": 12
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 4.595833333333333,
+       "low": 5.6433333333333335,
+       "high": 6.361666666666666
+      }
+     ],
+     [
+      "F (Welch)",
+      17.905727418380213
+     ],
+     [
+      "df",
+      [
+       2,
+       21.11689267411492
+      ]
+     ],
+     [
+      "p",
+      0.00002834603476942777
+     ],
+     [
+      "follow-up low minus control: difference in means; 95% interval, not adjusted; Welch's t; df; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       1.0475000000000003,
+       0.4084799839853406,
+       1.68652001601466,
+       3.4289770672523323,
+       19.162503517031066,
+       0.0027869329325916053,
+       0.0027869329325916053
+      ]
+     ],
+     [
+      "follow-up high minus control: difference in means; 95% interval, not adjusted; Welch's t; df; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       1.7658333333333331,
+       1.1331212361782756,
+       2.3985454304883906,
+       5.835042614866907,
+       19.311399661350528,
+       0.000011969137321374464,
+       0.00002393827464274893
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "welch",
+     "family": "control",
+     "size": 2,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.0027869329325916053,
+       "adj": 0.0027869329325916053,
+       "diff": 1.0475000000000003
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.000011969137321374464,
+       "adj": 0.00002393827464274893,
+       "diff": 1.7658333333333331
+      }
+     ],
+     "minAdj": 0.00002393827464274893
+    }
+   }
+  },
+  {
+   "name": "f-welch-control-4",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "middle",
+    "high"
+   ],
+   "choice": {
+    "id": "welchanova",
+    "follow": "control",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 11"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      4.19
+     ],
+     [
+      "S002",
+      "control",
+      5.1
+     ],
+     [
+      "S003",
+      "control",
+      4.51
+     ],
+     [
+      "S004",
+      "control",
+      4.92
+     ],
+     [
+      "S005",
+      "control",
+      4.76
+     ],
+     [
+      "S006",
+      "control",
+      4.75
+     ],
+     [
+      "S007",
+      "control",
+      6.98
+     ],
+     [
+      "S008",
+      "control",
+      5.12
+     ],
+     [
+      "S009",
+      "control",
+      2.99
+     ],
+     [
+      "S010",
+      "low",
+      4.13
+     ],
+     [
+      "S011",
+      "low",
+      6.5
+     ],
+     [
+      "S012",
+      "low",
+      5.49
+     ],
+     [
+      "S013",
+      "low",
+      5.91
+     ],
+     [
+      "S014",
+      "low",
+      6.89
+     ],
+     [
+      "S015",
+      "low",
+      5.42
+     ],
+     [
+      "S016",
+      "low",
+      6.92
+     ],
+     [
+      "S017",
+      "low",
+      7.54
+     ],
+     [
+      "S018",
+      "low",
+      3.16
+     ],
+     [
+      "S019",
+      "middle",
+      5.37
+     ],
+     [
+      "S020",
+      "middle",
+      5.28
+     ],
+     [
+      "S021",
+      "middle",
+      5.51
+     ],
+     [
+      "S022",
+      "middle",
+      5.75
+     ],
+     [
+      "S023",
+      "middle",
+      7.14
+     ],
+     [
+      "S024",
+      "middle",
+      6.33
+     ],
+     [
+      "S025",
+      "middle",
+      5.79
+     ],
+     [
+      "S026",
+      "middle",
+      7.83
+     ],
+     [
+      "S027",
+      "middle",
+      5.11
+     ],
+     [
+      "S028",
+      "middle",
+      5.55
+     ],
+     [
+      "S029",
+      "high",
+      5.77
+     ],
+     [
+      "S030",
+      "high",
+      4.44
+     ],
+     [
+      "S031",
+      "high",
+      5.99
+     ],
+     [
+      "S032",
+      "high",
+      6.37
+     ],
+     [
+      "S033",
+      "high",
+      6.59
+     ],
+     [
+      "S034",
+      "high",
+      7.48
+     ],
+     [
+      "S035",
+      "high",
+      8
+     ],
+     [
+      "S036",
+      "high",
+      4.82
+     ]
+    ],
+    "seed": 3002,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 9,
+       "low": 9,
+       "middle": 10,
+       "high": 8
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 4.8133333333333335,
+       "low": 5.773333333333333,
+       "middle": 5.966,
+       "high": 6.1825
+      }
+     ],
+     [
+      "F (Welch)",
+      2.6834291097920047
+     ],
+     [
+      "df",
+      [
+       3,
+       17.00259643656485
+      ]
+     ],
+     [
+      "p",
+      0.07947633819675233
+     ],
+     [
+      "follow-up low minus control: difference in means; 95% interval, not adjusted; Welch's t; df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       0.96,
+       -0.28943658911615944,
+       2.2094365891161596,
+       1.6404066158714767,
+       14.72022134850224,
+       0.12210888785499859,
+       0.12210888785499859
+      ]
+     ],
+     [
+      "follow-up middle minus control: difference in means; 95% interval, not adjusted; Welch's t; df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       1.1526666666666667,
+       0.20707477528256102,
+       2.098258558050772,
+       2.5868035112632444,
+       15.800000225518819,
+       0.02001095006647383,
+       0.06003285019942149
+      ]
+     ],
+     [
+      "follow-up high minus control: difference in means; 95% interval, not adjusted; Welch's t; df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       1.3691666666666666,
+       0.18532945632533737,
+       2.553003877007996,
+       2.481354280663818,
+       13.951950018574815,
+       0.026450765817687114,
+       0.06003285019942149
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "welch",
+     "family": "control",
+     "size": 3,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.12210888785499859,
+       "adj": 0.12210888785499859,
+       "diff": 0.96
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.02001095006647383,
+       "adj": 0.06003285019942149,
+       "diff": 1.1526666666666667
+      },
+      {
+       "i": 0,
+       "j": 3,
+       "p": 0.026450765817687114,
+       "adj": 0.06003285019942149,
+       "diff": 1.3691666666666666
+      }
+     ],
+     "minAdj": 0.06003285019942149
+    }
+   }
+  },
+  {
+   "name": "f-gh-pairs",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "welchanova",
+    "follow": "pairs",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 8"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      6.28
+     ],
+     [
+      "S002",
+      "control",
+      2.56
+     ],
+     [
+      "S003",
+      "control",
+      4.45
+     ],
+     [
+      "S004",
+      "control",
+      5.29
+     ],
+     [
+      "S005",
+      "control",
+      2.04
+     ],
+     [
+      "S006",
+      "control",
+      3.36
+     ],
+     [
+      "S007",
+      "control",
+      6.53
+     ],
+     [
+      "S008",
+      "control",
+      7.33
+     ],
+     [
+      "S009",
+      "control",
+      3.48
+     ],
+     [
+      "S010",
+      "control",
+      6.49
+     ],
+     [
+      "S011",
+      "low",
+      5.67
+     ],
+     [
+      "S012",
+      "low",
+      6.95
+     ],
+     [
+      "S013",
+      "low",
+      4.11
+     ],
+     [
+      "S014",
+      "low",
+      5.04
+     ],
+     [
+      "S015",
+      "low",
+      6.17
+     ],
+     [
+      "S016",
+      "low",
+      7.42
+     ],
+     [
+      "S017",
+      "low",
+      5.48
+     ],
+     [
+      "S018",
+      "low",
+      7.01
+     ],
+     [
+      "S019",
+      "low",
+      5.06
+     ],
+     [
+      "S020",
+      "low",
+      4.32
+     ],
+     [
+      "S021",
+      "low",
+      4.56
+     ],
+     [
+      "S022",
+      "low",
+      6.06
+     ],
+     [
+      "S023",
+      "high",
+      7.29
+     ],
+     [
+      "S024",
+      "high",
+      5.9
+     ],
+     [
+      "S025",
+      "high",
+      10.96
+     ],
+     [
+      "S026",
+      "high",
+      8.23
+     ],
+     [
+      "S027",
+      "high",
+      8.5
+     ],
+     [
+      "S028",
+      "high",
+      6.32
+     ],
+     [
+      "S029",
+      "high",
+      6.89
+     ],
+     [
+      "S030",
+      "high",
+      8.79
+     ],
+     [
+      "S031",
+      "high",
+      8.01
+     ]
+    ],
+    "seed": 3003,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 10,
+       "low": 12,
+       "high": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 4.781,
+       "low": 5.654166666666667,
+       "high": 7.876666666666667
+      }
+     ],
+     [
+      "F (Welch)",
+      9.201829714073234
+     ],
+     [
+      "df",
+      [
+       2,
+       16.180300985372014
+      ]
+     ],
+     [
+      "p",
+      0.0021436574517583206
+     ],
+     [
+      "follow-up low minus control: difference in means; simultaneous 95% interval (Games-Howell); Games-Howell p",
+      [
+       0.8731666666666671,
+       -0.8772944299257328,
+       2.623627763259067,
+       0.41517412206792087
+      ]
+     ],
+     [
+      "follow-up high minus control: difference in means; simultaneous 95% interval (Games-Howell); Games-Howell p",
+      [
+       3.0956666666666672,
+       1.0996751117600394,
+       5.0916582215732955,
+       0.0026656673284534216
+      ]
+     ],
+     [
+      "follow-up high minus low: difference in means; simultaneous 95% interval (Games-Howell); Games-Howell p",
+      [
+       2.2225,
+       0.6570495177967874,
+       3.787950482203213,
+       0.0061311859397604074
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "gameshowell",
+     "family": "pairs",
+     "size": 3,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.41517412206792087,
+       "adj": 0.41517412206792087,
+       "diff": 0.8731666666666671
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.0026656673284534216,
+       "adj": 0.0026656673284534216,
+       "diff": 3.0956666666666672
+      },
+      {
+       "i": 1,
+       "j": 2,
+       "p": 0.0061311859397604074,
+       "adj": 0.0061311859397604074,
+       "diff": 2.2225
+      }
+     ],
+     "minAdj": 0.0026656673284534216
+    }
+   }
+  },
+  {
+   "name": "f-gh-pairs-4",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "middle",
+    "high"
+   ],
+   "choice": {
+    "id": "welchanova",
+    "follow": "pairs",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 8"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      3.41
+     ],
+     [
+      "S002",
+      "control",
+      5.09
+     ],
+     [
+      "S003",
+      "control",
+      2.46
+     ],
+     [
+      "S004",
+      "control",
+      4.98
+     ],
+     [
+      "S005",
+      "control",
+      5.74
+     ],
+     [
+      "S006",
+      "control",
+      5.32
+     ],
+     [
+      "S007",
+      "control",
+      4.6
+     ],
+     [
+      "S008",
+      "control",
+      7
+     ],
+     [
+      "S009",
+      "low",
+      5.13
+     ],
+     [
+      "S010",
+      "low",
+      5.81
+     ],
+     [
+      "S011",
+      "low",
+      6.47
+     ],
+     [
+      "S012",
+      "low",
+      5.82
+     ],
+     [
+      "S013",
+      "low",
+      6.32
+     ],
+     [
+      "S014",
+      "low",
+      5.41
+     ],
+     [
+      "S015",
+      "low",
+      6.63
+     ],
+     [
+      "S016",
+      "low",
+      5.93
+     ],
+     [
+      "S017",
+      "low",
+      5.29
+     ],
+     [
+      "S018",
+      "middle",
+      5.52
+     ],
+     [
+      "S019",
+      "middle",
+      6.06
+     ],
+     [
+      "S020",
+      "middle",
+      5.34
+     ],
+     [
+      "S021",
+      "middle",
+      4.59
+     ],
+     [
+      "S022",
+      "middle",
+      6.71
+     ],
+     [
+      "S023",
+      "middle",
+      5.06
+     ],
+     [
+      "S024",
+      "middle",
+      6.31
+     ],
+     [
+      "S025",
+      "middle",
+      5.15
+     ],
+     [
+      "S026",
+      "middle",
+      3.61
+     ],
+     [
+      "S027",
+      "middle",
+      5.8
+     ],
+     [
+      "S028",
+      "high",
+      6.75
+     ],
+     [
+      "S029",
+      "high",
+      5.75
+     ],
+     [
+      "S030",
+      "high",
+      6.95
+     ],
+     [
+      "S031",
+      "high",
+      6.93
+     ],
+     [
+      "S032",
+      "high",
+      7.7
+     ],
+     [
+      "S033",
+      "high",
+      6.8
+     ],
+     [
+      "S034",
+      "high",
+      6.33
+     ],
+     [
+      "S035",
+      "high",
+      7.32
+     ],
+     [
+      "S036",
+      "high",
+      7.37
+     ],
+     [
+      "S037",
+      "high",
+      6.17
+     ],
+     [
+      "S038",
+      "high",
+      6.03
+     ]
+    ],
+    "seed": 3004,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 8,
+       "low": 9,
+       "middle": 10,
+       "high": 11
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 4.825,
+       "low": 5.8677777777777775,
+       "middle": 5.415,
+       "high": 6.736363636363636
+      }
+     ],
+     [
+      "F (Welch)",
+      8.11729008909223
+     ],
+     [
+      "df",
+      [
+       3,
+       17.306832436565223
+      ]
+     ],
+     [
+      "p",
+      0.0013697407078845634
+     ],
+     [
+      "follow-up low minus control: difference in means; simultaneous 95% interval (Games-Howell); Games-Howell p",
+      [
+       1.0427777777777774,
+       -0.5968001549346915,
+       2.6823557104902465,
+       0.25979148408493175
+      ]
+     ],
+     [
+      "follow-up middle minus control: difference in means; simultaneous 95% interval (Games-Howell); Games-Howell p",
+      [
+       0.5899999999999999,
+       -1.1074460359243334,
+       2.287446035924333,
+       0.7305193955304414
+      ]
+     ],
+     [
+      "follow-up high minus control: difference in means; simultaneous 95% interval (Games-Howell); Games-Howell p",
+      [
+       1.9113636363636362,
+       0.27071150899645535,
+       3.552015763730817,
+       0.02314977775311662
+      ]
+     ],
+     [
+      "follow-up middle minus low: difference in means; simultaneous 95% interval (Games-Howell); Games-Howell p",
+      [
+       -0.4527777777777775,
+       -1.414667310337669,
+       0.5091117547821139,
+       0.542684823094143
+      ]
+     ],
+     [
+      "follow-up high minus low: difference in means; simultaneous 95% interval (Games-Howell); Games-Howell p",
+      [
+       0.8685858585858588,
+       0.14784884695727796,
+       1.5893228702144397,
+       0.015192252509517319
+      ]
+     ],
+     [
+      "follow-up high minus middle: difference in means; simultaneous 95% interval (Games-Howell); Games-Howell p",
+      [
+       1.3213636363636363,
+       0.35450333936820577,
+       2.288223933359067,
+       0.00623053158380597
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "gameshowell",
+     "family": "pairs",
+     "size": 6,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.25979148408493175,
+       "adj": 0.25979148408493175,
+       "diff": 1.0427777777777774
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.7305193955304414,
+       "adj": 0.7305193955304414,
+       "diff": 0.5899999999999999
+      },
+      {
+       "i": 0,
+       "j": 3,
+       "p": 0.02314977775311662,
+       "adj": 0.02314977775311662,
+       "diff": 1.9113636363636362
+      },
+      {
+       "i": 1,
+       "j": 2,
+       "p": 0.542684823094143,
+       "adj": 0.542684823094143,
+       "diff": -0.4527777777777775
+      },
+      {
+       "i": 1,
+       "j": 3,
+       "p": 0.015192252509517319,
+       "adj": 0.015192252509517319,
+       "diff": 0.8685858585858588
+      },
+      {
+       "i": 2,
+       "j": 3,
+       "p": 0.00623053158380597,
+       "adj": 0.00623053158380597,
+       "diff": 1.3213636363636363
+      }
+     ],
+     "minAdj": 0.00623053158380597
+    }
+   }
+  },
+  {
+   "name": "f-mw-control",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "kruskal",
+    "follow": "control",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 10"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      3
+     ],
+     [
+      "S002",
+      "control",
+      2
+     ],
+     [
+      "S003",
+      "control",
+      3
+     ],
+     [
+      "S004",
+      "control",
+      3
+     ],
+     [
+      "S005",
+      "control",
+      3
+     ],
+     [
+      "S006",
+      "control",
+      2
+     ],
+     [
+      "S007",
+      "control",
+      3
+     ],
+     [
+      "S008",
+      "control",
+      4
+     ],
+     [
+      "S009",
+      "control",
+      2
+     ],
+     [
+      "S010",
+      "low",
+      3
+     ],
+     [
+      "S011",
+      "low",
+      4
+     ],
+     [
+      "S012",
+      "low",
+      5
+     ],
+     [
+      "S013",
+      "low",
+      3
+     ],
+     [
+      "S014",
+      "low",
+      5
+     ],
+     [
+      "S015",
+      "low",
+      2
+     ],
+     [
+      "S016",
+      "low",
+      2
+     ],
+     [
+      "S017",
+      "low",
+      5
+     ],
+     [
+      "S018",
+      "low",
+      4
+     ],
+     [
+      "S019",
+      "high",
+      4
+     ],
+     [
+      "S020",
+      "high",
+      5
+     ],
+     [
+      "S021",
+      "high",
+      5
+     ],
+     [
+      "S022",
+      "high",
+      3
+     ],
+     [
+      "S023",
+      "high",
+      4
+     ],
+     [
+      "S024",
+      "high",
+      3
+     ],
+     [
+      "S025",
+      "high",
+      3
+     ],
+     [
+      "S026",
+      "high",
+      4
+     ]
+    ],
+    "seed": 3005,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Kruskal-Wallis test",
+    "id": "kruskal",
+    "assumptions": "Independent values; only their order is used.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 9,
+       "low": 9,
+       "high": 8
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 2.7777777777777777,
+       "low": 3.6666666666666665,
+       "high": 3.875
+      }
+     ],
+     [
+      "H (tie-corrected)",
+      5.695478998551636
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.05797522590377999
+     ],
+     [
+      "follow-up low minus control: U (pairs in which low is larger; ties count a half); p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       58,
+       0.12122583299053888,
+       0.12122583299053888
+      ]
+     ],
+     [
+      "follow-up high minus control: U (pairs in which high is larger; ties count a half); p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       60,
+       0.022706705059646233,
+       0.045413410119292466
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "mannwhitney",
+     "family": "control",
+     "size": 2,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.12122583299053888,
+       "adj": 0.12122583299053888,
+       "diff": 1
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.022706705059646233,
+       "adj": 0.045413410119292466,
+       "diff": 1
+      }
+     ],
+     "minAdj": 0.045413410119292466
+    }
+   }
+  },
+  {
+   "name": "f-mw-pairs-count",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "kruskal",
+    "follow": "pairs",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 10"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      13
+     ],
+     [
+      "S002",
+      "control",
+      20
+     ],
+     [
+      "S003",
+      "control",
+      17
+     ],
+     [
+      "S004",
+      "control",
+      16
+     ],
+     [
+      "S005",
+      "control",
+      19
+     ],
+     [
+      "S006",
+      "control",
+      20
+     ],
+     [
+      "S007",
+      "control",
+      13
+     ],
+     [
+      "S008",
+      "control",
+      28
+     ],
+     [
+      "S009",
+      "control",
+      12
+     ],
+     [
+      "S010",
+      "control",
+      29
+     ],
+     [
+      "S011",
+      "control",
+      18
+     ],
+     [
+      "S012",
+      "control",
+      26
+     ],
+     [
+      "S013",
+      "control",
+      16
+     ],
+     [
+      "S014",
+      "control",
+      23
+     ],
+     [
+      "S015",
+      "control",
+      17
+     ],
+     [
+      "S016",
+      "control",
+      8
+     ],
+     [
+      "S017",
+      "control",
+      13
+     ],
+     [
+      "S018",
+      "control",
+      15
+     ],
+     [
+      "S019",
+      "control",
+      30
+     ],
+     [
+      "S020",
+      "control",
+      13
+     ],
+     [
+      "S021",
+      "low",
+      28
+     ],
+     [
+      "S022",
+      "low",
+      27
+     ],
+     [
+      "S023",
+      "low",
+      13
+     ],
+     [
+      "S024",
+      "low",
+      17
+     ],
+     [
+      "S025",
+      "low",
+      38
+     ],
+     [
+      "S026",
+      "low",
+      23
+     ],
+     [
+      "S027",
+      "low",
+      28
+     ],
+     [
+      "S028",
+      "low",
+      18
+     ],
+     [
+      "S029",
+      "low",
+      31
+     ],
+     [
+      "S030",
+      "low",
+      23
+     ],
+     [
+      "S031",
+      "low",
+      29
+     ],
+     [
+      "S032",
+      "low",
+      26
+     ],
+     [
+      "S033",
+      "low",
+      38
+     ],
+     [
+      "S034",
+      "low",
+      32
+     ],
+     [
+      "S035",
+      "low",
+      30
+     ],
+     [
+      "S036",
+      "low",
+      35
+     ],
+     [
+      "S037",
+      "low",
+      23
+     ],
+     [
+      "S038",
+      "low",
+      19
+     ],
+     [
+      "S039",
+      "low",
+      13
+     ],
+     [
+      "S040",
+      "low",
+      35
+     ],
+     [
+      "S041",
+      "high",
+      22
+     ],
+     [
+      "S042",
+      "high",
+      39
+     ],
+     [
+      "S043",
+      "high",
+      33
+     ],
+     [
+      "S044",
+      "high",
+      35
+     ],
+     [
+      "S045",
+      "high",
+      27
+     ],
+     [
+      "S046",
+      "high",
+      33
+     ],
+     [
+      "S047",
+      "high",
+      37
+     ],
+     [
+      "S048",
+      "high",
+      35
+     ],
+     [
+      "S049",
+      "high",
+      24
+     ],
+     [
+      "S050",
+      "high",
+      26
+     ],
+     [
+      "S051",
+      "high",
+      30
+     ],
+     [
+      "S052",
+      "high",
+      27
+     ],
+     [
+      "S053",
+      "high",
+      39
+     ],
+     [
+      "S054",
+      "high",
+      26
+     ],
+     [
+      "S055",
+      "high",
+      32
+     ],
+     [
+      "S056",
+      "high",
+      31
+     ],
+     [
+      "S057",
+      "high",
+      28
+     ],
+     [
+      "S058",
+      "high",
+      20
+     ],
+     [
+      "S059",
+      "high",
+      34
+     ],
+     [
+      "S060",
+      "high",
+      42
+     ]
+    ],
+    "seed": 3006,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Kruskal-Wallis test",
+    "id": "kruskal",
+    "assumptions": "Independent values; only their order is used.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 20,
+       "low": 20,
+       "high": 20
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 18.3,
+       "low": 26.3,
+       "high": 31
+      }
+     ],
+     [
+      "H (tie-corrected)",
+      22.887281972694332
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.00001071741053204577
+     ],
+     [
+      "follow-up low minus control: U (pairs in which low is larger; ties count a half); p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       315,
+       0.0013552323413521838,
+       0.0027104646827043675
+      ]
+     ],
+     [
+      "follow-up high minus control: U (pairs in which high is larger; ties count a half); p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       369,
+       4.6402329131932086e-7,
+       0.0000013920698739579626
+      ]
+     ],
+     [
+      "follow-up high minus low: U (pairs in which high is larger; ties count a half); p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       268.5,
+       0.06401265385160526,
+       0.06401265385160526
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "mannwhitney",
+     "family": "pairs",
+     "size": 3,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.0013552323413521838,
+       "adj": 0.0027104646827043675,
+       "diff": 10.5
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 4.6402329131932086e-7,
+       "adj": 0.0000013920698739579626,
+       "diff": 14.5
+      },
+      {
+       "i": 1,
+       "j": 2,
+       "p": 0.06401265385160526,
+       "adj": 0.06401265385160526,
+       "diff": 4
+      }
+     ],
+     "minAdj": 0.0000013920698739579626
+    }
+   }
+  },
+  {
+   "name": "f-fisher-control",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "chisq",
+    "follow": "control",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 25"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "yes"
+     ],
+     [
+      "S002",
+      "control",
+      "no"
+     ],
+     [
+      "S003",
+      "control",
+      "yes"
+     ],
+     [
+      "S004",
+      "control",
+      "no"
+     ],
+     [
+      "S005",
+      "control",
+      "yes"
+     ],
+     [
+      "S006",
+      "control",
+      "no"
+     ],
+     [
+      "S007",
+      "control",
+      "no"
+     ],
+     [
+      "S008",
+      "control",
+      "no"
+     ],
+     [
+      "S009",
+      "control",
+      "no"
+     ],
+     [
+      "S010",
+      "control",
+      "no"
+     ],
+     [
+      "S011",
+      "control",
+      "no"
+     ],
+     [
+      "S012",
+      "control",
+      "no"
+     ],
+     [
+      "S013",
+      "control",
+      "no"
+     ],
+     [
+      "S014",
+      "control",
+      "yes"
+     ],
+     [
+      "S015",
+      "control",
+      "no"
+     ],
+     [
+      "S016",
+      "control",
+      "yes"
+     ],
+     [
+      "S017",
+      "control",
+      "no"
+     ],
+     [
+      "S018",
+      "control",
+      "no"
+     ],
+     [
+      "S019",
+      "control",
+      "no"
+     ],
+     [
+      "S020",
+      "control",
+      "no"
+     ],
+     [
+      "S021",
+      "low",
+      "yes"
+     ],
+     [
+      "S022",
+      "low",
+      "no"
+     ],
+     [
+      "S023",
+      "low",
+      "no"
+     ],
+     [
+      "S024",
+      "low",
+      "yes"
+     ],
+     [
+      "S025",
+      "low",
+      "yes"
+     ],
+     [
+      "S026",
+      "low",
+      "no"
+     ],
+     [
+      "S027",
+      "low",
+      "yes"
+     ],
+     [
+      "S028",
+      "low",
+      "no"
+     ],
+     [
+      "S029",
+      "low",
+      "no"
+     ],
+     [
+      "S030",
+      "low",
+      "yes"
+     ],
+     [
+      "S031",
+      "low",
+      "yes"
+     ],
+     [
+      "S032",
+      "low",
+      "no"
+     ],
+     [
+      "S033",
+      "low",
+      "no"
+     ],
+     [
+      "S034",
+      "low",
+      "yes"
+     ],
+     [
+      "S035",
+      "low",
+      "yes"
+     ],
+     [
+      "S036",
+      "low",
+      "yes"
+     ],
+     [
+      "S037",
+      "low",
+      "no"
+     ],
+     [
+      "S038",
+      "low",
+      "no"
+     ],
+     [
+      "S039",
+      "low",
+      "no"
+     ],
+     [
+      "S040",
+      "low",
+      "no"
+     ],
+     [
+      "S041",
+      "high",
+      "yes"
+     ],
+     [
+      "S042",
+      "high",
+      "yes"
+     ],
+     [
+      "S043",
+      "high",
+      "no"
+     ],
+     [
+      "S044",
+      "high",
+      "yes"
+     ],
+     [
+      "S045",
+      "high",
+      "yes"
+     ],
+     [
+      "S046",
+      "high",
+      "yes"
+     ],
+     [
+      "S047",
+      "high",
+      "yes"
+     ],
+     [
+      "S048",
+      "high",
+      "yes"
+     ],
+     [
+      "S049",
+      "high",
+      "yes"
+     ],
+     [
+      "S050",
+      "high",
+      "no"
+     ],
+     [
+      "S051",
+      "high",
+      "yes"
+     ],
+     [
+      "S052",
+      "high",
+      "yes"
+     ],
+     [
+      "S053",
+      "high",
+      "yes"
+     ],
+     [
+      "S054",
+      "high",
+      "no"
+     ],
+     [
+      "S055",
+      "high",
+      "yes"
+     ],
+     [
+      "S056",
+      "high",
+      "no"
+     ],
+     [
+      "S057",
+      "high",
+      "no"
+     ],
+     [
+      "S058",
+      "high",
+      "yes"
+     ],
+     [
+      "S059",
+      "high",
+      "no"
+     ],
+     [
+      "S060",
+      "high",
+      "yes"
+     ]
+    ],
+    "seed": 3007,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Chi-square test of independence",
+    "id": "chisq",
+    "assumptions": "Independent individuals, each counted once; expected counts reported.",
+    "lines": [
+     [
+      "table (rows: control, low, high; columns: no, yes)",
+      [
+       [
+        15,
+        5
+       ],
+       [
+        11,
+        9
+       ],
+       [
+        6,
+        14
+       ]
+      ]
+     ],
+     [
+      "chi-square (no continuity correction)",
+      8.169642857142856
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "smallest expected count",
+      9.333333333333334
+     ],
+     [
+      "p",
+      0.016826143716226163
+     ],
+     [
+      "follow-up low minus control: share with a yes, low and control; Fisher's exact test; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       0.45,
+       0.25,
+       0.3202657607551934,
+       0.3202657607551934
+      ]
+     ],
+     [
+      "follow-up high minus control: share with a yes, high and control; Fisher's exact test; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       0.7,
+       0.25,
+       0.010386702198860634,
+       0.020773404397721268
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "fisher",
+     "family": "control",
+     "size": 2,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.3202657607551934,
+       "adj": 0.3202657607551934,
+       "diff": 0.2
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.010386702198860634,
+       "adj": 0.020773404397721268,
+       "diff": 0.44999999999999996
+      }
+     ],
+     "minAdj": 0.020773404397721268
+    }
+   }
+  },
+  {
+   "name": "f-chisq-pairs",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "chisq",
+    "follow": "pairs",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 25"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "type 1"
+     ],
+     [
+      "S002",
+      "control",
+      "type 2"
+     ],
+     [
+      "S003",
+      "control",
+      "type 1"
+     ],
+     [
+      "S004",
+      "control",
+      "type 3"
+     ],
+     [
+      "S005",
+      "control",
+      "type 1"
+     ],
+     [
+      "S006",
+      "control",
+      "type 1"
+     ],
+     [
+      "S007",
+      "control",
+      "type 2"
+     ],
+     [
+      "S008",
+      "control",
+      "type 1"
+     ],
+     [
+      "S009",
+      "control",
+      "type 2"
+     ],
+     [
+      "S010",
+      "control",
+      "type 3"
+     ],
+     [
+      "S011",
+      "control",
+      "type 2"
+     ],
+     [
+      "S012",
+      "control",
+      "type 1"
+     ],
+     [
+      "S013",
+      "control",
+      "type 3"
+     ],
+     [
+      "S014",
+      "control",
+      "type 3"
+     ],
+     [
+      "S015",
+      "control",
+      "type 1"
+     ],
+     [
+      "S016",
+      "control",
+      "type 2"
+     ],
+     [
+      "S017",
+      "control",
+      "type 3"
+     ],
+     [
+      "S018",
+      "control",
+      "type 3"
+     ],
+     [
+      "S019",
+      "control",
+      "type 1"
+     ],
+     [
+      "S020",
+      "control",
+      "type 2"
+     ],
+     [
+      "S021",
+      "control",
+      "type 1"
+     ],
+     [
+      "S022",
+      "control",
+      "type 2"
+     ],
+     [
+      "S023",
+      "control",
+      "type 1"
+     ],
+     [
+      "S024",
+      "control",
+      "type 2"
+     ],
+     [
+      "S025",
+      "control",
+      "type 2"
+     ],
+     [
+      "S026",
+      "control",
+      "type 1"
+     ],
+     [
+      "S027",
+      "control",
+      "type 2"
+     ],
+     [
+      "S028",
+      "control",
+      "type 3"
+     ],
+     [
+      "S029",
+      "control",
+      "type 1"
+     ],
+     [
+      "S030",
+      "control",
+      "type 2"
+     ],
+     [
+      "S031",
+      "control",
+      "type 1"
+     ],
+     [
+      "S032",
+      "control",
+      "type 2"
+     ],
+     [
+      "S033",
+      "control",
+      "type 2"
+     ],
+     [
+      "S034",
+      "control",
+      "type 2"
+     ],
+     [
+      "S035",
+      "control",
+      "type 2"
+     ],
+     [
+      "S036",
+      "control",
+      "type 1"
+     ],
+     [
+      "S037",
+      "control",
+      "type 3"
+     ],
+     [
+      "S038",
+      "control",
+      "type 1"
+     ],
+     [
+      "S039",
+      "control",
+      "type 2"
+     ],
+     [
+      "S040",
+      "control",
+      "type 2"
+     ],
+     [
+      "S041",
+      "low",
+      "type 1"
+     ],
+     [
+      "S042",
+      "low",
+      "type 2"
+     ],
+     [
+      "S043",
+      "low",
+      "type 1"
+     ],
+     [
+      "S044",
+      "low",
+      "type 3"
+     ],
+     [
+      "S045",
+      "low",
+      "type 3"
+     ],
+     [
+      "S046",
+      "low",
+      "type 3"
+     ],
+     [
+      "S047",
+      "low",
+      "type 2"
+     ],
+     [
+      "S048",
+      "low",
+      "type 1"
+     ],
+     [
+      "S049",
+      "low",
+      "type 1"
+     ],
+     [
+      "S050",
+      "low",
+      "type 2"
+     ],
+     [
+      "S051",
+      "low",
+      "type 3"
+     ],
+     [
+      "S052",
+      "low",
+      "type 1"
+     ],
+     [
+      "S053",
+      "low",
+      "type 2"
+     ],
+     [
+      "S054",
+      "low",
+      "type 2"
+     ],
+     [
+      "S055",
+      "low",
+      "type 1"
+     ],
+     [
+      "S056",
+      "low",
+      "type 1"
+     ],
+     [
+      "S057",
+      "low",
+      "type 3"
+     ],
+     [
+      "S058",
+      "low",
+      "type 2"
+     ],
+     [
+      "S059",
+      "low",
+      "type 1"
+     ],
+     [
+      "S060",
+      "low",
+      "type 2"
+     ],
+     [
+      "S061",
+      "low",
+      "type 1"
+     ],
+     [
+      "S062",
+      "low",
+      "type 1"
+     ],
+     [
+      "S063",
+      "low",
+      "type 2"
+     ],
+     [
+      "S064",
+      "low",
+      "type 2"
+     ],
+     [
+      "S065",
+      "low",
+      "type 3"
+     ],
+     [
+      "S066",
+      "low",
+      "type 3"
+     ],
+     [
+      "S067",
+      "low",
+      "type 3"
+     ],
+     [
+      "S068",
+      "low",
+      "type 1"
+     ],
+     [
+      "S069",
+      "low",
+      "type 1"
+     ],
+     [
+      "S070",
+      "low",
+      "type 2"
+     ],
+     [
+      "S071",
+      "low",
+      "type 2"
+     ],
+     [
+      "S072",
+      "low",
+      "type 3"
+     ],
+     [
+      "S073",
+      "low",
+      "type 2"
+     ],
+     [
+      "S074",
+      "low",
+      "type 3"
+     ],
+     [
+      "S075",
+      "low",
+      "type 1"
+     ],
+     [
+      "S076",
+      "low",
+      "type 3"
+     ],
+     [
+      "S077",
+      "low",
+      "type 2"
+     ],
+     [
+      "S078",
+      "low",
+      "type 2"
+     ],
+     [
+      "S079",
+      "low",
+      "type 2"
+     ],
+     [
+      "S080",
+      "low",
+      "type 2"
+     ],
+     [
+      "S081",
+      "high",
+      "type 1"
+     ],
+     [
+      "S082",
+      "high",
+      "type 2"
+     ],
+     [
+      "S083",
+      "high",
+      "type 1"
+     ],
+     [
+      "S084",
+      "high",
+      "type 1"
+     ],
+     [
+      "S085",
+      "high",
+      "type 1"
+     ],
+     [
+      "S086",
+      "high",
+      "type 3"
+     ],
+     [
+      "S087",
+      "high",
+      "type 2"
+     ],
+     [
+      "S088",
+      "high",
+      "type 3"
+     ],
+     [
+      "S089",
+      "high",
+      "type 3"
+     ],
+     [
+      "S090",
+      "high",
+      "type 2"
+     ],
+     [
+      "S091",
+      "high",
+      "type 3"
+     ],
+     [
+      "S092",
+      "high",
+      "type 1"
+     ],
+     [
+      "S093",
+      "high",
+      "type 2"
+     ],
+     [
+      "S094",
+      "high",
+      "type 1"
+     ],
+     [
+      "S095",
+      "high",
+      "type 1"
+     ],
+     [
+      "S096",
+      "high",
+      "type 1"
+     ],
+     [
+      "S097",
+      "high",
+      "type 3"
+     ],
+     [
+      "S098",
+      "high",
+      "type 2"
+     ],
+     [
+      "S099",
+      "high",
+      "type 2"
+     ],
+     [
+      "S100",
+      "high",
+      "type 1"
+     ],
+     [
+      "S101",
+      "high",
+      "type 3"
+     ],
+     [
+      "S102",
+      "high",
+      "type 1"
+     ],
+     [
+      "S103",
+      "high",
+      "type 1"
+     ],
+     [
+      "S104",
+      "high",
+      "type 2"
+     ],
+     [
+      "S105",
+      "high",
+      "type 1"
+     ],
+     [
+      "S106",
+      "high",
+      "type 1"
+     ],
+     [
+      "S107",
+      "high",
+      "type 3"
+     ],
+     [
+      "S108",
+      "high",
+      "type 2"
+     ],
+     [
+      "S109",
+      "high",
+      "type 1"
+     ],
+     [
+      "S110",
+      "high",
+      "type 1"
+     ],
+     [
+      "S111",
+      "high",
+      "type 3"
+     ],
+     [
+      "S112",
+      "high",
+      "type 2"
+     ],
+     [
+      "S113",
+      "high",
+      "type 1"
+     ],
+     [
+      "S114",
+      "high",
+      "type 3"
+     ],
+     [
+      "S115",
+      "high",
+      "type 1"
+     ],
+     [
+      "S116",
+      "high",
+      "type 1"
+     ],
+     [
+      "S117",
+      "high",
+      "type 1"
+     ],
+     [
+      "S118",
+      "high",
+      "type 3"
+     ],
+     [
+      "S119",
+      "high",
+      "type 3"
+     ],
+     [
+      "S120",
+      "high",
+      "type 1"
+     ]
+    ],
+    "seed": 3008,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Chi-square test of independence",
+    "id": "chisq",
+    "assumptions": "Independent individuals, each counted once; expected counts reported.",
+    "lines": [
+     [
+      "table (rows: control, low, high; columns: type 1, type 2, type 3)",
+      [
+       [
+        15,
+        17,
+        8
+       ],
+       [
+        13,
+        16,
+        11
+       ],
+       [
+        20,
+        9,
+        11
+       ]
+      ]
+     ],
+     [
+      "chi-square (no continuity correction)",
+      4.939285714285714
+     ],
+     [
+      "df",
+      4
+     ],
+     [
+      "smallest expected count",
+      10
+     ],
+     [
+      "p",
+      0.2935840845947525
+     ],
+     [
+      "follow-up low minus control: chi-square (no continuity correction); df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       0.6468443836864889,
+       2,
+       0.7236682630255042,
+       0.7236682630255042
+      ]
+     ],
+     [
+      "follow-up high minus control: chi-square (no continuity correction); df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       3.649508386350492,
+       2,
+       0.16125727739783913,
+       0.4837718321935174
+      ]
+     ],
+     [
+      "follow-up high minus low: chi-square (no continuity correction); df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       3.444848484848485,
+       2,
+       0.1786325739155593,
+       0.4837718321935174
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "chisq",
+     "family": "pairs",
+     "size": 3,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.7236682630255042,
+       "adj": 0.7236682630255042,
+       "diff": null
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.16125727739783913,
+       "adj": 0.4837718321935174,
+       "diff": null
+      },
+      {
+       "i": 1,
+       "j": 2,
+       "p": 0.1786325739155593,
+       "adj": 0.4837718321935174,
+       "diff": null
+      }
+     ],
+     "minAdj": 0.4837718321935174
+    }
+   }
+  },
+  {
+   "name": "f-logrank-control",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "kaplanmeier",
+    "follow": "control",
+    "summary": null,
+    "start": false,
+    "blocks": [],
+    "label": "row 34"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "time",
+     "event"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S002",
+      "control",
+      5.66,
+      1
+     ],
+     [
+      "S003",
+      "control",
+      5.38,
+      1
+     ],
+     [
+      "S004",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S005",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S006",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S007",
+      "control",
+      9.92,
+      1
+     ],
+     [
+      "S008",
+      "control",
+      9.58,
+      1
+     ],
+     [
+      "S009",
+      "control",
+      2.22,
+      1
+     ],
+     [
+      "S010",
+      "control",
+      3.55,
+      1
+     ],
+     [
+      "S011",
+      "control",
+      17.97,
+      1
+     ],
+     [
+      "S012",
+      "control",
+      10.15,
+      1
+     ],
+     [
+      "S013",
+      "control",
+      6.41,
+      1
+     ],
+     [
+      "S014",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S015",
+      "control",
+      1.4,
+      1
+     ],
+     [
+      "S016",
+      "control",
+      20,
+      0
+     ],
+     [
+      "S017",
+      "control",
+      6.05,
+      1
+     ],
+     [
+      "S018",
+      "control",
+      11.27,
+      1
+     ],
+     [
+      "S019",
+      "control",
+      1.76,
+      1
+     ],
+     [
+      "S020",
+      "control",
+      7.78,
+      1
+     ],
+     [
+      "S021",
+      "low",
+      20,
+      0
+     ],
+     [
+      "S022",
+      "low",
+      10.5,
+      1
+     ],
+     [
+      "S023",
+      "low",
+      4.58,
+      1
+     ],
+     [
+      "S024",
+      "low",
+      17.64,
+      1
+     ],
+     [
+      "S025",
+      "low",
+      20,
+      0
+     ],
+     [
+      "S026",
+      "low",
+      10.32,
+      1
+     ],
+     [
+      "S027",
+      "low",
+      19.53,
+      1
+     ],
+     [
+      "S028",
+      "low",
+      20,
+      0
+     ],
+     [
+      "S029",
+      "low",
+      3,
+      1
+     ],
+     [
+      "S030",
+      "low",
+      20,
+      0
+     ],
+     [
+      "S031",
+      "low",
+      10.94,
+      1
+     ],
+     [
+      "S032",
+      "low",
+      20,
+      0
+     ],
+     [
+      "S033",
+      "low",
+      0.88,
+      1
+     ],
+     [
+      "S034",
+      "low",
+      17.56,
+      1
+     ],
+     [
+      "S035",
+      "low",
+      5.58,
+      1
+     ],
+     [
+      "S036",
+      "low",
+      15.72,
+      1
+     ],
+     [
+      "S037",
+      "low",
+      19.41,
+      1
+     ],
+     [
+      "S038",
+      "low",
+      18.36,
+      1
+     ],
+     [
+      "S039",
+      "low",
+      20,
+      0
+     ],
+     [
+      "S040",
+      "low",
+      5.18,
+      1
+     ],
+     [
+      "S041",
+      "high",
+      1.33,
+      1
+     ],
+     [
+      "S042",
+      "high",
+      3.16,
+      1
+     ],
+     [
+      "S043",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S044",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S045",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S046",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S047",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S048",
+      "high",
+      7.59,
+      1
+     ],
+     [
+      "S049",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S050",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S051",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S052",
+      "high",
+      11.16,
+      1
+     ],
+     [
+      "S053",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S054",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S055",
+      "high",
+      4.42,
+      1
+     ],
+     [
+      "S056",
+      "high",
+      13.55,
+      1
+     ],
+     [
+      "S057",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S058",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S059",
+      "high",
+      20,
+      0
+     ],
+     [
+      "S060",
+      "high",
+      18.5,
+      1
+     ]
+    ],
+    "seed": 3009,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "Kaplan-Meier curves and the log-rank test",
+    "id": "kaplanmeier",
+    "assumptions": "Independent individuals; still event-free at the end of follow-up counts as censored; censoring unrelated to the side.",
+    "lines": [
+     [
+      "events by side",
+      {
+       "control": 14,
+       "low": 14,
+       "high": 7
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 20,
+       "low": 20,
+       "high": 20
+      }
+     ],
+     [
+      "log-rank chi-square",
+      6.052325983672404
+     ],
+     [
+      "df",
+      2
+     ],
+     [
+      "p",
+      0.048501381746003464
+     ],
+     [
+      "follow-up low minus control: log-rank chi-square; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       0.38610791114629656,
+       0.5343523769098234,
+       0.5343523769098234
+      ]
+     ],
+     [
+      "follow-up high minus control: log-rank chi-square; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       5.180138932026592,
+       0.022846497008738875,
+       0.04569299401747775
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "logrank",
+     "family": "control",
+     "size": 2,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.5343523769098234,
+       "adj": 0.5343523769098234,
+       "diff": null
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.022846497008738875,
+       "adj": 0.04569299401747775,
+       "diff": null
+      }
+     ],
+     "minAdj": 0.04569299401747775
+    }
+   }
+  },
+  {
+   "name": "f-c38-control",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "welchanova",
+    "follow": "control",
+    "summary": "mean",
+    "start": false,
+    "blocks": [],
+    "label": "C38, then row 11"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      7.69
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      9.15
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      7.69
+     ],
+     [
+      "S004",
+      "control",
+      "H02",
+      12.4
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      11.77
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      12.2
+     ],
+     [
+      "S007",
+      "control",
+      "H03",
+      9.12
+     ],
+     [
+      "S008",
+      "control",
+      "H03",
+      12.19
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      11.33
+     ],
+     [
+      "S010",
+      "control",
+      "H04",
+      10.37
+     ],
+     [
+      "S011",
+      "control",
+      "H04",
+      11.62
+     ],
+     [
+      "S012",
+      "control",
+      "H04",
+      12.67
+     ],
+     [
+      "S013",
+      "control",
+      "H05",
+      12.65
+     ],
+     [
+      "S014",
+      "control",
+      "H05",
+      8.84
+     ],
+     [
+      "S015",
+      "control",
+      "H05",
+      9.34
+     ],
+     [
+      "S016",
+      "low",
+      "H06",
+      6.16
+     ],
+     [
+      "S017",
+      "low",
+      "H06",
+      10.78
+     ],
+     [
+      "S018",
+      "low",
+      "H06",
+      14.16
+     ],
+     [
+      "S019",
+      "low",
+      "H07",
+      10.69
+     ],
+     [
+      "S020",
+      "low",
+      "H07",
+      13.12
+     ],
+     [
+      "S021",
+      "low",
+      "H07",
+      13.2
+     ],
+     [
+      "S022",
+      "low",
+      "H08",
+      14.05
+     ],
+     [
+      "S023",
+      "low",
+      "H08",
+      13.31
+     ],
+     [
+      "S024",
+      "low",
+      "H08",
+      12.54
+     ],
+     [
+      "S025",
+      "low",
+      "H09",
+      10.22
+     ],
+     [
+      "S026",
+      "low",
+      "H09",
+      10.47
+     ],
+     [
+      "S027",
+      "low",
+      "H09",
+      11.49
+     ],
+     [
+      "S028",
+      "low",
+      "H10",
+      10.62
+     ],
+     [
+      "S029",
+      "low",
+      "H10",
+      9.21
+     ],
+     [
+      "S030",
+      "low",
+      "H10",
+      7.24
+     ],
+     [
+      "S031",
+      "high",
+      "H11",
+      14.42
+     ],
+     [
+      "S032",
+      "high",
+      "H11",
+      16.11
+     ],
+     [
+      "S033",
+      "high",
+      "H11",
+      10.61
+     ],
+     [
+      "S034",
+      "high",
+      "H12",
+      14.54
+     ],
+     [
+      "S035",
+      "high",
+      "H12",
+      15.02
+     ],
+     [
+      "S036",
+      "high",
+      "H12",
+      13.33
+     ],
+     [
+      "S037",
+      "high",
+      "H13",
+      11.02
+     ],
+     [
+      "S038",
+      "high",
+      "H13",
+      9.15
+     ],
+     [
+      "S039",
+      "high",
+      "H13",
+      10.81
+     ],
+     [
+      "S040",
+      "high",
+      "H14",
+      16.15
+     ],
+     [
+      "S041",
+      "high",
+      "H14",
+      10.99
+     ],
+     [
+      "S042",
+      "high",
+      "H14",
+      10.96
+     ],
+     [
+      "S043",
+      "high",
+      "H15",
+      10.16
+     ],
+     [
+      "S044",
+      "high",
+      "H15",
+      9.42
+     ],
+     [
+      "S045",
+      "high",
+      "H15",
+      14.52
+     ]
+    ],
+    "seed": 3010,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default)."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "control": 5,
+       "low": 5,
+       "high": 5
+      }
+     ],
+     [
+      "n by side",
+      {
+       "control": 5,
+       "low": 5,
+       "high": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 10.602,
+       "low": 11.150666666666666,
+       "high": 12.480666666666666
+      }
+     ],
+     [
+      "F (Welch)",
+      1.6848562110326768
+     ],
+     [
+      "df",
+      [
+       2,
+       7.9851322475502355
+      ]
+     ],
+     [
+      "p",
+      0.24521119583095208
+     ],
+     [
+      "follow-up low minus control: difference in means; 95% interval, not adjusted; Welch's t; df; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       0.5486666666666657,
+       -1.7975120389593027,
+       2.894845372292634,
+       0.5402101411593142,
+       7.920925490511885,
+       0.6039044344459353,
+       0.6039044344459353
+      ]
+     ],
+     [
+      "follow-up high minus control: difference in means; 95% interval, not adjusted; Welch's t; df; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       1.8786666666666658,
+       -0.4312634840186069,
+       4.188596817351939,
+       1.8772123903779854,
+       7.95765041907415,
+       0.09751817399868906,
+       0.19503634799737812
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "welch",
+     "family": "control",
+     "size": 2,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.6039044344459353,
+       "adj": 0.6039044344459353,
+       "diff": 0.5486666666666657
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.09751817399868906,
+       "adj": 0.19503634799737812,
+       "diff": 1.8786666666666658
+      }
+     ],
+     "minAdj": 0.19503634799737812
+    }
+   }
+  },
+  {
+   "name": "f-additive-control",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "additive",
+    "follow": "control",
+    "summary": null,
+    "start": false,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ],
+    "label": "C32"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "female",
+      3.58
+     ],
+     [
+      "S002",
+      "control",
+      "male",
+      4.36
+     ],
+     [
+      "S003",
+      "control",
+      "female",
+      4.14
+     ],
+     [
+      "S004",
+      "control",
+      "male",
+      3.76
+     ],
+     [
+      "S005",
+      "control",
+      "female",
+      5.69
+     ],
+     [
+      "S006",
+      "control",
+      "male",
+      6.47
+     ],
+     [
+      "S007",
+      "control",
+      "female",
+      5.39
+     ],
+     [
+      "S008",
+      "control",
+      "male",
+      4.81
+     ],
+     [
+      "S009",
+      "control",
+      "female",
+      4.51
+     ],
+     [
+      "S010",
+      "control",
+      "male",
+      5.68
+     ],
+     [
+      "S011",
+      "low",
+      "female",
+      6.18
+     ],
+     [
+      "S012",
+      "low",
+      "male",
+      4.77
+     ],
+     [
+      "S013",
+      "low",
+      "female",
+      5.88
+     ],
+     [
+      "S014",
+      "low",
+      "male",
+      4.69
+     ],
+     [
+      "S015",
+      "low",
+      "female",
+      6.45
+     ],
+     [
+      "S016",
+      "low",
+      "male",
+      8.24
+     ],
+     [
+      "S017",
+      "low",
+      "female",
+      5.02
+     ],
+     [
+      "S018",
+      "low",
+      "male",
+      5.36
+     ],
+     [
+      "S019",
+      "low",
+      "female",
+      5.8
+     ],
+     [
+      "S020",
+      "low",
+      "male",
+      8.03
+     ],
+     [
+      "S021",
+      "low",
+      "female",
+      3.17
+     ],
+     [
+      "S022",
+      "high",
+      "male",
+      5.88
+     ],
+     [
+      "S023",
+      "high",
+      "female",
+      6.36
+     ],
+     [
+      "S024",
+      "high",
+      "male",
+      8.57
+     ],
+     [
+      "S025",
+      "high",
+      "female",
+      7.52
+     ],
+     [
+      "S026",
+      "high",
+      "male",
+      7.39
+     ],
+     [
+      "S027",
+      "high",
+      "female",
+      5.89
+     ],
+     [
+      "S028",
+      "high",
+      "male",
+      7.99
+     ],
+     [
+      "S029",
+      "high",
+      "female",
+      6.84
+     ],
+     [
+      "S030",
+      "high",
+      "male",
+      8.48
+     ]
+    ],
+    "seed": 3011,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "the additive model: the sides compared, allowing for sex (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 10,
+       "low": 11,
+       "high": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 4.8389999999999995,
+       "low": 5.780909090909091,
+       "high": 7.213333333333333
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 15,
+       "male": 15
+      }
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      0.7133084745762712
+     ],
+     [
+      "adjusted difference, low minus control",
+      0.974332203389832
+     ],
+     [
+      "adjusted difference, high minus control",
+      2.334705084745764
+     ],
+     [
+      "F for side",
+      9.820002219370735
+     ],
+     [
+      "df",
+      [
+       2,
+       26
+      ]
+     ],
+     [
+      "p",
+      0.000665517852387706
+     ],
+     [
+      "follow-up low minus control: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       0.974332203389832,
+       -0.057366730183415204,
+       2.006031136963079,
+       1.941233495462739,
+       26,
+       0.06314233276064438,
+       0.06314233276064438
+      ]
+     ],
+     [
+      "follow-up high minus control: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (2 comparisons)",
+      [
+       2.334705084745764,
+       1.2495152312131037,
+       3.419894938278425,
+       4.422318377398732,
+       26,
+       0.00015439258545527155,
+       0.0003087851709105431
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "model",
+     "family": "control",
+     "size": 2,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.06314233276064438,
+       "adj": 0.06314233276064438,
+       "diff": 0.974332203389832
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.00015439258545527155,
+       "adj": 0.0003087851709105431,
+       "diff": 2.334705084745764
+      }
+     ],
+     "minAdj": 0.0003087851709105431
+    }
+   }
+  },
+  {
+   "name": "f-additive-pairs-blocks",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "additive",
+    "follow": "pairs",
+    "summary": null,
+    "start": false,
+    "blocks": [
+     {
+      "col": "delivery",
+      "label": "the delivery"
+     },
+     {
+      "col": "measuring day",
+      "label": "the measuring day"
+     }
+    ],
+    "label": "C32"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "delivery",
+     "measuring day",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "delivery 1",
+      "measuring day 1",
+      4.1
+     ],
+     [
+      "S002",
+      "control",
+      "delivery 2",
+      "measuring day 1",
+      4.77
+     ],
+     [
+      "S003",
+      "control",
+      "delivery 1",
+      "measuring day 2",
+      6.94
+     ],
+     [
+      "S004",
+      "control",
+      "delivery 2",
+      "measuring day 2",
+      6.22
+     ],
+     [
+      "S005",
+      "control",
+      "delivery 1",
+      "measuring day 1",
+      1.37
+     ],
+     [
+      "S006",
+      "control",
+      "delivery 2",
+      "measuring day 1",
+      4.41
+     ],
+     [
+      "S007",
+      "control",
+      "delivery 1",
+      "measuring day 2",
+      4.96
+     ],
+     [
+      "S008",
+      "control",
+      "delivery 2",
+      "measuring day 2",
+      6.01
+     ],
+     [
+      "S009",
+      "control",
+      "delivery 1",
+      "measuring day 1",
+      2.18
+     ],
+     [
+      "S010",
+      "control",
+      "delivery 2",
+      "measuring day 1",
+      5.93
+     ],
+     [
+      "S011",
+      "control",
+      "delivery 1",
+      "measuring day 2",
+      3.64
+     ],
+     [
+      "S012",
+      "control",
+      "delivery 2",
+      "measuring day 2",
+      5.89
+     ],
+     [
+      "S013",
+      "low",
+      "delivery 1",
+      "measuring day 1",
+      6.04
+     ],
+     [
+      "S014",
+      "low",
+      "delivery 2",
+      "measuring day 1",
+      7.9
+     ],
+     [
+      "S015",
+      "low",
+      "delivery 1",
+      "measuring day 2",
+      7
+     ],
+     [
+      "S016",
+      "low",
+      "delivery 2",
+      "measuring day 2",
+      6.66
+     ],
+     [
+      "S017",
+      "low",
+      "delivery 1",
+      "measuring day 1",
+      6.32
+     ],
+     [
+      "S018",
+      "low",
+      "delivery 2",
+      "measuring day 1",
+      6.13
+     ],
+     [
+      "S019",
+      "low",
+      "delivery 1",
+      "measuring day 2",
+      4.96
+     ],
+     [
+      "S020",
+      "low",
+      "delivery 2",
+      "measuring day 2",
+      5.4
+     ],
+     [
+      "S021",
+      "low",
+      "delivery 1",
+      "measuring day 1",
+      5.88
+     ],
+     [
+      "S022",
+      "low",
+      "delivery 2",
+      "measuring day 1",
+      6.02
+     ],
+     [
+      "S023",
+      "low",
+      "delivery 1",
+      "measuring day 2",
+      5.04
+     ],
+     [
+      "S024",
+      "low",
+      "delivery 2",
+      "measuring day 2",
+      6.84
+     ],
+     [
+      "S025",
+      "high",
+      "delivery 1",
+      "measuring day 1",
+      8.63
+     ],
+     [
+      "S026",
+      "high",
+      "delivery 2",
+      "measuring day 1",
+      6.77
+     ],
+     [
+      "S027",
+      "high",
+      "delivery 1",
+      "measuring day 2",
+      7.16
+     ],
+     [
+      "S028",
+      "high",
+      "delivery 2",
+      "measuring day 2",
+      8.56
+     ],
+     [
+      "S029",
+      "high",
+      "delivery 1",
+      "measuring day 1",
+      6.84
+     ],
+     [
+      "S030",
+      "high",
+      "delivery 2",
+      "measuring day 1",
+      4.02
+     ],
+     [
+      "S031",
+      "high",
+      "delivery 1",
+      "measuring day 2",
+      6.06
+     ],
+     [
+      "S032",
+      "high",
+      "delivery 2",
+      "measuring day 2",
+      6.92
+     ],
+     [
+      "S033",
+      "high",
+      "delivery 1",
+      "measuring day 1",
+      6.27
+     ],
+     [
+      "S034",
+      "high",
+      "delivery 2",
+      "measuring day 1",
+      4.51
+     ],
+     [
+      "S035",
+      "high",
+      "delivery 1",
+      "measuring day 2",
+      6.18
+     ],
+     [
+      "S036",
+      "high",
+      "delivery 2",
+      "measuring day 2",
+      6.84
+     ]
+    ],
+    "seed": 3012,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": []
+   },
+   "tally": {
+    "ok": true,
+    "test": "the additive model: the sides compared, allowing for the delivery and the measuring day (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 12,
+       "low": 12,
+       "high": 12
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 4.701666666666666,
+       "low": 6.1825,
+       "high": 6.5633333333333335
+      }
+     ],
+     [
+      "n by delivery",
+      {
+       "delivery 1": 18,
+       "delivery 2": 18
+      }
+     ],
+     [
+      "n by measuring day",
+      {
+       "measuring day 1": 18,
+       "measuring day 2": 18
+      }
+     ],
+     [
+      "difference between the levels of delivery that the model allows for, delivery 2 minus delivery 1 (an estimate, not tested)",
+      0.5683333333333331
+     ],
+     [
+      "difference between the levels of measuring day that the model allows for, measuring day 2 minus measuring day 1 (an estimate, not tested)",
+      0.7327777777777778
+     ],
+     [
+      "adjusted difference, low minus control",
+      1.4808333333333354
+     ],
+     [
+      "adjusted difference, high minus control",
+      1.861666666666667
+     ],
+     [
+      "F for side",
+      7.018168323877507
+     ],
+     [
+      "df",
+      [
+       2,
+       31
+      ]
+     ],
+     [
+      "p",
+      0.0030611095586096063
+     ],
+     [
+      "follow-up low minus control: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       1.4808333333333354,
+       0.41003745957520565,
+       2.551629207091465,
+       2.8204997509054173,
+       31,
+       0.008288351417831637,
+       0.016576702835663273
+      ]
+     ],
+     [
+      "follow-up high minus control: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       1.861666666666667,
+       0.7908707929085372,
+       2.9324625404247966,
+       3.5458618140251517,
+       31,
+       0.0012669625904430523,
+       0.003800887771329157
+      ]
+     ],
+     [
+      "follow-up high minus low: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       0.3808333333333316,
+       -0.689962540424798,
+       1.4516292070914611,
+       0.7253620631197345,
+       31,
+       0.4736704571926663,
+       0.4736704571926663
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "model",
+     "family": "pairs",
+     "size": 3,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.008288351417831637,
+       "adj": 0.016576702835663273,
+       "diff": 1.4808333333333354
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.0012669625904430523,
+       "adj": 0.003800887771329157,
+       "diff": 1.861666666666667
+      },
+      {
+       "i": 1,
+       "j": 2,
+       "p": 0.4736704571926663,
+       "adj": 0.4736704571926663,
+       "diff": 0.3808333333333316
+      }
+     ],
+     "minAdj": 0.003800887771329157
+    }
+   }
+  },
+  {
+   "name": "f-ancova-pairs",
+   "type": "follow",
+   "sides": [
+    "control",
+    "low",
+    "high"
+   ],
+   "choice": {
+    "id": "ancova",
+    "follow": "pairs",
+    "summary": null,
+    "start": true,
+    "blocks": [],
+    "label": "C35"
+   },
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      22.58,
+      25.77
+     ],
+     [
+      "S002",
+      "control",
+      26.89,
+      28.48
+     ],
+     [
+      "S003",
+      "control",
+      25.07,
+      24.62
+     ],
+     [
+      "S004",
+      "control",
+      25.86,
+      28.31
+     ],
+     [
+      "S005",
+      "control",
+      26.23,
+      26.37
+     ],
+     [
+      "S006",
+      "control",
+      25.28,
+      26.35
+     ],
+     [
+      "S007",
+      "control",
+      25.53,
+      25.26
+     ],
+     [
+      "S008",
+      "control",
+      26.49,
+      27.85
+     ],
+     [
+      "S009",
+      "control",
+      21.83,
+      20.27
+     ],
+     [
+      "S010",
+      "low",
+      24,
+      22.01
+     ],
+     [
+      "S011",
+      "low",
+      23.75,
+      23.46
+     ],
+     [
+      "S012",
+      "low",
+      27.98,
+      29.83
+     ],
+     [
+      "S013",
+      "low",
+      26.38,
+      25.96
+     ],
+     [
+      "S014",
+      "low",
+      26.74,
+      24.65
+     ],
+     [
+      "S015",
+      "low",
+      25.24,
+      26.64
+     ],
+     [
+      "S016",
+      "low",
+      25.3,
+      26.42
+     ],
+     [
+      "S017",
+      "low",
+      25.91,
+      27.65
+     ],
+     [
+      "S018",
+      "low",
+      26.06,
+      24.16
+     ],
+     [
+      "S019",
+      "low",
+      23.86,
+      25.39
+     ],
+     [
+      "S020",
+      "high",
+      24.84,
+      24.13
+     ],
+     [
+      "S021",
+      "high",
+      26.75,
+      28.34
+     ],
+     [
+      "S022",
+      "high",
+      27.26,
+      28.36
+     ],
+     [
+      "S023",
+      "high",
+      24.3,
+      26.8
+     ],
+     [
+      "S024",
+      "high",
+      22.88,
+      24.7
+     ],
+     [
+      "S025",
+      "high",
+      26.59,
+      30.09
+     ],
+     [
+      "S026",
+      "high",
+      23.81,
+      28.34
+     ],
+     [
+      "S027",
+      "high",
+      27.1,
+      27.42
+     ],
+     [
+      "S028",
+      "high",
+      22.1,
+      24.94
+     ]
+    ],
+    "seed": 3013,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.6 (a default), within holders when there are holders."
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Analysis of covariance (ANCOVA): the end value allowing for the start value",
+    "id": "ancova",
+    "assumptions": "Independent values; the end value depends on the start in a straight line with the same slope on each side; roughly bell-shaped, equally spread residuals; the start taken before anything was given.",
+    "lines": [
+     [
+      "n by side",
+      {
+       "control": 9,
+       "low": 10,
+       "high": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "control": 25.92,
+       "low": 25.617,
+       "high": 27.013333333333332
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "control": 25.084444444444443,
+       "low": 25.522,
+       "high": 25.07
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.9555665932742294
+     ],
+     [
+      "adjusted mean end value by side",
+      {
+       "control": 26.06488968067067,
+       "low": 25.343776209080236,
+       "high": 27.172025642573516
+      }
+     ],
+     [
+      "F for side",
+      3.009909465365601
+     ],
+     [
+      "df",
+      [
+       2,
+       24
+      ]
+     ],
+     [
+      "p",
+      0.06817703025683718
+     ],
+     [
+      "follow-up low minus control: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       -0.7211134715904416,
+       -2.265739262078252,
+       0.8235123188973689,
+       -0.9635376192417967,
+       24,
+       0.3448865758009446,
+       0.3448865758009446
+      ]
+     ],
+     [
+      "follow-up high minus control: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       1.1071359619028365,
+       -0.46762964608261925,
+       2.681901569888292,
+       1.4510199535161723,
+       24,
+       0.1597204682869935,
+       0.319440936573987
+      ]
+     ],
+     [
+      "follow-up high minus low: difference inside the model; 95% interval, not adjusted; t; df; p, not adjusted; Holm-adjusted p (3 comparisons)",
+      [
+       1.8282494334932782,
+       0.28297187558392456,
+       3.373526991402632,
+       2.4418405332884348,
+       24,
+       0.022357152131568508,
+       0.06707145639470552
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals",
+    "follow": {
+     "how": "model",
+     "family": "pairs",
+     "size": 3,
+     "comps": [
+      {
+       "i": 0,
+       "j": 1,
+       "p": 0.3448865758009446,
+       "adj": 0.3448865758009446,
+       "diff": -0.7211134715904416
+      },
+      {
+       "i": 0,
+       "j": 2,
+       "p": 0.1597204682869935,
+       "adj": 0.319440936573987,
+       "diff": 1.1071359619028365
+      },
+      {
+       "i": 1,
+       "j": 2,
+       "p": 0.022357152131568508,
+       "adj": 0.06707145639470552,
+       "diff": 1.8282494334932782
+      }
+     ],
+     "minAdj": 0.06707145639470552
+    }
+   }
+  },
+  {
+   "name": "s-holm-two",
+   "type": "several",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "rule": "holm",
+   "items": [
+    {
+     "j": 0,
+     "role": "main",
+     "label": "result 1",
+     "choice": {
+      "id": "welch",
+      "summary": null,
+      "start": false
+     }
+    },
+    {
+     "j": 1,
+     "role": "main",
+     "label": "result 2",
+     "choice": {
+      "id": "welch",
+      "summary": null,
+      "start": false
+     }
+    },
+    {
+     "j": 2,
+     "role": "secondary",
+     "label": "also 1",
+     "choice": {
+      "id": "fisher",
+      "summary": null,
+      "start": false
+     }
+    }
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "result 1",
+     "result 2",
+     "also 1"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      11.05,
+      10.48,
+      "no"
+     ],
+     [
+      "S002",
+      "control",
+      8.96,
+      9.32,
+      "no"
+     ],
+     [
+      "S003",
+      "control",
+      10.16,
+      12.13,
+      "yes"
+     ],
+     [
+      "S004",
+      "control",
+      11.09,
+      12.02,
+      "no"
+     ],
+     [
+      "S005",
+      "control",
+      10.39,
+      8.48,
+      "no"
+     ],
+     [
+      "S006",
+      "control",
+      8.4,
+      10.75,
+      "no"
+     ],
+     [
+      "S007",
+      "control",
+      10.86,
+      8.57,
+      "no"
+     ],
+     [
+      "S008",
+      "control",
+      12.81,
+      14.24,
+      "no"
+     ],
+     [
+      "S009",
+      "control",
+      8.79,
+      10.71,
+      "no"
+     ],
+     [
+      "S010",
+      "control",
+      12.3,
+      10.85,
+      "no"
+     ],
+     [
+      "S011",
+      "control",
+      9.36,
+      9.25,
+      "no"
+     ],
+     [
+      "S012",
+      "control",
+      8.16,
+      5.61,
+      "yes"
+     ],
+     [
+      "S013",
+      "treated",
+      8.9,
+      11.18,
+      "yes"
+     ],
+     [
+      "S014",
+      "treated",
+      16.09,
+      11.97,
+      "no"
+     ],
+     [
+      "S015",
+      "treated",
+      10.04,
+      9.23,
+      "yes"
+     ],
+     [
+      "S016",
+      "treated",
+      13.68,
+      13.08,
+      "no"
+     ],
+     [
+      "S017",
+      "treated",
+      13.25,
+      14.39,
+      "no"
+     ],
+     [
+      "S018",
+      "treated",
+      12.39,
+      12.9,
+      "yes"
+     ],
+     [
+      "S019",
+      "treated",
+      13.46,
+      10.03,
+      "no"
+     ],
+     [
+      "S020",
+      "treated",
+      11.2,
+      12.55,
+      "no"
+     ],
+     [
+      "S021",
+      "treated",
+      14.56,
+      11.63,
+      "no"
+     ],
+     [
+      "S022",
+      "treated",
+      10.19,
+      13.57,
+      "no"
+     ],
+     [
+      "S023",
+      "treated",
+      12.95,
+      10.44,
+      "no"
+     ],
+     [
+      "S024",
+      "treated",
+      10.68,
+      9.29,
+      "yes"
+     ],
+     [
+      "S025",
+      "treated",
+      13.94,
+      13.97,
+      "no"
+     ]
+    ],
+    "seed": 4000,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Several results for each one: 3, each in its own column."
+    ],
+    "results": [
+     {
+      "col": "result 1",
+      "kind": "number",
+      "role": "main",
+      "columns": {
+       "value": "result 1"
+      },
+      "digits": 2
+     },
+     {
+      "col": "result 2",
+      "kind": "number",
+      "role": "main",
+      "columns": {
+       "value": "result 2"
+      },
+      "digits": 2
+     },
+     {
+      "col": "also 1",
+      "kind": "yesno",
+      "role": "secondary",
+      "columns": {
+       "value": "also 1"
+      },
+      "digits": 0
+     }
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Several results, each by its own test",
+    "id": "several",
+    "assumptions": "",
+    "lines": [
+     [
+      "result 1: test",
+      "Welch's t test"
+     ],
+     [
+      "result 1: n by side",
+      {
+       "control": 12,
+       "treated": 13
+      }
+     ],
+     [
+      "result 1: mean by side",
+      {
+       "control": 10.194166666666668,
+       "treated": 12.41
+      }
+     ],
+     [
+      "result 1: SD by side",
+      {
+       "control": 1.5028001641380446,
+       "treated": 2.0724623036378733
+      }
+     ],
+     [
+      "result 1: difference in means, treated minus control",
+      2.2158333333333324
+     ],
+     [
+      "result 1: 95% interval",
+      [
+       0.7217144437264598,
+       3.7099522229402053
+      ]
+     ],
+     [
+      "result 1: t",
+      3.0769735655778305
+     ],
+     [
+      "result 1: df (Welch)",
+      21.835564642818692
+     ],
+     [
+      "result 1: p",
+      0.005545887926284986
+     ],
+     [
+      "result 2: test",
+      "Welch's t test"
+     ],
+     [
+      "result 2: n by side",
+      {
+       "control": 12,
+       "treated": 13
+      }
+     ],
+     [
+      "result 2: mean by side",
+      {
+       "control": 10.200833333333334,
+       "treated": 11.863846153846154
+      }
+     ],
+     [
+      "result 2: SD by side",
+      {
+       "control": 2.19053110344307,
+       "treated": 1.7377549619242378
+      }
+     ],
+     [
+      "result 2: difference in means, treated minus control",
+      1.6630128205128205
+     ],
+     [
+      "result 2: 95% interval",
+      [
+       0.009528287717867068,
+       3.316497353307774
+      ]
+     ],
+     [
+      "result 2: t",
+      2.0916156741999394
+     ],
+     [
+      "result 2: df (Welch)",
+      20.99704062173066
+     ],
+     [
+      "result 2: p",
+      0.04880856006098767
+     ],
+     [
+      "also 1 (secondary): test",
+      "Fisher's exact test"
+     ],
+     [
+      "also 1 (secondary): table (rows: treated, control; columns: yes, no)",
+      [
+       [
+        4,
+        9
+       ],
+       [
+        2,
+        10
+       ]
+      ]
+     ],
+     [
+      "also 1 (secondary): share with a yes, treated and control",
+      [
+       0.3076923076923077,
+       0.16666666666666666
+      ]
+     ],
+     [
+      "also 1 (secondary): odds ratio, treated to control (conditional maximum likelihood)",
+      2.1528497227080248
+     ],
+     [
+      "also 1 (secondary): 95% interval",
+      [
+       0.23846434948730227,
+       29.302119107012683
+      ]
+     ],
+     [
+      "also 1 (secondary): p, not corrected",
+      0.64472049689441
+     ],
+     [
+      "main results (result 1, result 2): p of each, not adjusted",
+      [
+       0.005545887926284986,
+       0.04880856006098767
+      ]
+     ],
+     [
+      "main results: Holm-adjusted p (2 results; one change is enough)",
+      [
+       0.011091775852569973,
+       0.04880856006098767
+      ]
+     ],
+     [
+      "p for the main question: the smallest Holm-adjusted p (at least one main result changed)",
+      0.011091775852569973
+     ],
+     [
+      "secondary results (also 1), Holm-adjusted p among themselves (1); supporting only, never a finding on their own",
+      [
+       0.64472049689441
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals not adjusted",
+    "family": {
+     "rule": "holm",
+     "size": 2,
+     "ps": [
+      0.005545887926284986,
+      0.04880856006098767
+     ],
+     "adj": [
+      0.011091775852569973,
+      0.04880856006098767
+     ],
+     "decision": 0.011091775852569973,
+     "pFirst": 0.011091775852569973,
+     "allBelow": true,
+     "anyBelow": true,
+     "secondary": [
+      {
+       "label": "also 1",
+       "p": 0.64472049689441,
+       "adj": 0.64472049689441
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "s-all-three",
+   "type": "several",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "rule": "all",
+   "items": [
+    {
+     "j": 0,
+     "role": "main",
+     "label": "result 1",
+     "choice": {
+      "id": "welch",
+      "summary": null,
+      "start": false
+     }
+    },
+    {
+     "j": 1,
+     "role": "main",
+     "label": "result 2",
+     "choice": {
+      "id": "mannwhitney",
+      "summary": null,
+      "start": false
+     }
+    },
+    {
+     "j": 2,
+     "role": "main",
+     "label": "result 3",
+     "choice": {
+      "id": "fisher",
+      "summary": null,
+      "start": false
+     }
+    }
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "result 1",
+     "result 2",
+     "result 3"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      11.44,
+      3,
+      "yes"
+     ],
+     [
+      "S002",
+      "control",
+      6.07,
+      2,
+      "yes"
+     ],
+     [
+      "S003",
+      "control",
+      10.48,
+      3,
+      "yes"
+     ],
+     [
+      "S004",
+      "control",
+      9.74,
+      2,
+      "no"
+     ],
+     [
+      "S005",
+      "control",
+      6.24,
+      1,
+      "yes"
+     ],
+     [
+      "S006",
+      "control",
+      8.82,
+      4,
+      "no"
+     ],
+     [
+      "S007",
+      "control",
+      11.27,
+      3,
+      "no"
+     ],
+     [
+      "S008",
+      "control",
+      9.78,
+      1,
+      "no"
+     ],
+     [
+      "S009",
+      "control",
+      15.66,
+      5,
+      "no"
+     ],
+     [
+      "S010",
+      "control",
+      11.55,
+      3,
+      "yes"
+     ],
+     [
+      "S011",
+      "control",
+      10.86,
+      4,
+      "no"
+     ],
+     [
+      "S012",
+      "control",
+      10.52,
+      2,
+      "no"
+     ],
+     [
+      "S013",
+      "treated",
+      12.43,
+      4,
+      "no"
+     ],
+     [
+      "S014",
+      "treated",
+      10.69,
+      5,
+      "yes"
+     ],
+     [
+      "S015",
+      "treated",
+      10.62,
+      4,
+      "yes"
+     ],
+     [
+      "S016",
+      "treated",
+      12.21,
+      5,
+      "no"
+     ],
+     [
+      "S017",
+      "treated",
+      11.26,
+      4,
+      "yes"
+     ],
+     [
+      "S018",
+      "treated",
+      14.41,
+      4,
+      "no"
+     ],
+     [
+      "S019",
+      "treated",
+      11.93,
+      4,
+      "yes"
+     ],
+     [
+      "S020",
+      "treated",
+      13.53,
+      4,
+      "no"
+     ],
+     [
+      "S021",
+      "treated",
+      9.98,
+      3,
+      "yes"
+     ],
+     [
+      "S022",
+      "treated",
+      10.3,
+      3,
+      "yes"
+     ],
+     [
+      "S023",
+      "treated",
+      10.66,
+      3,
+      "yes"
+     ],
+     [
+      "S024",
+      "treated",
+      13.36,
+      5,
+      "yes"
+     ],
+     [
+      "S025",
+      "treated",
+      10.57,
+      5,
+      "yes"
+     ]
+    ],
+    "seed": 4001,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Several results for each one: 3, each in its own column."
+    ],
+    "results": [
+     {
+      "col": "result 1",
+      "kind": "number",
+      "role": "main",
+      "columns": {
+       "value": "result 1"
+      },
+      "digits": 2
+     },
+     {
+      "col": "result 2",
+      "kind": "score",
+      "role": "main",
+      "columns": {
+       "value": "result 2"
+      },
+      "digits": 0
+     },
+     {
+      "col": "result 3",
+      "kind": "yesno",
+      "role": "main",
+      "columns": {
+       "value": "result 3"
+      },
+      "digits": 0
+     }
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Several results, each by its own test",
+    "id": "several",
+    "assumptions": "",
+    "lines": [
+     [
+      "result 1: test",
+      "Welch's t test"
+     ],
+     [
+      "result 1: n by side",
+      {
+       "control": 12,
+       "treated": 13
+      }
+     ],
+     [
+      "result 1: mean by side",
+      {
+       "control": 10.2025,
+       "treated": 11.688461538461539
+      }
+     ],
+     [
+      "result 1: SD by side",
+      {
+       "control": 2.521972983057655,
+       "treated": 1.4127328489718438
+      }
+     ],
+     [
+      "result 1: difference in means, treated minus control",
+      1.4859615384615381
+     ],
+     [
+      "result 1: 95% interval",
+      [
+       -0.25846491888809253,
+       3.230387995811169
+      ]
+     ],
+     [
+      "result 1: t",
+      1.7973035313172154
+     ],
+     [
+      "result 1: df (Welch)",
+      16.988687804745553
+     ],
+     [
+      "result 1: p",
+      0.09008601260309325
+     ],
+     [
+      "result 2: test",
+      "Mann-Whitney U test"
+     ],
+     [
+      "result 2: n by side",
+      {
+       "control": 12,
+       "treated": 13
+      }
+     ],
+     [
+      "result 2: mean by side",
+      {
+       "control": 2.75,
+       "treated": 4.076923076923077
+      }
+     ],
+     [
+      "result 2: median by side",
+      {
+       "control": 3,
+       "treated": 4
+      }
+     ],
+     [
+      "result 2: U (pairs in which treated is larger; ties count a half)",
+      127
+     ],
+     [
+      "result 2: method",
+      "exact"
+     ],
+     [
+      "result 2: p",
+      0.005697748206834222
+     ],
+     [
+      "result 3: test",
+      "Fisher's exact test"
+     ],
+     [
+      "result 3: table (rows: treated, control; columns: yes, no)",
+      [
+       [
+        9,
+        4
+       ],
+       [
+        5,
+        7
+       ]
+      ]
+     ],
+     [
+      "result 3: share with a yes, treated and control",
+      [
+       0.6923076923076923,
+       0.4166666666666667
+      ]
+     ],
+     [
+      "result 3: odds ratio, treated to control (conditional maximum likelihood)",
+      3.000916698083062
+     ],
+     [
+      "result 3: 95% interval",
+      [
+       0.47137770762327474,
+       22.33586358482892
+      ]
+     ],
+     [
+      "result 3: p",
+      0.23774397630905902
+     ],
+     [
+      "main results (result 1, result 2, result 3): p of each, not adjusted",
+      [
+       0.09008601260309325,
+       0.005697748206834222,
+       0.23774397630905902
+      ]
+     ],
+     [
+      "p for the main question: all must change, so each is tested at 5% and the largest p decides (intersection-union test; no adjustment needed)",
+      0.23774397630905902
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals not adjusted",
+    "family": {
+     "rule": "all",
+     "size": 3,
+     "ps": [
+      0.09008601260309325,
+      0.005697748206834222,
+      0.23774397630905902
+     ],
+     "adj": [
+      0.1801720252061865,
+      0.017093244620502667,
+      0.23774397630905902
+     ],
+     "decision": 0.23774397630905902,
+     "pFirst": 0.09008601260309325,
+     "allBelow": false,
+     "anyBelow": true,
+     "secondary": []
+    }
+   }
+  },
+  {
+   "name": "s-ns-holders",
+   "type": "several",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "rule": "holm",
+   "items": [
+    {
+     "j": 0,
+     "role": "main",
+     "label": "result 1",
+     "choice": {
+      "id": "welch",
+      "summary": "mean",
+      "start": false
+     }
+    },
+    {
+     "j": 1,
+     "role": "main",
+     "label": "result 2",
+     "choice": {
+      "id": "mannwhitney",
+      "summary": "mean",
+      "start": false
+     }
+    },
+    {
+     "j": 2,
+     "role": "secondary",
+     "label": "also 1",
+     "choice": {
+      "id": "welch",
+      "summary": "mean",
+      "start": false
+     }
+    }
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "result 1",
+     "result 2",
+     "also 1"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      "H01",
+      10.04,
+      20,
+      9.02
+     ],
+     [
+      "S002",
+      "control",
+      "H01",
+      9.86,
+      19,
+      12.13
+     ],
+     [
+      "S003",
+      "control",
+      "H01",
+      9.91,
+      19,
+      12.51
+     ],
+     [
+      "S004",
+      "control",
+      "H02",
+      8.62,
+      11,
+      6.88
+     ],
+     [
+      "S005",
+      "control",
+      "H02",
+      9.99,
+      10,
+      8.15
+     ],
+     [
+      "S006",
+      "control",
+      "H02",
+      9.31,
+      14,
+      7.27
+     ],
+     [
+      "S007",
+      "control",
+      "H03",
+      10.24,
+      18,
+      9.76
+     ],
+     [
+      "S008",
+      "control",
+      "H03",
+      9.66,
+      16,
+      7.98
+     ],
+     [
+      "S009",
+      "control",
+      "H03",
+      11.36,
+      22,
+      8.91
+     ],
+     [
+      "S010",
+      "control",
+      "H04",
+      10.08,
+      24,
+      12.81
+     ],
+     [
+      "S011",
+      "control",
+      "H04",
+      5.38,
+      12,
+      7.34
+     ],
+     [
+      "S012",
+      "control",
+      "H04",
+      9.03,
+      14,
+      10.94
+     ],
+     [
+      "S013",
+      "control",
+      "H05",
+      11.36,
+      16,
+      13.8
+     ],
+     [
+      "S014",
+      "control",
+      "H05",
+      11.37,
+      25,
+      13.63
+     ],
+     [
+      "S015",
+      "control",
+      "H05",
+      10.3,
+      14,
+      9.06
+     ],
+     [
+      "S016",
+      "control",
+      "H06",
+      10.36,
+      20,
+      8.11
+     ],
+     [
+      "S017",
+      "control",
+      "H06",
+      7.04,
+      15,
+      7.62
+     ],
+     [
+      "S018",
+      "control",
+      "H06",
+      10.93,
+      16,
+      11.39
+     ],
+     [
+      "S019",
+      "treated",
+      "H07",
+      12.48,
+      21,
+      10.42
+     ],
+     [
+      "S020",
+      "treated",
+      "H07",
+      14,
+      27,
+      11.77
+     ],
+     [
+      "S021",
+      "treated",
+      "H07",
+      10.35,
+      16,
+      11.34
+     ],
+     [
+      "S022",
+      "treated",
+      "H08",
+      10,
+      21,
+      10.41
+     ],
+     [
+      "S023",
+      "treated",
+      "H08",
+      8.04,
+      20,
+      10.73
+     ],
+     [
+      "S024",
+      "treated",
+      "H08",
+      11.58,
+      27,
+      10.85
+     ],
+     [
+      "S025",
+      "treated",
+      "H09",
+      13.4,
+      35,
+      15.26
+     ],
+     [
+      "S026",
+      "treated",
+      "H09",
+      11.54,
+      27,
+      13.68
+     ],
+     [
+      "S027",
+      "treated",
+      "H09",
+      11.68,
+      27,
+      14.46
+     ],
+     [
+      "S028",
+      "treated",
+      "H10",
+      11.92,
+      27,
+      15.47
+     ],
+     [
+      "S029",
+      "treated",
+      "H10",
+      9.43,
+      14,
+      10.85
+     ],
+     [
+      "S030",
+      "treated",
+      "H10",
+      12.28,
+      33,
+      10.41
+     ],
+     [
+      "S031",
+      "treated",
+      "H11",
+      15.57,
+      31,
+      15.74
+     ],
+     [
+      "S032",
+      "treated",
+      "H11",
+      10.96,
+      28,
+      9.2
+     ],
+     [
+      "S033",
+      "treated",
+      "H11",
+      12.36,
+      20,
+      12.01
+     ],
+     [
+      "S034",
+      "treated",
+      "H12",
+      13.86,
+      30,
+      13.63
+     ],
+     [
+      "S035",
+      "treated",
+      "H12",
+      10.27,
+      23,
+      11.72
+     ],
+     [
+      "S036",
+      "treated",
+      "H12",
+      12.18,
+      30,
+      13.06
+     ]
+    ],
+    "seed": 4002,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default).",
+     "Several results for each one: 3, each in its own column."
+    ],
+    "results": [
+     {
+      "col": "result 1",
+      "kind": "number",
+      "role": "main",
+      "columns": {
+       "value": "result 1"
+      },
+      "digits": 2
+     },
+     {
+      "col": "result 2",
+      "kind": "count",
+      "role": "main",
+      "columns": {
+       "value": "result 2"
+      },
+      "digits": 0
+     },
+     {
+      "col": "also 1",
+      "kind": "number",
+      "role": "secondary",
+      "columns": {
+       "value": "also 1"
+      },
+      "digits": 2
+     }
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Several results, each by its own test",
+    "id": "several",
+    "assumptions": "",
+    "lines": [
+     [
+      "result 1: test",
+      "One value per cage, then Welch's t test"
+     ],
+     [
+      "result 1: one value per holder (mean), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "result 1: n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "result 1: mean by side",
+      {
+       "control": 9.713333333333333,
+       "treated": 11.772222222222222
+      }
+     ],
+     [
+      "result 1: SD by side",
+      {
+       "control": 0.9870539780354238,
+       "treated": 1.085675758157956
+      }
+     ],
+     [
+      "result 1: difference in means, treated minus control",
+      2.058888888888889
+     ],
+     [
+      "result 1: 95% interval",
+      [
+       0.7225509521104221,
+       3.3952268256673563
+      ]
+     ],
+     [
+      "result 1: t",
+      3.4370813192983194
+     ],
+     [
+      "result 1: df (Welch)",
+      9.91065740074795
+     ],
+     [
+      "result 1: p",
+      0.006445682312840938
+     ],
+     [
+      "result 2: test",
+      "One value per cage, then Mann-Whitney U test"
+     ],
+     [
+      "result 2: one value per holder (mean), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "result 2: n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "result 2: mean by side",
+      {
+       "control": 16.944444444444443,
+       "treated": 25.38888888888889
+      }
+     ],
+     [
+      "result 2: median by side",
+      {
+       "control": 17.666666666666664,
+       "treated": 25.5
+      }
+     ],
+     [
+      "result 2: U (pairs in which treated is larger; ties count a half)",
+      36
+     ],
+     [
+      "result 2: method",
+      "exact"
+     ],
+     [
+      "result 2: p",
+      0.0021645021645021645
+     ],
+     [
+      "also 1 (secondary): test",
+      "One value per cage, then Welch's t test"
+     ],
+     [
+      "also 1 (secondary): one value per holder (mean), number of holders by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "also 1 (secondary): n by side",
+      {
+       "control": 6,
+       "treated": 6
+      }
+     ],
+     [
+      "also 1 (secondary): mean by side",
+      {
+       "control": 9.850555555555555,
+       "treated": 12.278333333333334
+      }
+     ],
+     [
+      "also 1 (secondary): SD by side",
+      {
+       "control": 1.7275845908430996,
+       "treated": 1.3333429166322268
+      }
+     ],
+     [
+      "also 1 (secondary): difference in means, treated minus control",
+      2.427777777777779
+     ],
+     [
+      "also 1 (secondary): 95% interval",
+      [
+       0.42528764987266854,
+       4.430267905682889
+      ]
+     ],
+     [
+      "also 1 (secondary): t",
+      2.7250458739382784
+     ],
+     [
+      "also 1 (secondary): df (Welch)",
+      9.396660540565374
+     ],
+     [
+      "also 1 (secondary): p, not corrected",
+      0.022545416851376787
+     ],
+     [
+      "main results (result 1, result 2): p of each, not adjusted",
+      [
+       0.006445682312840938,
+       0.0021645021645021645
+      ]
+     ],
+     [
+      "main results: Holm-adjusted p (2 results; one change is enough)",
+      [
+       0.006445682312840938,
+       0.004329004329004329
+      ]
+     ],
+     [
+      "p for the main question: the smallest Holm-adjusted p (at least one main result changed)",
+      0.004329004329004329
+     ],
+     [
+      "secondary results (also 1), Holm-adjusted p among themselves (1); supporting only, never a finding on their own",
+      [
+       0.022545416851376787
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals not adjusted",
+    "family": {
+     "rule": "holm",
+     "size": 2,
+     "ps": [
+      0.006445682312840938,
+      0.0021645021645021645
+     ],
+     "adj": [
+      0.006445682312840938,
+      0.004329004329004329
+     ],
+     "decision": 0.004329004329004329,
+     "pFirst": 0.006445682312840938,
+     "allBelow": true,
+     "anyBelow": true,
+     "secondary": [
+      {
+       "label": "also 1",
+       "p": 0.022545416851376787,
+       "adj": 0.022545416851376787
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "s-ancova",
+   "type": "several",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "rule": "holm",
+   "items": [
+    {
+     "j": 0,
+     "role": "main",
+     "label": "result 1",
+     "choice": {
+      "id": "ancova",
+      "summary": null,
+      "start": true
+     }
+    },
+    {
+     "j": 1,
+     "role": "main",
+     "label": "result 2",
+     "choice": {
+      "id": "ancova",
+      "summary": null,
+      "start": true
+     }
+    }
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "result 1 start",
+     "result 1 end",
+     "result 2 start",
+     "result 2 end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "control",
+      12.11,
+      12.62,
+      10.08,
+      11.19
+     ],
+     [
+      "S002",
+      "control",
+      3.88,
+      7.48,
+      2.78,
+      6.73
+     ],
+     [
+      "S003",
+      "control",
+      9.24,
+      13.08,
+      7.87,
+      10.1
+     ],
+     [
+      "S004",
+      "control",
+      11.88,
+      10.47,
+      9.32,
+      9.12
+     ],
+     [
+      "S005",
+      "control",
+      10.15,
+      8.71,
+      9.49,
+      11.12
+     ],
+     [
+      "S006",
+      "control",
+      7.59,
+      9.37,
+      9.99,
+      8.36
+     ],
+     [
+      "S007",
+      "control",
+      10.39,
+      8.76,
+      10.25,
+      9
+     ],
+     [
+      "S008",
+      "control",
+      6.35,
+      9.22,
+      7.35,
+      8.3
+     ],
+     [
+      "S009",
+      "control",
+      13.17,
+      10.94,
+      12.08,
+      8.89
+     ],
+     [
+      "S010",
+      "control",
+      8.35,
+      10.86,
+      10.7,
+      11.61
+     ],
+     [
+      "S011",
+      "control",
+      11.62,
+      10.33,
+      11.96,
+      14.42
+     ],
+     [
+      "S012",
+      "control",
+      11.02,
+      12.41,
+      10.62,
+      8.44
+     ],
+     [
+      "S013",
+      "treated",
+      10.97,
+      11.37,
+      10.37,
+      10.06
+     ],
+     [
+      "S014",
+      "treated",
+      9.34,
+      13.85,
+      6.82,
+      12.77
+     ],
+     [
+      "S015",
+      "treated",
+      9.44,
+      11.31,
+      10.61,
+      12.83
+     ],
+     [
+      "S016",
+      "treated",
+      6.66,
+      9.55,
+      8.48,
+      8.39
+     ],
+     [
+      "S017",
+      "treated",
+      9.19,
+      10.72,
+      7.62,
+      9.95
+     ],
+     [
+      "S018",
+      "treated",
+      12.25,
+      16.14,
+      10.6,
+      13.96
+     ],
+     [
+      "S019",
+      "treated",
+      8.59,
+      12.42,
+      9.87,
+      12.06
+     ],
+     [
+      "S020",
+      "treated",
+      11.69,
+      11.44,
+      9.74,
+      7.81
+     ],
+     [
+      "S021",
+      "treated",
+      12.98,
+      16.07,
+      8.4,
+      10.72
+     ],
+     [
+      "S022",
+      "treated",
+      7.07,
+      13.03,
+      3.02,
+      10.19
+     ],
+     [
+      "S023",
+      "treated",
+      9.41,
+      10.85,
+      10.55,
+      11.9
+     ],
+     [
+      "S024",
+      "treated",
+      10.9,
+      13.67,
+      11.93,
+      12.73
+     ],
+     [
+      "S025",
+      "treated",
+      8.33,
+      12.39,
+      8,
+      12.91
+     ]
+    ],
+    "seed": 4003,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.6 (a default), within holders when there are holders.",
+     "Several results for each one: 2, each in its own column."
+    ],
+    "results": [
+     {
+      "col": "result 1",
+      "kind": "number",
+      "role": "main",
+      "columns": {
+       "start": "result 1 start",
+       "end": "result 1 end"
+      },
+      "digits": 2
+     },
+     {
+      "col": "result 2",
+      "kind": "number",
+      "role": "main",
+      "columns": {
+       "start": "result 2 start",
+       "end": "result 2 end"
+      },
+      "digits": 2
+     }
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Several results, each by its own test",
+    "id": "several",
+    "assumptions": "",
+    "lines": [
+     [
+      "result 1: test",
+      "Analysis of covariance (ANCOVA): the end value allowing for the start value"
+     ],
+     [
+      "result 1: n by side",
+      {
+       "control": 12,
+       "treated": 13
+      }
+     ],
+     [
+      "result 1: mean by side",
+      {
+       "control": 10.354166666666666,
+       "treated": 12.523846153846154
+      }
+     ],
+     [
+      "result 1: mean start by side",
+      {
+       "control": 9.645833333333334,
+       "treated": 9.755384615384616
+      }
+     ],
+     [
+      "result 1: common slope of end on start",
+      0.45936230731659106
+     ],
+     [
+      "result 1: adjusted difference in the end value, treated minus control",
+      2.119355757486921
+     ],
+     [
+      "result 1: 95% interval",
+      [
+       0.8083859436670024,
+       3.430325571306839
+      ]
+     ],
+     [
+      "result 1: t",
+      3.352689574104271
+     ],
+     [
+      "result 1: df",
+      22
+     ],
+     [
+      "result 1: p",
+      0.002878210746647551
+     ],
+     [
+      "result 2: test",
+      "Analysis of covariance (ANCOVA): the end value allowing for the start value"
+     ],
+     [
+      "result 2: n by side",
+      {
+       "control": 12,
+       "treated": 13
+      }
+     ],
+     [
+      "result 2: mean by side",
+      {
+       "control": 9.773333333333333,
+       "treated": 11.252307692307692
+      }
+     ],
+     [
+      "result 2: mean start by side",
+      {
+       "control": 9.374166666666667,
+       "treated": 8.923846153846153
+      }
+     ],
+     [
+      "result 2: common slope of end on start",
+      0.35061414900882143
+     ],
+     [
+      "result 2: adjusted difference in the end value, treated minus control",
+      1.6368631023581395
+     ],
+     [
+      "result 2: 95% interval",
+      [
+       0.1239710906654572,
+       3.149755114050822
+      ]
+     ],
+     [
+      "result 2: t",
+      2.243812696207122
+     ],
+     [
+      "result 2: df",
+      22
+     ],
+     [
+      "result 2: p",
+      0.03523701666689031
+     ],
+     [
+      "main results (result 1, result 2): p of each, not adjusted",
+      [
+       0.002878210746647551,
+       0.03523701666689031
+      ]
+     ],
+     [
+      "main results: Holm-adjusted p (2 results; one change is enough)",
+      [
+       0.005756421493295102,
+       0.03523701666689031
+      ]
+     ],
+     [
+      "p for the main question: the smallest Holm-adjusted p (at least one main result changed)",
+      0.005756421493295102
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals not adjusted",
+    "family": {
+     "rule": "holm",
+     "size": 2,
+     "ps": [
+      0.002878210746647551,
+      0.03523701666689031
+     ],
+     "adj": [
+      0.005756421493295102,
+      0.03523701666689031
+     ],
+     "decision": 0.005756421493295102,
+     "pFirst": 0.005756421493295102,
+     "allBelow": true,
+     "anyBelow": true,
+     "secondary": []
+    }
+   }
+  },
+  {
+   "name": "s-cross",
+   "type": "several",
+   "sides": [
+    "control",
+    "treated"
+   ],
+   "rule": "holm",
+   "items": [
+    {
+     "j": 0,
+     "role": "main",
+     "label": "result 1",
+     "choice": {
+      "id": "xover",
+      "summary": null,
+      "start": false
+     }
+    },
+    {
+     "j": 1,
+     "role": "main",
+     "label": "result 2",
+     "choice": {
+      "id": "xover",
+      "summary": null,
+      "start": false
+     }
+    },
+    {
+     "j": 2,
+     "role": "secondary",
+     "label": "also 1",
+     "choice": {
+      "id": "mainlandgart",
+      "summary": null,
+      "start": false
+     }
+    }
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "result 1 treated",
+     "result 1 control",
+     "result 2 treated",
+     "result 2 control",
+     "also 1 treated",
+     "also 1 control"
+    ],
+    "rows": [
+     [
+      "S001",
+      "treated",
+      7.46,
+      4.16,
+      10.16,
+      6.78,
+      "no",
+      "yes"
+     ],
+     [
+      "S002",
+      "control",
+      10.56,
+      9.26,
+      8.01,
+      5.77,
+      "yes",
+      "yes"
+     ],
+     [
+      "S003",
+      "treated",
+      13.3,
+      12.85,
+      13.07,
+      9.1,
+      "no",
+      "no"
+     ],
+     [
+      "S004",
+      "control",
+      13.43,
+      11.42,
+      10.91,
+      9.75,
+      "no",
+      "no"
+     ],
+     [
+      "S005",
+      "treated",
+      8.49,
+      7.37,
+      11.36,
+      9.03,
+      "yes",
+      "yes"
+     ],
+     [
+      "S006",
+      "control",
+      11.78,
+      9.49,
+      11.54,
+      10.76,
+      "no",
+      "no"
+     ],
+     [
+      "S007",
+      "treated",
+      8.39,
+      8.38,
+      10.26,
+      13.31,
+      "yes",
+      "yes"
+     ],
+     [
+      "S008",
+      "control",
+      10.47,
+      7.43,
+      10.96,
+      8.05,
+      "no",
+      "no"
+     ],
+     [
+      "S009",
+      "treated",
+      13.1,
+      10.77,
+      11.44,
+      10.79,
+      "no",
+      "no"
+     ],
+     [
+      "S010",
+      "control",
+      11.91,
+      8.82,
+      12.5,
+      7.95,
+      "no",
+      "no"
+     ],
+     [
+      "S011",
+      "treated",
+      9.88,
+      9.15,
+      9.39,
+      6.42,
+      "yes",
+      "no"
+     ],
+     [
+      "S012",
+      "control",
+      12.38,
+      6.95,
+      11.06,
+      6.94,
+      "no",
+      "no"
+     ],
+     [
+      "S013",
+      "treated",
+      9.12,
+      9.36,
+      10.22,
+      11,
+      "yes",
+      "yes"
+     ],
+     [
+      "S014",
+      "control",
+      12.04,
+      12.09,
+      8.13,
+      8.26,
+      "yes",
+      "no"
+     ]
+    ],
+    "seed": 4004,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.6 (a default).",
+     "Several results for each one: 3, each in its own column."
+    ],
+    "results": [
+     {
+      "col": "result 1",
+      "kind": "number",
+      "role": "main",
+      "columns": {
+       "treated": "result 1 treated",
+       "control": "result 1 control"
+      },
+      "digits": 2
+     },
+     {
+      "col": "result 2",
+      "kind": "number",
+      "role": "main",
+      "columns": {
+       "treated": "result 2 treated",
+       "control": "result 2 control"
+      },
+      "digits": 2
+     },
+     {
+      "col": "also 1",
+      "kind": "yesno",
+      "role": "secondary",
+      "columns": {
+       "treated": "also 1 treated",
+       "control": "also 1 control"
+      },
+      "digits": 0
+     }
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "Several results, each by its own test",
+    "id": "several",
+    "assumptions": "",
+    "lines": [
+     [
+      "result 1: test",
+      "Crossover analysis with the period as a term (two-sample t test on the period differences, Hills and Armitage 1979)"
+     ],
+     [
+      "result 1: subjects by order (treated first, control first)",
+      [
+       7,
+       7
+      ]
+     ],
+     [
+      "result 1: mean period difference (first minus second) by order",
+      [
+       1.1,
+       -2.4442857142857144
+      ]
+     ],
+     [
+      "result 1: difference, treated minus control, allowing for the period",
+      1.7721428571428572
+     ],
+     [
+      "result 1: 95% interval",
+      [
+       0.8934176434792506,
+       2.650868070806464
+      ]
+     ],
+     [
+      "result 1: t",
+      4.394055767499719
+     ],
+     [
+      "result 1: df",
+      12
+     ],
+     [
+      "result 1: p",
+      0.0008744617756851606
+     ],
+     [
+      "result 1: period: second minus first reading (an estimate, not tested)",
+      0.6721428571428572
+     ],
+     [
+      "result 2: test",
+      "Crossover analysis with the period as a term (two-sample t test on the period differences, Hills and Armitage 1979)"
+     ],
+     [
+      "result 2: subjects by order (treated first, control first)",
+      [
+       7,
+       7
+      ]
+     ],
+     [
+      "result 2: mean period difference (first minus second) by order",
+      [
+       1.352857142857143,
+       -2.232857142857143
+      ]
+     ],
+     [
+      "result 2: difference, treated minus control, allowing for the period",
+      1.7928571428571431
+     ],
+     [
+      "result 2: 95% interval",
+      [
+       0.5216137923000912,
+       3.064100493414195
+      ]
+     ],
+     [
+      "result 2: t",
+      3.072818546430117
+     ],
+     [
+      "result 2: df",
+      12
+     ],
+     [
+      "result 2: p",
+      0.009666040780996848
+     ],
+     [
+      "result 2: period: second minus first reading (an estimate, not tested)",
+      0.44000000000000006
+     ],
+     [
+      "also 1 (secondary): test",
+      "Mainland-Gart test (Fisher's exact test on the subjects whose answer changed, by order)"
+     ],
+     [
+      "also 1 (secondary): subjects by order (treated first, control first)",
+      [
+       7,
+       7
+      ]
+     ],
+     [
+      "also 1 (secondary): changed answers (rows: treated first, control first; columns: yes the first time only, yes the second time only)",
+      [
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     ],
+     [
+      "also 1 (secondary): p, not corrected (exact, two-sided)",
+      1
+     ],
+     [
+      "main results (result 1, result 2): p of each, not adjusted",
+      [
+       0.0008744617756851606,
+       0.009666040780996848
+      ]
+     ],
+     [
+      "main results: Holm-adjusted p (2 results; one change is enough)",
+      [
+       0.0017489235513703212,
+       0.009666040780996848
+      ]
+     ],
+     [
+      "p for the main question: the smallest Holm-adjusted p (at least one main result changed)",
+      0.0017489235513703212
+     ],
+     [
+      "secondary results (also 1), Holm-adjusted p among themselves (1); supporting only, never a finding on their own",
+      [
+       1
+      ]
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals not adjusted",
+    "family": {
+     "rule": "holm",
+     "size": 2,
+     "ps": [
+      0.0008744617756851606,
+      0.009666040780996848
+     ],
+     "adj": [
+      0.0017489235513703212,
+      0.009666040780996848
+     ],
+     "decision": 0.0017489235513703212,
+     "pFirst": 0.0017489235513703212,
+     "allBelow": true,
+     "anyBelow": true,
+     "secondary": [
+      {
+       "label": "also 1",
+       "p": 1,
+       "adj": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

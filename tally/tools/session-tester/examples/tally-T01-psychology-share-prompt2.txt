@@ -1,0 +1,195 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: row 29 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: The chi-square goodness-of-fit test against the expected shares
+Reason: The question is whether the counts in the 3 categories follow the expected 2 : 1 : 1. The chi-square goodness-of-fit test compares the counts with those expected; it needs every expected count to be about 5 or more.
+Not asked in this tester, and what was used instead:
+- The categories: not named; 3 used, one for each part of the share typed (type 1 to type 3, in the order typed).
+SEX AND GENDER (what the trialist chose, the wording with its source, and Tally's rules; nothing here is a test)
+- The study needs: sex.
+- Age of those who answer: 16 or 17 and over. The bands are practice read from large studies (sex only below about 11; an optional gender question with "not sure" from about 11 to 15; adult wording from 16 or 17), not a rule: no authority sets a minimum age.
+- Wording chosen for the form: The US National Academies two questions (2022). Sex: "What sex were you assigned at birth, on your original birth certificate?" Female; Male; (Don’t know); (Prefer not to answer). Gender: "What is your current gender? [Mark only one]" Female; Male; Transgender; "[If respondent is AIAN:] Two-Spirit"; "I use a different term: [free text]"; (Don’t know); (Prefer not to answer). The brackets are printed so in the source, which does not say in the pages read what they mean on a form people fill in themselves. Two-Spirit is offered only to American Indian or Alaska Native respondents, in automated collection where race is asked first. Source: NASEM 2022, Measuring Sex, Gender Identity, and Sexual Orientation, Recommendation 4 (Summary and chapter 6) (https://www.nationalacademies.org/read/26424/chapter/2; checked word for word on 11 November 2026). Who objects: The Sullivan review calls "sex assigned at birth" inaccurate, and since 2025 US federal agency forms that require sex "shall not request gender identity" (Executive Order 14168). Sources change: compare again with the source on the day the form is printed.
+- Tally takes no side between the wordings. Sex and gender are never one combined question; the definition is printed beside the question; a gender or trans question is voluntary.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy participants take part.
+
+TALLY'S RESULTS ON THE DATASET
+Test: The chi-square goodness-of-fit test against the expected shares; two-sided.
+Assumptions of the test: Independent individuals, each counted once; expected counts about 5 or more.
+1. counts, type 1 to type 3: 65, 26, 29
+2. expected counts: 60, 30, 30
+3. chi-square: 0.983333
+4. df: 2
+5. p: 0.611606
+6. smallest expected count: 30
+
+POWER AND PRECISION BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3. Generator: Tally stats.js rng, sfc32-v2. Monte Carlo standard error at most 1.6 percentage points on a share. Each made-up study is drawn by the generator of the dataset and goes through the same analysis as the results above.
+What these figures are: for each category in turn, its share is moved (the others rescaled in proportion, so they still add up) and the goodness-of-fit test is run on 120 made-up individuals; the figure is the move found in 80 of 100 studies. No smallest difference is asked for categories, so this is how large a departure the study can find (a sensitivity analysis, Statistics policy 3.3).
+Checking: simulate the chi-square goodness-of-fit test (SciPy chisquare) with the shares moved as described, or use the noncentral chi-square with lambda = n x sum((p1 - p0)^2 / p0).
+P1. False-alarm rate at the expected shares (the null run): 4.7%
+P2. Type 1 (expected 50 out of 100): power by move (2: 6.9%; 5: 15.0%; 10: 49.2%; 15: 86.9%; 20: 98.8%; 30: 100.0%; 40: 100.0%); move found in 80 of 100: about 13.8 out of 100
+P3. Type 2 (expected 25 out of 100): power by move (2: 7.7%; 5: 19.9%; 10: 58.8%; 15: 90.6%; 20: 99.2%; 30: 100.0%; 40: 100.0%); move found in 80 of 100: about 12.8 out of 100
+P4. Type 3 (expected 25 out of 100): power by move (2: 7.1%; 5: 19.2%; 10: 59.1%; 15: 90.0%; 20: 98.7%; 30: 100.0%; 40: 100.0%); move found in 80 of 100: about 12.9 out of 100
+P5. In short: the study finds a move of about 12.8 out of 100 in type 2, up to about 13.8 in type 1, 8 times in 10
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Psychology experiment
+- The study uses 120 participants.
+- Half are female and half male, 60 of each.
+- Each will take part one at a time.
+- All the participants are treated the same.
+- You will measure a choice once, at the end.
+- Does choice come out in the share you expect?
+- The expected share is 2 to 1 to 1.
+- The result will apply to the 120 participants of the set age (all that are available).
+Main result: A choice
+The dataset holds the values as they would be recorded; nothing was given on purpose.
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 120 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 0 decimal places when made; every result uses the rounded values.
+- The made-up categories follow the expected shares exactly (0.5, 0.25, 0.25).
+Numbers are in the unit of the main result.
+The numbers below are ILLUSTRATIVE, NOT THE TRIALIST'S OWN: some boxes were left blank. The dataset only has the shape of the study.
+- No numbers are needed: the made-up shares of the three types are fixed.
+
+<<< DATASET
+id	value
+S001	type 1
+S002	type 1
+S003	type 2
+S004	type 1
+S005	type 1
+S006	type 3
+S007	type 1
+S008	type 3
+S009	type 1
+S010	type 1
+S011	type 1
+S012	type 2
+S013	type 2
+S014	type 3
+S015	type 2
+S016	type 1
+S017	type 2
+S018	type 1
+S019	type 2
+S020	type 1
+S021	type 2
+S022	type 1
+S023	type 1
+S024	type 1
+S025	type 1
+S026	type 1
+S027	type 1
+S028	type 1
+S029	type 1
+S030	type 3
+S031	type 2
+S032	type 2
+S033	type 3
+S034	type 3
+S035	type 3
+S036	type 3
+S037	type 1
+S038	type 1
+S039	type 3
+S040	type 1
+S041	type 3
+S042	type 1
+S043	type 1
+S044	type 1
+S045	type 3
+S046	type 3
+S047	type 2
+S048	type 1
+S049	type 1
+S050	type 3
+S051	type 2
+S052	type 1
+S053	type 1
+S054	type 2
+S055	type 3
+S056	type 1
+S057	type 1
+S058	type 3
+S059	type 1
+S060	type 1
+S061	type 3
+S062	type 3
+S063	type 3
+S064	type 2
+S065	type 2
+S066	type 3
+S067	type 1
+S068	type 1
+S069	type 3
+S070	type 3
+S071	type 1
+S072	type 3
+S073	type 1
+S074	type 1
+S075	type 3
+S076	type 1
+S077	type 3
+S078	type 1
+S079	type 1
+S080	type 2
+S081	type 2
+S082	type 1
+S083	type 2
+S084	type 1
+S085	type 3
+S086	type 1
+S087	type 3
+S088	type 1
+S089	type 3
+S090	type 1
+S091	type 2
+S092	type 1
+S093	type 1
+S094	type 2
+S095	type 1
+S096	type 1
+S097	type 1
+S098	type 1
+S099	type 1
+S100	type 2
+S101	type 2
+S102	type 1
+S103	type 2
+S104	type 2
+S105	type 2
+S106	type 2
+S107	type 1
+S108	type 3
+S109	type 1
+S110	type 1
+S111	type 1
+S112	type 2
+S113	type 1
+S114	type 1
+S115	type 1
+S116	type 1
+S117	type 1
+S118	type 3
+S119	type 1
+S120	type 1
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P5; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

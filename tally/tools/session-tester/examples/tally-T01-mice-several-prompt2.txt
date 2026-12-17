@@ -1,0 +1,160 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C32 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: the additive model: the sides compared, allowing for sex (no interaction)
+Reason: To be allowed for, but not asked about: sex. The additive model compares the sides with sex as a further term and no interaction: the differences between the levels of sex are taken out of the comparison, which makes it more sensitive and keeps its false-alarm rate right (Kahan and Morris 2012, Stat Med 31:328), and it gives one effect of what was given across both sexes (Karp and Reavey 2019, Br J Pharmacol 176:4107; Festing and Altman 2002, ILAR J 43:244). It does not test whether the effect differs between the levels: that is the interaction, and its own question. There are 2 main results and one change is enough: Holm's method across the 2 keeps the chance of a false alarm in any of them at 5% (Holm 1979; Statistics policy, rule 10).
+Not asked in this tester, and what was used instead:
+- Whether averages or a tendency to be larger matter: not asked; averages.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy mice take part.
+- The mice come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Several results, each by its own test; two-sided, 5% level, 95% intervals not adjusted.
+Assumptions of the test: 
+1. result 1: test: the additive model: the sides compared, allowing for sex (no interaction)
+2. result 1: n by side: side A: 12; side B: 12
+3. result 1: mean by side: side A: 25.0658; side B: 30.0567
+4. result 1: n by sex: female: 12; male: 12
+5. result 1: difference between the levels of sex that the model allows for, male minus female (an estimate, not tested): 3.21417
+6. result 1: adjusted difference, side B minus side A: 4.99083
+7. result 1: 95% interval: 0.728146, 9.25352
+8. result 1: t: 2.43485
+9. result 1: df: 21
+10. result 1: p: 0.0239028
+11. result 2: test: the additive model: the sides compared, allowing for sex (no interaction)
+12. result 2: n by side: side A: 12; side B: 12
+13. result 2: mean by side: side A: 10.8033; side B: 12.3808
+14. result 2: n by sex: female: 12; male: 12
+15. result 2: difference between the levels of sex that the model allows for, male minus female (an estimate, not tested): 0.600833
+16. result 2: adjusted difference, side B minus side A: 1.5775
+17. result 2: 95% interval: 0.222548, 2.93245
+18. result 2: t: 2.42119
+19. result 2: df: 21
+20. result 2: p: 0.0246113
+21. main results (result 1, result 2): p of each, not adjusted: 0.0239028, 0.0246113
+22. main results: Holm-adjusted p (2 results; one change is enough): 0.0478057, 0.0478057
+23. p for the main question: the smallest Holm-adjusted p (at least one main result changed): 0.0478057
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- The person measuring knew which had what (readings may lean towards the expected result, most for scores read by eye); the person analysing knew which had what (exclusions and choices may lean towards the expected result); the people who care for them knew which had what (care and handling may differ between the sides). Effects measured without blinding come out larger on average: in animal studies non-blinded assessors exaggerated odds ratios by 59% on average (Bello and others 2014, J Clin Epidemiol 67:973, mostly subjective outcomes), and across 83 matched pairs of evolutionary biology studies the non-blind one had the larger effect in 63% (Holman and others 2015, PLoS Biol 13:e1002190). Read the size of the difference as possibly overstated.
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1), with the blinding limit above in the same sentence.
+- No confident wording: never "clearly", "strongly" or "proves"; the size is read as possibly overstated.
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above. With several main results it follows the family rule, as each figure says.
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 1.3 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A n 12, side B n 12; the smallest difference that would matter +6; SD 5; share of the variation that lies between the levels of what is allowed for (sex) 0.2 in all (a default, not the trialist's; see THE DATASET). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET.
+With several main results: P1, the ranges and the curve count the main result as typed at 5% divided by the number of main results, which does not depend on the other results; P3 is the lower of two runs at correlations 0 and 0.8 between results. The results shown as well get no power figure.
+P1. Power at the smallest difference that would matter (+6), for the main result as typed, tested at 5% divided by 2 (a lower bound for Holm's method across the main results: it needs no guess about the other results): 78.5%. In plain words: a study like this would find it about 8 times in 10.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): a false alarm anywhere in the family counts: 5.2%
+P3. ILLUSTRATION ONLY: at least one main result found after Holm's method, every main result changing by the same standardised amount, the lower of the correlations 0 and 0.8 between readings taken at the same time: 86.4%
+P4. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 3.75: 96.7%; SD 7.5: 43.4%
+P5. Power if what is allowed for matters not at all, or twice as much as assumed (its share of the variation; the total spread stays the same): 0: 68.5%; 0.4: 89.1%
+P6. Power curve (size of the difference: power): +1.5: 6.5%; +3: 24.2%; +4.5: 53.2%; +6: 78.5%; +7.5: 93.7%; +9: 99.2%; +12: 100.0%
+P7. Smallest difference found in 80 of 100 studies like this one (8 times in 10): about +6.11 (where the curve crosses 80%, by a straight line between the two nearest points on the probit scale, between +6 and +7.5)
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Mice
+- You will buy 24 mice from a supplier.
+- Half are female and half male, 12 of each.
+- Each will live alone.
+- Half the mice will get the new programme (a different food).
+- The others will get the usual food.
+- You will measure body weight and blood glucose once, at the end of 8 days.
+- Does the new programme change body weight in mice,
+- either way?
+- Body weight and Blood glucose are all main results (one is enough).
+- Sex is taken into account.
+- You will have 12 mice with the new programme and 12 without.
+- Tally picks at random which mice get the new programme.
+- The person measuring will know who had what.
+- The result will apply to the 24 mice of the set age (all that are available).
+- It can show a change of about +6.11 g in body weight, 8 times in 10 (P7 above, from the same simulation).
+Main result: Body weight (g)
+Sides in the dataset:
+- side A: without the new programme (in the dataset: 12 rows)
+- side B: the new programme (in the dataset: 12 rows)
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Body weight
+- result 2: Blood glucose
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 24 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Several results for each one: 2, each in its own column.
+- The made-up effect: side B +6 against side A.
+- Sex has a made-up effect as well: 0.2 of the variation lies between the sexes, so males are 0.894 SDs above females on every side (4.47 in the unit of the main result; A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source for its size: sex changes more than half of the numeric traits of mice (Karp and others 2017, Nat Commun 8:15475), so an effect of sex is the realistic case, and a clear one shows whether sex is handled).
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the effect of what was given is the same at every level.
+- How the sexes are spread: they alternate female, male through all the subjects in the order they are made, the first side first.
+- Several results: result 1, result 2. Only the main result's numbers come from the trialist; each of the others is made with the tester's illustrative numbers for its kind and the same standardised effect as the main result (1.2 SDs; for a yes or no, SDs of the hidden bell-shaped value), in the direction of the question; a time takes its illustrative smallest difference instead, as it has no spread; two results of one mouse are linked with correlation 0.5 between readings taken at the same time (when one result is allowed for its start value and another is not, the values the analysis uses correlate somewhat less, about 0.75 x r / sqrt(1 - rho + rho^2); for a count less again, as its own noise is not bell-shaped; times are made independently): A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, ILLUSTRATION ONLY.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	sex	result 1	result 2
+S001	side A	female	19.44	11.13
+S002	side A	male	24.18	9.82
+S003	side A	female	25.87	8.38
+S004	side A	male	27.36	11.52
+S005	side A	female	21.31	10.13
+S006	side A	male	33.06	12.26
+S007	side A	female	19.66	8.97
+S008	side A	male	38.89	14.72
+S009	side A	female	18.75	9.87
+S010	side A	male	23.79	13.12
+S011	side A	female	22.88	10.1
+S012	side A	male	25.6	9.62
+S013	side B	female	32.78	13.9
+S014	side B	male	37.32	12.61
+S015	side B	female	31.57	12.64
+S016	side B	male	28.43	10.31
+S017	side B	female	31.32	14.99
+S018	side B	male	32.83	11.77
+S019	side B	female	28.94	11.13
+S020	side B	male	30.08	11.72
+S021	side B	female	30.72	12.15
+S022	side B	male	29.76	13.77
+S023	side B	female	28.21	12.11
+S024	side B	male	18.72	11.47
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+11. <agree or disagree>; your value; how you computed it (function and options)
+12. <agree or disagree>; your value; how you computed it (function and options)
+13. <agree or disagree>; your value; how you computed it (function and options)
+14. <agree or disagree>; your value; how you computed it (function and options)
+15. <agree or disagree>; your value; how you computed it (function and options)
+16. <agree or disagree>; your value; how you computed it (function and options)
+17. <agree or disagree>; your value; how you computed it (function and options)
+18. <agree or disagree>; your value; how you computed it (function and options)
+19. <agree or disagree>; your value; how you computed it (function and options)
+20. <agree or disagree>; your value; how you computed it (function and options)
+21. <agree or disagree>; your value; how you computed it (function and options)
+22. <agree or disagree>; your value; how you computed it (function and options)
+23. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P7; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

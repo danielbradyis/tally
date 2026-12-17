@@ -1,0 +1,127 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"1.12","name":"Hampel plate outlier flag"},
+ "cases": [
+  {"id":"cases.nist_uranium.hampel","method":"cases.nist_uranium.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/nist_uranium/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/nist_uranium/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"median","value":201.37,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"mad","value":0.9950000000000045,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":1.4751870000000067,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":196.944439,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":205.79556100000002,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":29.9623030842868,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.wiki_dixon.hampel","method":"cases.wiki_dixon.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/wiki_dixon/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/wiki_dixon/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mad","value":0.0025000000000000022,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":0.003706500000000003,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":0.1713805,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":0.1936195,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":4.181842708754883,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.n3_far.hampel","method":"cases.n3_far.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/n3_far/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/n3_far/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mad","value":0.09999999999999964,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":0.14825999999999948,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":9.755220000000001,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":10.644779999999997,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":31.701065695400093,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.n3_near.hampel","method":"cases.n3_near.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/n3_near/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/n3_near/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lower","value":-2.4478,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":6.4478,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.clean12.hampel","method":"cases.clean12.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/clean12/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/clean12/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"median","value":51.137249999999995,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"mad","value":3.9005999999999936,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":5.78302955999999,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":33.78816132000002,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":68.48633867999996,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.clean30.hampel","method":"cases.clean30.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/clean30/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/clean30/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mad","value":0.7328499999999999,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":1.0865234099999999,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":-3.0444702299999995,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":3.4746702299999996,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.one_low.hampel","method":"cases.one_low.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/one_low/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/one_low/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"median","value":20.053150000000002,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"mad","value":0.3146500000000003,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":0.4665000900000004,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":18.65364973,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":21.452650270000003,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":5.003750374410429,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.1.statistic","value":3.389602775853689,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.2.statistic","value":18.763447612625313,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.one_high_negative.hampel","method":"cases.one_high_negative.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/one_high_negative/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/one_high_negative/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mad","value":15.019000000000005,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":22.267169400000007,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":-376.93280820000007,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":-243.32979179999998,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":8.53863805428273,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.masked_pair.hampel","method":"cases.masked_pair.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/masked_pair/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/masked_pair/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"median","value":10.075,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":0.185325,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":9.519025,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":10.630975,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":21.179009847565094,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.1.statistic","value":21.718602455146367,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.three_steps.hampel","method":"cases.three_steps.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/three_steps/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/three_steps/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mad","value":0.14999999999999947,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":0.2223899999999992,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":4.382830000000002,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":5.717169999999998,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":17.761589999550406,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.1.statistic","value":31.251405189082355,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.2.statistic","value":67.2242456945009,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.both_ends.hampel","method":"cases.both_ends.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/both_ends/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/both_ends/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lower","value":4.444025,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":5.555975,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":70.1470389855659,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.ties.hampel","method":"cases.ties.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/ties/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/ties/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"lower","value":0.052200000000000024,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":8.9478,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":5.058680696074464,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.skewed25.hampel","method":"cases.skewed25.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/skewed25/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/skewed25/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mad","value":2.0453,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":3.03236178,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":-6.076385340000002,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":12.117785340000001,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":6.770696074397824,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.1.statistic","value":5.8045844384702665,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.2.statistic","value":3.5194019626510396,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.large200.hampel","method":"cases.large200.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/large200/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/large200/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"median","value":100.6933,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"mad","value":10.880700000000004,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":16.131725820000007,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":52.29812253999997,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":149.08847746,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":5.536090868174696,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.1.statistic","value":5.498066418289767,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.2.statistic","value":9.875366205548362,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"cases.tiny_scale.hampel","method":"cases.tiny_scale.hampel","data":{"storedIn":"engine/results/test/refs-outliers.json","at":"/cases/tiny_scale/hampel"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy, Python","version":"SciPy 1.18.1, NumPy 2.5.5, Python 3.13.18","call":"SciPy 1.18.1 (stats.t), NumPy 2.5.5 (median), Python 3.13.18","storedIn":"engine/results/test/refs-outliers.json","at":"/cases/tiny_scale/hampel"},"test":{"file":"engine/results/test/outliers.test.mjs","line":81},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mad","value":4.000000000000007e-11,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"scaledMad","value":5.93040000000001e-11,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"lower","value":1.0870879999999998e-9,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"upper","value":1.4429120000000004e-9,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"flags.0.statistic","value":44.432078780520634,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]}
+ ]}

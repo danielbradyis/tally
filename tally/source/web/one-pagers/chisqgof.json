@@ -1,0 +1,169 @@
+{
+ "id": "chisqgof",
+ "test": "Chi-square goodness-of-fit test",
+ "family": "counts",
+ "for": "Do counts in three or more categories differ from an expected ratio (for example 9 : 3 : 3 : 1)?",
+ "plain": "Works out how many individuals you would expect in each category from the ratio, and adds up how far the real counts are from that. A large total means the ratio does not fit.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "expected-counts",
+   "title": "Enough expected in every box",
+   "plain": "The chi-square shortcut works only when every box would hold a fair number of individuals if nothing were going on. With very few, its p value can be misleading."
+  }
+ ],
+ "notFor": "Not for two groups of units (use the chi-square test of independence) or for expected shares chosen after seeing the data. With only two categories the exact binomial test is better, and expected counts should not be small.",
+ "example": {
+  "title": "Seed shape and colour in Mendel's pea cross",
+  "question": "Two genes, each with a dominant and a recessive form, predict round yellow, round green, wrinkled yellow and wrinkled green seeds in the ratio 9 : 3 : 3 : 1. Do the second-generation counts fit?",
+  "source": "Mendel, Verhandlungen des naturforschenden Vereines in Bruenn 4:3-47 (1866); the four published counts. Public domain (1866); see mendel-dihybrid-peas.README.txt.",
+  "licence": "public domain",
+  "rows": "All 556 seeds of the second generation of the dihybrid cross, as one row per seed from the four counts (315, 108, 101, 32).",
+  "dataSha": "465a9639f90d3fb75c51d06a7fa908e207d3211de95cf650a019b350e3b70dd4"
+ },
+ "result": {
+  "words": "The counts of phenotype did not differ significantly from the expected 9 : 3 : 3 : 1 (chi-square goodness-of-fit test: χ²(3) = 0.47, P = 0.93; Cohen's w = 0.03, 95% CI 0.00 to 0.07). In total, 556 answers were analysed.",
+  "head": [
+   "Phenotype",
+   "Count",
+   "Expected count",
+   "Share (%)",
+   "Expected (%)"
+  ],
+  "rows": [
+   [
+    "round yellow",
+    "315",
+    "312.8",
+    "56.7",
+    "56.3"
+   ],
+   [
+    "round green",
+    "108",
+    "104.3",
+    "19.4",
+    "18.8"
+   ],
+   [
+    "wrinkled yellow",
+    "101",
+    "104.3",
+    "18.2",
+    "18.8"
+   ],
+   [
+    "wrinkled green",
+    "32",
+    "34.8",
+    "5.8",
+    "6.3"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "chisqgof",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "category_1",
+     "n": 315,
+     "share": 0.5665467625899281,
+     "expectedShare": 0.5625,
+     "expected": 312.75,
+     "difference": 2.25,
+     "adjustedResidual": 0.19235116909125044
+    },
+    {
+     "name": "category_2",
+     "n": 108,
+     "share": 0.19424460431654678,
+     "expectedShare": 0.1875,
+     "expected": 104.25,
+     "difference": 3.75,
+     "adjustedResidual": 0.40745678216269987
+    },
+    {
+     "name": "category_3",
+     "n": 101,
+     "share": 0.18165467625899281,
+     "expectedShare": 0.1875,
+     "expected": 104.25,
+     "difference": -3.25,
+     "adjustedResidual": -0.3531292112076732
+    },
+    {
+     "name": "category_4",
+     "n": 32,
+     "share": 0.05755395683453238,
+     "expectedShare": 0.0625,
+     "expected": 34.75,
+     "difference": -2.75,
+     "adjustedResidual": -0.4818031678662431
+    }
+   ],
+   "effect": {
+    "kind": "cohens_w",
+    "estimate": 0.029075193412427196,
+    "ci": [
+     0,
+     0.06573186998649232
+    ],
+    "level": 0.95,
+    "method": "noncentral_chi2_inversion"
+   },
+   "test": {
+    "statistic": "chi2",
+    "value": 0.4700239808153477,
+    "df": 3,
+    "method": "chi_square",
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.9254258951036156,
+    "shown": "0.93",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "classBasis": "p_value",
+   "checks": [
+    {
+     "id": "expected_counts",
+     "statistic": "smallest_expected",
+     "value": 34.75,
+     "threshold": 5,
+     "cellsBelow": 0,
+     "outcome": "at_or_above_threshold",
+     "exactUsed": false,
+     "switchesTest": true
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "too_many_outcomes_for_exact"
+   },
+   "counts": {
+    "byGroup": [
+     315,
+     108,
+     101,
+     32
+    ],
+    "total": 556
+   }
+  }
+ },
+ "report": {
+  "methods": "The counts of phenotype were compared with the expected ratio 9 : 3 : 3 : 1 using the chi-square goodness-of-fit test (α = 0.05).",
+  "results": "The counts of phenotype did not differ significantly from the expected 9 : 3 : 3 : 1 (chi-square goodness-of-fit test: χ²(3) = 0.47, P = 0.93; Cohen's w = 0.03, 95% CI 0.00 to 0.07). In total, 556 answers were analysed."
+ },
+ "figure": {
+  "file": "chisqgof.svg",
+  "legend": "Share of seeds in each kind of phenotype (%; n = 556 seeds). The points are the observed shares and the dashes the expected shares, 9 : 3 : 3 : 1.",
+  "svgSha": "f4693819e8914a488528e2ba2d9ff76fbdf86e7e11ed269da90c50da00578d74"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

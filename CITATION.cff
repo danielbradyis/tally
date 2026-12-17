@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use Tally in your research, please cite it as below."
+title: "Tally: Statistics with confidence"
+version: "1.0.0-beta.1"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/danielbradyis/tally"
+authors:
+  - family-names: Brady
+    given-names: Daniel
+    orcid: "https://orcid.org/0000-0001-9086-917X"
+    affiliation: "Oscail Institute"

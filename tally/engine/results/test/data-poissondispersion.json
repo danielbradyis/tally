@@ -1,0 +1,9 @@
+{ "about": "Cases for poissondispersion (job stats-g13-s1, 10 Dec 2026): events and amount observed per unit. Case 1 is the reviewer's example.",
+  "cases": [
+    { "id": "PD.1", "events": [2, 15, 3, 20], "time": [1, 1, 1, 1] },
+    { "id": "PD.2", "events": [0, 3, 7, 1, 12], "time": [1.5, 2, 4.2, 0.8, 6] },
+    { "id": "PD.3", "events": [5, 5], "time": [1, 1] },
+    { "id": "PD.4", "events": [0, 1], "time": [0.5, 3] },
+    { "id": "PD.5", "events": [14, 9, 22, 17, 11, 30, 8, 19, 25, 12, 16, 21], "time": [10, 7.5, 12, 11, 9, 15, 6, 10, 14, 8, 9.5, 13] },
+    { "id": "PD.6", "events": [120, 340, 95, 410, 260, 180], "time": [100, 250, 90, 300, 200, 160] }
+  ] }

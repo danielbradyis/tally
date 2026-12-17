@@ -1,0 +1,18 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"12.2","name":"Log-rank, stratified"},
+ "cases": [
+  {"id":"survdiff","method":"survdiff","data":{"storedIn":"engine/results/test/refs-survival-r.json","at":"/survdiff"},"reference":{"kind":"R","tool":"R, survival","version":"R 4.3.3, survival 3.5.8","call":"versions: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"survival\":\"3.5.8\"}","storedIn":"engine/results/test/refs-survival-r.json","at":"/survdiff"},"test":{"file":"engine/results/test/survival.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chisq","value":3.04940091268326,"tolerance":{"rel":1e-9,"abs":0}},
+    {"name":"p","value":0.0807669306450893,"tolerance":{"rel":1e-8,"abs":0}}
+   ]},
+  {"id":"two.logrank","method":"two.logrank","data":{"storedIn":"engine/survival/test/rcheck.json","at":"/two/logrank"},"reference":{"kind":"R","tool":"R, survival","version":"R 4.3.3, survival 3.5.8","call":"R 4.3.3, survival 3.5.8; made by test/rcheck.R","storedIn":"engine/survival/test/rcheck.json","at":"/two/logrank"},"test":{"file":"engine/survival/test/survival.test.mjs","line":25},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chisq","value":0.16418270132841697,"tolerance":{"rel":1e-12,"abs":0}},
+    {"name":"p","value":0.6853344400328019,"tolerance":{"rel":1e-10,"abs":0}}
+   ]},
+  {"id":"checks.logrank.three","method":"checks.logrank.three","data":{"storedIn":"engine/survival/test/checks.json","at":"/checks/logrank.three"},"reference":{"kind":"independent code","tool":"code written for the check (NumPy); no library routine is named","version":"not recorded","call":"own NumPy code, test/make-checks.py (second route, not an independent tool) | 2.5.3","storedIn":"engine/survival/test/checks.json","at":"/checks/logrank.three"},"test":{"file":"engine/survival/test/survival.test.mjs","line":25},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coxScore","value":1.120939333981479,"tolerance":{"rel":1e-10,"abs":0}},
+    {"name":"coxScore (2)","value":1.120939333981479,"tolerance":{"rel":1e-10,"abs":0}}
+   ]}
+ ]}

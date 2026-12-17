@@ -1,0 +1,141 @@
+{
+ "diff_ci_95": {
+  "ok": true,
+  "sd": 2.2566122927078855,
+  "sdUpper": 2.5926254611975303,
+  "sdPlan": 2.5926254611975303,
+  "warnings": [],
+  "method": "diff_ci_over_2t"
+ },
+ "diff_ci_90_unequal": {
+  "ok": true,
+  "sd": 2.977109343614602,
+  "sdUpper": 3.3322741790938197,
+  "sdPlan": 3.3322741790938197,
+  "warnings": [],
+  "method": "diff_ci_over_2t"
+ },
+ "pooled_equal": {
+  "ok": true,
+  "sd": 2.229194999282832,
+  "sdUpper": 2.5321924332988286,
+  "sdPlan": 2.5321924332988286,
+  "warnings": [],
+  "sdPooled": 2.229194999282832,
+  "method": "pooled_sd"
+ },
+ "pooled_2x": {
+  "ok": true,
+  "sd": 2.5,
+  "sdUpper": 2.9281916055670925,
+  "sdPlan": 2.9281916055670925,
+  "warnings": [
+   "sds_differ_size_with_larger",
+   "log_scale_may_suit"
+  ],
+  "sdPooled": 1.9716744153130354,
+  "method": "larger_sd_welch"
+ },
+ "paired_r_given": {
+  "ok": true,
+  "sd": 3.605551275463989,
+  "warnings": [],
+  "method": "sd_d_from_r"
+ },
+ "paired_r_unknown": {
+  "ok": true,
+  "sd": 4.58257569495584,
+  "warnings": [
+   "r_assumed",
+   "higher_r_needs_fewer"
+  ],
+  "method": "sd_d_from_r"
+ },
+ "paired_t": {
+  "ok": true,
+  "sd": 2.8967670091153095,
+  "sdUpper": 3.554534385217121,
+  "sdPlan": 3.554534385217121,
+  "warnings": [],
+  "method": "sd_d_from_t"
+ },
+ "se_browne": {
+  "ok": true,
+  "sd": 5.196152422706632,
+  "sdUpper": 6.518998011811274,
+  "sdPlan": 6.518998011811274,
+  "warnings": [],
+  "method": "se_times_sqrt_n"
+ },
+ "ci_browne": {
+  "ok": true,
+  "sd": 4.273372726491516,
+  "sdUpper": 5.02964306062452,
+  "sdPlan": 5.02964306062452,
+  "warnings": [],
+  "method": "ci_width_over_2t"
+ },
+ "median_iqr": {
+  "ok": true,
+  "sd": 3.89210109393521,
+  "sdUpper": 4.421124640449813,
+  "sdPlan": 4.421124640449813,
+  "warnings": [],
+  "method": "wan_2014_c3"
+ },
+ "wells_counted": {
+  "ok": true,
+  "sd": 5.196152422706632,
+  "sdUpper": 6.518998011811274,
+  "sdPlan": 6.518998011811274,
+  "warnings": [
+   "paper_n_counted_wells"
+  ],
+  "method": "se_times_sqrt_n"
+ },
+ "wells_no_unit_n": {
+  "ok": true,
+  "sd": 9,
+  "askUnitN": true,
+  "warnings": [
+   "paper_n_counted_wells"
+  ],
+  "method": "se_times_sqrt_n"
+ },
+ "pct": {
+  "ok": true,
+  "p": 0.35,
+  "warnings": [],
+  "method": "share"
+ },
+ "rate": {
+  "ok": true,
+  "rate": 2,
+  "warnings": [],
+  "method": "count_per_unit_time"
+ },
+ "surv_median": {
+  "ok": true,
+  "hazard": 0.057762265046662105,
+  "share": 0.75,
+  "warnings": [],
+  "method": "exponential_median"
+ },
+ "surv_share": {
+  "ok": true,
+  "hazard": 0.017027520792199692,
+  "share": 0.4,
+  "warnings": [],
+  "method": "exponential_share"
+ },
+ "asym_ci": {
+  "ok": false,
+  "why": "interval_not_symmetric",
+  "route": "log_ratio"
+ },
+ "log_ci": {
+  "ok": false,
+  "why": "interval_not_symmetric",
+  "route": "log_ratio"
+ }
+}

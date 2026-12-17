@@ -1,0 +1,142 @@
+{
+ "id": "onesample",
+ "test": "One-sample t-test",
+ "family": "parametric",
+ "for": "Does the mean of one group differ from a known value? Gives the difference from that value with a 95% confidence interval.",
+ "plain": "Asks how far the average is from the value you named, measured in units of how uncertain the average is. Useful when results are already expressed relative to a reference, such as percent of control.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-groups",
+   "title": "Each group roughly bell-shaped, or large",
+   "plain": "Each group's values look like they came from a bell shape. With larger groups this matters less, because averages of many values are close to bell-shaped anyway."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  }
+ ],
+ "notFor": "Not for two groups (use Welch's test) or for a reference value chosen after seeing the data.",
+ "example": {
+  "title": "Systolic blood pressure against 120 mmHg",
+  "question": "Is the average systolic blood pressure of adults different from 120 mmHg, the upper limit of a normal reading?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 40 of 41,474 people. Patel et al. 2016, Zenodo 4998455, CC0. The 120 mmHg limit: Whelton et al., 2017 ACC/AHA guideline for high blood pressure in adults, Hypertension 71:e13 (2018).",
+  "licence": "CC0",
+  "rows": "Every 40th adult with a systolic reading, the first 40 (tools/build-field-examples.mjs).",
+  "dataSha": "1a7a7d27e86f25eee69daaa53943d907cc09eb596e053aee37227ae2078ad134"
+ },
+ "result": {
+  "words": "Systolic blood pressure did not differ significantly from the reference value of 120 mmHg (mean 118.9 mmHg, mean difference from 120 mmHg: −1.1 mmHg, 95% CI −6.6 to 4.3 mmHg; t(39) = −0.41, two-sided P = 0.68). Hedges’ g was −0.06 (95% CI −0.37 to 0.24). Forty values were analysed.",
+  "head": [
+   "Measurement",
+   "n",
+   "Mean",
+   "SD"
+  ],
+  "rows": [
+   [
+    "Systolic blood pressure (mmHg)",
+    "40",
+    "118.9",
+    "17.0"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "onesample",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "Systolic pressure (mmHg)",
+     "n": 40,
+     "mean": 118.89250000000001,
+     "sd": 17.0188340240588,
+     "median": 115.3
+    }
+   ],
+   "effect": {
+    "kind": "difference",
+    "estimate": -1.1074999999999875,
+    "ci": [
+     -6.5503871764921815,
+     4.3353871764922065
+    ],
+    "level": 0.95,
+    "of": [
+     "mean",
+     "fixed_value"
+    ],
+    "fixedValue": 120,
+    "method": "one_sample_t"
+   },
+   "standardised": {
+    "kind": "hedges_d_one_sample",
+    "estimate": -0.06381408637061575,
+    "ci": [
+     -0.36762789383709066,
+     0.24081345528695322
+    ],
+    "level": 0.95,
+    "sd": "sample",
+    "method": "nct_inversion",
+    "correction": "exact_J"
+   },
+   "test": {
+    "statistic": "t",
+    "value": -0.41157020553646595,
+    "df": 39,
+    "se": 2.6909139318197335,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.6829076451437202,
+    "shown": "0.68",
+    "belowFloor": false
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "residuals_from_group_means",
+     "statistic": "W",
+     "value": 0.8863838128344727,
+     "p": 0.0007860960187325334,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "n": 40,
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     40
+    ],
+    "total": 40
+   },
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   }
+  }
+ },
+ "report": {
+  "methods": "Systolic pressure was compared with the value 120 mmHg using a one-sample t-test (two-sided, α = 0.05).",
+  "results": "Systolic blood pressure did not differ significantly from the reference value of 120 mmHg (mean 118.9 mmHg, mean difference from 120 mmHg: −1.1 mmHg, 95% CI −6.6 to 4.3 mmHg; t(39) = −0.41, two-sided P = 0.68). Hedges’ g was −0.06 (95% CI −0.37 to 0.24). Forty values were analysed."
+ },
+ "figure": {
+  "file": "onesample.svg",
+  "legend": "Systolic blood pressure (mmHg) of people (n = 40 people). Each dot is one person. Bracket: mean and 95% CI. Dashed line: the reference value, 120 mmHg.",
+  "svgSha": "9ba7c3163e4ab74107f5f0e7c23ecb2dbc31e1d493b1fec2bd80310c70c2028f"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

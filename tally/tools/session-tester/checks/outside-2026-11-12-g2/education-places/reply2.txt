@@ -1,0 +1,32 @@
+Choice: agree, schools were randomised so a test on one value per school (sexes averaged, which removes the sex effect because every school holds 2 of each) is valid and is the whole-plot test; it matches my choice in prompt 1 (my REML mixed model with random school and sex gives the same estimate, 3.118). Welch on 3 v 3 is acceptable, though Student's t on the school means would be equally defensible here.
+1. agree; one value per school then Welch's t; check.py, pandas groupby(side, school, sex).mean() then mean over sex, scipy.stats.ttest_ind(B, A, equal_var=False)
+2. agree; holders A 3, B 3; pandas groupby count of school means
+3. agree; n A 3, B 3; as 2
+4. agree; A 25.8108, B 28.9292; numpy mean of school values
+5. agree; A 2.38339, B 2.43960; numpy std(ddof=1)
+6. agree; 3.11833; mean B minus mean A
+7. agree; -2.34997, 8.58664; ttest_ind(...).confidence_interval(0.95), Welch
+8. agree; 1.58362; ttest_ind equal_var=False statistic
+9. agree; 3.99783; ttest_ind .df (Welch-Satterthwaite)
+10. agree; 0.188489; ttest_ind two-sided pvalue
+11. agree; one value per school then Welch's t; as 1 on column also 1
+12. agree; holders A 3, B 3; as 2
+13. agree; n A 3, B 3; as 3
+14. agree; A 10.9358, B 11.5917; numpy mean
+15. agree; A 0.297504, B 0.132908; numpy std(ddof=1)
+16. agree; 0.655833; mean B minus mean A
+17. agree; 0.0276858, 1.28398; ttest_ind(...).confidence_interval(0.95), Welch
+18. agree; 3.48616; ttest_ind equal_var=False statistic
+19. agree; 2.76774; ttest_ind .df
+20. agree; 0.0451961; ttest_ind two-sided pvalue
+21. agree; 0.0451961; Holm with a single test leaves p unchanged
+Power: own simulation (power.py), 40,000 runs per figure, common random numbers across figures, NumPy default_rng seed 20261112 (not Tally's generator); model: 6 schools of 4, sexes F,M alternating, total SD s, sex share q (males 2*sqrt(q)*s higher), remainder split school share icc and residual, effect on side B, rounded to 2 dp, sex-mean-averaged school means, Welch two-sided at 0.05. Tolerance 3 x sqrt(SE_Tally^2 + SE_mine^2).
+P1 agree; 53.1% (SE 0.25) v 55.3%, difference 2.2, limit 4.8.
+P2 agree; 3.7% (SE 0.09) v 3.5%; Tally's 3.5% is within 3 SE (2.1 points) of 5%, and below it (Welch on 3 v 3 is conservative).
+P3 agree; SD 3.75: 76.4% v 80.1% (difference 3.7, limit 3.8, borderline); SD 7.5: 27.0% v 27.4%.
+P4 agree; 0.01: 57.4% v 58.9%; 0.2: 40.9% v 41.6%.
+P5 agree; 0: 44.8% v 46.7%; 0.4: 65.0% v 67.7% (limit 4.4).
+P6 agree; +1.5: 6.8%; +3: 16.8%; +4.5: 33.1%; +6: 53.1%; +7.5: 71.4%; +9: 84.7%; +12: 97.2% (all within limits; largest 2.7 at +7.5, limit 4.2).
+P7 agree; about +8.40 (probit interpolation between +7.5 and +9 on my curve; +8.40 also by bisection with simulation) v +8.13; the 0.27-point gap corresponds to about 2.5 power points on the curve, within the Monte Carlo error of Tally's 1000-run curve. For reference, the noncentral t (Student, statsmodels TTestIndPower on school means, no rounding) gives 63.7% for P1, higher because Welch with 3 v 3 is markedly more conservative than Student, so the formula is not a fair check of a Welch simulation.
+Largest difference found: 3.7 percentage points (P3 at SD 3.75: mine 76.4%, Tally 80.1%), within the stated Monte Carlo tolerance (3.8); numbered results 1 to 21 agree to every digit given.
+Verdict: pass

@@ -1,0 +1,268 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"5.22","name":"REGWQ, Duncan, SNK, GT2 etc."},
+ "cases": [
+  {"id":"datasets.balanced5","method":"datasets.balanced5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/datasets/balanced5/data"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/datasets/balanced5"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mse","value":1.70666666666667,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean.a","value":11.1666666666667,"tolerance":{"rel":1e-13,"relFloor":1e-300}},
+    {"name":"mean.d","value":18.8333333333333,"tolerance":{"rel":1e-13,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.0","value":2.91262735353491,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.1","value":3.52256573989049,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.2","value":3.88999721677699,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.3","value":4.1533633300214,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_table.0","value":2.91262735355203,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_critical_range.0","value":1.55340125522775,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_table.1","value":3.52256573991462,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_critical_range.1","value":1.87870172795447,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_table.2","value":3.88999721679711,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_critical_range.2","value":2.07466518229179,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_table.3","value":4.1533630956537,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_critical_range.3","value":2.21512698434864,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.1","value":3.05949132474458,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.2","value":3.15397043288147,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.3","value":3.22084752419768,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_table.1","value":3.05949120046964,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_critical_range.1","value":1.63172864025048,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_table.2","value":3.15397041729975,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_critical_range.2","value":1.6821175558932,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_table.3","value":3.22084752334488,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_critical_range.3","value":1.71778534578394,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"base_r.regwq_q_precise.0","value":3.50480795084479,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.regwq_q_precise.1","value":3.84818510987789,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_table.0","value":3.50480788288004,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_critical_range.0","value":1.86923087086936,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_table.1","value":3.84818510990665,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_critical_range.1","value":2.05236539195022,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"pairs.0.difference","value":0.333333333333334,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.1.difference","value":2.33333333333333,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.2.difference","value":3.83333333333333,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.2.q","value":7.18749999999999,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.3.difference","value":7.66666666666667,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.3.q","value":14.375,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.5.q","value":6.56249999999999,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.6.difference","value":7.33333333333333,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.7.q","value":2.8125,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.8.difference","value":5.33333333333333,"tolerance":{"rel":1e-12,"relFloor":1e-300}}
+   ]},
+  {"id":"datasets.balanced3","method":"datasets.balanced3","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/datasets/balanced3/data"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/datasets/balanced3"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mse","value":0.244666666666667,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.0","value":3.08130665365517,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.1","value":3.77292896573311,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_table.0","value":3.08130663328433,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_critical_range.0","value":0.681612143727323,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_table.1","value":3.77292895940835,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_critical_range.1","value":0.834605088754865,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.1","value":3.22524355770365,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_table.1","value":3.22524354457268,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_critical_range.1","value":0.713452255193338,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"pairs.0.q","value":2.80278180225694,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.1.q","value":5.96721286932123,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.2.difference","value":0.699999999999999,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.2.q","value":3.16443106706428,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"gt2.critical","value":2.74724369412488,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"gt2.critical_mvtnorm","value":2.74704506560076,"tolerance":{"rel":0.001,"relFloor":1e-300}},
+    {"name":"pairs.0.gt2_se","value":0.312836485510669,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.0.gt2_t","value":1.98186601856214,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.0.gt2_p","value":0.188234690488305,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"pairs.1.gt2_t","value":4.21945668468067,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.1.gt2_p","value":0.00348403301263344,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"pairs.2.gt2_t","value":2.23759066611854,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.2.gt2_p","value":0.122866036538315,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"other_alpha.0.01.snk.0","value":4.31977131459511,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"other_alpha.0.01.snk.1","value":5.04593472517449,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"other_alpha.0.2.snk.0","value":1.9179809473129,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"other_alpha.0.2.snk.1","value":2.59564455207103,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"other_alpha.0.01.duncan.1","value":4.50407875494486,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"other_alpha.0.2.duncan.1","value":2.01419917664121,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"datasets.unbalanced4","method":"datasets.unbalanced4","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/datasets/unbalanced4/data"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/datasets/unbalanced4"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mse","value":0.779948412698413,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"harmonic_n","value":5.26645768025078,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean.p","value":20.825,"tolerance":{"rel":1e-13,"relFloor":1e-300}},
+    {"name":"mean.q","value":24.6857142857143,"tolerance":{"rel":1e-13,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.0","value":2.97115244279765,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.1","value":3.60930382871182,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.2","value":3.99697772446474,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.1","value":3.1173845108808,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.2","value":3.2096550739559,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.regwq_q_precise.0","value":3.44902908200806,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"pairs.0.q","value":3.7808491790951,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.1.difference","value":3.86071428571429,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.1.q","value":10.0321501291159,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.2.q","value":16.4356502115302,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.3.difference","value":2.40571428571429,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.3.q","value":6.25130095002076,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.4.q","value":12.6548010324351,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.5.difference","value":2.46428571428571,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.5.q","value":6.40350008241437,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"gt2.critical","value":2.9291656935563,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"gt2.critical_mvtnorm","value":2.92946427193387,"tolerance":{"rel":0.001,"relFloor":1e-300}},
+    {"name":"pairs.0.gt2_se","value":0.592432937735813,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.0.gt2_t","value":2.45597418259826,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.0.gt2_p","value":0.12940918336343,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"pairs.1.gt2_se","value":0.553541601859031,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.1.gt2_t","value":6.97456934175922,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.1.gt2_p","value":0.00000972702169046566,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"pairs.2.gt2_se","value":0.570068860130954,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.2.gt2_t","value":11.0951508534373,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.2.gt2_p","value":1.0550579361399e-8,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"pairs.3.gt2_se","value":0.517117863116081,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.3.gt2_t","value":4.65215854509025,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.3.gt2_p","value":0.00116913503345856,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"pairs.4.gt2_se","value":0.534771993148561,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.4.gt2_t","value":9.10668483464709,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.4.gt2_p","value":2.20807330064525e-7,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"pairs.5.gt2_se","value":0.491337566170613,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.5.gt2_t","value":5.01546367295272,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"pairs.5.gt2_p","value":0.000531409063652064,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"other_alpha.0.01.snk.0","value":4.07072955502929,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"datasets.wide7","method":"datasets.wide7","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/datasets/wide7/data"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/datasets/wide7"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mse","value":1.66666666666668,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.0","value":2.94101810371354,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.1","value":3.56462479906516,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.2","value":3.94187792278449,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.3","value":4.21299510159882,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.4","value":4.42435331700625,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.snk_q_precise.5","value":4.597301765763,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_table.0","value":2.9410179293118,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_critical_range.0","value":1.89841891018701,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_table.1","value":3.56462462505688,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_critical_range.1","value":2.3009553013877,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_table.2","value":3.94187779450113,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_critical_range.2","value":2.54447117514796,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_table.3","value":4.21299501122883,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_critical_range.3","value":2.71947658602404,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_table.4","value":4.42435325283796,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.snk_critical_range.4","value":2.85590774433001,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_table.5","value":4.59730171919429,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_critical_range.5","value":2.96754549932171,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.1","value":3.08762779284269,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.2","value":3.18107963718697,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.3","value":3.24656532294777,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.4","value":3.29502637381073,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.duncan_q_precise.5","value":3.33216123139003,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_table.1","value":3.08762770616575,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_critical_range.1","value":1.99305511421143,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_table.2","value":3.18107962697297,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_critical_range.2","value":2.05337806970434,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_table.3","value":3.24656532244595,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_critical_range.3","value":2.09564890436795,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_table.4","value":3.29502655980274,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_critical_range.4","value":2.12693049857119,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_table.5","value":3.33216123516038,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.duncan_critical_range.5","value":2.15090082844235,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"base_r.regwq_q_precise.0","value":3.76628662231652,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.regwq_q_precise.1","value":4.11933398520768,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.regwq_q_precise.2","value":4.30894316569284,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"base_r.regwq_q_precise.3","value":4.43457549377865,"tolerance":{"rel":1e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_table.0","value":3.76628661545948,"tolerance":{"rel":5e-7,"relFloor":1e-300}},
+    {"name":"agricolae.regw_critical_range.0","value":2.43112755645308,"tolerance":{"rel":5e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.0","method":"smm.0","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/0"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/0"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.193903680242473,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.1","method":"smm.1","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/1"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/1"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.0544900993423763,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.2","method":"smm.2","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/2"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/2"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.0103234154808315,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.3","method":"smm.3","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/3"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/3"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.00184613828959402,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.4","method":"smm.4","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/4"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/4"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.149235771169253,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.5","method":"smm.5","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/5"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/5"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.0212335454391324,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.6","method":"smm.6","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/6"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/6"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.00070352329312833,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.7","method":"smm.7","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/7"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/7"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.00000724369993040412,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.8","method":"smm.8","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/8"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/8"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.13624083523072,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.9","method":"smm.9","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/9"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/9"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.0137695349250305,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.10","method":"smm.10","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/10"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/10"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.000109943842624221,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.11","method":"smm.11","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/11"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/11"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":2.14830381917438e-8,"tolerance":{"rel":0.00001,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.12","method":"smm.12","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/12"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/12"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.431129024650246,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.13","method":"smm.13","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/13"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/13"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.136171853895481,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.14","method":"smm.14","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/14"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/14"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.027143612822165,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.15","method":"smm.15","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/15"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/15"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.00494975375115012,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.16","method":"smm.16","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/16"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/16"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.373748337482064,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.17","method":"smm.17","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/17"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/17"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.0608916515621353,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.18","method":"smm.18","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/18"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/18"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.00209235402304464,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.19","method":"smm.19","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/19"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/19"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.0000216808659102438,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.20","method":"smm.20","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/20"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/20"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.35391016165028,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.21","method":"smm.21","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/21"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/21"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.040626481352395,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.22","method":"smm.22","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/22"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/22"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.000329738895556225,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.23","method":"smm.23","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/23"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/23"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":6.44490696328458e-8,"tolerance":{"rel":0.00001,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.24","method":"smm.24","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/24"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/24"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.744370591791054,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]},
+  {"id":"smm.25","method":"smm.25","data":{"storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/25"},"reference":{"kind":"R","tool":"R, agricolae, mvtnorm","version":"R 4.3.3","call":"5.22 | R version 4.3.3 (2024-02-29) | Rscript make_refs_5.22.R | span tables from agricolae REGW.test, SNK.test, duncan.test (group=FALSE); base_r from qtukey; p_range = ptukey upper tail on the harmonic-mean n; GT2 from the studentised maximum modulus by integrate(), cross-checked by mvtnorm qmvt","storedIn":"docs/jobs/partly-finish/b/refs-5.22.json","at":"/smm/25"},"test":{"file":"engine/lm/test/namedposthoc.test.mjs","line":164},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sf","value":0.298685542522671,"tolerance":{"rel":1e-7,"relFloor":1e-300}}
+   ]}
+ ]}

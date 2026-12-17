@@ -1,0 +1,39 @@
+# The characters a name (owner, signer, label, project) may not hold, as code point ranges in hex. The JavaScript
+# check (tally/seal/keys.mjs, isName) and the Rust check (tally/src-tauri/src/seal_key.rs, hidden_char) must refuse
+# exactly these; both test files scan every code point against this list. Security round 2, finding 4.
+# C0 controls, DEL, C1 controls
+0000-001F
+007F-009F
+# Unicode Cf (format) characters
+00AD
+0600-0605
+061C
+06DD
+070F
+0890-0891
+08E2
+180E
+200B-200F
+202A-202E
+2060-206F
+FEFF
+FFF9-FFFB
+110BD
+110CD
+13430-1343F
+1BCA0-1BCA3
+1D173-1D17A
+E0000-E0FFF
+# Zl and Zp
+2028-2029
+# filler and invisible characters that are not Cf: combining grapheme joiner, Hangul fillers, Khmer inherent vowels,
+# Mongolian variation selectors, braille blank, variation selectors
+034F
+115F-1160
+17B4-17B5
+180B-180D
+180F
+2800
+3164
+FE00-FE0F
+FFA0

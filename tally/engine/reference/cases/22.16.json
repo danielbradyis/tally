@@ -1,0 +1,38 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"22.16","name":"Content uniformity AV"},
+ "cases": [
+  {"id":"cases.cu.a","method":"cases.cu.a","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/a"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/a"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":121},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sd1","value":0.898393628155894,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"AV1","value":2.15614470757415,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"cases.cu.c","method":"cases.cu.c","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/c"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/c"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":121},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean1","value":104.12,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"sd1","value":0.9223159256278,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"AV1","value":4.83355822150672,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"cases.cu.e_T105","method":"cases.cu.e_T105","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/e_T105"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/e_T105"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":121},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"AV1","value":2.21355822150672,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"cases.cu.f_T105","method":"cases.cu.f_T105","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/f_T105"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/f_T105"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":121},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean1","value":105.43,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"sd1","value":0.525039681040081,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"AV1","value":1.6900952344962,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"cases.cu.b","method":"cases.cu.b","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/b"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/b"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"AV1","value":5.06424651332396,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"AV2","value":3.48425350267551,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"cases.cu.d","method":"cases.cu.d","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/d"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/d"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"AV1","value":21.1379856957027,"tolerance":{"rel":1e-12,"abs":1e-12}},
+    {"name":"AV2","value":10.3637474619256,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"cases.cu.g","method":"cases.cu.g","data":{"storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/g"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R version 4.3.3 (2024-02-29)","storedIn":"engine/qc/test/refs-qc-3.json","at":"/cases/cu/g"},"test":{"file":"engine/qc/test/qc2.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"AV2","value":15.6625718071718,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]}
+ ]}

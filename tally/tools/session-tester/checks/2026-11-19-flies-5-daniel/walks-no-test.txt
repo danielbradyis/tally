@@ -1,0 +1,46 @@
+cells-fixed	test: onesample
+cells-log	test: additive
+cells	test: additive
+education-places	test: additive
+flies-2a-mutant	test: additive
+flies-2b-rnai	NO TEST: Three groups inside the same vials: the comparison inside each vial for three groups (repeated-measures ANOVA on vial means) is not built in this tester. The va
+flies-3-infection	NO TEST: Which answer to take from the readings over time is not decided. Tally would ask one more question here.
+flies-4-sleep	NO TEST: Which answer to take from the readings over time is not decided. Tally would ask one more question here. The values are described.
+flies-5-daniel	test: twoway
+flies-faults-article	NO TEST: Which answer to take from the readings over time is not decided. Tally would ask one more question here.
+flies-faults-names-units	NO TEST: Three groups inside the same vials: the comparison inside each vial for three groups (repeated-measures ANOVA on vial means) is not built in this tester. The va
+flies	test: additive
+mice-conduct	test: additive
+mice-done	test: additive
+mice-lines	test: additive
+mice-litter	test: ancova
+mice-m	test: additive
+mice-mixed	test: additive
+mice-places-done	test: additive
+mice-pool	test: additive
+mice-second	test: twoway
+mice-several	test: additive
+mice-sexsd	test: twoway
+mice-strains	test: additive
+mice-surv-sex	test: stratlogrank
+mice-undecided	test: additive
+mice-whole	test: additive
+mice	test: additive
+psychology-agree	test: blandaltman
+psychology-conduct	test: additive
+psychology-cross	test: xover
+psychology-in-turn	test: crossover3
+psychology-rating-sex	test: vanelteren
+psychology-relate	test: spearman
+psychology-second	test: twoway
+psychology-share	test: chisqgof
+psychology-tied	NO TEST: No test and no p value: the site belongs to one side only and cannot be split, so what was given and the site are one and the same thing in these data. Any diff
+psychology-weaker	NO TEST: No test and no p value: the site belongs to one side only and cannot be split, so what was given and the site are one and the same thing in these data. Any diff
+psychology	test: additive
+silkworms-amounts	test: additive
+silkworms-share	NO TEST: The larvae share rearing boxes, and the larvae of one rearing box (one cross, one litter) are not independent. A test of the share across rearing boxes that hol
+silkworms-speed	test: additive
+silkworms	test: additive
+sports-mixed	test: additive
+sports-sex	test: pairedt
+sports-teams-turn	test: pairedt

@@ -1,0 +1,1 @@
+{ "private": true, "type": "module", "scripts": { "test": "node --test test/pb.test.mjs test/deming.test.mjs test/york-p.test.mjs test/nls.test.mjs test/edratio.test.mjs test/bound.test.mjs test/more.test.mjs test/dist-crosscheck.test.mjs test/nls5.test.mjs test/batch2.test.mjs test/batch3-existing.test.mjs test/batch4.test.mjs" } }

@@ -1,0 +1,10 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"16.3","name":"ICC forms"},
+ "cases": [
+  {"id":"assoc: icc edge cases from the science review: Spearman-Brown pole, A,1 near 1, a negative ICC","method":"icc edge cases from the science review: Spearman-Brown pole, A,1 near 1, a negative ICC","data":{"storedIn":"engine/results/test/assoc.test.mjs","at":"test \"icc edge cases from the science review: Spearman-Brown pole, A,1 near 1, a negative ICC\""},"reference":{"kind":"R","tool":"R, irr","version":"R 4.3.3, irr 0.85","call":"10 units x 2 with opposite trends: an A,1 below 0, against irr::icc (R 4.3.3, irr 0.85; values typed from its output) (comment at line 236)","storedIn":"engine/results/test/assoc.test.mjs","at":"line 238"},"test":{"file":"engine/results/test/assoc.test.mjs","line":238},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"neg A,1","value":-1.0527970653740337,"tolerance":{"abs":1e-8}},
+    {"name":"neg p","value":0.9998501677028475,"tolerance":{"abs":1e-10}},
+    {"name":"neg lo","value":-1.1850636171777325,"tolerance":{"abs":0.000001}},
+    {"name":"neg hi","value":-0.6394048085162116,"tolerance":{"abs":0.000001}}
+   ]}
+ ]}

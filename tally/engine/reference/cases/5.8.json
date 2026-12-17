@@ -1,0 +1,242 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"5.8","name":"Benjamini-Krieger-Yekutieli, Benjamini-Yekutieli, Storey q-values"},
+ "cases": [
+  {"id":"bh1995.fdr_by","method":"fdr_by","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/6"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/6"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.004977343489843491,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.009954686979686982,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.2","value":0.03152317543567544,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.11821190788378289,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.4","value":0.20008920829170831,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.21189262285333715,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.2140257700632701,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.253844517982018,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"bh1995.bky0.05","method":"bh1995.bky0.05","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/7"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/7"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.2","value":0.0073149999999999995,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.027431249999999997,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.4","value":0.046431,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.049664999999999994,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.058905000000000006,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.9","value":0.37422,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.10","value":0.44751,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.55045375,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.12","value":0.5799876923076923,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.13","value":0.6261749999999999,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"bh1995.bky0.1","method":"bh1995.bky0.1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/8"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/8"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.0006600000000000001,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.0013200000000000002,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.2","value":0.0041800000000000006,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.015675,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.4","value":0.026532000000000003,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.028097142857142862,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.028380000000000006,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.03366000000000001,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.9","value":0.21384000000000003,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.10","value":0.25572000000000006,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.314545,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.12","value":0.33142153846153855,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.13","value":0.35781428571428575,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.14","value":0.44000000000000006,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"bh1995.storey","method":"bh1995.storey","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/9"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/9"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"q.2","value":0.005066666666666666,"tolerance":{"abs":1e-12}},
+    {"name":"q.5","value":0.03405714285714286,"tolerance":{"abs":1e-12}},
+    {"name":"q.8","value":0.040799999999999996,"tolerance":{"abs":1e-12}},
+    {"name":"q.9","value":0.25920000000000004,"tolerance":{"abs":1e-12}},
+    {"name":"q.10","value":0.3099636363636364,"tolerance":{"abs":1e-12}},
+    {"name":"q.11","value":0.3812666666666667,"tolerance":{"abs":1e-12}},
+    {"name":"q.12","value":0.401723076923077,"tolerance":{"abs":1e-12}},
+    {"name":"q.13","value":0.43371428571428566,"tolerance":{"abs":1e-12}},
+    {"name":"pi0","value":0.5333333333333333,"tolerance":{"abs":1e-12}},
+    {"name":"pi0 (2)","value":0.5333333333333333,"tolerance":{"statedIn":"engine/multiplicity/test/sequence-fdr.test.mjs:30"}},
+    {"name":"pi0 (3)","value":0.5333333333333333,"tolerance":{"abs":1e-15}}
+   ]},
+  {"id":"uniform20.fdr_by","method":"fdr_by","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/17"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/17"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.1","value":0.832445001869905,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"uniform20.bky0.05","method":"uniform20.bky0.05","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/18"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/18"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.9926191578947369,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.24294899999999997,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.2","value":0.85011,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.9912035,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.9262666875000001,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"uniform20.bky0.1","method":"uniform20.bky0.1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/19"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/19"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.1","value":0.25451799999999997,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.2","value":0.8905914285714287,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.970374625,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"uniform20.storey","method":"uniform20.storey","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/20"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/20"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"q.0","value":0.8508164210526316,"tolerance":{"abs":1e-12}},
+    {"name":"q.1","value":0.20824199999999998,"tolerance":{"abs":1e-12}},
+    {"name":"q.2","value":0.7286657142857144,"tolerance":{"abs":1e-12}},
+    {"name":"q.10","value":0.8785161,"tolerance":{"abs":1e-12}},
+    {"name":"q.11","value":0.793942875,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"mixed30.fdr_by","method":"fdr_by","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/28"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/28"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.5010341574527116,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.16888680256377764,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.000017977442089141757,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.4","value":0.00936564808037322,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.5319659345744646,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.214511119350994,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.27","value":0.19146175574292515,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"mixed30.bky0.05","method":"mixed30.bky0.05","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/29"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/29"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.10973874843750002,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.036990345,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.0000039375,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.4","value":0.0020513062500000004,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.11651356500000001,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.0469831875,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.22720275576923077,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.10","value":0.8666938175000001,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.825152334375,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.12","value":0.7719401184782609,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.13","value":0.8235290942307694,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.14","value":0.804584508,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.16","value":0.5049941020833334,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.17","value":0.40054831764705884,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.20","value":0.7158101522727274,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.23","value":0.6705583223684212,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.24","value":0.26224423125000007,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.25","value":0.35296609250000005,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.27","value":0.0419348125,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"mixed30.bky0.1","method":"mixed30.bky0.1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/30"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/30"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.10576725087500002,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.035651646800000006,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.000003795000000000001,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.4","value":0.0019770685000000004,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.11229688360000002,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.04528284357142858,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.21898017984615387,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.10","value":0.8353277555333335,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.7952896784642858,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.12","value":0.7440032380000001,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.13","value":0.7937251841538463,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.14","value":0.7754662115200001,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.16","value":0.4867181250555556,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.17","value":0.38605228329411767,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.20","value":0.6899046420000001,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.23","value":0.6462904973684213,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.24","value":0.2527534876428572,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.25","value":0.34019208153333336,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.27","value":0.04041717166666667,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"mixed30.storey","method":"mixed30.storey","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/31"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/31"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"q.0","value":0.09197152249999999,"tolerance":{"abs":1e-12}},
+    {"name":"q.1","value":0.031001431999999995,"tolerance":{"abs":1e-12}},
+    {"name":"q.3","value":0.0000032999999999999997,"tolerance":{"abs":1e-12}},
+    {"name":"q.4","value":0.00171919,"tolerance":{"abs":1e-12}},
+    {"name":"q.5","value":0.09764946399999999,"tolerance":{"abs":1e-12}},
+    {"name":"q.7","value":0.03937638571428571,"tolerance":{"abs":1e-12}},
+    {"name":"q.8","value":0.1904175476923077,"tolerance":{"abs":1e-12}},
+    {"name":"q.10","value":0.7263719613333333,"tolerance":{"abs":1e-12}},
+    {"name":"q.11","value":0.6915562421428572,"tolerance":{"abs":1e-12}},
+    {"name":"q.12","value":0.6469593373913043,"tolerance":{"abs":1e-12}},
+    {"name":"q.13","value":0.6901958123076923,"tolerance":{"abs":1e-12}},
+    {"name":"q.14","value":0.6743184447999999,"tolerance":{"abs":1e-12}},
+    {"name":"q.16","value":0.4232331522222222,"tolerance":{"abs":1e-12}},
+    {"name":"q.17","value":0.3356976376470588,"tolerance":{"abs":1e-12}},
+    {"name":"q.20","value":0.5999170799999999,"tolerance":{"abs":1e-12}},
+    {"name":"q.23","value":0.5619917368421052,"tolerance":{"abs":1e-12}},
+    {"name":"q.24","value":0.21978564142857143,"tolerance":{"abs":1e-12}},
+    {"name":"q.25","value":0.29581920133333334,"tolerance":{"abs":1e-12}},
+    {"name":"q.27","value":0.03514536666666666,"tolerance":{"abs":1e-12}},
+    {"name":"pi0","value":0.7333333333333333,"tolerance":{"statedIn":"engine/multiplicity/test/sequence-fdr.test.mjs:30"}},
+    {"name":"pi0 (2)","value":0.7333333333333333,"tolerance":{"abs":1e-15}}
+   ]},
+  {"id":"ties.fdr_by","method":"fdr_by","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/39"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/39"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.10184285714285714,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.16973809523809524,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"ties.bky0.05","method":"ties.bky0.05","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/40"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/40"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.5","value":0.028000000000000004,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"ties.bky0.1","method":"ties.bky0.1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/41"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/41"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.5","value":0.022000000000000002,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.6","value":0.20625000000000002,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"ties.storey","method":"ties.storey","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/42"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/42"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":30},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"q.0","value":0.023999999999999997,"tolerance":{"abs":1e-12}},
+    {"name":"q.5","value":0.039999999999999994,"tolerance":{"abs":1e-12}},
+    {"name":"q.8","value":0.5999999999999999,"tolerance":{"abs":1e-12}},
+    {"name":"pi0","value":0.6666666666666666,"tolerance":{"statedIn":"engine/multiplicity/test/sequence-fdr.test.mjs:30"}},
+    {"name":"pi0 (2)","value":0.6666666666666666,"tolerance":{"abs":1e-15}},
+    {"name":"pi0 (3)","value":0.6666666666666666,"tolerance":{"abs":1e-12}},
+    {"name":"q.5 (2)","value":0.039999999999999994,"tolerance":{"abs":1e-15}}
+   ]},
+  {"id":"zeros_ones.fdr_by","method":"fdr_by","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/50"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/50"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.2","value":0.014699999999999998,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"zeros_ones.bky0.05","method":"zeros_ones.bky0.05","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/51"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/51"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.3","value":0.15750000000000003,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"zeros_ones.bky0.1","method":"zeros_ones.bky0.1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/52"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/52"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.2","value":0.0033000000000000004,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.16500000000000004,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"all_large.bky0.05","method":"all_large.bky0.05","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/73"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/73"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.9974999999999999,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"small_many.fdr_by","method":"fdr_by","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/83"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/83"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.08620782048227706,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.010745486906134817,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.006107324916164502,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.06122371639972583,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.6","value":0.002806065842929293,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.2024973992261826,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.21068180184985932,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.9","value":3.9100454545454554e-8,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.05586782938757035,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"small_many.bky0.05","method":"small_many.bky0.05","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/84"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/84"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.004861535405999999,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.00060597246,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.000344411634,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.00345260167,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.6","value":0.00015824305,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.011419477611818184,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.0118810223175,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.0031505660287500003,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"small_many.bky0.1","method":"small_many.bky0.1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/85"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/85"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.030558222552,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.1","value":0.0038089697485714285,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.3","value":0.0021648731280000002,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.5","value":0.021702067640000003,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.6","value":0.0009946706000000002,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.7","value":0.07177957356000002,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.07468071171,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.9","value":1.3860000000000003e-8,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.11","value":0.019803557895000004,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"two.bky0.1","method":"two.bky0.1","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/96"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/96"},"test":{"file":"engine/multiplicity/test/sequence-fdr.test.mjs","line":22},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.044000000000000004,"tolerance":{"abs":1e-12}}
+   ]}
+ ]}

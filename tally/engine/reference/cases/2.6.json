@@ -1,0 +1,135 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.6","name":"Wilcoxon signed-rank, one-sample"},
+ "cases": [
+  {"id":"paired: wilcoxon, no ties: exact V and P, Hodges-Lehmann estimate and interval with the achieved level (R convention)","method":"wilcoxon, no ties: exact V and P, Hodges-Lehmann estimate and interval with the achieved level (R convention)","data":{"storedIn":"engine/results/test/paired.test.mjs","at":"test \"wilcoxon, no ties: exact V and P, Hodges-Lehmann estimate and interval with the achieved level (R convention)\""},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"except the stored cases of docs/research/2026-11-16 R reference values/refs-2.json, read at run time). REF below is the output of the script at the end. (comment at line 2)","storedIn":"engine/results/test/paired.test.mjs","at":"line 4"},"test":{"file":"engine/results/test/paired.test.mjs","line":61},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"value at line 4","value":0.02734375,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"value at line 4 (2)","value":1.7850000000000001,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"value at line 4 (3)","value":0.9609375,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"paired: wilcoxon, ties and a zero: exact P by sign enumeration, normal P with continuity and tie correction as SciPy","method":"wilcoxon, ties and a zero: exact P by sign enumeration, normal P with continuity and tie correction as SciPy","data":{"storedIn":"engine/results/test/paired.test.mjs","at":"test \"wilcoxon, ties and a zero: exact P by sign enumeration, normal P with continuity and tie correction as SciPy\""},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"except the stored cases of docs/research/2026-11-16 R reference values/refs-2.json, read at run time). REF below is the output of the script at the end. (comment at line 2)","storedIn":"engine/results/test/paired.test.mjs","at":"line 4"},"test":{"file":"engine/results/test/paired.test.mjs","line":68},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"value at line 4","value":0.005859375,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"value at line 4 (2)","value":0.00889027942619237,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"wilcoxon1","method":"wilcoxon1","data":{"storedIn":"engine/results/test/refs-basic.json","at":"/wilcoxon1"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/results/test/refs-basic.json","at":"/wilcoxon1"},"test":{"file":"engine/results/test/basic.test.mjs","line":64},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.109375,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"hl.ci.0","value":-0.6499999999999999,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"hl.achieved","value":0.9609375,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"wilcoxon1ties","method":"wilcoxon1ties","data":{"storedIn":"engine/results/test/refs-basic.json","at":"/wilcoxon1ties"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/results/test/refs-basic.json","at":"/wilcoxon1ties"},"test":{"file":"engine/results/test/basic.test.mjs","line":68},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pApprox","value":0.1870112591665758,"tolerance":{"asTested":1e-9}},
+    {"name":"pExact","value":0.21484375,"tolerance":{"asTested":1e-12}}
+   ]},
+  {"id":"sr.brute.1","method":"signedRank","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/9/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all sign patterns, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/9"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.99609375,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.01171875,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.0234375,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.0234375,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"sr.brute.2","method":"signedRank","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/10/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all sign patterns, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/10"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.96875,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.05078125,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.1015625,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.1015625,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"sr.brute.3","method":"signedRank","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/11/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all sign patterns, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/11"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.953125,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.078125,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.15625,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.15625,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"sr.brute.4","method":"signedRank","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/12/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all sign patterns, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/12"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.28466796875,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.7276611328125,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.5693359375,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.5693359375,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"sr.scipy.1","method":"signedRank","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/13/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 wilcoxon(method='exact')","storedIn":"engine/ranks/test/reference.json","at":"/cases/13"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.9814453125,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pGreater","value":0.0244140625,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.048828125,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p (2)","value":0.048828125,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"sr.brute.tied.2","method":"signedRank","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/14/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"brute force, all sign patterns, exact fractions (SciPy's exact P ignores the tie in this sample)","storedIn":"engine/ranks/test/reference.json","at":"/cases/14"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.8455810546875,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.15970230102539062,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.31940460205078125,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.31940460205078125,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"sr.scipy.3","method":"signedRank","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/15/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 wilcoxon(method='exact')","storedIn":"engine/ranks/test/reference.json","at":"/cases/15"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.7946174144744873,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pGreater","value":0.21307098865509033,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.42614197731018066,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p (2)","value":0.42614197731018066,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"sr.ties.1","method":"signedRank","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/5/args"},"reference":{"kind":"R","tool":"R, exactRankTests, coin","version":"R 4.6.2, coin 1.4.6, exactRankTests 0.8.37","call":"R exactRankTests::wilcox.exact, agrees with coin::wilcoxsign_test(exact, zero.method Wilcoxon) to 1e-12; two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/5"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.984375,"tolerance":{"rel":1e-10,"relFloor":1e-12}}
+   ]},
+  {"id":"sr.zeros.2","method":"signedRank","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/6/args"},"reference":{"kind":"R","tool":"R, exactRankTests, coin","version":"R 4.6.2, coin 1.4.6, exactRankTests 0.8.37","call":"R exactRankTests::wilcox.exact, agrees with coin::wilcoxsign_test(exact, zero.method Wilcoxon) to 1e-12; two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/6"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.9765625,"tolerance":{"rel":1e-10,"relFloor":1e-12}}
+   ]},
+  {"id":"sr.mu.3","method":"signedRank","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/7/args"},"reference":{"kind":"R","tool":"R, exactRankTests, coin","version":"R 4.6.2, coin 1.4.6, exactRankTests 0.8.37","call":"R exactRankTests::wilcox.exact, agrees with coin::wilcoxsign_test(exact, zero.method Wilcoxon) to 1e-12; two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/7"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.98046875,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.03515625,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"p","value":0.0703125,"tolerance":{"rel":1e-10,"relFloor":1e-12}}
+   ]},
+  {"id":"sr.noties.4","method":"signedRank","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/8/args"},"reference":{"kind":"R","tool":"R, exactRankTests, coin","version":"R 4.6.2, coin 1.4.6, exactRankTests 0.8.37","call":"R exactRankTests::wilcox.exact, agrees with coin::wilcoxsign_test(exact, zero.method Wilcoxon) to 1e-12; two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/8"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.990234375,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.013671875,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"p","value":0.02734375,"tolerance":{"rel":1e-10,"relFloor":1e-12}}
+   ]},
+  {"id":"cases.217","method":"wilcoxon","data":{"storedIn":"tests/refs.json","at":"/cases/217/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/217"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.275390625,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.218","method":"wilcoxon","data":{"storedIn":"tests/refs.json","at":"/cases/218/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/218"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.8837890625,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.219","method":"wilcoxon","data":{"storedIn":"tests/refs.json","at":"/cases/219/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/219"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.1376953125,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.220","method":"wilcoxon","data":{"storedIn":"tests/refs.json","at":"/cases/220/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/220"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.018529480323195457,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.221","method":"wilcoxon","data":{"storedIn":"tests/refs.json","at":"/cases/221/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/221"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.9912731656804681,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.222","method":"wilcoxon","data":{"storedIn":"tests/refs.json","at":"/cases/222/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/222"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.009264740161597729,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.223","method":"wilcoxon; ties and zeros, large: asymptotic","data":{"storedIn":"tests/refs.json","at":"/cases/223/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/223"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.32114008516858694,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"z","value":0.9921177574495365,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.224","method":"wilcoxon; ties and zeros: every sign flip","data":{"storedIn":"tests/refs.json","at":"/cases/224/args"},"reference":{"kind":"independent code","tool":"code written for the check (Python); no library routine is named","version":"Python 3.13.18","call":"Python enumeration","storedIn":"tests/refs.json","at":"/cases/224"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.01416015625,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.225","method":"wilcoxon; ties and zeros: every sign flip","data":{"storedIn":"tests/refs.json","at":"/cases/225/args"},"reference":{"kind":"independent code","tool":"code written for the check (Python); no library routine is named","version":"Python 3.13.18","call":"Python enumeration","storedIn":"tests/refs.json","at":"/cases/225"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.007080078125,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.226","method":"wilcoxon; paired x, y","data":{"storedIn":"tests/refs.json","at":"/cases/226/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/226"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.063720703125,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

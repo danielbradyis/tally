@@ -1,0 +1,9 @@
+{
+ "o_measures": { "fill": { "[data-typed]": "back to play" }, "note": "A typed measure, read on a pooled sample." },
+ "o_kind": { "tap": ["[data-opt=yesno]"] },
+ "o_cross": { "tap": ["[data-opt=both]"], "note": "Each pool has both programmes, one after the other." },
+ "s_sample": { "tap": ["[data-opt=typed0]"] },
+ "s_pool_any": { "tap": ["[data-opt=yes]"], "note": "4 players to a pool: a pooled yes or no given in turn should be refused (guard 5, #pooled_turn)." },
+ "s_pool_n": { "fill": { "#n-in": 4 } },
+ "__visit": ["o_kind", "s_sample", "s_pool_any", "s_pool_n"]
+}

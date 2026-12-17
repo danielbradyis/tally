@@ -1,0 +1,41 @@
+{
+ "made": "python3 make_refs_brunnermunzel_scipy.py",
+ "scipy": "1.18.1",
+ "call": "stats.brunnermunzel(a, b, alternative='two-sided', distribution='t')",
+ "cases": {
+  "continuous_5_5": {
+   "statistic": 0.6187184335382293,
+   "p": 0.5676759995584778,
+   "df": 4.257796257796258
+  },
+  "continuous_8_12": {
+   "statistic": 1.8144754385023916,
+   "p": 0.09145703961717297,
+   "df": 13.762529406465056
+  },
+  "ties_five_point": {
+   "statistic": 0.0,
+   "p": 1.0,
+   "df": 19.98760391014416
+  },
+  "ties_poisson": {
+   "statistic": 4.217610140128844,
+   "p": 0.00101480779252068,
+   "df": 12.946854750539988
+  },
+  "ties_30_30": {
+   "statistic": 1.1796453970896075,
+   "p": 0.2436872397211154,
+   "df": 50.33063961565671
+  },
+  "separated": {
+   "test": null
+  },
+  "separated_low": {
+   "test": null
+  },
+  "all_equal": {
+   "test": null
+  }
+ }
+}

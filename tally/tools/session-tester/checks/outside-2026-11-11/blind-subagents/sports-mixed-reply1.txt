@@ -1,0 +1,5 @@
+Test: Linear mixed model, jump height ~ group + sex, with a random intercept for team (two-sided test of group; Kenward-Roger or between-within df, about 5 df), equivalent in spirit to comparing the 8 team means adjusted for sex.
+Reason: Teams (not players) are randomised and share one portion, so players within a team are not independent; the team is the unit of randomisation and sex is a stated covariate.
+Assumptions: Normal residuals and normal team effects, equal variances across arms, additive sex effect with no group-by-sex interaction, teams independent of each other.
+Would you first ask the trialist anything? Yes: what exactly is the intervention (the text says "I want to know if it changes the first measure"), and does "once, at the end for 8 days" mean one measurement per player?
+Confidence: medium

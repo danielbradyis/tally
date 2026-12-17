@@ -1,0 +1,40 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "18.17", "name": "Ecotoxicity ECx, NOEC"},
+ "cases": [
+  {"id": "noec.dunnett.effect.from.third", "method": "NOEC and LOEC: each concentration against the control by Dunnett (two-sided, single step); the LOEC is the lowest concentration with P below 0.05 in the reference, the NOEC the one below it", "data": {"groups": [{"concentration": 0, "values": [10.1, 9.8, 10.4, 10.0]}, {"concentration": 1, "values": [9.9, 10.2, 9.7, 10.1]}, {"concentration": 3, "values": [9.1, 9.4, 8.8, 9.5]}, {"concentration": 10, "values": [7.2, 7.9, 7.5, 7.0]}]}, "reference": {"kind": "R", "tool": "R, multcomp", "version": "R 4.3.3, multcomp 1.4.25, mvtnorm 1.2.4", "call": "multcomp::glht(aov(y ~ concentration), mcp(g = \"Dunnett\")); summary(test = adjusted(\"single-step\"))", "storedIn": "engine/reference/cases-by-hand/make/batch9.py", "at": "noec.dunnett.effect.from.third"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "noec", "args": [[{"concentration": 0, "values": [10.1, 9.8, 10.4, 10.0]}, {"concentration": 1, "values": [9.9, 10.2, 9.7, 10.1]}, {"concentration": 3, "values": [9.1, 9.4, 8.8, 9.5]}, {"concentration": 10, "values": [7.2, 7.9, 7.5, 7.0]}], {}], "read": {"difference from control at 1": "concentrations.0.difference", "t at 1": "concentrations.0.t", "Dunnett P at 1": "concentrations.0.p", "difference from control at 3": "concentrations.1.difference", "t at 3": "concentrations.1.t", "Dunnett P at 3": "concentrations.1.p", "difference from control at 10": "concentrations.2.difference", "t at 10": "concentrations.2.t", "Dunnett P at 10": "concentrations.2.p", "NOEC": "noec", "LOEC": "loec"}, "load": true},
+   "expected": [
+    {"name": "difference from control at 1", "value": -0.100000000000002, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t at 1", "value": -0.46816458878453, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Dunnett P at 1", "value": 0.935564327523801, "tolerance": {"rel": 0, "abs": 5e-06}},
+    {"name": "difference from control at 3", "value": -0.875000000000001, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t at 3", "value": -4.09644015186457, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Dunnett P at 3", "value": 0.00396281026299905, "tolerance": {"rel": 0, "abs": 5e-06}},
+    {"name": "difference from control at 10", "value": -2.675, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t at 10", "value": -12.523402749986, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Dunnett P at 10", "value": 8.4380561427011e-09, "tolerance": {"rel": 0, "abs": 5e-06}},
+    {"name": "NOEC", "value": 1.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "LOEC", "value": 3.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "noec.dunnett.no.effect", "method": "NOEC and LOEC: each concentration against the control by Dunnett (two-sided, single step); the LOEC is the lowest concentration with P below 0.05 in the reference, the NOEC the one below it", "data": {"groups": [{"concentration": 0, "values": [5.2, 4.8, 5.5, 5.0, 4.9]}, {"concentration": 0.5, "values": [5.1, 5.3, 4.7, 5.2, 5.0]}, {"concentration": 2, "values": [4.9, 5.4, 5.0, 4.6, 5.1]}]}, "reference": {"kind": "R", "tool": "R, multcomp", "version": "R 4.3.3, multcomp 1.4.25, mvtnorm 1.2.4", "call": "multcomp::glht(aov(y ~ concentration), mcp(g = \"Dunnett\")); summary(test = adjusted(\"single-step\"))", "storedIn": "engine/reference/cases-by-hand/make/batch9.py", "at": "noec.dunnett.no.effect"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "noec", "args": [[{"concentration": 0, "values": [5.2, 4.8, 5.5, 5.0, 4.9]}, {"concentration": 0.5, "values": [5.1, 5.3, 4.7, 5.2, 5.0]}, {"concentration": 2, "values": [4.9, 5.4, 5.0, 4.6, 5.1]}], {}], "read": {"difference from control at 0.5": "concentrations.0.difference", "t at 0.5": "concentrations.0.t", "Dunnett P at 0.5": "concentrations.0.p", "difference from control at 2": "concentrations.1.difference", "t at 2": "concentrations.1.t", "Dunnett P at 2": "concentrations.1.p", "NOEC": "noec"}, "load": true},
+   "expected": [
+    {"name": "difference from control at 0.5", "value": -0.0199999999999992, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t at 0.5", "value": -0.118124884643719, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Dunnett P at 0.5", "value": 0.989816428319876, "tolerance": {"rel": 0, "abs": 5e-06}},
+    {"name": "difference from control at 2", "value": -0.0799999999999991, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t at 2", "value": -0.47249953857489, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Dunnett P at 2", "value": 0.853014066130801, "tolerance": {"rel": 0, "abs": 5e-06}},
+    {"name": "NOEC", "value": 2.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "noec.dunnett.lowest.differs.unequal.n", "method": "NOEC and LOEC: each concentration against the control by Dunnett (two-sided, single step); the LOEC is the lowest concentration with P below 0.05 in the reference, the NOEC the one below it", "data": {"groups": [{"concentration": 0, "values": [20.3, 21.1, 19.8, 20.6, 20.9, 20.0]}, {"concentration": 2, "values": [18.0, 17.4, 18.8, 17.9]}, {"concentration": 4, "values": [15.2, 16.1, 15.7, 14.9]}, {"concentration": 8, "values": [11.0, 12.2, 11.5, 10.8]}]}, "reference": {"kind": "R", "tool": "R, multcomp", "version": "R 4.3.3, multcomp 1.4.25, mvtnorm 1.2.4", "call": "multcomp::glht(aov(y ~ concentration), mcp(g = \"Dunnett\")); summary(test = adjusted(\"single-step\"))", "storedIn": "engine/reference/cases-by-hand/make/batch9.py", "at": "noec.dunnett.lowest.differs.unequal.n"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "noec", "args": [[{"concentration": 0, "values": [20.3, 21.1, 19.8, 20.6, 20.9, 20.0]}, {"concentration": 2, "values": [18.0, 17.4, 18.8, 17.9]}, {"concentration": 4, "values": [15.2, 16.1, 15.7, 14.9]}, {"concentration": 8, "values": [11.0, 12.2, 11.5, 10.8]}], {}], "read": {"difference from control at 2": "concentrations.0.difference", "t at 2": "concentrations.0.t", "Dunnett P at 2": "concentrations.0.p", "difference from control at 4": "concentrations.1.difference", "t at 4": "concentrations.1.t", "Dunnett P at 4": "concentrations.1.p", "difference from control at 8": "concentrations.2.difference", "t at 8": "concentrations.2.t", "Dunnett P at 8": "concentrations.2.p", "LOEC": "loec"}, "load": true},
+   "expected": [
+    {"name": "difference from control at 2", "value": -2.425, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t at 2", "value": -6.764959618022, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Dunnett P at 2", "value": 2.51457467445038e-05, "tolerance": {"rel": 0, "abs": 5e-06}},
+    {"name": "difference from control at 4", "value": -4.975, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t at 4", "value": -13.8786284947049, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Dunnett P at 4", "value": 1.80016801465399e-09, "tolerance": {"rel": 0, "abs": 5e-06}},
+    {"name": "difference from control at 8", "value": -9.075, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t at 8", "value": -25.3162921787834, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "Dunnett P at 8", "value": 0.0, "tolerance": {"rel": 0, "abs": 5e-06}},
+    {"name": "LOEC", "value": 2.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]}
+ ]}

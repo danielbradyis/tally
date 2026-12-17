@@ -1,0 +1,4591 @@
+{
+ "made_by": "refs_batch4.R (Tally batch 4 reference values, 24 Nov 2026). Numbers only; packages never shipped.",
+ "versions": {
+  "r": "R version 4.3.3 (2024-02-29)",
+  "jsonlite": "2.0.0",
+  "psych": "2.6.9",
+  "WRS2": "1.1.7",
+  "e1071": "1.7.17",
+  "moments": "0.14.1",
+  "MASS": "7.3.60.0.1",
+  "robustbase": "0.99.7",
+  "statpsych": "2.0.0",
+  "NADA": "1.6.1.2",
+  "EnvStats": "3.1.0",
+  "nlraa": "1.9.10",
+  "easynls": "5.0"
+ },
+ "tool_differences": [
+  {
+   "id": "1.1.harmonic.zero",
+   "what": "harmonic mean with a zero value",
+   "a": {
+    "formula": 0,
+    "psych": 0
+   },
+   "b": null
+  },
+  {
+   "id": "1.5.trim.n10",
+   "what": "winsorised mean at10: psych::winsor.mean (quantile-based) vs order-statistic winsorising (WRS2::winmean, formula)",
+   "a": 2.71206,
+   "b": 2.6809
+  },
+  {
+   "id": "1.5.trim.n10",
+   "what": "winsorised mean at20: psych::winsor.mean (quantile-based) vs order-statistic winsorising (WRS2::winmean, formula)",
+   "a": 2.47578,
+   "b": 2.4245
+  },
+  {
+   "id": "1.5.trim.n25",
+   "what": "winsorised mean at10: psych::winsor.mean (quantile-based) vs order-statistic winsorising (WRS2::winmean, formula)",
+   "a": 2.702584,
+   "b": 2.73916
+  },
+  {
+   "id": "1.5.trim.n25",
+   "what": "winsorised mean at20: psych::winsor.mean (quantile-based) vs order-statistic winsorising (WRS2::winmean, formula)",
+   "a": 2.53092,
+   "b": 2.52624
+  },
+  {
+   "id": "1.5.trim.n5",
+   "what": "winsorised mean at10: psych::winsor.mean (quantile-based) vs order-statistic winsorising (WRS2::winmean, formula)",
+   "a": 3.13308,
+   "b": 3.1302
+  },
+  {
+   "id": "1.5.trim.n5",
+   "what": "winsorised mean at20: psych::winsor.mean (quantile-based) vs order-statistic winsorising (WRS2::winmean, formula)",
+   "a": 3.13596,
+   "b": 3.1374
+  },
+  {
+   "id": "1.16.nd20.n24",
+   "what": "EnvStats elnormAltCensored(rROS) mean vs mean of observed + imputed values using EnvStats's own plotting positions",
+   "a": 4.16059078244865,
+   "b": 4.1546952005032
+  },
+  {
+   "id": "1.16.nd20.n24",
+   "what": "ROS mean: EnvStats rROS (Hirsch-Stedinger pp, Blom 0.375) vs NADA cenros (Helsel-Cohn pp)",
+   "a": 4.16059078244865,
+   "b": 4.13835123417123
+  },
+  {
+   "id": "1.16.nd45.two.n30",
+   "what": "ROS mean: EnvStats rROS (Hirsch-Stedinger pp, Blom 0.375) vs NADA cenros (Helsel-Cohn pp)",
+   "a": 3.4633792757234,
+   "b": 3.44513642537315
+  },
+  {
+   "id": "1.16.nd70.n20",
+   "what": "EnvStats elnormAltCensored(rROS) mean vs mean of observed + imputed values using EnvStats's own plotting positions",
+   "a": 3.10642037201448,
+   "b": 3.07640393429264
+  },
+  {
+   "id": "1.16.nd70.n20",
+   "what": "ROS mean: EnvStats rROS (Hirsch-Stedinger pp, Blom 0.375) vs NADA cenros (Helsel-Cohn pp)",
+   "a": 3.10642037201448,
+   "b": 2.8957148224455
+  },
+  {
+   "id": "1.16.nd1.n6",
+   "what": "KM quantile with p >= P(X < largest detected value): inverse-CDF rule returns the largest detected value, NADA quantile(cenfit) returns NA",
+   "a": 6.574,
+   "b": null
+  },
+  {
+   "id": "1.16.nd1.n6",
+   "what": "EnvStats elnormAltCensored(rROS) mean vs mean of observed + imputed values using EnvStats's own plotting positions",
+   "a": 3.43829289398837,
+   "b": 3.42222101878582
+  },
+  {
+   "id": "1.16.nd1.n6",
+   "what": "ROS mean: EnvStats rROS (Hirsch-Stedinger pp, Blom 0.375) vs NADA cenros (Helsel-Cohn pp)",
+   "a": 3.43829289398837,
+   "b": 3.38762964607869
+  }
+ ],
+ "cases": [
+  {
+   "id": "1.1.harmonic.n10",
+   "template": "1.1",
+   "fn": "harmonicMean",
+   "args": {
+    "x": [
+     1.997,
+     2.676,
+     8.449,
+     1.794,
+     0.683,
+     2.737,
+     2.407,
+     4.222,
+     2.672,
+     2.288
+    ]
+   },
+   "expect": {
+    "harmonicMean": 2.06469502341381,
+    "psychHarmonicMean": 2.06469502341381,
+    "n": 10,
+    "anyZero": false,
+    "anyNegative": false
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "formula n / sum(1/x), asserted equal to psych::harmonic.mean (psych 2.6.9) where all 1/x are finite",
+   "note": "Ordinary: n = 10 positive (lognormal, seed 20261124)."
+  },
+  {
+   "id": "1.1.harmonic.n25",
+   "template": "1.1",
+   "fn": "harmonicMean",
+   "args": {
+    "x": [
+     1.307,
+     1.506,
+     1.817,
+     3.486,
+     4.239,
+     1.483,
+     2.919,
+     2.936,
+     5.143,
+     2.49,
+     3.38,
+     1.341,
+     2.934,
+     3.227,
+     2.086,
+     2.626,
+     1.737,
+     1.614,
+     1.505,
+     3.604,
+     5.436,
+     3.154,
+     7.605,
+     2.284,
+     1.099
+    ]
+   },
+   "expect": {
+    "harmonicMean": 2.24704477310718,
+    "psychHarmonicMean": 2.24704477310718,
+    "n": 25,
+    "anyZero": false,
+    "anyNegative": false
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "formula n / sum(1/x), asserted equal to psych::harmonic.mean (psych 2.6.9) where all 1/x are finite",
+   "note": "Ordinary: n = 25."
+  },
+  {
+   "id": "1.1.harmonic.n5",
+   "template": "1.1",
+   "fn": "harmonicMean",
+   "args": {
+    "x": [
+     4.22,
+     1.975,
+     4.045,
+     1.764,
+     3.647
+    ]
+   },
+   "expect": {
+    "harmonicMean": 2.72984455527052,
+    "psychHarmonicMean": 2.72984455527052,
+    "n": 5,
+    "anyZero": false,
+    "anyNegative": false
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "formula n / sum(1/x), asserted equal to psych::harmonic.mean (psych 2.6.9) where all 1/x are finite",
+   "note": "Edge n = 5."
+  },
+  {
+   "id": "1.1.harmonic.zero",
+   "template": "1.1",
+   "fn": "harmonicMean",
+   "args": {
+    "x": [
+     1.997,
+     2.676,
+     0,
+     1.794,
+     0.683,
+     2.737,
+     2.407,
+     4.222,
+     2.672,
+     2.288
+    ]
+   },
+   "expect": {
+    "harmonicMean": 0,
+    "psychHarmonicMean": 0,
+    "n": 10,
+    "anyZero": true,
+    "anyNegative": false
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "formula n / sum(1/x), asserted equal to psych::harmonic.mean (psych 2.6.9) where all 1/x are finite",
+   "note": "One value is 0: 1/0 = Inf so n/sum(1/x) = 0 and psych::harmonic.mean returns 0. The harmonic mean is only defined for positive data; Tally should refuse (not defined) rather than return 0."
+  },
+  {
+   "id": "1.1.harmonic.negative",
+   "template": "1.1",
+   "fn": "harmonicMean",
+   "args": {
+    "x": [
+     1.997,
+     2.676,
+     -2.5,
+     1.794,
+     0.683,
+     2.737,
+     2.407,
+     4.222,
+     2.672,
+     2.288
+    ]
+   },
+   "expect": {
+    "harmonicMean": 2.31215310169911,
+    "psychHarmonicMean": 2.31215310169911,
+    "n": 10,
+    "anyZero": false,
+    "anyNegative": true
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "formula n / sum(1/x), asserted equal to psych::harmonic.mean (psych 2.6.9) where all 1/x are finite",
+   "note": "One negative value: the formula and psych return a number (the formula gives n / sum(1/x), which can even be negative or huge) with no warning; it has no meaning for data with a negative value. Tally should refuse."
+  },
+  {
+   "id": "1.1.weighted.n10",
+   "template": "1.1",
+   "fn": "weightedMean",
+   "args": {
+    "x": [
+     1.997,
+     2.676,
+     8.449,
+     1.794,
+     0.683,
+     2.737,
+     2.407,
+     4.222,
+     2.672,
+     2.288
+    ],
+    "w": [
+     4,
+     1,
+     4,
+     2,
+     5,
+     1,
+     2,
+     1,
+     2,
+     5
+    ]
+   },
+   "expect": {
+    "weightedMean": 2.9637037037037,
+    "sumWeights": 27,
+    "n": 10,
+    "expandedMean": 2.9637037037037,
+    "expandedSD": 2.46222852177601,
+    "expandedN": 27
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "R stats::weighted.mean(x, w); asserted equal to sum(w x)/sum(w) to 1e-13 and to mean(rep(x, w)) for integer weights",
+   "note": "Integer weights 1-5. expandedSD is sd() of the data repeated w times (frequency-weights reading, n-1 on sum(w)); it is NOT the SD of the unexpanded values."
+  },
+  {
+   "id": "1.1.weighted.n25",
+   "template": "1.1",
+   "fn": "weightedMean",
+   "args": {
+    "x": [
+     1.307,
+     1.506,
+     1.817,
+     3.486,
+     4.239,
+     1.483,
+     2.919,
+     2.936,
+     5.143,
+     2.49,
+     3.38,
+     1.341,
+     2.934,
+     3.227,
+     2.086,
+     2.626,
+     1.737,
+     1.614,
+     1.505,
+     3.604,
+     5.436,
+     3.154,
+     7.605,
+     2.284,
+     1.099
+    ],
+    "w": [
+     1,
+     4,
+     2,
+     2,
+     4,
+     4,
+     5,
+     4,
+     1,
+     4,
+     4,
+     4,
+     1,
+     1,
+     5,
+     5,
+     3,
+     3,
+     2,
+     1,
+     4,
+     3,
+     2,
+     3,
+     5
+    ]
+   },
+   "expect": {
+    "weightedMean": 2.67924675324675,
+    "sumWeights": 77,
+    "n": 25,
+    "expandedMean": 2.67924675324675,
+    "expandedSD": 1.38554740422849,
+    "expandedN": 77
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "R stats::weighted.mean(x, w); asserted equal to sum(w x)/sum(w) to 1e-13 and to mean(rep(x, w)) for integer weights",
+   "note": "n = 25."
+  },
+  {
+   "id": "1.1.weighted.n5",
+   "template": "1.1",
+   "fn": "weightedMean",
+   "args": {
+    "x": [
+     4.22,
+     1.975,
+     4.045,
+     1.764,
+     3.647
+    ],
+    "w": [
+     1,
+     2,
+     3,
+     1,
+     4
+    ]
+   },
+   "expect": {
+    "weightedMean": 3.33245454545455,
+    "sumWeights": 11,
+    "n": 5,
+    "expandedMean": 3.33245454545455,
+    "expandedSD": 0.940854437587065,
+    "expandedN": 11
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "R stats::weighted.mean(x, w); asserted equal to sum(w x)/sum(w) to 1e-13 and to mean(rep(x, w)) for integer weights",
+   "note": "Edge n = 5; weights 1,2,3,1,4."
+  },
+  {
+   "id": "1.1.weighted.zeroweight",
+   "template": "1.1",
+   "fn": "weightedMean",
+   "args": {
+    "x": [
+     1.997,
+     2.676,
+     8.449,
+     1.794,
+     0.683,
+     2.737,
+     2.407,
+     4.222,
+     2.672,
+     2.288
+    ],
+    "w": [
+     4,
+     0,
+     4,
+     2,
+     5,
+     1,
+     2,
+     1,
+     2,
+     5
+    ]
+   },
+   "expect": {
+    "weightedMean": 2.97476923076923,
+    "sumWeights": 26,
+    "n": 10,
+    "expandedMean": 2.97476923076923,
+    "expandedSD": 2.51030551619029,
+    "expandedN": 26
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "R stats::weighted.mean(x, w); asserted equal to sum(w x)/sum(w) to 1e-13 and to mean(rep(x, w)) for integer weights",
+   "note": "A weight of 0 drops that value (mean over the rest)."
+  },
+  {
+   "id": "1.5.trim.n10",
+   "template": "1.5",
+   "fn": "trimmedWinsorised",
+   "args": {
+    "x": [
+     1.997,
+     2.676,
+     8.449,
+     1.794,
+     0.683,
+     2.737,
+     2.407,
+     4.222,
+     2.672,
+     2.288
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "n": 10,
+    "mean": 2.9925,
+    "median": 2.5395,
+    "at10": {
+     "trim": 0.1,
+     "g": 1,
+     "trimmedMean": 2.599125,
+     "winsorisedMean": 2.6809,
+     "winsorisedVariance": 0.780391433333334,
+     "winsorisedSD": 0.883397664324133,
+     "seTukeyMcLaughlin": 0.349193587367141,
+     "df": 7,
+     "tCrit": 2.36462425159278,
+     "ciLower": 1.77341337481097,
+     "ciUpper": 3.42483662518903,
+     "seWithGOverN": 0.349193587367141,
+     "seYuen": 0.354146935304704,
+     "ciLowerGOverN": 1.77341337481097,
+     "ciUpperGOverN": 3.42483662518903,
+     "ciLowerYuen": 1.76170056815124,
+     "ciUpperYuen": 3.43654943184876,
+     "psychWinsorMean": 2.71206,
+     "psychWinsorSD": 0.983460277907665,
+     "wrs2WinMean": 2.6809,
+     "wrs2WinSD": 0.883397664324133
+    },
+    "at20": {
+     "trim": 0.2,
+     "g": 2,
+     "trimmedMean": 2.46283333333333,
+     "winsorisedMean": 2.4245,
+     "winsorisedVariance": 0.109409388888889,
+     "winsorisedSD": 0.330770900910115,
+     "seTukeyMcLaughlin": 0.174331571763637,
+     "df": 5,
+     "tCrit": 2.57058183563631,
+     "ciLower": 2.0146997615798,
+     "ciUpper": 2.91096690508687,
+     "seWithGOverN": 0.174331571763637,
+     "seYuen": 0.181170683794776,
+     "ciLowerGOverN": 2.0146997615798,
+     "ciUpperGOverN": 2.91096690508687,
+     "ciLowerYuen": 1.99711926442067,
+     "ciUpperYuen": 2.92854740224599,
+     "psychWinsorMean": 2.47578,
+     "psychWinsorSD": 0.418831554048482,
+     "wrs2WinMean": 2.4245,
+     "wrs2WinSD": 0.330770900910115
+    }
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "trimmed mean: R mean(x, trim) (g = floor(n*trim) cut from each end), asserted equal to formula; winsorised: replace the g smallest by x(g+1) and g largest by x(n-g), mean and var (n-1) asserted equal to WRS2::winmean, winvar (WRS2 1.1.7); SE Tukey-McLaughlin s_w/((1-2*trim) sqrt(n)) asserted equal to WRS2::trimse; df = n-2g-1; t CI. Also stored: SE with g/n in place of trim, Yuen sqrt((n-1) s_w^2/(h(h-1))), h = n-2g, and psych::winsor.mean/winsor (psych 2.6.9) which differ",
+   "note": "n = 10: 10% trims g = 1 each end, 20% trims g = 2."
+  },
+  {
+   "id": "1.5.trim.n25",
+   "template": "1.5",
+   "fn": "trimmedWinsorised",
+   "args": {
+    "x": [
+     1.307,
+     1.506,
+     1.817,
+     3.486,
+     4.239,
+     1.483,
+     2.919,
+     2.936,
+     5.143,
+     2.49,
+     3.38,
+     1.341,
+     2.934,
+     3.227,
+     2.086,
+     2.626,
+     1.737,
+     1.614,
+     1.505,
+     3.604,
+     5.436,
+     3.154,
+     7.605,
+     2.284,
+     1.099
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "n": 25,
+    "mean": 2.83832,
+    "median": 2.626,
+    "at10": {
+     "trim": 0.1,
+     "g": 2,
+     "trimmedMean": 2.64338095238095,
+     "winsorisedMean": 2.73916,
+     "winsorisedVariance": 1.50566980666667,
+     "winsorisedSD": 1.22705737708824,
+     "seTukeyMcLaughlin": 0.30676434427206,
+     "df": 20,
+     "tCrit": 2.08596344726586,
+     "ciLower": 2.00348174330495,
+     "ciUpper": 3.28328016145695,
+     "seWithGOverN": 0.292156518354342,
+     "seYuen": 0.293322816478137,
+     "ciLowerGOverN": 2.03395313421334,
+     "ciUpperGOverN": 3.25280877054857,
+     "ciLowerYuen": 2.03152027895849,
+     "ciUpperYuen": 3.25524162580342,
+     "psychWinsorMean": 2.702584,
+     "psychWinsorSD": 1.13307671985028,
+     "wrs2WinMean": 2.73916,
+     "wrs2WinSD": 1.22705737708824
+    },
+    "at20": {
+     "trim": 0.2,
+     "g": 5,
+     "trimmedMean": 2.5464,
+     "winsorisedMean": 2.52624,
+     "winsorisedVariance": 0.670688273333333,
+     "winsorisedSD": 0.818955599122036,
+     "seTukeyMcLaughlin": 0.272985199707345,
+     "df": 14,
+     "tCrit": 2.1447866879178,
+     "ciLower": 1.9609049776691,
+     "ciUpper": 3.1318950223309,
+     "seWithGOverN": 0.272985199707345,
+     "seYuen": 0.276857523612692,
+     "ciLowerGOverN": 1.9609049776691,
+     "ciUpperGOverN": 3.1318950223309,
+     "ciLowerYuen": 1.95259966890561,
+     "ciUpperYuen": 3.14020033109439,
+     "psychWinsorMean": 2.53092,
+     "psychWinsorSD": 0.824805528594468,
+     "wrs2WinMean": 2.52624,
+     "wrs2WinSD": 0.818955599122036
+    }
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "trimmed mean: R mean(x, trim) (g = floor(n*trim) cut from each end), asserted equal to formula; winsorised: replace the g smallest by x(g+1) and g largest by x(n-g), mean and var (n-1) asserted equal to WRS2::winmean, winvar (WRS2 1.1.7); SE Tukey-McLaughlin s_w/((1-2*trim) sqrt(n)) asserted equal to WRS2::trimse; df = n-2g-1; t CI. Also stored: SE with g/n in place of trim, Yuen sqrt((n-1) s_w^2/(h(h-1))), h = n-2g, and psych::winsor.mean/winsor (psych 2.6.9) which differ",
+   "note": "n = 25: 10% g = floor(2.5) = 2, 20% g = 5. psych::winsor.mean uses quantiles (type 7) so it differs."
+  },
+  {
+   "id": "1.5.trim.n5",
+   "template": "1.5",
+   "fn": "trimmedWinsorised",
+   "args": {
+    "x": [
+     4.22,
+     1.975,
+     4.045,
+     1.764,
+     3.647
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "n": 5,
+    "mean": 3.1302,
+    "median": 3.647,
+    "at10": {
+     "trim": 0.1,
+     "g": 0,
+     "trimmedMean": 3.1302,
+     "winsorisedMean": 3.1302,
+     "winsorisedVariance": 1.3731487,
+     "winsorisedSD": 1.17181427709343,
+     "seTukeyMcLaughlin": 0.655064095146421,
+     "df": 4,
+     "tCrit": 2.77644510519779,
+     "ciLower": 1.3114504994399,
+     "ciUpper": 4.9489495005601,
+     "seWithGOverN": 0.524051276117137,
+     "seYuen": 0.524051276117137,
+     "ciLowerGOverN": 1.67520039955192,
+     "ciUpperGOverN": 4.58519960044808,
+     "ciLowerYuen": 1.67520039955192,
+     "ciUpperYuen": 4.58519960044808,
+     "psychWinsorMean": 3.13308,
+     "psychWinsorSD": 1.13152442837086,
+     "wrs2WinMean": 3.1302,
+     "wrs2WinSD": 1.17181427709343
+    },
+    "at20": {
+     "trim": 0.2,
+     "g": 1,
+     "trimmedMean": 3.22233333333333,
+     "winsorisedMean": 3.1374,
+     "winsorisedVariance": 1.1523788,
+     "winsorisedSD": 1.07348907772739,
+     "seTukeyMcLaughlin": 0.800131516967332,
+     "df": 2,
+     "tCrit": 4.30265272974946,
+     "ciLower": -0.220354722304736,
+     "ciUpper": 6.6650213889714,
+     "seWithGOverN": 0.800131516967332,
+     "seYuen": 0.876500161627671,
+     "ciLowerGOverN": -0.220354722304736,
+     "ciUpperGOverN": 6.6650213889714,
+     "ciLowerYuen": -0.548942479719809,
+     "ciUpperYuen": 6.99360914638648,
+     "psychWinsorMean": 3.13596,
+     "psychWinsorSD": 1.09249133085805,
+     "wrs2WinMean": 3.1374,
+     "wrs2WinSD": 1.07348907772739
+    }
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "trimmed mean: R mean(x, trim) (g = floor(n*trim) cut from each end), asserted equal to formula; winsorised: replace the g smallest by x(g+1) and g largest by x(n-g), mean and var (n-1) asserted equal to WRS2::winmean, winvar (WRS2 1.1.7); SE Tukey-McLaughlin s_w/((1-2*trim) sqrt(n)) asserted equal to WRS2::trimse; df = n-2g-1; t CI. Also stored: SE with g/n in place of trim, Yuen sqrt((n-1) s_w^2/(h(h-1))), h = n-2g, and psych::winsor.mean/winsor (psych 2.6.9) which differ",
+   "note": "Edge n = 5: 10% gives floor(0.5) = 0 (no trimming: trimmed mean = mean, winsorised = mean, df = 4); 20% gives g = 1, df = 2. Both SE routes still defined."
+  },
+  {
+   "id": "1.5.mad.n10",
+   "template": "1.5",
+   "fn": "madScaled",
+   "args": {
+    "x": [
+     1.997,
+     2.676,
+     8.449,
+     1.794,
+     0.683,
+     2.737,
+     2.407,
+     4.222,
+     2.672,
+     2.288
+    ]
+   },
+   "expect": {
+    "median": 2.5395,
+    "madRaw": 0.397,
+    "madR": 0.5885922,
+    "madScaledExact": 0.588593080746725,
+    "constantR": 1.4826,
+    "constantExact": 1.4826022185056,
+    "n": 10
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "R stats::mad(x, constant = 1) = median(|x - median(x)|), asserted equal to the formula; mad(x) default constant 1.4826; exact constant 1/qnorm(0.75) = 1.482602218505602 (SciPy median_abs_deviation(scale='normal') uses this)",
+   "note": "n = 10: even n, median is the mean of two middle values; both medians of the MAD are plain medians (R mad low = high = FALSE). R's 1.4826 and the exact constant differ by 1.7e-6 relative."
+  },
+  {
+   "id": "1.5.mad.n25",
+   "template": "1.5",
+   "fn": "madScaled",
+   "args": {
+    "x": [
+     1.307,
+     1.506,
+     1.817,
+     3.486,
+     4.239,
+     1.483,
+     2.919,
+     2.936,
+     5.143,
+     2.49,
+     3.38,
+     1.341,
+     2.934,
+     3.227,
+     2.086,
+     2.626,
+     1.737,
+     1.614,
+     1.505,
+     3.604,
+     5.436,
+     3.154,
+     7.605,
+     2.284,
+     1.099
+    ]
+   },
+   "expect": {
+    "median": 2.626,
+    "madRaw": 0.889,
+    "madR": 1.3180314,
+    "madScaledExact": 1.31803337225148,
+    "constantR": 1.4826,
+    "constantExact": 1.4826022185056,
+    "n": 25
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "R stats::mad(x, constant = 1) = median(|x - median(x)|), asserted equal to the formula; mad(x) default constant 1.4826; exact constant 1/qnorm(0.75) = 1.482602218505602 (SciPy median_abs_deviation(scale='normal') uses this)",
+   "note": "n = 25 odd."
+  },
+  {
+   "id": "1.5.mad.n5",
+   "template": "1.5",
+   "fn": "madScaled",
+   "args": {
+    "x": [
+     4.22,
+     1.975,
+     4.045,
+     1.764,
+     3.647
+    ]
+   },
+   "expect": {
+    "median": 3.647,
+    "madRaw": 0.573,
+    "madR": 0.8495298,
+    "madScaledExact": 0.84953107120371,
+    "constantR": 1.4826,
+    "constantExact": 1.4826022185056,
+    "n": 5
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "R stats::mad(x, constant = 1) = median(|x - median(x)|), asserted equal to the formula; mad(x) default constant 1.4826; exact constant 1/qnorm(0.75) = 1.482602218505602 (SciPy median_abs_deviation(scale='normal') uses this)",
+   "note": "Edge n = 5."
+  },
+  {
+   "id": "1.5.mad.tied",
+   "template": "1.5",
+   "fn": "madScaled",
+   "args": {
+    "x": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     5,
+     9,
+     2.5
+    ]
+   },
+   "expect": {
+    "median": 2,
+    "madRaw": 0,
+    "madR": 0,
+    "madScaledExact": 0,
+    "constantR": 1.4826,
+    "constantExact": 1.4826022185056,
+    "n": 10
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "R stats::mad(x, constant = 1) = median(|x - median(x)|), asserted equal to the formula; mad(x) default constant 1.4826; exact constant 1/qnorm(0.75) = 1.482602218505602 (SciPy median_abs_deviation(scale='normal') uses this)",
+   "note": "More than half the values equal: MAD = 0 (no spread); scaled value 0. Robust scale is not usable; Tally should say so."
+  },
+  {
+   "id": "1.3.skew.n8",
+   "template": "1.3",
+   "fn": "skewKurtSE",
+   "args": {
+    "x": [
+     4.671,
+     3.209,
+     1.956,
+     4.249,
+     2.308,
+     2.683,
+     1.63,
+     3.323
+    ]
+   },
+   "expect": {
+    "n": 8,
+    "g1": 0.309448155927835,
+    "G1": 0.385949659483653,
+    "b1": 0.253279464036147,
+    "g2": -1.12722132955487,
+    "G2": -0.967164792065222,
+    "b2": -1.56615383044045,
+    "seG1": 0.752101433090355,
+    "seG2": 1.48088047897425,
+    "zG1": 0.513161712640011,
+    "zG2": -0.653101182571562,
+    "seG1large": 0.866025403784439,
+    "seG2large": 1.73205080756888,
+    "agostinoZ": 0.520804131715993,
+    "agostinoP": 0.602503224552769,
+    "agostinoSkewB1": 0.309448155927835,
+    "anscombeZ": -0.603490601641728,
+    "anscombeP": 0.546182365890267,
+    "anscombeB2": 1.87277867044513
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "g1 = m3/m2^1.5, g2 = m4/m2^2 - 3 (m_k = mean (x-xbar)^k); G1 = sqrt(n(n-1))/(n-2) g1; G2 = (n-1)/((n-2)(n-3)) ((n+1) g2 + 6); b1 = m3/s^3, b2 = m4/s^4 - 3 with s = sd (n-1), all asserted equal to e1071 types 1/2/3 (e1071 1.7.17), moments, psych::skew/kurtosi; SEs from the exact variances of g1, g2 scaled to G1, G2 (two routes asserted equal); tests: moments::agostino.test, anscombe.test (moments 0.14.1; SciPy agreement asserted in refs_batch4_check.py)",
+   "note": "n = 8: smallest n for the D'Agostino test (moments and SciPy both refuse n < 8)."
+  },
+  {
+   "id": "1.3.skew.n20",
+   "template": "1.3",
+   "fn": "skewKurtSE",
+   "args": {
+    "x": [
+     1.111,
+     1.597,
+     0.918,
+     1.494,
+     1.859,
+     0.982,
+     4.877,
+     1.394,
+     1.533,
+     0.494,
+     6.902,
+     2.596,
+     1.512,
+     1.236,
+     0.937,
+     2.962,
+     0.143,
+     2.241,
+     3.371,
+     4.29
+    ]
+   },
+   "expect": {
+    "n": 20,
+    "g1": 1.46004693974672,
+    "G1": 1.58119747283099,
+    "b1": 1.3519238392705,
+    "g2": 1.66875289444238,
+    "G2": 2.54847191138075,
+    "b2": 1.21354948723425,
+    "seG1": 0.512103336707757,
+    "seG2": 0.992383612541845,
+    "zG1": 3.08765313461204,
+    "zG2": 2.56803103071524,
+    "seG1large": 0.547722557505166,
+    "seG2large": 1.09544511501033,
+    "agostinoZ": 2.81520268230939,
+    "agostinoP": 0.004874647941042,
+    "agostinoSkewB1": 1.46004693974672,
+    "anscombeZ": 1.98821721059588,
+    "anscombeP": 0.0467876723436841,
+    "anscombeB2": 4.66875289444238
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "g1 = m3/m2^1.5, g2 = m4/m2^2 - 3 (m_k = mean (x-xbar)^k); G1 = sqrt(n(n-1))/(n-2) g1; G2 = (n-1)/((n-2)(n-3)) ((n+1) g2 + 6); b1 = m3/s^3, b2 = m4/s^4 - 3 with s = sd (n-1), all asserted equal to e1071 types 1/2/3 (e1071 1.7.17), moments, psych::skew/kurtosi; SEs from the exact variances of g1, g2 scaled to G1, G2 (two routes asserted equal); tests: moments::agostino.test, anscombe.test (moments 0.14.1; SciPy agreement asserted in refs_batch4_check.py)",
+   "note": "n = 20: SciPy kurtosistest warns for n < 20 (valid from 20) but still returns the Anscombe-Glynn value; moments does not warn."
+  },
+  {
+   "id": "1.3.skew.n200",
+   "template": "1.3",
+   "fn": "skewKurtSE",
+   "args": {
+    "x": [
+     1.626,
+     1.921,
+     1.431,
+     1.679,
+     1.173,
+     0.716,
+     0.959,
+     2.624,
+     1.115,
+     5.412,
+     1.11,
+     0.477,
+     1.874,
+     0.584,
+     3.129,
+     2.761,
+     2.109,
+     1.263,
+     2.761,
+     2.232,
+     2.665,
+     7.818,
+     1.942,
+     2.295,
+     0.245,
+     4.884,
+     2.008,
+     1.608,
+     1.861,
+     0.435,
+     3.783,
+     1.216,
+     4.05,
+     2.736,
+     2.344,
+     0.937,
+     0.485,
+     2.862,
+     4.992,
+     4.364,
+     2.172,
+     1.385,
+     1.014,
+     0.396,
+     1.756,
+     4.782,
+     0.711,
+     1.302,
+     0.955,
+     1.626,
+     0.324,
+     1.479,
+     0.323,
+     2.402,
+     4.482,
+     0.732,
+     2.526,
+     2.956,
+     1.235,
+     1.665,
+     5.661,
+     0.498,
+     0.904,
+     0.494,
+     0.541,
+     5.728,
+     2.489,
+     1.039,
+     5.01,
+     3.49,
+     2.135,
+     3.721,
+     4.114,
+     2.363,
+     3.204,
+     3.654,
+     0.689,
+     3.851,
+     1.994,
+     2.147,
+     1.912,
+     3.042,
+     1.695,
+     1.169,
+     1.264,
+     0.782,
+     1.153,
+     1.709,
+     0.875,
+     0.715,
+     0.452,
+     0.314,
+     1.346,
+     1.539,
+     2.379,
+     4.297,
+     2.4,
+     2.478,
+     2.793,
+     2.099,
+     7.358,
+     0.82,
+     0.822,
+     1.717,
+     1.547,
+     1.454,
+     2.073,
+     2.489,
+     1.611,
+     5.695,
+     1.555,
+     2.775,
+     0.831,
+     0.549,
+     3.235,
+     0.151,
+     3.1,
+     1.897,
+     1.355,
+     2.076,
+     4.849,
+     1.446,
+     1.564,
+     2.348,
+     3.329,
+     0.915,
+     4.258,
+     1.47,
+     1.627,
+     1.522,
+     3.103,
+     1.617,
+     2.777,
+     0.662,
+     1.704,
+     0.438,
+     1.296,
+     2.107,
+     2.461,
+     2.918,
+     1.695,
+     2.91,
+     2.093,
+     1.535,
+     2.823,
+     1.053,
+     0.354,
+     4.701,
+     1.272,
+     2.347,
+     0.328,
+     1.463,
+     1.372,
+     1.712,
+     0.677,
+     3.352,
+     1.904,
+     0.854,
+     3.433,
+     3.095,
+     4.331,
+     2.305,
+     3.573,
+     1.457,
+     2.736,
+     0.927,
+     1.488,
+     1.703,
+     1.089,
+     1.533,
+     5.143,
+     6.117,
+     0.135,
+     1.717,
+     2.526,
+     1.858,
+     1.599,
+     1.072,
+     2.216,
+     1.288,
+     1.839,
+     3.879,
+     0.262,
+     1.183,
+     2.332,
+     1.855,
+     3.192,
+     0.353,
+     3.733,
+     2.808,
+     1.11,
+     2.437,
+     2.535,
+     1.385,
+     1.332,
+     0.791,
+     1.536,
+     1.415,
+     1.878,
+     1.487
+    ]
+   },
+   "expect": {
+    "n": 200,
+    "g1": 1.28321412818362,
+    "G1": 1.29293138662875,
+    "b1": 1.27360206239865,
+    "g2": 1.95128656617473,
+    "G2": 2.03157235708412,
+    "b2": 1.90189748267714,
+    "seG1": 0.171924796291145,
+    "seG2": 0.342202389211156,
+    "zG1": 7.5203310663765,
+    "zG2": 5.93675678818986,
+    "seG1large": 0.173205080756888,
+    "seG2large": 0.346410161513775,
+    "agostinoZ": 6.11873806440779,
+    "agostinoP": 9.43192935799025e-10,
+    "agostinoSkewB1": 1.28321412818362,
+    "anscombeZ": 3.51946095926329,
+    "anscombeP": 0.000432424673301034,
+    "anscombeB2": 4.95128656617473
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "g1 = m3/m2^1.5, g2 = m4/m2^2 - 3 (m_k = mean (x-xbar)^k); G1 = sqrt(n(n-1))/(n-2) g1; G2 = (n-1)/((n-2)(n-3)) ((n+1) g2 + 6); b1 = m3/s^3, b2 = m4/s^4 - 3 with s = sd (n-1), all asserted equal to e1071 types 1/2/3 (e1071 1.7.17), moments, psych::skew/kurtosi; SEs from the exact variances of g1, g2 scaled to G1, G2 (two routes asserted equal); tests: moments::agostino.test, anscombe.test (moments 0.14.1; SciPy agreement asserted in refs_batch4_check.py)",
+   "note": "n = 200."
+  },
+  {
+   "id": "1.3.skew.n3",
+   "template": "1.3",
+   "fn": "skewKurtSE",
+   "args": {
+    "x": [
+     1.2,
+     2.5,
+     7.1
+    ]
+   },
+   "expect": {
+    "n": 3,
+    "g1": 0.569801749437328,
+    "G1": 1.39572354066665,
+    "b1": 0.31016078681481,
+    "g2": -1.5,
+    "G2": null,
+    "b2": -2.33333333333333,
+    "seG1": 1.22474487139159,
+    "seG2": null,
+    "zG1": 1.13960349887466,
+    "zG2": null,
+    "seG1large": 1.4142135623731,
+    "seG2large": 2.82842712474619
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "g1 = m3/m2^1.5, g2 = m4/m2^2 - 3 (m_k = mean (x-xbar)^k); G1 = sqrt(n(n-1))/(n-2) g1; G2 = (n-1)/((n-2)(n-3)) ((n+1) g2 + 6); b1 = m3/s^3, b2 = m4/s^4 - 3 with s = sd (n-1), all asserted equal to e1071 types 1/2/3 (e1071 1.7.17), moments, psych::skew/kurtosi; SEs from the exact variances of g1, g2 scaled to G1, G2 (two routes asserted equal); tests: moments::agostino.test, anscombe.test (moments 0.14.1; SciPy agreement asserted in refs_batch4_check.py)",
+   "note": "Edge n = 3: g1, G1, b1 exist; G2 and its SE are undefined (divide by n-3 = 0), so stored null. moments::anscombe.test on n = 3 returns a meaningless z (do not use); agostino needs n >= 8."
+  },
+  {
+   "id": "1.3.skew.constant",
+   "template": "1.3",
+   "fn": "skewKurtSE",
+   "args": {
+    "x": [
+     4.2,
+     4.2,
+     4.2,
+     4.2,
+     4.2,
+     4.2
+    ]
+   },
+   "expect": {
+    "n": 6,
+    "g1": null,
+    "G1": null,
+    "b1": null,
+    "g2": null,
+    "G2": null,
+    "b2": null,
+    "seG1": 0.845154254728517,
+    "seG2": 1.74077655955698,
+    "zG1": null,
+    "zG2": null,
+    "seG1large": 1,
+    "seG2large": 2
+   },
+   "tol": {
+    "rel": 1e-9,
+    "abs": 1e-12
+   },
+   "source": "g1 = m3/m2^1.5, g2 = m4/m2^2 - 3 (m_k = mean (x-xbar)^k); G1 = sqrt(n(n-1))/(n-2) g1; G2 = (n-1)/((n-2)(n-3)) ((n+1) g2 + 6); b1 = m3/s^3, b2 = m4/s^4 - 3 with s = sd (n-1), all asserted equal to e1071 types 1/2/3 (e1071 1.7.17), moments, psych::skew/kurtosi; SEs from the exact variances of g1, g2 scaled to G1, G2 (two routes asserted equal); tests: moments::agostino.test, anscombe.test (moments 0.14.1; SciPy agreement asserted in refs_batch4_check.py)",
+   "note": "Constant data: m2 = 0, so every shape statistic is 0/0 (NaN, stored null); e1071, moments and psych all return NaN; Tally should say 'not defined'."
+  },
+  {
+   "id": "1.5.mest.clean",
+   "template": "1.5",
+   "fn": "mEstimators",
+   "args": {
+    "y": [
+     9.318,
+     9.761,
+     9.835,
+     9.812,
+     8.661,
+     9.808,
+     12.035,
+     9.446,
+     14.556,
+     8.098,
+     7.937,
+     11.389,
+     8.493,
+     14.188,
+     8.343
+    ]
+   },
+   "expect": {
+    "n": 15,
+    "mean": 10.112,
+    "median": 9.761,
+    "madR": 1.8799368,
+    "madAbout0ofCentred": 1.8799368,
+    "huberK15": {
+     "mu": 9.89044695384615,
+     "s": 1.8799368,
+     "muDefaultTol": 9.89044622652829,
+     "muTol1e14": 9.89044695384614
+    },
+    "hubersK15": {
+     "mu": 9.86469851852841,
+     "s": 1.76836024695643,
+     "muDefault": 9.86470032183015,
+     "sDefault": 1.76836396988047,
+     "beta": 0.77846521617447
+    },
+    "rlmHuberK1345": {
+     "mu": 9.88305700419512,
+     "scale": 2.06087028049684,
+     "se": 0.480124600751737,
+     "rlmDefault": {
+      "mu": 9.88315220994509,
+      "scale": 2.06125485722427,
+      "converged": true,
+      "iterations": 6,
+      "se": 0.480170427406318
+     },
+     "residualDf": 14,
+     "tValue": 20.5843587033889
+    },
+    "rlmBisquareC4685": {
+     "mu": 9.90051781225497,
+     "scale": 2.08675731987394,
+     "se": 0.519276271857614,
+     "rlmDefault": {
+      "mu": 9.90063682828155,
+      "scale": 2.08715794036714,
+      "converged": true,
+      "iterations": 7,
+      "se": 0.519287736365125
+     },
+     "residualDf": 14,
+     "tValue": 19.0659930923431
+    },
+    "biweightC6": 9.74296234832235
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "MASS::huber(y, k=1.5) [fixed scale mad(y), centre median, constant 1.4826; tol 1e-6 of s; stored value = exact root, default-tolerance result in muDefaultTol]; MASS::hubers(y, k=1.5) [Huber proposal 2: sum psi = 0, sum psi^2 = (n-1) beta, beta = th + k^2 (1-th) - 2k dnorm(k), th = 2 pnorm(k) - 1; 30 iterations max, tol 1e-6]; MASS::rlm(y ~ 1, k = 1.345) and rlm(y ~ 1, psi = psi.bisquare) (c = 4.685) [IRLS from the mean, scale = median|resid| / 0.6745 (about 0), acc 1e-4, maxit 20; stored values from acc 1e-13, maxit 1000; SE = summary.rlm method XtX]; every one asserted equal to an independent root finder / IRLS written out in the script (MASS 7.3.60.0.1). Biweight location c = 6: one step from the median with raw MAD, M + sum((x-M)(1-u^2)^2)/sum((1-u^2)^2) over |u| < 1, u = (x-M)/(6 MAD); asserted equal to astropy.stats.biweight_location in refs_batch4_check.py",
+   "note": "Clean normal sample, n = 15."
+  },
+  {
+   "id": "1.5.mest.outliers",
+   "template": "1.5",
+   "fn": "mEstimators",
+   "args": {
+    "y": [
+     -0.135,
+     1.2,
+     -0.555,
+     2.245,
+     -1.583,
+     2.467,
+     0.765,
+     1.209,
+     -1.324,
+     0.768,
+     0.003,
+     1.457,
+     0.895,
+     12,
+     12
+    ]
+   },
+   "expect": {
+    "n": 15,
+    "mean": 2.09413333333333,
+    "median": 0.895,
+    "madR": 1.527078,
+    "madAbout0ofCentred": 1.527078,
+    "huberK15": {
+     "mu": 0.940468083333333,
+     "s": 1.527078,
+     "muDefaultTol": 0.940467501341867,
+     "muTol1e14": 0.940468083333321
+    },
+    "hubersK15": {
+     "mu": 0.985513256652651,
+     "s": 1.79989077882815,
+     "muDefault": 0.985511936514778,
+     "sDefault": 1.79988805340338,
+     "beta": 0.77846521617447
+    },
+    "rlmHuberK1345": {
+     "mu": 0.938090909090909,
+     "scale": 1.59094278590202,
+     "se": 0.502475141024085,
+     "rlmDefault": {
+      "mu": 0.938113534115894,
+      "scale": 1.59114544741406,
+      "converged": true,
+      "iterations": 5,
+      "se": 0.502518419891437
+     },
+     "residualDf": 14,
+     "tValue": 1.86693993891719
+    },
+    "rlmBisquareC4685": {
+     "mu": 0.600796645761168,
+     "scale": 1.26938970235557,
+     "se": 0.374150808378143,
+     "rlmDefault": {
+      "mu": 0.600846726321974,
+      "scale": 1.26906624867568,
+      "converged": true,
+      "iterations": 5,
+      "se": 0.374168308202951
+     },
+     "residualDf": 14,
+     "tValue": 1.60576065134132
+    },
+    "biweightC6": 0.641844833850022
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "MASS::huber(y, k=1.5) [fixed scale mad(y), centre median, constant 1.4826; tol 1e-6 of s; stored value = exact root, default-tolerance result in muDefaultTol]; MASS::hubers(y, k=1.5) [Huber proposal 2: sum psi = 0, sum psi^2 = (n-1) beta, beta = th + k^2 (1-th) - 2k dnorm(k), th = 2 pnorm(k) - 1; 30 iterations max, tol 1e-6]; MASS::rlm(y ~ 1, k = 1.345) and rlm(y ~ 1, psi = psi.bisquare) (c = 4.685) [IRLS from the mean, scale = median|resid| / 0.6745 (about 0), acc 1e-4, maxit 20; stored values from acc 1e-13, maxit 1000; SE = summary.rlm method XtX]; every one asserted equal to an independent root finder / IRLS written out in the script (MASS 7.3.60.0.1). Biweight location c = 6: one step from the median with raw MAD, M + sum((x-M)(1-u^2)^2)/sum((1-u^2)^2) over |u| < 1, u = (x-M)/(6 MAD); asserted equal to astropy.stats.biweight_location in refs_batch4_check.py",
+   "note": "13 values near 0 plus two gross outliers of 12 (n = 15): the mean is pulled to about 1.6, the M-estimators stay near 0."
+  },
+  {
+   "id": "1.5.mest.tied",
+   "template": "1.5",
+   "fn": "mEstimators",
+   "args": {
+    "y": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     6.2,
+     7.8,
+     9.1,
+     3.3
+    ]
+   },
+   "expect": {
+    "n": 11,
+    "mean": 5.58181818181818,
+    "median": 5,
+    "madR": 0,
+    "madAbout0ofCentred": 0,
+    "huberK15": "error: cannot estimate scale: MAD is zero for this sample",
+    "hubersK15": {
+     "mu": 5,
+     "s": 0
+    },
+    "rlmHuber": 5.0001820417624,
+    "rlmBisquare": 5,
+    "biweightC6": "undefined (raw MAD = 0, u = (x - M)/(6 MAD) divides by zero); astropy.stats.biweight_location returns the median when MAD = 0 (checked in refs_batch4_check.py)"
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "MASS::huber(y, k=1.5) [fixed scale mad(y), centre median, constant 1.4826; tol 1e-6 of s; stored value = exact root, default-tolerance result in muDefaultTol]; MASS::hubers(y, k=1.5) [Huber proposal 2: sum psi = 0, sum psi^2 = (n-1) beta, beta = th + k^2 (1-th) - 2k dnorm(k), th = 2 pnorm(k) - 1; 30 iterations max, tol 1e-6]; MASS::rlm(y ~ 1, k = 1.345) and rlm(y ~ 1, psi = psi.bisquare) (c = 4.685) [IRLS from the mean, scale = median|resid| / 0.6745 (about 0), acc 1e-4, maxit 20; stored values from acc 1e-13, maxit 1000; SE = summary.rlm method XtX]; every one asserted equal to an independent root finder / IRLS written out in the script (MASS 7.3.60.0.1). Biweight location c = 6: one step from the median with raw MAD, M + sum((x-M)(1-u^2)^2)/sum((1-u^2)^2) over |u| < 1, u = (x-M)/(6 MAD); asserted equal to astropy.stats.biweight_location in refs_batch4_check.py",
+   "note": "11 values, 7 of them equal to 5 (more than half tied): median = 5 and raw MAD = 0.  MAD = 0: see the text values; a numeric answer would be wrong or silently the median."
+  },
+  {
+   "id": "10.17.plateau.clear",
+   "template": "10.17",
+   "fn": "plateauFits",
+   "args": {
+    "x": [
+     0,
+     0,
+     0,
+     0,
+     20,
+     20,
+     20,
+     20,
+     40,
+     40,
+     40,
+     40,
+     60,
+     60,
+     60,
+     60,
+     80,
+     80,
+     80,
+     80,
+     100,
+     100,
+     100,
+     100
+    ],
+    "y": [
+     2.061,
+     1.95,
+     1.865,
+     1.935,
+     3.751,
+     4.29,
+     3.911,
+     3.7,
+     5.935,
+     5.897,
+     5.964,
+     5.888,
+     7.767,
+     7.305,
+     7.07,
+     7.586,
+     7.226,
+     7.545,
+     7.981,
+     7.524,
+     8.085,
+     7.326,
+     7.432,
+     7.583
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "n": 24,
+    "startUsed": {
+     "linearPlateau": {
+      "a": 1.9,
+      "b": 0.099,
+      "c": 56
+     },
+     "quadraticPlateau": {
+      "a": 1.8,
+      "b": 0.14,
+      "q": -0.00078
+     },
+     "note": "profile-LS solution rounded to 2 significant figures"
+    },
+    "linearPlateauAnalystStart": {
+     "start": {
+      "a": 2,
+      "b": 0.1,
+      "c": 55
+     },
+     "result": {
+      "converged": true,
+      "n": 24,
+      "df": 21,
+      "rss": 1.21797045833333,
+      "sigma": 0.240828970960656,
+      "logLik": 1.71589019024352,
+      "aic": 4.56821961951296,
+      "bic": 9.28043494090475,
+      "estimates": {
+       "a": 1.94479166666667,
+       "b": 0.09920625,
+       "c": 56.3577563577563
+      },
+      "se": {
+       "a": 0.10992288324659,
+       "b": 0.00425729496181145,
+       "c": 1.8483848077733
+      },
+      "ci95": {
+       "a": {
+        "lower": 1.71619451681467,
+        "upper": 2.17338881651866
+       },
+       "b": {
+        "lower": 0.0903527204563275,
+        "upper": 0.108059779543672
+       },
+       "c": {
+        "lower": 52.5138297211267,
+        "upper": 60.201682994386
+       }
+      },
+      "ciNormal95": {
+       "a": {
+        "lower": 1.72934677442655,
+        "upper": 2.16023655890678
+       },
+       "b": {
+        "lower": 0.0908621052032857,
+        "upper": 0.107550394796714
+       },
+       "c": {
+        "lower": 52.7349887049497,
+        "upper": 59.980524010563
+       }
+      },
+      "derived": {
+       "plateau": {
+        "estimate": 7.53583333333333,
+        "se": 0.0695213356063975,
+        "deltaGradient": {
+         "a": 1,
+         "b": 56.3577563577563,
+         "c": 0.09920625
+        },
+        "lower": 7.39125580130231,
+        "upper": 7.68041086536436
+       }
+      }
+     }
+    },
+    "quadraticPlateauAnalystStart": {
+     "start": {
+      "a": 2,
+      "b": 0.22,
+      "q": -0.002
+     },
+     "result": {
+      "converged": false,
+      "message": "singular gradient",
+      "start": {
+       "a": 2,
+       "b": 0.22,
+       "q": -0.002
+      }
+     }
+    },
+    "profileLinearPlateau": {
+     "a": 1.94479166706665,
+     "b": 0.0992062499684199,
+     "c": 56.3577563739996,
+     "rss": 1.21797045833334,
+     "cOnBoundary": false,
+     "joinBeyondLargestX": false
+    },
+    "profileQuadraticPlateau": {
+     "a": 1.80017314798041,
+     "b": 0.135471043561176,
+     "c": 86.7084806106098,
+     "rss": 2.01033575020656,
+     "cOnBoundary": false,
+     "joinBeyondLargestX": false
+    },
+    "linearPlateau": {
+     "converged": true,
+     "n": 24,
+     "df": 21,
+     "rss": 1.21797045833333,
+     "sigma": 0.240828970960656,
+     "logLik": 1.71589019024352,
+     "aic": 4.56821961951296,
+     "bic": 9.28043494090475,
+     "estimates": {
+      "a": 1.94479166666667,
+      "b": 0.09920625,
+      "c": 56.3577563577564
+     },
+     "se": {
+      "a": 0.10992288324659,
+      "b": 0.00425729496181144,
+      "c": 1.8483848077733
+     },
+     "ci95": {
+      "a": {
+       "lower": 1.71619451681467,
+       "upper": 2.17338881651866
+      },
+      "b": {
+       "lower": 0.0903527204563275,
+       "upper": 0.108059779543672
+      },
+      "c": {
+       "lower": 52.5138297211267,
+       "upper": 60.201682994386
+      }
+     },
+     "ciNormal95": {
+      "a": {
+       "lower": 1.72934677442655,
+       "upper": 2.16023655890678
+      },
+      "b": {
+       "lower": 0.0908621052032857,
+       "upper": 0.107550394796714
+      },
+      "c": {
+       "lower": 52.7349887049497,
+       "upper": 59.980524010563
+      }
+     },
+     "derived": {
+      "plateau": {
+       "estimate": 7.53583333333333,
+       "se": 0.0695213356063974,
+       "deltaGradient": {
+        "a": 1,
+        "b": 56.3577563577564,
+        "c": 0.09920625
+       },
+       "lower": 7.39125580130231,
+       "upper": 7.68041086536436
+      }
+     }
+    },
+    "quadraticPlateau": {
+     "converged": true,
+     "n": 24,
+     "df": 21,
+     "rss": 2.01033575020736,
+     "sigma": 0.309403092776072,
+     "logLik": -4.29749980904321,
+     "aic": 16.5949996180864,
+     "bic": 21.3072149394782,
+     "estimates": {
+      "a": 1.80017299175093,
+      "b": 0.135471062331368,
+      "q": -0.000781187042448876
+     },
+     "se": {
+      "a": 0.143962830120239,
+      "b": 0.00782874347041862,
+      "q": 0.0000847283128751873
+     },
+     "ci95": {
+      "a": {
+       "lower": 1.5007858971067,
+       "upper": 2.09956008639516
+      },
+      "b": {
+       "lower": 0.119190299023464,
+       "upper": 0.151751825639272
+      },
+      "q": {
+       "lower": -0.000957389214944534,
+       "upper": -0.000604984869953218
+      }
+     },
+     "ciNormal95": {
+      "a": {
+       "lower": 1.5180110296028,
+       "upper": 2.08233495389906
+      },
+      "b": {
+       "lower": 0.120127007085144,
+       "upper": 0.150815117577592
+      },
+      "q": {
+       "lower": -0.000947251484155085,
+       "upper": -0.000615122600742668
+      }
+     },
+     "derived": {
+      "joinPoint": {
+       "estimate": 86.7084673516162,
+       "se": 4.74575378383001,
+       "deltaGradient": {
+        "a": 0,
+        "b": 640.051578982407,
+        "q": 110995.782879093
+       },
+       "lower": 76.8391320790946,
+       "upper": 96.5778026241379
+      },
+      "plateau": {
+       "estimate": 7.67341708437503,
+       "se": 0.121323873754728,
+       "deltaGradient": {
+        "a": 1,
+        "b": 86.7084673516162,
+        "q": 7518.3583104663
+       },
+       "lower": 7.4211102768187,
+       "upper": 7.92572389193135
+      }
+     }
+    },
+    "quadraticPlateauNlraaXs": {
+     "converged": true,
+     "n": 24,
+     "df": 21,
+     "rss": 2.01033575029263,
+     "sigma": 0.309403092782633,
+     "logLik": -4.2974998095522,
+     "aic": 16.5949996191044,
+     "bic": 21.3072149404962,
+     "estimates": {
+      "a": 1.8001747466842,
+      "b": 0.135470851475686,
+      "xs": 86.7086162607357
+     },
+     "se": {
+      "a": 0.143962792750571,
+      "b": 0.00782872973094208,
+      "xs": 4.74576600304604
+     },
+     "ci95": {
+      "a": {
+       "lower": 1.50078772975445,
+       "upper": 2.09956176361395
+      },
+      "b": {
+       "lower": 0.119190116740588,
+       "upper": 0.151751586210785
+      },
+      "xs": {
+       "lower": 76.8392555769632,
+       "upper": 96.5779769445082
+      }
+     },
+     "ciNormal95": {
+      "a": {
+       "lower": 1.51801285777927,
+       "upper": 2.08233663558912
+      },
+      "b": {
+       "lower": 0.120126823158342,
+       "upper": 0.150814879793031
+      },
+      "xs": {
+       "lower": 77.4070858157109,
+       "upper": 96.0101467057605
+      }
+     },
+     "derived": {
+      "plateau": {
+       "estimate": 7.6734197842444,
+       "se": 0.12132417541869,
+       "deltaGradient": {
+        "a": 1,
+        "b": 43.3543081303678,
+        "xs": 0.0677354257378432
+       },
+       "lower": 7.42111234934353,
+       "upper": 7.92572721914528
+      }
+     }
+    },
+    "linearPlateauRoughStart": {
+     "start": {
+      "a": 1.865,
+      "b": 0.0582110714285714,
+      "c": 50
+     },
+     "result": {
+      "converged": true,
+      "n": 24,
+      "df": 21,
+      "rss": 1.412938325,
+      "sigma": 0.259389239138698,
+      "logLik": -0.0659362865409314,
+      "aic": 8.13187257308186,
+      "bic": 12.8440878944736,
+      "estimates": {
+       "a": 2.037825,
+       "b": 0.09222875,
+       "c": 60.1756502175298
+      },
+      "se": {
+       "a": 0.108510303850218,
+       "b": 0.00290005985673038,
+       "c": 1.54383364309263
+      },
+      "ci95": {
+       "a": {
+        "lower": 1.81216546981748,
+        "upper": 2.26348453018252
+       },
+       "b": {
+        "lower": 0.0861977453714045,
+        "upper": 0.0982597546285955
+       },
+       "c": {
+        "lower": 56.965072399398,
+        "upper": 63.3862280356616
+       }
+      },
+      "ciNormal95": {
+       "a": {
+        "lower": 1.82514871250207,
+        "upper": 2.25050128749793
+       },
+       "b": {
+        "lower": 0.0865447371277981,
+        "upper": 0.0979127628722019
+       },
+       "c": {
+        "lower": 57.149791878947,
+        "upper": 63.2015085561126
+       }
+      },
+      "derived": {
+       "plateau": {
+        "estimate": 7.58775,
+        "se": 0.0917079449808961,
+        "deltaGradient": {
+         "a": 1,
+         "b": 60.1756502175298,
+         "c": 0.09222875
+        },
+        "lower": 7.39703288794621,
+        "upper": 7.7784671120538
+       }
+      }
+     }
+    },
+    "quadraticPlateauRoughStart": {
+     "start": {
+      "a": 1.865,
+      "b": 0.0582110714285714,
+      "q": -0.000582110714285714
+     },
+     "result": {
+      "converged": false,
+      "message": "singular gradient",
+      "start": {
+       "a": 1.865,
+       "b": 0.0582110714285714,
+       "q": -0.000582110714285714
+      }
+     }
+    },
+    "quadratic": {
+     "estimates": {
+      "a": 1.80409821428571,
+      "b": 0.1345403125,
+      "q": -0.000763292410714285
+     },
+     "se": {
+      "a": 0.138854374901879,
+      "b": 0.00653052145770747,
+      "q": 0.000062685383914702
+     },
+     "df": 21,
+     "rss": 1.97164452321429,
+     "sigma": 0.306411217873588,
+     "aic": 16.1285891343432,
+     "bic": 20.8408044557349,
+     "optimumX": 88.1315670190522,
+     "optimumXse": 3.35342577735187,
+     "optimumXci95": {
+      "lower": 81.1577363452046,
+      "upper": 95.1053976928998
+     },
+     "valueAtOptimum": 7.7327224982147,
+     "valueAtOptimumSe": 0.0954566079892133,
+     "optimumWithinRange": true
+    }
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "R stats::nls (Gauss-Newton, analytic gradients; main fit tol 1e-6 (the relative-offset criterion stalls near 5e-9 for q of order 1e-3, so tighter fails), maxiter 200 from the profile solution rounded to 2 significant figures; analyst and rough starts with nls.control() defaults: tol 1e-5, maxiter 50; R version 4.3.3 (2024-02-29)) on y ~ a + b*min(x,c) (linear plateau) and y ~ a + b*xx + q*xx^2, xx = min(x, -b/(2q)) (quadratic plateau); SEs from vcov (Gauss-Newton Jacobian); df = n - 3; AIC counts the 3 parameters plus sigma (R's AIC for nls); Wald limits est +- qt(0.975, df) SE; join point and plateau of the (a,b,q) model by the delta method; second route 1: profile least squares over c (lm.fit for a, b, 20001-point grid then optimize) asserted equal to 1e-5; second route 2: nlraa::SSquadp3xs 1.9.10 with parameters (a, b, xs) asserted equal incl. SE of xs; plain quadratic by lm",
+   "note": "Clear plateau: truth linear-plateau a = 2, b = 0.1, join 55 (plateau 7.5), 6 doses x 4 replicates, SD 0.25. Both models fitted to the same data; the quadratic-plateau join is lower than the linear one and the plain quadratic optimum is a different (usually larger) dose."
+  },
+  {
+   "id": "10.17.plateau.noisy",
+   "template": "10.17",
+   "fn": "plateauFits",
+   "args": {
+    "x": [
+     0,
+     0,
+     0,
+     0,
+     20,
+     20,
+     20,
+     20,
+     40,
+     40,
+     40,
+     40,
+     60,
+     60,
+     60,
+     60,
+     80,
+     80,
+     80,
+     80,
+     100,
+     100,
+     100,
+     100
+    ],
+    "y": [
+     1.352,
+     1.802,
+     2.325,
+     0.573,
+     3.719,
+     5.362,
+     6.248,
+     4.986,
+     6.846,
+     5.69,
+     7.946,
+     6.321,
+     8.239,
+     7.159,
+     8.229,
+     7.504,
+     7.664,
+     9.425,
+     5.59,
+     5.112,
+     7.448,
+     7.686,
+     7.853,
+     8.698
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "n": 24,
+    "startUsed": {
+     "linearPlateau": {
+      "a": 1.5,
+      "b": 0.18,
+      "c": 33
+     },
+     "quadraticPlateau": {
+      "a": 1.6,
+      "b": 0.2,
+      "q": -0.0017
+     },
+     "note": "profile-LS solution rounded to 2 significant figures"
+    },
+    "linearPlateauAnalystStart": {
+     "start": {
+      "a": 2,
+      "b": 0.1,
+      "c": 55
+     },
+     "result": {
+      "converged": true,
+      "n": 24,
+      "df": 21,
+      "rss": 26.0570644583333,
+      "sigma": 1.113917677952,
+      "logLik": -35.0413458709866,
+      "aic": 78.0826917419732,
+      "bic": 82.7949070633649,
+      "estimates": {
+       "a": 1.83695833333333,
+       "b": 0.12969375,
+       "c": 44.0547443496699
+      },
+      "se": {
+       "a": 0.508431532848403,
+       "b": 0.0196914685940858,
+       "c": 5.06295927987762
+      },
+      "ci95": {
+       "a": {
+        "lower": 0.779617078525677,
+        "upper": 2.89429958814099
+       },
+       "b": {
+        "lower": 0.088743099288719,
+        "upper": 0.170644400711281
+       },
+       "c": {
+        "lower": 33.5257441359439,
+        "upper": 54.5837445633959
+       }
+      },
+      "ciNormal95": {
+       "a": {
+        "lower": 0.840450840345969,
+        "upper": 2.8334658263207
+       },
+       "b": {
+        "lower": 0.0910991807528904,
+        "upper": 0.16828831924711
+       },
+       "c": {
+        "lower": 34.1315265059169,
+        "upper": 53.9779621934229
+       }
+      },
+      "derived": {
+       "plateau": {
+        "estimate": 7.55058333333333,
+        "se": 0.321560335610334,
+        "deltaGradient": {
+         "a": 1,
+         "b": 44.0547443496699,
+         "c": 0.12969375
+        },
+        "lower": 6.8818620074828,
+        "upper": 8.21930465918386
+       }
+      }
+     }
+    },
+    "quadraticPlateauAnalystStart": {
+     "start": {
+      "a": 2,
+      "b": 0.22,
+      "q": -0.002
+     },
+     "result": {
+      "converged": true,
+      "n": 24,
+      "df": 21,
+      "rss": 23.8221876062037,
+      "sigma": 1.06507740845898,
+      "logLik": -33.9652876178757,
+      "aic": 75.9305752357515,
+      "bic": 80.6427905571433,
+      "estimates": {
+       "a": 1.57315516632242,
+       "b": 0.199706911646381,
+       "q": -0.00167382299008085
+      },
+      "se": {
+       "a": 0.518786024137633,
+       "b": 0.0407171003873619,
+       "q": 0.000613073775081234
+      },
+      "ci95": {
+       "a": {
+        "lower": 0.494280568074572,
+        "upper": 2.65202976457027
+       },
+       "b": {
+        "lower": 0.115031065963657,
+        "upper": 0.284382757329106
+       },
+       "q": {
+        "lower": -0.00294877970057925,
+        "upper": -0.000398866279582452
+       }
+      },
+      "ciNormal95": {
+       "a": {
+        "lower": 0.556353243329935,
+        "upper": 2.58995708931491
+       },
+       "b": {
+        "lower": 0.11990286133225,
+        "upper": 0.279510961960513
+       },
+       "q": {
+        "lower": -0.00287542550910608,
+        "upper": -0.000472220471055622
+       }
+      },
+      "derived": {
+       "joinPoint": {
+        "estimate": 59.6559232457236,
+        "se": 10.4133033993069,
+        "deltaGradient": {
+         "a": 0,
+         "b": 298.717369138208,
+         "q": 35640.5208909468
+        },
+        "lower": 38.0002733271751,
+        "upper": 81.311573164272
+       },
+       "plateau": {
+        "estimate": 7.53000526273093,
+        "se": 0.304697002526628,
+        "deltaGradient": {
+         "a": 1,
+         "b": 59.6559232457236,
+         "q": 3558.82917829966
+        },
+        "lower": 6.89635315782953,
+        "upper": 8.16365736763234
+       }
+      }
+     }
+    },
+    "profileLinearPlateau": {
+     "a": 1.51300000078235,
+     "b": 0.178287499860031,
+     "c": 32.6726495357189,
+     "rss": 25.7049385,
+     "cOnBoundary": false,
+     "joinBeyondLargestX": false
+    },
+    "profileQuadraticPlateau": {
+     "a": 1.57315367438601,
+     "b": 0.1997072259039,
+     "c": 59.6558311318929,
+     "rss": 23.822187606122,
+     "cOnBoundary": false,
+     "joinBeyondLargestX": false
+    },
+    "linearPlateau": {
+     "converged": true,
+     "n": 24,
+     "df": 21,
+     "rss": 25.7049385,
+     "sigma": 1.1063655320355,
+     "logLik": -34.8780764284244,
+     "aic": 77.7561528568489,
+     "bic": 82.4683681782407,
+     "estimates": {
+      "a": 1.513,
+      "b": 0.1782875,
+      "c": 32.6726495127252
+     },
+     "se": {
+      "a": 0.553182766017749,
+      "b": 0.0391159285086682,
+      "c": 5.65370083029964
+     },
+     "ci95": {
+      "a": {
+       "lower": 0.362593461124736,
+       "upper": 2.66340653887526
+      },
+      "b": {
+       "lower": 0.0969414735239955,
+       "upper": 0.259633526476004
+      },
+      "c": {
+       "lower": 20.9151349920857,
+       "upper": 44.4301640333648
+      }
+     },
+     "ciNormal95": {
+      "a": {
+       "lower": 0.428781701736964,
+       "upper": 2.59721829826304
+      },
+      "b": {
+       "lower": 0.101621688901167,
+       "upper": 0.254953311098833
+      },
+      "c": {
+       "lower": 21.5915995059738,
+       "upper": 43.7536995194767
+      }
+     },
+     "derived": {
+      "plateau": {
+       "estimate": 7.338125,
+       "se": 0.276591383008875,
+       "deltaGradient": {
+        "a": 1,
+        "b": 32.6726495127252,
+        "c": 0.1782875
+       },
+       "lower": 6.76292173056237,
+       "upper": 7.91332826943763
+      }
+     }
+    },
+    "quadraticPlateau": {
+     "converged": true,
+     "n": 24,
+     "df": 21,
+     "rss": 23.8221876061279,
+     "sigma": 1.06507740845729,
+     "logLik": -33.9652876178376,
+     "aic": 75.9305752356752,
+     "bic": 80.642790557067,
+     "estimates": {
+      "a": 1.57315327108549,
+      "b": 0.199707310846987,
+      "q": -0.0016738296188953
+     },
+     "se": {
+      "a": 0.518786093541061,
+      "b": 0.0407171845258823,
+      "q": 0.000613076355913204
+     },
+     "ci95": {
+      "a": {
+       "lower": 0.494278528505314,
+       "upper": 2.65202801366567
+      },
+      "b": {
+       "lower": 0.115031290188631,
+       "upper": 0.284383331505344
+      },
+      "q": {
+       "lower": -0.00294879169652759,
+       "upper": -0.000398867541263007
+      }
+     },
+     "ciNormal95": {
+      "a": {
+       "lower": 0.556351212064787,
+       "upper": 2.5899553301062
+      },
+      "b": {
+       "lower": 0.119903095624386,
+       "upper": 0.279511526069588
+      },
+      "q": {
+       "lower": -0.00287543719625824,
+       "upper": -0.000472222041532362
+      }
+     },
+     "derived": {
+      "joinPoint": {
+       "estimate": 59.6558062399418,
+       "se": 10.4132876971986,
+       "deltaGradient": {
+        "a": 0,
+        "b": 298.716186137267,
+        "q": 35640.3098418784
+       },
+       "lower": 38.0001889757152,
+       "upper": 81.3114235041683
+      },
+      "plateau": {
+       "estimate": 7.53000359137934,
+       "se": 0.304696966909662,
+       "deltaGradient": {
+        "a": 1,
+        "b": 59.6558062399418,
+        "q": 3558.81521813748
+       },
+       "lower": 6.89635156054748,
+       "upper": 8.16365562221121
+      }
+     }
+    },
+    "quadraticPlateauNlraaXs": {
+     "converged": true,
+     "n": 24,
+     "df": 21,
+     "rss": 23.8221876061752,
+     "sigma": 1.06507740845834,
+     "logLik": -33.9652876178614,
+     "aic": 75.9305752357228,
+     "bic": 80.6427905571146,
+     "estimates": {
+      "a": 1.573152470646,
+      "b": 0.199707479426519,
+      "xs": 59.6557568214064
+     },
+     "se": {
+      "a": 0.518786122855235,
+      "b": 0.0407172200628716,
+      "xs": 10.4132810667196
+     },
+     "ci95": {
+      "a": {
+       "lower": 0.494277667103662,
+       "upper": 2.65202727418835
+      },
+      "b": {
+       "lower": 0.115031384864947,
+       "upper": 0.28438357398809
+      },
+      "xs": {
+       "lower": 38.0001533460156,
+       "upper": 81.3113602967971
+      }
+     },
+     "ciNormal95": {
+      "a": {
+       "lower": 0.556350354170571,
+       "upper": 2.58995458712144
+      },
+      "b": {
+       "lower": 0.119903194552699,
+       "upper": 0.279511764300339
+      },
+      "xs": {
+       "lower": 39.2461009697431,
+       "upper": 80.0654126730696
+      }
+     },
+     "derived": {
+      "plateau": {
+       "estimate": 7.53000288468821,
+       "se": 0.304696951866827,
+       "deltaGradient": {
+        "a": 1,
+        "b": 29.8278784107032,
+        "xs": 0.0998537397132593
+       },
+       "lower": 6.89635088513963,
+       "upper": 8.16365488423678
+      }
+     }
+    },
+    "linearPlateauRoughStart": {
+     "start": {
+      "a": 0.573,
+      "b": 0.0553289285714286,
+      "c": 50
+     },
+     "result": {
+      "converged": true,
+      "n": 24,
+      "df": 21,
+      "rss": 25.7049385,
+      "sigma": 1.1063655320355,
+      "logLik": -34.8780764284244,
+      "aic": 77.7561528568489,
+      "bic": 82.4683681782407,
+      "estimates": {
+       "a": 1.513,
+       "b": 0.1782875,
+       "c": 32.6726495127252
+      },
+      "se": {
+       "a": 0.553182766017749,
+       "b": 0.0391159285086682,
+       "c": 5.65370083029964
+      },
+      "ci95": {
+       "a": {
+        "lower": 0.362593461124736,
+        "upper": 2.66340653887526
+       },
+       "b": {
+        "lower": 0.0969414735239955,
+        "upper": 0.259633526476004
+       },
+       "c": {
+        "lower": 20.9151349920857,
+        "upper": 44.4301640333647
+       }
+      },
+      "ciNormal95": {
+       "a": {
+        "lower": 0.428781701736964,
+        "upper": 2.59721829826304
+       },
+       "b": {
+        "lower": 0.101621688901167,
+        "upper": 0.254953311098833
+       },
+       "c": {
+        "lower": 21.5915995059737,
+        "upper": 43.7536995194767
+       }
+      },
+      "derived": {
+       "plateau": {
+        "estimate": 7.338125,
+        "se": 0.276591383008874,
+        "deltaGradient": {
+         "a": 1,
+         "b": 32.6726495127252,
+         "c": 0.1782875
+        },
+        "lower": 6.76292173056237,
+        "upper": 7.91332826943763
+       }
+      }
+     }
+    },
+    "quadraticPlateauRoughStart": {
+     "start": {
+      "a": 0.573,
+      "b": 0.0553289285714286,
+      "q": -0.000553289285714286
+     },
+     "result": {
+      "converged": true,
+      "n": 24,
+      "df": 21,
+      "rss": 23.8221876062816,
+      "sigma": 1.06507740846072,
+      "logLik": -33.965287617915,
+      "aic": 75.93057523583,
+      "bic": 80.6427905572218,
+      "estimates": {
+       "a": 1.57315158825176,
+       "b": 0.199707665252714,
+       "q": -0.00167383550253064
+      },
+      "se": {
+       "a": 0.518786155130296,
+       "b": 0.0407172591886675,
+       "q": 0.000613078646088249
+      },
+      "ci95": {
+       "a": {
+        "lower": 0.494276717589756,
+        "upper": 2.65202645891377
+       },
+       "b": {
+        "lower": 0.115031489324595,
+        "upper": 0.284383841180832
+       },
+       "q": {
+        "lower": -0.00294880234284266,
+        "upper": -0.000398868662218615
+       }
+      },
+      "ciNormal95": {
+       "a": {
+        "lower": 0.556349408518373,
+        "upper": 2.58995376798515
+       },
+       "b": {
+        "lower": 0.119903303693743,
+        "upper": 0.279512026811684
+       },
+       "q": {
+        "lower": -0.00287544756855418,
+        "upper": -0.000472223436507094
+       }
+      },
+      "derived": {
+       "joinPoint": {
+        "estimate": 59.6557024124472,
+        "se": 10.4132737550919,
+        "deltaGradient": {
+         "a": 0,
+         "b": 298.715136131394,
+         "q": 35640.1225342962
+        },
+        "lower": 38.0001141424187,
+        "upper": 81.3112906824757
+       },
+       "plateau": {
+        "estimate": 7.53000211215201,
+        "se": 0.304696935305149,
+        "deltaGradient": {
+         "a": 1,
+         "b": 59.6557024124472,
+         "q": 3558.80283032246
+        },
+        "lower": 6.89635014704533,
+        "upper": 8.16365407725869
+       }
+      }
+     }
+    },
+    "quadratic": {
+     "estimates": {
+      "a": 1.86775892857143,
+      "b": 0.157066651785714,
+      "q": -0.00101737723214286
+     },
+     "se": {
+      "a": 0.521700893019227,
+      "b": 0.0245363452089627,
+      "q": 0.000235520276481477
+     },
+     "df": 21,
+     "rss": 27.8325271660714,
+     "sigma": 1.15124212765152,
+     "aic": 79.6646867536974,
+     "bic": 84.3769020750891,
+     "optimumX": 77.1919435698849,
+     "optimumXse": 7.14549594939463,
+     "optimumXci95": {
+      "lower": 62.3320712660783,
+      "upper": 92.0518158736916
+     },
+     "valueAtOptimum": 7.92989898924824,
+     "valueAtOptimumSe": 0.316778451260929,
+     "optimumWithinRange": true
+    }
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "R stats::nls (Gauss-Newton, analytic gradients; main fit tol 1e-6 (the relative-offset criterion stalls near 5e-9 for q of order 1e-3, so tighter fails), maxiter 200 from the profile solution rounded to 2 significant figures; analyst and rough starts with nls.control() defaults: tol 1e-5, maxiter 50; R version 4.3.3 (2024-02-29)) on y ~ a + b*min(x,c) (linear plateau) and y ~ a + b*xx + q*xx^2, xx = min(x, -b/(2q)) (quadratic plateau); SEs from vcov (Gauss-Newton Jacobian); df = n - 3; AIC counts the 3 parameters plus sigma (R's AIC for nls); Wald limits est +- qt(0.975, df) SE; join point and plateau of the (a,b,q) model by the delta method; second route 1: profile least squares over c (lm.fit for a, b, 20001-point grid then optimize) asserted equal to 1e-5; second route 2: nlraa::SSquadp3xs 1.9.10 with parameters (a, b, xs) asserted equal incl. SE of xs; plain quadratic by lm",
+   "note": "Same truth, SD 1.2: join point poorly determined (wide SE, nls may need the starts given)."
+  },
+  {
+   "id": "10.17.plateau.noplateau",
+   "template": "10.17",
+   "fn": "plateauFits",
+   "args": {
+    "x": [
+     0,
+     0,
+     0,
+     0,
+     20,
+     20,
+     20,
+     20,
+     40,
+     40,
+     40,
+     40,
+     60,
+     60,
+     60,
+     60,
+     80,
+     80,
+     80,
+     80,
+     100,
+     100,
+     100,
+     100
+    ],
+    "y": [
+     1.661,
+     1.574,
+     2.236,
+     1.808,
+     5.459,
+     5.321,
+     4.892,
+     5.148,
+     7.989,
+     8.123,
+     8.136,
+     8.318,
+     10.654,
+     10.512,
+     10.924,
+     10.513,
+     12.461,
+     12.021,
+     11.789,
+     12.155,
+     13.517,
+     13.31,
+     13.006,
+     14.088
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "n": 24,
+    "startUsed": {
+     "linearPlateau": {
+      "a": 2,
+      "b": 0.15,
+      "c": 73
+     },
+     "quadraticPlateau": {
+      "a": 1.8,
+      "b": 0.19,
+      "q": -0.00071
+     },
+     "note": "profile-LS solution rounded to 2 significant figures"
+    },
+    "linearPlateauAnalystStart": {
+     "start": {
+      "a": 2,
+      "b": 0.1,
+      "c": 80
+     },
+     "result": {
+      "converged": true,
+      "n": 24,
+      "df": 21,
+      "rss": 6.00846482499999,
+      "sigma": 0.534899404205171,
+      "logLik": -17.4359101824833,
+      "aic": 42.8718203649665,
+      "bic": 47.5840356863583,
+      "estimates": {
+       "a": 2.039825,
+       "b": 0.1471475,
+       "c": 73.0800727161522
+      },
+      "se": {
+       "a": 0.22376447485768,
+       "b": 0.0059803571446345,
+       "c": 2.35438923669814
+      },
+      "ci95": {
+       "a": {
+        "lower": 1.57448130012775,
+        "upper": 2.50516869987225
+       },
+       "b": {
+        "lower": 0.134710666485602,
+        "upper": 0.159584333514398
+       },
+       "c": {
+        "lower": 68.1838522636369,
+        "upper": 77.9762931686675
+       }
+      },
+      "ciNormal95": {
+       "a": {
+        "lower": 1.60125468825943,
+        "upper": 2.47839531174057
+       },
+       "b": {
+        "lower": 0.13542621538183,
+        "upper": 0.15886878461817
+       },
+       "c": {
+        "lower": 68.4655546066351,
+        "upper": 77.6945908256693
+       }
+      },
+      "derived": {
+       "plateau": {
+        "estimate": 12.793375,
+        "se": 0.18911549798306,
+        "deltaGradient": {
+         "a": 1,
+         "b": 73.0800727161522,
+         "c": 0.1471475
+        },
+        "lower": 12.4000877921419,
+        "upper": 13.1866622078581
+       }
+      }
+     }
+    },
+    "quadraticPlateauAnalystStart": {
+     "start": {
+      "a": 2,
+      "b": 0.18,
+      "q": -0.00065
+     },
+     "result": {
+      "converged": true,
+      "n": 24,
+      "df": 21,
+      "rss": 1.67562785714285,
+      "sigma": 0.282474428437493,
+      "logLik": -2.11213405426465,
+      "aic": 12.2242681085293,
+      "bic": 16.9364834299211,
+      "estimates": {
+       "a": 1.79348214285714,
+       "b": 0.187793303571429,
+       "q": -0.000713415178571429
+      },
+      "se": {
+       "a": 0.128007096015117,
+       "b": 0.00602035829160062,
+       "q": 0.0000577884129555445
+      },
+      "ci95": {
+       "a": {
+        "lower": 1.52727681376072,
+        "upper": 2.05968747195357
+       },
+       "b": {
+        "lower": 0.175273283117995,
+        "upper": 0.200313324024862
+       },
+       "q": {
+        "lower": -0.000833592762218619,
+        "upper": -0.000593237594924238
+       }
+      },
+      "ciNormal95": {
+       "a": {
+        "lower": 1.54259284490195,
+        "upper": 2.04437144081233
+       },
+       "b": {
+        "lower": 0.175993618145864,
+        "upper": 0.199592988996993
+       },
+       "q": {
+        "lower": -0.000826678386688024,
+        "upper": -0.000600151970454834
+       }
+      },
+      "derived": {
+       "joinPoint": {
+        "estimate": 131.615719157723,
+        "se": 6.71610819425938,
+        "deltaGradient": {
+         "a": 0,
+         "b": 700.854166014831,
+         "q": 184486.850169457
+        },
+        "lower": 117.648807574253,
+        "upper": 145.582630741194
+       },
+       "plateau": {
+        "estimate": 14.1517574941363,
+        "se": 0.350889393313946,
+        "deltaGradient": {
+         "a": 1,
+         "b": 131.615719157723,
+         "q": 17322.6975294047
+        },
+        "lower": 13.4220430538325,
+        "upper": 14.88147193444
+       }
+      }
+     }
+    },
+    "profileLinearPlateau": {
+     "a": 2.03982500023401,
+     "b": 0.147147499987278,
+     "c": 73.0800727228872,
+     "rss": 6.008464825,
+     "cOnBoundary": false,
+     "joinBeyondLargestX": false
+    },
+    "profileQuadraticPlateau": {
+     "a": 1.79348214240197,
+     "b": 0.187793303611671,
+     "c": 131.61571910759,
+     "rss": 1.67562785714285,
+     "cOnBoundary": true,
+     "joinBeyondLargestX": true
+    },
+    "linearPlateau": {
+     "converged": true,
+     "n": 24,
+     "df": 21,
+     "rss": 6.00846482499999,
+     "sigma": 0.534899404205171,
+     "logLik": -17.4359101824833,
+     "aic": 42.8718203649665,
+     "bic": 47.5840356863583,
+     "estimates": {
+      "a": 2.039825,
+      "b": 0.1471475,
+      "c": 73.0800727161522
+     },
+     "se": {
+      "a": 0.22376447485768,
+      "b": 0.0059803571446345,
+      "c": 2.35438923669814
+     },
+     "ci95": {
+      "a": {
+       "lower": 1.57448130012775,
+       "upper": 2.50516869987225
+      },
+      "b": {
+       "lower": 0.134710666485602,
+       "upper": 0.159584333514398
+      },
+      "c": {
+       "lower": 68.1838522636369,
+       "upper": 77.9762931686675
+      }
+     },
+     "ciNormal95": {
+      "a": {
+       "lower": 1.60125468825943,
+       "upper": 2.47839531174057
+      },
+      "b": {
+       "lower": 0.13542621538183,
+       "upper": 0.15886878461817
+      },
+      "c": {
+       "lower": 68.4655546066351,
+       "upper": 77.6945908256693
+      }
+     },
+     "derived": {
+      "plateau": {
+       "estimate": 12.793375,
+       "se": 0.189115497983061,
+       "deltaGradient": {
+        "a": 1,
+        "b": 73.0800727161522,
+        "c": 0.1471475
+       },
+       "lower": 12.4000877921419,
+       "upper": 13.1866622078581
+      }
+     }
+    },
+    "quadraticPlateau": {
+     "converged": true,
+     "n": 24,
+     "df": 21,
+     "rss": 1.67562785714285,
+     "sigma": 0.282474428437493,
+     "logLik": -2.11213405426466,
+     "aic": 12.2242681085293,
+     "bic": 16.9364834299211,
+     "estimates": {
+      "a": 1.79348214285714,
+      "b": 0.187793303571429,
+      "q": -0.000713415178571428
+     },
+     "se": {
+      "a": 0.128007096015117,
+      "b": 0.00602035829160062,
+      "q": 0.0000577884129555445
+     },
+     "ci95": {
+      "a": {
+       "lower": 1.52727681376072,
+       "upper": 2.05968747195357
+      },
+      "b": {
+       "lower": 0.175273283117995,
+       "upper": 0.200313324024862
+      },
+      "q": {
+       "lower": -0.000833592762218619,
+       "upper": -0.000593237594924237
+      }
+     },
+     "ciNormal95": {
+      "a": {
+       "lower": 1.54259284490195,
+       "upper": 2.04437144081233
+      },
+      "b": {
+       "lower": 0.175993618145864,
+       "upper": 0.199592988996993
+      },
+      "q": {
+       "lower": -0.000826678386688023,
+       "upper": -0.000600151970454833
+      }
+     },
+     "derived": {
+      "joinPoint": {
+       "estimate": 131.615719157724,
+       "se": 6.71610819425939,
+       "deltaGradient": {
+        "a": 0,
+        "b": 700.854166014831,
+        "q": 184486.850169457
+       },
+       "lower": 117.648807574253,
+       "upper": 145.582630741194
+      },
+      "plateau": {
+       "estimate": 14.1517574941363,
+       "se": 0.350889393313947,
+       "deltaGradient": {
+        "a": 1,
+        "b": 131.615719157724,
+        "q": 17322.6975294048
+       },
+       "lower": 13.4220430538325,
+       "upper": 14.8814719344401
+      }
+     }
+    },
+    "quadraticPlateauNlraaXs": {
+     "converged": true,
+     "n": 24,
+     "df": 21,
+     "rss": 1.67562785714286,
+     "sigma": 0.282474428437493,
+     "logLik": -2.11213405426468,
+     "aic": 12.2242681085294,
+     "bic": 16.9364834299211,
+     "estimates": {
+      "a": 1.79348214285715,
+      "b": 0.187793303571428,
+      "xs": 131.615719157724
+     },
+     "se": {
+      "a": 0.128007096015118,
+      "b": 0.00602035829160063,
+      "xs": 6.71610819425941
+     },
+     "ci95": {
+      "a": {
+       "lower": 1.52727681376072,
+       "upper": 2.05968747195357
+      },
+      "b": {
+       "lower": 0.175273283117995,
+       "upper": 0.200313324024862
+      },
+      "xs": {
+       "lower": 117.648807574253,
+       "upper": 145.582630741194
+      }
+     },
+     "ciNormal95": {
+      "a": {
+       "lower": 1.54259284490196,
+       "upper": 2.04437144081234
+      },
+      "b": {
+       "lower": 0.175993618145864,
+       "upper": 0.199592988996993
+      },
+      "xs": {
+       "lower": 118.452388980701,
+       "upper": 144.779049334746
+      }
+     },
+     "derived": {
+      "plateau": {
+       "estimate": 14.1517574941363,
+       "se": 0.350889393313948,
+       "deltaGradient": {
+        "a": 1,
+        "b": 65.8078595788618,
+        "xs": 0.0938966517857142
+       },
+       "lower": 13.4220430538325,
+       "upper": 14.8814719344401
+      }
+     }
+    },
+    "linearPlateauRoughStart": {
+     "start": {
+      "a": 1.574,
+      "b": 0.116451785714286,
+      "c": 50
+     },
+     "result": {
+      "converged": true,
+      "n": 24,
+      "df": 21,
+      "rss": 6.008464825,
+      "sigma": 0.534899404205172,
+      "logLik": -17.4359101824833,
+      "aic": 42.8718203649666,
+      "bic": 47.5840356863583,
+      "estimates": {
+       "a": 2.039825,
+       "b": 0.1471475,
+       "c": 73.0800727161522
+      },
+      "se": {
+       "a": 0.22376447485768,
+       "b": 0.00598035714463451,
+       "c": 2.35438923669815
+      },
+      "ci95": {
+       "a": {
+        "lower": 1.57448130012775,
+        "upper": 2.50516869987225
+       },
+       "b": {
+        "lower": 0.134710666485602,
+        "upper": 0.159584333514398
+       },
+       "c": {
+        "lower": 68.1838522636369,
+        "upper": 77.9762931686675
+       }
+      },
+      "ciNormal95": {
+       "a": {
+        "lower": 1.60125468825943,
+        "upper": 2.47839531174057
+       },
+       "b": {
+        "lower": 0.13542621538183,
+        "upper": 0.15886878461817
+       },
+       "c": {
+        "lower": 68.4655546066351,
+        "upper": 77.6945908256693
+       }
+      },
+      "derived": {
+       "plateau": {
+        "estimate": 12.793375,
+        "se": 0.18911549798306,
+        "deltaGradient": {
+         "a": 1,
+         "b": 73.0800727161522,
+         "c": 0.1471475
+        },
+        "lower": 12.4000877921419,
+        "upper": 13.1866622078581
+       }
+      }
+     }
+    },
+    "quadraticPlateauRoughStart": {
+     "start": {
+      "a": 1.574,
+      "b": 0.116451785714286,
+      "q": -0.00116451785714286
+     },
+     "result": {
+      "converged": false,
+      "message": "singular gradient",
+      "start": {
+       "a": 1.574,
+       "b": 0.116451785714286,
+       "q": -0.00116451785714286
+      }
+     }
+    },
+    "quadratic": {
+     "estimates": {
+      "a": 1.79348214285714,
+      "b": 0.187793303571429,
+      "q": -0.000713415178571429
+     },
+     "se": {
+      "a": 0.128007096015118,
+      "b": 0.00602035829160063,
+      "q": 0.0000577884129555446
+     },
+     "df": 21,
+     "rss": 1.67562785714286,
+     "sigma": 0.282474428437493,
+     "aic": 12.2242681085294,
+     "bic": 16.9364834299211,
+     "optimumX": 131.615719157723,
+     "optimumXse": 6.71610819425939,
+     "optimumXci95": {
+      "lower": 117.648807574253,
+      "upper": 145.582630741194
+     },
+     "valueAtOptimum": 14.1517574941363,
+     "valueAtOptimumSe": 0.350889393313947,
+     "optimumWithinRange": false
+    }
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "R stats::nls (Gauss-Newton, analytic gradients; main fit tol 1e-6 (the relative-offset criterion stalls near 5e-9 for q of order 1e-3, so tighter fails), maxiter 200 from the profile solution rounded to 2 significant figures; analyst and rough starts with nls.control() defaults: tol 1e-5, maxiter 50; R version 4.3.3 (2024-02-29)) on y ~ a + b*min(x,c) (linear plateau) and y ~ a + b*xx + q*xx^2, xx = min(x, -b/(2q)) (quadratic plateau); SEs from vcov (Gauss-Newton Jacobian); df = n - 3; AIC counts the 3 parameters plus sigma (R's AIC for nls); Wald limits est +- qt(0.975, df) SE; join point and plateau of the (a,b,q) model by the delta method; second route 1: profile least squares over c (lm.fit for a, b, 20001-point grid then optimize) asserted equal to 1e-5; second route 2: nlraa::SSquadp3xs 1.9.10 with parameters (a, b, xs) asserted equal incl. SE of xs; plain quadratic by lm",
+   "note": "Smooth concave curve whose vertex (about 138) lies beyond the largest dose 100: data never reach a plateau. Stored: what nls returns from the given and from the rough start, the profile-LS join (on the boundary 100 when cOnBoundary is true), and the plain quadratic optimum outside the range."
+  },
+  {
+   "id": "10.17.plateau.alllow",
+   "template": "10.17",
+   "fn": "plateauFits",
+   "args": {
+    "x": [
+     0,
+     0,
+     0,
+     0,
+     20,
+     20,
+     20,
+     20,
+     40,
+     40,
+     40,
+     40,
+     60,
+     60,
+     60,
+     60,
+     80,
+     80,
+     80,
+     80,
+     100,
+     100,
+     100,
+     100
+    ],
+    "y": [
+     2.12,
+     1.8,
+     2.31,
+     1.95,
+     4.18,
+     3.75,
+     4.02,
+     4.22,
+     5.7,
+     6.1,
+     5.85,
+     6.05,
+     7.92,
+     8.27,
+     7.88,
+     8.2,
+     9.78,
+     10.09,
+     10.15,
+     9.72,
+     12.04,
+     11.9,
+     12.19,
+     11.94
+    ],
+    "conf": 0.95
+   },
+   "expect": {
+    "n": 24,
+    "startUsed": {
+     "linearPlateau": {
+      "a": 2,
+      "b": 0.1,
+      "c": 100
+     },
+     "quadraticPlateau": {
+      "a": 1.8,
+      "b": 0.11,
+      "q": -0.00014
+     },
+     "note": "profile-LS solution rounded to 2 significant figures"
+    },
+    "linearPlateauAnalystStart": {
+     "start": {
+      "a": 2,
+      "b": 0.1,
+      "c": 60
+     },
+     "result": {
+      "converged": false,
+      "message": "singular gradient",
+      "start": {
+       "a": 2,
+       "b": 0.1,
+       "c": 60
+      }
+     }
+    },
+    "quadraticPlateauAnalystStart": {
+     "start": {
+      "a": 2,
+      "b": 0.1,
+      "q": -0.0005
+     },
+     "result": {
+      "converged": false,
+      "message": "singular gradient",
+      "start": {
+       "a": 2,
+       "b": 0.1,
+       "q": -0.0005
+      }
+     }
+    },
+    "profileLinearPlateau": {
+     "a": 2.02809518260013,
+     "b": 0.0995464306653815,
+     "c": 99.9999970343968,
+     "rss": 0.757635558288586,
+     "cOnBoundary": true,
+     "joinBeyondLargestX": false
+    },
+    "profileQuadraticPlateau": {
+     "a": 1.84849478270192,
+     "b": 0.113546904206938,
+     "c": 399.999988137587,
+     "rss": 1.35053116758102,
+     "cOnBoundary": true,
+     "joinBeyondLargestX": true
+    },
+    "linearPlateau": {
+     "converged": false,
+     "message": "singular gradient",
+     "start": {
+      "a": 2,
+      "b": 0.1,
+      "c": 100
+     }
+    },
+    "quadraticPlateau": {
+     "converged": false,
+     "message": "singular gradient",
+     "start": {
+      "a": 1.8,
+      "b": 0.11,
+      "q": -0.00014
+     }
+    },
+    "quadraticPlateauNlraaXs": {
+     "converged": false,
+     "message": "SSquadp self-start: singular gradient matrix at initial parameter estimates | with start: singular gradient"
+    },
+    "linearPlateauRoughStart": {
+     "start": {
+      "a": 1.8,
+      "b": 0.0995464285714285,
+      "c": 50
+     },
+     "result": {
+      "converged": false,
+      "message": "singular gradient",
+      "start": {
+       "a": 1.8,
+       "b": 0.0995464285714285,
+       "c": 50
+      }
+     }
+    },
+    "quadraticPlateauRoughStart": {
+     "start": {
+      "a": 1.8,
+      "b": 0.0995464285714285,
+      "q": -0.000995464285714285
+     },
+     "result": {
+      "converged": false,
+      "message": "singular gradient",
+      "start": {
+       "a": 1.8,
+       "b": 0.0995464285714285,
+       "q": -0.000995464285714285
+      }
+     }
+    },
+    "quadratic": {
+     "estimates": {
+      "a": 2.04982142857143,
+      "b": 0.0979169642857142,
+      "q": 0.0000162946428571431
+     },
+     "se": {
+      "a": 0.0857135487496663,
+      "b": 0.00403123178309291,
+      "q": 0.0000386951200771397
+     },
+     "df": 21,
+     "rss": 0.751291428571429,
+     "sigma": 0.189144871230825,
+     "aic": -7.02732189776522,
+     "bic": -2.31510657637343,
+     "optimumX": -3004.5753424657,
+     "optimumXse": 7253.8264222699,
+     "optimumXci95": {
+      "lower": -18089.7331974696,
+      "upper": 12080.5825125382
+     },
+     "valueAtOptimum": -145.049626822404,
+     "valueAtOptimumSe": 361.013498813851,
+     "optimumWithinRange": false
+    }
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "R stats::nls (Gauss-Newton, analytic gradients; main fit tol 1e-6 (the relative-offset criterion stalls near 5e-9 for q of order 1e-3, so tighter fails), maxiter 200 from the profile solution rounded to 2 significant figures; analyst and rough starts with nls.control() defaults: tol 1e-5, maxiter 50; R version 4.3.3 (2024-02-29)) on y ~ a + b*min(x,c) (linear plateau) and y ~ a + b*xx + q*xx^2, xx = min(x, -b/(2q)) (quadratic plateau); SEs from vcov (Gauss-Newton Jacobian); df = n - 3; AIC counts the 3 parameters plus sigma (R's AIC for nls); Wald limits est +- qt(0.975, df) SE; join point and plateau of the (a,b,q) model by the delta method; second route 1: profile least squares over c (lm.fit for a, b, 20001-point grid then optimize) asserted equal to 1e-5; second route 2: nlraa::SSquadp3xs 1.9.10 with parameters (a, b, xs) asserted equal incl. SE of xs; plain quadratic by lm",
+   "note": "All data on a straight line with no curvature (fixed noise pattern, slope 0.1 over doses 0-100): every join c >= 100 gives the same fit, so c is not identifiable. nls fails or returns an arbitrary c; the profile-LS route puts c on the boundary and its RSS equals the straight-line RSS."
+  },
+  {
+   "id": "1.16.nd20.n24",
+   "template": "1.16",
+   "fn": "belowDetectionLimit",
+   "args": {
+    "x": [
+     3.522,
+     3.078,
+     4.659,
+     2.65,
+     4.309,
+     9.242,
+     4.025,
+     2.202,
+     11.362,
+     4.497,
+     2.202,
+     4.469,
+     2.292,
+     6.485,
+     4.227,
+     4.02,
+     5.657,
+     2.202,
+     2.779,
+     2.202,
+     4.834,
+     2.202,
+     5.566,
+     3.051
+    ],
+    "censored": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   "expect": {
+    "n": 24,
+    "nCensored": 5,
+    "pctCensored": 20.8333333333333,
+    "limits": 2.202,
+    "nDetectedDistinct": 19,
+    "substitution_for_contrast_only": {
+     "halfLimit": {
+      "mean": 4.00954166666667,
+      "sd": 2.51105619522537,
+      "median": 4.0225,
+      "q25": 2.5605,
+      "q75": 4.70275
+     },
+     "zero": {
+      "mean": 3.78016666666667,
+      "sd": 2.81181987589759,
+      "median": 4.0225,
+      "q25": 2.5605,
+      "q75": 4.70275
+     },
+     "atLimit": {
+      "mean": 4.23891666666667,
+      "sd": 2.26312140957854,
+      "median": 4.0225,
+      "q25": 2.5605,
+      "q75": 4.70275
+     },
+     "note": "Not a method: shown only to quantify how much the answer depends on the arbitrary substitute. Research card 16 Nov 2026: substitution refused."
+    },
+    "km": {
+     "leftoverMass": 0.208333333333333,
+     "mean": 4.25766666666667,
+     "se": 0.461057654964248,
+     "seUncorrected": 0.448760568069103,
+     "sdEnvStatsDefault": 2.19846881690164,
+     "sdKMwithNOverNMinus1": 2.24575312566837,
+     "sdNada": 2.25871199333318,
+     "meanRestricted": 4.23891666666667,
+     "seRestricted": 0.461957723286303,
+     "sdEnvStatsRestricted": 2.26312140957854,
+     "restrictedCensoredLeftAfterModification": 0,
+     "efronPlacesLeftoverAt": 2.292,
+     "probs": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+     ],
+     "quantilesOwn": [
+      null,
+      2.292,
+      4.02,
+      4.659,
+      6.485
+     ],
+     "quantilesNada": [
+      null,
+      2.292,
+      4.02,
+      4.659,
+      6.485
+     ],
+     "median": 4.02,
+     "q25": 2.292,
+     "q75": 4.659,
+     "steps": {
+      "value": [
+       11.362,
+       9.242,
+       6.485,
+       5.657,
+       5.566,
+       4.834,
+       4.659,
+       4.497,
+       4.469,
+       4.309,
+       4.227,
+       4.025,
+       4.02,
+       3.522,
+       3.078,
+       3.051,
+       2.779,
+       2.65,
+       2.292
+      ],
+      "riskSet": [
+       24,
+       23,
+       22,
+       21,
+       20,
+       19,
+       18,
+       17,
+       16,
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6
+      ],
+      "detected": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "mass": [
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667,
+       0.0416666666666667
+      ],
+      "massBelow": [
+       0.958333333333333,
+       0.916666666666667,
+       0.875,
+       0.833333333333333,
+       0.791666666666667,
+       0.75,
+       0.708333333333333,
+       0.666666666666667,
+       0.625,
+       0.583333333333333,
+       0.541666666666667,
+       0.5,
+       0.458333333333333,
+       0.416666666666667,
+       0.375,
+       0.333333333333333,
+       0.291666666666667,
+       0.25,
+       0.208333333333333
+      ]
+     },
+     "nadaMeanLcl": 3.35401026814025,
+     "nadaMeanUcl": 5.16132306519309
+    },
+    "ros": {
+     "method": "Helsel-Cohn plotting positions (NADA hc.ppoints); regression of ln(detected) on qnorm(pp); censored imputed by exp(prediction); statistics of the n values (sd n-1, quantile type 7)",
+     "mean": 4.13835123417123,
+     "sd": 2.36810775770205,
+     "median": 4.0225,
+     "q25": 2.5605,
+     "q75": 4.70275,
+     "intercept": 1.28483591290939,
+     "slope": 0.576256254931727,
+     "imputed": [
+      1.26951214986291,
+      1.54035118178044,
+      1.75034418131071,
+      1.93365239274228,
+      2.10256971441321
+     ],
+     "ppDetected": [
+      0.247916666666667,
+      0.2875,
+      0.327083333333333,
+      0.366666666666667,
+      0.40625,
+      0.445833333333333,
+      0.485416666666667,
+      0.525,
+      0.564583333333333,
+      0.604166666666667,
+      0.64375,
+      0.683333333333333,
+      0.722916666666667,
+      0.7625,
+      0.802083333333333,
+      0.841666666666667,
+      0.88125,
+      0.920833333333333,
+      0.960416666666667
+     ],
+     "ppCensored": [
+      0.0347222222222222,
+      0.0694444444444445,
+      0.104166666666667,
+      0.138888888888889,
+      0.173611111111111
+     ],
+     "nada": {
+      "mean": 4.13835123417123,
+      "sd": 2.36810775770205,
+      "median": 4.0225,
+      "quantiles": {
+       "5%": 1.57185013170998,
+       "10%": 1.80533664474018,
+       "25%": 2.5605,
+       "50%": 4.0225,
+       "75%": 4.70275,
+       "90%": 6.2366,
+       "95%": 8.82844999999999
+      }
+     }
+    },
+    "envstatsElnormAltCensoredRROS": {
+     "mean": 4.16059078244865,
+     "cv": 0.563952936830076,
+     "ownMeanOfObservedAndImputedWithEnvStatsPP": 4.1546952005032,
+     "ownCvWithEnvStatsPP": 0.566170652042893,
+     "ownSdWithEnvStatsPP": 2.35226649070837,
+     "hirschStedingerPP": [
+      0.0248015873015873,
+      0.064484126984127,
+      0.104166666666667,
+      0.143849206349206,
+      0.183531746031746,
+      0.234036796536797,
+      0.275162337662338,
+      0.316287878787879,
+      0.35741341991342,
+      0.398538961038961,
+      0.439664502164502,
+      0.480790043290043,
+      0.521915584415584,
+      0.563041125541126,
+      0.604166666666667,
+      0.645292207792208,
+      0.686417748917749,
+      0.72754329004329,
+      0.768668831168831,
+      0.809794372294372,
+      0.850919913419913,
+      0.892045454545455,
+      0.933170995670996,
+      0.974296536796537
+     ],
+     "plotPosCon": 0.375
+    }
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "Kaplan-Meier on flipped data (left-censored), own formulas asserted equal to NADA 1.6.1.2 cenfit/mean/sd/quantile and EnvStats 3.1.0 enparCensored (default and restricted = TRUE); ROS: own Helsel-Cohn implementation asserted equal to NADA cenros; EnvStats elnormAltCensored(method = 'rROS') compared; substitution values only for contrast. NADA and EnvStats are GPL: run for numbers, never shipped",
+   "note": "20% nondetects (5 of 24), one limit, lognormal(1, 0.8). Smallest value censored: the mean convention matters (see km$meanRestricted vs km$mean)."
+  },
+  {
+   "id": "1.16.nd45.two.n30",
+   "template": "1.16",
+   "fn": "belowDetectionLimit",
+   "args": {
+    "x": [
+     3.528,
+     4.785,
+     3.322,
+     3.153,
+     3.546,
+     1.8,
+     1.8,
+     8.907,
+     1.838,
+     1.8,
+     5.507,
+     2.326,
+     2.871,
+     2.154,
+     3.592,
+     3.4,
+     8.385,
+     4.478,
+     3.413,
+     3.4,
+     3.4,
+     3.4,
+     3.4,
+     3.4,
+     3.4,
+     5.093,
+     7.977,
+     5.951,
+     3.4,
+     3.4
+    ],
+    "censored": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   "expect": {
+    "n": 30,
+    "nCensored": 12,
+    "pctCensored": 40,
+    "limits": [
+     1.8,
+     3.4
+    ],
+    "nDetectedDistinct": 18,
+    "substitution_for_contrast_only": {
+     "halfLimit": {
+      "mean": 3.2942,
+      "sd": 2.22068259776133,
+      "median": 2.5985,
+      "q25": 1.7,
+      "q75": 4.2565
+     },
+     "zero": {
+      "mean": 2.6942,
+      "sd": 2.76905750678134,
+      "median": 2.5985,
+      "q25": 0,
+      "q75": 4.2565
+     },
+     "atLimit": {
+      "mean": 3.8942,
+      "sd": 1.8470881538995,
+      "median": 3.4,
+      "q25": 3.19525,
+      "q75": 4.2565
+     },
+     "note": "Not a method: shown only to quantify how much the answer depends on the arbitrary substitute. Research card 16 Nov 2026: substitution refused."
+    },
+    "km": {
+     "leftoverMass": 0.2,
+     "mean": 3.58393333333333,
+     "se": 0.381330848545312,
+     "seUncorrected": 0.370586972314709,
+     "sdEnvStatsDefault": 1.98077597476904,
+     "sdKMwithNOverNMinus1": 2.01463784600973,
+     "sdNada": 2.08863507620853,
+     "meanRestricted": 3.57633333333333,
+     "seRestricted": 0.381338615882214,
+     "sdEnvStatsRestricted": 1.98752174551346,
+     "restrictedCensoredLeftAfterModification": 9,
+     "efronPlacesLeftoverAt": 1.838,
+     "probs": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+     ],
+     "quantilesOwn": [
+      null,
+      1.838,
+      3.153,
+      4.478,
+      5.951
+     ],
+     "quantilesNada": [
+      null,
+      1.838,
+      3.153,
+      4.478,
+      5.951
+     ],
+     "median": 3.153,
+     "q25": 1.838,
+     "q75": 4.478,
+     "steps": {
+      "value": [
+       8.907,
+       8.385,
+       7.977,
+       5.951,
+       5.507,
+       5.093,
+       4.785,
+       4.478,
+       3.592,
+       3.546,
+       3.528,
+       3.413,
+       3.322,
+       3.153,
+       2.871,
+       2.326,
+       2.154,
+       1.838
+      ],
+      "riskSet": [
+       30,
+       29,
+       28,
+       27,
+       26,
+       25,
+       24,
+       23,
+       22,
+       21,
+       20,
+       19,
+       9,
+       8,
+       7,
+       6,
+       5,
+       4
+      ],
+      "detected": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "mass": [
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0333333333333333,
+       0.0666666666666667,
+       0.0666666666666667,
+       0.0666666666666667,
+       0.0666666666666667,
+       0.0666666666666667,
+       0.0666666666666667
+      ],
+      "massBelow": [
+       0.966666666666667,
+       0.933333333333333,
+       0.9,
+       0.866666666666667,
+       0.833333333333333,
+       0.8,
+       0.766666666666667,
+       0.733333333333334,
+       0.7,
+       0.666666666666667,
+       0.633333333333333,
+       0.6,
+       0.533333333333333,
+       0.466666666666667,
+       0.4,
+       0.333333333333333,
+       0.266666666666667,
+       0.2
+      ]
+     },
+     "nadaMeanLcl": 2.83653860399042,
+     "nadaMeanUcl": 4.33132806267624
+    },
+    "ros": {
+     "method": "Helsel-Cohn plotting positions (NADA hc.ppoints); regression of ln(detected) on qnorm(pp); censored imputed by exp(prediction); statistics of the n values (sd n-1, quantile type 7)",
+     "mean": 3.44513642537315,
+     "sd": 2.12984160477239,
+     "median": 2.97925006966629,
+     "q25": 1.90433644340968,
+     "q75": 4.2565,
+     "intercept": 1.06344013653828,
+     "slope": 0.636455666665022,
+     "imputed": [
+      1.01670166386296,
+      1.28119006019572,
+      1.49749877454632,
+      1.07669447012223,
+      1.37109972179121,
+      1.61745000695398,
+      1.84764132843699,
+      2.07442178832774,
+      2.30549869426438,
+      2.54707053168149,
+      2.80532558167882,
+      3.08750013933259
+     ],
+     "ppDetected": [
+      0.257142857142857,
+      0.314285714285714,
+      0.371428571428571,
+      0.428571428571429,
+      0.485714285714286,
+      0.542857142857143,
+      0.630769230769231,
+      0.661538461538462,
+      0.692307692307692,
+      0.723076923076923,
+      0.753846153846154,
+      0.784615384615385,
+      0.815384615384615,
+      0.846153846153846,
+      0.876923076923077,
+      0.907692307692308,
+      0.938461538461538,
+      0.969230769230769
+     ],
+     "ppCensored": [
+      0.05,
+      0.1,
+      0.15,
+      0.06,
+      0.12,
+      0.18,
+      0.24,
+      0.3,
+      0.36,
+      0.42,
+      0.48,
+      0.54
+     ],
+     "nada": {
+      "mean": 3.44513642537315,
+      "sd": 2.12984160477239,
+      "median": 2.97925006966629,
+      "quantiles": {
+       "5%": 1.1687174856553,
+       "10%": 1.36210875563167,
+       "25%": 1.90433644340968,
+       "50%": 2.97925006966629,
+       "75%": 4.2565,
+       "90%": 6.1536,
+       "95%": 8.2014
+      }
+     }
+    },
+    "envstatsElnormAltCensoredRROS": {
+     "mean": 3.4633792757234,
+     "cv": 0.612406692148195,
+     "ownMeanOfObservedAndImputedWithEnvStatsPP": 3.4633792757234,
+     "ownCvWithEnvStatsPP": 0.612406692148195,
+     "ownSdWithEnvStatsPP": 2.12099664590038,
+     "hirschStedingerPP": [
+      0.0384615384615385,
+      0.1,
+      0.161538461538462,
+      0.24,
+      0.304,
+      0.368,
+      0.432,
+      0.496,
+      0.56,
+      0.0405405405405405,
+      0.105405405405405,
+      0.17027027027027,
+      0.235135135135135,
+      0.3,
+      0.364864864864865,
+      0.42972972972973,
+      0.494594594594595,
+      0.559459459459459,
+      0.620408163265306,
+      0.653061224489796,
+      0.685714285714286,
+      0.718367346938775,
+      0.751020408163265,
+      0.783673469387755,
+      0.816326530612245,
+      0.848979591836735,
+      0.881632653061224,
+      0.914285714285714,
+      0.946938775510204,
+      0.979591836734694
+     ],
+     "plotPosCon": 0.375
+    }
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "Kaplan-Meier on flipped data (left-censored), own formulas asserted equal to NADA 1.6.1.2 cenfit/mean/sd/quantile and EnvStats 3.1.0 enparCensored (default and restricted = TRUE); ROS: own Helsel-Cohn implementation asserted equal to NADA cenros; EnvStats elnormAltCensored(method = 'rROS') compared; substitution values only for contrast. NADA and EnvStats are GPL: run for numbers, never shipped",
+   "note": "Two limits: observations 1-15 have limit 1.8, observations 16-30 limit 3.4; about 45% nondetect. Detected values between the limits exist (a detected 2.5 beside a censored < 3.4): the KM handles this by the risk-set rule."
+  },
+  {
+   "id": "1.16.nd70.n20",
+   "template": "1.16",
+   "fn": "belowDetectionLimit",
+   "args": {
+    "x": [
+     3.852,
+     3.805,
+     3.805,
+     3.805,
+     3.999,
+     6.146,
+     5.209,
+     3.805,
+     4.183,
+     3.805,
+     3.805,
+     3.805,
+     3.805,
+     3.805,
+     7.192,
+     3.805,
+     3.805,
+     3.805,
+     3.805,
+     3.805
+    ],
+    "censored": [
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "expect": {
+    "n": 20,
+    "nCensored": 14,
+    "pctCensored": 70,
+    "limits": 3.805,
+    "nDetectedDistinct": 6,
+    "substitution_for_contrast_only": {
+     "halfLimit": {
+      "mean": 2.8608,
+      "sd": 1.65352589303808,
+      "median": 1.9025,
+      "q25": 1.9025,
+      "q75": 3.88875
+     },
+     "zero": {
+      "mean": 1.52905,
+      "sd": 2.49419723347487,
+      "median": 0,
+      "q25": 0,
+      "q75": 3.88875
+     },
+     "atLimit": {
+      "mean": 4.19255,
+      "sd": 0.920586053326329,
+      "median": 3.805,
+      "q25": 3.805,
+      "q75": 3.88875
+     },
+     "note": "Not a method: shown only to quantify how much the answer depends on the arbitrary substitute. Research card 16 Nov 2026: substitution refused."
+    },
+    "km": {
+     "leftoverMass": 0.7,
+     "mean": 4.22545,
+     "se": 0.216342485078636,
+     "seUncorrected": 0.197492765373823,
+     "sdEnvStatsDefault": 0.883214496880571,
+     "sdKMwithNOverNMinus1": 0.906158954047247,
+     "sdNada": 0.96751300611413,
+     "meanRestricted": 4.19255,
+     "seRestricted": 0.205849299437592,
+     "sdEnvStatsRestricted": 0.920586053326329,
+     "restrictedCensoredLeftAfterModification": 0,
+     "efronPlacesLeftoverAt": 3.852,
+     "probs": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+     ],
+     "quantilesOwn": [
+      null,
+      null,
+      null,
+      3.852,
+      5.209
+     ],
+     "quantilesNada": [
+      null,
+      null,
+      null,
+      3.852,
+      5.209
+     ],
+     "median": null,
+     "q25": null,
+     "q75": 3.852,
+     "steps": {
+      "value": [
+       7.192,
+       6.146,
+       5.209,
+       4.183,
+       3.999,
+       3.852
+      ],
+      "riskSet": [
+       20,
+       19,
+       18,
+       17,
+       16,
+       15
+      ],
+      "detected": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "mass": [
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05,
+       0.05
+      ],
+      "massBelow": [
+       0.95,
+       0.9,
+       0.85,
+       0.8,
+       0.75,
+       0.7
+      ]
+     },
+     "nadaMeanLcl": 3.80142652091998,
+     "nadaMeanUcl": 4.64947347908002
+    },
+    "ros": {
+     "method": "Helsel-Cohn plotting positions (NADA hc.ppoints); regression of ln(detected) on qnorm(pp); censored imputed by exp(prediction); statistics of the n values (sd n-1, quantile type 7)",
+     "mean": 2.8957148224455,
+     "sd": 1.73468707311222,
+     "median": 2.41477619236715,
+     "q25": 1.65249517130109,
+     "q75": 3.88875,
+     "intercept": 0.896947822847738,
+     "slope": 0.638746427050143,
+     "imputed": [
+      0.839529448044562,
+      1.05493626520326,
+      1.22985675570865,
+      1.38861355151661,
+      1.54032865977617,
+      1.68988400847607,
+      1.84054847928029,
+      1.99492932917503,
+      2.15542751002116,
+      2.32452467365128,
+      2.50502771108301,
+      2.70034318325087,
+      2.914852456529,
+      3.15449441719395
+     ],
+     "ppDetected": [
+      0.742857142857143,
+      0.785714285714286,
+      0.828571428571429,
+      0.871428571428571,
+      0.914285714285714,
+      0.957142857142857
+     ],
+     "ppCensored": [
+      0.0466666666666667,
+      0.0933333333333333,
+      0.14,
+      0.186666666666667,
+      0.233333333333333,
+      0.28,
+      0.326666666666667,
+      0.373333333333333,
+      0.42,
+      0.466666666666667,
+      0.513333333333333,
+      0.56,
+      0.606666666666667,
+      0.653333333333333
+     ],
+     "nada": {
+      "mean": 2.8957148224455,
+      "sd": 1.73468707311222,
+      "median": 2.41477619236715,
+      "quantiles": {
+       "5%": 1.04416592434533,
+       "10%": 1.21236470665811,
+       "25%": 1.65249517130109,
+       "50%": 2.41477619236715,
+       "75%": 3.88875,
+       "90%": 5.3027,
+       "95%": 6.1983
+      }
+     }
+    },
+    "envstatsElnormAltCensoredRROS": {
+     "mean": 3.10642037201448,
+     "cv": 0.523747295368626,
+     "ownMeanOfObservedAndImputedWithEnvStatsPP": 3.07640393429264,
+     "ownCvWithEnvStatsPP": 0.533138650038859,
+     "ownSdWithEnvStatsPP": 1.64014984050301,
+     "hirschStedingerPP": [
+      0.0307017543859649,
+      0.0798245614035088,
+      0.128947368421053,
+      0.178070175438596,
+      0.22719298245614,
+      0.276315789473684,
+      0.325438596491228,
+      0.374561403508772,
+      0.423684210526316,
+      0.47280701754386,
+      0.521929824561403,
+      0.571052631578947,
+      0.620175438596491,
+      0.669298245614035,
+      0.73,
+      0.778,
+      0.826,
+      0.874,
+      0.922,
+      0.97
+     ],
+     "plotPosCon": 0.375
+    }
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "Kaplan-Meier on flipped data (left-censored), own formulas asserted equal to NADA 1.6.1.2 cenfit/mean/sd/quantile and EnvStats 3.1.0 enparCensored (default and restricted = TRUE); ROS: own Helsel-Cohn implementation asserted equal to NADA cenros; EnvStats elnormAltCensored(method = 'rROS') compared; substitution values only for contrast. NADA and EnvStats are GPL: run for numbers, never shipped",
+   "note": "70% nondetects (14 of 20), one limit: the research card puts the usable limit near 50%. Leftover KM mass exceeds 0.5 so the median is undefined (NA) and the 25% quantile too; ROS still returns numbers (extrapolated regression)."
+  },
+  {
+   "id": "1.16.nd1.n6",
+   "template": "1.16",
+   "fn": "belowDetectionLimit",
+   "args": {
+    "x": [
+     6.574,
+     1.699,
+     4.213,
+     4.706,
+     2.286,
+     1.272
+    ],
+    "censored": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   "expect": {
+    "n": 6,
+    "nCensored": 1,
+    "pctCensored": 16.6666666666667,
+    "limits": 1.272,
+    "nDetectedDistinct": 5,
+    "substitution_for_contrast_only": {
+     "halfLimit": {
+      "mean": 3.35233333333333,
+      "sd": 2.20006096885215,
+      "median": 3.2495,
+      "q25": 1.84575,
+      "q75": 4.58275
+     },
+     "zero": {
+      "mean": 3.24633333333333,
+      "sd": 2.3661613357222,
+      "median": 3.2495,
+      "q25": 1.84575,
+      "q75": 4.58275
+     },
+     "atLimit": {
+      "mean": 3.45833333333333,
+      "sd": 2.05344809203122,
+      "median": 3.2495,
+      "q25": 1.84575,
+      "q75": 4.58275
+     },
+     "note": "Not a method: shown only to quantify how much the answer depends on the arbitrary substitute. Research card 16 Nov 2026: substitution refused."
+    },
+    "km": {
+     "leftoverMass": 0.166666666666667,
+     "mean": 3.5295,
+     "se": 0.820062190646403,
+     "seUncorrected": 0.7334859216251,
+     "sdEnvStatsDefault": 1.79666624149655,
+     "sdKMwithNOverNMinus1": 1.96814925755137,
+     "sdNada": 2.00873392443267,
+     "meanRestricted": 3.45833333333333,
+     "seRestricted": 0.838316673128028,
+     "sdEnvStatsRestricted": 2.05344809203122,
+     "restrictedCensoredLeftAfterModification": 0,
+     "efronPlacesLeftoverAt": 1.699,
+     "probs": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+     ],
+     "quantilesOwn": [
+      null,
+      1.699,
+      2.286,
+      4.706,
+      6.574
+     ],
+     "quantilesNada": [
+      null,
+      1.699,
+      2.286,
+      4.706,
+      null
+     ],
+     "median": 2.286,
+     "q25": 1.699,
+     "q75": 4.706,
+     "steps": {
+      "value": [
+       6.574,
+       4.706,
+       4.213,
+       2.286,
+       1.699
+      ],
+      "riskSet": [
+       6,
+       5,
+       4,
+       3,
+       2
+      ],
+      "detected": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "mass": [
+       0.166666666666667,
+       0.166666666666667,
+       0.166666666666667,
+       0.166666666666667,
+       0.166666666666667
+      ],
+      "massBelow": [
+       0.833333333333333,
+       0.666666666666667,
+       0.5,
+       0.333333333333333,
+       0.166666666666667
+      ]
+     },
+     "nadaMeanLcl": 1.92220764125003,
+     "nadaMeanUcl": 5.13679235874997
+    },
+    "ros": {
+     "method": "Helsel-Cohn plotting positions (NADA hc.ppoints); regression of ln(detected) on qnorm(pp); censored imputed by exp(prediction); statistics of the n values (sd n-1, quantile type 7)",
+     "mean": 3.38762964607869,
+     "sd": 2.14886935916952,
+     "median": 3.2495,
+     "q25": 1.84575,
+     "q75": 4.58275,
+     "intercept": 1.03135660475413,
+     "slope": 0.865147000216825,
+     "imputed": 0.847777876472159,
+     "ppDetected": [
+      0.305555555555556,
+      0.444444444444444,
+      0.583333333333333,
+      0.722222222222222,
+      0.861111111111111
+     ],
+     "ppCensored": 0.0833333333333333,
+     "nada": {
+      "mean": 3.38762964607869,
+      "sd": 2.14886935916952,
+      "median": 3.2495,
+      "quantiles": {
+       "5%": 1.06058340735412,
+       "10%": 1.27338893823608,
+       "25%": 1.84575,
+       "50%": 3.2495,
+       "75%": 4.58275,
+       "90%": 5.64,
+       "95%": 6.107
+      }
+     }
+    },
+    "envstatsElnormAltCensoredRROS": {
+     "mean": 3.43829289398837,
+     "cv": 0.604798587975826,
+     "ownMeanOfObservedAndImputedWithEnvStatsPP": 3.42222101878582,
+     "ownCvWithEnvStatsPP": 0.613912180835519,
+     "ownSdWithEnvStatsPP": 2.10094316894395,
+     "hirschStedingerPP": [
+      0.0833333333333333,
+      0.265873015873016,
+      0.424603174603175,
+      0.583333333333333,
+      0.742063492063492,
+      0.900793650793651
+     ],
+     "plotPosCon": 0.375
+    }
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "Kaplan-Meier on flipped data (left-censored), own formulas asserted equal to NADA 1.6.1.2 cenfit/mean/sd/quantile and EnvStats 3.1.0 enparCensored (default and restricted = TRUE); ROS: own Helsel-Cohn implementation asserted equal to NADA cenros; EnvStats elnormAltCensored(method = 'rROS') compared; substitution values only for contrast. NADA and EnvStats are GPL: run for numbers, never shipped",
+   "note": "n = 6 with 1 nondetect: only 5 detected values; regression on 5 points."
+  },
+  {
+   "id": "1.16.alldetected.n12",
+   "template": "1.16",
+   "fn": "belowDetectionLimit",
+   "args": {
+    "x": [
+     2.251,
+     6.551,
+     1.766,
+     6.472,
+     1.232,
+     1.28,
+     3.998,
+     23.021,
+     2.625,
+     4.939,
+     5.31,
+     1.742
+    ],
+    "censored": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "expect": {
+    "n": 12,
+    "nCensored": 0,
+    "pctCensored": 0,
+    "limits": [],
+    "nDetectedDistinct": 12,
+    "substitution_for_contrast_only": {
+     "halfLimit": {
+      "mean": 5.09891666666667,
+      "sd": 5.9743573782737,
+      "median": 3.3115,
+      "q25": 1.76,
+      "q75": 5.6005
+     },
+     "zero": {
+      "mean": 5.09891666666667,
+      "sd": 5.9743573782737,
+      "median": 3.3115,
+      "q25": 1.76,
+      "q75": 5.6005
+     },
+     "atLimit": {
+      "mean": 5.09891666666667,
+      "sd": 5.9743573782737,
+      "median": 3.3115,
+      "q25": 1.76,
+      "q75": 5.6005
+     },
+     "note": "Not a method: shown only to quantify how much the answer depends on the arbitrary substitute. Research card 16 Nov 2026: substitution refused."
+    },
+    "km": {
+     "note": "no censored values: Kaplan-Meier = ordinary statistics",
+     "mean": 5.09891666666667,
+     "sd": 5.9743573782737,
+     "se": 1.72464842029067,
+     "median": 3.3115,
+     "q25": 1.76,
+     "q75": 5.6005
+    },
+    "packages": {
+     "nadaCenfit": {
+      "mean": [
+       5.09891666666667,
+       1.72464842029067,
+       1.71866787690305,
+       8.47916545643028
+      ],
+      "sd": 5.97435737827369,
+      "median": 2.625
+     },
+     "envstatsEnparCensored": "error: No censored values indicated by 'censored'.  Use the function enpar()",
+     "nadaCenros": {
+      "mean": 5.09891666666667,
+      "sd": 5.9743573782737,
+      "median": 3.3115
+     },
+     "envstatsElnormAltCensoredRROS": "error: No censored values indicated by 'censored'."
+    },
+    "ros": {
+     "note": "no censored values: ROS = ordinary statistics",
+     "mean": 5.09891666666667,
+     "sd": 5.9743573782737,
+     "median": 3.3115
+    }
+   },
+   "tol": {
+    "rel": 0.000001,
+    "abs": 1e-9
+   },
+   "source": "Kaplan-Meier on flipped data (left-censored), own formulas asserted equal to NADA 1.6.1.2 cenfit/mean/sd/quantile and EnvStats 3.1.0 enparCensored (default and restricted = TRUE); ROS: own Helsel-Cohn implementation asserted equal to NADA cenros; EnvStats elnormAltCensored(method = 'rROS') compared; substitution values only for contrast. NADA and EnvStats are GPL: run for numbers, never shipped",
+   "note": "All values detected: Kaplan-Meier and ROS equal the ordinary statistics; EnvStats enparCensored refuses (needs at least one censored value); NADA behaviour recorded under packages."
+  }
+ ],
+ "copy_note": "Copy of tally/docs/jobs/batch4/refs-batch4.json without the four two-variances cases of row 1.9 (that method is not built on this branch); numbers unchanged."
+}

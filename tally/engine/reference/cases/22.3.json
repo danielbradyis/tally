@@ -1,0 +1,277 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"22.3","name":"CUSUM, EWMA, ARL"},
+ "cases": [
+  {"id":"cases.cusum_indiv_hs0","method":"cases.cusum_indiv_hs0","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_indiv_hs0/data"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_indiv_hs0"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pos.2","value":0.279999999999999,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.5","value":0.289999999999999,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.10","value":0.550000000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.21","value":0.00999999999999979,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_indiv_hs2.5","method":"cases.cusum_indiv_hs2.5","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_indiv_hs2.5/data"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_indiv_hs2.5"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pos.0","value":0.880000000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.2","value":0.279999999999999,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.5","value":0.289999999999999,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.10","value":0.550000000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.21","value":0.00999999999999979,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_sub_hs0","method":"cases.cusum_sub_hs0","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_sub_hs0/data"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_sub_hs0"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pos.0","value":0.00999999999999801,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.1","value":0.357499999999995,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.7","value":0.420000000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.8","value":1.9575,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.9","value":2.03000000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.10","value":1.33250000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.11","value":0.257500000000007,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.12","value":1.62500000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.13","value":2.88750000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.14","value":2.46000000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.15","value":4.33000000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.16","value":5.15250000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.17","value":5.34000000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.18","value":5.39750000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.19","value":6.59500000000002,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_sub_hs2.5","method":"cases.cusum_sub_hs2.5","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_sub_hs2.5/data"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_sub_hs2.5"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pos.1","value":2.85749999999999,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.2","value":1.34499999999999,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.7","value":0.420000000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.8","value":1.9575,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.9","value":2.03000000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.10","value":1.33250000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.11","value":0.257500000000007,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.12","value":1.62500000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.13","value":2.88750000000001,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.14","value":2.46000000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.15","value":4.33000000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.16","value":5.15250000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.17","value":5.34000000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.18","value":5.39750000000002,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"pos.19","value":6.59500000000002,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_indiv_signal","method":"cases.cusum_indiv_signal","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_indiv_signal"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_indiv_signal"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":32},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean","value":11.826,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.ewma_indiv_0.2","method":"cases.ewma_indiv_0.2","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/ewma_indiv_0.2/data"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/ewma_indiv_0.2"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"y.1","value":9.7168,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.2","value":9.92944,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.3","value":9.937552,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.4","value":9.8900416,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.5","value":10.07003328,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.6","value":10.052026624,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.7","value":10.0536212992,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.8","value":9.95889703936,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.9","value":10.117117631488,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.10","value":10.2536941051904,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.11","value":9.90495528415232,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.12","value":10.0599642273219,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.13","value":9.78597138185749,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.14","value":9.49277710548599,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.15","value":9.59822168438879,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.16","value":9.73657734751103,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.17","value":9.75326187800883,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.18","value":9.62260950240706,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.19","value":9.64208760192565,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.20","value":9.72167008154052,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.21","value":9.87933606523242,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.22","value":10.0494688521859,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.23","value":9.91957508174875,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.24","value":9.941660065399,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.25","value":10.3033280523192,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.26","value":10.6346624418554,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.27","value":10.8177299534843,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.28","value":10.8321839627874,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.29","value":11.2617471702299,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.1","value":9.23162509150806,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.2","value":9.14101455192768,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.3","value":9.08773477540794,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.4","value":9.05521123122679,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.5","value":9.03497123189824,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.6","value":9.02223748543475,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.7","value":9.01417420284873,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.8","value":9.00904813361571,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.9","value":9.00578131934975,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.10","value":9.00369617968688,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.11","value":9.00236397743609,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.ewma_indiv_0.1","method":"cases.ewma_indiv_0.1","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/ewma_indiv_0.1/data"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/ewma_indiv_0.1"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"y.1","value":9.8472,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.2","value":9.94048,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.3","value":9.943432,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.4","value":9.9190888,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.5","value":10.00617992,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.6","value":10.003561928,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.7","value":10.0092057352,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.8","value":9.96628516168,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.9","value":10.044656645512,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.10","value":10.1201909809608,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.11","value":9.95917188286472,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.12","value":10.0312546945783,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.13","value":9.89712922512043,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.14","value":9.73941630260838,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.15","value":9.76747467234755,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.16","value":9.81972720511279,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.17","value":9.81975448460151,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.18","value":9.74777903614136,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.19","value":9.74500113252722,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.20","value":9.7745010192745,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.21","value":9.84805091734705,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.22","value":9.93624582561235,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.23","value":9.88262124305111,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.24","value":9.897359118746,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.25","value":10.0826232068714,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.26","value":10.2703608861843,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.27","value":10.3983247975658,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.28","value":10.4474923178093,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.29","value":10.7007430860283,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.1","value":9.63675215072901,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.2","value":9.57599682784205,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.3","value":9.53253798132896,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.4","value":9.50009821113643,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.5","value":9.47529012131246,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.6","value":9.45602429282021,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.7","value":9.44090541792875,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.8","value":9.42895248106821,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.9","value":9.41945097727125,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.10","value":9.41186727185868,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"lcl.11","value":9.40579541756406,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.ewma_sub_0.2","method":"cases.ewma_sub_0.2","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/ewma_sub_0.2/data"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/ewma_sub_0.2"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":18},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"y.0","value":50.102,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.1","value":50.2511,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.2","value":49.99838,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.3","value":49.728204,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.4","value":49.6890632,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.5","value":49.69775056,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.6","value":50.103200448,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.7","value":50.0215603584,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.8","value":50.42474828672,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.9","value":50.454298629376,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.10","value":50.3239389035008,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.11","value":50.1441511228007,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.12","value":50.4888208982405,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.13","value":50.7435567185924,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.14","value":50.6093453748739,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.15","value":50.9614762998992,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.16","value":51.0336810399193,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.17","value":50.9644448319355,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.18","value":50.8830558655484,"tolerance":{"rel":1e-10,"abs":1e-12}},
+    {"name":"y.19","value":51.0459446924387,"tolerance":{"rel":1e-10,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.0","method":"cases.cusum_arl.0","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/0"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/0"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":39.4716102107015,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":19.7358051053507,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.1","method":"cases.cusum_arl.1","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/1"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/1"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":33.3877554696071,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":13.6519503642563,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.2","method":"cases.cusum_arl.2","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/2"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/2"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":9.68012962729464,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":9.47303473648697,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.3","method":"cases.cusum_arl.3","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/3"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/3"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":6.75489785071296,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":6.26483858602655,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.4","method":"cases.cusum_arl.4","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/4"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/4"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":4.72946703348301,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":4.72714138669575,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.5","method":"cases.cusum_arl.5","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/5"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/5"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":3.00975988875634,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":2.98186211488161,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.6","method":"cases.cusum_arl.6","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/6"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/6"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":2.36186986138916,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":2.36186910178311,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.7","method":"cases.cusum_arl.7","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/7"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/7"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":1.48851938128817,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":1.48828830358185,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.8","method":"cases.cusum_arl.8","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/8"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/8"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":77.0785171271966,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":38.5392585635983,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.9","method":"cases.cusum_arl.9","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/9"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/9"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":66.5668943213669,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":28.0276357577686,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.10","method":"cases.cusum_arl.10","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/10"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/10"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":13.2865978338141,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":13.1990977285324,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.11","method":"cases.cusum_arl.11","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/11"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/11"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":8.99116470591505,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":8.68238075904432,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.12","method":"cases.cusum_arl.12","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/12"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/12"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":6.06019198196184,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":6.05987793599661,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.13","method":"cases.cusum_arl.13","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/13"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/13"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":3.70007272725885,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":3.68976914094169,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.14","method":"cases.cusum_arl.14","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/14"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/14"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":2.92959722788708,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":2.92959721608619,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.15","method":"cases.cusum_arl.15","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/15"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/15"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":1.77040091893066,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":1.77036356663956,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.16","method":"cases.cusum_arl.16","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/16"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/16"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":141.687745216856,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":70.8438726084281,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.17","method":"cases.cusum_arl.17","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/17"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/17"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":124.928181965066,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":54.084309356638,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.18","method":"cases.cusum_arl.18","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/18"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/18"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":17.0485301508984,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":17.0163258791114,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.19","method":"cases.cusum_arl.19","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/19"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/19"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":11.2440684725466,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":11.063550354083,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.20","method":"cases.cusum_arl.20","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/20"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/20"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":7.39328205102892,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":7.39324364704632,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]},
+  {"id":"cases.cusum_arl.21","method":"cases.cusum_arl.21","data":{"storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/21"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"make_refs_tw.R | R version 4.3.3 (2024-02-29) | 0.7.2 | 2.7 | 1.1.35.1","storedIn":"engine/qc/test/refs-tw.json","at":"/cases/cusum_arl/21"},"test":{"file":"engine/qc/test/timeweighted.test.mjs","line":70},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"one","value":4.38207241451127,"tolerance":{"rel":0.00001,"abs":1e-12}},
+    {"name":"two","value":4.37853377221025,"tolerance":{"rel":0.00001,"abs":1e-12}}
+   ]}
+ ]}

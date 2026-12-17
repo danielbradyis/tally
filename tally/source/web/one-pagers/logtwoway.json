@@ -1,0 +1,312 @@
+{
+ "id": "logtwoway",
+ "test": "Two-way ANOVA on log values",
+ "family": "parametric",
+ "for": "Do two factors each change the typical value by a factor, and does the fold change caused by one depend on the other?",
+ "plain": "For measurements that change by percentages: the same analysis on a log scale, where effects are multiplications. An interaction here means the fold change caused by one factor is different at each level of the other.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "positive",
+   "title": "Every value above zero",
+   "plain": "A log scale needs every value to be above zero. Tally never adds a small number to zeros silently, because that changes the answer."
+  },
+  {
+   "id": "lognormal-groups",
+   "title": "Each group roughly bell-shaped on a log scale",
+   "plain": "After taking logarithms, each group's values look like they came from a bell shape. Typical of growth, concentrations and expression levels."
+  },
+  {
+   "id": "equal-spread",
+   "title": "Groups equally variable",
+   "plain": "Every group spreads out by about the same amount. Welch's versions of the tests do not need this."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  }
+ ],
+ "notFor": "Not for values of zero or below, one factor only, or the same units in several cells. Read the interaction first.",
+ "example": {
+  "title": "Lifespan of fruit flies by sex and diet",
+  "question": "Do flies on a high-sugar diet die at a different age from flies on a low-sugar diet, and does it differ between the sexes?",
+  "source": "Camilleri et al. 2024, Drosophila melanogaster, 40 of 2,829 flies (grandparents on low sugar, through the dam). Zenodo 10836193, CC0.",
+  "licence": "CC0",
+  "rows": "Control lineage, the first 10 flies per sex and own diet (tools/build-field-examples.mjs).",
+  "dataSha": "16669c7bc70e7b2566870887f9b9310d1b1ea77c6566377b480647c51f82f409"
+ },
+ "result": {
+  "words": "There was no significant interaction between sex and diet (F(1, 36) = 1.0, P = 0.32). Across all diet groups, age at death did not differ significantly between the male and female groups (ratio of geometric means, male over female: 0.99, 95% CI 0.80 to 1.22; t(36) = −0.12, Holm-adjusted P = 0.91).",
+  "head": [
+   "Diet",
+   "Sex",
+   "n",
+   "Age at death (d), mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "low sugar",
+    "female",
+    "10",
+    "32 (21 to 44)"
+   ],
+   [
+    "low sugar",
+    "male",
+    "10",
+    "26 (22 to 30)"
+   ],
+   [
+    "high sugar",
+    "female",
+    "10",
+    "29 (26 to 33)"
+   ],
+   [
+    "high sugar",
+    "male",
+    "10",
+    "32 (29 to 35)"
+   ],
+   [
+    "Term",
+    "df",
+    "F",
+    "P"
+   ],
+   [
+    "Sex",
+    "1",
+    "0.01",
+    "0.9068"
+   ],
+   [
+    "Diet",
+    "1",
+    "1.40",
+    "0.2448"
+   ],
+   [
+    "Sex × Diet",
+    "1",
+    "1.01",
+    "0.3211"
+   ],
+   [
+    "Residual",
+    "36",
+    "",
+    ""
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "two_way",
+   "scale": "log",
+   "factors": {
+    "factor": "factor",
+    "by": "by",
+    "block": null
+   },
+   "levels": {
+    "factor": [
+     "female",
+     "male"
+    ],
+    "by": [
+     "high sugar",
+     "low sugar"
+    ]
+   },
+   "cells": [
+    {
+     "levels": {
+      "factor": "female",
+      "by": "high sugar"
+     },
+     "n": 10,
+     "mean": 29.3,
+     "sd": 4.738729318662922,
+     "geometricMean": 28.954637088589926
+    },
+    {
+     "levels": {
+      "factor": "female",
+      "by": "low sugar"
+     },
+     "n": 10,
+     "mean": 32.4,
+     "sd": 15.657444093962319,
+     "geometricMean": 28.428016232763547
+    },
+    {
+     "levels": {
+      "factor": "male",
+      "by": "high sugar"
+     },
+     "n": 10,
+     "mean": 32,
+     "sd": 3.9157800414902435,
+     "geometricMean": 31.758368236536615
+    },
+    {
+     "levels": {
+      "factor": "male",
+      "by": "low sugar"
+     },
+     "n": 10,
+     "mean": 26,
+     "sd": 6.164414002968976,
+     "geometricMean": 25.289808904374066
+    }
+   ],
+   "test": {
+    "type": 3,
+    "coding": "sum_to_zero",
+    "rows": [
+     {
+      "term": "factor",
+      "df": 1,
+      "ss": 0.0015064802402990907,
+      "F": 0.01390867009647643,
+      "p": 0.9067747159841213,
+      "shown": "0.91"
+     },
+     {
+      "term": "by",
+      "df": 1,
+      "ss": 0.15142529779123315,
+      "F": 1.398043236744228,
+      "p": 0.24480232139292682,
+      "shown": "0.24"
+     },
+     {
+      "term": "factor:by",
+      "df": 1,
+      "ss": 0.10962040963823139,
+      "F": 1.0120770739057705,
+      "p": 0.32112014833445224,
+      "shown": "0.32"
+     }
+    ],
+    "residualDf": 36,
+    "sigma": 0.32910836181921954,
+    "alpha": 0.05
+   },
+   "interaction": {
+    "term": "factor:by",
+    "F": 1.0120770739057705,
+    "df": [
+     1,
+     36
+    ],
+    "p": 0.32112014833445224,
+    "shown": "0.32",
+    "belowFloor": false,
+    "present": false
+   },
+   "effect": {
+    "kind": "ratio",
+    "level": 0.95,
+    "report": "main_effect",
+    "reason": "no_interaction",
+    "family": {
+     "adjustment": "holm",
+     "size": 1,
+     "rule": "each_against_control",
+     "control": "female"
+    },
+    "contrasts": [
+     {
+      "estimate": 0.987801141110066,
+      "simultaneous": "dunnett",
+      "critical": 2.0280940009804507,
+      "se": 0.10407320203555297,
+      "t": -0.11793502489274425,
+      "df": 36,
+      "p": 0.9067747159842021,
+      "shown": "0.91",
+      "belowFloor": false,
+      "pDunnett": 0.9067747159842013,
+      "pHolm": 0.9067747159842021,
+      "pHolmShown": "0.91",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "model_residuals",
+     "statistic": "W",
+     "value": 0.9571783335585153,
+     "p": 0.13402870733991684,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 40,
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_cell",
+     "statistic": "smallest_n",
+     "value": 10,
+     "outcome": "equal_cells",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "total": 40,
+    "byCell": [
+     10,
+     10,
+     10,
+     10
+    ]
+   },
+   "sensitivity": {
+    "id": "raw_scale",
+    "basis": "policy_9_2",
+    "result": {
+     "effect": {
+      "kind": "difference",
+      "level": 0.95,
+      "report": "main_effect",
+      "reason": "no_interaction"
+     },
+     "interaction": {
+      "term": "factor:by",
+      "F": 2.580197334256524,
+      "p": 0.11694547193075329,
+      "shown": "0.12",
+      "belowFloor": false,
+      "present": false
+     }
+    },
+    "sameClass": true
+   },
+   "units": {
+    "stated": true,
+    "n": 40,
+    "rows": 40
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "Age at death was analysed by two-way ANOVA with interaction on natural-log-transformed values (Type III sums of squares, sum-to-zero contrasts), with contrasts of the levels of each factor adjusted by Holm's correction (α = 0.05).",
+  "results": "There was no significant interaction between sex and diet (F(1, 36) = 1.0, P = 0.32). Across all diet groups, age at death did not differ significantly between the male and female groups (ratio of geometric means, male over female: 0.99, 95% CI 0.80 to 1.22; t(36) = −0.12, Holm-adjusted P = 0.91)."
+ },
+ "figure": {
+  "file": "logtwoway.svg",
+  "legend": "Age at death of flies by sex and diet (n = 10 flies per combination). Dots are single flies; brackets beside the dots: mean and 95% CI.",
+  "svgSha": "a053592c49e58e3601b54fe1c3c79724c442e982392495a3e8690579e0fa675d"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-seal-net-revoke"
+description = "Enables the seal_net_revoke command without any pre-configured scope."
+commands.allow = ["seal_net_revoke"]
+
+[[permission]]
+identifier = "deny-seal-net-revoke"
+description = "Denies the seal_net_revoke command without any pre-configured scope."
+commands.deny = ["seal_net_revoke"]

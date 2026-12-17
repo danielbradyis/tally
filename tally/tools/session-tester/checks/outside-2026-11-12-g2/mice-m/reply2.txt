@@ -1,0 +1,37 @@
+Choice: agree, diet was given per cage and the food is shared, so the cage is the unit (6 v 6) and ANCOVA of the cage-mean end weight on diet plus cage-mean start weight is the right test for a baseline-adjusted last reading; it is the cage-means form of the mixed model I chose in prompt 1 (a mouse-level mixed model with cage random intercept gives 1.99, close to 1.97).
+1. agree; cage means then ANCOVA; check.py: pandas groupby(holder).mean(), then statsmodels smf.ols('end ~ B + start') on the 12 cage means
+2. agree; 6 cages side A, 6 cages side B; pandas groupby(['holder','side']).size()
+3. agree; 6 and 6; count of cage means by side
+4. agree; 25.1329 and 26.8679; mean of cage-mean end weights by side
+5. agree; 24.97 and 24.3421; mean of cage-mean start weights by side
+6. agree; 0.366537; coefficient of start in smf.ols('y1 ~ B + y0', cage means).fit()
+7. agree; 1.96515; coefficient of B in the same fit
+8. agree; 0.796772 to 3.13354; fit.conf_int(alpha=0.05) row B
+9. agree; 3.80482; fit.tvalues['B']
+10. agree; 9; fit.df_resid (12 cages minus 3 parameters)
+11. agree; 0.00418625; fit.pvalues['B'] (two-sided t, 9 df)
+12. agree; same cage-means ANCOVA for blood glucose; smf.ols('g1 ~ B + g0', cage means)
+13. agree; 6 and 6; groupby size
+14. agree; 6 and 6; count of cage means
+15. agree; 10.2608 and 11.8171; mean of cage-mean end glucose by side
+16. agree; 9.94667 and 10.1913; mean of cage-mean start glucose by side
+17. agree; 0.911256; coefficient of g0
+18. agree; 1.33337; coefficient of B
+19. agree; 0.0532151 to 2.61353; conf_int row B
+20. agree; 2.35619; tvalues['B']
+21. agree; 9; df_resid
+22. agree; 0.0428679; pvalues['B']
+23. agree; 0.0428679; statsmodels multipletests([p], method='holm') (one test, so unchanged)
+Power: own simulation in power.py and power2.py (NumPy), 20,000 runs per figure with common random numbers (one seed for all figures), 100,000 runs for P2, P4, P6 at 0.9 and P8 at +4. Model: per mouse, start = 25 + cage effect + residual, end = 25 + effect on side B + the same cage effect + residual; cage variance 0.2 x SD^2, residual 0.8 x SD^2, start and end residuals correlated 0.5, values rounded to 2 dp, then cage means and the same ANCOVA (t on 9 df, two-sided, alpha 0.05). SD upper 80% limit checked: 1.89737 x sqrt(9 / chi2.ppf(0.2, 9)) = 2.45403 (factor 1.2934), agree.
+P1 agree; 81.0% (Tally 82.7%; allowance 3 x sqrt(1.19^2 + 0.28^2) = 3.7 points).
+P2 agree; 5.03% with 100,000 runs (Tally 5.9%); Tally's 5.9% is within 3 of its own SEs of 5% (0.9 < 2.1 points).
+P3 agree; 95.3% (Tally 95.5%).
+P4 agree, borderline; 99.49% with 5 x 100,000 runs (range 99.46 to 99.53) (Tally 100.0%). Under the prompt's literal rule Tally's SE at 100% is 0 and the allowance would be 0.07 points, which 0.5 points exceeds; with a non-degenerate SE (p = 0.995 for both, 1000 and 100,000 runs) the allowance is 0.67 points and it agrees. 1000 out of 1000 has probability about 0.6% if the true value is 99.5%, so either Tally's noise set was lucky (its figures all sit 0.2 to 1.7 points above mine, consistent with one shared lucky noise set) or its model differs slightly at small SD.
+P5 agree; 0.05: 78.2% (Tally 78.2%); 0.5: 92.8% (Tally 94.1%, allowance 2.3).
+P6 agree; 0.2: 65.7% (Tally 65.7%); 0.9: 99.96% (Tally 99.9%).
+P7 agree; 6 cages 81.0% (Tally 81.2%), 5 cages 70.0% (Tally 70.6%, allowance 1.7); conclusion "No, 6 is the smallest reaching 80%" agrees.
+P8 agree; +0.5: 10.9%; +1: 29.8%; +1.5: 57.4%; +2: 81.0%; +2.5: 94.0%; +3: 98.6%; +4: 99.92% (Tally 11.1, 30.8, 58.3, 82.7, 94.4, 98.9, 100.0; all within allowance).
+P9 agree; +1.97 by the same probit interpolation on my curve, about +1.96 by direct simulation at +1.85, +1.90, +1.95, +2.00 (20,000 runs each); Tally's +1.93 is correct arithmetic from its own P8 points (I get 1.931) and differs from mine by 0.04, within Monte Carlo error (about 0.03 units from 1000 runs).
+Largest difference found: results 1 to 23 none beyond rounding (all match to 6 significant figures); power: P1 and P8 at +2, 81.0% v 82.7% (1.7 points, within allowance); P4 99.5% v 100.0% is the only one outside the literal rule, because that rule gives a zero SE at 100%.
+Verdict: pass (with a note on P4, which fails only the letter of the tolerance rule because a share of 100% has a zero Wald SE; and notes on the prompt below)
+Notes on the prompt: (a) the data model does not say how the cage effect at the start relates to the cage effect at the end; I took one shared cage effect, which reproduces Tally's figures, whereas independent cage effects would give about 50% and correlation 0.5 about 60% at P1, so the prompt should state it. (b) The Cautions speak of several people measuring each mouse, more than one person preparing the diet, several lots on one side and different times of day, none of which is in the read-back (which says "the person measuring"); they look like tester defaults and should be marked as such or removed. (c) Prompt 1 and prompt 2 give different detectable-change lines (about 1.8 times the spread of cage averages, against about +1.93 g). (d) The tolerance rule needs a floor for shares of 0% or 100%.

@@ -1,0 +1,4884 @@
+{
+ "made_by": "test/make-jobj-fixtures.mjs",
+ "date": "2026-11-11",
+ "cases": [
+  {
+   "name": "logwelch",
+   "choice": {
+    "label": "row 2",
+    "id": "logwelch",
+    "log": true,
+    "slope": false,
+    "reps": null,
+    "period": false,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      8.3
+     ],
+     [
+      "S002",
+      "side A",
+      6.59
+     ],
+     [
+      "S003",
+      "side A",
+      7.21
+     ],
+     [
+      "S004",
+      "side A",
+      5.66
+     ],
+     [
+      "S005",
+      "side A",
+      4.94
+     ],
+     [
+      "S006",
+      "side A",
+      6.76
+     ],
+     [
+      "S007",
+      "side A",
+      4.25
+     ],
+     [
+      "S008",
+      "side A",
+      6.53
+     ],
+     [
+      "S009",
+      "side A",
+      7.82
+     ],
+     [
+      "S010",
+      "side A",
+      4.66
+     ],
+     [
+      "S011",
+      "side A",
+      6.66
+     ],
+     [
+      "S012",
+      "side B",
+      7.94
+     ],
+     [
+      "S013",
+      "side B",
+      8.24
+     ],
+     [
+      "S014",
+      "side B",
+      6.33
+     ],
+     [
+      "S015",
+      "side B",
+      6.17
+     ],
+     [
+      "S016",
+      "side B",
+      5.22
+     ],
+     [
+      "S017",
+      "side B",
+      5.82
+     ],
+     [
+      "S018",
+      "side B",
+      11.07
+     ],
+     [
+      "S019",
+      "side B",
+      4.47
+     ],
+     [
+      "S020",
+      "side B",
+      7.53
+     ],
+     [
+      "S021",
+      "side B",
+      4.68
+     ],
+     [
+      "S022",
+      "side B",
+      7.65
+     ],
+     [
+      "S023",
+      "side B",
+      10.01
+     ],
+     [
+      "S024",
+      "side B",
+      4.99
+     ]
+    ],
+    "seed": 900,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "On the log scale: the typical value 5 is the geometric mean, the SD of the natural-log values is 0.3, and each effect is a natural-log ratio."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's t test on log values",
+    "id": "logwelch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "scale",
+      "natural log of each value; a difference of logs, turned back (exp), is a ratio"
+     ],
+     [
+      "n by side",
+      {
+       "side A": 11,
+       "side B": 13
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 1.821294121959578,
+       "side B": 1.897635139608314
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 0.2155691977140278,
+       "side B": 0.2868569718901561
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      0.07634101764873602
+     ],
+     [
+      "95% interval",
+      [
+       -0.13686355232106437,
+       0.28954558761853644
+      ]
+     ],
+     [
+      "t",
+      0.7430925387542361
+     ],
+     [
+      "df (Welch)",
+      21.741655557378035
+     ],
+     [
+      "p",
+      0.4653800226992454
+     ],
+     [
+      "geometric mean by side",
+      {
+       "side A": 6.179850757830137,
+       "side B": 6.670101916249435
+      }
+     ],
+     [
+      "ratio of geometric means, side B to side A",
+      1.0793305821824466
+     ],
+     [
+      "95% interval of the ratio",
+      [
+       0.8720892125630927,
+       1.3358203367869528
+      ]
+     ],
+     [
+      "check on the values as they are, not the result (Statistics policy 9.2): difference in means, side B minus side A",
+      0.6250349650349651
+     ],
+     [
+      "check on the values as they are: p",
+      0.3746392149616865
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "logwelchanova",
+   "choice": {
+    "label": "row 9",
+    "id": "logwelchanova",
+    "log": true,
+    "slope": false,
+    "reps": null,
+    "period": false,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      4.33
+     ],
+     [
+      "S002",
+      "side A",
+      8.88
+     ],
+     [
+      "S003",
+      "side A",
+      5.18
+     ],
+     [
+      "S004",
+      "side A",
+      6.16
+     ],
+     [
+      "S005",
+      "side A",
+      3.22
+     ],
+     [
+      "S006",
+      "side A",
+      7.64
+     ],
+     [
+      "S007",
+      "side A",
+      6.67
+     ],
+     [
+      "S008",
+      "side A",
+      7.04
+     ],
+     [
+      "S009",
+      "side A",
+      3.97
+     ],
+     [
+      "S010",
+      "side B",
+      5.15
+     ],
+     [
+      "S011",
+      "side B",
+      4.51
+     ],
+     [
+      "S012",
+      "side B",
+      5.08
+     ],
+     [
+      "S013",
+      "side B",
+      8.68
+     ],
+     [
+      "S014",
+      "side B",
+      5.31
+     ],
+     [
+      "S015",
+      "side B",
+      5.51
+     ],
+     [
+      "S016",
+      "side B",
+      10.1
+     ],
+     [
+      "S017",
+      "side B",
+      5.1
+     ],
+     [
+      "S018",
+      "side B",
+      9.05
+     ],
+     [
+      "S019",
+      "side B",
+      7.03
+     ],
+     [
+      "S020",
+      "side C",
+      6.66
+     ],
+     [
+      "S021",
+      "side C",
+      7.12
+     ],
+     [
+      "S022",
+      "side C",
+      6.26
+     ],
+     [
+      "S023",
+      "side C",
+      6.05
+     ],
+     [
+      "S024",
+      "side C",
+      7.83
+     ],
+     [
+      "S025",
+      "side C",
+      6.44
+     ],
+     [
+      "S026",
+      "side C",
+      6.9
+     ],
+     [
+      "S027",
+      "side C",
+      6.53
+     ],
+     [
+      "S028",
+      "side C",
+      3.51
+     ]
+    ],
+    "seed": 901,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "On the log scale: the typical value 5 is the geometric mean, the SD of the natural-log values is 0.3, and each effect is a natural-log ratio."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's ANOVA on log values",
+    "id": "logwelchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "scale",
+      "natural log of each value; a difference of logs, turned back (exp), is a ratio"
+     ],
+     [
+      "n by side",
+      {
+       "side A": 9,
+       "side B": 10,
+       "side C": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 1.7270026689296252,
+       "side B": 1.8402510543983455,
+       "side C": 1.8308112344021379
+      }
+     ],
+     [
+      "F (Welch)",
+      0.3529255813651369
+     ],
+     [
+      "df",
+      [
+       2,
+       16.249150926967076
+      ]
+     ],
+     [
+      "p",
+      0.7078839122140222
+     ],
+     [
+      "geometric mean by side",
+      {
+       "side A": 5.623772313714211,
+       "side B": 6.298119233098131,
+       "side C": 6.2389458536602564
+      }
+     ],
+     [
+      "check on the values as they are: p",
+      0.7531065391757638
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "log-c38",
+   "choice": {
+    "label": "C38, then row 2",
+    "id": "logwelch",
+    "log": true,
+    "slope": false,
+    "reps": null,
+    "period": false,
+    "summary": "mean",
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      62.5
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      48.8
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      36.6
+     ],
+     [
+      "S004",
+      "side A",
+      "H02",
+      20.6
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      30.9
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      57.8
+     ],
+     [
+      "S007",
+      "side A",
+      "H03",
+      42.1
+     ],
+     [
+      "S008",
+      "side A",
+      "H03",
+      33.9
+     ],
+     [
+      "S009",
+      "side A",
+      "H03",
+      43.6
+     ],
+     [
+      "S010",
+      "side A",
+      "H04",
+      33.9
+     ],
+     [
+      "S011",
+      "side A",
+      "H04",
+      41.1
+     ],
+     [
+      "S012",
+      "side A",
+      "H04",
+      28.9
+     ],
+     [
+      "S013",
+      "side A",
+      "H05",
+      28.2
+     ],
+     [
+      "S014",
+      "side A",
+      "H05",
+      49.2
+     ],
+     [
+      "S015",
+      "side A",
+      "H05",
+      31.7
+     ],
+     [
+      "S016",
+      "side B",
+      "H06",
+      57.5
+     ],
+     [
+      "S017",
+      "side B",
+      "H06",
+      54.4
+     ],
+     [
+      "S018",
+      "side B",
+      "H06",
+      50.5
+     ],
+     [
+      "S019",
+      "side B",
+      "H07",
+      35.6
+     ],
+     [
+      "S020",
+      "side B",
+      "H07",
+      42.1
+     ],
+     [
+      "S021",
+      "side B",
+      "H07",
+      40.4
+     ],
+     [
+      "S022",
+      "side B",
+      "H08",
+      53.3
+     ],
+     [
+      "S023",
+      "side B",
+      "H08",
+      37.4
+     ],
+     [
+      "S024",
+      "side B",
+      "H08",
+      84.8
+     ],
+     [
+      "S025",
+      "side B",
+      "H09",
+      62.4
+     ],
+     [
+      "S026",
+      "side B",
+      "H09",
+      35.2
+     ],
+     [
+      "S027",
+      "side B",
+      "H09",
+      53.4
+     ],
+     [
+      "S028",
+      "side B",
+      "H10",
+      35.1
+     ],
+     [
+      "S029",
+      "side B",
+      "H10",
+      37.2
+     ],
+     [
+      "S030",
+      "side B",
+      "H10",
+      59.4
+     ]
+    ],
+    "seed": 902,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 1,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default).",
+     "On the log scale: the typical value 40 is the geometric mean, the SD of the natural-log values is 0.25, and each effect is a natural-log ratio."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Welch's t test on log values",
+    "id": "logwelch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "scale",
+      "natural log of each value; a difference of logs, turned back (exp), is a ratio"
+     ],
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 5,
+       "side B": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 3.631286537609908,
+       "side B": 3.863364960127679
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 0.15118978081334294,
+       "side B": 0.14875188928719116
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      0.232078422517771
+     ],
+     [
+      "95% interval",
+      [
+       0.01333691263630557,
+       0.45081993239923646
+      ]
+     ],
+     [
+      "t",
+      2.4467162910923927
+     ],
+     [
+      "df (Welch)",
+      7.997886836931608
+     ],
+     [
+      "p",
+      0.040149431493216
+     ],
+     [
+      "geometric mean by side",
+      {
+       "side A": 37.76136679825567,
+       "side B": 47.625339409383194
+      }
+     ],
+     [
+      "ratio of geometric means, side B to side A",
+      1.261218632890777
+     ],
+     [
+      "95% interval of the ratio",
+      [
+       1.013426245957425,
+       1.5695986227869076
+      ]
+     ],
+     [
+      "check on the values as they are, not the result (Statistics policy 9.2): difference in means, side B minus side A",
+      9.92666666666667
+     ],
+     [
+      "check on the values as they are: p",
+      0.05341786825884827
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "log-ancova",
+   "choice": {
+    "label": "C35",
+    "id": "ancova",
+    "log": true,
+    "slope": false,
+    "reps": null,
+    "period": false,
+    "summary": null,
+    "start": true,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "start",
+     "end"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      10.53,
+      14.99
+     ],
+     [
+      "S002",
+      "side A",
+      17.62,
+      15.08
+     ],
+     [
+      "S003",
+      "side A",
+      33.01,
+      26.06
+     ],
+     [
+      "S004",
+      "side A",
+      13.02,
+      16.26
+     ],
+     [
+      "S005",
+      "side A",
+      16.77,
+      18.6
+     ],
+     [
+      "S006",
+      "side A",
+      21.55,
+      18.62
+     ],
+     [
+      "S007",
+      "side A",
+      23.25,
+      23.21
+     ],
+     [
+      "S008",
+      "side A",
+      26.56,
+      17.06
+     ],
+     [
+      "S009",
+      "side A",
+      26.15,
+      16.59
+     ],
+     [
+      "S010",
+      "side A",
+      18.92,
+      19.94
+     ],
+     [
+      "S011",
+      "side A",
+      24,
+      19.81
+     ],
+     [
+      "S012",
+      "side A",
+      20.05,
+      22.11
+     ],
+     [
+      "S013",
+      "side B",
+      18.41,
+      28.17
+     ],
+     [
+      "S014",
+      "side B",
+      18.34,
+      20.51
+     ],
+     [
+      "S015",
+      "side B",
+      32.27,
+      36.3
+     ],
+     [
+      "S016",
+      "side B",
+      29.73,
+      32.74
+     ],
+     [
+      "S017",
+      "side B",
+      20.21,
+      28.73
+     ],
+     [
+      "S018",
+      "side B",
+      17.88,
+      27.84
+     ],
+     [
+      "S019",
+      "side B",
+      16.8,
+      18.23
+     ],
+     [
+      "S020",
+      "side B",
+      17.7,
+      19.99
+     ],
+     [
+      "S021",
+      "side B",
+      14.98,
+      22.42
+     ],
+     [
+      "S022",
+      "side B",
+      22.17,
+      24.94
+     ],
+     [
+      "S023",
+      "side B",
+      14.16,
+      29.14
+     ],
+     [
+      "S024",
+      "side B",
+      16.94,
+      22.21
+     ]
+    ],
+    "seed": 903,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "How closely the end reading of one follows its start reading: 0.6 (a default), within holders when there are holders.",
+     "On the log scale: the typical value 20 is the geometric mean, the SD of the natural-log values is 0.2, and each effect is a natural-log ratio."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Analysis of covariance (ANCOVA): the end value allowing for the start value, on log values",
+    "id": "ancova",
+    "assumptions": "Independent values; the end value depends on the start in a straight line with the same slope on each side; roughly bell-shaped, equally spread residuals; the start taken before anything was given.",
+    "lines": [
+     [
+      "scale",
+      "natural log of each value; a difference of logs, turned back (exp), is a ratio"
+     ],
+     [
+      "n by side",
+      {
+       "side A": 12,
+       "side B": 12
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 2.9318603908120413,
+       "side B": 3.2351152257846634
+      }
+     ],
+     [
+      "mean start by side",
+      {
+       "side A": 2.998549226380092,
+       "side B": 2.9632193092919876
+      }
+     ],
+     [
+      "common slope of end on start",
+      0.4152600501702299
+     ],
+     [
+      "adjusted difference in the end value, side B minus side A",
+      0.3179259381151384
+     ],
+     [
+      "95% interval",
+      [
+       0.18509313329752936,
+       0.4507587429327475
+      ]
+     ],
+     [
+      "t",
+      4.977408881865533
+     ],
+     [
+      "df",
+      21
+     ],
+     [
+      "p",
+      0.00006322290032200587
+     ],
+     [
+      "geometric mean by side",
+      {
+       "side A": 18.762503637157153,
+       "side B": 25.409299416638458
+      }
+     ],
+     [
+      "ratio (adjusted), side B to side A",
+      1.3742744761003913
+     ],
+     [
+      "95% interval of the ratio",
+      [
+       1.2033305050470793,
+       1.5695025828229245
+      ]
+     ],
+     [
+      "check on the values as they are, not the result (Statistics policy 9.2): adjusted difference in the end value, side B minus side A",
+      7.4074769989077325
+     ],
+     [
+      "check on the values as they are: p",
+      0.00004570454572870055
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "log-additive",
+   "choice": {
+    "label": "C32",
+    "id": "additive",
+    "log": true,
+    "slope": false,
+    "reps": null,
+    "period": false,
+    "summary": null,
+    "start": false,
+    "blocks": [
+     {
+      "col": "sex",
+      "label": "sex",
+      "sex": true
+     }
+    ]
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "sex",
+     "value"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "female",
+      20.65
+     ],
+     [
+      "S002",
+      "side A",
+      "male",
+      26.59
+     ],
+     [
+      "S003",
+      "side A",
+      "female",
+      16.62
+     ],
+     [
+      "S004",
+      "side A",
+      "male",
+      21.65
+     ],
+     [
+      "S005",
+      "side A",
+      "female",
+      19.33
+     ],
+     [
+      "S006",
+      "side A",
+      "male",
+      24.9
+     ],
+     [
+      "S007",
+      "side A",
+      "female",
+      19.74
+     ],
+     [
+      "S008",
+      "side A",
+      "male",
+      19.92
+     ],
+     [
+      "S009",
+      "side A",
+      "female",
+      15.35
+     ],
+     [
+      "S010",
+      "side A",
+      "male",
+      18.36
+     ],
+     [
+      "S011",
+      "side A",
+      "female",
+      26.43
+     ],
+     [
+      "S012",
+      "side A",
+      "male",
+      24.46
+     ],
+     [
+      "S013",
+      "side B",
+      "female",
+      21.57
+     ],
+     [
+      "S014",
+      "side B",
+      "male",
+      26.14
+     ],
+     [
+      "S015",
+      "side B",
+      "female",
+      23.72
+     ],
+     [
+      "S016",
+      "side B",
+      "male",
+      28.66
+     ],
+     [
+      "S017",
+      "side B",
+      "female",
+      17.98
+     ],
+     [
+      "S018",
+      "side B",
+      "male",
+      26.13
+     ],
+     [
+      "S019",
+      "side B",
+      "female",
+      18.44
+     ],
+     [
+      "S020",
+      "side B",
+      "male",
+      20.24
+     ],
+     [
+      "S021",
+      "side B",
+      "female",
+      25.19
+     ],
+     [
+      "S022",
+      "side B",
+      "male",
+      30.86
+     ],
+     [
+      "S023",
+      "side B",
+      "female",
+      24.05
+     ],
+     [
+      "S024",
+      "side B",
+      "male",
+      26.11
+     ]
+    ],
+    "seed": 904,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "On the log scale: the typical value 20 is the geometric mean, the SD of the natural-log values is 0.2, and each effect is a natural-log ratio."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "on log values, the additive model: the sides compared, allowing for sex (no interaction)",
+    "id": "additive",
+    "assumptions": "Independent values; the effect of what was given is the same at every level of what is allowed for (no interaction, and this is not tested); roughly bell-shaped, equally spread residuals.",
+    "lines": [
+     [
+      "scale",
+      "natural log of each value; a difference of logs, turned back (exp), is a ratio"
+     ],
+     [
+      "n by side",
+      {
+       "side A": 12,
+       "side B": 12
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 3.038132405790936,
+       "side B": 3.1691233044010616
+      }
+     ],
+     [
+      "n by sex",
+      {
+       "female": 12,
+       "male": 12
+      }
+     ],
+     [
+      "difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      0.1678842089706441
+     ],
+     [
+      "adjusted difference, side B minus side A",
+      0.13099089861012592
+     ],
+     [
+      "95% interval",
+      [
+       0.00155843319347454,
+       0.2604233640267773
+      ]
+     ],
+     [
+      "t",
+      2.10465346083018
+     ],
+     [
+      "df",
+      21
+     ],
+     [
+      "p",
+      0.04753965972149303
+     ],
+     [
+      "geometric mean by side",
+      {
+       "side A": 20.866237158986216,
+       "side B": 23.78662158615729
+      }
+     ],
+     [
+      "ratio (adjusted), side B to side A",
+      1.1399574060679833
+     ],
+     [
+      "95% interval of the ratio",
+      [
+       1.0015596481815612,
+       1.2974792764551086
+      ]
+     ],
+     [
+      "check on the values as they are, not the result (Statistics policy 9.2): difference between the levels of sex that the model allows for, male minus female (an estimate, not tested)",
+      3.745833333333334
+     ],
+     [
+      "check on the values as they are: p",
+      0.0455817433535593
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "reps",
+   "choice": {
+    "label": "row 1",
+    "id": "welch",
+    "log": false,
+    "slope": false,
+    "reps": {
+     "n": 3,
+     "min": 2
+    },
+    "period": false,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value r1",
+     "value r2",
+     "value r3"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      18.19,
+      18.58,
+      17.8
+     ],
+     [
+      "S002",
+      "side A",
+      18.6,
+      19.75,
+      20.01
+     ],
+     [
+      "S003",
+      "side A",
+      21.86,
+      21.44,
+      21.19
+     ],
+     [
+      "S004",
+      "side A",
+      18.98,
+      19.39,
+      21.62
+     ],
+     [
+      "S005",
+      "side A",
+      19.22,
+      18.37,
+      18.16
+     ],
+     [
+      "S006",
+      "side A",
+      17.4,
+      16.52,
+      17.5
+     ],
+     [
+      "S007",
+      "side A",
+      17.84,
+      18.24,
+      19
+     ],
+     [
+      "S008",
+      "side A",
+      23.07,
+      21.44,
+      21.34
+     ],
+     [
+      "S009",
+      "side A",
+      22.02,
+      23.44,
+      23.82
+     ],
+     [
+      "S010",
+      "side A",
+      20.8,
+      19.79,
+      18.85
+     ],
+     [
+      "S011",
+      "side A",
+      22.26,
+      19.71,
+      21.19
+     ],
+     [
+      "S012",
+      "side A",
+      19.69,
+      18.67,
+      18.59
+     ],
+     [
+      "S013",
+      "side B",
+      23.54,
+      24.07,
+      25.87
+     ],
+     [
+      "S014",
+      "side B",
+      20.4,
+      18.69,
+      19.6
+     ],
+     [
+      "S015",
+      "side B",
+      21.88,
+      22.89,
+      ""
+     ],
+     [
+      "S016",
+      "side B",
+      19.48,
+      18.74,
+      19.12
+     ],
+     [
+      "S017",
+      "side B",
+      21.84,
+      "",
+      21.22
+     ],
+     [
+      "S018",
+      "side B",
+      18.01,
+      17.71,
+      17.26
+     ],
+     [
+      "S019",
+      "side B",
+      20.43,
+      21.41,
+      20.79
+     ],
+     [
+      "S020",
+      "side B",
+      "",
+      "",
+      25.07
+     ],
+     [
+      "S021",
+      "side B",
+      21.63,
+      21.88,
+      22.3
+     ],
+     [
+      "S022",
+      "side B",
+      20.47,
+      20.38,
+      19.86
+     ],
+     [
+      "S023",
+      "side B",
+      22.31,
+      21.79,
+      24.38
+     ],
+     [
+      "S024",
+      "side B",
+      23.18,
+      23.36,
+      25.17
+     ]
+    ],
+    "seed": 905,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each reading is taken 3 times at one go (columns r1 to r3); 0.2 of the subject's own part of a reading is technical noise, new each time; each repeat fails (blank) with chance 0.05 (defaults)."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "repeat readings at one go: the mean of the valid ones within each subject, at least 2 of 3 needed; readings without enough",
+      [
+       1,
+       24
+      ]
+     ],
+     [
+      "subjects left out for want of a value",
+      1
+     ],
+     [
+      "n by side",
+      {
+       "side A": 12,
+       "side B": 11
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 19.842777777777776,
+       "side B": 21.320454545454545
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 1.7566409826961062,
+       "side B": 2.080704486854431
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      1.477676767676769
+     ],
+     [
+      "95% interval",
+      [
+       -0.20669799246323395,
+       3.162051527816772
+      ]
+     ],
+     [
+      "t",
+      1.8318118274014004
+     ],
+     [
+      "df (Welch)",
+      19.69353974965815
+     ],
+     [
+      "p",
+      0.08214882308225359
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "reps-log",
+   "choice": {
+    "label": "row 2",
+    "id": "logwelch",
+    "log": true,
+    "slope": false,
+    "reps": {
+     "n": 3,
+     "min": 3
+    },
+    "period": false,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "value r1",
+     "value r2",
+     "value r3"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      1.471,
+      1.507,
+      1.628
+     ],
+     [
+      "S002",
+      "side A",
+      "",
+      2.334,
+      2.756
+     ],
+     [
+      "S003",
+      "side A",
+      1.688,
+      1.491,
+      1.744
+     ],
+     [
+      "S004",
+      "side A",
+      1.463,
+      1.538,
+      1.613
+     ],
+     [
+      "S005",
+      "side A",
+      1.988,
+      1.622,
+      2.552
+     ],
+     [
+      "S006",
+      "side A",
+      1.716,
+      2.664,
+      1.971
+     ],
+     [
+      "S007",
+      "side A",
+      2.192,
+      2.965,
+      2.234
+     ],
+     [
+      "S008",
+      "side A",
+      1.903,
+      1.744,
+      1.844
+     ],
+     [
+      "S009",
+      "side A",
+      2.254,
+      "",
+      1.979
+     ],
+     [
+      "S010",
+      "side A",
+      2.067,
+      2.214,
+      2.644
+     ],
+     [
+      "S011",
+      "side A",
+      1.467,
+      1.407,
+      1.156
+     ],
+     [
+      "S012",
+      "side A",
+      1.499,
+      1.983,
+      2.345
+     ],
+     [
+      "S013",
+      "side B",
+      2.918,
+      3.093,
+      ""
+     ],
+     [
+      "S014",
+      "side B",
+      2.28,
+      "",
+      3.039
+     ],
+     [
+      "S015",
+      "side B",
+      3.831,
+      2.857,
+      ""
+     ],
+     [
+      "S016",
+      "side B",
+      "",
+      2.753,
+      2.294
+     ],
+     [
+      "S017",
+      "side B",
+      "",
+      2.207,
+      2.157
+     ],
+     [
+      "S018",
+      "side B",
+      1.856,
+      "",
+      2.586
+     ],
+     [
+      "S019",
+      "side B",
+      1.989,
+      "",
+      2.418
+     ],
+     [
+      "S020",
+      "side B",
+      2.068,
+      2.339,
+      1.873
+     ],
+     [
+      "S021",
+      "side B",
+      3.005,
+      3.345,
+      2.953
+     ],
+     [
+      "S022",
+      "side B",
+      2.607,
+      2.695,
+      2.65
+     ],
+     [
+      "S023",
+      "side B",
+      2.872,
+      2.817,
+      2.985
+     ],
+     [
+      "S024",
+      "side B",
+      1.78,
+      1.617,
+      1.424
+     ]
+    ],
+    "seed": 906,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 3,
+    "notes": [
+     "On the log scale: the typical value 2 is the geometric mean, the SD of the natural-log values is 0.25, and each effect is a natural-log ratio.",
+     "Each reading is taken 3 times at one go (columns r1 to r3); 0.3 of the subject's own part of a reading is technical noise, new each time; each repeat fails (blank) with chance 0.1 (defaults)."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Welch's t test on log values",
+    "id": "logwelch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "repeat readings at one go: the geometric mean of the valid ones within each subject, at least 3 of 3 needed; readings without enough",
+      [
+       9,
+       24
+      ]
+     ],
+     [
+      "scale",
+      "natural log of each value; a difference of logs, turned back (exp), is a ratio"
+     ],
+     [
+      "subjects left out for want of a value",
+      9
+     ],
+     [
+      "n by side",
+      {
+       "side A": 10,
+       "side B": 5
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 0.6049751695356382,
+       "side B": 0.8742338237442204
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 0.19292190901193043,
+       "side B": 0.27081959876478706
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      0.2692586542085822
+     ],
+     [
+      "95% interval",
+      [
+       -0.06109687501222216,
+       0.5996141834293865
+      ]
+     ],
+     [
+      "t",
+      1.9855117510659748
+     ],
+     [
+      "df (Welch)",
+      6.112466161624674
+     ],
+     [
+      "p",
+      0.0934212047732002
+     ],
+     [
+      "geometric mean by side",
+      {
+       "side A": 1.8312067386075894,
+       "side B": 2.397038036597647
+      }
+     ],
+     [
+      "ratio of geometric means, side B to side A",
+      1.3089936739858783
+     ],
+     [
+      "95% interval of the ratio",
+      [
+       0.9407321019277189,
+       1.821415932361477
+      ]
+     ],
+     [
+      "check on the values as they are, not the result (Statistics policy 9.2): difference in means, side B minus side A",
+      0.5913333333333333
+     ],
+     [
+      "check on the values as they are: p",
+      0.09794223689064932
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "reps-c38",
+   "choice": {
+    "label": "C38, then row 1",
+    "id": "welch",
+    "log": false,
+    "slope": false,
+    "reps": {
+     "n": 2,
+     "min": 1
+    },
+    "period": false,
+    "summary": "mean",
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "value r1",
+     "value r2"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      21.93,
+      ""
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      21.7,
+      19.95
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      18.32,
+      17.9
+     ],
+     [
+      "S004",
+      "side A",
+      "H02",
+      19.65,
+      18.73
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      21.04,
+      20.15
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      17.2,
+      19.17
+     ],
+     [
+      "S007",
+      "side A",
+      "H03",
+      18.36,
+      19.26
+     ],
+     [
+      "S008",
+      "side A",
+      "H03",
+      20.31,
+      20.86
+     ],
+     [
+      "S009",
+      "side A",
+      "H03",
+      20.96,
+      20.65
+     ],
+     [
+      "S010",
+      "side A",
+      "H04",
+      20.36,
+      19.55
+     ],
+     [
+      "S011",
+      "side A",
+      "H04",
+      19.17,
+      17.84
+     ],
+     [
+      "S012",
+      "side A",
+      "H04",
+      19.07,
+      19.11
+     ],
+     [
+      "S013",
+      "side B",
+      "H05",
+      22.59,
+      23.53
+     ],
+     [
+      "S014",
+      "side B",
+      "H05",
+      21,
+      21.89
+     ],
+     [
+      "S015",
+      "side B",
+      "H05",
+      24.19,
+      22.86
+     ],
+     [
+      "S016",
+      "side B",
+      "H06",
+      "",
+      23.49
+     ],
+     [
+      "S017",
+      "side B",
+      "H06",
+      21.43,
+      22.96
+     ],
+     [
+      "S018",
+      "side B",
+      "H06",
+      "",
+      23.16
+     ],
+     [
+      "S019",
+      "side B",
+      "H07",
+      "",
+      25.02
+     ],
+     [
+      "S020",
+      "side B",
+      "H07",
+      18.76,
+      17.36
+     ],
+     [
+      "S021",
+      "side B",
+      "H07",
+      20.31,
+      19.92
+     ],
+     [
+      "S022",
+      "side B",
+      "H08",
+      21.16,
+      21.49
+     ],
+     [
+      "S023",
+      "side B",
+      "H08",
+      21.82,
+      21.81
+     ],
+     [
+      "S024",
+      "side B",
+      "H08",
+      21.33,
+      22.3
+     ]
+    ],
+    "seed": 907,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default).",
+     "Each reading is taken 2 times at one go (columns r1 to r2); 0.2 of the subject's own part of a reading is technical noise, new each time; each repeat fails (blank) with chance 0.1 (defaults)."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "One value per cage, then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "repeat readings at one go: the mean of the valid ones within each subject, at least 1 of 2 needed; readings without enough",
+      [
+       0,
+       24
+      ]
+     ],
+     [
+      "subjects left out for want of a value",
+      0
+     ],
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 4,
+       "side B": 4
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 4,
+       "side B": 4
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 19.715416666666666,
+       "side B": 22.085416666666667
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 0.5441972936761487,
+       "side B": 0.8800740446542407
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      2.370000000000001
+     ],
+     [
+      "95% interval",
+      [
+       1.0401851376056064,
+       3.699814862394396
+      ]
+     ],
+     [
+      "t",
+      4.580873405091159
+     ],
+     [
+      "df (Welch)",
+      5.00154340140307
+     ],
+     [
+      "p",
+      0.005938226165880518
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "slope",
+   "choice": {
+    "label": "C40, then row 1",
+    "id": "welch",
+    "log": false,
+    "slope": true,
+    "reps": null,
+    "period": false,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "day 0",
+     "day 7",
+     "day 14",
+     "day 21"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      23.68,
+      21.5,
+      23.28,
+      21.47
+     ],
+     [
+      "S002",
+      "side A",
+      21.65,
+      20.06,
+      20.12,
+      22.02
+     ],
+     [
+      "S003",
+      "side A",
+      21.29,
+      20.73,
+      19.09,
+      19.06
+     ],
+     [
+      "S004",
+      "side A",
+      19.2,
+      17.62,
+      15.49,
+      17.49
+     ],
+     [
+      "S005",
+      "side A",
+      18.63,
+      19.08,
+      19.96,
+      19.97
+     ],
+     [
+      "S006",
+      "side A",
+      17.73,
+      18.09,
+      17.36,
+      18.8
+     ],
+     [
+      "S007",
+      "side A",
+      20.95,
+      20.01,
+      20.33,
+      17.81
+     ],
+     [
+      "S008",
+      "side A",
+      19.49,
+      20.2,
+      18.71,
+      19.57
+     ],
+     [
+      "S009",
+      "side A",
+      21.42,
+      21.74,
+      18.26,
+      20.55
+     ],
+     [
+      "S010",
+      "side B",
+      19.74,
+      19.14,
+      20.64,
+      22.11
+     ],
+     [
+      "S011",
+      "side B",
+      18.08,
+      16.86,
+      18.78,
+      20.11
+     ],
+     [
+      "S012",
+      "side B",
+      20.03,
+      19.62,
+      21.51,
+      20.3
+     ],
+     [
+      "S013",
+      "side B",
+      19.63,
+      22.78,
+      21.61,
+      22.86
+     ],
+     [
+      "S014",
+      "side B",
+      19.24,
+      22.4,
+      23.51,
+      23.47
+     ],
+     [
+      "S015",
+      "side B",
+      18.59,
+      21.9,
+      21.23,
+      21.67
+     ],
+     [
+      "S016",
+      "side B",
+      19.61,
+      18.16,
+      18.52,
+      21.8
+     ],
+     [
+      "S017",
+      "side B",
+      21.77,
+      21.79,
+      21.89,
+      22.62
+     ],
+     [
+      "S018",
+      "side B",
+      17.32,
+      19.36,
+      19.15,
+      19.55
+     ],
+     [
+      "S019",
+      "side B",
+      20.5,
+      23.06,
+      24.04,
+      23.24
+     ]
+    ],
+    "seed": 908,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Readings at 0, 7, 14, 21 days; the effect is a difference in the rate of change per day. At the last reading the spread splits into the level of each (0.5), its own rate (0.25) and the rest (0.25) (defaults)."
+    ],
+    "times": [
+     {
+      "col": "day 0",
+      "t": 0
+     },
+     {
+      "col": "day 7",
+      "t": 7
+     },
+     {
+      "col": "day 14",
+      "t": 14
+     },
+     {
+      "col": "day 21",
+      "t": 21
+     }
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One rate per mouse (the slope of its readings over time), then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one rate per subject: the least-squares slope of its readings on time, at times",
+      [
+       0,
+       7,
+       14,
+       21
+      ]
+     ],
+     [
+      "subjects left out for want of a value",
+      0
+     ],
+     [
+      "n by side",
+      {
+       "side A": 9,
+       "side B": 10
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": -0.04496825396825396,
+       "side B": 0.10781428571428575
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 0.0730935163439226,
+       "side B": 0.04620844275027991
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      0.15278253968253971
+     ],
+     [
+      "95% interval",
+      [
+       0.09152981310947889,
+       0.21403526625560054
+      ]
+     ],
+     [
+      "t",
+      5.37769654081772
+     ],
+     [
+      "df (Welch)",
+      13.264594553898085
+     ],
+     [
+      "p",
+      0.00011739970109115503
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "slope-log",
+   "choice": {
+    "label": "C40, then row 1",
+    "id": "welch",
+    "log": true,
+    "slope": true,
+    "reps": null,
+    "period": false,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "day 0",
+     "day 7",
+     "day 14",
+     "day 21"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      18.09,
+      21.73,
+      20.15,
+      24.07
+     ],
+     [
+      "S002",
+      "side A",
+      16.17,
+      16.83,
+      12.17,
+      12.67
+     ],
+     [
+      "S003",
+      "side A",
+      13.27,
+      18.69,
+      15.01,
+      14.52
+     ],
+     [
+      "S004",
+      "side A",
+      20.64,
+      21.48,
+      21.61,
+      25.29
+     ],
+     [
+      "S005",
+      "side A",
+      25.57,
+      23.67,
+      21.18,
+      24.21
+     ],
+     [
+      "S006",
+      "side A",
+      19.46,
+      22.47,
+      21.62,
+      22.86
+     ],
+     [
+      "S007",
+      "side A",
+      17.76,
+      21.26,
+      19.58,
+      19.31
+     ],
+     [
+      "S008",
+      "side A",
+      14.93,
+      12.46,
+      11.63,
+      13.27
+     ],
+     [
+      "S009",
+      "side A",
+      18.32,
+      22.23,
+      21.42,
+      24.01
+     ],
+     [
+      "S010",
+      "side B",
+      18.74,
+      21.57,
+      22.73,
+      28.16
+     ],
+     [
+      "S011",
+      "side B",
+      19.96,
+      17.44,
+      22.3,
+      22.39
+     ],
+     [
+      "S012",
+      "side B",
+      20.34,
+      25.56,
+      28.65,
+      24.18
+     ],
+     [
+      "S013",
+      "side B",
+      21.31,
+      24.83,
+      24.72,
+      30.54
+     ],
+     [
+      "S014",
+      "side B",
+      25.04,
+      19.58,
+      22.42,
+      27.24
+     ],
+     [
+      "S015",
+      "side B",
+      26.66,
+      19.88,
+      22.71,
+      19.84
+     ],
+     [
+      "S016",
+      "side B",
+      23.89,
+      25.85,
+      22.87,
+      25.75
+     ],
+     [
+      "S017",
+      "side B",
+      18.32,
+      20.02,
+      23.52,
+      27.26
+     ],
+     [
+      "S018",
+      "side B",
+      28.17,
+      26.25,
+      29.4,
+      32.28
+     ]
+    ],
+    "seed": 909,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Readings at 0, 7, 14, 21 days; the effect is a difference in the rate of change of the log values per day. At the last reading the spread splits into the level of each (0.5), its own rate (0.25) and the rest (0.25) (defaults).",
+     "On the log scale: the typical value 20 is the geometric mean, the SD of the natural-log values is 0.2, and each effect is a natural-log ratio."
+    ],
+    "times": [
+     {
+      "col": "day 0",
+      "t": 0
+     },
+     {
+      "col": "day 7",
+      "t": 7
+     },
+     {
+      "col": "day 14",
+      "t": 14
+     },
+     {
+      "col": "day 21",
+      "t": 21
+     }
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One rate per mouse (the slope of its log readings over time), then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "one rate per subject: the least-squares slope of its natural-log readings on time, at times",
+      [
+       0,
+       7,
+       14,
+       21
+      ]
+     ],
+     [
+      "subjects left out for want of a value",
+      0
+     ],
+     [
+      "n by side",
+      {
+       "side A": 9,
+       "side B": 9
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 0.0017168719167253955,
+       "side B": 0.008230439647429344
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 0.008830705037669547,
+       "side B": 0.009277255063141272
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      0.006513567730703948
+     ],
+     [
+      "95% interval",
+      [
+       -0.002538911034026885,
+       0.015566046495434782
+      ]
+     ],
+     [
+      "t",
+      1.5256455340126462
+     ],
+     [
+      "df (Welch)",
+      15.961220767023626
+     ],
+     [
+      "p",
+      0.14666802581888128
+     ],
+     [
+      "rate as a percentage change per unit of time, by side",
+      {
+       "side A": 0.17183465851327018,
+       "side B": 0.8264402829187611
+      }
+     ],
+     [
+      "growth per unit of time, side B relative to side A (exp of the difference in log rates: 1.02 is 2% faster growth per unit of time)",
+      1.0065348271461438
+     ],
+     [
+      "95% interval of the ratio",
+      [
+       0.9974643092746569,
+       1.0156878284645994
+      ]
+     ],
+     [
+      "check on the values as they are, not the result (Statistics policy 9.2): difference in means, side B minus side A",
+      0.14669841269841274
+     ],
+     [
+      "check on the values as they are: p",
+      0.12484414746363356
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "slope-c38-reps",
+   "choice": {
+    "label": "C40, C38, then row 1",
+    "id": "welch",
+    "log": false,
+    "slope": true,
+    "reps": {
+     "n": 2,
+     "min": 1
+    },
+    "period": false,
+    "summary": "mean",
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "holder",
+     "week 0 r1",
+     "week 0 r2",
+     "week 1 r1",
+     "week 1 r2",
+     "week 2 r1",
+     "week 2 r2",
+     "week 3 r1",
+     "week 3 r2",
+     "week 4 r1",
+     "week 4 r2"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      "H01",
+      17.52,
+      17.87,
+      20.98,
+      19.8,
+      "",
+      20.14,
+      19.76,
+      19.18,
+      21.57,
+      21.39
+     ],
+     [
+      "S002",
+      "side A",
+      "H01",
+      21.57,
+      21.67,
+      21.78,
+      21.79,
+      21.97,
+      20.86,
+      20.24,
+      21.53,
+      21.56,
+      20.36
+     ],
+     [
+      "S003",
+      "side A",
+      "H01",
+      20.78,
+      21.54,
+      20.87,
+      20.37,
+      23.69,
+      23.43,
+      24.7,
+      24.69,
+      22.52,
+      22.5
+     ],
+     [
+      "S004",
+      "side A",
+      "H02",
+      "",
+      21.68,
+      21.58,
+      "",
+      20.2,
+      21.07,
+      21.32,
+      21.16,
+      20.45,
+      20.39
+     ],
+     [
+      "S005",
+      "side A",
+      "H02",
+      18.09,
+      19.37,
+      20.47,
+      19.91,
+      19.26,
+      19.26,
+      19.78,
+      19.65,
+      19.7,
+      20.33
+     ],
+     [
+      "S006",
+      "side A",
+      "H02",
+      21.81,
+      21.49,
+      22.9,
+      24.03,
+      "",
+      20.66,
+      21.74,
+      21.11,
+      22.73,
+      23.33
+     ],
+     [
+      "S007",
+      "side A",
+      "H03",
+      18.54,
+      18.91,
+      18.37,
+      17.36,
+      18.47,
+      19.28,
+      "",
+      19.08,
+      18.93,
+      19.17
+     ],
+     [
+      "S008",
+      "side A",
+      "H03",
+      "",
+      21.48,
+      21.43,
+      21.41,
+      23.03,
+      23.44,
+      22.73,
+      22.64,
+      21.16,
+      21.67
+     ],
+     [
+      "S009",
+      "side A",
+      "H03",
+      17.15,
+      16.32,
+      17.97,
+      18.44,
+      18.68,
+      18.26,
+      19.57,
+      20.91,
+      18.16,
+      18.76
+     ],
+     [
+      "S010",
+      "side A",
+      "H04",
+      18.94,
+      18.31,
+      20.07,
+      20.24,
+      19.4,
+      19.5,
+      "",
+      19.52,
+      18.81,
+      18.14
+     ],
+     [
+      "S011",
+      "side A",
+      "H04",
+      16.77,
+      16.81,
+      16.44,
+      "",
+      16.92,
+      16.7,
+      17.19,
+      16.48,
+      "",
+      17.43
+     ],
+     [
+      "S012",
+      "side A",
+      "H04",
+      18.43,
+      19.1,
+      18.99,
+      18.89,
+      "",
+      19.21,
+      18.59,
+      18.81,
+      16.83,
+      17.26
+     ],
+     [
+      "S013",
+      "side B",
+      "H05",
+      21.44,
+      21.98,
+      21.24,
+      20.81,
+      21.09,
+      21.19,
+      23.12,
+      22.8,
+      23.55,
+      23.1
+     ],
+     [
+      "S014",
+      "side B",
+      "H05",
+      "",
+      18.99,
+      21.74,
+      21.66,
+      22.72,
+      22.04,
+      21.17,
+      20.94,
+      23.49,
+      23.82
+     ],
+     [
+      "S015",
+      "side B",
+      "H05",
+      20.34,
+      20.63,
+      21.01,
+      21.8,
+      22.74,
+      23.05,
+      22.7,
+      "",
+      22.46,
+      22.65
+     ],
+     [
+      "S016",
+      "side B",
+      "H06",
+      "",
+      20.12,
+      20,
+      19.84,
+      17.27,
+      16.63,
+      18.12,
+      19.56,
+      19.5,
+      19.41
+     ],
+     [
+      "S017",
+      "side B",
+      "H06",
+      17.61,
+      "",
+      "",
+      18.53,
+      17.27,
+      17.49,
+      17.64,
+      18.3,
+      16.3,
+      16.57
+     ],
+     [
+      "S018",
+      "side B",
+      "H06",
+      18.96,
+      19.29,
+      16.6,
+      16.36,
+      19.3,
+      19.71,
+      20.11,
+      20.58,
+      "",
+      20.22
+     ],
+     [
+      "S019",
+      "side B",
+      "H07",
+      18.74,
+      19.67,
+      19.81,
+      "",
+      18.94,
+      20.45,
+      20.95,
+      21.09,
+      19.84,
+      19.78
+     ],
+     [
+      "S020",
+      "side B",
+      "H07",
+      19.52,
+      18.86,
+      21.45,
+      20.24,
+      21.45,
+      21.18,
+      19.24,
+      19.13,
+      22.65,
+      22.43
+     ],
+     [
+      "S021",
+      "side B",
+      "H07",
+      18.69,
+      18.49,
+      18.57,
+      "",
+      20.03,
+      19.68,
+      20.77,
+      21.07,
+      20.35,
+      ""
+     ],
+     [
+      "S022",
+      "side B",
+      "H08",
+      19.62,
+      18.92,
+      19.91,
+      19.64,
+      18.78,
+      19.29,
+      "",
+      20.53,
+      20.97,
+      21.21
+     ],
+     [
+      "S023",
+      "side B",
+      "H08",
+      20.69,
+      21.04,
+      19.1,
+      19.15,
+      20.28,
+      20.93,
+      22.24,
+      22.25,
+      22.61,
+      22.83
+     ],
+     [
+      "S024",
+      "side B",
+      "H08",
+      18.87,
+      18.16,
+      17.2,
+      17.54,
+      "",
+      19.36,
+      21.56,
+      "",
+      22.11,
+      22.18
+     ]
+    ],
+    "seed": 910,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Share of the variation that lies between holders: 0.2 (a default).",
+     "Readings at 0, 1, 2, 3, 4 weeks; the effect is a difference in the rate of change per week. At the last reading the spread splits into the level of each (0.5), its own rate (0.25) and the rest (0.25) (defaults).",
+     "Each reading is taken 2 times at one go (columns r1 to r2); 0.2 of the subject's own part of a reading is technical noise, new each time; each repeat fails (blank) with chance 0.1 (defaults)."
+    ],
+    "times": [
+     {
+      "col": "week 0",
+      "t": 0
+     },
+     {
+      "col": "week 1",
+      "t": 1
+     },
+     {
+      "col": "week 2",
+      "t": 2
+     },
+     {
+      "col": "week 3",
+      "t": 3
+     },
+     {
+      "col": "week 4",
+      "t": 4
+     }
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One rate per mouse (the slope of its readings over time), then one value per cage, then Welch's t test",
+    "id": "welch",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the two sides need not be equally spread.",
+    "lines": [
+     [
+      "repeat readings at one go: the mean of the valid ones within each subject, at least 1 of 2 needed; readings without enough",
+      [
+       0,
+       120
+      ]
+     ],
+     [
+      "one rate per subject: the least-squares slope of its readings on time, at times",
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     [
+      "subjects left out for want of a value",
+      0
+     ],
+     [
+      "one value per holder (mean), number of holders by side",
+      {
+       "side A": 4,
+       "side B": 4
+      }
+     ],
+     [
+      "n by side",
+      {
+       "side A": 4,
+       "side B": 4
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": 0.1392083333333334,
+       "side B": 0.46687500000000004
+      }
+     ],
+     [
+      "SD by side",
+      {
+       "side A": 0.22478682802948097,
+       "side B": 0.3217980841217742
+      }
+     ],
+     [
+      "difference in means, side B minus side A",
+      0.32766666666666666
+     ],
+     [
+      "95% interval",
+      [
+       -0.16671095241799155,
+       0.8220442857513248
+      ]
+     ],
+     [
+      "t",
+      1.669493451212711
+     ],
+     [
+      "df (Welch)",
+      5.364679119845296
+     ],
+     [
+      "p",
+      0.1518977402358214
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "slope-3",
+   "choice": {
+    "label": "C40, then row 8",
+    "id": "welchanova",
+    "log": false,
+    "slope": true,
+    "reps": null,
+    "period": false,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B",
+    "side C"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "side",
+     "day 0",
+     "day 7",
+     "day 14",
+     "day 21"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side A",
+      20.5,
+      20.01,
+      19.7,
+      17.01
+     ],
+     [
+      "S002",
+      "side A",
+      20.09,
+      21.9,
+      21.43,
+      20.77
+     ],
+     [
+      "S003",
+      "side A",
+      21.17,
+      21.38,
+      19.62,
+      21.38
+     ],
+     [
+      "S004",
+      "side A",
+      20.53,
+      21.16,
+      21.63,
+      22.34
+     ],
+     [
+      "S005",
+      "side A",
+      19.71,
+      18.01,
+      18.3,
+      16.81
+     ],
+     [
+      "S006",
+      "side A",
+      22.47,
+      22.94,
+      21.34,
+      19.44
+     ],
+     [
+      "S007",
+      "side A",
+      20.31,
+      21.54,
+      22.62,
+      22.34
+     ],
+     [
+      "S008",
+      "side A",
+      20.97,
+      21.91,
+      21.61,
+      19.04
+     ],
+     [
+      "S009",
+      "side B",
+      18.45,
+      19.82,
+      19.6,
+      17.47
+     ],
+     [
+      "S010",
+      "side B",
+      21.64,
+      23.03,
+      22.21,
+      20.79
+     ],
+     [
+      "S011",
+      "side B",
+      18.82,
+      17.93,
+      18.17,
+      19.02
+     ],
+     [
+      "S012",
+      "side B",
+      20.52,
+      21.72,
+      22.64,
+      22.37
+     ],
+     [
+      "S013",
+      "side B",
+      17.18,
+      15.97,
+      18.54,
+      18.4
+     ],
+     [
+      "S014",
+      "side B",
+      20.17,
+      20.52,
+      21.32,
+      21.36
+     ],
+     [
+      "S015",
+      "side B",
+      23.06,
+      21.59,
+      22.31,
+      24.49
+     ],
+     [
+      "S016",
+      "side B",
+      22.29,
+      21.75,
+      21.45,
+      23.04
+     ],
+     [
+      "S017",
+      "side C",
+      19.71,
+      20.23,
+      23.15,
+      20.65
+     ],
+     [
+      "S018",
+      "side C",
+      21.55,
+      20.09,
+      21.62,
+      23.2
+     ],
+     [
+      "S019",
+      "side C",
+      17.19,
+      19.52,
+      20.09,
+      19.23
+     ],
+     [
+      "S020",
+      "side C",
+      22.14,
+      25.18,
+      24.56,
+      25.35
+     ],
+     [
+      "S021",
+      "side C",
+      20.64,
+      20.12,
+      21.42,
+      22.06
+     ],
+     [
+      "S022",
+      "side C",
+      20.98,
+      22.71,
+      22,
+      21.23
+     ],
+     [
+      "S023",
+      "side C",
+      17.13,
+      18.7,
+      19.28,
+      19.88
+     ],
+     [
+      "S024",
+      "side C",
+      20.25,
+      19.25,
+      20.58,
+      23.04
+     ]
+    ],
+    "seed": 911,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Readings at 0, 7, 14, 21 days; the effect is a difference in the rate of change per day. At the last reading the spread splits into the level of each (0.5), its own rate (0.25) and the rest (0.25) (defaults)."
+    ],
+    "times": [
+     {
+      "col": "day 0",
+      "t": 0
+     },
+     {
+      "col": "day 7",
+      "t": 7
+     },
+     {
+      "col": "day 14",
+      "t": 14
+     },
+     {
+      "col": "day 21",
+      "t": 21
+     }
+    ]
+   },
+   "tally": {
+    "ok": true,
+    "test": "One rate per mouse (the slope of its readings over time), then Welch's one-way ANOVA",
+    "id": "welchanova",
+    "assumptions": "Independent values; each side roughly bell-shaped, or large enough; the sides need not be equally spread.",
+    "lines": [
+     [
+      "one rate per subject: the least-squares slope of its readings on time, at times",
+      [
+       0,
+       7,
+       14,
+       21
+      ]
+     ],
+     [
+      "subjects left out for want of a value",
+      0
+     ],
+     [
+      "n by side",
+      {
+       "side A": 8,
+       "side B": 8,
+       "side C": 8
+      }
+     ],
+     [
+      "mean by side",
+      {
+       "side A": -0.04010714285714286,
+       "side B": 0.032749999999999974,
+       "side C": 0.09294642857142854
+      }
+     ],
+     [
+      "F (Welch)",
+      6.642951914260364
+     ],
+     [
+      "df",
+      [
+       2,
+       12.962641642706384
+      ]
+     ],
+     [
+      "p",
+      0.010328738686109635
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "xover",
+   "choice": {
+    "label": "row 5 with the period as a term",
+    "id": "xover",
+    "log": false,
+    "slope": false,
+    "reps": null,
+    "period": true,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      48.57,
+      56.94
+     ],
+     [
+      "S002",
+      "side A",
+      54.41,
+      47.09
+     ],
+     [
+      "S003",
+      "side B",
+      53.81,
+      51.29
+     ],
+     [
+      "S004",
+      "side A",
+      52.13,
+      47.55
+     ],
+     [
+      "S005",
+      "side B",
+      46.93,
+      54.17
+     ],
+     [
+      "S006",
+      "side A",
+      44.64,
+      42.12
+     ],
+     [
+      "S007",
+      "side B",
+      53.93,
+      50.25
+     ],
+     [
+      "S008",
+      "side A",
+      51.39,
+      50.39
+     ],
+     [
+      "S009",
+      "side B",
+      49.78,
+      44.76
+     ],
+     [
+      "S010",
+      "side A",
+      64.85,
+      52.09
+     ],
+     [
+      "S011",
+      "side B",
+      59.48,
+      41.7
+     ],
+     [
+      "S012",
+      "side A",
+      59.87,
+      49.91
+     ],
+     [
+      "S013",
+      "side B",
+      48.01,
+      40.3
+     ],
+     [
+      "S014",
+      "side A",
+      63.29,
+      53.08
+     ]
+    ],
+    "seed": 912,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.6 (a default).",
+     "The second reading of each is 0.5 SDs higher than the first would be (a simulated period effect)."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Crossover analysis with the period as a term (two-sample t test on the period differences, Hills and Armitage 1979)",
+    "id": "xover",
+    "assumptions": "Each one had both, in an order drawn at random; no carry-over (the effect of what came first is gone before the second reading: assumed, not tested); the period differences roughly bell-shaped with the same spread in both orders.",
+    "lines": [
+     [
+      "subjects by order (side B first, side A first)",
+      [
+       7,
+       7
+      ]
+     ],
+     [
+      "mean period difference (first minus second) by order",
+      [
+       3.0142857142857142,
+       -6.907142857142857
+      ]
+     ],
+     [
+      "difference, side B minus side A, allowing for the period",
+      4.960714285714285
+     ],
+     [
+      "95% interval",
+      [
+       0.8646437311804558,
+       9.056784840248115
+      ]
+     ],
+     [
+      "t",
+      2.638740662819926
+     ],
+     [
+      "df",
+      12
+     ],
+     [
+      "p",
+      0.02162396932374011
+     ],
+     [
+      "period: second minus first reading (an estimate, not tested)",
+      1.9464285714285712
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "xover-odd",
+   "choice": {
+    "label": "row 5 with the period as a term",
+    "id": "xover",
+    "log": false,
+    "slope": false,
+    "reps": null,
+    "period": true,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      45.81,
+      55.32
+     ],
+     [
+      "S002",
+      "side A",
+      59.02,
+      49.76
+     ],
+     [
+      "S003",
+      "side B",
+      52.37,
+      60.34
+     ],
+     [
+      "S004",
+      "side A",
+      65.29,
+      56.88
+     ],
+     [
+      "S005",
+      "side B",
+      52.18,
+      57.99
+     ],
+     [
+      "S006",
+      "side A",
+      53.54,
+      44.76
+     ],
+     [
+      "S007",
+      "side B",
+      53.15,
+      55.34
+     ],
+     [
+      "S008",
+      "side A",
+      57.25,
+      60.75
+     ],
+     [
+      "S009",
+      "side B",
+      56.09,
+      51.51
+     ],
+     [
+      "S010",
+      "side A",
+      61.05,
+      57.69
+     ],
+     [
+      "S011",
+      "side B",
+      51.77,
+      51.12
+     ],
+     [
+      "S012",
+      "side A",
+      60.04,
+      56.11
+     ],
+     [
+      "S013",
+      "side B",
+      49.74,
+      54.69
+     ]
+    ],
+    "seed": 913,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.6 (a default).",
+     "The second reading of each is 0.8 SDs higher than the first would be (a simulated period effect)."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Crossover analysis with the period as a term (two-sample t test on the period differences, Hills and Armitage 1979)",
+    "id": "xover",
+    "assumptions": "Each one had both, in an order drawn at random; no carry-over (the effect of what came first is gone before the second reading: assumed, not tested); the period differences roughly bell-shaped with the same spread in both orders.",
+    "lines": [
+     [
+      "subjects by order (side B first, side A first)",
+      [
+       7,
+       6
+      ]
+     ],
+     [
+      "mean period difference (first minus second) by order",
+      [
+       -3.599999999999999,
+       -5.040000000000002
+      ]
+     ],
+     [
+      "difference, side B minus side A, allowing for the period",
+      0.7200000000000013
+     ],
+     [
+      "95% interval",
+      [
+       -2.301136420792111,
+       3.741136420792113
+      ]
+     ],
+     [
+      "t",
+      0.5245408000643976
+     ],
+     [
+      "df",
+      11
+     ],
+     [
+      "p",
+      0.6103100975284392
+     ],
+     [
+      "period: second minus first reading (an estimate, not tested)",
+      4.32
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "logxover-reps",
+   "choice": {
+    "label": "row 6 with the period as a term",
+    "id": "logxover",
+    "log": true,
+    "slope": false,
+    "reps": {
+     "n": 2,
+     "min": 1
+    },
+    "period": true,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B r1",
+     "side B r2",
+     "side A r1",
+     "side A r2"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      25.32,
+      25.71,
+      29.07,
+      30.56
+     ],
+     [
+      "S002",
+      "side A",
+      20.3,
+      23.86,
+      16.71,
+      17.05
+     ],
+     [
+      "S003",
+      "side B",
+      21.87,
+      23.26,
+      16.05,
+      14.88
+     ],
+     [
+      "S004",
+      "side A",
+      27.01,
+      30.82,
+      25.53,
+      26.18
+     ],
+     [
+      "S005",
+      "side B",
+      23.93,
+      23.55,
+      17.61,
+      19.68
+     ],
+     [
+      "S006",
+      "side A",
+      21.91,
+      21.78,
+      18.21,
+      17.92
+     ],
+     [
+      "S007",
+      "side B",
+      24.52,
+      25.21,
+      19.41,
+      20.57
+     ],
+     [
+      "S008",
+      "side A",
+      28.37,
+      26.72,
+      19.44,
+      21.66
+     ],
+     [
+      "S009",
+      "side B",
+      23.7,
+      25.38,
+      21.39,
+      25.73
+     ],
+     [
+      "S010",
+      "side A",
+      24.39,
+      21.45,
+      16.62,
+      21.79
+     ],
+     [
+      "S011",
+      "side B",
+      20.78,
+      19.55,
+      21.79,
+      19.28
+     ],
+     [
+      "S012",
+      "side A",
+      22.49,
+      20.32,
+      13.68,
+      12.6
+     ],
+     [
+      "S013",
+      "side B",
+      19.96,
+      22.22,
+      14.96,
+      17.53
+     ],
+     [
+      "S014",
+      "side A",
+      23.98,
+      28.4,
+      24.85,
+      24.99
+     ],
+     [
+      "S015",
+      "side B",
+      30.61,
+      31.46,
+      25.47,
+      27.06
+     ],
+     [
+      "S016",
+      "side A",
+      29.43,
+      24.21,
+      16.83,
+      16.18
+     ]
+    ],
+    "seed": 914,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 2,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.5 (a default).",
+     "The second reading of each is 0.3 SDs higher than the first would be (a simulated period effect).",
+     "On the log scale: the typical value 20 is the geometric mean, the SD of the natural-log values is 0.2, and each effect is a natural-log ratio.",
+     "Each reading is taken 2 times at one go (columns r1 to r2); 0.2 of the subject's own part of a reading is technical noise, new each time; each repeat fails (blank) with chance 0.1 (defaults)."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Crossover analysis on log values, with the period as a term (two-sample t test on the period differences of the log values)",
+    "id": "logxover",
+    "assumptions": "Each one had both, in an order drawn at random; no carry-over (the effect of what came first is gone before the second reading: assumed, not tested); the period differences roughly bell-shaped with the same spread in both orders.",
+    "lines": [
+     [
+      "repeat readings at one go: the geometric mean of the valid ones within each subject, at least 1 of 2 needed; readings without enough",
+      [
+       0,
+       32
+      ]
+     ],
+     [
+      "scale",
+      "natural log of each value; a difference of logs, turned back (exp), is a ratio"
+     ],
+     [
+      "subjects left out for want of a value",
+      0
+     ],
+     [
+      "subjects by order (side B first, side A first)",
+      [
+       8,
+       8
+      ]
+     ],
+     [
+      "mean period difference (first minus second) by order",
+      [
+       0.14273212622669346,
+       -0.25719881759618735
+      ]
+     ],
+     [
+      "difference of logs, side B minus side A, allowing for the period",
+      0.1999654719114404
+     ],
+     [
+      "95% interval",
+      [
+       0.11036734545131789,
+       0.2895635983715629
+      ]
+     ],
+     [
+      "t",
+      4.786743865562208
+     ],
+     [
+      "df",
+      14
+     ],
+     [
+      "p",
+      0.0002896955760778769
+     ],
+     [
+      "period: second minus first reading (logs) (an estimate, not tested)",
+      0.057233345684746945
+     ],
+     [
+      "ratio, side B to side A, allowing for the period",
+      1.2213605861856323
+     ],
+     [
+      "95% interval of the ratio",
+      [
+       1.116688205456461,
+       1.3358443961337891
+      ]
+     ],
+     [
+      "check on the values as they are, not the result (Statistics policy 9.2): difference, side B minus side A, allowing for the period",
+      4.0996875
+     ],
+     [
+      "check on the values as they are: p",
+      0.0002775082292233072
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "xoverrank",
+   "choice": {
+    "label": "row 7 with the period as a term",
+    "id": "xoverrank",
+    "log": false,
+    "slope": false,
+    "reps": null,
+    "period": true,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      6,
+      5
+     ],
+     [
+      "S002",
+      "side A",
+      5,
+      3
+     ],
+     [
+      "S003",
+      "side B",
+      3,
+      5
+     ],
+     [
+      "S004",
+      "side A",
+      3,
+      3
+     ],
+     [
+      "S005",
+      "side B",
+      7,
+      3
+     ],
+     [
+      "S006",
+      "side A",
+      6,
+      5
+     ],
+     [
+      "S007",
+      "side B",
+      5,
+      5
+     ],
+     [
+      "S008",
+      "side A",
+      5,
+      5
+     ],
+     [
+      "S009",
+      "side B",
+      3,
+      2
+     ],
+     [
+      "S010",
+      "side A",
+      7,
+      7
+     ],
+     [
+      "S011",
+      "side B",
+      7,
+      5
+     ],
+     [
+      "S012",
+      "side A",
+      6,
+      6
+     ],
+     [
+      "S013",
+      "side B",
+      3,
+      4
+     ],
+     [
+      "S014",
+      "side A",
+      5,
+      5
+     ],
+     [
+      "S015",
+      "side B",
+      5,
+      5
+     ],
+     [
+      "S016",
+      "side A",
+      2,
+      2
+     ],
+     [
+      "S017",
+      "side B",
+      4,
+      5
+     ],
+     [
+      "S018",
+      "side A",
+      5,
+      2
+     ],
+     [
+      "S019",
+      "side B",
+      6,
+      3
+     ],
+     [
+      "S020",
+      "side A",
+      5,
+      4
+     ]
+    ],
+    "seed": 915,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.5 (a default).",
+     "The second reading of each is 0.3 SDs higher than the first would be (a simulated period effect)."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Crossover analysis on ranks, with the period as a term (Mann-Whitney test on the period differences, Koch 1972)",
+    "id": "xoverrank",
+    "assumptions": "Each one had both, in an order drawn at random; no carry-over (assumed, not tested); only the order of the period differences is used.",
+    "lines": [
+     [
+      "subjects by order (side B first, side A first)",
+      [
+       10,
+       10
+      ]
+     ],
+     [
+      "median period difference (first minus second) by order",
+      [
+       0.5,
+       0
+      ]
+     ],
+     [
+      "U (pairs in which the side B-first difference is larger; ties count a half)",
+      71.5
+     ],
+     [
+      "method",
+      "exact (every relabelling)"
+     ],
+     [
+      "p",
+      0.09507674987551148
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "xoverrank-count",
+   "choice": {
+    "label": "row 7 with the period as a term",
+    "id": "xoverrank",
+    "log": false,
+    "slope": false,
+    "reps": null,
+    "period": true,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      35,
+      27
+     ],
+     [
+      "S002",
+      "side A",
+      15,
+      14
+     ],
+     [
+      "S003",
+      "side B",
+      25,
+      24
+     ],
+     [
+      "S004",
+      "side A",
+      27,
+      33
+     ],
+     [
+      "S005",
+      "side B",
+      23,
+      15
+     ],
+     [
+      "S006",
+      "side A",
+      23,
+      19
+     ],
+     [
+      "S007",
+      "side B",
+      14,
+      14
+     ],
+     [
+      "S008",
+      "side A",
+      22,
+      12
+     ],
+     [
+      "S009",
+      "side B",
+      22,
+      10
+     ],
+     [
+      "S010",
+      "side A",
+      29,
+      31
+     ],
+     [
+      "S011",
+      "side B",
+      19,
+      14
+     ],
+     [
+      "S012",
+      "side A",
+      18,
+      16
+     ],
+     [
+      "S013",
+      "side B",
+      25,
+      13
+     ],
+     [
+      "S014",
+      "side A",
+      24,
+      14
+     ],
+     [
+      "S015",
+      "side B",
+      26,
+      13
+     ],
+     [
+      "S016",
+      "side A",
+      19,
+      16
+     ],
+     [
+      "S017",
+      "side B",
+      27,
+      13
+     ],
+     [
+      "S018",
+      "side A",
+      26,
+      28
+     ],
+     [
+      "S019",
+      "side B",
+      30,
+      15
+     ],
+     [
+      "S020",
+      "side A",
+      24,
+      22
+     ],
+     [
+      "S021",
+      "side B",
+      36,
+      22
+     ],
+     [
+      "S022",
+      "side A",
+      30,
+      32
+     ],
+     [
+      "S023",
+      "side B",
+      31,
+      23
+     ],
+     [
+      "S024",
+      "side A",
+      23,
+      23
+     ],
+     [
+      "S025",
+      "side B",
+      19,
+      15
+     ],
+     [
+      "S026",
+      "side A",
+      22,
+      20
+     ],
+     [
+      "S027",
+      "side B",
+      17,
+      19
+     ],
+     [
+      "S028",
+      "side A",
+      40,
+      32
+     ],
+     [
+      "S029",
+      "side B",
+      20,
+      16
+     ],
+     [
+      "S030",
+      "side A",
+      28,
+      25
+     ]
+    ],
+    "seed": 916,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.5 (a default)."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Crossover analysis on ranks, with the period as a term (Mann-Whitney test on the period differences, Koch 1972)",
+    "id": "xoverrank",
+    "assumptions": "Each one had both, in an order drawn at random; no carry-over (assumed, not tested); only the order of the period differences is used.",
+    "lines": [
+     [
+      "subjects by order (side B first, side A first)",
+      [
+       15,
+       15
+      ]
+     ],
+     [
+      "median period difference (first minus second) by order",
+      [
+       8,
+       -2
+      ]
+     ],
+     [
+      "U (pairs in which the side B-first difference is larger; ties count a half)",
+      206
+     ],
+     [
+      "method",
+      "normal approximation with continuity correction"
+     ],
+     [
+      "p",
+      0.00010982179987205661
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  },
+  {
+   "name": "mainlandgart",
+   "choice": {
+    "label": "row 26 with the period as a term",
+    "id": "mainlandgart",
+    "log": false,
+    "slope": false,
+    "reps": null,
+    "period": true,
+    "summary": null,
+    "start": false,
+    "blocks": []
+   },
+   "sides": [
+    "side A",
+    "side B"
+   ],
+   "dataset": {
+    "columns": [
+     "id",
+     "first",
+     "side B",
+     "side A"
+    ],
+    "rows": [
+     [
+      "S001",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S002",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S003",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S004",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S005",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S006",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S007",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S008",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S009",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S010",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S011",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S012",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S013",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S014",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S015",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S016",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S017",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S018",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S019",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S020",
+      "side A",
+      "no",
+      "yes"
+     ],
+     [
+      "S021",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S022",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S023",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S024",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S025",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S026",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S027",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S028",
+      "side A",
+      "no",
+      "no"
+     ],
+     [
+      "S029",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S030",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S031",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S032",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S033",
+      "side B",
+      "yes",
+      "no"
+     ],
+     [
+      "S034",
+      "side A",
+      "yes",
+      "no"
+     ],
+     [
+      "S035",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S036",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S037",
+      "side B",
+      "no",
+      "no"
+     ],
+     [
+      "S038",
+      "side A",
+      "yes",
+      "yes"
+     ],
+     [
+      "S039",
+      "side B",
+      "yes",
+      "yes"
+     ],
+     [
+      "S040",
+      "side A",
+      "no",
+      "no"
+     ]
+    ],
+    "seed": 917,
+    "generator": "Tally stats.js rng, sfc32-v2",
+    "digits": 0,
+    "notes": [
+     "Each one has both; one reading under each. How closely the two readings of one follow each other: 0.5 (a default).",
+     "The second reading of each is 0.3 SDs higher than the first would be (a simulated period effect)."
+    ],
+    "times": null
+   },
+   "tally": {
+    "ok": true,
+    "test": "Mainland-Gart test (Fisher's exact test on the subjects whose answer changed, by order)",
+    "id": "mainlandgart",
+    "assumptions": "Each one had both, in an order drawn at random; no carry-over (assumed, not tested); only the ones whose answer changed carry information.",
+    "lines": [
+     [
+      "subjects by order (side B first, side A first)",
+      [
+       20,
+       20
+      ]
+     ],
+     [
+      "changed answers (rows: side B first, side A first; columns: yes the first time only, yes the second time only)",
+      [
+       [
+        5,
+        0
+       ],
+       [
+        1,
+        4
+       ]
+      ]
+     ],
+     [
+      "p (exact, two-sided)",
+      0.04761904761904776
+     ]
+    ],
+    "two": "two-sided, 5% level, 95% intervals"
+   }
+  }
+ ]
+}

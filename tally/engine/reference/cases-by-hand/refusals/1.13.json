@@ -1,0 +1,135 @@
+{
+ "format": "tally-reference-refusals/1",
+ "statistic": {
+  "id": "1.13",
+  "name": "Grubbs, ROUT, Dixon flags"
+ },
+ "refusals": [
+  {
+   "id": "grubbs.refuse.two.values",
+   "method": "Grubbs on two values: R gives no P value (NA)",
+   "data": {
+    "values": [
+     1,
+     2
+    ]
+   },
+   "source": {
+    "tool": "R, outliers",
+    "version": "R version 4.3.3 (2024-02-29), outliers 0.15",
+    "call": "outliers::grubbs.test(c(1, 2), two.sided = TRUE)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R",
+    "says": "p-value NA (pt gives NaN)"
+   },
+   "engine": {
+    "module": "engine/results/index.mjs",
+    "load": true,
+    "fn": "outliers",
+    "args": [
+     [
+      1,
+      2
+     ],
+     {
+      "method": "grubbs"
+     }
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  },
+  {
+   "id": "dixon.refuse.31.values",
+   "method": "Dixon on 31 values: R refuses (3 to 30 only)",
+   "data": {
+    "values": [
+     20.4,
+     20.9,
+     21.2,
+     20.7,
+     21,
+     20.8,
+     20.6,
+     21.1,
+     20.5,
+     20.9,
+     21.3,
+     20.7,
+     19.2,
+     20.8,
+     21,
+     22.9,
+     15.2,
+     15.6,
+     15.4,
+     15.9,
+     15.1,
+     15.5,
+     15.3,
+     15.8,
+     15.7,
+     15.4,
+     13.6,
+     15.6,
+     20.1,
+     20.2,
+     20.3
+    ]
+   },
+   "source": {
+    "tool": "R, outliers",
+    "version": "R version 4.3.3 (2024-02-29), outliers 0.15",
+    "call": "outliers::dixon.test(x)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.13.R",
+    "says": "Sample size must be in range 3-30"
+   },
+   "engine": {
+    "module": "engine/results/index.mjs",
+    "load": true,
+    "fn": "dixon_ratio",
+    "args": [
+     [
+      20.4,
+      20.9,
+      21.2,
+      20.7,
+      21,
+      20.8,
+      20.6,
+      21.1,
+      20.5,
+      20.9,
+      21.3,
+      20.7,
+      19.2,
+      20.8,
+      21,
+      22.9,
+      15.2,
+      15.6,
+      15.4,
+      15.9,
+      15.1,
+      15.5,
+      15.3,
+      15.8,
+      15.7,
+      15.4,
+      13.6,
+      15.6,
+      20.1,
+      20.2,
+      20.3
+     ],
+     {}
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  }
+ ]
+}

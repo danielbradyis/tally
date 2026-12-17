@@ -1,0 +1,117 @@
+{
+ "format": "tally-reference-refusals/1",
+ "statistic": {
+  "id": "1.9",
+  "name": "Brown-Forsythe; Bartlett, Levene, Bonett"
+ },
+ "refusals": [
+  {
+   "id": "bartlett.refuse.one.value.group",
+   "method": "Bartlett with a group of one value: R refuses",
+   "data": {
+    "groups": [
+     [
+      4.1,
+      5.2,
+      6.3,
+      5.5
+     ],
+     7.2
+    ]
+   },
+   "source": {
+    "tool": "R",
+    "version": "R version 4.3.3 (2024-02-29)",
+    "call": "stats::bartlett.test(groups)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R",
+    "says": "there must be at least 2 observations in each group"
+   },
+   "engine": {
+    "module": "engine/results/index.mjs",
+    "load": true,
+    "fn": "bartlett",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        4.1,
+        5.2,
+        6.3,
+        5.5
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        7.2
+       ]
+      }
+     ],
+     {}
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  },
+  {
+   "id": "levene.refuse.no.spread",
+   "method": "Levene with no spread in any group: R gives F = NaN (no answer)",
+   "data": {
+    "groups": [
+     [
+      5,
+      5,
+      5
+     ],
+     [
+      7,
+      7,
+      7,
+      7
+     ]
+    ]
+   },
+   "source": {
+    "tool": "R, car",
+    "version": "R version 4.3.3 (2024-02-29), car 3.1.2",
+    "call": "car::leveneTest(y ~ g, center = mean)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/1.9.R",
+    "says": "F is NaN (0/0); no test"
+   },
+   "engine": {
+    "module": "engine/results/index.mjs",
+    "load": true,
+    "fn": "levene",
+    "args": [
+     [
+      {
+       "name": "g1",
+       "values": [
+        5,
+        5,
+        5
+       ]
+      },
+      {
+       "name": "g2",
+       "values": [
+        7,
+        7,
+        7,
+        7
+       ]
+      }
+     ],
+     {}
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  }
+ ]
+}

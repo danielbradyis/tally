@@ -1,0 +1,4083 @@
+{
+ "made": "catslope-sim.mjs (four shards, CATSLOPE_SHARD=i/4, merged by cell)",
+ "seed": 20261122,
+ "alpha": 0.05,
+ "cells": [
+  {
+   "cell": 0,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 679,
+   "refusedWhy": {
+    "separation": 675,
+    "model_not_fitted": 4
+   },
+   "fitted": 1321,
+   "noP": {
+    "sparse_category": 1183
+   },
+   "withP": 138,
+   "typeI": 0.0145,
+   "mcse": 0.0102,
+   "notUsed": {
+    "jointF": 0.0802,
+    "firstRatioT": 0.0606
+   }
+  },
+  {
+   "cell": 1,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 675,
+   "refusedWhy": {
+    "separation": 674,
+    "model_not_fitted": 1
+   },
+   "fitted": 1325,
+   "noP": {
+    "sparse_category": 1171
+   },
+   "withP": 154,
+   "typeI": 0.013,
+   "mcse": 0.0091,
+   "notUsed": {
+    "jointF": 0.0883,
+    "firstRatioT": 0.0642
+   }
+  },
+  {
+   "cell": 2,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1044,
+   "refusedWhy": {
+    "separation": 1044
+   },
+   "fitted": 956,
+   "noP": {
+    "sparse_category": 913
+   },
+   "withP": 43,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.0607,
+    "firstRatioT": 0.0607
+   }
+  },
+  {
+   "cell": 3,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 131,
+   "refusedWhy": {
+    "separation": 131
+   },
+   "fitted": 1869,
+   "noP": {
+    "sparse_category": 423
+   },
+   "withP": 1446,
+   "typeI": 0.0401,
+   "mcse": 0.0052,
+   "notUsed": {
+    "jointF": 0.0647,
+    "firstRatioT": 0.0599
+   }
+  },
+  {
+   "cell": 4,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 122,
+   "refusedWhy": {
+    "separation": 122
+   },
+   "fitted": 1878,
+   "noP": {
+    "sparse_category": 433
+   },
+   "withP": 1445,
+   "typeI": 0.0388,
+   "mcse": 0.0051,
+   "notUsed": {
+    "jointF": 0.0634,
+    "firstRatioT": 0.0618
+   }
+  },
+  {
+   "cell": 5,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 273,
+   "refusedWhy": {
+    "separation": 273
+   },
+   "fitted": 1727,
+   "noP": {
+    "sparse_category": 678
+   },
+   "withP": 1049,
+   "typeI": 0.0276,
+   "mcse": 0.0051,
+   "notUsed": {
+    "jointF": 0.0649,
+    "firstRatioT": 0.0533
+   }
+  },
+  {
+   "cell": 6,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 22,
+   "refusedWhy": {
+    "separation": 22
+   },
+   "fitted": 1978,
+   "noP": {
+    "sparse_category": 62
+   },
+   "withP": 1916,
+   "typeI": 0.0402,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0597,
+    "firstRatioT": 0.0485
+   }
+  },
+  {
+   "cell": 7,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 17,
+   "refusedWhy": {
+    "separation": 17
+   },
+   "fitted": 1983,
+   "noP": {
+    "sparse_category": 57
+   },
+   "withP": 1926,
+   "typeI": 0.041,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0605,
+    "firstRatioT": 0.059
+   }
+  },
+  {
+   "cell": 8,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 49,
+   "refusedWhy": {
+    "separation": 49
+   },
+   "fitted": 1951,
+   "noP": {
+    "sparse_category": 122
+   },
+   "withP": 1829,
+   "typeI": 0.041,
+   "mcse": 0.0046,
+   "notUsed": {
+    "jointF": 0.062,
+    "firstRatioT": 0.0661
+   }
+  },
+  {
+   "cell": 9,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.037,
+   "mcse": 0.0042,
+   "notUsed": {
+    "jointF": 0.053,
+    "firstRatioT": 0.047
+   }
+  },
+  {
+   "cell": 10,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.0325,
+   "mcse": 0.004,
+   "notUsed": {
+    "jointF": 0.0495,
+    "firstRatioT": 0.045
+   }
+  },
+  {
+   "cell": 11,
+   "groups": 2,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 1
+   },
+   "withP": 1998,
+   "typeI": 0.0375,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.053,
+    "firstRatioT": 0.0535
+   }
+  },
+  {
+   "cell": 12,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 227,
+   "refusedWhy": {
+    "separation": 227
+   },
+   "fitted": 1773,
+   "noP": {
+    "sparse_category": 1234
+   },
+   "withP": 539,
+   "typeI": 0.0204,
+   "mcse": 0.0061,
+   "notUsed": {
+    "jointF": 0.1038,
+    "firstRatioT": 0.0711
+   }
+  },
+  {
+   "cell": 13,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 253,
+   "refusedWhy": {
+    "separation": 253
+   },
+   "fitted": 1747,
+   "noP": {
+    "sparse_category": 1167
+   },
+   "withP": 580,
+   "typeI": 0.0276,
+   "mcse": 0.0068,
+   "notUsed": {
+    "jointF": 0.1162,
+    "firstRatioT": 0.087
+   }
+  },
+  {
+   "cell": 14,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 586,
+   "refusedWhy": {
+    "separation": 586
+   },
+   "fitted": 1414,
+   "noP": {
+    "sparse_category": 1271
+   },
+   "withP": 143,
+   "typeI": 0.014,
+   "mcse": 0.0098,
+   "notUsed": {
+    "jointF": 0.1174,
+    "firstRatioT": 0.0799
+   }
+  },
+  {
+   "cell": 15,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 13,
+   "refusedWhy": {
+    "separation": 13
+   },
+   "fitted": 1987,
+   "noP": {
+    "sparse_category": 190
+   },
+   "withP": 1797,
+   "typeI": 0.0456,
+   "mcse": 0.0049,
+   "notUsed": {
+    "jointF": 0.072,
+    "firstRatioT": 0.072
+   }
+  },
+  {
+   "cell": 16,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 26,
+   "refusedWhy": {
+    "separation": 26
+   },
+   "fitted": 1974,
+   "noP": {
+    "sparse_category": 210
+   },
+   "withP": 1764,
+   "typeI": 0.0516,
+   "mcse": 0.0053,
+   "notUsed": {
+    "jointF": 0.0871,
+    "firstRatioT": 0.0735
+   }
+  },
+  {
+   "cell": 17,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 87,
+   "refusedWhy": {
+    "separation": 87
+   },
+   "fitted": 1913,
+   "noP": {
+    "sparse_category": 529
+   },
+   "withP": 1384,
+   "typeI": 0.0354,
+   "mcse": 0.005,
+   "notUsed": {
+    "jointF": 0.0863,
+    "firstRatioT": 0.0742
+   }
+  },
+  {
+   "cell": 18,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 2,
+   "refusedWhy": {
+    "separation": 2
+   },
+   "fitted": 1998,
+   "noP": {
+    "sparse_category": 7
+   },
+   "withP": 1991,
+   "typeI": 0.0392,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.0556,
+    "firstRatioT": 0.0516
+   }
+  },
+  {
+   "cell": 19,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 2,
+   "refusedWhy": {
+    "separation": 2
+   },
+   "fitted": 1998,
+   "noP": {
+    "sparse_category": 9
+   },
+   "withP": 1989,
+   "typeI": 0.0382,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.0531,
+    "firstRatioT": 0.0546
+   }
+  },
+  {
+   "cell": 20,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 15,
+   "refusedWhy": {
+    "separation": 15
+   },
+   "fitted": 1985,
+   "noP": {
+    "sparse_category": 55
+   },
+   "withP": 1930,
+   "typeI": 0.0326,
+   "mcse": 0.004,
+   "notUsed": {
+    "jointF": 0.0645,
+    "firstRatioT": 0.065
+   }
+  },
+  {
+   "cell": 21,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.0405,
+   "mcse": 0.0044,
+   "notUsed": {
+    "jointF": 0.054,
+    "firstRatioT": 0.0555
+   }
+  },
+  {
+   "cell": 22,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.041,
+   "mcse": 0.0044,
+   "notUsed": {
+    "jointF": 0.055,
+    "firstRatioT": 0.051
+   }
+  },
+  {
+   "cell": 23,
+   "groups": 2,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.038,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.0585,
+    "firstRatioT": 0.053
+   }
+  },
+  {
+   "cell": 24,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 33,
+   "refusedWhy": {
+    "separation": 33
+   },
+   "fitted": 1967,
+   "noP": {
+    "sparse_category": 661
+   },
+   "withP": 1306,
+   "typeI": 0.026,
+   "mcse": 0.0044,
+   "notUsed": {
+    "jointF": 0.1057,
+    "firstRatioT": 0.0722
+   }
+  },
+  {
+   "cell": 25,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 32,
+   "refusedWhy": {
+    "separation": 32
+   },
+   "fitted": 1968,
+   "noP": {
+    "sparse_category": 708
+   },
+   "withP": 1260,
+   "typeI": 0.046,
+   "mcse": 0.0059,
+   "notUsed": {
+    "jointF": 0.124,
+    "firstRatioT": 0.0818
+   }
+  },
+  {
+   "cell": 26,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 107,
+   "refusedWhy": {
+    "separation": 107
+   },
+   "fitted": 1893,
+   "noP": {
+    "sparse_category": 1162
+   },
+   "withP": 731,
+   "typeI": 0.0274,
+   "mcse": 0.006,
+   "notUsed": {
+    "jointF": 0.1532,
+    "firstRatioT": 0.1025
+   }
+  },
+  {
+   "cell": 27,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 2,
+   "refusedWhy": {
+    "separation": 2
+   },
+   "fitted": 1998,
+   "noP": {
+    "sparse_category": 36
+   },
+   "withP": 1962,
+   "typeI": 0.0423,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0821,
+    "firstRatioT": 0.0751
+   }
+  },
+  {
+   "cell": 28,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 34
+   },
+   "withP": 1965,
+   "typeI": 0.0443,
+   "mcse": 0.0046,
+   "notUsed": {
+    "jointF": 0.08,
+    "firstRatioT": 0.0655
+   }
+  },
+  {
+   "cell": 29,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 9,
+   "refusedWhy": {
+    "separation": 9
+   },
+   "fitted": 1991,
+   "noP": {
+    "sparse_category": 141
+   },
+   "withP": 1850,
+   "typeI": 0.0389,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0874,
+    "firstRatioT": 0.0713
+   }
+  },
+  {
+   "cell": 30,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.0475,
+   "mcse": 0.0048,
+   "notUsed": {
+    "jointF": 0.0655,
+    "firstRatioT": 0.065
+   }
+  },
+  {
+   "cell": 31,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.0445,
+   "mcse": 0.0046,
+   "notUsed": {
+    "jointF": 0.057,
+    "firstRatioT": 0.0575
+   }
+  },
+  {
+   "cell": 32,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 2
+   },
+   "withP": 1997,
+   "typeI": 0.0356,
+   "mcse": 0.0041,
+   "notUsed": {
+    "jointF": 0.069,
+    "firstRatioT": 0.064
+   }
+  },
+  {
+   "cell": 33,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.046,
+   "mcse": 0.0047,
+   "notUsed": {
+    "jointF": 0.0565,
+    "firstRatioT": 0.0515
+   }
+  },
+  {
+   "cell": 34,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.045,
+   "mcse": 0.0046,
+   "notUsed": {
+    "jointF": 0.058,
+    "firstRatioT": 0.0545
+   }
+  },
+  {
+   "cell": 35,
+   "groups": 2,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.039,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.0585,
+    "firstRatioT": 0.0455
+   }
+  },
+  {
+   "cell": 36,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1508,
+   "refusedWhy": {
+    "separation": 1508
+   },
+   "fitted": 492,
+   "noP": {
+    "sparse_category": 490
+   },
+   "withP": 2,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.1829,
+    "firstRatioT": 0.0325
+   }
+  },
+  {
+   "cell": 37,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1517,
+   "refusedWhy": {
+    "separation": 1516,
+    "model_not_fitted": 1
+   },
+   "fitted": 483,
+   "noP": {
+    "sparse_category": 482
+   },
+   "withP": 1,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.1491,
+    "firstRatioT": 0.0559
+   }
+  },
+  {
+   "cell": 38,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1743,
+   "refusedWhy": {
+    "separation": 1743
+   },
+   "fitted": 257,
+   "noP": {
+    "sparse_category": 257
+   },
+   "withP": 0,
+   "typeI": null,
+   "mcse": null,
+   "notUsed": {
+    "jointF": 0.1323,
+    "firstRatioT": 0.0467
+   }
+  },
+  {
+   "cell": 39,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 636,
+   "refusedWhy": {
+    "separation": 636
+   },
+   "fitted": 1364,
+   "noP": {
+    "sparse_category": 1041
+   },
+   "withP": 323,
+   "typeI": 0.0279,
+   "mcse": 0.0092,
+   "notUsed": {
+    "jointF": 0.0938,
+    "firstRatioT": 0.0565
+   }
+  },
+  {
+   "cell": 40,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 702,
+   "refusedWhy": {
+    "separation": 702
+   },
+   "fitted": 1298,
+   "noP": {
+    "sparse_category": 937
+   },
+   "withP": 361,
+   "typeI": 0.036,
+   "mcse": 0.0098,
+   "notUsed": {
+    "jointF": 0.0909,
+    "firstRatioT": 0.057
+   }
+  },
+  {
+   "cell": 41,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 932,
+   "refusedWhy": {
+    "separation": 932
+   },
+   "fitted": 1068,
+   "noP": {
+    "sparse_category": 956
+   },
+   "withP": 112,
+   "typeI": 0.0268,
+   "mcse": 0.0153,
+   "notUsed": {
+    "jointF": 0.0993,
+    "firstRatioT": 0.0655
+   }
+  },
+  {
+   "cell": 42,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 179,
+   "refusedWhy": {
+    "separation": 179
+   },
+   "fitted": 1821,
+   "noP": {
+    "sparse_category": 400
+   },
+   "withP": 1421,
+   "typeI": 0.0296,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0632,
+    "firstRatioT": 0.0577
+   }
+  },
+  {
+   "cell": 43,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 194,
+   "refusedWhy": {
+    "separation": 194
+   },
+   "fitted": 1806,
+   "noP": {
+    "sparse_category": 365
+   },
+   "withP": 1441,
+   "typeI": 0.0326,
+   "mcse": 0.0047,
+   "notUsed": {
+    "jointF": 0.0648,
+    "firstRatioT": 0.0565
+   }
+  },
+  {
+   "cell": 44,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 338,
+   "refusedWhy": {
+    "separation": 338
+   },
+   "fitted": 1662,
+   "noP": {
+    "sparse_category": 643
+   },
+   "withP": 1019,
+   "typeI": 0.0304,
+   "mcse": 0.0054,
+   "notUsed": {
+    "jointF": 0.0788,
+    "firstRatioT": 0.0614
+   }
+  },
+  {
+   "cell": 45,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 14,
+   "refusedWhy": {
+    "separation": 14
+   },
+   "fitted": 1986,
+   "noP": {
+    "sparse_category": 24
+   },
+   "withP": 1962,
+   "typeI": 0.0428,
+   "mcse": 0.0046,
+   "notUsed": {
+    "jointF": 0.0624,
+    "firstRatioT": 0.0579
+   }
+  },
+  {
+   "cell": 46,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 14,
+   "refusedWhy": {
+    "separation": 14
+   },
+   "fitted": 1986,
+   "noP": {
+    "sparse_category": 25
+   },
+   "withP": 1961,
+   "typeI": 0.0352,
+   "mcse": 0.0042,
+   "notUsed": {
+    "jointF": 0.0549,
+    "firstRatioT": 0.0599
+   }
+  },
+  {
+   "cell": 47,
+   "groups": 2,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 46,
+   "refusedWhy": {
+    "separation": 46
+   },
+   "fitted": 1954,
+   "noP": {
+    "sparse_category": 50
+   },
+   "withP": 1904,
+   "typeI": 0.0425,
+   "mcse": 0.0046,
+   "notUsed": {
+    "jointF": 0.0747,
+    "firstRatioT": 0.0624
+   }
+  },
+  {
+   "cell": 48,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 824,
+   "refusedWhy": {
+    "separation": 824
+   },
+   "fitted": 1176,
+   "noP": {
+    "sparse_category": 1155
+   },
+   "withP": 21,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.2219,
+    "firstRatioT": 0.1063
+   }
+  },
+  {
+   "cell": 49,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 824,
+   "refusedWhy": {
+    "separation": 824
+   },
+   "fitted": 1176,
+   "noP": {
+    "sparse_category": 1152
+   },
+   "withP": 24,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.2585,
+    "firstRatioT": 0.1182
+   }
+  },
+  {
+   "cell": 50,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1367,
+   "refusedWhy": {
+    "separation": 1367
+   },
+   "fitted": 633,
+   "noP": {
+    "sparse_category": 632
+   },
+   "withP": 1,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.2275,
+    "firstRatioT": 0.1058
+   }
+  },
+  {
+   "cell": 51,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 182,
+   "refusedWhy": {
+    "separation": 182
+   },
+   "fitted": 1818,
+   "noP": {
+    "sparse_category": 803
+   },
+   "withP": 1015,
+   "typeI": 0.0453,
+   "mcse": 0.0065,
+   "notUsed": {
+    "jointF": 0.1199,
+    "firstRatioT": 0.093
+   }
+  },
+  {
+   "cell": 52,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 195,
+   "refusedWhy": {
+    "separation": 195
+   },
+   "fitted": 1805,
+   "noP": {
+    "sparse_category": 860
+   },
+   "withP": 945,
+   "typeI": 0.0349,
+   "mcse": 0.006,
+   "notUsed": {
+    "jointF": 0.1086,
+    "firstRatioT": 0.077
+   }
+  },
+  {
+   "cell": 53,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 537,
+   "refusedWhy": {
+    "separation": 537
+   },
+   "fitted": 1463,
+   "noP": {
+    "sparse_category": 1131,
+    "too_few_effective_clusters": 1
+   },
+   "withP": 331,
+   "typeI": 0.0242,
+   "mcse": 0.0084,
+   "notUsed": {
+    "jointF": 0.136,
+    "firstRatioT": 0.0807
+   }
+  },
+  {
+   "cell": 54,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 27,
+   "refusedWhy": {
+    "separation": 27
+   },
+   "fitted": 1973,
+   "noP": {
+    "sparse_category": 175
+   },
+   "withP": 1798,
+   "typeI": 0.0412,
+   "mcse": 0.0047,
+   "notUsed": {
+    "jointF": 0.0755,
+    "firstRatioT": 0.0623
+   }
+  },
+  {
+   "cell": 55,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 28,
+   "refusedWhy": {
+    "separation": 28
+   },
+   "fitted": 1972,
+   "noP": {
+    "sparse_category": 155
+   },
+   "withP": 1817,
+   "typeI": 0.044,
+   "mcse": 0.0048,
+   "notUsed": {
+    "jointF": 0.0857,
+    "firstRatioT": 0.0715
+   }
+  },
+  {
+   "cell": 56,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 134,
+   "refusedWhy": {
+    "separation": 134
+   },
+   "fitted": 1866,
+   "noP": {
+    "sparse_category": 427
+   },
+   "withP": 1439,
+   "typeI": 0.0341,
+   "mcse": 0.0048,
+   "notUsed": {
+    "jointF": 0.0938,
+    "firstRatioT": 0.0756
+   }
+  },
+  {
+   "cell": 57,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 2
+   },
+   "withP": 1997,
+   "typeI": 0.0466,
+   "mcse": 0.0047,
+   "notUsed": {
+    "jointF": 0.068,
+    "firstRatioT": 0.0615
+   }
+  },
+  {
+   "cell": 58,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {
+    "sparse_category": 3
+   },
+   "withP": 1997,
+   "typeI": 0.0501,
+   "mcse": 0.0049,
+   "notUsed": {
+    "jointF": 0.061,
+    "firstRatioT": 0.0635
+   }
+  },
+  {
+   "cell": 59,
+   "groups": 2,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 7,
+   "refusedWhy": {
+    "separation": 7
+   },
+   "fitted": 1993,
+   "noP": {
+    "sparse_category": 27
+   },
+   "withP": 1966,
+   "typeI": 0.0488,
+   "mcse": 0.0049,
+   "notUsed": {
+    "jointF": 0.0743,
+    "firstRatioT": 0.0768
+   }
+  },
+  {
+   "cell": 60,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 225,
+   "refusedWhy": {
+    "separation": 225
+   },
+   "fitted": 1775,
+   "noP": {
+    "sparse_category": 1458
+   },
+   "withP": 317,
+   "typeI": 0.0347,
+   "mcse": 0.0103,
+   "notUsed": {
+    "jointF": 0.2276,
+    "firstRatioT": 0.1183
+   }
+  },
+  {
+   "cell": 61,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 214,
+   "refusedWhy": {
+    "separation": 214
+   },
+   "fitted": 1786,
+   "noP": {
+    "sparse_category": 1484
+   },
+   "withP": 302,
+   "typeI": 0.0464,
+   "mcse": 0.0121,
+   "notUsed": {
+    "jointF": 0.2497,
+    "firstRatioT": 0.1271
+   }
+  },
+  {
+   "cell": 62,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 10,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 472,
+   "refusedWhy": {
+    "separation": 472
+   },
+   "fitted": 1528,
+   "noP": {
+    "sparse_category": 1481
+   },
+   "withP": 47,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.2729,
+    "firstRatioT": 0.1486
+   }
+  },
+  {
+   "cell": 63,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 16,
+   "refusedWhy": {
+    "separation": 16
+   },
+   "fitted": 1984,
+   "noP": {
+    "sparse_category": 309
+   },
+   "withP": 1675,
+   "typeI": 0.0478,
+   "mcse": 0.0052,
+   "notUsed": {
+    "jointF": 0.1079,
+    "firstRatioT": 0.0852
+   }
+  },
+  {
+   "cell": 64,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 25,
+   "refusedWhy": {
+    "separation": 25
+   },
+   "fitted": 1975,
+   "noP": {
+    "sparse_category": 325
+   },
+   "withP": 1650,
+   "typeI": 0.0406,
+   "mcse": 0.0049,
+   "notUsed": {
+    "jointF": 0.1104,
+    "firstRatioT": 0.0714
+   }
+  },
+  {
+   "cell": 65,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 16,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 89,
+   "refusedWhy": {
+    "separation": 89
+   },
+   "fitted": 1911,
+   "noP": {
+    "sparse_category": 744
+   },
+   "withP": 1167,
+   "typeI": 0.0368,
+   "mcse": 0.0055,
+   "notUsed": {
+    "jointF": 0.1575,
+    "firstRatioT": 0.1015
+   }
+  },
+  {
+   "cell": 66,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 2,
+   "refusedWhy": {
+    "separation": 2
+   },
+   "fitted": 1998,
+   "noP": {
+    "sparse_category": 26
+   },
+   "withP": 1972,
+   "typeI": 0.0487,
+   "mcse": 0.0048,
+   "notUsed": {
+    "jointF": 0.0831,
+    "firstRatioT": 0.0686
+   }
+  },
+  {
+   "cell": 67,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {
+    "sparse_category": 21
+   },
+   "withP": 1979,
+   "typeI": 0.047,
+   "mcse": 0.0048,
+   "notUsed": {
+    "jointF": 0.078,
+    "firstRatioT": 0.0635
+   }
+  },
+  {
+   "cell": 68,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 5,
+   "refusedWhy": {
+    "separation": 5
+   },
+   "fitted": 1995,
+   "noP": {
+    "sparse_category": 103
+   },
+   "withP": 1892,
+   "typeI": 0.0492,
+   "mcse": 0.005,
+   "notUsed": {
+    "jointF": 0.1033,
+    "firstRatioT": 0.0697
+   }
+  },
+  {
+   "cell": 69,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.044,
+   "mcse": 0.0046,
+   "notUsed": {
+    "jointF": 0.0645,
+    "firstRatioT": 0.0525
+   }
+  },
+  {
+   "cell": 70,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.042,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.058,
+    "firstRatioT": 0.0535
+   }
+  },
+  {
+   "cell": 71,
+   "groups": 2,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 40,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 3
+   },
+   "withP": 1996,
+   "typeI": 0.0466,
+   "mcse": 0.0047,
+   "notUsed": {
+    "jointF": 0.079,
+    "firstRatioT": 0.066
+   }
+  },
+  {
+   "cell": 72,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1068,
+   "refusedWhy": {
+    "separation": 1066,
+    "model_not_fitted": 2
+   },
+   "fitted": 932,
+   "noP": {
+    "sparse_category": 903
+   },
+   "withP": 29,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.1803,
+    "firstRatioT": 0.0676
+   }
+  },
+  {
+   "cell": 73,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1042,
+   "refusedWhy": {
+    "separation": 1037,
+    "model_not_fitted": 5
+   },
+   "fitted": 958,
+   "noP": {
+    "sparse_category": 928
+   },
+   "withP": 30,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.1931,
+    "firstRatioT": 0.0658
+   }
+  },
+  {
+   "cell": 74,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1414,
+   "refusedWhy": {
+    "separation": 1414
+   },
+   "fitted": 586,
+   "noP": {
+    "sparse_category": 579
+   },
+   "withP": 7,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.1365,
+    "firstRatioT": 0.0717
+   }
+  },
+  {
+   "cell": 75,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 20,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 878,
+   "refusedWhy": {
+    "separation": 877,
+    "model_not_fitted": 1
+   },
+   "fitted": 1122,
+   "noP": {
+    "sparse_category": 1049
+   },
+   "withP": 73,
+   "typeI": 0.0137,
+   "mcse": 0.0136,
+   "notUsed": {
+    "jointF": 0.1595,
+    "firstRatioT": 0.0758
+   }
+  },
+  {
+   "cell": 76,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 327,
+   "refusedWhy": {
+    "separation": 327
+   },
+   "fitted": 1673,
+   "noP": {
+    "sparse_category": 722
+   },
+   "withP": 951,
+   "typeI": 0.0221,
+   "mcse": 0.0048,
+   "notUsed": {
+    "jointF": 0.0879,
+    "firstRatioT": 0.0646
+   }
+  },
+  {
+   "cell": 77,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 324,
+   "refusedWhy": {
+    "separation": 324
+   },
+   "fitted": 1676,
+   "noP": {
+    "sparse_category": 721
+   },
+   "withP": 955,
+   "typeI": 0.0199,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0877,
+    "firstRatioT": 0.0698
+   }
+  },
+  {
+   "cell": 78,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 550,
+   "refusedWhy": {
+    "separation": 550
+   },
+   "fitted": 1450,
+   "noP": {
+    "sparse_category": 919
+   },
+   "withP": 531,
+   "typeI": 0.0188,
+   "mcse": 0.0059,
+   "notUsed": {
+    "jointF": 0.1097,
+    "firstRatioT": 0.0759
+   }
+  },
+  {
+   "cell": 79,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 32,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 260,
+   "refusedWhy": {
+    "separation": 260
+   },
+   "fitted": 1740,
+   "noP": {
+    "sparse_category": 660
+   },
+   "withP": 1080,
+   "typeI": 0.0176,
+   "mcse": 0.004,
+   "notUsed": {
+    "jointF": 0.0948,
+    "firstRatioT": 0.0644
+   }
+  },
+  {
+   "cell": 80,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 38,
+   "refusedWhy": {
+    "separation": 38
+   },
+   "fitted": 1962,
+   "noP": {
+    "sparse_category": 147
+   },
+   "withP": 1815,
+   "typeI": 0.0342,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.0836,
+    "firstRatioT": 0.0525
+   }
+  },
+  {
+   "cell": 81,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 53,
+   "refusedWhy": {
+    "separation": 53
+   },
+   "fitted": 1947,
+   "noP": {
+    "sparse_category": 128
+   },
+   "withP": 1819,
+   "typeI": 0.0286,
+   "mcse": 0.0039,
+   "notUsed": {
+    "jointF": 0.0673,
+    "firstRatioT": 0.0591
+   }
+  },
+  {
+   "cell": 82,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 134,
+   "refusedWhy": {
+    "separation": 134
+   },
+   "fitted": 1866,
+   "noP": {
+    "sparse_category": 274
+   },
+   "withP": 1592,
+   "typeI": 0.0339,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0932,
+    "firstRatioT": 0.0723
+   }
+  },
+  {
+   "cell": 83,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 48,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 55,
+   "refusedWhy": {
+    "separation": 55
+   },
+   "fitted": 1945,
+   "noP": {
+    "sparse_category": 109
+   },
+   "withP": 1836,
+   "typeI": 0.0332,
+   "mcse": 0.0042,
+   "notUsed": {
+    "jointF": 0.0746,
+    "firstRatioT": 0.0499
+   }
+  },
+  {
+   "cell": 84,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 2
+   },
+   "withP": 1997,
+   "typeI": 0.0381,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.0625,
+    "firstRatioT": 0.054
+   }
+  },
+  {
+   "cell": 85,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 2,
+   "refusedWhy": {
+    "separation": 2
+   },
+   "fitted": 1998,
+   "noP": {
+    "sparse_category": 1
+   },
+   "withP": 1997,
+   "typeI": 0.0371,
+   "mcse": 0.0042,
+   "notUsed": {
+    "jointF": 0.0571,
+    "firstRatioT": 0.0526
+   }
+  },
+  {
+   "cell": 86,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 12,
+   "refusedWhy": {
+    "separation": 12
+   },
+   "fitted": 1988,
+   "noP": {
+    "sparse_category": 5
+   },
+   "withP": 1983,
+   "typeI": 0.0242,
+   "mcse": 0.0035,
+   "notUsed": {
+    "jointF": 0.0578,
+    "firstRatioT": 0.0548
+   }
+  },
+  {
+   "cell": 87,
+   "groups": 3,
+   "categories": 3,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 80,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 4
+   },
+   "withP": 1995,
+   "typeI": 0.0376,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.061,
+    "firstRatioT": 0.0595
+   }
+  },
+  {
+   "cell": 88,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 416,
+   "refusedWhy": {
+    "separation": 416
+   },
+   "fitted": 1584,
+   "noP": {
+    "sparse_category": 1389
+   },
+   "withP": 195,
+   "typeI": 0.0256,
+   "mcse": 0.0113,
+   "notUsed": {
+    "jointF": 0.2607,
+    "firstRatioT": 0.1029
+   }
+  },
+  {
+   "cell": 89,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 441,
+   "refusedWhy": {
+    "separation": 441
+   },
+   "fitted": 1559,
+   "noP": {
+    "sparse_category": 1351
+   },
+   "withP": 208,
+   "typeI": 0.0096,
+   "mcse": 0.0068,
+   "notUsed": {
+    "jointF": 0.2399,
+    "firstRatioT": 0.0885
+   }
+  },
+  {
+   "cell": 90,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 955,
+   "refusedWhy": {
+    "separation": 955
+   },
+   "fitted": 1045,
+   "noP": {
+    "sparse_category": 1014
+   },
+   "withP": 31,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.2766,
+    "firstRatioT": 0.1062
+   }
+  },
+  {
+   "cell": 91,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 64,
+   "refusedWhy": {
+    "separation": 64
+   },
+   "fitted": 1936,
+   "noP": {
+    "sparse_category": 404
+   },
+   "withP": 1532,
+   "typeI": 0.0392,
+   "mcse": 0.005,
+   "notUsed": {
+    "jointF": 0.1224,
+    "firstRatioT": 0.0981
+   }
+  },
+  {
+   "cell": 92,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 67,
+   "refusedWhy": {
+    "separation": 67
+   },
+   "fitted": 1933,
+   "noP": {
+    "sparse_category": 405
+   },
+   "withP": 1528,
+   "typeI": 0.0438,
+   "mcse": 0.0052,
+   "notUsed": {
+    "jointF": 0.1335,
+    "firstRatioT": 0.075
+   }
+  },
+  {
+   "cell": 93,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 230,
+   "refusedWhy": {
+    "separation": 230
+   },
+   "fitted": 1770,
+   "noP": {
+    "sparse_category": 858
+   },
+   "withP": 912,
+   "typeI": 0.0252,
+   "mcse": 0.0052,
+   "notUsed": {
+    "jointF": 0.1475,
+    "firstRatioT": 0.0904
+   }
+  },
+  {
+   "cell": 94,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 4,
+   "refusedWhy": {
+    "separation": 4
+   },
+   "fitted": 1996,
+   "noP": {
+    "sparse_category": 28
+   },
+   "withP": 1968,
+   "typeI": 0.0401,
+   "mcse": 0.0044,
+   "notUsed": {
+    "jointF": 0.0767,
+    "firstRatioT": 0.0601
+   }
+  },
+  {
+   "cell": 95,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 4,
+   "refusedWhy": {
+    "separation": 4
+   },
+   "fitted": 1996,
+   "noP": {
+    "sparse_category": 42
+   },
+   "withP": 1954,
+   "typeI": 0.0409,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0797,
+    "firstRatioT": 0.0601
+   }
+  },
+  {
+   "cell": 96,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 53,
+   "refusedWhy": {
+    "separation": 53
+   },
+   "fitted": 1947,
+   "noP": {
+    "sparse_category": 132
+   },
+   "withP": 1815,
+   "typeI": 0.0364,
+   "mcse": 0.0044,
+   "notUsed": {
+    "jointF": 0.1073,
+    "firstRatioT": 0.077
+   }
+  },
+  {
+   "cell": 97,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.0385,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.06,
+    "firstRatioT": 0.048
+   }
+  },
+  {
+   "cell": 98,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.042,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0585,
+    "firstRatioT": 0.048
+   }
+  },
+  {
+   "cell": 99,
+   "groups": 3,
+   "categories": 3,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 2
+   },
+   "withP": 1997,
+   "typeI": 0.0351,
+   "mcse": 0.0041,
+   "notUsed": {
+    "jointF": 0.072,
+    "firstRatioT": 0.059
+   }
+  },
+  {
+   "cell": 100,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 63,
+   "refusedWhy": {
+    "separation": 63
+   },
+   "fitted": 1937,
+   "noP": {
+    "sparse_category": 1089
+   },
+   "withP": 848,
+   "typeI": 0.0401,
+   "mcse": 0.0067,
+   "notUsed": {
+    "jointF": 0.2473,
+    "firstRatioT": 0.0981
+   }
+  },
+  {
+   "cell": 101,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 75,
+   "refusedWhy": {
+    "separation": 75
+   },
+   "fitted": 1925,
+   "noP": {
+    "sparse_category": 1127
+   },
+   "withP": 798,
+   "typeI": 0.0263,
+   "mcse": 0.0057,
+   "notUsed": {
+    "jointF": 0.2514,
+    "firstRatioT": 0.1091
+   }
+  },
+  {
+   "cell": 102,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 204,
+   "refusedWhy": {
+    "separation": 204
+   },
+   "fitted": 1796,
+   "noP": {
+    "sparse_category": 1451
+   },
+   "withP": 345,
+   "typeI": 0.0145,
+   "mcse": 0.0064,
+   "notUsed": {
+    "jointF": 0.3012,
+    "firstRatioT": 0.1219
+   }
+  },
+  {
+   "cell": 103,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 20,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 65,
+   "refusedWhy": {
+    "separation": 65
+   },
+   "fitted": 1935,
+   "noP": {
+    "sparse_category": 914
+   },
+   "withP": 1021,
+   "typeI": 0.0313,
+   "mcse": 0.0055,
+   "notUsed": {
+    "jointF": 0.2429,
+    "firstRatioT": 0.092
+   }
+  },
+  {
+   "cell": 104,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 2,
+   "refusedWhy": {
+    "separation": 2
+   },
+   "fitted": 1998,
+   "noP": {
+    "sparse_category": 93
+   },
+   "withP": 1905,
+   "typeI": 0.0483,
+   "mcse": 0.0049,
+   "notUsed": {
+    "jointF": 0.1236,
+    "firstRatioT": 0.0721
+   }
+  },
+  {
+   "cell": 105,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 7,
+   "refusedWhy": {
+    "separation": 7
+   },
+   "fitted": 1993,
+   "noP": {
+    "sparse_category": 92
+   },
+   "withP": 1901,
+   "typeI": 0.0489,
+   "mcse": 0.0049,
+   "notUsed": {
+    "jointF": 0.1199,
+    "firstRatioT": 0.0687
+   }
+  },
+  {
+   "cell": 106,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 25,
+   "refusedWhy": {
+    "separation": 25
+   },
+   "fitted": 1975,
+   "noP": {
+    "sparse_category": 303
+   },
+   "withP": 1672,
+   "typeI": 0.0317,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.1696,
+    "firstRatioT": 0.0932
+   }
+  },
+  {
+   "cell": 107,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 32,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 5,
+   "refusedWhy": {
+    "separation": 5
+   },
+   "fitted": 1995,
+   "noP": {
+    "sparse_category": 82
+   },
+   "withP": 1913,
+   "typeI": 0.047,
+   "mcse": 0.0048,
+   "notUsed": {
+    "jointF": 0.1439,
+    "firstRatioT": 0.0762
+   }
+  },
+  {
+   "cell": 108,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.0375,
+   "mcse": 0.0042,
+   "notUsed": {
+    "jointF": 0.084,
+    "firstRatioT": 0.061
+   }
+  },
+  {
+   "cell": 109,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {
+    "sparse_category": 3
+   },
+   "withP": 1997,
+   "typeI": 0.0466,
+   "mcse": 0.0047,
+   "notUsed": {
+    "jointF": 0.0975,
+    "firstRatioT": 0.0665
+   }
+  },
+  {
+   "cell": 110,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 17
+   },
+   "withP": 1982,
+   "typeI": 0.0378,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.0975,
+    "firstRatioT": 0.0655
+   }
+  },
+  {
+   "cell": 111,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 48,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 1
+   },
+   "withP": 1998,
+   "typeI": 0.0485,
+   "mcse": 0.0048,
+   "notUsed": {
+    "jointF": 0.0885,
+    "firstRatioT": 0.061
+   }
+  },
+  {
+   "cell": 112,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.0455,
+   "mcse": 0.0047,
+   "notUsed": {
+    "jointF": 0.0695,
+    "firstRatioT": 0.0565
+   }
+  },
+  {
+   "cell": 113,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.039,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.064,
+    "firstRatioT": 0.0535
+   }
+  },
+  {
+   "cell": 114,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {
+    "sparse_category": 1
+   },
+   "withP": 1999,
+   "typeI": 0.0315,
+   "mcse": 0.0039,
+   "notUsed": {
+    "jointF": 0.082,
+    "firstRatioT": 0.0625
+   }
+  },
+  {
+   "cell": 115,
+   "groups": 3,
+   "categories": 3,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 80,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.0345,
+   "mcse": 0.0041,
+   "notUsed": {
+    "jointF": 0.07,
+    "firstRatioT": 0.0445
+   }
+  },
+  {
+   "cell": 116,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1810,
+   "refusedWhy": {
+    "separation": 1809,
+    "model_not_fitted": 1
+   },
+   "fitted": 190,
+   "noP": {
+    "sparse_category": 190
+   },
+   "withP": 0,
+   "typeI": null,
+   "mcse": null,
+   "notUsed": {
+    "jointF": 0.3316,
+    "firstRatioT": 0.0684
+   }
+  },
+  {
+   "cell": 117,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1810,
+   "refusedWhy": {
+    "separation": 1809,
+    "model_not_fitted": 1
+   },
+   "fitted": 190,
+   "noP": {
+    "sparse_category": 190
+   },
+   "withP": 0,
+   "typeI": null,
+   "mcse": null,
+   "notUsed": {
+    "jointF": 0.3263,
+    "firstRatioT": 0.0632
+   }
+  },
+  {
+   "cell": 118,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1942,
+   "refusedWhy": {
+    "separation": 1942
+   },
+   "fitted": 58,
+   "noP": {
+    "sparse_category": 58
+   },
+   "withP": 0,
+   "typeI": null,
+   "mcse": null,
+   "notUsed": {
+    "jointF": 0.4483,
+    "firstRatioT": 0.1379
+   }
+  },
+  {
+   "cell": 119,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 5,
+   "subjects": 20,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1682,
+   "refusedWhy": {
+    "separation": 1679,
+    "model_not_fitted": 3
+   },
+   "fitted": 318,
+   "noP": {
+    "sparse_category": 318
+   },
+   "withP": 0,
+   "typeI": null,
+   "mcse": null,
+   "notUsed": {
+    "jointF": 0.2547,
+    "firstRatioT": 0.0881
+   }
+  },
+  {
+   "cell": 120,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 995,
+   "refusedWhy": {
+    "separation": 995
+   },
+   "fitted": 1005,
+   "noP": {
+    "sparse_category": 897
+   },
+   "withP": 108,
+   "typeI": 0.0278,
+   "mcse": 0.0158,
+   "notUsed": {
+    "jointF": 0.1662,
+    "firstRatioT": 0.0677
+   }
+  },
+  {
+   "cell": 121,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1036,
+   "refusedWhy": {
+    "separation": 1036
+   },
+   "fitted": 964,
+   "noP": {
+    "sparse_category": 847
+   },
+   "withP": 117,
+   "typeI": 0.0171,
+   "mcse": 0.012,
+   "notUsed": {
+    "jointF": 0.1784,
+    "firstRatioT": 0.0851
+   }
+  },
+  {
+   "cell": 122,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1326,
+   "refusedWhy": {
+    "separation": 1326
+   },
+   "fitted": 674,
+   "noP": {
+    "sparse_category": 648
+   },
+   "withP": 26,
+   "typeI": 0.0385,
+   "mcse": 0.0377,
+   "notUsed": {
+    "jointF": 0.1973,
+    "firstRatioT": 0.0682
+   }
+  },
+  {
+   "cell": 123,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 8,
+   "subjects": 32,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 814,
+   "refusedWhy": {
+    "separation": 814
+   },
+   "fitted": 1186,
+   "noP": {
+    "sparse_category": 949
+   },
+   "withP": 237,
+   "typeI": 0.0169,
+   "mcse": 0.0084,
+   "notUsed": {
+    "jointF": 0.1518,
+    "firstRatioT": 0.059
+   }
+  },
+  {
+   "cell": 124,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 361,
+   "refusedWhy": {
+    "separation": 361
+   },
+   "fitted": 1639,
+   "noP": {
+    "sparse_category": 626
+   },
+   "withP": 1013,
+   "typeI": 0.0257,
+   "mcse": 0.005,
+   "notUsed": {
+    "jointF": 0.0927,
+    "firstRatioT": 0.0628
+   }
+  },
+  {
+   "cell": 125,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 343,
+   "refusedWhy": {
+    "separation": 343
+   },
+   "fitted": 1657,
+   "noP": {
+    "sparse_category": 630
+   },
+   "withP": 1027,
+   "typeI": 0.0341,
+   "mcse": 0.0057,
+   "notUsed": {
+    "jointF": 0.1014,
+    "firstRatioT": 0.0688
+   }
+  },
+  {
+   "cell": 126,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 576,
+   "refusedWhy": {
+    "separation": 576
+   },
+   "fitted": 1424,
+   "noP": {
+    "sparse_category": 831
+   },
+   "withP": 593,
+   "typeI": 0.0152,
+   "mcse": 0.005,
+   "notUsed": {
+    "jointF": 0.1306,
+    "firstRatioT": 0.0576
+   }
+  },
+  {
+   "cell": 127,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 12,
+   "subjects": 48,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 275,
+   "refusedWhy": {
+    "separation": 275
+   },
+   "fitted": 1725,
+   "noP": {
+    "sparse_category": 503
+   },
+   "withP": 1222,
+   "typeI": 0.0237,
+   "mcse": 0.0044,
+   "notUsed": {
+    "jointF": 0.1003,
+    "firstRatioT": 0.0539
+   }
+  },
+  {
+   "cell": 128,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 39,
+   "refusedWhy": {
+    "separation": 39
+   },
+   "fitted": 1961,
+   "noP": {
+    "sparse_category": 60
+   },
+   "withP": 1901,
+   "typeI": 0.0389,
+   "mcse": 0.0044,
+   "notUsed": {
+    "jointF": 0.077,
+    "firstRatioT": 0.0571
+   }
+  },
+  {
+   "cell": 129,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 29,
+   "refusedWhy": {
+    "separation": 29
+   },
+   "fitted": 1971,
+   "noP": {
+    "sparse_category": 65
+   },
+   "withP": 1906,
+   "typeI": 0.0283,
+   "mcse": 0.0038,
+   "notUsed": {
+    "jointF": 0.068,
+    "firstRatioT": 0.0599
+   }
+  },
+  {
+   "cell": 130,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 85,
+   "refusedWhy": {
+    "separation": 85
+   },
+   "fitted": 1915,
+   "noP": {
+    "sparse_category": 160
+   },
+   "withP": 1755,
+   "typeI": 0.0319,
+   "mcse": 0.0042,
+   "notUsed": {
+    "jointF": 0.0846,
+    "firstRatioT": 0.0601
+   }
+  },
+  {
+   "cell": 131,
+   "groups": 3,
+   "categories": 4,
+   "times": 3,
+   "subjectsPerGroup": 20,
+   "subjects": 80,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 30,
+   "refusedWhy": {
+    "separation": 30
+   },
+   "fitted": 1970,
+   "noP": {
+    "sparse_category": 55
+   },
+   "withP": 1915,
+   "typeI": 0.0303,
+   "mcse": 0.0039,
+   "notUsed": {
+    "jointF": 0.0695,
+    "firstRatioT": 0.0528
+   }
+  },
+  {
+   "cell": 132,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1150,
+   "refusedWhy": {
+    "separation": 1150
+   },
+   "fitted": 850,
+   "noP": {
+    "sparse_category": 847
+   },
+   "withP": 3,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.4835,
+    "firstRatioT": 0.1235
+   }
+  },
+  {
+   "cell": 133,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1195,
+   "refusedWhy": {
+    "separation": 1195
+   },
+   "fitted": 805,
+   "noP": {
+    "sparse_category": 804
+   },
+   "withP": 1,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.5143,
+    "firstRatioT": 0.1043
+   }
+  },
+  {
+   "cell": 134,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1676,
+   "refusedWhy": {
+    "separation": 1676
+   },
+   "fitted": 324,
+   "noP": {
+    "sparse_category": 324
+   },
+   "withP": 0,
+   "typeI": null,
+   "mcse": null,
+   "notUsed": {
+    "jointF": 0.4722,
+    "firstRatioT": 0.0957
+   }
+  },
+  {
+   "cell": 135,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 408,
+   "refusedWhy": {
+    "separation": 408
+   },
+   "fitted": 1592,
+   "noP": {
+    "sparse_category": 1080
+   },
+   "withP": 512,
+   "typeI": 0.0313,
+   "mcse": 0.0077,
+   "notUsed": {
+    "jointF": 0.2142,
+    "firstRatioT": 0.0791
+   }
+  },
+  {
+   "cell": 136,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 351,
+   "refusedWhy": {
+    "separation": 351
+   },
+   "fitted": 1649,
+   "noP": {
+    "sparse_category": 1129
+   },
+   "withP": 520,
+   "typeI": 0.0558,
+   "mcse": 0.0101,
+   "notUsed": {
+    "jointF": 0.2553,
+    "firstRatioT": 0.0988
+   }
+  },
+  {
+   "cell": 137,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 804,
+   "refusedWhy": {
+    "separation": 804
+   },
+   "fitted": 1196,
+   "noP": {
+    "sparse_category": 1099
+   },
+   "withP": 97,
+   "typeI": 0.0412,
+   "mcse": 0.0202,
+   "notUsed": {
+    "jointF": 0.2742,
+    "firstRatioT": 0.112
+   }
+  },
+  {
+   "cell": 138,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 66,
+   "refusedWhy": {
+    "separation": 66
+   },
+   "fitted": 1934,
+   "noP": {
+    "sparse_category": 311
+   },
+   "withP": 1623,
+   "typeI": 0.0407,
+   "mcse": 0.0049,
+   "notUsed": {
+    "jointF": 0.1308,
+    "firstRatioT": 0.0703
+   }
+  },
+  {
+   "cell": 139,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 72,
+   "refusedWhy": {
+    "separation": 72
+   },
+   "fitted": 1928,
+   "noP": {
+    "sparse_category": 334
+   },
+   "withP": 1594,
+   "typeI": 0.0458,
+   "mcse": 0.0052,
+   "notUsed": {
+    "jointF": 0.1385,
+    "firstRatioT": 0.0586
+   }
+  },
+  {
+   "cell": 140,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 259,
+   "refusedWhy": {
+    "separation": 259
+   },
+   "fitted": 1741,
+   "noP": {
+    "sparse_category": 675
+   },
+   "withP": 1066,
+   "typeI": 0.0291,
+   "mcse": 0.0051,
+   "notUsed": {
+    "jointF": 0.1654,
+    "firstRatioT": 0.0925
+   }
+  },
+  {
+   "cell": 141,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 2,
+   "refusedWhy": {
+    "separation": 2
+   },
+   "fitted": 1998,
+   "noP": {
+    "sparse_category": 11
+   },
+   "withP": 1987,
+   "typeI": 0.0413,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.0796,
+    "firstRatioT": 0.0611
+   }
+  },
+  {
+   "cell": 142,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 2,
+   "refusedWhy": {
+    "separation": 2
+   },
+   "fitted": 1998,
+   "noP": {
+    "sparse_category": 16
+   },
+   "withP": 1982,
+   "typeI": 0.0298,
+   "mcse": 0.0038,
+   "notUsed": {
+    "jointF": 0.0696,
+    "firstRatioT": 0.0516
+   }
+  },
+  {
+   "cell": 143,
+   "groups": 3,
+   "categories": 4,
+   "times": 4,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 19,
+   "refusedWhy": {
+    "separation": 19
+   },
+   "fitted": 1981,
+   "noP": {
+    "sparse_category": 64
+   },
+   "withP": 1917,
+   "typeI": 0.0386,
+   "mcse": 0.0044,
+   "notUsed": {
+    "jointF": 0.1035,
+    "firstRatioT": 0.0676
+   }
+  },
+  {
+   "cell": 144,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 374,
+   "refusedWhy": {
+    "separation": 374
+   },
+   "fitted": 1626,
+   "noP": {
+    "sparse_category": 1542
+   },
+   "withP": 84,
+   "typeI": 0.0833,
+   "mcse": 0.0302,
+   "notUsed": {
+    "jointF": 0.5012,
+    "firstRatioT": 0.1335
+   }
+  },
+  {
+   "cell": 145,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 376,
+   "refusedWhy": {
+    "separation": 376
+   },
+   "fitted": 1624,
+   "noP": {
+    "sparse_category": 1530
+   },
+   "withP": 94,
+   "typeI": 0.0213,
+   "mcse": 0.0149,
+   "notUsed": {
+    "jointF": 0.5018,
+    "firstRatioT": 0.1349
+   }
+  },
+  {
+   "cell": 146,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 15,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 781,
+   "refusedWhy": {
+    "separation": 781
+   },
+   "fitted": 1219,
+   "noP": {
+    "sparse_category": 1216
+   },
+   "withP": 3,
+   "typeI": 0,
+   "mcse": 0,
+   "notUsed": {
+    "jointF": 0.5414,
+    "firstRatioT": 0.1575
+   }
+  },
+  {
+   "cell": 147,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 5,
+   "subjects": 20,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 302,
+   "refusedWhy": {
+    "separation": 302
+   },
+   "fitted": 1698,
+   "noP": {
+    "sparse_category": 1456
+   },
+   "withP": 242,
+   "typeI": 0.0289,
+   "mcse": 0.0108,
+   "notUsed": {
+    "jointF": 0.4364,
+    "firstRatioT": 0.116
+   }
+  },
+  {
+   "cell": 148,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 52,
+   "refusedWhy": {
+    "separation": 52
+   },
+   "fitted": 1948,
+   "noP": {
+    "sparse_category": 534
+   },
+   "withP": 1414,
+   "typeI": 0.0438,
+   "mcse": 0.0054,
+   "notUsed": {
+    "jointF": 0.2397,
+    "firstRatioT": 0.1022
+   }
+  },
+  {
+   "cell": 149,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 46,
+   "refusedWhy": {
+    "separation": 46
+   },
+   "fitted": 1954,
+   "noP": {
+    "sparse_category": 585
+   },
+   "withP": 1369,
+   "typeI": 0.0482,
+   "mcse": 0.0058,
+   "notUsed": {
+    "jointF": 0.2364,
+    "firstRatioT": 0.0926
+   }
+  },
+  {
+   "cell": 150,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 24,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 158,
+   "refusedWhy": {
+    "separation": 158
+   },
+   "fitted": 1842,
+   "noP": {
+    "sparse_category": 1063
+   },
+   "withP": 779,
+   "typeI": 0.0398,
+   "mcse": 0.007,
+   "notUsed": {
+    "jointF": 0.291,
+    "firstRatioT": 0.1086
+   }
+  },
+  {
+   "cell": 151,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 8,
+   "subjects": 32,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 49,
+   "refusedWhy": {
+    "separation": 49
+   },
+   "fitted": 1951,
+   "noP": {
+    "sparse_category": 436
+   },
+   "withP": 1515,
+   "typeI": 0.035,
+   "mcse": 0.0047,
+   "notUsed": {
+    "jointF": 0.2112,
+    "firstRatioT": 0.0856
+   }
+  },
+  {
+   "cell": 152,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 1,
+   "refusedWhy": {
+    "separation": 1
+   },
+   "fitted": 1999,
+   "noP": {
+    "sparse_category": 46
+   },
+   "withP": 1953,
+   "typeI": 0.043,
+   "mcse": 0.0046,
+   "notUsed": {
+    "jointF": 0.1156,
+    "firstRatioT": 0.0725
+   }
+  },
+  {
+   "cell": 153,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 3,
+   "refusedWhy": {
+    "separation": 3
+   },
+   "fitted": 1997,
+   "noP": {
+    "sparse_category": 54
+   },
+   "withP": 1943,
+   "typeI": 0.0479,
+   "mcse": 0.0048,
+   "notUsed": {
+    "jointF": 0.1162,
+    "firstRatioT": 0.0651
+   }
+  },
+  {
+   "cell": 154,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 36,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 23,
+   "refusedWhy": {
+    "separation": 23
+   },
+   "fitted": 1977,
+   "noP": {
+    "sparse_category": 208
+   },
+   "withP": 1769,
+   "typeI": 0.048,
+   "mcse": 0.0051,
+   "notUsed": {
+    "jointF": 0.1821,
+    "firstRatioT": 0.0986
+   }
+  },
+  {
+   "cell": 155,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 12,
+   "subjects": 48,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 2,
+   "refusedWhy": {
+    "separation": 2
+   },
+   "fitted": 1998,
+   "noP": {
+    "sparse_category": 40
+   },
+   "withP": 1958,
+   "typeI": 0.0301,
+   "mcse": 0.0039,
+   "notUsed": {
+    "jointF": 0.1076,
+    "firstRatioT": 0.0581
+   }
+  },
+  {
+   "cell": 156,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "intercepts",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.0415,
+   "mcse": 0.0045,
+   "notUsed": {
+    "jointF": 0.076,
+    "firstRatioT": 0.0685
+   }
+  },
+  {
+   "cell": 157,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "slopes",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.04,
+   "mcse": 0.0044,
+   "notUsed": {
+    "jointF": 0.0765,
+    "firstRatioT": 0.0575
+   }
+  },
+  {
+   "cell": 158,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 60,
+   "variant": "dropout",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {
+    "sparse_category": 2
+   },
+   "withP": 1998,
+   "typeI": 0.039,
+   "mcse": 0.0043,
+   "notUsed": {
+    "jointF": 0.103,
+    "firstRatioT": 0.0715
+   }
+  },
+  {
+   "cell": 159,
+   "groups": 3,
+   "categories": 4,
+   "times": 6,
+   "subjectsPerGroup": 20,
+   "subjects": 80,
+   "variant": "control_half",
+   "tau": 1,
+   "runs": 2000,
+   "refused": 0,
+   "refusedWhy": {},
+   "fitted": 2000,
+   "noP": {},
+   "withP": 2000,
+   "typeI": 0.037,
+   "mcse": 0.0042,
+   "notUsed": {
+    "jointF": 0.0785,
+    "firstRatioT": 0.0505
+   }
+  }
+ ]
+}

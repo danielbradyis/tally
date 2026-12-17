@@ -1,0 +1,475 @@
+{
+ "id": "logit3",
+ "test": "Logistic model with all three questions and every interaction (odds ratios)",
+ "family": "counts",
+ "for": "Does the chance of a yes (for example survived, mated) differ with a treatment, and does its effect depend on two other factors (for example sex and age)?",
+ "plain": "Compares the chance of a yes as odds ratios: above 1, a yes is more likely. It first asks whether the effect of the treatment depends on the other two factors, then gives that effect where it is read: in each combination when it depends on them, otherwise averaged over them.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "yes-no",
+   "title": "Each individual counted once",
+   "plain": "Every individual adds one to exactly one box of the table. If the same individual is counted twice, the test thinks it has more evidence than it does."
+  },
+  {
+   "id": "enough-events",
+   "title": "Enough yes and no answers in every combination",
+   "plain": "Every combination of the factors needs several yes and several no answers. With very few, the odds ratios become unstable or cannot be estimated."
+  }
+ ],
+ "notFor": "Not for a measurement or a count (use the models for those), or for combinations with no yes or no answer. Not for animals sharing a cage or tank that received the treatment. Read the interactions first; an odds ratio averaged over the other factors can mislead when one is present.",
+ "example": {
+  "title": "Mating on the first night by adult noise, juvenile noise and sex in field crickets",
+  "question": "Does traffic noise heard as an adult change the chance that a cricket mates on the first night it is offered a partner, and does that depend on the noise it heard as a juvenile and on its sex?",
+  "source": "Welsh et al., Consistent traffic noise impacts few fitness-related traits in a field cricket, BMC Ecology and Evolution; Zenodo 10426209 (Dryad doi:10.5061/dryad.9w0vt4bnx). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "All 111 crickets reared silent or at 70 dBA as juveniles and kept silent or at 70 dBA as adults, with a mating trial (the 50 and 60 dBA groups left out). Yes when the cricket mated on the first night. Crickets were reared in shared boxes, so they are not fully independent and the P values are optimistic.",
+  "dataSha": "dd9a5ad91be8a089e2d637f4d6ab596d80ca48c50f17688ba68a100823c0a681"
+ },
+ "result": {
+  "words": "There was no significant interaction between adult noise, juvenile noise and sex for mated on the first night (logistic model, LR χ²(1) = 0.57, P = 0.45). Across all juvenile noise and sex groups, the odds ratio for 70 dBA against silent (above 1: a yes more likely) was 0.94 (95% CI 0.35 to 2.28; Holm-adjusted P = 0.89).",
+  "head": [
+   "Adult noise",
+   "Juvenile noise",
+   "Sex",
+   "n",
+   "Yes (%)"
+  ],
+  "rows": [
+   [
+    "silent",
+    "70 dBA",
+    "female",
+    "16",
+    "9 (56)"
+   ],
+   [
+    "silent",
+    "70 dBA",
+    "male",
+    "9",
+    "8 (89)"
+   ],
+   [
+    "silent",
+    "silent",
+    "female",
+    "15",
+    "8 (53)"
+   ],
+   [
+    "silent",
+    "silent",
+    "male",
+    "15",
+    "8 (53)"
+   ],
+   [
+    "70 dBA",
+    "70 dBA",
+    "female",
+    "13",
+    "8 (62)"
+   ],
+   [
+    "70 dBA",
+    "70 dBA",
+    "male",
+    "11",
+    "9 (82)"
+   ],
+   [
+    "70 dBA",
+    "silent",
+    "female",
+    "19",
+    "9 (47)"
+   ],
+   [
+    "70 dBA",
+    "silent",
+    "male",
+    "13",
+    "8 (62)"
+   ],
+   [
+    "Term",
+    "df",
+    "LR χ²",
+    "P"
+   ],
+   [
+    "Adult noise × Juvenile noise × Sex",
+    "1",
+    "0.57",
+    "0.4513"
+   ],
+   [
+    "Adult noise × Juvenile noise",
+    "1",
+    "0.06",
+    "0.8042"
+   ],
+   [
+    "Adult noise × Sex",
+    "1",
+    "0.01",
+    "0.9052"
+   ],
+   [
+    "Juvenile noise × Sex",
+    "1",
+    "1.64",
+    "0.1997"
+   ],
+   [
+    "Adult noise",
+    "1",
+    "0.02",
+    "0.8878"
+   ],
+   [
+    "Juvenile noise",
+    "1",
+    "4.40",
+    "0.036"
+   ],
+   [
+    "Sex",
+    "1",
+    "3.83",
+    "0.0504"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "logit_three_way",
+   "scale": "log",
+   "factors": {
+    "factor": "factor",
+    "by": [
+     "B",
+     "C"
+    ]
+   },
+   "levels": {
+    "factor": [
+     "silent",
+     "70 dBA"
+    ],
+    "B": [
+     "70 dBA",
+     "silent"
+    ],
+    "C": [
+     "female",
+     "male"
+    ]
+   },
+   "cells": [
+    {
+     "levels": {
+      "factor": "silent",
+      "B": "70 dBA",
+      "C": "female"
+     },
+     "n": 16,
+     "yes": 9,
+     "no": 7,
+     "share": 0.5625
+    },
+    {
+     "levels": {
+      "factor": "silent",
+      "B": "70 dBA",
+      "C": "male"
+     },
+     "n": 9,
+     "yes": 8,
+     "no": 1,
+     "share": 0.8888888888888888
+    },
+    {
+     "levels": {
+      "factor": "silent",
+      "B": "silent",
+      "C": "female"
+     },
+     "n": 15,
+     "yes": 8,
+     "no": 7,
+     "share": 0.5333333333333333
+    },
+    {
+     "levels": {
+      "factor": "silent",
+      "B": "silent",
+      "C": "male"
+     },
+     "n": 15,
+     "yes": 8,
+     "no": 7,
+     "share": 0.5333333333333333
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "B": "70 dBA",
+      "C": "female"
+     },
+     "n": 13,
+     "yes": 8,
+     "no": 5,
+     "share": 0.6153846153846154
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "B": "70 dBA",
+      "C": "male"
+     },
+     "n": 11,
+     "yes": 9,
+     "no": 2,
+     "share": 0.8181818181818182
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "B": "silent",
+      "C": "female"
+     },
+     "n": 19,
+     "yes": 9,
+     "no": 10,
+     "share": 0.47368421052631576
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "B": "silent",
+      "C": "male"
+     },
+     "n": 13,
+     "yes": 8,
+     "no": 5,
+     "share": 0.6153846153846154
+    }
+   ],
+   "model": {
+    "family": "binomial",
+    "link": "logit",
+    "method": "ml",
+    "fallback": null,
+    "logLik": -70.51445588303886,
+    "deviance": 141.02891176607773,
+    "dfResidual": 103
+   },
+   "test": {
+    "type": 3,
+    "coding": "sum_to_zero",
+    "statistic": "LR",
+    "method": "likelihood_ratio",
+    "rows": [
+     {
+      "term": "factor:B:C",
+      "df": 1,
+      "statistic": "LR",
+      "value": 0.5672716697732483,
+      "p": 0.451345123513212,
+      "shown": "0.45",
+      "belowFloor": false
+     },
+     {
+      "term": "factor:B",
+      "df": 1,
+      "statistic": "LR",
+      "value": 0.06147373652805754,
+      "p": 0.804181621632593,
+      "shown": "0.80",
+      "belowFloor": false
+     },
+     {
+      "term": "factor:C",
+      "df": 1,
+      "statistic": "LR",
+      "value": 0.014183965666575205,
+      "p": 0.905198939012818,
+      "shown": "0.91",
+      "belowFloor": false
+     },
+     {
+      "term": "B:C",
+      "df": 1,
+      "statistic": "LR",
+      "value": 1.6447489770464756,
+      "p": 0.19967513288472685,
+      "shown": "0.20",
+      "belowFloor": false
+     },
+     {
+      "term": "factor",
+      "df": 1,
+      "statistic": "LR",
+      "value": 0.01992230439918785,
+      "p": 0.8877542937695714,
+      "shown": "0.89",
+      "belowFloor": false
+     },
+     {
+      "term": "B",
+      "df": 1,
+      "statistic": "LR",
+      "value": 4.395690261878173,
+      "p": 0.03602987187866288,
+      "shown": "0.036",
+      "belowFloor": false
+     },
+     {
+      "term": "C",
+      "df": 1,
+      "statistic": "LR",
+      "value": 3.8287404550164865,
+      "p": 0.05038077901417688,
+      "shown": "0.050",
+      "belowFloor": false
+     }
+    ],
+    "alpha": 0.05
+   },
+   "interaction": {
+    "term": "factor:B:C",
+    "statistic": "LR",
+    "value": 0.5672716697732483,
+    "df": 1,
+    "p": 0.451345123513212,
+    "shown": "0.45",
+    "belowFloor": false,
+    "present": false,
+    "twoWay": {
+     "factor:B": false,
+     "factor:C": false,
+     "B:C": false
+    }
+   },
+   "effect": {
+    "kind": "ratio",
+    "measure": "odds_ratio",
+    "level": 0.95,
+    "interval": "profile",
+    "report": "main_effect",
+    "at": [],
+    "reason": "no_interaction",
+    "family": {
+     "adjustment": "holm",
+     "size": 1,
+     "rule": "each_against_control",
+     "control": "silent"
+    },
+    "contrasts": [
+     {
+      "estimate": 0.9372795889491996,
+      "logEstimate": -0.0647736538999664,
+      "se": 0.4600886301779776,
+      "interval": "profile",
+      "z": -0.1407851654036958,
+      "statistic": "LR",
+      "value": 0.019922304399273113,
+      "df": 1,
+      "p": 0.8877542937693329,
+      "shown": "0.89",
+      "belowFloor": false,
+      "pHolm": 0.8877542937693329,
+      "pHolmShown": "0.89",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "cautions": [
+    {
+     "id": "three_way_interaction_low_power",
+     "on": "interaction_test",
+     "smallestCell": 9
+    },
+    {
+     "id": "few_events_per_coefficient",
+     "on": "model",
+     "value": 6.285714285714286
+    }
+   ],
+   "checks": [
+    {
+     "id": "events_per_coefficient",
+     "statistic": "ratio",
+     "value": 6.285714285714286,
+     "events": 44,
+     "coefficients": 7,
+     "refuseBelow": 5,
+     "cautionBelow": 10,
+     "outcome": "few",
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_cell",
+     "statistic": "smallest_n",
+     "value": 9,
+     "outcome": "unequal_cells",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "total": 111,
+    "byCell": [
+     16,
+     9,
+     15,
+     15,
+     13,
+     11,
+     19,
+     13
+    ],
+    "yes": 67,
+    "no": 44
+   },
+   "sensitivity": {
+    "id": "type_2",
+    "basis": "catalogue_3_4",
+    "result": {
+     "type": 2,
+     "rows": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "sameClass": true
+   },
+   "units": {
+    "stated": true,
+    "n": 111,
+    "rows": 111
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "Mated on the first night was analysed with a logistic model (binomial, logit link) with adult noise, juvenile noise, sex and every interaction (Type III likelihood-ratio tests in the sum-to-zero coding, the highest interaction first); odds ratios of adult noise are given with profile-likelihood 95% confidence intervals, not adjusted, and P values adjusted by Holm's correction (α = 0.05).",
+  "results": "There was no significant interaction between adult noise, juvenile noise and sex for mated on the first night (logistic model, LR χ²(1) = 0.57, P = 0.45). Across all juvenile noise and sex groups, the odds ratio for 70 dBA against silent (above 1: a yes more likely) was 0.94 (95% CI 0.35 to 2.28; Holm-adjusted P = 0.89)."
+ },
+ "figure": {
+  "file": "logit3.svg",
+  "legend": "Share of crickets with a yes for mated on the first night by adult noise within each level of juvenile noise; sex in colour (key) (n = 9 to 19 crickets per group).",
+  "svgSha": "c30e40de91db912f14cd25f123a3b100c6a78dac847d75d7493ca76d6ad4d403"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

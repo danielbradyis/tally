@@ -1,0 +1,324 @@
+{
+ "id": "rmanova",
+ "test": "Repeated-measures ANOVA",
+ "family": "parametric",
+ "for": "Do the means differ between three or more conditions measured in the same individuals? Followed by paired t tests of every pair with Holm's correction.",
+ "plain": "Each individual is compared with itself across the conditions, so differences between individuals drop out. Tally always applies a correction (Greenhouse-Geisser) for differences between conditions that vary unevenly in spread, for example changes between days close together varying less than changes between days far apart.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "sphericity",
+   "title": "Differences between conditions equally variable (sphericity)",
+   "plain": "The test works best when the change between any two conditions varies about as much as the change between any other two. Measurements close in time are often more alike than ones far apart. Tally always applies a correction for this, so nothing needs testing first."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not for separate groups of units or for units missing a reading. When the conditions are not equally correlated the P value needs a correction, which Tally applies.",
+ "example": {
+  "title": "Muscle force at three times after caffeine",
+  "question": "Does maximal voluntary contraction force change over three time points after caffeine?",
+  "source": "Popesco et al., J Neurophysiol 136:94 (2026). Zenodo 20510676. CC BY 4.0; a subset of the data set.",
+  "licence": "CC BY 4.0",
+  "rows": "The caffeine condition, the 16 people measured at all three times. The data set does not state the unit of force.",
+  "dataSha": "c29a1fb335a3043022db6f790ee2cdd5708be6a1df69ae1e1f9dd5110df17c02"
+ },
+ "result": {
+  "words": "Maximal voluntary contraction was higher at Time 1 and at Time 2 than at Time 3; Time 1 and Time 2 did not differ significantly (mean difference, Time 2 minus Time 1: 0.95, 95% CI −4.14 to 6.04; Hedges’ gz = 0.09, 95% CI −0.37 to 0.56; P = 0.70). P values are Holm-adjusted for the three pairs. The 95% CIs are for each pair alone and are not adjusted; the P values are. The difference and Hedges’ gz of every pair, each with its 95% CI, are in Table 2. Hedges’ gz uses the SD of each pair’s differences. Repeated-measures ANOVA with the Huynh-Feldt correction: F(1.42, 21.35) = 6.65, ε = 0.71, P = 0.010.",
+  "head": [
+   "Condition",
+   "People",
+   "Maximal voluntary contraction, mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "Time 1",
+    "16",
+    "163.98 (147.15 to 180.80)"
+   ],
+   [
+    "Time 2",
+    "16",
+    "164.93 (147.38 to 182.47)"
+   ],
+   [
+    "Time 3",
+    "16",
+    "150.80 (137.18 to 164.42)"
+   ],
+   [
+    "Paired t-test, pair of conditions",
+    "Difference (95% CI)",
+    "Hedges’ gz (95% CI)",
+    "P"
+   ],
+   [
+    "Time 2 minus Time 1",
+    "0.95 (−4.14 to 6.04)",
+    "0.09 (−0.37 to 0.56)",
+    "0.6966"
+   ],
+   [
+    "Time 3 minus Time 2",
+    "−14.12 (−24.52 to −3.73)",
+    "−0.69 (−1.20 to −0.15)",
+    "0.0332"
+   ],
+   [
+    "Time 3 minus Time 1",
+    "−13.18 (−24.20 to −2.16)",
+    "−0.60 (−1.11 to −0.08)",
+    "0.0445"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "repeated",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "Time 1",
+     "n": 16,
+     "mean": 163.976875,
+     "sd": 31.57684483261957,
+     "median": 161.9
+    },
+    {
+     "name": "Time 2",
+     "n": 16,
+     "mean": 164.925625,
+     "sd": 32.93301686124934,
+     "median": 161.925
+    },
+    {
+     "name": "Time 3",
+     "n": 16,
+     "mean": 150.80125,
+     "sd": 25.558296206907066,
+     "median": 148.605
+    }
+   ],
+   "test": {
+    "statistic": "F",
+    "value": 6.653935006737155,
+    "df": [
+     1.4231815838656965,
+     21.34772375798545
+    ],
+    "dfUncorrected": [
+     2,
+     30
+    ],
+    "correction": "huynh_feldt_lecoutre",
+    "epsilon": 0.7115907919328482,
+    "epsilonUncapped": 0.7115907919328482,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.01040865075659182,
+    "shown": "0.010",
+    "belowFloor": false,
+    "table": {
+     "condition": {
+      "ss": 1994.6410124999975,
+      "df": 2
+     },
+     "units": {
+      "ss": 36527.07899166667,
+      "df": 15
+     },
+     "error": {
+      "ss": 4496.529520833333,
+      "df": 30
+     }
+    }
+   },
+   "effect": {
+    "kind": "difference",
+    "level": 0.95,
+    "family": {
+     "adjustment": "holm",
+     "size": 3,
+     "of": "all_pairs",
+     "control": null,
+     "error": "separate_per_pair"
+    },
+    "pairs": [
+     {
+      "estimate": 0.9487500000000004,
+      "se": 2.387181894165866,
+      "t": 0.39743515243588706,
+      "df": 15,
+      "p": 0.6966447998904282,
+      "shown": "0.70",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 0.6966447998904282,
+      "pHolmShown": "0.70",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": -13.175624999999997,
+      "se": 5.170357335229194,
+      "t": -2.5483006581045027,
+      "df": 15,
+      "p": 0.022272873501177678,
+      "shown": "0.022",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 0.044545747002355356,
+      "pHolmShown": "0.045",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": -14.124374999999997,
+      "se": 4.876001091122212,
+      "t": -2.896712846458628,
+      "df": 15,
+      "p": 0.01106820932166113,
+      "shown": "0.011",
+      "belowFloor": false,
+      "simultaneous": "bonferroni",
+      "pHolm": 0.03320462796498339,
+      "pHolmShown": "0.033",
+      "resultClass": "C0_difference",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "variance": {
+    "kind": "partial_eta_squared",
+    "partialEtaSquared": 0.30728525806819534,
+    "of": "population_partial_eta_squared",
+    "ci": [
+     0.018718080610535648,
+     0.546008013266004
+    ],
+    "level": 0.95,
+    "lambda": [
+     0.4089823654871907,
+     25.78623256447463
+    ],
+    "truncatedAtZero": false,
+    "method": "noncentral_f_inversion",
+    "conversion": "lambda_over_lambda_plus_n",
+    "conversionN": 21.440606489098204,
+    "conversionBasis": "epsilon_times_units_times_conditions_minus_1",
+    "units": 16,
+    "correction": "greenhouse_geisser",
+    "epsilon": 0.6700189527843189,
+    "approximate": true,
+    "dfDiffersFromTest": true,
+    "generalisedEtaSquared": {
+     "kind": "generalised_eta_squared",
+     "estimate": 0.04636732164893912,
+     "denominator": "condition_units_error",
+     "ci": null,
+     "reason": "no_published_interval"
+    }
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "model_residuals",
+     "outcome": "not_run",
+     "reason": "too_few_to_judge",
+     "rule": "table_df_40",
+     "basis": "table",
+     "n": 16,
+     "k": 3,
+     "needs": 40,
+     "dfRes": 30,
+     "switchesTest": false
+    },
+    {
+     "id": "sphericity",
+     "method": "mauchly",
+     "statistic": "W",
+     "value": 0.507504905877039,
+     "chiSquare": 9.495484619041836,
+     "df": 2,
+     "p": 0.008671250119176318,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "switchesTest": false
+    },
+    {
+     "id": "uncorrected_f",
+     "statistic": "F",
+     "value": 6.653935006737155,
+     "df": [
+      2,
+      30
+     ],
+     "p": 0.004058041199073619,
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "greenhouse_geisser",
+    "basis": "sphericity_correction",
+    "result": {
+     "epsilon": 0.6700189527843189,
+     "df": [
+      1.3400379055686378,
+      20.100568583529565
+     ],
+     "p": 0.011935304141196106,
+     "shown": "0.012",
+     "belowFloor": false,
+     "variance": {
+      "level": 0.95,
+      "truncatedAtZero": false,
+      "method": "noncentral_f_inversion",
+      "conversion": "lambda_over_lambda_plus_n",
+      "conversionN": 22.770905341851144,
+      "conversionBasis": "epsilon_times_units_times_conditions_minus_1",
+      "units": 16,
+      "correction": "huynh_feldt_lecoutre",
+      "epsilon": 0.7115907919328482,
+      "approximate": true
+     }
+    },
+    "sameClass": true
+   },
+   "counts": {
+    "byGroup": [
+     16,
+     16,
+     16
+    ],
+    "total": 16
+   }
+  }
+ },
+ "report": {
+  "methods": "Time 1, Time 2 and Time 3 were compared with one-way repeated-measures ANOVA with the Huynh-Feldt correction (Lecoutre's version), followed by paired t-tests of every pair with Holm's correction (α = 0.05).",
+  "results": "Maximal voluntary contraction was higher at Time 1 and at Time 2 than at Time 3; Time 1 and Time 2 did not differ significantly (mean difference, Time 2 minus Time 1: 0.95, 95% CI −4.14 to 6.04; Hedges’ gz = 0.09, 95% CI −0.37 to 0.56; P = 0.70). P values are Holm-adjusted for the three pairs. The 95% CIs are for each pair alone and are not adjusted; the P values are. The difference and Hedges’ gz of every pair, each with its 95% CI, are in Table 2. Hedges’ gz uses the SD of each pair’s differences. Repeated-measures ANOVA with the Huynh-Feldt correction: F(1.42, 21.35) = 6.65, ε = 0.71, P = 0.010."
+ },
+ "figure": {
+  "file": "rmanova.svg",
+  "legend": "Maximal voluntary contraction of people under 3 conditions (n = 16 people). Each dot is one person; tied values sit side by side. Grey lines join the readings of each person. Bold mark: mean.  Figure 2. Each pair of conditions listed in the table. Bold mark: mean difference. Bracket: 95% CI. Dashed line: no difference.",
+  "svgSha": "562a07242709602a31ba00eaa65d6f927e2b22af785718e9c59320f4265913b5"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

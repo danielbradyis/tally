@@ -1,0 +1,105 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C38, then row 21 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: One mean per plate, then the one-sample t test against the fixed value
+Reason: The wells in a plate are not independent, so each plate counts as one: Tally takes one mean per plate and holds those against the value (with 2 or 3 plates the test is very weak, as the power shows). The question is whether the average cell viability differs from a fixed value (20) set before the data. The one-sample t test gives the difference from it with a 95% interval.
+SEX AND GENDER (what the trialist chose, the wording with its source, and Tally's rules; nothing here is a test)
+- Cells: every donor or line has one sex, so sex is recorded for the methods and cannot be analysed (report 7(c)13).
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy wells take part.
+
+TALLY'S RESULTS ON THE DATASET
+Test: One mean per plate, then the one-sample t test against the fixed value; two-sided.
+Assumptions of the test: Independent values; roughly bell-shaped, or enough of them.
+1. mean in each holder: 23.1867, 26.88, 21.7833, 26.86, 25.16, 21.3767, 21.0933, 25.9167
+2. n (holders): 8
+3. fixed value: 20
+4. mean: 24.0321
+5. SD: 2.46086
+6. difference from the fixed value (mean minus value): 4.03208
+7. 95% interval: 1.97476, 6.08941
+8. t: 4.63434
+9. df: 7
+10. p: 0.00238544
+
+POWER AND PRECISION BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3. Generator: Tally stats.js rng, sfc32-v2. Monte Carlo standard error at most 1.6 percentage points on a share. Each made-up study is drawn by the generator of the dataset and goes through the same analysis as the results above.
+What each power figure is: the share of made-up studies in which the test above gives p below 0.05 (two-sided) when the true average differs from the fixed value by the stated amount. Assumptions: 8 holders of 3; SD 5; share of the variation between holders 0.2 (a default).
+Checking: the one-sample (or paired) t power from the noncentral t (statsmodels TTestPower, with the standardised difference = difference / SD of the values tested; with holders, the SD of the holder values is SD x sqrt(share + (1 - share) / per holder)), or a Wilcoxon simulation of your own; a share agrees within 3 x sqrt(SE1^2 + SE2^2).
+P1. Power at the smallest difference that would matter (6 %): 98.8%, about 10 times in 10.
+P2. False-alarm rate when there is no difference (the null run): 5.5%
+P3. Power if the spread is 0.75 or 1.5 times the stated SD: SD 3.75: 100.0%; SD 7.5: 81.0%
+P4. Power if the share of the variation between holders is lower or higher: 0.05: 99.9%; 0.5: 94.7%
+P5. Power curve (size of the difference %: power): 1.5: 18.9%; 3: 56.3%; 4.5: 89.6%; 6: 98.8%; 7.5: 100.0%; 9: 100.0%; 12: 100.0%; 18: 100.0%; 24: 100.0%
+P6. Smallest difference found in 80 of 100 studies like this one: about 3.93 %
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Cells in culture
+- The study uses 24 wells.
+- All the wells are treated the same.
+- You will measure cell viability once, at the end of 8 hours.
+- Is the average cell viability different from 20%?
+- The result will apply to the 24 wells of the set age from a female donor (all that are available).
+Main result: Cell viability (%)
+The dataset holds the values as they would be recorded; nothing was given on purpose.
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 24 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+- The values are centred on the typical value given (25); the fixed value is 20.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value: 25 (typed on the numbers screen)
+- Smallest difference that would matter: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	holder	value
+S001	H01	22.88
+S002	H01	24.14
+S003	H01	22.54
+S004	H02	28.51
+S005	H02	19.21
+S006	H02	32.92
+S007	H03	18.64
+S008	H03	21.72
+S009	H03	24.99
+S010	H04	31.74
+S011	H04	26.42
+S012	H04	22.42
+S013	H05	24.07
+S014	H05	27.74
+S015	H05	23.67
+S016	H06	21.96
+S017	H06	22.48
+S018	H06	19.69
+S019	H07	23.99
+S020	H07	22.45
+S021	H07	16.84
+S022	H08	28.99
+S023	H08	24.29
+S024	H08	24.47
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P6; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

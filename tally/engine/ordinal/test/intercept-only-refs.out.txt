@@ -1,0 +1,7 @@
+multinom average: 0.3750001 0.2500000 0.3749999 
+polr average: 0.3750003 0.2499997 0.3750000 
+model SE of each proportion sqrt(p(1-p)/n): 0.1711632992 0.1530931089 0.1711632992 
+larvae 18 cages 6 
+a p 0.3888888889 model SE 0.1149043856 cluster SE sqrt(G/(G-1) sum r^2)/n 0.1659793785 
+b p 0.2222222222 model SE 0.0979907893 cluster SE sqrt(G/(G-1) sum r^2)/n 0.09021642423 
+c p 0.3888888889 model SE 0.1149043856 cluster SE sqrt(G/(G-1) sum r^2)/n 0.1313814608 

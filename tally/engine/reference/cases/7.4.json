@@ -1,0 +1,30 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"7.4","name":"Friedman, pairwise signed-rank"},
+ "cases": [
+  {"id":"paired: friedman: tie-corrected chi-square and P as SciPy; pairwise exact signed-rank with Holm as statsmodels","method":"friedman: tie-corrected chi-square and P as SciPy; pairwise exact signed-rank with Holm as statsmodels","data":{"storedIn":"engine/results/test/paired.test.mjs","at":"test \"friedman: tie-corrected chi-square and P as SciPy; pairwise exact signed-rank with Holm as statsmodels\""},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"except the stored cases of docs/research/2026-11-16 R reference values/refs-2.json, read at run time). REF below is the output of the script at the end. (comment at line 2)","storedIn":"engine/results/test/paired.test.mjs","at":"line 4"},"test":{"file":"engine/results/test/paired.test.mjs","line":86},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"value at line 4","value":12.066666666666666,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"value at line 4 (2)","value":0.002397489014376519,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"value at line 4 (3)","value":0.015625,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"value at line 4 (4)","value":0.8000000000000003,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"value at line 4 (5)","value":0.0078125,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"value at line 4 (6)","value":0.0234375,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"bf.friedman.5x3","method":"friedmanExact","data":{"storedIn":"engine/ranks/test/reference2.json","at":"/cases/7/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"brute force (exact fractions); SciPy friedmanchisquare","storedIn":"engine/ranks/test/reference2.json","at":"/cases/7"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.12422839506172839,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"chi2","value":4.799999999999997,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"pChi2","value":0.09071795328941264,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"bf.friedman.4x4","method":"friedmanExact","data":{"storedIn":"engine/ranks/test/reference2.json","at":"/cases/8/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"brute force (exact fractions); SciPy friedmanchisquare","storedIn":"engine/ranks/test/reference2.json","at":"/cases/8"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0677806712962963,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"chi2","value":6.8999999999999915,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"pChi2","value":0.07515434256378799,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"bf.friedman.ties.5x3","method":"friedmanExact","data":{"storedIn":"engine/ranks/test/reference2.json","at":"/cases/9/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"brute force (exact fractions); SciPy friedmanchisquare","storedIn":"engine/ranks/test/reference2.json","at":"/cases/9"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.12962962962962962,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"chi2","value":4.235294117647061,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"pChi2","value":0.12031438840089911,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]}
+ ]}

@@ -1,0 +1,222 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"18.14","name":"Circular statistics"},
+ "cases": [
+  {"id":"datasets.two_hours","method":"datasets.two_hours","data":{"storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/two_hours/groups"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"18.14 | R version 4.3.3 (2024-02-29) | Rscript make_refs_18.14.R | F, kappa_exact, correction, p: base R from the published formula (besselI, uniroot, pf). circular: watson.williams.test(x, group) of the same angles.","storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/two_hours"},"test":{"file":"engine/rhythm/test/watsonwilliams.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pooled_mean_resultant_length","value":0.855716356846608,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"kappa_exact","value":3.80811497967301,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"correction","value":1.09847391741102,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"F","value":9.63332748126819,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"p","value":0.00469942820283824,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"resultant.day","value":10.6095810747187,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.day","value":2.09736388592591,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"resultant.night","value":12.4947605601397,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.night","value":2.79108916712579,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"circular.F","value":9.89391290227719,"tolerance":{"rel":0.002,"relFloor":1e-300}}
+   ]},
+  {"id":"datasets.three_degrees","method":"datasets.three_degrees","data":{"storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/three_degrees/groups"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"18.14 | R version 4.3.3 (2024-02-29) | Rscript make_refs_18.14.R | F, kappa_exact, correction, p: base R from the published formula (besselI, uniroot, pf). circular: watson.williams.test(x, group) of the same angles.","storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/three_degrees"},"test":{"file":"engine/rhythm/test/watsonwilliams.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pooled_mean_resultant_length","value":0.948391960156828,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"kappa_exact","value":9.96092664324392,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"correction","value":1.03764709985635,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"F","value":12.00418783349,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"p","value":0.000147877494433577,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"resultant.a","value":9.7355439651157,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.a","value":0.470257097482712,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"resultant.b","value":12.6581522118852,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.b","value":0.958896615625504,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"resultant.c","value":8.90323850817442,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.c","value":0.28844252586877,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"circular.F","value":12.3222201217725,"tolerance":{"rel":0.002,"relFloor":1e-300}}
+   ]},
+  {"id":"datasets.four_radians","method":"datasets.four_radians","data":{"storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/four_radians/groups"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"18.14 | R version 4.3.3 (2024-02-29) | Rscript make_refs_18.14.R | F, kappa_exact, correction, p: base R from the published formula (besselI, uniroot, pf). circular: watson.williams.test(x, group) of the same angles.","storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/four_radians"},"test":{"file":"engine/rhythm/test/watsonwilliams.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pooled_mean_resultant_length","value":0.756686595029122,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"kappa_exact","value":2.42587015309212,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"correction","value":1.15458370660194,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"F","value":4.36566232254695,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"p","value":0.00688589673876651,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"resultant.w","value":12.0124384887596,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.w","value":6.24644202284895,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"resultant.x","value":14.992062995936,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.x","value":0.241495452966181,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"resultant.y","value":18.1363255132032,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.y","value":0.547281682240934,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"resultant.z","value":14.6374140094017,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.z","value":6.02134201183661,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.z (2)","value":6.02134201183661,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"circular.F","value":4.44506670319072,"tolerance":{"rel":0.002,"relFloor":1e-300}}
+   ]},
+  {"id":"datasets.same_mean","method":"datasets.same_mean","data":{"storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/same_mean/groups"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"18.14 | R version 4.3.3 (2024-02-29) | Rscript make_refs_18.14.R | F, kappa_exact, correction, p: base R from the published formula (besselI, uniroot, pf). circular: watson.williams.test(x, group) of the same angles.","storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/same_mean"},"test":{"file":"engine/rhythm/test/watsonwilliams.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pooled_mean_resultant_length","value":0.935599765055641,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"kappa_exact","value":8.04345665575249,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"correction","value":1.04662174684957,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"F","value":1.80341307904861,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"p","value":0.192992269243267,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"resultant.p","value":10.2618144862494,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.p","value":3.04550898753239,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"resultant.q","value":12.192579875086,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.q","value":3.25405297432517,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"circular.F","value":1.80949101418207,"tolerance":{"rel":0.002,"relFloor":1e-300}}
+   ]},
+  {"id":"datasets.low_conc","method":"datasets.low_conc","data":{"storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/low_conc/groups"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"18.14 | R version 4.3.3 (2024-02-29) | Rscript make_refs_18.14.R | F, kappa_exact, correction, p: base R from the published formula (besselI, uniroot, pf). circular: watson.williams.test(x, group) of the same angles.","storedIn":"docs/jobs/partly-finish/b/refs-18.14.json","at":"/datasets/low_conc"},"test":{"file":"engine/rhythm/test/watsonwilliams.test.mjs","line":34},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pooled_mean_resultant_length","value":0.57556049018747,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"kappa_exact","value":1.41937311614464,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"correction","value":1.26420114326146,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"F","value":14.0562938492959,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"p","value":0.00081980533647686,"tolerance":{"rel":1e-8,"relFloor":1e-300}},
+    {"name":"resultant.u","value":9.53435095393492,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.u","value":0.809868166601156,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"resultant.v","value":7.73246375168919,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"mean_radians.v","value":2.39150522968959,"tolerance":{"rel":1e-12,"relFloor":1e-300}},
+    {"name":"circular.F","value":15.7995206343693,"tolerance":{"rel":0.002,"relFloor":1e-300}}
+   ]},
+  {"id":"circular-thresholds: Watson-Williams, the same simulation run through Tally (no direction, and a concentration of 1.5): ","method":"Watson-Williams, the same simulation run through Tally (no direction, and a concentration of 1.5): shares within 4 standard errors of the reference","data":{"storedIn":"engine/rhythm/test/circular-thresholds.test.mjs","at":"test \"Watson-Williams, the same simulation run through Tally (no direction, and a concentration of 1.5): shares within 4 standard errors of the reference\""},"reference":{"kind":"published","tool":"published values","version":"not recorded","call":"a von Mises angle in degrees, mean 180 (Best and Fisher 1979, Appl Stat 28:152, written from the published steps) (comment at line 123)","storedIn":"engine/rhythm/test/circular-thresholds.test.mjs","at":"line 134"},"test":{"file":"engine/rhythm/test/circular-thresholds.test.mjs","line":134},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"value at line 134","value":0.59642,"tolerance":{"abs":0.02}}
+   ]},
+  {"id":"circ-n5","method":"5 times","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/0"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/0"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.850601756349429,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":4.21672606656319,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":3.61761673952367,"tolerance":{"rel":1e-9}},
+    {"name":"mean (2)","value":4.21672606656319,"tolerance":{"asTested":1e-10}}
+   ]},
+  {"id":"circ-n7","method":"7 times, loosely clustered","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/1"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/1"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.417188199455835,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":3.1429193796029,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":1.21832195635641,"tolerance":{"rel":1e-9}},
+    {"name":"rayleighP","value":0.306812758702195,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-n8","method":"8 times","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/2"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/2"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.386500281620108,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":6.42221564355048,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":1.19505974153938,"tolerance":{"rel":1e-9}},
+    {"name":"rayleighP","value":0.312581051143495,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-large","method":"500 times round 15 h","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/3"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/3"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.614436102798258,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":15.2293359511287,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":188.765862210956,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-uniform","method":"40 times spread evenly at random","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/4"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/4"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.100296032376524,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":8.90166070404201,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":0.402371764418913,"tolerance":{"rel":1e-9}},
+    {"name":"rayleighP","value":0.671429046547235,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-uniform-exact","method":"4 times a quarter cycle apart: R is 0, no mean","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/5"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/5"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":4.33022389073241e-17,"tolerance":{"abs":1e-12}},
+    {"name":"rayleighZ","value":7.50033557754788e-33,"tolerance":{"statedIn":"engine/rhythm/test/circular.test.mjs:52"}}
+   ]},
+  {"id":"circ-concentrated","method":"20 times within minutes of 9 h","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/6"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/6"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.997280276400159,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":8.98134804024478,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":19.8913589939356,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-binned-4h","method":"30 times in 4 h bins (ties)","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/7"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/7"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.348010216963685,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":8.36642443631031,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":3.63333333333333,"tolerance":{"rel":1e-9}},
+    {"name":"rayleighP","value":0.0250780089469128,"tolerance":{"rel":1e-9}},
+    {"name":"resultantLength (2)","value":0.348010216963685,"tolerance":{"abs":1e-12}},
+    {"name":"resultantLength (3)","value":0.348010216963685,"tolerance":{"abs":1e-12}},
+    {"name":"resultantLength (4)","value":0.348010216963685,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"circ-binned-1h","method":"60 times in 1 h bins (ties)","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/8"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/8"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.721532829579438,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":19.4781194202177,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":31.2365774496546,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-wrap","method":"times on both sides of midnight, with 0 and 24","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/9"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/9"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.982962463956075,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":23.8756107586439,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":7.72972164437279,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-beyond-cycle","method":"times below 0 and above 24","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/10"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/10"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.973857340086162,"tolerance":{"abs":1e-12}},
+    {"name":"rayleighZ","value":6.63878683187786,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-period-12","method":"period 12","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/11"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/11"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.549427727483779,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":0.132187220589896,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":2.41496662182392,"tolerance":{"rel":1e-9}},
+    {"name":"rayleighP","value":0.0863174203894035,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-n49","method":"49 times, loosely clustered","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/16"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/16"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.504590227070261,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":6.97851775756969,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":12.4759535654861,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-n50","method":"50 times, loosely clustered","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/17"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/17"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.610160921282683,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":5.03076973565814,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":18.6148174930266,"tolerance":{"rel":1e-9}},
+    {"name":"rayleighZ (2)","value":18.6148174930266,"tolerance":{"rel":1e-9}},
+    {"name":"rayleighZ (3)","value":18.6148174930266,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-n10","method":"10 times","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/18"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/18"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":46},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.439837000408084,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":6.18874877162293,"tolerance":{"asTested":1e-10}},
+    {"name":"rayleighZ","value":1.93456586927981,"tolerance":{"rel":1e-9}},
+    {"name":"rayleighP","value":0.14506158481882,"tolerance":{"rel":1e-9}}
+   ]},
+  {"id":"circ-weighted-counts","method":"hourly activity counts: the centre of gravity","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/12"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/12"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":77},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.775532541390242,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":9.88853206318242,"tolerance":{"asTested":1e-10}},
+    {"name":"resultantLength (2)","value":0.775532541390242,"tolerance":{"abs":1e-12}},
+    {"name":"resultantLength (3)","value":0.775532541390242,"tolerance":{"abs":1e-12}},
+    {"name":"resultantLength (4)","value":0.775532541390242,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"circ-weighted-real","method":"weights that are not whole numbers, some zero","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/13"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/13"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":76},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sumWeights","value":14.835,"tolerance":{"rel":1e-12}},
+    {"name":"resultantLength","value":0.676409844784581,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":15.2812936251972,"tolerance":{"asTested":1e-10}}
+   ]},
+  {"id":"circ-weighted-wrap","method":"weights heaviest round midnight","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/14"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/circular/14"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":77},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.891051434314788,"tolerance":{"abs":1e-12}},
+    {"name":"mean","value":23.3835734343777,"tolerance":{"asTested":1e-10}}
+   ]},
+  {"id":"rayleighHighR.0","method":"rayleighHighR.0","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/0"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/0"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":148},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.806311977957433,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"rayleighHighR.1","method":"rayleighHighR.1","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/1"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/1"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":148},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.852773519914162,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"rayleighHighR.2","method":"rayleighHighR.2","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/2"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/2"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":148},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.874045798859476,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"rayleighHighR.3","method":"rayleighHighR.3","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/3"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/3"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":148},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.893895747257312,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"rayleighHighR.4","method":"rayleighHighR.4","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/4"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/4"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":148},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.918011073973514,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"rayleighHighR.5","method":"rayleighHighR.5","data":{"storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/5"},"reference":{"kind":"R","tool":"R, circular","version":"R 4.3.3, circular 0.5.0","call":"refs-circadian-core.R | tools: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"circular\":\"0.5.0\",\"stats\":\"lm, summary.lm, confint, pf, qf\"}","storedIn":"docs/jobs/circadian-core/refs-circadian-core.json","at":"/rayleighHighR/5"},"test":{"file":"engine/rhythm/test/circular.test.mjs","line":148},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"resultantLength","value":0.939279870813151,"tolerance":{"abs":1e-12}}
+   ]}
+ ]}

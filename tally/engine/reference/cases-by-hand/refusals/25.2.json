@@ -1,0 +1,295 @@
+{
+ "format": "tally-reference-refusals/1",
+ "statistic": {
+  "id": "25.2",
+  "name": "Dispersion, collocation"
+ },
+ "refusals": [
+  {
+   "id": "25.2.refuse.onepart",
+   "method": "Refusal: one part",
+   "data": {
+    "counts": [
+     5
+    ],
+    "sizes": [
+     100
+    ]
+   },
+   "source": {
+    "tool": "R (base)",
+    "version": "R version 4.3.3 (2024-02-29)",
+    "call": "length(counts); sum(counts); sum(sizes)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R",
+    "says": "Expected outcome: ok true, computable false, dp null, d null, mark 'not computable', reason 'needs at least 2 parts'. The numbers here are bookkeeping only."
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      5
+     ],
+     [
+      100
+     ]
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  },
+  {
+   "id": "25.2.refuse.absent",
+   "method": "Refusal: the word does not occur",
+   "data": {
+    "counts": [
+     0,
+     0,
+     0
+    ],
+    "sizes": [
+     100,
+     200,
+     300
+    ]
+   },
+   "source": {
+    "tool": "R (base)",
+    "version": "R version 4.3.3 (2024-02-29)",
+    "call": "length(counts); sum(counts); sum(sizes)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q190-25_2-dispersion.R",
+    "says": "Expected outcome: ok true, computable false, dp null, d null, mark 'not computable', reason 'the word does not occur'. The numbers here are bookkeeping only."
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      100,
+      200,
+      300
+     ]
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  },
+  {
+   "id": "25.2.refuse.badinput.missing",
+   "method": "Refusal: bad input (missing)",
+   "data": {
+    "counts": [
+     3,
+     null,
+     2
+    ],
+    "sizes": [
+     100,
+     100,
+     100
+    ]
+   },
+   "source": {
+    "tool": "none (documented behaviour)",
+    "version": "emmi-dispersion/1",
+    "call": "not an outside tool",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/25.2-refusals.json",
+    "says": "Case 25.2.refuse.badinput: Tally's documented behaviour is ok false, code 'bad_input' (dispersion.js lines 26 to 28). No outside tool gives an answer; checked directly in the JavaScript test."
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      3,
+      null,
+      2
+     ],
+     [
+      100,
+      100,
+      100
+     ]
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  },
+  {
+   "id": "25.2.refuse.badinput.count-gt-size",
+   "method": "Refusal: bad input (count-gt-size)",
+   "data": {
+    "counts": [
+     5,
+     1
+    ],
+    "sizes": [
+     4,
+     100
+    ]
+   },
+   "source": {
+    "tool": "none (documented behaviour)",
+    "version": "emmi-dispersion/1",
+    "call": "not an outside tool",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/25.2-refusals.json",
+    "says": "Case 25.2.refuse.badinput: Tally's documented behaviour is ok false, code 'bad_input' (dispersion.js lines 26 to 28). No outside tool gives an answer; checked directly in the JavaScript test."
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      100
+     ]
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  },
+  {
+   "id": "25.2.refuse.badinput.non-integer",
+   "method": "Refusal: bad input (non-integer)",
+   "data": {
+    "counts": [
+     1.5,
+     2
+    ],
+    "sizes": [
+     10,
+     10
+    ]
+   },
+   "source": {
+    "tool": "none (documented behaviour)",
+    "version": "emmi-dispersion/1",
+    "call": "not an outside tool",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/25.2-refusals.json",
+    "says": "Case 25.2.refuse.badinput: Tally's documented behaviour is ok false, code 'bad_input' (dispersion.js lines 26 to 28). No outside tool gives an answer; checked directly in the JavaScript test."
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      1.5,
+      2
+     ],
+     [
+      10,
+      10
+     ]
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  },
+  {
+   "id": "25.2.refuse.badinput.zero-size",
+   "method": "Refusal: bad input (zero-size)",
+   "data": {
+    "counts": [
+     0,
+     2
+    ],
+    "sizes": [
+     0,
+     10
+    ]
+   },
+   "source": {
+    "tool": "none (documented behaviour)",
+    "version": "emmi-dispersion/1",
+    "call": "not an outside tool",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/25.2-refusals.json",
+    "says": "Case 25.2.refuse.badinput: Tally's documented behaviour is ok false, code 'bad_input' (dispersion.js lines 26 to 28). No outside tool gives an answer; checked directly in the JavaScript test."
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      10
+     ]
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  },
+  {
+   "id": "25.2.refuse.badinput.length",
+   "method": "Refusal: bad input (length)",
+   "data": {
+    "counts": [
+     1,
+     2,
+     3
+    ],
+    "sizes": [
+     10,
+     10
+    ]
+   },
+   "source": {
+    "tool": "none (documented behaviour)",
+    "version": "emmi-dispersion/1",
+    "call": "not an outside tool",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/25.2-refusals.json",
+    "says": "Case 25.2.refuse.badinput: Tally's documented behaviour is ok false, code 'bad_input' (dispersion.js lines 26 to 28). No outside tool gives an answer; checked directly in the JavaScript test."
+   },
+   "engine": {
+    "module": "engine/reference/call.mjs",
+    "load": true,
+    "fn": "emmiDispersion",
+    "args": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      10,
+      10
+     ]
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  }
+ ]
+}

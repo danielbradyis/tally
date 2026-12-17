@@ -1,0 +1,2 @@
+Dunnett, 3 treatments vs control, d 0.5: n per group 83, total 332, critical value 2.3599, power 0.8049
+Bonferroni (alpha/3, t test) for comparison: 85

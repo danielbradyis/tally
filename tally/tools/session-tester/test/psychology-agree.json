@@ -1,0 +1,38 @@
+{
+ "o_measures": {
+  "tap": [
+   "[data-opt=total]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=no]"
+  ],
+  "note": "Job K: nothing given on purpose (psychology-agree)."
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=pair]"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=alone]"
+  ]
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=nf]": 15,
+   "[data-f=nm]": 15
+  }
+ },
+ "__visit": [
+  "q_aim",
+  "n_pair"
+ ],
+ "n_pair": {
+  "tap": [
+   "[data-opt=rate]"
+  ]
+ }
+}

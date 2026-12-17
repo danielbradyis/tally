@@ -1,0 +1,358 @@
+/* Tally datasheet, design sheet M1 (released 22 Nov 2026): a quiet classic spreadsheet with four header lines, tiny
+   column letters and row numbers in the top left corner of their cells, marks after the value, dark-border-only
+   selection, the legend of marks and the animals line. MIT License, Copyright (c) 2026 Daniel Brady. */
+.m1only { display: none; }
+body.nlook #data { padding: 1rem 1.3rem .7rem 1.3rem; }
+body.nlook #data .m1only { display: flex; }
+body.nlook #data .gtitle { display: block; margin: 0 0 .5rem; font-size: 1.15rem; font-weight: 400; color: var(--nl-ink); line-height: 1.8rem; }
+body.nlook #data .gtools { display: none; }
+body.nlook #data .gtools:has(.gr1:not([hidden])), body.nlook #data .gtools:has(.gabove:not([hidden])) { display: flex; border: 0; padding: 0 0 .35rem; gap: .4rem; align-items: center; }
+body.nlook #data .gtools > *:not(.gr1):not(.gabove) { display: none; }
+body.nlook #data .gtools button { font: inherit; font-size: .84rem; font-weight: 500; height: 1.75rem; padding: 0 .65rem; border: 1px solid var(--nl-blue); border-radius: 6px; background: var(--nl-blue-f); color: var(--nl-blue); cursor: pointer; }
+body.nlook #data .gtools button.gadd { font-weight: 500; }
+body.nlook #data .gtools .sep { height: 1.2rem; background: var(--nl-line); }
+body.nlook #data .ginfo { font-size: .875rem; color: var(--nl-grey); }
+/* Excel-style Name box + fx formula bar & row/corner selection (9 Dec 2026) */
+body.nlook #data .gfbar { display: inline-flex; align-items: center; gap: .3rem; flex: 1 1 14rem; min-width: 10rem; max-width: 28rem; }
+body.nlook #data .gf-ref { display: inline-flex; align-items: center; justify-content: center; min-width: 3.1rem; height: 1.75rem; padding: 0 .45rem; border: 1px solid var(--nl-line); border-radius: 6px; background: var(--nl-soft); color: var(--nl-ink); font-size: .875rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+body.nlook #data .gf-fx { font-style: italic; font-weight: 600; font-size: .875rem; color: var(--nl-grey); user-select: none; }
+body.nlook #data .gf-in { flex: 1 1 auto; min-width: 0; height: 1.75rem; padding: 0 .5rem; border: 1px solid var(--nl-line); border-radius: 6px; background: var(--nl-card); color: var(--nl-ink); font: inherit; font-size: .875rem; }
+body.nlook #data .gf-in:focus { outline: 2px solid var(--nl-blue); outline-offset: -1px; }
+.gwrap.m1 .gcorner { cursor: pointer; }
+.gwrap.m1 .gn[data-r] { cursor: pointer; }
+.gwrap.m1 .gn.sel-row { background: var(--nl-blue-f); color: var(--nl-blue); font-weight: 600; box-shadow: inset -2px 0 0 var(--nl-blue); }
+.gwrap.m1 .gn.row-died { background: #fee2e2; color: #991b1b; font-weight: 700; box-shadow: inset 0 0 0 2px #ffffff, inset -2px 0 0 #dc2626; }
+.gwrap.m1 .gn.row-early { background: #e0f2fe; color: #075985; font-weight: 700; box-shadow: inset 0 0 0 2px #ffffff, inset -2px 0 0 #0284c7; }
+.gwrap.m1 .gn.row-out { background: #fef3c7; color: #92400e; font-weight: 700; box-shadow: inset 0 0 0 2px #ffffff, inset -2px 0 0 #d97706; }
+.gwrap.m1 .gn.row-died-part { background: #fff1f2; color: #b91c1c; font-weight: 600; box-shadow: inset -2px 0 0 #f87171; }
+.gwrap.m1 .gn.row-early-part { background: #f0f9ff; color: #0369a1; font-weight: 600; box-shadow: inset -2px 0 0 #38bdf8; }
+.gwrap.m1 .gn.row-out-part { background: #fffbeb; color: #b45309; font-weight: 600; box-shadow: inset -2px 0 0 #f59e0b; }
+.gwrap.m1 { flex: 1; min-height: 0; border: 1px solid var(--nl-line); border-radius: 6px; background: var(--nl-card); padding: 1px; font-size: .8667rem; font-variant-numeric: tabular-nums; }
+.gwrap.m1 .ghead { display: grid; grid-template-columns: var(--gcols); width: max-content !important; background: var(--nl-card); border-bottom: 1.5px solid var(--nl-head); }
+.gwrap.m1 .gcorner { width: auto; background: var(--nl-card); border-right: 0; }
+.gwrap.m1 .gh.m1h { position: relative; width: auto; padding: .45rem .2rem .2rem; text-align: center; border-right: 1px solid var(--nl-hv); align-items: stretch; }
+.gwrap.m1 .gh.m1h:last-child { border-right: 0; }
+.gwrap.m1 .gh.m1h.sel-col { background: var(--nl-blue-f); color: var(--nl-blue); box-shadow: inset 0 -2px 0 var(--nl-blue); }
+.gwrap.m1 .gh.m1h span { display: block; height: 1rem; line-height: 1rem; font-size: .875rem; color: var(--nl-grey); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gwrap.m1 .gh.m1h span.n { font-size: .9375rem; font-weight: 600; color: var(--nl-ink); height: 1.15rem; line-height: 1.15rem; }
+.gwrap.m1 .gh.m1h .cl, .gwrap.m1 .gc .rn { position: absolute; left: .2rem; top: .05rem; font-style: normal; font-size: .55rem; line-height: .7rem; color: var(--nl-mid); font-weight: 400; }
+.gwrap.m1 .grow { display: grid; grid-template-columns: var(--gcols); width: max-content; }
+.gwrap.m1 .gn { width: auto; background: var(--nl-card); border: 0; border-bottom: 1px solid var(--nl-gl); padding: 0; }
+.gwrap.m1 .gc { position: relative; width: auto; display: flex; align-items: center; justify-content: center; gap: .25rem; padding: 0 .3rem; border-right: 1px solid var(--nl-gl); border-bottom: 1px solid var(--nl-gl); font-size: .8667rem; font-weight: 400; color: var(--nl-text); font-variant-numeric: tabular-nums; background: transparent; }
+.gwrap.m1 .gc .v { overflow: hidden; text-overflow: ellipsis; }
+.gwrap.m1 .gc.on { background: rgba(29, 58, 138, .11); }
+.gwrap.m1 .gc.on.cur { background: var(--nl-card); }
+.gwrap.m1 .gc.cur { box-shadow: none; }
+.gwrap.m1 .gc.on::after { content: ""; position: absolute; inset: -1px; border: 0 solid var(--nl-blue); pointer-events: none; z-index: 1; }
+.gwrap.m1 .gc.on.cur::after { border: 2px solid var(--nl-blue); }
+.gwrap.m1 .gc.on.e-t::after { border-top-width: 2px; } .gwrap.m1 .gc.on.e-b::after { border-bottom-width: 2px; }
+.gwrap.m1 .gc.on.e-l::after { border-left-width: 2px; } .gwrap.m1 .gc.on.e-r::after { border-right-width: 2px; }
+.gwrap.m1 .gc.calc { color: var(--nl-grey); }
+.gwrap.m1 .gc .sym { position: absolute; right: .45rem; font-weight: 400; font-size: .8rem; }
+.gwrap.m1 .gc .sym.at { width: .95rem; height: .95rem; color: var(--nl-ink); }
+.gwrap.m1 .gc .sym.at svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.gwrap.m1 .gc.mk-out { background: #fff7ed; background-image: repeating-linear-gradient(135deg, rgba(217, 119, 6, .16) 0 2px, transparent 2px 6px); }
+.gwrap.m1 .gc.mk-out .v { text-decoration: line-through; text-decoration-color: #c2410c; color: #9a3412; }
+.gwrap.m1 .gc.mk-out .sym { color: #c2410c; }
+.gwrap.m1 .gc.mk-died { background: #fef2f2; background-image: repeating-linear-gradient(135deg, rgba(185, 28, 28, .14) 0 2px, transparent 2px 6px); color: #991b1b; }
+.gwrap.m1 .gc.mk-died .sym { color: #b91c1c; }
+.gwrap.m1 .gc.mk-note { background: #f0f9ff; }
+.gwrap.m1 .gc.mk-note::before { content: ""; position: absolute; right: 2px; top: 2px; border-left: .5rem solid transparent; border-top: .5rem solid #0284c7; }
+.gwrap.m1 .gc.mk-corr { background: #f0fdf4; }
+.gwrap.m1 .gc.mk-corr::before { content: ""; position: absolute; left: 2px; top: 2px; border-right: .5rem solid transparent; border-top: .5rem solid #15803d; }
+.gwrap.m1 .gc.mk-attn { background: #fefce8; }
+.gwrap.m1 .gedit { font: inherit; font-size: .8667rem; text-align: center; border: 2px solid var(--nl-ink); border-radius: 0; }
+#data .glegend { align-items: center; gap: .8rem; height: 1.5rem; margin-top: .5rem; font-size: .875rem; color: var(--nl-text); white-space: nowrap; }
+#data .glegend span { display: flex; align-items: center; gap: .3rem; }
+#data .glegend i { display: block; flex: none; }
+#data .glegend .lo { width: 1.1rem; height: .9rem; background: repeating-linear-gradient(135deg, rgba(213, 94, 0, .45) 0 2px, #fff 2px 5px); border: 1px solid #e3c5b8; }
+#data .glegend .ld { width: 1.1rem; height: .9rem; background: repeating-linear-gradient(135deg, rgba(91, 103, 117, .4) 0 2px, #fff 2px 5px); border: 1px solid var(--nl-line); }
+#data .glegend .ln { width: .8rem; height: .8rem; background: linear-gradient(225deg, #E69F00 50%, transparent 50%); border: 1px solid var(--nl-line); }
+#data .glegend .lc { width: .8rem; height: .8rem; background: linear-gradient(135deg, #111 50%, transparent 50%); border: 1px solid var(--nl-line); }
+#data .glegend .la { width: 1rem; height: 1rem; }
+#data .glegend .la svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+#data .gstrip { align-items: center; gap: 1rem; height: 1.9rem; margin-top: .5rem; padding: 0 .8rem; border: 1px solid var(--nl-line); border-radius: 6px; font-size: .875rem; white-space: nowrap; }
+#data .gstrip[hidden] { display: none; }
+#data .gstrip b { font-weight: 600; color: var(--nl-ink); }
+.asktext { min-width: 26rem; }
+.asktext textarea { width: 100%; min-height: 4.5rem; font: inherit; }
+.mk-dlg { width: min(470px, 90vw); display: flex; flex-direction: column; gap: 10px; }
+.mk-lead { margin: 0; font-size: .88rem; color: var(--nl-grey); }
+.mk-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.mk-chip { padding: 5px 10px; border: 1px solid #cbd5e1; border-radius: 999px; background: #f8fafc; color: var(--nl-ink); font: inherit; font-size: .84rem; cursor: pointer; transition: background .12s, border-color .12s; }
+.mk-chip:hover { background: #e8f1fb; border-color: var(--nl-blue); color: var(--nl-blue); }
+.mk-chip.on { background: var(--nl-blue); border-color: var(--nl-blue); color: #fff; font-weight: 500; }
+.mk-in { width: 100%; height: 34px; padding: 0 10px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; font-size: .9rem; color: var(--nl-ink); box-sizing: border-box; }
+.mk-in:focus { outline: 2px solid var(--nl-blue); outline-offset: -1px; }
+.mk-scope-note { margin: 0; font-size: .82rem; color: var(--nl-blue); font-weight: 500; }
+.mk-scope-chk { display: flex; align-items: center; gap: 7px; font-size: .86rem; color: var(--nl-ink); cursor: pointer; user-select: none; }
+.mk-scope-chk input { width: 15px; height: 15px; accent-color: var(--nl-blue); margin: 0; }
+/* the first column (the animal code, with the row numbers in its cells) stays in view when scrolling right, as the header does */
+.gwrap.m1 .gc.c0, .gwrap.m1 .gh.m1h.c0 { position: sticky; left: var(--numw); z-index: 2; background-color: var(--nl-card); }
+.gwrap.m1 .gc.c0.on { background-color: var(--nl-blue-f); }
+.gwrap.m1 .gc.c0.mk-out { background-color: #fff7ed; }
+.gwrap.m1 .gc.c0.mk-died { background-color: #fef2f2; }
+/* the column edge: drag to change the width, double-click to fit */
+.gwrap.m1 .gh.m1h .rz { position: absolute; top: 0; bottom: 0; right: -4px; width: 7px; z-index: 3; cursor: col-resize; }
+/* a value of the wrong kind for its column: a dotted underline, the value itself untouched */
+.gwrap.m1 .gc.odd .v { text-decoration: underline dotted var(--ok-purple, #CC79A7); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+/* ---- label rows inside the sheet and their bar above it (labels.js; design key title-row-b, released 27 Nov 2026:
+   docs/jobs/question-flow/title-row-window/TR-B.png). The rows use the sheet's own columns (--gcols); only the open
+   column has boxes; an answer copied from another column is grey, a column's own answer is in the normal text. ---- */
+.glab[hidden], .glbar[hidden], .glfoot[hidden] { display: none !important; }
+.gwrap.m1 .glab { width: max-content; font-size: .875rem; }
+.glab .lrow { display: grid; width: max-content; min-height: 2.15rem; }
+.glab .lg, .glab .lc { display: flex; align-items: center; min-width: 0; padding: 0 .5rem; background: var(--nl-soft); border-right: 1px solid var(--nl-hv); border-bottom: 1px solid var(--nl-hv); }
+.glab .lg { position: sticky; left: 0; z-index: 2; gap: .5rem; color: var(--nl-ink); font-weight: 400; }
+.glab .lf { display: flex; flex-direction: column; min-width: 0; line-height: 1.1; white-space: nowrap; }
+.glab .lrec { font-size: .875rem; font-weight: 400; color: var(--nl-grey); }
+.glab .lv { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--nl-text); font-weight: 400; }
+.glab .lv.cp { color: var(--nl-grey); font-weight: 300; }
+.glab .lc.sel { background: var(--nl-blue-f); }
+.glab .lc:not(.open) { cursor: pointer; }
+.glab .lc.open { background: var(--nl-card); padding: 0 .25rem; border-left: 2px solid var(--nl-blue); border-right: 2px solid var(--nl-blue); }
+.glab .lrow.last .lg, .glab .lrow.last .lc { border-bottom: 3px solid var(--nl-head); }
+.glab .lrow.last .lc.open { border-bottom-color: var(--nl-blue); }
+.glab .lsec { min-height: 1.6rem; }
+.glab .lsec .lg { font-size: .875rem; color: var(--nl-grey); letter-spacing: .03em; text-transform: uppercase; }
+.glab .lsec .lg, .glab .lsec .lc { background: var(--nl-gl); }
+.glab .lsec .lc.open { background: var(--nl-card); }
+.glab .lin { width: 100%; min-width: 0; height: 1.7rem; padding: 0 .45rem; border: 1px solid var(--nl-head); border-radius: 6px; background: var(--nl-card); color: var(--nl-text); font: inherit; font-size: .875rem; font-weight: 400; }
+.glab .lin::placeholder { color: var(--nl-grey); font-weight: 400; opacity: 1; }
+.glab .lin.lat:not(:focus) { font-style: italic; }   /* the Species box holding a Latin name (labels.js, polish 5 Dec 2026) */
+.glab .lin:focus-visible, .glab .lcal:focus-visible, .lcb:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 1px; }
+.glab .lone, .glab .lwhen { position: relative; display: flex; align-items: center; width: 100%; min-width: 0; height: 1.7rem; border: 1px solid var(--nl-head); border-radius: 6px; background: var(--nl-card); }
+.glab .lone .lin, .glab .lwhen .lin { border: 0; height: 1.55rem; background: transparent; flex: 1; }
+.glab .lmany { display: flex; align-items: center; flex: none; padding-right: .35rem; color: var(--nl-grey); }
+.glab .lmany::before { content: "("; } .glab .lmany::after { content: ")"; }
+.glab .lmany .lin { flex: none; width: auto; field-sizing: content; min-width: 3ch; padding: 0; text-align: left; color: var(--nl-grey); }
+.glab .lcal { flex: none; width: 1.6rem; height: 1.55rem; padding: 0; border: 0; background: none; color: var(--nl-grey); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.glab .lcal svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.glab .ldate { position: absolute; right: 0; bottom: 0; width: 1px; height: 1px; padding: 0; border: 0; opacity: 0; pointer-events: none; }
+.lcb { flex: none; width: 1rem; height: 1rem; margin: 0; accent-color: var(--nl-blue); cursor: pointer; }
+/* the titles while the label rows are open: a click opens a column; the open one is white with a blue top, a selected one is washed blue with a tick */
+.gwrap.m1.lbm .gh.m1h { cursor: pointer; background: var(--nl-soft); }
+.gwrap.m1.lbm .gh.m1h.lb-open { background: var(--nl-card); box-shadow: inset 0 3px 0 var(--nl-blue), inset 2px 0 0 var(--nl-blue), inset -2px 0 0 var(--nl-blue); }
+.gwrap.m1.lbm .gh.m1h.lb-sel { background: var(--nl-blue-f); box-shadow: inset 0 0 0 2px var(--nl-blue); }
+.gwrap.m1.lbm .gh.m1h.lb-sel::before { content: '\2713'; position: absolute; top: .05rem; right: .3rem; font-size: .9375rem; font-weight: 600; line-height: 1.1rem; color: var(--nl-blue); }
+.gwrap.m1.lbm .gh.m1h:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: -2px; }
+.gwrap.m1.lbm .gcorner { display: flex; align-items: flex-end; padding: 0 .5rem .4rem; background: var(--nl-soft); border-right: 1px solid var(--nl-hv); }
+.gwrap.m1.lbm .lall { display: grid; grid-template-columns: auto auto; justify-content: start; justify-items: start; align-items: center; column-gap: .5rem; row-gap: .3rem; font-size: .875rem; font-weight: 400; color: var(--nl-grey); }
+.gwrap.m1.lbm .lall .lcb { grid-row: 1 / span 2; }   /* the tick for all, with its two Copy buttons stacked right beside it */
+/* Copy to all and Copy to selected beside the ticks (polish, 5 Dec 2026) */
+.gwrap.m1.lbm .lall .lb { height: 1.6rem; padding: 0 .55rem; border: 1px solid var(--nl-head); border-radius: 6px; background: var(--nl-card); color: var(--nl-ink); font: inherit; font-size: .875rem; font-weight: 400; white-space: nowrap; cursor: pointer; }
+.gwrap.m1.lbm .lall .lb:disabled { color: var(--nl-grey); border-color: var(--nl-line); cursor: default; }
+.gwrap.m1.lbm .lall .lb:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 1px; }
+/* the first column is not pinned while the rows are open: the gutter is wide and the open column must not cover the others */
+.gwrap.m1.lbm .gc.c0, .gwrap.m1.lbm .gh.m1h.c0 { position: relative; left: auto; z-index: auto; }
+/* the bar: its own line between the sheet's small toolbar and the sheet, while the columns are being labelled */
+#data > .glbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .45rem .8rem; margin: 0 0 .5rem; padding: .42rem .65rem; border: 1px solid var(--nl-line); border-radius: 6px; background: var(--nl-card); font-size: .875rem; }
+body.nlook.ondata #data > .glbar { grid-column: 1; grid-row: 2; margin: 0; min-width: 0; }
+body.nlook.ondata.lbbar #data { grid-template-rows: auto auto minmax(0, 1fr) auto; }
+body.nlook.ondata.lbbar #data > .gwrap { grid-row: 3; }
+body.nlook.ondata.lbbar #data > #rpanel { grid-row: 1 / 5; }
+.glbar h2 { margin: 0; font-size: 1.05rem; font-weight: 600; line-height: 1.3; color: var(--nl-ink); }
+.glbar-f { display: inline-flex; align-items: center; gap: 6px; font-size: .82rem; color: var(--nl-grey); white-space: nowrap; }
+.glbar-f span { font-weight: 500; }
+.glbar-in { width: 11.5rem; height: 1.7rem; padding: 0 7px; border: 1px solid var(--nl-head); border-radius: 5px; background: var(--nl-card); color: var(--nl-ink); font: inherit; font-size: .82rem; }
+.glbar-in::placeholder { color: #8592a2; font-style: italic; }
+.glbar-in:focus { outline: 2px solid var(--nl-blue); outline-offset: -1px; }
+/* Spacious table-style choice picker for "This column holds" and "Type of number" (Daniel, 13 Dec 2026) */
+.glab .lpickw { position: relative; display: flex; width: 100%; min-width: 0; }
+.glab .lpickw.with-sex { flex-direction: column; gap: 3px; }
+.glab .lpick-top { display: flex; width: 100%; min-width: 0; }
+.glab .lsex-quick { display: flex; align-items: center; gap: 4px; justify-content: flex-start; }
+.glab .lsex-pill { display: inline-flex; align-items: center; padding: 1px 7px; border-radius: 999px; font-size: .72rem; font-weight: 600; background: #f1f5f9; border: 1px solid #cbd5e1; color: #475569; }
+.glab .lsex-pill.on { background: #e0f2fe; border-color: #7dd3fc; color: #0369a1; }
+.lm-lcol { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
+.lm-sexbar { display: flex; align-items: center; justify-content: flex-start; gap: 5px; }
+.lm-sexbtn { padding: 2px 9px; border: 1px solid #93c5fd; border-radius: 999px; background: #eff6ff; color: #1d4ed8; font: inherit; font-size: .74rem; font-weight: 600; cursor: pointer; }
+.lm-sexbtn.has { background: #dbeafe; border-color: #3b82f6; color: #1e3a8a; }
+.lm-sexbtn:hover { background: #1d3a8a; color: #ffffff; border-color: #1d3a8a; }
+.glab .lsel-sr { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.glab .lpick { display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%; min-width: 0; text-align: left; cursor: pointer; }
+.glab .lpick.empty .lpick-t { color: #6e7782; font-style: italic; }
+.glab .lpick-t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.glab .lpick-ch { flex: none; color: var(--nl-grey); font-size: .78rem; }
+.lmenu { position: fixed; z-index: 1150; width: min(520px, 94vw); background: var(--nl-card); border: 1px solid var(--nl-line); border-radius: 8px; box-shadow: 0 12px 32px rgba(15, 23, 42, .3); padding: 4px 0 6px; font-size: .84rem; color: var(--nl-ink); }
+.lm-head { display: grid; grid-template-columns: minmax(145px, 1fr) minmax(180px, 1.45fr) 26px; gap: 10px; padding: 5px 12px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--nl-grey); border-bottom: 1px solid var(--nl-hair); }
+.lm-row { display: grid; grid-template-columns: minmax(145px, 1fr) minmax(180px, 1.45fr) 26px; gap: 10px; align-items: center; padding: 7px 12px; cursor: pointer; border-bottom: 1px solid var(--nl-hair); }
+.lm-row:last-child { border-bottom: 0; }
+.lm-row:hover, .lm-row:focus-visible { background: var(--nl-soft); outline: none; }
+.lm-row.on { background: var(--nl-blue-f); }
+.lm-lbl { font-weight: 600; color: var(--nl-ink); line-height: 1.25; }
+.lm-row.on .lm-lbl { color: var(--nl-blue); }
+.lm-ex { color: var(--nl-grey); font-style: italic; font-size: .8rem; line-height: 1.3; }
+.lm-info { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border: 0; border-radius: 50%; background: transparent; color: var(--nl-grey); cursor: pointer; padding: 0; }
+.lm-info:hover { background: var(--nl-blue-f); color: var(--nl-blue); }
+.lm-info svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.glbar .lfield { color: var(--nl-grey); margin-right: auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.glbar h2:not(:has(+ .lfield)) { margin-right: auto; }
+.glbar .lfield b { font-weight: 400; color: var(--nl-ink); }
+.glbar .lb { height: 2rem; padding: 0 .65rem; border: 1px solid var(--nl-head); border-radius: 6px; background: var(--nl-card); color: var(--nl-ink); font: inherit; font-size: .875rem; font-weight: 400; white-space: nowrap; cursor: pointer; }
+.glbar .lb.primary { background: var(--nl-blue); border-color: var(--nl-blue); color: var(--nl-card); }
+.glbar .lb.quiet { border-color: transparent; color: var(--nl-grey); }
+.glbar .lb:disabled { color: var(--nl-mid); cursor: default; }
+.glbar .lb:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+.glbar .lhint { font-style: italic; font-size: .875rem; color: var(--nl-grey); }
+.glbar .lgrp { display: inline-flex; align-items: center; gap: .6rem; white-space: nowrap; }   /* the hint stays beside its button, to its left */
+/* one Done, quiet, in a footer under the sheet (labels.js); the bar keeps one line at 1280 px */
+.glfoot { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: .25rem 0 0; }
+body.nlook.ondata #data > .glfoot { grid-column: 1; grid-row: 4; min-width: 0; }
+.glfoot .lb { height: 2rem; padding: 0 .8rem; border: 1px solid transparent; border-radius: 6px; background: none; color: var(--nl-grey); font: inherit; font-size: .875rem; cursor: pointer; }
+.glfoot .lb:hover { color: var(--nl-ink); border-color: var(--nl-head); }
+.glfoot .lb:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+/* the "(i)" information icon beside each column label field and its spacious hover-over card */
+.glab .lq { position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; margin-left: auto; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--nl-grey); cursor: pointer; }
+.glab .lq svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.glab .lq::after { content: ''; position: absolute; inset: -3px; }
+.glab .lq:hover, .glab .lq:focus-visible { color: var(--nl-blue); background: var(--nl-blue-f); }
+.glab .lq:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 1px; }
+.lpop { position: fixed; z-index: 1200; width: min(380px, 90vw); padding: 12px 14px; border: 1px solid var(--nl-line); border-radius: 10px; background: var(--nl-card); color: var(--nl-ink); box-shadow: 0 12px 32px rgba(18, 36, 124, .18); font-size: 13px; line-height: 1.45; }
+.lpop-h { font-size: 14px; font-weight: 600; color: var(--nl-blue); margin: 0 0 4px; }
+.lpop-p { margin: 0 0 8px; color: var(--nl-text); font-size: 13px; }
+.lpop-dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; padding-top: 6px; border-top: 1px solid var(--nl-hair); }
+.lpop-dl dt { font-weight: 600; color: var(--nl-ink); white-space: nowrap; }
+.lpop-dl dd { margin: 0; color: var(--nl-grey); }
+/* the predictive Unit list, real characters */
+.glab .lc.open:focus-within { z-index: 5; }
+.glab .lunit { position: relative; display: block; width: 100%; min-width: 0; }
+.glab .lsug { position: absolute; left: 0; top: 100%; z-index: 20; min-width: 100%; max-height: 220px; overflow-y: auto; margin: .15rem 0 0; padding: .25rem; list-style: none; border: 1px solid var(--nl-head); border-radius: 6px; background: var(--nl-card); box-shadow: 0 .3rem .8rem rgba(0, 0, 0, .14); }
+.glab .lsug[hidden] { display: none; }
+.glab .lsug li { padding: .2rem .5rem; border-radius: .3rem; white-space: nowrap; font-size: .875rem; color: var(--nl-text); cursor: pointer; }
+.glab .lsug li:hover, .glab .lsug li.on { background: var(--nl-blue-f); color: var(--nl-ink); }
+/* the open column scrolls with the sheet like every column, so its title, its title rows and its numbered rows are one column, flush, and it
+   never covers the column beside it (blank-cells job, 5 Dec 2026; Daniel: "why it's not flush over the column as it should be. So the numbered
+   ... rows below are not highlighted"; the manager's check: "No column may ever be hidden or covered, scrolled or not"). It was pinned beside
+   the gutter so its boxes were never cut; now a box that takes the focus is scrolled clear of the gutter instead (scroll-padding). While the
+   panel asks about columns the box carries down over the cells and closes under the last row. */
+.gwrap.m1.lbm { scroll-padding-left: var(--numw); }
+.gwrap.m1.lbm .gh.m1h.lb-open, .glab .lc.open { position: relative; z-index: 1; }
+.gwrap.m1.lbm .gc.lb-col { z-index: 1; }
+body:not(.rp-cellfocus) .gwrap.m1.lbm .gc.lb-col { box-shadow: inset 2px 0 0 var(--nl-blue), inset -2px 0 0 var(--nl-blue); }
+body:not(.rp-cellfocus) .gwrap.m1.lbm .gc.lb-col.lb-end { box-shadow: inset 2px 0 0 var(--nl-blue), inset -2px 0 0 var(--nl-blue), inset 0 -2px 0 var(--nl-blue); }
+.gwrap.m1.lbm:has(.gc.lb-col) .glab .lrow.last .lc.open { border-bottom-color: var(--nl-head); }   /* the box goes on down: no blue line closing it under the title rows */
+/* the right panel folded to a strip while the label rows are in use (labels.js; Daniel, 28 Nov 2026, Q140) */
+#data > .glfold { display: none; }
+body.nlook.ondata.lbfold #data { grid-template-columns: minmax(0, 1fr) 2.6rem; }
+body.nlook.ondata.lbfold #data > #rpanel { display: none; }
+body.nlook.ondata.lbfold #data > .glfold:not([hidden]) { grid-column: 2; grid-row: 1 / 5; display: flex; flex-direction: column; align-items: center; gap: .6rem; padding: 1rem 0; border: 1px solid var(--nl-line); border-radius: 6px; background: var(--nl-card); color: var(--nl-ink); font: inherit; font-size: 1rem; font-weight: 400; cursor: pointer; }
+.glfold .i { width: 1.2rem; height: 1.2rem; } .glfold .i svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.glfold .lw { writing-mode: vertical-rl; }
+.glfold:hover { border-color: var(--nl-blue); } .glfold:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+/* the lines above the column names, kept as they came in (sheet.js meta.above), at the start of the bar above the sheet */
+.gabove { display: inline-flex; gap: .9rem; min-width: 0; margin-right: .8rem; font-size: .9375rem; font-weight: 600; color: var(--nl-ink, inherit); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.gabove[hidden] { display: none; }
+body.nlook.ondata #data > .gtools .gabove { margin-left: .6rem; }
+
+/* a group renamed on another page: the cell's own value, beside the name shown (names.js, grid.js) */
+.gc .v .was { color: var(--muted); margin-left: .4em; font-weight: 400; }
+/* the blank cells in the right panel as one table, Cell | Value | Reason, to preview v2 (docs/jobs/blank-cells-2026-12-05/preview-v2.html; Daniel,
+   5 Dec 2026: "Preview 2 is good to go"): the headings over their inputs, roomy rows with a hairline between, light boxes; "Value" and "Choose" in
+   italics, a lighter grey ("make the gray a little lighter in color"); the row in use tinted. The table scrolls inside the card. */
+#rpanel .rp-cq .rp-cells { gap: 0; max-height: max(12rem, calc(100vh - 22rem)); overflow-y: auto; padding: 0 3px 2px 0; }
+#rpanel .rp-cell, #rpanel .rp-tr { display: grid; grid-template-columns: 2.8rem 4.4rem minmax(0, 1fr); align-items: center; column-gap: .35rem; padding: .2rem .3rem; border-top: 1px solid #e6eaf0; }
+#rpanel .rp-cq .rp-cell, #rpanel .rp-cq .rp-tr, #rpanel .rp-cq .rp-tr .in, #rpanel .rp-cq .rp-cell .in, #rpanel .rp-cq .rp-cell .rp-at { font-size: .82rem; line-height: 1.15; }
+#rpanel .rp-cq .rp-thead { position: sticky; top: 0; z-index: 1; padding-top: 0; padding-bottom: .25rem; border-top: 0; background: var(--nl-card); }
+#rpanel .rp-cq .rp-thead span { font-size: .76rem; font-weight: 600; color: var(--nl-grey); }
+#rpanel .rp-cq .rp-all { border-top: 0; background: #f8fafc; border-radius: 4px; padding-top: .25rem; padding-bottom: .25rem; }
+#rpanel .rp-cq .rp-allname { font-size: .78rem; font-weight: 600; color: var(--nl-blue); }
+#rpanel .rp-cq .rp-cell.rp-hl { background: var(--nl-blue-f); }
+#rpanel .rp-cq .rp-cell .rp-at { justify-self: start; padding: 0; border: 0; background: none; color: var(--nl-ink); font-family: inherit; font-weight: 600; text-decoration: none; cursor: pointer; font-variant-numeric: tabular-nums; }
+#rpanel .rp-cq .rp-cell .rp-at:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; border-radius: .2rem; }
+#rpanel .rp-cq .rp-cell .in, #rpanel .rp-cq .rp-tr .in { min-width: 0; width: 100%; height: 1.62rem; min-height: 0; padding: 0 .35rem; box-sizing: border-box; border: 1px solid var(--nl-line); border-radius: 4px; background: var(--nl-card); font-family: inherit; color: var(--nl-text); }
+#rpanel .rp-cq .rp-cell .in:focus-visible, #rpanel .rp-cq .rp-tr .in:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 1px; }
+#rpanel .rp-cq .rp-cell .rp-val::placeholder { font-style: italic; color: #6e7782; opacity: 1; }
+#rpanel .rp-cq .rp-whyg { display: flex; align-items: center; gap: 3px; min-width: 0; }
+#rpanel .rp-cq .rp-whyg .rp-why1 { flex: 1; min-width: 0; }
+#rpanel .rp-cq .rp-cpdn { flex: none; width: 1.55rem; height: 1.62rem; padding: 0; border: 1px solid var(--nl-line); border-radius: 4px; background: var(--nl-card); color: var(--nl-blue); font-size: .82rem; font-weight: 700; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+#rpanel .rp-cq .rp-cpdn:hover { background: var(--nl-blue-f); border-color: var(--nl-blue); }
+#rpanel .rp-cq .rp-why1 { cursor: pointer; }
+#rpanel .rp-cq .rp-why1:has(option[value=""]:checked) { font-style: italic; color: #6e7782; }   /* the lightest grey of this hue at 4.5:1 on white (4.54:1); the preview's #a7b0ba read at 2.2:1 (round 4, 5 Dec 2026) */
+#rpanel .rp-cq .rp-why1 option { font-style: normal; color: var(--nl-text); }
+#rpanel .rp-cq .rp-cell .rp-whytx, #rpanel .rp-cq .rp-all .rp-alltx { grid-column: 2 / -1; margin-top: .2rem; }
+/* blank cells on the sheet: a soft amber tint; the one in use framed (preview v2) */
+.gwrap.m1 .grow .gc.rp-blank { background: #fdf1dc; box-shadow: none; cursor: pointer; }   /* no border of its own: "each individual cell has a broken border, this is not necessary" (Daniel, 5 Dec 2026) */
+.gwrap.m1 .grow .gc.rp-blank::after { content: none; }
+.gwrap.m1 .grow .gc.rp-blank.rp-hl { box-shadow: inset 0 0 0 2px var(--nl-blue); }
+/* a question about columns: a title shows where a click goes (preview v2) */
+body.rp-colask .gwrap.m1 .gh.m1h[data-c]:not(.rp-lit):hover { background: var(--nl-hv); box-shadow: inset 0 -2px 0 var(--nl-blue); }
+/* the panel asks about cells or rows (panel.js markFocus): the title rows' open column is not boxed, only what the question is about is marked (round 3, 5 Dec 2026) */
+body.rp-cellfocus .gwrap.m1.lbm .gh.m1h.lb-open { box-shadow: none; }
+body.rp-cellfocus .glab .lc.open, body.rp-cellfocus .glab .lrow.last .lc.open { border-left-width: 0; border-right-width: 0; border-bottom-color: transparent; }
+
+/* the field names in the gutter may take two lines, so the gutter is narrower */
+.glab .lf { white-space: normal; }
+
+/* the rows' height: a handle on each row number's lower edge (drag; double-click fits) (Daniel, 5 Dec 2026: "The rows and columns should be adaptable") */
+
+.gwrap.m1 .gn .rzr { position: absolute; left: 0; right: 0; bottom: -3px; height: 6px; z-index: 3; cursor: row-resize; }
+
+/* round 6 (Daniel, 5 Dec 2026): the blank-cell list down the whole panel to Back and Next ("shift that down and use the space") */
+#rpanel .rp-in:has(> .rp-cq[data-card="C13"]:not([hidden])) { flex: 1; min-height: 0; }
+#rpanel .rp-cq[data-card="C13"]:not([hidden]) { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+#rpanel .rp-cq[data-card="C13"] > .fade { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+#rpanel .rp-cq[data-card="C13"] .rp-cells { flex: 0 1 auto; min-height: 6rem; max-height: none; }
+#rpanel .rp-cq[data-card="C13"] .fade > .row { margin-top: auto; }
+/* a selection of several cells: tinted, one border round it, the cell being typed in white with a blue ring ("one large boarder, and the active cell to
+   type is a different colour") */
+.gwrap.m1 .grow .gc.on { background-color: var(--nl-blue-f); }
+.gwrap.m1 .grow .gc.on.act { background-color: var(--nl-card); box-shadow: inset 0 0 0 2px var(--nl-blue); }
+.gwrap.m1 .grow .gc.has-bg.on.act { box-shadow: inset 0 0 0 2px var(--nl-blue); }
+.gwrap.m1 .gc.has-bg .v { color: inherit; }
+/* a column's alignment (right-click: Align left, Centre, Align right; to the top, middle, bottom) */
+.gwrap.m1 .gc.al-left { justify-content: flex-start; } .gwrap.m1 .gc.al-right { justify-content: flex-end; } .gwrap.m1 .gc.al-center { justify-content: center; }
+.gwrap.m1 .gc.av-top { align-items: flex-start; } .gwrap.m1 .gc.av-bottom { align-items: flex-end; } .gwrap.m1 .gc.av-middle { align-items: center; }
+.gwrap.m1 .gh.m1h.al-left { text-align: left; } .gwrap.m1 .gh.m1h.al-right { text-align: right; } .gwrap.m1 .gh.m1h.al-center { text-align: center; }
+.gwrap.m1 .gh.m1h.tl.av-top { justify-content: flex-start; } .gwrap.m1 .gh.m1h.tl.av-middle { justify-content: center; } .gwrap.m1 .gh.m1h.tl.av-bottom { justify-content: flex-end; }
+.glab .lc.al-left { justify-content: flex-start; } .glab .lc.al-right { justify-content: flex-end; } .glab .lc.al-center { justify-content: center; }
+
+/* the alignment item of the right-click menu, and its 3x3 panel (Daniel, 6 Dec 2026) */
+.popmenu button.pm-ic { display: flex; align-items: center; gap: .5rem; }
+.popmenu .pm-i { display: inline-flex; width: 16px; height: 16px; color: var(--nl-ink); }
+.al-pop { position: fixed; z-index: 56; padding: 8px; background: var(--nl-card); border: 1px solid var(--nl-line); border-radius: 10px; box-shadow: 0 14px 36px -14px rgba(30, 50, 80, .30); }
+.al-grid { display: grid; grid-template-columns: repeat(3, 2.2rem); grid-template-rows: repeat(3, 2.2rem); gap: 4px; }
+.al-grid .al-c { display: flex; padding: 5px; border: 1px solid var(--nl-line); border-radius: 6px; background: var(--nl-card); cursor: pointer; }
+.al-grid .al-c i { display: block; width: 10px; height: 6px; border-radius: 2px; background: var(--nl-grey); }
+.al-grid .al-c.al-left { justify-content: flex-start; } .al-grid .al-c.al-center { justify-content: center; } .al-grid .al-c.al-right { justify-content: flex-end; }
+.al-grid .al-c.av-top { align-items: flex-start; } .al-grid .al-c.av-middle { align-items: center; } .al-grid .al-c.av-bottom { align-items: flex-end; }
+.al-grid .al-c:hover { background: var(--nl-soft); }
+.al-grid .al-c[aria-pressed="true"] { border-color: var(--nl-blue); background: var(--nl-blue-f); }
+.al-grid .al-c[aria-pressed="true"] i { background: var(--nl-blue); }
+.al-grid .al-c:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 1px; }
+
+/* a cell's bold, italic, underline and strikethrough (grid.js fmtCells; Daniel, 6 Dec 2026) */
+.gwrap.m1 .gc.f-b .v, .gedit.f-b { font-weight: 700; }
+.gwrap.m1 .gc.f-i .v, .gedit.f-i { font-style: italic; }
+.gwrap.m1 .gc.f-u .v, .gedit.f-u { text-decoration-line: underline; }
+.gwrap.m1 .gc.f-s .v, .gedit.f-s { text-decoration-line: line-through; }
+.gwrap.m1 .gc.f-u.f-s .v, .gedit.f-u.f-s { text-decoration-line: underline line-through; }
+.tfb .fb-st { text-decoration: line-through; }
+
+/* the figure's labels card (panel.js C18; preview v4, 6 Dec 2026): options above, the small figure and its legend below */
+#rpanel .rp-cq[data-card="C18"] .rp-figcard, #rpanel .rp-cq[data-card="C18"] .rp-figcard * { font-size: .9375rem; line-height: 1.35; }
+#rpanel .rp-figcard { display: flex; flex-direction: column; gap: 0; }
+#rpanel .rp-frow { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .5rem; align-items: center; padding: .4rem 0; border-top: 1px solid #e6eaf0; }
+#rpanel .rp-frow label, #rpanel .rp-frow .rp-fk { color: var(--nl-grey); }
+#rpanel .rp-frow .in { height: 2rem; padding: 0 .5rem; border: 1px solid var(--nl-line); border-radius: 6px; font-family: inherit; color: var(--nl-text); width: 100%; box-sizing: border-box; }
+#rpanel .rp-chips { display: flex; flex-wrap: wrap; gap: .35rem; }
+#rpanel .rp-chip { display: inline-flex; align-items: center; gap: .3rem; padding: .2rem .6rem; border: 1px solid var(--nl-line); border-radius: 999px; color: var(--nl-grey); cursor: pointer; user-select: none; }
+#rpanel .rp-chip.on { background: var(--nl-blue-f); border-color: var(--nl-blue); color: var(--nl-ink); }
+#rpanel .rp-chip.on::before { content: '\2713'; color: var(--nl-blue); font-weight: 600; }
+#rpanel .rp-chip:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 1px; }
+#rpanel .rp-fig { margin-top: .5rem; padding: .7rem .7rem .55rem; border: 1px solid var(--nl-line); border-radius: 6px; background: var(--nl-card); }
+#rpanel .rp-fig svg { display: block; width: 100%; height: auto; font-family: Arial, Helvetica, sans-serif; }
+#rpanel .rp-cq[data-card="C18"] .rp-legend, #rpanel .rp-cq[data-card="C18"] .rp-legend * { margin: .5rem .1rem 0; font: .75rem/1.45 Arial, Helvetica, sans-serif; color: var(--nl-ink); }
+#rpanel .rp-cq[data-card="C18"] .rp-legend b { font-weight: 700; } #rpanel .rp-cq[data-card="C18"] .rp-legend i { font-style: italic; }
+/* "More information": a fold of its own (8 Dec 2026); the rows under it open on a click or once one holds an answer */
+.glab .lsec .lmore { display: flex; width: 100%; justify-content: flex-start; text-align: left; white-space: nowrap; align-items: center; gap: .3rem; min-height: 24px; padding: 0; border: 0; background: none; color: var(--nl-grey); font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer; }
+.glab .lsec .lmore::before { content: '\25B8'; }   /* the arrow drawn here, so the row's words stay "More information" */
+.glab .lsec .lmore[aria-expanded="true"]::before { content: '\25BE'; }
+.glab .lsec .lmore:hover { color: var(--nl-blue); }
+.glab .lsec .lmore:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+/* "Use Row 1 as column titles" (grid.js; Daniel's four-persona test, 9 Dec 2026): shown only when row 1 looks like the titles */
+body.nlook #data .gtools button.gr1 { border-color: var(--nl-blue); color: var(--nl-blue); font-weight: 600; }
+body.nlook #data .gtools button.gr1:hover { background: var(--nl-soft); }
+body.nlook #data .gtools button.gr1[hidden] { display: none; }
+body.nlook #data .gtools button.gr1:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }

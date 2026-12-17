@@ -1,0 +1,1664 @@
+{
+  "made_by": "refs_batch3.R (Tally batch 3 reference values, 24 Nov 2026). Numbers only; packages never shipped.",
+  "versions": {
+    "r": "R version 4.3.3 (2024-02-29)",
+    "jsonlite": "2.0.0",
+    "irr": "0.85"
+  },
+  "cases": [
+    {
+      "id": "C24.1.rate.1",
+      "template": "C24.1",
+      "fn": "incidenceRate",
+      "args": {
+        "events": 17,
+        "personTime": 1250.5,
+        "conf": 0.95
+      },
+      "expect": {
+        "rate": 0.0135945621751299,
+        "lower": 0.00791933344230891,
+        "upper": 0.021766210968338
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12",
+      "note": "Ordinary; matches stored step-1 case."
+    },
+    {
+      "id": "C24.1.rate.2",
+      "template": "C24.1",
+      "fn": "incidenceRate",
+      "args": {
+        "events": 0,
+        "personTime": 310,
+        "conf": 0.95
+      },
+      "expect": {
+        "rate": 0,
+        "lower": 0,
+        "upper": 0.011899611142303
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12",
+      "note": "x = 0: lower exactly 0, upper uses alpha/2 (two-sided). Matches stored step-1 case."
+    },
+    {
+      "id": "C24.1.count.1",
+      "template": "C24.1",
+      "fn": "incidenceRate",
+      "args": {
+        "events": 12,
+        "personTime": 1,
+        "conf": 0.95
+      },
+      "expect": {
+        "rate": 12,
+        "lower": 6.20057510872222,
+        "upper": 20.961585048177
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12",
+      "note": "Count interval = rate with T = 1."
+    },
+    {
+      "id": "C24.1.count.zero",
+      "template": "C24.1",
+      "fn": "incidenceRate",
+      "args": {
+        "events": 0,
+        "personTime": 1,
+        "conf": 0.95
+      },
+      "expect": {
+        "rate": 0,
+        "lower": 0,
+        "upper": 3.68887945411394
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12",
+      "note": "Count 0: [0, 3.689...] two-sided 95%."
+    },
+    {
+      "id": "C24.1.rate.large",
+      "template": "C24.1",
+      "fn": "incidenceRate",
+      "args": {
+        "events": 500,
+        "personTime": 10000,
+        "conf": 0.95
+      },
+      "expect": {
+        "rate": 0.05,
+        "lower": 0.045712857689963,
+        "upper": 0.0545809268565171
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12",
+      "note": "Large count x = 500."
+    },
+    {
+      "id": "C24.1.rate.conf90",
+      "template": "C24.1",
+      "fn": "incidenceRate",
+      "args": {
+        "events": 17,
+        "personTime": 1250.5,
+        "conf": 0.9
+      },
+      "expect": {
+        "rate": 0.0135945621751299,
+        "lower": 0.00866224738606636,
+        "upper": 0.0203912275752542
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12",
+      "note": "90% level."
+    },
+    {
+      "id": "C24.1.rate.conf99",
+      "template": "C24.1",
+      "fn": "incidenceRate",
+      "args": {
+        "events": 17,
+        "personTime": 1250.5,
+        "conf": 0.99
+      },
+      "expect": {
+        "rate": 0.0135945621751299,
+        "lower": 0.00659786984228084,
+        "upper": 0.0246226225968642
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12",
+      "note": "99% level."
+    },
+    {
+      "id": "C24.1.rate.zero99",
+      "template": "C24.1",
+      "fn": "incidenceRate",
+      "args": {
+        "events": 0,
+        "personTime": 310,
+        "conf": 0.99
+      },
+      "expect": {
+        "rate": 0,
+        "lower": 0,
+        "upper": 0.0170913463437033
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(x, T, conf.level) (R version 4.3.3 (2024-02-29)); second route qchisq (Garwood 1936) asserted equal to 1e-12",
+      "note": "x = 0 at 99%: upper = qchisq(0.995, 2)/(2T)."
+    },
+    {
+      "id": "C24.1.rateratio.1",
+      "template": "C24.1",
+      "fn": "rateRatio",
+      "args": {
+        "events1": 17,
+        "personTime1": 1250.5,
+        "events2": 31,
+        "personTime2": 1100.2,
+        "conf": 0.95
+      },
+      "expect": {
+        "rateRatio": 0.482475396937999,
+        "lower": 0.250478129111616,
+        "upper": 0.899133590225797,
+        "p": 0.0140891271459109
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12",
+      "note": "Ordinary; matches stored step-1 case."
+    },
+    {
+      "id": "C24.1.rateratio.2",
+      "template": "C24.1",
+      "fn": "rateRatio",
+      "args": {
+        "events1": 2,
+        "personTime1": 480,
+        "events2": 9,
+        "personTime2": 395.5,
+        "conf": 0.95
+      },
+      "expect": {
+        "rateRatio": 0.183101851851852,
+        "lower": 0.019251490701002,
+        "upper": 0.884633336189054,
+        "p": 0.0287855831639538
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12",
+      "note": "Small counts; matches stored step-1 case."
+    },
+    {
+      "id": "C24.1.rateratio.zero1",
+      "template": "C24.1",
+      "fn": "rateRatio",
+      "args": {
+        "events1": 0,
+        "personTime1": 300,
+        "events2": 8,
+        "personTime2": 350,
+        "conf": 0.95
+      },
+      "expect": {
+        "rateRatio": 0,
+        "lower": 0,
+        "upper": 0.683472037660117,
+        "p": 0.00912607164147738
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12",
+      "note": "x1 = 0: rate ratio 0, lower 0."
+    },
+    {
+      "id": "C24.1.rateratio.large",
+      "template": "C24.1",
+      "fn": "rateRatio",
+      "args": {
+        "events1": 500,
+        "personTime1": 10000,
+        "events2": 430,
+        "personTime2": 9500,
+        "conf": 0.95
+      },
+      "expect": {
+        "rateRatio": 1.1046511627907,
+        "lower": 0.969101766915713,
+        "upper": 1.25957480537401,
+        "p": 0.131432028875503
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12",
+      "note": "Large counts."
+    },
+    {
+      "id": "C24.1.rateratio.conf90",
+      "template": "C24.1",
+      "fn": "rateRatio",
+      "args": {
+        "events1": 17,
+        "personTime1": 1250.5,
+        "events2": 31,
+        "personTime2": 1100.2,
+        "conf": 0.9
+      },
+      "expect": {
+        "rateRatio": 0.482475396937999,
+        "lower": 0.277482306191442,
+        "upper": 0.820835426223151,
+        "p": 0.0140891271459109
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12",
+      "note": "90% level (p is unchanged from 95%)."
+    },
+    {
+      "id": "C24.1.rateratio.conf99",
+      "template": "C24.1",
+      "fn": "rateRatio",
+      "args": {
+        "events1": 17,
+        "personTime1": 1250.5,
+        "events2": 31,
+        "personTime2": 1100.2,
+        "conf": 0.99
+      },
+      "expect": {
+        "rateRatio": 0.482475396937999,
+        "lower": 0.204042363962527,
+        "upper": 1.07396110654786,
+        "p": 0.0140891271459109
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R poisson.test(c(x1,x2), c(T1,T2), conf.level) (R version 4.3.3 (2024-02-29)); second route qbeta/binom.test asserted equal to 1e-12",
+      "note": "99% level."
+    },
+    {
+      "id": "2.16.twoGroup.1",
+      "template": "2.16",
+      "fn": "twoGroupSummaryT",
+      "args": {
+        "mean1": 9.396,
+        "sd1": 2.05809404326165,
+        "n1": 12,
+        "mean2": 11.7984,
+        "sd2": 1.9102004307701,
+        "n2": 15,
+        "conf": 0.95
+      },
+      "expect": {
+        "student": {
+          "t": -3.13814270843917,
+          "df": 25,
+          "p": 0.00432235741880446,
+          "diff": -2.4024,
+          "lower": -3.97907635886306,
+          "upper": -0.82572364113694,
+          "se": 0.765548358759915
+        },
+        "welch": {
+          "t": -3.11125687013775,
+          "df": 22.8565021469279,
+          "p": 0.00493861310490218,
+          "diff": -2.4024,
+          "lower": -4.0002976648608,
+          "upper": -0.804502335139193,
+          "se": 0.772163823263373
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R t.test(x1,x2,var.equal=TRUE) and t.test(x1,x2) on stored raw data; formula route from summaries asserted equal to 1e-10",
+      "rawdata": {
+        "x1": [8.972, 9.948, 13.78, 8.615, 5.394, 10.023, 9.594, 11.468, 9.943, 9.425, 7.559, 8.031],
+        "x2": [9.986, 13.244, 14.221, 8.97, 12.357, 12.386, 15.188, 11.562, 13.09, 8.468, 12.383, 12.858, 10.675, 11.827, 9.761]
+      },
+      "note": "Ordinary: n 12 and 15, unequal SDs. args hold summaries at full double precision; rawdata is for reference only."
+    },
+    {
+      "id": "2.16.twoGroup.n2",
+      "template": "2.16",
+      "fn": "twoGroupSummaryT",
+      "args": {
+        "mean1": 5.65,
+        "sd1": 0.636396103067892,
+        "n1": 2,
+        "mean2": 5.0134,
+        "sd2": 1.02560672558031,
+        "n2": 10,
+        "conf": 0.95
+      },
+      "expect": {
+        "student": {
+          "t": 0.827165366780058,
+          "df": 10,
+          "p": 0.427440398513539,
+          "diff": 0.6366,
+          "lower": -1.07821211634387,
+          "upper": 2.35141211634387,
+          "se": 0.76961636157244
+        },
+        "welch": {
+          "t": 1.14765702705015,
+          "df": 2.24150251997396,
+          "p": 0.358799257238651,
+          "diff": 0.6366,
+          "lower": -1.51981502153389,
+          "upper": 2.79301502153389,
+          "se": 0.554695335797549
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R t.test(x1,x2,var.equal=TRUE) and t.test(x1,x2) on stored raw data; formula route from summaries asserted equal to 1e-10",
+      "rawdata": {
+        "x1": [5.2, 6.1],
+        "x2": [4.131, 4.015, 5.47, 6.155, 5.248, 6.715, 4.71, 3.49, 5.733, 4.467]
+      },
+      "note": "Edge: n = 2 in group 1 (df pooled 10, Welch df small)."
+    },
+    {
+      "id": "2.16.twoGroup.sd0",
+      "template": "2.16",
+      "fn": "twoGroupSummaryT",
+      "args": {
+        "mean1": 4,
+        "sd1": 0,
+        "n1": 5,
+        "mean2": 5.54525,
+        "sd2": 1.01572335238067,
+        "n2": 8,
+        "conf": 0.95
+      },
+      "expect": {
+        "student": {
+          "t": -3.34525290848721,
+          "df": 11,
+          "p": 0.00653228795827019,
+          "diff": -1.54525,
+          "lower": -2.56193615547804,
+          "upper": -0.528563844521957,
+          "se": 0.461923221434039
+        },
+        "welch": {
+          "t": -4.30296990245434,
+          "df": 7,
+          "p": 0.00355362194357576,
+          "diff": -1.54525,
+          "lower": -2.39441597317811,
+          "upper": -0.696084026821892,
+          "se": 0.359112435138953
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R t.test(x1,x2,var.equal=TRUE) and t.test(x1,x2) on stored raw data; formula route from summaries asserted equal to 1e-10",
+      "rawdata": {
+        "x1": [4, 4, 4, 4, 4],
+        "x2": [5.662, 4.279, 5.49, 7.28, 5.142, 5.388, 6.657, 4.464]
+      },
+      "note": "Edge: group 1 has SD = 0 (5 identical values). R t.test works: pooled uses the pooled variance; Welch variance comes from group 2 alone and df = n2 - 1 exactly. Both SDs 0 gives an R error (data are essentially constant)."
+    },
+    {
+      "id": "2.16.twoGroup.rounded2dp",
+      "template": "2.16",
+      "fn": "twoGroupSummaryT",
+      "args": {
+        "mean1": 10.05,
+        "sd1": 1.78,
+        "n1": 12,
+        "mean2": 13.46,
+        "sd2": 3.45,
+        "n2": 15,
+        "conf": 0.95
+      },
+      "expect": {
+        "student": {
+          "t": -3.10137875398617,
+          "df": 25,
+          "p": 0.00472668297993553,
+          "diff": -3.41,
+          "lower": -5.67448525703677,
+          "upper": -1.14551474296323,
+          "se": 1.09951098220982,
+          "pooledSD": 2.83892514871386
+        },
+        "welch": {
+          "t": -3.31594521303743,
+          "df": 21.7955982415623,
+          "p": 0.00316906301278618,
+          "diff": -3.41,
+          "lower": -5.54385745000277,
+          "upper": -1.27614254999723,
+          "se": 1.02836439715372
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "formula route on the 2 dp summaries (pooled: sp2=((n1-1)s1^2+(n2-1)s2^2)/df; Welch-Satterthwaite). Raw-data t.test values differ in about the 3rd to 4th significant figure and must NOT be used for this case.",
+      "rawdata": {
+        "x1": [8.893, 7.804, 9.381, 11.744, 13.051, 10.396, 9.361, 8.033, 9.805, 8.574, 13.029, 10.507],
+        "x2": [12.573, 15.244, 19.962, 17.742, 20.067, 14.812, 12.187, 11.352, 13.266, 10.946, 11.788, 8.924, 11.047, 9.833, 12.116]
+      },
+      "note": "Summaries rounded to 2 dp; expected from the rounded summaries. Raw-data t.test on rawdata is stored under rawResult for comparison only.",
+      "rawResult": {
+        "student": [-3.10177912602616, 25, 0.00472209032042977],
+        "welch": [-3.31696544791585, 21.7699601640408, 0.00316498864524855]
+      }
+    },
+    {
+      "id": "2.16.oneSample.1",
+      "template": "2.16",
+      "fn": "oneSampleSummaryT",
+      "args": {
+        "mean": 54.0313571428571,
+        "sd": 6.61472756119186,
+        "n": 14,
+        "mu0": 50,
+        "conf": 0.95
+      },
+      "expect": {
+        "t": 2.28035956020197,
+        "df": 13,
+        "p": 0.0400922659293806,
+        "diff": 4.03135714285714,
+        "lower": 0.21212715543156,
+        "upper": 7.85058713028272,
+        "se": 1.76786030291648
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R t.test(x, mu=mu0) on stored raw data (CI shifted by -mu0 to a difference-from-mu0 interval); formula route asserted",
+      "rawdata": {
+        "x": [59.657, 42.013, 54.663, 50.559, 57.835, 61.477, 63.986, 48.023, 53.494, 60.481, 57.892, 52.603, 44.233, 49.523]
+      },
+      "note": "Ordinary: n 14. lower/upper are the CI of (mean - mu0). R's own conf.int is for the mean: add mu0 back."
+    },
+    {
+      "id": "2.16.oneSample.n2",
+      "template": "2.16",
+      "fn": "oneSampleSummaryT",
+      "args": {
+        "mean": 11.375,
+        "sd": 1.23743686707646,
+        "n": 2,
+        "mu0": 10,
+        "conf": 0.95
+      },
+      "expect": {
+        "t": 1.57142857142857,
+        "df": 1,
+        "p": 0.360791025453872,
+        "diff": 1.375,
+        "lower": -9.74292914415286,
+        "upper": 12.4929291441529,
+        "se": 0.875
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R t.test(x, mu=mu0) on stored raw data (CI shifted by -mu0 to a difference-from-mu0 interval); formula route asserted",
+      "rawdata": {
+        "x": [10.5, 12.25]
+      },
+      "note": "Edge: n = 2, df = 1. lower/upper are the CI of (mean - mu0). R's own conf.int is for the mean: add mu0 back."
+    },
+    {
+      "id": "2.16.anova.1",
+      "template": "2.16",
+      "fn": "anovaSummary",
+      "args": {
+        "means": [4.0038, 5.41325, 5.054, 6.59909090909091],
+        "sds": [1.24351078269015, 1.38967027645867, 2.35216830817865, 0.522897017498753],
+        "ns": [10, 12, 9, 11]
+      },
+      "expect": {
+        "anova": {
+          "F": 5.55947004986487,
+          "df1": 3,
+          "df2": 38,
+          "p": 0.00290241524049686,
+          "ssBetween": 36.0585773599567,
+          "ssWithin": 82.1556687590909
+        },
+        "welch": {
+          "F": 13.3741551659402,
+          "df1": 3,
+          "df2": 17.7158244660847,
+          "p": 8.35968910829547e-05
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R aov(y~g) summary and oneway.test(y~g) (Welch) on stored raw data; formula routes from summaries asserted equal to 1e-10 (Welch formula route skipped when R gives non-finite)",
+      "rawdata": [
+        [4.323, 2.973, 5.739, 3.26, 4.261, 3.895, 2.341, 2.657, 4.52, 6.069],
+        [6.452, 7.18, 6.104, 4.476, 5.568, 6.215, 4.099, 5.176, 4.397, 3.985, 3.412, 7.895],
+        [5.59, 1.844, 2.898, 8.212, 6.206, 8.043, 2.651, 3.794, 6.248],
+        [6.883, 6.199, 6.344, 6.989, 5.363, 6.747, 6.746, 6.652, 7.386, 6.84, 6.441]
+      ],
+      "note": "Ordinary: 4 groups, n 10,12,9,11, unequal SDs (Welch differs from classic)."
+    },
+    {
+      "id": "2.16.anova.n2",
+      "template": "2.16",
+      "fn": "anovaSummary",
+      "args": {
+        "means": [4.984, 6.7, 5.79242857142857],
+        "sds": [0.759735668317794, 0.848528137423857, 1.19312221463169],
+        "ns": [8, 2, 7]
+      },
+      "expect": {
+        "anova": {
+          "F": 2.94840845500516,
+          "df1": 2,
+          "df2": 14,
+          "p": 0.0853907886409629,
+          "ssBetween": 5.60266334453782,
+          "ssWithin": 13.3016317142857
+        },
+        "welch": {
+          "F": 3.21875577305365,
+          "df1": 2,
+          "df2": 3.04283836613469,
+          "p": 0.177464068373152
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R aov(y~g) summary and oneway.test(y~g) (Welch) on stored raw data; formula routes from summaries asserted equal to 1e-10 (Welch formula route skipped when R gives non-finite)",
+      "rawdata": [
+        [5.287, 5.938, 5.431, 4.3, 5.257, 5.397, 4.71, 3.552],
+        [6.1, 7.3],
+        [4.136, 5.98, 5.554, 6.548, 7.422, 6.514, 4.393]
+      ],
+      "note": "Edge: n = 2 in group 2."
+    },
+    {
+      "id": "2.16.anova.sd0",
+      "template": "2.16",
+      "fn": "anovaSummary",
+      "args": {
+        "means": [4.551375, 6, 5.42857142857143],
+        "sds": [0.930872085350997, 0, 0.938136069935639],
+        "ns": [8, 4, 7]
+      },
+      "expect": {
+        "anova": {
+          "F": 4.43033569840601,
+          "df1": 2,
+          "df2": 16,
+          "p": 0.0294345252696328,
+          "ssBetween": 6.2834651475564,
+          "ssWithin": 11.3462555892857
+        },
+        "welch": {
+          "F": null,
+          "df1": 2,
+          "df2": null,
+          "p": null,
+          "note": "R returns NaN/Inf: a group with SD = 0 has infinite weight"
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R aov(y~g) summary and oneway.test(y~g) (Welch) on stored raw data; formula routes from summaries asserted equal to 1e-10 (Welch formula route skipped when R gives non-finite)",
+      "rawdata": [
+        [4.91, 5.576, 5.867, 5.121, 3.68, 3.737, 3.48, 4.04],
+        [6, 6, 6, 6],
+        [5.536, 5.202, 5.365, 4.504, 6.737, 6.474, 4.182]
+      ],
+      "note": "Edge: SD = 0 in group 2. Classic ANOVA fine; oneway.test weights n/s^2 = Inf so the Welch statistic is NaN (see expect.welch)."
+    },
+    {
+      "id": "2.16.anova.rounded2dp",
+      "template": "2.16",
+      "fn": "anovaSummary",
+      "args": {
+        "means": [4.98, 5.98, 6.37],
+        "sds": [0.82, 1.77, 3.39],
+        "ns": [10, 12, 9]
+      },
+      "expect": {
+        "anova": {
+          "F": 1.05807702477713,
+          "df1": 2,
+          "df2": 28,
+          "p": 0.360594666812262,
+          "ssBetween": 10.0101870967742,
+          "ssWithin": 132.4503,
+          "grandMean": 5.77064516129032
+        },
+        "welch": {
+          "F": 1.96251589018517,
+          "df1": 2,
+          "df2": 14.809535479728,
+          "p": 0.175370566536562
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "formula route on 2 dp summaries (classic: SSB = sum n(m-gm)^2, SSW = sum (n-1)s^2; Welch 1951 with weights n/s^2 and the oneway.test df)",
+      "rawdata": [
+        [5.63, 5.635, 4.986, 5.308, 3.158, 5.093, 5.806, 3.96, 5.246, 4.986],
+        [4.643, 6.665, 5.842, 6.585, 1.654, 5.313, 7.452, 7.915, 8.462, 6.307, 5.611, 5.288],
+        [8.707, 5.839, 6.208, 2.632, 9.338, 4.6, 3.175, 3.856, 13]
+      ],
+      "note": "Summaries rounded to 2 dp; expected from the rounded summaries only."
+    },
+    {
+      "id": "7.2.auc.1",
+      "template": "7.2",
+      "fn": "aucPerSubject",
+      "args": {
+        "subject": ["A1", "A1", "A1", "A1", "A1", "A1", "A2", "A2", "A2", "A2", "A2", "A2", "A3", "A3", "A3", "A3", "A3", "A3", "A4", "A4", "A4", "A4", "A4", "A4", "A5", "A5", "A5", "A5", "A5", "A5", "A6", "A6", "A6", "A6", "A6", "A6", "B1", "B1", "B1", "B1", "B1", "B1", "B2", "B2", "B2", "B2", "B2", "B2", "B3", "B3", "B3", "B3", "B3", "B3", "B4", "B4", "B4", "B4", "B4", "B4", "B5", "B5", "B5", "B5", "B5", "B5", "B6", "B6", "B6", "B6", "B6", "B6"],
+        "group": ["A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B"],
+        "time": [0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8],
+        "value": [4.99, 9.26, 9.394, 8.581, 7.7, 5.737, 4.989, 9.382, 10.507, 10.385, 8.191, 6.216, 4.596, 9.551, 11.055, 11.212, 8.405, 6.197, 5.051, 8.183, 8.914, 8.92, 7.062, 5.369, 5.188, 8.651, 9.35, 9.784, 7.337, 5.141, 4.787, 9.762, 10.706, 10.974, 9.371, 6.107, 5.663, 10.661, 12.612, 12.111, 9.396, 6.721, 5.079, 12.249, 14.44, 14.44, 10.389, 7.329, 5.076, 11.152, 13.686, 13.115, 10.475, 6.711, 4.914, 10.674, 12.198, 12.046, 8.824, 6.159, 5.015, 10.216, 10.607, 11.224, 8.523, 6.488, 5.799, 12.191, 15.04, 15.147, 11.128, 6.782]
+      },
+      "expect": {
+        "aucBySubject": {
+          "A1": 60.3685,
+          "A2": 66.401,
+          "A3": 68.64275,
+          "A4": 57.34375,
+          "A5": 59.604,
+          "A6": 70.89525,
+          "B1": 76.00175,
+          "B2": 85.70925,
+          "B3": 81.629,
+          "B4": 72.573,
+          "B5": 69.698,
+          "B6": 88.49375
+        },
+        "incrementalAucBySubject": {
+          "A1": 20.4485,
+          "A2": 26.489,
+          "A3": 31.87475,
+          "A4": 16.93575,
+          "A5": 18.1,
+          "A6": 32.59925,
+          "B1": 30.69775,
+          "B2": 45.07725,
+          "B3": 41.021,
+          "B4": 33.261,
+          "B5": 29.578,
+          "B6": 42.10175
+        },
+        "groups": ["A", "B"],
+        "group1": {
+          "auc": {
+            "mean": 63.875875,
+            "sd": 5.50618254953012,
+            "n": 6
+          },
+          "incremental": {
+            "mean": 24.407875,
+            "sd": 6.90626552260699,
+            "n": 6
+          }
+        },
+        "group2": {
+          "auc": {
+            "mean": 79.0174583333333,
+            "sd": 7.46830868305647,
+            "n": 6
+          },
+          "incremental": {
+            "mean": 36.956125,
+            "sd": 6.57588429937373,
+            "n": 6
+          }
+        },
+        "welchAuc": {
+          "t": -3.99724969673547,
+          "df": 9.19594061724342,
+          "p": 0.00299091260631047,
+          "diff": -15.1415833333333,
+          "lower": -23.6828839116421,
+          "upper": -6.60028275502456
+        },
+        "welchIncremental": {
+          "t": -3.2231779180536,
+          "df": 9.97606627469169,
+          "p": 0.00915331321240002,
+          "diff": -12.54825,
+          "lower": -21.2255054825797,
+          "upper": -3.87099451742032
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R: hand-written trapezoid per subject (loop and vectorised routes asserted equal to 1e-12), t.test(a,b) Welch (default). Convention: points with a missing value are dropped, trapezoid over the remaining points; incremental = value minus the subject's first non-missing value, plain signed trapezoid (areas below baseline subtract).",
+      "data": "Simulated, seed 20261124; values rounded to 3 dp; null value = missing",
+      "note": "Ordinary: 2 groups x 6 subjects, times 0, 0.5, 1, 2, 4, 8 (unequally spaced), all points present. Welch t test on per-subject AUC (and on incremental AUC)."
+    },
+    {
+      "id": "7.2.auc.edge",
+      "template": "7.2",
+      "fn": "aucPerSubject",
+      "args": {
+        "subject": ["A1", "A1", "A1", "A1", "A1", "A1", "A2", "A2", "A2", "A2", "A2", "A2", "A3", "A3", "A3", "A3", "A3", "A3", "A4", "A4", "A4", "A4", "A4", "A4", "A5", "A5", "A5", "A5", "A5", "A5", "A6", "A6", "A6", "A6", "A6", "A6", "B1", "B1", "B1", "B1", "B1", "B1", "B2", "B2", "B2", "B2", "B2", "B2", "B3", "B3", "B3", "B3", "B3", "B3", "B4", "B4", "B4", "B4", "B4", "B4", "B5", "B6", "B6", "B6", "B6", "B6", "B6"],
+        "group": ["A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "A", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B", "B"],
+        "time": [0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0.5, 1, 2, 4, 8, 0, 0, 0.5, 1, 2, 4, 8],
+        "value": [4.835, 7.727, 8.185, 9.147, 6.61, 5.405, 3.936, 7.176, 8.958, null, 7.515, 6.042, 4.594, 8.822, 10.306, 9.553, 7.809, 5.492, 4.31, 8.474, 8.972, 8.23, 6.867, 6.127, 5.407, 8.653, 10.205, 10.4, 8.114, 5.639, 4.995, 7.751, 9.44, 9.275, 7.481, 5.95, 4.776, 10.38, 12.395, 11.939, null, 6.333, 4.884, 10.307, 12.225, 12.557, 9.379, 6.558, 5.171, 11.355, 14.15, 14.085, 10.648, 6.658, 4.495, 8.567, 10.182, 10.21, 7.945, 5.764, 5.246, 4.263, 10.819, 13.031, 12.014, 9.546, 6.345]
+      },
+      "expect": {
+        "aucBySubject": {
+          "A1": 55.5715,
+          "A2": 58.635,
+          "A3": 62.0295,
+          "A4": 57.2435,
+          "A5": 64.552,
+          "A6": 60.45975,
+          "B1": 76.46575,
+          "B2": 75.63175,
+          "B3": 83.97025,
+          "B4": 63.72175,
+          "B5": null,
+          "B6": 75.5975
+        },
+        "incrementalAucBySubject": {
+          "A1": 16.8915,
+          "A2": 27.147,
+          "A3": 25.2775,
+          "A4": 22.7635,
+          "A5": 21.296,
+          "A6": 20.49975,
+          "B1": 38.25775,
+          "B2": 36.55975,
+          "B3": 42.60225,
+          "B4": 27.76175,
+          "B5": null,
+          "B6": 41.4935
+        },
+        "groups": ["A", "B"],
+        "group1": {
+          "auc": {
+            "mean": 59.7485416666667,
+            "sd": 3.27855718425296,
+            "n": 6
+          },
+          "incremental": {
+            "mean": 22.3125416666667,
+            "sd": 3.63520541516111,
+            "n": 6
+          }
+        },
+        "group2": {
+          "auc": {
+            "mean": 75.0774,
+            "sd": 7.25497918156902,
+            "n": 5
+          },
+          "incremental": {
+            "mean": 37.335,
+            "sd": 5.87657724572731,
+            "n": 5
+          }
+        },
+        "welchAuc": {
+          "t": -4.36749139464075,
+          "df": 5.35326578081892,
+          "p": 0.00618052119039887,
+          "diff": -15.3288583333333,
+          "lower": -24.1748219738209,
+          "upper": -6.48289469284574
+        },
+        "welchIncremental": {
+          "t": -4.9773577949382,
+          "df": 6.43436084191449,
+          "p": 0.00205178178154705,
+          "diff": -15.0224583333333,
+          "lower": -22.2884458397202,
+          "upper": -7.75647082694645
+        }
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R: hand-written trapezoid per subject (loop and vectorised routes asserted equal to 1e-12), t.test(a,b) Welch (default). Convention: points with a missing value are dropped, trapezoid over the remaining points; incremental = value minus the subject's first non-missing value, plain signed trapezoid (areas below baseline subtract).",
+      "data": "Simulated, seed 20261124; values rounded to 3 dp; null value = missing",
+      "note": "Edge: A2 has no value at t = 2 and B1 none at t = 4 (rows kept, value null): AUC is the trapezoid over the remaining points (the interval 1 to 4 is bridged by one straight line), no imputation. B5 has only the t = 0 row: one time point, no AUC (null), left out of the group summary and of the t test. Alternative convention (listwise: a subject with any missing point gets no AUC) would exclude A2 and B1 as well; not stored. Not stored either: first-point missing, where the incremental baseline would have to move."
+    },
+    {
+      "id": "16.7.fleiss.1",
+      "template": "16.7",
+      "fn": "fleissKappa",
+      "args": {
+        "ratings": [
+          [2, 2, 2, 2],
+          [2, 2, 1, 2],
+          [3, 3, 3, 3],
+          [1, 1, 1, 1],
+          [1, 1, 1, 1],
+          [2, 2, 2, 2],
+          [2, 2, 2, 3],
+          [1, 1, 1, 2],
+          [2, 2, 2, 2],
+          [1, 1, 3, 1],
+          [3, 3, 2, 3],
+          [3, 3, 3, 1],
+          [3, 3, 3, 3],
+          [3, 3, 3, 2],
+          [1, 2, 1, 2],
+          [1, 1, 1, 1],
+          [3, 2, 3, 3],
+          [1, 3, 1, 1],
+          [3, 3, 3, 3],
+          [2, 2, 2, 3],
+          [2, 2, 2, 1],
+          [3, 3, 2, 2],
+          [2, 2, 3, 2],
+          [1, 1, 1, 1],
+          [3, 3, 2, 2],
+          [2, 2, 2, 2],
+          [3, 3, 3, 1],
+          [1, 1, 1, 1],
+          [1, 1, 1, 1],
+          [3, 3, 1, 3]
+        ],
+        "note": "rows = subjects, columns = raters; null = missing"
+      },
+      "expect": {
+        "kappa": 0.54990623046468,
+        "z": 10.4326497695849,
+        "p": 1.75912995876883e-25,
+        "se": 0.0527101208810691,
+        "subjectsUsed": 30,
+        "raters": 4,
+        "categories": [1, 2, 3],
+        "kappaByCategory": [0.65, 0.518369867242976, 0.480848369737259],
+        "seCategory": 0.074535599249993,
+        "zByCategory": [8.72066511224918, 6.95466156385702, 6.45125784961478],
+        "pByCategory": [2.76572316215182e-18, 3.53409413066982e-12, 1.1092558103697e-10],
+        "pBar": 0.7,
+        "pBarE": 0.333472222222222
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4",
+      "data": "Simulated, seed 20261124",
+      "note": "Ordinary: 30 subjects, 4 raters, 3 categories."
+    },
+    {
+      "id": "16.7.fleiss.2raters",
+      "template": "16.7",
+      "fn": "fleissKappa",
+      "args": {
+        "ratings": [
+          [3, 4],
+          [4, 3],
+          [2, 2],
+          [1, 1],
+          [3, 1],
+          [1, 1],
+          [4, 2],
+          [4, 1],
+          [3, 1],
+          [4, 4],
+          [1, 3],
+          [1, 1],
+          [2, 2],
+          [1, 1],
+          [1, 1],
+          [1, 4],
+          [1, 1],
+          [3, 4],
+          [3, 2],
+          [1, 4]
+        ],
+        "note": "rows = subjects, columns = raters; null = missing"
+      },
+      "expect": {
+        "kappa": 0.207207207207207,
+        "z": 1.52572369165532,
+        "p": 0.127078691686808,
+        "se": 0.135809130015147,
+        "subjectsUsed": 20,
+        "raters": 2,
+        "categories": [1, 2, 3, 4],
+        "kappaByCategory": [0.393939393939394, 0.607843137254902, -0.212121212121212, -0.00358422939068103],
+        "seCategory": 0.223606797749979,
+        "zByCategory": [1.76175052772711, 2.71835714911739, -0.948634899545365, -0.0160291611290309],
+        "pByCategory": [0.0781114567350831, 0.00656069785845579, 0.342806334629711, 0.987211127464246],
+        "pBar": 0.45,
+        "pBarE": 0.30625
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4",
+      "data": "Simulated, seed 20261124",
+      "note": "2 raters, 4 unequally common categories (Fleiss kappa with m = 2 is not Cohen's kappa: it uses pooled marginals)."
+    },
+    {
+      "id": "16.7.fleiss.perfect",
+      "template": "16.7",
+      "fn": "fleissKappa",
+      "args": {
+        "ratings": [
+          [1, 1, 1],
+          [1, 1, 1],
+          [1, 1, 1],
+          [1, 1, 1],
+          [1, 1, 1],
+          [1, 1, 1],
+          [1, 1, 1],
+          [1, 1, 1],
+          [1, 1, 1],
+          [2, 2, 2],
+          [2, 2, 2],
+          [2, 2, 2],
+          [2, 2, 2],
+          [2, 2, 2],
+          [2, 2, 2],
+          [2, 2, 2],
+          [2, 2, 2],
+          [2, 2, 2]
+        ],
+        "note": "rows = subjects, columns = raters; null = missing"
+      },
+      "expect": {
+        "kappa": 1,
+        "z": 7.34846922834953,
+        "p": 2.0048960802803e-13,
+        "se": 0.136082763487954,
+        "subjectsUsed": 18,
+        "raters": 3,
+        "categories": [1, 2],
+        "kappaByCategory": [1, 1],
+        "seCategory": 0.136082763487954,
+        "zByCategory": [7.34846922834953, 7.34846922834953],
+        "pByCategory": [2.0048960802803e-13, 2.0048960802803e-13],
+        "pBar": 1,
+        "pBarE": 0.5
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4",
+      "data": "Simulated, seed 20261124",
+      "note": "Edge: perfect agreement (kappa 1); only categories 1 and 2 occur."
+    },
+    {
+      "id": "16.7.fleiss.missing",
+      "template": "16.7",
+      "fn": "fleissKappa",
+      "args": {
+        "ratings": [
+          [3, 3, 3],
+          [2, 1, 2],
+          [2, null, 1],
+          [1, 3, 1],
+          [2, 2, 2],
+          [1, 1, 1],
+          [3, 3, 3],
+          [3, 1, 1],
+          [2, 2, 2],
+          [null, 2, 3],
+          [2, 2, 1],
+          [3, 2, 3],
+          [1, 1, 1],
+          [2, 3, 2],
+          [1, 2, 2],
+          [2, 3, 1],
+          [3, 2, null],
+          [2, 3, 3],
+          [1, 1, 1],
+          [1, 3, 1],
+          [2, 1, 1],
+          [2, 2, 1],
+          [3, 2, 3],
+          [3, 1, 2]
+        ],
+        "note": "rows = subjects, columns = raters; null = missing"
+      },
+      "expect": {
+        "kappa": 0.281914893617021,
+        "z": 3.15498801539086,
+        "p": 0.00160504698370306,
+        "se": 0.0893552977829921,
+        "subjectsUsed": 21,
+        "raters": 3,
+        "categories": [1, 2, 3],
+        "kappaByCategory": [0.315217391304348, 0.231707317073171, 0.3],
+        "seCategory": 0.125988157669742,
+        "zByCategory": [2.50196047894151, 1.8391198137888, 2.38117617995813],
+        "pByCategory": [0.0123507711166762, 0.0658975653279647, 0.0172574560831198],
+        "pBar": 0.523809523809524,
+        "pBarE": 0.336860670194004
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4",
+      "data": "Simulated, seed 20261124",
+      "note": "Edge: ratings with missing values. Fleiss kappa needs complete ratings: irr silently drops any subject with a missing rating (24 subjects -> 21 used, see subjectsUsed). Do not impute. A builder should drop incomplete subjects and report how many."
+    },
+    {
+      "id": "16.7.fleiss.unusedcat",
+      "template": "16.7",
+      "fn": "fleissKappa",
+      "args": {
+        "ratings": [
+          [3, 3, 3, 2],
+          [3, 3, 3, 3],
+          [2, 1, 3, 2],
+          [3, 3, 3, 3],
+          [2, 2, 2, 2],
+          [1, 3, 1, 1],
+          [1, 1, 1, 1],
+          [3, 1, 1, 1],
+          [3, 3, 3, 3],
+          [3, 3, 3, 3],
+          [3, 3, 1, 3],
+          [3, 3, 3, 3],
+          [1, 1, 1, 1],
+          [3, 1, 1, 1],
+          [3, 3, 1, 3],
+          [1, 1, 1, 1],
+          [3, 3, 3, 3],
+          [3, 2, 3, 1],
+          [3, 1, 1, 1],
+          [3, 3, 3, 3],
+          [1, 1, 1, 1],
+          [3, 3, 3, 3],
+          [2, 2, 2, 2],
+          [3, 3, 1, 3],
+          [3, 3, 3, 1]
+        ],
+        "note": "rows = subjects, columns = raters; null = missing"
+      },
+      "expect": {
+        "kappa": 0.573536191793453,
+        "z": 9.03188177990408,
+        "p": 1.68744663657798e-19,
+        "se": 0.063501295274875,
+        "subjectsUsed": 25,
+        "raters": 4,
+        "categories": [1, 2, 3],
+        "kappaByCategory": [0.554367201426025, 0.684343434343434, 0.54374664519592],
+        "seCategory": 0.0816496580927726,
+        "zByCategory": [6.78958386814232, 8.38146111482628, 6.65950915040086],
+        "pByCategory": [1.12457441626733e-11, 5.22746727271646e-17, 2.74743599580843e-11],
+        "pBar": 0.753333333333333,
+        "pBarE": 0.4216
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R irr::kappam.fleiss(ratings, detail=TRUE) irr 0.85; independent formula route asserted equal to 1e-12 (z, kappa) ; irr's detail table is rounded to 3 dp so per-category values are from the formula, matched to 5e-4",
+      "data": "Simulated, seed 20261124",
+      "note": "Edge: category 4 never used. irr works on observed categories only (kappa as for 3 categories); a builder with a fixed category list must drop empty categories, otherwise the per-category kappa is 0/0."
+    },
+    {
+      "id": "16.7.kripp.1",
+      "template": "16.7",
+      "fn": "krippendorffAlpha",
+      "args": {
+        "ratings": [
+          [5, 5, 5, 3],
+          [1, 5, 1, 5],
+          [2, 2, 2, 2],
+          [1, 1, 3, 5],
+          [5, 5, 5, 1],
+          [4, 3, 4, 4],
+          [4, 2, 5, 5],
+          [2, 2, 2, 2],
+          [4, 2, 4, 4],
+          [1, 5, 1, 5],
+          [2, 2, 4, 2],
+          [3, 4, 4, 4],
+          [5, 1, 4, 4],
+          [1, 5, 3, 4],
+          [2, 1, 2, 2],
+          [5, 5, 5, 5],
+          [3, 3, 5, 3],
+          [5, 5, 5, 5],
+          [2, 2, 2, 2],
+          [4, 5, 1, 3],
+          [1, 1, 1, 1],
+          [3, 3, 1, 1],
+          [4, 4, 2, 4],
+          [4, 3, 5, 1],
+          [2, 1, 2, 4]
+        ],
+        "note": "rows = units, columns = raters; null = missing; irr wants the transpose (raters x units)"
+      },
+      "expect": {
+        "nominal": {
+          "alpha": 0.355893536121673,
+          "observedDisagreement": 0.513333333333333,
+          "expectedDisagreement": 0.796969696969697,
+          "irrAlpha": 0.351556118856499
+        },
+        "ordinal": {
+          "alpha": 0.266932649658687,
+          "observedDisagreement": 1176.94333333333,
+          "expectedDisagreement": 1605.50505050505,
+          "irrAlpha": 0.261996169185008
+        },
+        "interval": {
+          "alpha": 0.272419856621128,
+          "observedDisagreement": 3.26,
+          "expectedDisagreement": 4.48060606060606,
+          "irrAlpha": 0.267520327036085
+        },
+        "ratio": {
+          "alpha": 0.249519058099366,
+          "observedDisagreement": 0.100779230704628,
+          "expectedDisagreement": 0.134286195795191,
+          "irrAlpha": 0.244465314382863
+        },
+        "nPairable": 100,
+        "unitsUsed": 25
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R irr::kripp.alpha(t(ratings), method) irr 0.85; expected = independent coincidence-matrix formula (Krippendorff 2011), equal to irr to 1e-12 whenever any rating is missing or m = 2; with complete data and m > 2 raters irr differs (it uses mc = 1, not m - 1, so its n is too large by a factor m - 1; irrAlpha stored, DO NOT test against it); the python krippendorff 0.9.0 package agrees with the formula (refs_batch3_check.py)",
+      "data": "Simulated, seed 20261124",
+      "note": "Ordinary: 25 units, 4 raters, values 1 to 5, complete. Four metrics."
+    },
+    {
+      "id": "16.7.kripp.missing",
+      "template": "16.7",
+      "fn": "krippendorffAlpha",
+      "args": {
+        "ratings": [
+          [1, 5, null, 4],
+          [5, 2, 3, 1],
+          [5, 2, 4, 2],
+          [5, 3, 2, 3],
+          [3, null, null, null],
+          [null, 2, null, null],
+          [4, 2, 1, 2],
+          [null, 2, 3, null],
+          [1, 1, null, 1],
+          [1, 4, 3, 3],
+          [3, 1, 1, 2],
+          [null, 5, 1, 2],
+          [5, 5, 5, null],
+          [2, 2, 1, 2],
+          [null, null, 4, null],
+          [3, 3, null, 3],
+          [2, null, null, null],
+          [5, 5, 5, null],
+          [1, 1, 3, null],
+          [null, 5, 3, 2],
+          [1, 1, 1, 1],
+          [null, null, 2, 5],
+          [3, 3, 3, null],
+          [5, 3, 3, 3],
+          [1, 2, 5, 2]
+        ],
+        "note": "rows = units, columns = raters; null = missing; irr wants the transpose (raters x units)"
+      },
+      "expect": {
+        "nominal": {
+          "alpha": 0.22741273100616,
+          "observedDisagreement": 0.605633802816901,
+          "expectedDisagreement": 0.783903420523139,
+          "irrAlpha": 0.22741273100616
+        },
+        "ordinal": {
+          "alpha": 0.294459391983351,
+          "observedDisagreement": 568.988262910798,
+          "expectedDisagreement": 806.457142857143,
+          "irrAlpha": 0.294459391983351
+        },
+        "interval": {
+          "alpha": 0.282257037320087,
+          "observedDisagreement": 3.02347417840376,
+          "expectedDisagreement": 4.21247484909457,
+          "irrAlpha": 0.282257037320087
+        },
+        "ratio": {
+          "alpha": 0.29538285610145,
+          "observedDisagreement": 0.096609921137643,
+          "expectedDisagreement": 0.137109807750509,
+          "irrAlpha": 0.29538285610145
+        },
+        "nPairable": 71,
+        "unitsUsed": 21
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R irr::kripp.alpha(t(ratings), method) irr 0.85; expected = independent coincidence-matrix formula (Krippendorff 2011), equal to irr to 1e-12 whenever any rating is missing or m = 2; with complete data and m > 2 raters irr differs (it uses mc = 1, not m - 1, so its n is too large by a factor m - 1; irrAlpha stored, DO NOT test against it); the python krippendorff 0.9.0 package agrees with the formula (refs_batch3_check.py)",
+      "data": "Simulated, seed 20261124",
+      "note": "Edge: 20 random ratings missing and two units (5 and 6) with a single rating. Units with fewer than 2 ratings are not pairable and drop out of the coincidence matrix (unitsUsed). Krippendorff alpha handles this; Fleiss does not. n pairable = sum over units of m_u (units with m_u >= 2)."
+    },
+    {
+      "id": "16.7.kripp.2raters",
+      "template": "16.7",
+      "fn": "krippendorffAlpha",
+      "args": {
+        "ratings": [
+          [1, 1],
+          [1, 2],
+          [1, 1],
+          [1, 1],
+          [1, 1],
+          [1, 1],
+          [1, 2],
+          [1, 1],
+          [1, 1],
+          [1, 1],
+          [2, 2],
+          [2, 2],
+          [2, 2],
+          [2, 2],
+          [2, 2],
+          [2, 2],
+          [2, 2],
+          [2, 2],
+          [2, 2],
+          [2, 2]
+        ],
+        "note": "rows = units, columns = raters; null = missing; irr wants the transpose (raters x units)"
+      },
+      "expect": {
+        "nominal": {
+          "alpha": 0.803030303030303,
+          "observedDisagreement": 0.1,
+          "expectedDisagreement": 0.507692307692308,
+          "irrAlpha": 0.803030303030303
+        },
+        "ordinal": {
+          "alpha": 0.803030303030303,
+          "observedDisagreement": 40,
+          "expectedDisagreement": 203.076923076923,
+          "irrAlpha": 0.803030303030303
+        },
+        "interval": {
+          "alpha": 0.803030303030303,
+          "observedDisagreement": 0.1,
+          "expectedDisagreement": 0.507692307692308,
+          "irrAlpha": 0.803030303030303
+        },
+        "ratio": {
+          "alpha": 0.803030303030303,
+          "observedDisagreement": 0.0111111111111111,
+          "expectedDisagreement": 0.0564102564102564,
+          "irrAlpha": 0.803030303030303
+        },
+        "nPairable": 40,
+        "unitsUsed": 20
+      },
+      "tol": {
+        "rel": 1e-09,
+        "abs": 1e-12
+      },
+      "source": "R irr::kripp.alpha(t(ratings), method) irr 0.85; expected = independent coincidence-matrix formula (Krippendorff 2011), equal to irr to 1e-12 whenever any rating is missing or m = 2; with complete data and m > 2 raters irr differs (it uses mc = 1, not m - 1, so its n is too large by a factor m - 1; irrAlpha stored, DO NOT test against it); the python krippendorff 0.9.0 package agrees with the formula (refs_batch3_check.py)",
+      "data": "Simulated, seed 20261124",
+      "note": "Edge: 2 raters, 2 values, 20 units, two disagreements (binary values 1 and 2, so ordinal, interval agree with nominal up to scaling)."
+    },
+    {
+      "id": "10.16.parallel.1",
+      "template": "10.16",
+      "fn": "parallelLineAssay",
+      "args": {
+        "prep": ["S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T"],
+        "dose": [0.5, 0.5, 0.5, 0.5, 1, 1, 1, 1, 2, 2, 2, 2, 0.5, 0.5, 0.5, 0.5, 1, 1, 1, 1, 2, 2, 2, 2],
+        "response": [3.408, 3.603, 4.37, 3.337, 4.079, 5.005, 4.919, 5.294, 6.375, 6.271, 5.898, 5.993, 4.445, 4.88, 5.01, 4.31, 6.148, 6.151, 6.525, 6.042, 7.632, 7.015, 7.537, 7.601],
+        "logBase": "natural log of dose"
+      },
+      "expect": {
+        "df": {
+          "preparations": 1,
+          "regression": 1,
+          "nonParallelism": 1,
+          "nonLinearity": 2,
+          "treatments": 5,
+          "residual": 18
+        },
+        "ss": {
+          "preparations": 9.05773066666666,
+          "regression": 27.4549800625,
+          "nonParallelism": 0.1090650625,
+          "nonLinearity": 0.0888385416666821,
+          "treatments": 36.7106143333333,
+          "residual": 2.370685
+        },
+        "residualMS": 0.131704722222222,
+        "F": {
+          "preparations": 68.7730137070087,
+          "regression": 208.458585229586,
+          "nonParallelism": 0.828102900638423,
+          "nonLinearity": 0.337264071354963
+        },
+        "p": {
+          "preparations": 1.46292765371044e-07,
+          "regression": 2.43756200259616e-11,
+          "nonParallelism": 0.37484671315439,
+          "nonLinearity": 0.718134534071193
+        },
+        "commonSlope": 1.88984033512449,
+        "seSlope": 0.130892638134583,
+        "interceptDifference": 1.22866666666667,
+        "logPotency": 0.650143106711569,
+        "potencyRatio": 1.91581497537844,
+        "fiellerLogLimits": [0.471706942408908, 0.85670692354597],
+        "potencyLimits": [1.60272762340003, 2.35539142428841],
+        "C": 1.02163189322579,
+        "t": 2.10092204024104,
+        "fiellerClosedForm": [0.471706942408908, 0.856706923545971],
+        "fiellerProfile": [0.471706942408907, 0.856706923545971],
+        "slopesSeparate": {
+          "S": 1.77072782581109,
+          "T": 2.00895284443788
+        }
+      },
+      "tol": {
+        "rel": 1e-06,
+        "abs": 1e-09
+      },
+      "source": "R lm: sequential anova of y ~ prep + x + prep:x (x = ln dose) for preparations, regression, non-parallelism; non-linearity = treatment SS minus those; residual = lm(y ~ prep:dose group) df N - K D. Fieller from vcov of lm(y ~ prep + x) rescaled to the residual MS of that group model, t on its df; asserted equal (1e-9) to the Finney / Ph. Eur. 5.3 closed form and (1e-7) to a refit profile-F route (uniroot)",
+      "data": "Simulated, seed 20261124, noise sd 0.4, y rounded to 3 dp. (Ph. Eur. 5.3 worked examples not typed: no source to check against.)",
+      "note": "Ordinary: S and T each at 3 doses (0.5, 1, 2; ratio 2), 4 replicates, completely randomised, response against ln dose. True potency exp(1.1/2) = 1.73. Ph. Eur. 5.3 validity needs non-parallelism and non-linearity not significant. Potency here assumes the ratio is in dose of S per dose of T for equal response (T more potent -> ratio > 1); with assumed potency 1."
+    },
+    {
+      "id": "10.16.parallel.4dose",
+      "template": "10.16",
+      "fn": "parallelLineAssay",
+      "args": {
+        "prep": ["S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T"],
+        "dose": [0.25, 0.25, 0.25, 0.5, 0.5, 0.5, 1, 1, 1, 2, 2, 2, 0.25, 0.25, 0.25, 0.5, 0.5, 0.5, 1, 1, 1, 2, 2, 2],
+        "response": [1.482, 1.26, 1.025, 2.462, 2.137, 2.208, 3.031, 3.359, 2.898, 3.973, 4.052, 4.066, 0.119, 0.29, -0.202, 1.082, 1.75, 1.134, 1.969, 2.234, 2.201, 4.081, 3.472, 3.243],
+        "logBase": "natural log of dose"
+      },
+      "expect": {
+        "df": {
+          "preparations": 1,
+          "regression": 1,
+          "nonParallelism": 1,
+          "nonLinearity": 4,
+          "treatments": 7,
+          "residual": 16
+        },
+        "ss": {
+          "preparations": 4.66401666666667,
+          "regression": 31.6809080333333,
+          "nonParallelism": 0.379912533333335,
+          "nonLinearity": 0.229767933333349,
+          "treatments": 36.9546051666667,
+          "residual": 1.09828466666667
+        },
+        "residualMS": 0.0686427916666667,
+        "F": {
+          "preparations": 67.9461973125365,
+          "regression": 461.53291939491,
+          "nonParallelism": 5.5346311551286,
+          "nonLinearity": 0.836824696936552
+        },
+        "p": {
+          "preparations": 3.75355049912025e-07,
+          "regression": 3.16664483899175e-13,
+          "nonParallelism": 0.0317731370589759,
+          "nonLinearity": 0.521578499237606
+        },
+        "commonSlope": 1.48256151385219,
+        "seSlope": 0.0690098971995153,
+        "interceptDifference": -0.881666666666667,
+        "logPotency": -0.594691456933749,
+        "potencyRatio": 0.551732772929886,
+        "fiellerLogLimits": [-0.765259314780545, -0.435818631522169],
+        "potencyLimits": [0.465213278652264, 0.646735012643865],
+        "C": 1.00983285727318,
+        "t": 2.11990529922125,
+        "fiellerClosedForm": [-0.765259314780545, -0.435818631522169],
+        "fiellerProfile": [-0.765259314780541, -0.435818631522169],
+        "slopesSeparate": {
+          "S": 1.32021023191749,
+          "T": 1.6449127957869
+        }
+      },
+      "tol": {
+        "rel": 1e-06,
+        "abs": 1e-09
+      },
+      "source": "R lm: sequential anova of y ~ prep + x + prep:x (x = ln dose) for preparations, regression, non-parallelism; non-linearity = treatment SS minus those; residual = lm(y ~ prep:dose group) df N - K D. Fieller from vcov of lm(y ~ prep + x) rescaled to the residual MS of that group model, t on its df; asserted equal (1e-9) to the Finney / Ph. Eur. 5.3 closed form and (1e-7) to a refit profile-F route (uniroot)",
+      "data": "Simulated, seed 20261125, noise sd 0.3, y rounded to 3 dp.",
+      "note": "4 doses per preparation (ratio 2), 3 replicates; T less potent (ratio < 1). Non-linearity has K(D-2) = 4 df."
+    },
+    {
+      "id": "10.16.parallel.nonparallel",
+      "template": "10.16",
+      "fn": "parallelLineAssay",
+      "args": {
+        "prep": ["S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T"],
+        "dose": [0.5, 0.5, 0.5, 0.5, 1, 1, 1, 1, 2, 2, 2, 2, 0.5, 0.5, 0.5, 0.5, 1, 1, 1, 1, 2, 2, 2, 2],
+        "response": [4.17, 4.259, 4.274, 4.269, 4.732, 4.962, 5.407, 4.889, 6.604, 5.313, 5.28, 5.971, 3.481, 4.619, 3.451, 3.429, 6.949, 5.841, 6.68, 6.925, 8.109, 8.447, 7.803, 8.606],
+        "logBase": "natural log of dose"
+      },
+      "expect": {
+        "df": {
+          "preparations": 1,
+          "regression": 1,
+          "nonParallelism": 1,
+          "nonLinearity": 2,
+          "treatments": 5,
+          "residual": 18
+        },
+        "ss": {
+          "preparations": 8.41350416666666,
+          "regression": 36.5450475625,
+          "nonParallelism": 8.68628256250001,
+          "nonLinearity": 0.979151041666661,
+          "treatments": 54.6239853333333,
+          "residual": 3.6560985
+        },
+        "residualMS": 0.203116583333333,
+        "F": {
+          "preparations": 41.4220445647183,
+          "regression": 179.921535517984,
+          "nonParallelism": 42.7650092373059,
+          "nonLinearity": 2.41031782240001
+        },
+        "p": {
+          "preparations": 4.67242078627928e-06,
+          "regression": 8.23846638973507e-11,
+          "nonParallelism": 3.80525602794954e-06,
+          "nonLinearity": 0.118168823678738
+        },
+        "commonSlope": 2.1803630489835,
+        "seSlope": 0.162550099215181,
+        "interceptDifference": 1.18416666666667,
+        "logPotency": 0.543105271949427,
+        "potencyRatio": 1.72134381221108,
+        "fiellerLogLimits": [0.357199464690042, 0.756328381428009],
+        "potencyLimits": [1.42932094048053, 2.13043968100911],
+        "C": 1.02514917791273,
+        "t": 2.10092204024104,
+        "fiellerClosedForm": [0.357199464690042, 0.756328381428009],
+        "fiellerProfile": [0.357199464690042, 0.75632838142801],
+        "slopesSeparate": {
+          "S": 1.1173673091685,
+          "T": 3.2433587887985
+        }
+      },
+      "tol": {
+        "rel": 1e-06,
+        "abs": 1e-09
+      },
+      "source": "R lm: sequential anova of y ~ prep + x + prep:x (x = ln dose) for preparations, regression, non-parallelism; non-linearity = treatment SS minus those; residual = lm(y ~ prep:dose group) df N - K D. Fieller from vcov of lm(y ~ prep + x) rescaled to the residual MS of that group model, t on its df; asserted equal (1e-9) to the Finney / Ph. Eur. 5.3 closed form and (1e-7) to a refit profile-F route (uniroot)",
+      "data": "Simulated, seed 20261126, noise sd 0.4, y rounded to 3 dp.",
+      "note": "Edge: slopes 1.0 (S) and 3.2 (T): non-parallelism F is highly significant, assay invalid; the potency and Fieller limits are still computed from the common-slope fit but meaningless (a builder should flag invalid)."
+    },
+    {
+      "id": "10.16.slopeRatio.1",
+      "template": "10.16",
+      "fn": "slopeRatioAssay",
+      "args": {
+        "prep": ["S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T"],
+        "dose": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3],
+        "response": [3.371, 3.494, 3.973, 3.327, 4.424, 5.003, 4.949, 5.183, 6.493, 6.428, 6.195, 6.254, 4.232, 4.504, 4.585, 4.147, 6.83, 6.832, 7.066, 6.763, 9.291, 8.906, 9.232, 9.272]
+      },
+      "expect": {
+        "df": {
+          "slopeDifference": 1,
+          "regression": 1,
+          "intersection": 1,
+          "nonLinearity": 2,
+          "residual": 18
+        },
+        "F": {
+          "slopeDifference": 490.151410033692,
+          "regression": 1124.83954796224,
+          "intersection": 0.266448080455909,
+          "nonLinearity": 0.337870060996987
+        },
+        "p": {
+          "slopeDifference": 1.65510900958067e-14,
+          "regression": 1.11419371870058e-17,
+          "intersection": 0.612007525981733,
+          "nonLinearity": 0.71771520694028
+        },
+        "residualMS": 0.0514779999999998,
+        "intercept": 2.06,
+        "slopeS": 1.42773214285714,
+        "slopeT": 2.37701785714286,
+        "potencyRatio": 1.66489062324115,
+        "fiellerLimits": [1.57082789926906, 1.77363891955793],
+        "t": 2.10092204024104,
+        "fiellerProfile": [1.57082789926905, 1.77363891955793],
+        "rssCommonIntercept": 0.975105964285712,
+        "rssSeparateIntercepts": 0.961389750000002,
+        "rssGroups": 0.926603999999997
+      },
+      "tol": {
+        "rel": 1e-06,
+        "abs": 1e-09
+      },
+      "source": "R lm: common-intercept model y ~ dS + dT (dS = dose if S else 0, likewise dT); potency = bT / bS; Fieller from its vcov rescaled to the residual MS of the lm(y ~ prep:dose group) model, t on that df; asserted equal (1e-7) to a refit profile-F route. F: slope difference = common slope vs separate slopes (both with common intercept), regression = common slope vs none, intersection = separate intercepts vs common (1 df), non-linearity = groups model vs separate-intercept lines model; all over the group-model residual MS",
+      "data": "Simulated, seed 20261124, noise sd 0.25, y rounded to 3 dp.",
+      "note": "Ordinary: S and T at doses 1, 2, 3, 4 replicates each, common intercept 2, slopes 1.5 and 2.4 (true ratio 1.6). No blank group (dose 0), so the Ph. Eur. split of intersection and blanks is not separable: the intersection F tests separate intercepts against the common intercept. Ratio is slope_T / slope_S (potency of T relative to S in the dose units used)."
+    },
+    {
+      "id": "10.16.slopeRatio.nonintersect",
+      "template": "10.16",
+      "fn": "slopeRatioAssay",
+      "args": {
+        "prep": ["S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "S", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T", "T"],
+        "dose": [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3],
+        "response": [3.848, 3.484, 3.548, 3.122, 4.976, 5.285, 4.955, 4.887, 6.204, 6.795, 6.285, 6.698, 6.328, 6.089, 6.217, 6.361, 8.598, 8.311, 8.636, 8.737, 10.488, 11.121, 10.453, 10.489]
+      },
+      "expect": {
+        "df": {
+          "slopeDifference": 1,
+          "regression": 1,
+          "intersection": 1,
+          "nonLinearity": 2,
+          "residual": 18
+        },
+        "F": {
+          "slopeDifference": 1182.21509196035,
+          "regression": 910.231838148602,
+          "intersection": 62.1714405953114,
+          "nonLinearity": 0.377572576802576
+        },
+        "p": {
+          "slopeDifference": 7.16715930307678e-18,
+          "regression": 7.25509631122195e-17,
+          "intersection": 3.01071476659811e-07,
+          "nonLinearity": 0.690826007095322
+        },
+        "residualMS": 0.0599006249999999,
+        "intercept": 3.05445833333334,
+        "slopeS": 1.05083928571429,
+        "slopeT": 2.64116071428571,
+        "potencyRatio": 2.51338216051795,
+        "fiellerLimits": [2.2937477225818, 2.79438130231973],
+        "t": 2.10092204024104,
+        "fiellerProfile": [2.2937477225818, 2.79438130231973],
+        "rssCommonIntercept": 4.84755306547619,
+        "rssSeparateIntercepts": 1.12344491666667,
+        "rssGroups": 1.07821125
+      },
+      "tol": {
+        "rel": 1e-06,
+        "abs": 1e-09
+      },
+      "source": "R lm: common-intercept model y ~ dS + dT (dS = dose if S else 0, likewise dT); potency = bT / bS; Fieller from its vcov rescaled to the residual MS of the lm(y ~ prep:dose group) model, t on that df; asserted equal (1e-7) to a refit profile-F route. F: slope difference = common slope vs separate slopes (both with common intercept), regression = common slope vs none, intersection = separate intercepts vs common (1 df), non-linearity = groups model vs separate-intercept lines model; all over the group-model residual MS",
+      "data": "Simulated, seed 20261127, noise sd 0.25, y rounded to 3 dp.",
+      "note": "Edge: T has intercept 3.6 against 2 for S, so the lines do not meet at dose 0: the intersection F is significant and the assay is invalid; ratio still computed from the common-intercept fit but meaningless."
+    }
+  ]
+}

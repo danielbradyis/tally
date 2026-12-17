@@ -1,0 +1,63 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "4.1", "name": "TOST"},
+ "cases": [
+  {"id": "tost.welch", "method": "two groups, Welch: two one-sided t tests against the margins, and the 95% interval (1 - 2 alpha, alpha 0.025)", "data": {"groups": [[4.1, 5.2, 6.3, 5.5, 4.8, 6.9], [4.6, 5.9, 6.1, 5.6, 5.4, 6.8, 5.0]], "margins": [-1.5, 1.5]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "t.test(y, x, mu = margin, alternative = \"greater\" | \"less\")", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "tost.welch"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "tost", "args": [[{"name": "g1", "values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9]}, {"name": "g2", "values": [4.6, 5.9, 6.1, 5.6, 5.4, 6.8, 5.0]}], {"margins": [-1.5, 1.5]}], "read": {"t against the lower margin": "test.lower.value", "P lower": "test.lower.p", "t against the upper margin": "test.upper.value", "P upper": "test.upper.p", "df": "test.df", "interval lower": "effect.ci.0", "interval upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "t against the lower margin", "value": 3.34603853753352, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P lower", "value": 0.00432974719124391, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t against the upper margin", "value": -2.69408833537799, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P upper", "value": 0.0123877819138436, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "df", "value": 8.93908556607662, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval lower", "value": -0.962827824165158, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval upper", "value": 1.28663734797468, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "tost.welch.not.equivalent", "method": "two groups, Welch, a difference outside the margins: two one-sided t tests against the margins, and the 95% interval (1 - 2 alpha, alpha 0.025)", "data": {"groups": [[4.1, 5.2, 6.3, 5.5, 4.8, 6.9], [6.6, 7.9, 8.1, 7.6, 7.4, 8.8, 7.0]], "margins": [-0.5, 0.5]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "t.test(y, x, mu = margin, alternative)", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "tost.welch.not.equivalent"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "tost", "args": [[{"name": "g1", "values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9]}, {"name": "g2", "values": [6.6, 7.9, 8.1, 7.6, 7.4, 8.8, 7.0]}], {"margins": [-0.5, 0.5]}], "read": {"t against the lower margin": "test.lower.value", "P lower": "test.lower.p", "t against the upper margin": "test.upper.value", "P upper": "test.upper.p", "df": "test.df", "interval lower": "effect.ci.0", "interval upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "t against the lower margin", "value": 5.35941416183735, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P lower", "value": 0.000233632489801811, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t against the upper margin", "value": 3.34603853753352, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P upper", "value": 0.995670252808756, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "df", "value": 8.93908556607662, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval lower", "value": 1.03717217583484, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval upper", "value": 3.28663734797468, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "tost.student", "method": "two groups, pooled variance: two one-sided t tests against the margins, and the 95% interval (1 - 2 alpha, alpha 0.025)", "data": {"groups": [[4.1, 5.2, 6.3, 5.5, 4.8, 6.9], [4.6, 5.9, 6.1, 5.6, 5.4, 6.8, 5.0]], "margins": [-1.5, 1.5]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "t.test(y, x, var.equal = TRUE, mu = margin, alternative)", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "tost.student"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "tost", "args": [[{"name": "g1", "values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9]}, {"name": "g2", "values": [4.6, 5.9, 6.1, 5.6, 5.4, 6.8, 5.0]}], {"margins": [-1.5, 1.5], "welch": false}], "read": {"t against the lower margin": "test.lower.value", "P lower": "test.lower.p", "t against the upper margin": "test.upper.value", "P upper": "test.upper.p", "df": "test.df", "interval lower": "effect.ci.0", "interval upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "t against the lower margin", "value": 3.43729777666005, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P lower", "value": 0.00277554088194031, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t against the upper margin", "value": -2.76756640470337, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P upper", "value": 0.00915324431224199, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "df", "value": 11.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval lower", "value": -0.902253177298353, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval upper", "value": 1.22606270110788, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "tost.paired", "method": "paired: two one-sided t tests against the margins, and the 95% interval (1 - 2 alpha, alpha 0.025)", "data": {"first": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9], "second": [4.4, 5.0, 6.9, 5.1, 5.3, 6.6], "margins": [-1, 1]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "t.test(y, x, paired = TRUE, mu = margin, alternative)", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "tost.paired"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "pairedtost", "args": [[{"name": "g1", "values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9]}, {"name": "g2", "values": [4.4, 5.0, 6.9, 5.1, 5.3, 6.6]}], {"margins": [-1, 1]}], "read": {"t against the lower margin": "test.lower.value", "P lower": "test.lower.p", "t against the upper margin": "test.upper.value", "P upper": "test.upper.p", "df": "test.df", "interval lower": "effect.ci.0", "interval upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "t against the lower margin", "value": 6.09315499438416, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P lower", "value": 0.000861476932802391, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t against the upper margin", "value": -5.15574653370968, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P upper", "value": 0.00179876277592656, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "df", "value": 5.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval lower", "value": -0.373703618979984, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval upper", "value": 0.540370285646651, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "tost.one.sample", "method": "one sample against the value 5: two one-sided t tests against the margins, and the 95% interval (1 - 2 alpha, alpha 0.025)", "data": {"values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9], "value": 5, "margins": [-1, 1]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "t.test(x - 5, mu = margin, alternative)", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "tost.one.sample"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "onesampletost", "args": [[{"name": "g1", "values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9]}], {"margins": [-1, 1], "value": 5}], "read": {"t against the lower margin": "test.lower.value", "P lower": "test.lower.p", "t against the upper margin": "test.upper.value", "P upper": "test.upper.p", "df": "test.df", "interval lower": "effect.ci.0", "interval upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "t against the lower margin", "value": 3.54562104171167, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P lower", "value": 0.00823195580028389, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t against the upper margin", "value": -1.28931674244061, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P upper", "value": 0.126853938446407, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "df", "value": 5.0, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval lower", "value": -0.596669388685292, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval upper", "value": 1.53000272201863, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]},
+  {"id": "tost.log.ratio", "method": "two groups on natural logs, margins 0.8 to 1.25 as ratios: two one-sided t tests against the margins, and the 95% interval (1 - 2 alpha, alpha 0.025)", "data": {"groups": [[4.1, 5.2, 6.3, 5.5, 4.8, 6.9], [4.6, 5.9, 6.1, 5.6, 5.4, 6.8, 5.0]], "margins": [0.8, 1.25]}, "reference": {"kind": "R", "tool": "R", "version": "R 4.3.3", "call": "t.test(log(y), log(x), mu = log(margin), alternative); interval back-transformed", "storedIn": "engine/reference/cases-by-hand/make/batch3.py", "at": "tost.log.ratio"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/results/index.mjs", "fn": "logtost", "args": [[{"name": "g1", "values": [4.1, 5.2, 6.3, 5.5, 4.8, 6.9]}, {"name": "g2", "values": [4.6, 5.9, 6.1, 5.6, 5.4, 6.8, 5.0]}], {"margins": [0.8, 1.25]}], "read": {"t against the lower margin": "test.lower.value", "P lower": "test.lower.p", "t against the upper margin": "test.upper.value", "P upper": "test.upper.p", "df": "test.df", "interval lower": "effect.ci.0", "interval upper": "effect.ci.1"}, "load": true},
+   "expected": [
+    {"name": "t against the lower margin", "value": 2.86078774414844, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P lower", "value": 0.00968068602162539, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "t against the upper margin", "value": -2.05629414531025, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "P upper", "value": 0.0354523256211483, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "df", "value": 8.71736617138188, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval lower", "value": 0.843808655339599, "tolerance": {"rel": 1e-08, "abs": 1e-12}},
+    {"name": "interval upper", "value": 1.27487412329798, "tolerance": {"rel": 1e-08, "abs": 1e-12}}
+   ]}
+ ]}

@@ -1,0 +1,33 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"22.5","name":"Capability Cp, Cpk, Pp, Ppk"},
+ "cases": [
+  {"id":"G14.capability.1","method":"capability; Within sigma = R-bar/d2(5) (exact d2), overall SD with n - 1. Cp = (USL - LSL)/6 sigma, Cpl/Cpu = (mean - LSL)/3 sigma, (USL - mean)/3 sigma, Cpk the smaller; Pp, Ppl, Ppu, Ppk the same with the overall SD; Cpm = (USL - LSL)/(6 sqrt(sigma_within^2 + (mean - T)^2)) (within sigma, as qcc). 95% CIs: Pp by chi-square on N - 1 = 124 df; Cp by chi-square on the Patnaik-type df of R-bar/d2, nu = m d2^2/(2 d3^2) (first-order: Var(R-bar/d2)/sigma^2 = d3^2/(m d2^2) set equal to 1/(2 nu)), named Cp.ci.patnaik, with Cp.ci.nminus1 (N - 1 df, qcc's convention) beside it; Cpk and Ppk by Bissell 1990: C +/- z_0.975 sqrt(1/(9N) + C^2/(2(N - 1))), N = 125. Expected ppm from the normal with the within sigma and with the overall SD; observed ppm = 1e6 x count outside / N. qcc (within sigma supplied) max rel diff 4.37e-15; qcc (overall SD supplied) 4.31e-15. The CI df for Cp is a choice (spec: 'named'); the engine must pick one of the two given.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-qc.json","at":"/cases/13/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.5","call":"NumPy 2.5.5 + SciPy 1.18.1","storedIn":"docs/research/2026-11-16 R reference values/refs-qc.json","at":"/cases/13"},"test":{"file":"engine/qc/test/qc.test.mjs","line":177},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mean","value":10.023856,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"sigma.within","value":0.09664955598183088,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"sd.overall","value":0.09911745264762825,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cp","value":1.0346659018154125,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cpl","value":1.116942534327775,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cpu","value":0.95238926930305,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cpm","value":1.0045181669445424,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Pp","value":1.0089040560345062,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Ppl","value":1.089132106570371,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Ppu","value":0.9286760054986414,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cp.df.patnaik","value":90.57180921892599,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cp.ci.patnaik.0","value":0.8841356762696839,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cp.ci.patnaik.1","value":1.1849387480603393,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cp.ci.nminus1.0","value":0.9059646337847254,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cp.ci.nminus1.1","value":1.1631703842946155,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Pp.ci.0","value":0.8834072834965149,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Pp.ci.1","value":1.1342089427273052,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cpk.ci.0","value":0.8202358042923199,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Cpk.ci.1","value":1.0845427343137801,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Ppk.ci.0","value":0.7991630743864092,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"Ppk.ci.1","value":1.0581889366108734,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"ppm.within.below","value":402.85222402235587,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"ppm.within.above","value":2137.1989651328863,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"ppm.within.total","value":2540.0511891552424,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"ppm.overall.below","value":542.7080766749307,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"ppm.overall.above","value":2667.9129882562147,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}},
+    {"name":"ppm.overall.total","value":3210.621064931145,"tolerance":{"statedIn":"engine/qc/test/qc.test.mjs:177"}}
+   ]}
+ ]}

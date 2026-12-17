@@ -1,0 +1,1045 @@
+{
+ "format": "tally-reference-cases/1",
+ "statistic": {
+  "id": "6.5",
+  "name": "Rank-biserial, Cliff delta"
+ },
+ "cases": [
+  {
+   "id": "published_effsize_example",
+   "method": "Cliff's delta with Cliff's interval (unbiased variance, t quantile on ny + nx - 2 df)",
+   "data": {
+    "treatment": [
+     10,
+     10,
+     20,
+     20,
+     20,
+     30,
+     30,
+     30,
+     40,
+     50
+    ],
+    "control": [
+     10,
+     20,
+     30,
+     40,
+     40,
+     50
+    ]
+   },
+   "reference": {
+    "kind": "published",
+    "tool": "R effsize, cliff.delta, documented example (numbers only)",
+    "version": "not recorded",
+    "call": "cliff.delta(treatment, control, return.dm = TRUE): delta -0.25, 95% interval -0.7265846 to 0.3890062; reproduced by science review a3f671f54e35a5f6e with the t quantile on 14 df",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/published/effsize_example"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 138
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "delta",
+     "value": -0.25,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "ci.0",
+     "value": -0.7265846,
+     "tolerance": {
+      "abs": 5e-08
+     }
+    },
+    {
+     "name": "ci.1",
+     "value": 0.3890062,
+     "tolerance": {
+      "abs": 5e-08
+     }
+    }
+   ]
+  },
+  {
+   "id": "two_continuous_5_5",
+   "method": "Rank-biserial correlation and Cliff's delta, two independent groups",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/continuous_5_5"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.mannwhitneyu (U, r = 2U/(n1 n2) - 1), scipy.stats.somersd (Somers' D of the values on the group, which is Cliff's delta); Cliff's unbiased variance and asymmetric interval (Cliff 1993, 1996; Feng and Cliff 2004) from the published formulas with NumPy sums over the sign matrix, the t quantile on n1 + n2 - 2 df from scipy.stats.t",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/continuous_5_5"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 48
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "r_from_U",
+     "value": 0.28,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "somers_d_scipy",
+     "value": 0.28,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_unbiased_variance",
+     "value": 0.1984,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_ci.0",
+     "value": -0.5865549868090393,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci.1",
+     "value": 0.8476548834736225,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.0",
+     "value": -0.4778934286645727,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.1",
+     "value": 0.7989183056539616,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "two_continuous_8_12",
+   "method": "Rank-biserial correlation and Cliff's delta, two independent groups",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/continuous_8_12"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.mannwhitneyu (U, r = 2U/(n1 n2) - 1), scipy.stats.somersd (Somers' D of the values on the group, which is Cliff's delta); Cliff's unbiased variance and asymmetric interval (Cliff 1993, 1996; Feng and Cliff 2004) from the published formulas with NumPy sums over the sign matrix, the t quantile on n1 + n2 - 2 df from scipy.stats.t",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/continuous_8_12"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 48
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "r_from_U",
+     "value": 0.4375,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "somers_d_scipy",
+     "value": 0.4375,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_unbiased_variance",
+     "value": 0.055583739177489176,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_ci.0",
+     "value": -0.10998930094955692,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci.1",
+     "value": 0.7813026612354375,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.0",
+     "value": -0.017080033114921542,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.1",
+     "value": 0.7421961362395725,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "two_ties_five_point",
+   "method": "Rank-biserial correlation and Cliff's delta, two independent groups",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/ties_five_point"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.mannwhitneyu (U, r = 2U/(n1 n2) - 1), scipy.stats.somersd (Somers' D of the values on the group, which is Cliff's delta); Cliff's unbiased variance and asymmetric interval (Cliff 1993, 1996; Feng and Cliff 2004) from the published formulas with NumPy sums over the sign matrix, the t quantile on n1 + n2 - 2 df from scipy.stats.t",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/ties_five_point"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 48
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "r_from_U",
+     "value": 0.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "somers_d_scipy",
+     "value": 0.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_unbiased_variance",
+     "value": 0.061952861952861954,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_ci.0",
+     "value": -0.4607960154071703,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci.1",
+     "value": 0.4607960154071703,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.0",
+     "value": -0.3944755864137572,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.1",
+     "value": 0.3944755864137572,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "two_ties_poisson",
+   "method": "Rank-biserial correlation and Cliff's delta, two independent groups",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/ties_poisson"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.mannwhitneyu (U, r = 2U/(n1 n2) - 1), scipy.stats.somersd (Somers' D of the values on the group, which is Cliff's delta); Cliff's unbiased variance and asymmetric interval (Cliff 1993, 1996; Feng and Cliff 2004) from the published formulas with NumPy sums over the sign matrix, the t quantile on n1 + n2 - 2 df from scipy.stats.t",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/ties_poisson"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 48
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "r_from_U",
+     "value": 0.6857142857142857,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "somers_d_scipy",
+     "value": 0.6857142857142857,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_unbiased_variance",
+     "value": 0.02530612244897959,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_ci.0",
+     "value": 0.2435462392375975,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci.1",
+     "value": 0.8918921396532721,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.0",
+     "value": 0.32986925991590793,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.1",
+     "value": 0.8709402909160134,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "two_ties_30_30",
+   "method": "Rank-biserial correlation and Cliff's delta, two independent groups",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/ties_30_30"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.mannwhitneyu (U, r = 2U/(n1 n2) - 1), scipy.stats.somersd (Somers' D of the values on the group, which is Cliff's delta); Cliff's unbiased variance and asymmetric interval (Cliff 1993, 1996; Feng and Cliff 2004) from the published formulas with NumPy sums over the sign matrix, the t quantile on n1 + n2 - 2 df from scipy.stats.t",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/ties_30_30"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 48
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "r_from_U",
+     "value": 0.1744444444444444,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "somers_d_scipy",
+     "value": 0.17444444444444446,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_unbiased_variance",
+     "value": 0.02169523201362282,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_ci.0",
+     "value": -0.12272233555234567,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci.1",
+     "value": 0.44290422232090043,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.0",
+     "value": -0.07489522315301322,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "cliff_ci_90.1",
+     "value": 0.40325475607393974,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "two_separated",
+   "method": "Rank-biserial correlation and Cliff's delta, two independent groups",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/separated"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.mannwhitneyu (U, r = 2U/(n1 n2) - 1), scipy.stats.somersd (Somers' D of the values on the group, which is Cliff's delta); Cliff's unbiased variance and asymmetric interval (Cliff 1993, 1996; Feng and Cliff 2004) from the published formulas with NumPy sums over the sign matrix, the t quantile on n1 + n2 - 2 df from scipy.stats.t",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/two/separated"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 48
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "r_from_U",
+     "value": 1.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "somers_d_scipy",
+     "value": 1.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "cliff_unbiased_variance",
+     "value": 0.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    }
+   ]
+  },
+  {
+   "id": "paired_normal_12",
+   "method": "Matched-pairs rank-biserial correlation (Wilcoxon signed-rank form)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/normal_12"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.wilcoxon (sum of the ranks of the positive differences, zero differences dropped), r = (T+ - T-)/(T+ + T-); the score interval by scipy.optimize.brentq roots of the score equation with the U-statistic variance from NumPy; Fisher z directly",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/normal_12"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 92
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "t_plus_scipy",
+     "value": 74.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "r",
+     "value": 0.8974358974358974,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "score_u.0",
+     "value": 0.19130909158636844,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u.1",
+     "value": 0.9914283756529565,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.0",
+     "value": 0.3468798715524095,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.1",
+     "value": 0.9880211990453405,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.0",
+     "value": 0.28298867438468545,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.1",
+     "value": 0.9895979562432062,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.0",
+     "value": 0.6741168563487505,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.1",
+     "value": 0.970423955289029,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "paired_skew_9",
+   "method": "Matched-pairs rank-biserial correlation (Wilcoxon signed-rank form)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/skew_9"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.wilcoxon (sum of the ranks of the positive differences, zero differences dropped), r = (T+ - T-)/(T+ + T-); the score interval by scipy.optimize.brentq roots of the score equation with the U-statistic variance from NumPy; Fisher z directly",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/skew_9"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 92
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "t_plus_scipy",
+     "value": 12.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "r",
+     "value": -0.4666666666666667,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "score_u.0",
+     "value": -0.9002214919176279,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u.1",
+     "value": 0.4315383654123284,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.0",
+     "value": -0.8669027028330434,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.1",
+     "value": 0.29941502020319555,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.0",
+     "value": -0.8518274831925454,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.1",
+     "value": 0.2460224796180146,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.0",
+     "value": -0.84576599801377,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.1",
+     "value": 0.22554287092609357,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "paired_ties_zeros_15",
+   "method": "Matched-pairs rank-biserial correlation (Wilcoxon signed-rank form)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/ties_zeros_15"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.wilcoxon (sum of the ranks of the positive differences, zero differences dropped), r = (T+ - T-)/(T+ + T-); the score interval by scipy.optimize.brentq roots of the score equation with the U-statistic variance from NumPy; Fisher z directly",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/ties_zeros_15"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 92
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "t_plus_scipy",
+     "value": 85.5,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "r",
+     "value": 0.6285714285714286,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "score_u.0",
+     "value": -0.026693327772342235,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u.1",
+     "value": 0.9060121698347756,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.0",
+     "value": 0.09359408270006297,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.1",
+     "value": 0.8818956352958176,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.0",
+     "value": 0.03422828142619139,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.1",
+     "value": 0.8944721374350981,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.0",
+     "value": 0.1433648342670451,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.1",
+     "value": 0.8701610672385394,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "paired_mixture_20",
+   "method": "Matched-pairs rank-biserial correlation (Wilcoxon signed-rank form)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/mixture_20"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.wilcoxon (sum of the ranks of the positive differences, zero differences dropped), r = (T+ - T-)/(T+ + T-); the score interval by scipy.optimize.brentq roots of the score equation with the U-statistic variance from NumPy; Fisher z directly",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/mixture_20"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 92
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "t_plus_scipy",
+     "value": 136.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "r",
+     "value": 0.2952380952380953,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "score_u.0",
+     "value": -0.30860770381391534,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u.1",
+     "value": 0.729470922915743,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.0",
+     "value": -0.2167544281837016,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.1",
+     "value": 0.679851465561008,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.0",
+     "value": -0.19514846787927975,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.1",
+     "value": 0.6675295332427105,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.0",
+     "value": -0.19324397597685553,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.1",
+     "value": 0.6664308450088626,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "paired_all_positive_6",
+   "method": "Matched-pairs rank-biserial correlation (Wilcoxon signed-rank form)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/all_positive_6"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.wilcoxon (sum of the ranks of the positive differences, zero differences dropped), r = (T+ - T-)/(T+ + T-); the score interval by scipy.optimize.brentq roots of the score equation with the U-statistic variance from NumPy; Fisher z directly",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/all_positive_6"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 92
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "t_plus_scipy",
+     "value": 21.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "r",
+     "value": 1.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "score_u.0",
+     "value": 0.11564684844821049,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u.1",
+     "value": 1.0,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.0",
+     "value": 0.28346083098269537,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.1",
+     "value": 1.0,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.0",
+     "value": 0.11564684844821049,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.1",
+     "value": 1.0,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  },
+  {
+   "id": "paired_small_3",
+   "method": "Matched-pairs rank-biserial correlation (Wilcoxon signed-rank form)",
+   "data": {
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/small_3"
+   },
+   "reference": {
+    "kind": "SciPy",
+    "tool": "SciPy, NumPy",
+    "version": "SciPy 1.18.1, NumPy 2.5.3",
+    "call": "engine/results/test/make_refs_rankbiserial.py: scipy.stats.wilcoxon (sum of the ranks of the positive differences, zero differences dropped), r = (T+ - T-)/(T+ + T-); the score interval by scipy.optimize.brentq roots of the score equation with the U-statistic variance from NumPy; Fisher z directly",
+    "storedIn": "engine/results/test/refs-rankbiserial-py.json",
+    "at": "/paired/small_3"
+   },
+   "test": {
+    "file": "engine/results/test/rankbiserial.test.mjs",
+    "line": 92
+   },
+   "obtain": {
+    "by": "test-run"
+   },
+   "expected": [
+    {
+     "name": "t_plus_scipy",
+     "value": 5.0,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "r",
+     "value": 0.6666666666666667,
+     "tolerance": {
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "score_u.0",
+     "value": -0.8299820415046522,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u.1",
+     "value": 0.9925949671474597,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.0",
+     "value": -0.6756929638268703,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score_u_90.1",
+     "value": 0.9846360532577647,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.0",
+     "value": -0.43429964392386655,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "score.1",
+     "value": 0.968937353730362,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.0",
+     "value": -0.39485036324709283,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    },
+    {
+     "name": "fisher_z.1",
+     "value": 0.9658843914239236,
+     "tolerance": {
+      "abs": 1e-09
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"22.13","name":"Hotelling T2 chart"},
+ "cases": [
+  {"id":"chart.temps.individual.0.0027","method":"hotellingChart","data":{"storedIn":"engine/multivariate/test/r_mv4.json","at":"/cases/14/args"},"reference":{"kind":"R","tool":"R, qcc","version":"not recorded","call":"qcc::mqcc T2.single (Phase II limit from qcc's limits.T2.single, as mqcc 2.7 does not return pred.limits), synthetic temperatures shaped like boiler, rows 1-20 Phase I, 21-25 Phase II","storedIn":"engine/multivariate/test/r_mv4.json","at":"/cases/14"},"test":{"file":"engine/multivariate/test/mv4.test.mjs","line":93},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ucl1","value":14.9443804979213,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"ucl2","value":82.1808466736321,"tolerance":{"rel":1e-9,"relFloor":1e-300}}
+   ]},
+  {"id":"chart.temps.individual.0.0214","method":"hotellingChart","data":{"storedIn":"engine/multivariate/test/r_mv4.json","at":"/cases/15/args"},"reference":{"kind":"R","tool":"R, qcc","version":"not recorded","call":"qcc::mqcc T2.single (Phase II limit from qcc's limits.T2.single, as mqcc 2.7 does not return pred.limits), synthetic temperatures shaped like boiler, rows 1-20 Phase I, 21-25 Phase II","storedIn":"engine/multivariate/test/r_mv4.json","at":"/cases/15"},"test":{"file":"engine/multivariate/test/mv4.test.mjs","line":93},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ucl1","value":13.287116771321,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"ucl2","value":48.811540182229,"tolerance":{"rel":1e-9,"relFloor":1e-300}}
+   ]},
+  {"id":"chart.sim.subgroups","method":"hotellingChart","data":{"storedIn":"engine/multivariate/test/r_mv4.json","at":"/cases/16/args"},"reference":{"kind":"R","tool":"R, qcc","version":"not recorded","call":"qcc::mqcc T2 (Phase II limit from qcc's limits.T2), simulated 20 subgroups of 4, p = 3, Phase II 5 subgroups","storedIn":"engine/multivariate/test/r_mv4.json","at":"/cases/16"},"test":{"file":"engine/multivariate/test/mv4.test.mjs","line":93},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ucl1","value":15.6094380524466,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"ucl2","value":17.2525367948095,"tolerance":{"rel":1e-9,"relFloor":1e-300}}
+   ]}
+ ]}

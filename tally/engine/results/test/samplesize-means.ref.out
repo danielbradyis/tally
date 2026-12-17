@@ -1,0 +1,35 @@
+anova_f	perGroup 53	total 159	
+anova_range	perGroup 23	total 92	f = 1/sqrt(8)
+anova_bonf	perGroup 27	total 108	six pairs, t each
+anova_holders	perGroup 20	total 60	holders, DE 1.8, m 5
+anova_convention	perGroup 53	total 159	f 0.25
+mvc_dunnett	perGroup 22	total 88	Dunnett critical value by simulation (2e6 draws), marginal power by noncentral t
+mvc_dunnett_diff	perGroup 52	total 312	difference 2, sd 3, 5 treatments
+mvc_each	perGroup 23	total 92	Monte Carlo 200000: power 0.8183 at n, 0.7936 at n-1
+mvc_bonf	perGroup 23	total 92	alpha / 3, t each
+factorial_main	perGroup 22	total 132	
+factorial_int	perGroup 27	total 162	
+interaction_2x2	perGroup 32	total 128	
+interaction_convention	perGroup 127	total 508	difference of differences 0.5 SD: about four times the n of a main effect of 0.5 SD
+repeated_time	perGroup 24	total 24	MC power 0.8177 at n, 0.7969 at n-1 (60000 reps, se 0.0016)
+repeated_inter	perGroup 17	total 34	MC power 0.8021 at n, 0.7749 at n-1 (60000 reps, se 0.0016)
+repeated_between	perGroup 43	total 86	MC power 0.7982 at n, 0.7907 at n-1 (60000 reps, se 0.0016)
+repeated_two	perGroup 34	total 34	paired t, dz = 0.5
+repeated_pairs	perGroup 50	total 50	pooled error df (n-1)(m-1), alpha / 6
+repeated_pairs MC power 0.8035 at n, 0.7950 at n-1 (100000 reps)
+crossover_2	perGroup 33	total 66	AB/BA, t on df 2n-2, ncp delta sqrt(n) / sdw
+crossover_3	perGroup 4	total 24	Williams 6 sequences, omnibus F
+crossover_4_pairs	perGroup 7	total 28	Williams 4 sequences, contrast at alpha / 6
+crossover_3 MC (OLS with subject, period, treatment; 30000 reps) power 0.8618 at n, 0.7318 at n-1, residual df 44
+crossover_4_pairs MC contrast (delta 1, alpha/6) power 0.8467 at n, 0.7714 at n-1, residual df 78
+crossover_2 MC power 0.8066 at n, 0.7965 at n-1, residual df 64
+nested_2	perGroup 24	total 48	d 0.5 -> f 0.25, DE 1.8, m 5
+nested_3_cv	perGroup 8	total 24	DE 2.060 (Eldridge, Ashby and Kerry 2006), f = d / sqrt(2k)
+three_level	perGroup 14	total 28	DE 2.4000000000000004 (Teerenstra 2008), 12 units a cluster
+regression_f2	perGroup 57	total 57	
+regression_slope	perGroup 34	total 34	f2 = (slope sdX / sd)^2 = 0.25
+partial_cor	perGroup 87	total 87	pwr.r.test formula, plus the 2 adjusted-for variables
+log_ratio	perGroup 16	total 32	sd of log 0.3853
+log_ratio_alloc	perGroup 12	total 36	n2 = 2 n1
+variance	perGroup 68	total 136	
+variance_alloc	perGroup 14	total 42	SD ratio 2 = variance ratio 4, n2 = 2 n1

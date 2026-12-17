@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+  "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<!-- Tally's presence check (tally/seal/NOTES.md S1): before each seal and each signature with meaning, Tally asks
+     polkit for this action. auth_self asks for the person's own password every time; never a _keep form, so
+     nothing is cached. Copyright (c) 2026 Daniel Brady. MIT License. -->
+<policyconfig>
+  <vendor>Oscail Office</vendor>
+  <vendor_url>https://github.com/danielbradyis/Oscail</vendor_url>
+  <action id="io.github.danielbradyis.oscail.tally.sign">
+    <description>Seal or sign in Tally</description>
+    <message>Tally needs your password to confirm that you are signing.</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_self</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

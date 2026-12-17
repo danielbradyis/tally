@@ -1,0 +1,39 @@
+Choice: agree; diet was randomised to cages that share one portion, so the cage is the unit; ANCOVA on the 12 cage means with sex and start as additive terms is what I chose in prompt 1 (as the equivalent of a cage random-intercept mixed model), and with 6 single-sex cages per side it is exact and simple.
+1. agree; one value per cage (mean of 4 mice), then OLS end ~ side + sex + start, no interaction; pandas groupby(holder).mean() then statsmodels.formula.api.ols('y1 ~ C(side) + C(sex) + y0').fit()
+2. agree; side A: 6; side B: 6 cages; pandas groupby(['holder','side']).size() on the cage table
+3. agree; side A: 6; side B: 6; count of cage means by side
+4. agree; side A: 25.3125; side B: 30.689167 (unadjusted mean of cage-mean end weights); cage_table.groupby('side')['y1'].mean()
+5. agree; female: 6; male: 6 cages; cage_table.groupby('sex').size()
+6. agree; side A: 24.929583; side B: 23.449583; cage_table.groupby('side')['y0'].mean()
+7. agree; 0.578722; coefficient of start in the OLS fit on cage means (params['y0'])
+8. agree; 3.552332; coefficient C(sex)[T.male] in the same fit
+9. agree; 6.233176; coefficient C(side)[T.side B] in the same fit
+10. agree; 3.468846, 8.997506; fit.conf_int(alpha=0.05) for C(side)[T.side B]
+11. agree; 5.199716; fit.tvalues for C(side)[T.side B]
+12. agree; 8; fit.df_resid (12 cages minus 4 parameters)
+13. agree; 0.00082269; fit.pvalues (two-sided t on 8 df)
+14. agree; same analysis applied to blood glucose cage means: ols('g1 ~ C(side) + C(sex) + g0')
+15. agree; side A: 6; side B: 6 cages; as for 2
+16. agree; side A: 6; side B: 6; as for 3
+17. agree; side A: 10.23375; side B: 12.139583; cage_table.groupby('side')['g1'].mean()
+18. agree; female: 6; male: 6; as for 5
+19. agree; side A: 9.9525; side B: 10.170417; cage_table.groupby('side')['g0'].mean()
+20. agree; 0.950294; params['g0'] in the glucose fit
+21. agree; 0.436641; params['C(sex)[T.male]'] in the glucose fit
+22. agree; 1.698748; params['C(side)[T.side B]'] in the glucose fit
+23. agree; 0.493012, 2.904485; conf_int(alpha=0.05) in the glucose fit
+24. agree; 3.248903; tvalues in the glucose fit
+25. agree; 8; df_resid in the glucose fit
+26. agree; 0.0117203; pvalues in the glucose fit
+27. agree; 0.0117203; statsmodels multipletests([p], method='holm'): with one secondary result Holm leaves p unchanged
+Power: own vectorised NumPy simulation, 20,000 runs per figure (common random numbers across figures, seed 20261112), written from the description: sexes at +-sqrt(share)*SD around 25 in both readings, the remaining variance split into a cage effect (share icc, shared fully by start and end) and a mouse residual (start/end correlation rho), effect added to side B end readings, values rounded to 2 dp, cages alternating F/M within each side; each study analysed as above (cage means, OLS end ~ side + sex + start, two-sided t on 8 df, p < 0.05). Tolerance 3 x sqrt(SE1^2 + SE2^2) with Tally's 1000 runs.
+P1 agree; 99.2% (Tally 99.4%; limit about 0.8 points)
+P2 agree; 5.1% (Tally 6.0%; limit about 2.2 points); Tally's 6.0% is within 3 SE (2.1 points) of 5%, and mine (SE 0.16) is at 5%
+P3 agree; SD 3.75: 100.0%; SD 7.5: 85.6% (Tally 100.0%, 86.0%)
+P4 agree; 0.05: 98.8%; 0.5: 99.9% (Tally 99.1%, 99.9%)
+P5 agree; 0.2: 96.1%; 0.9: 100.0% (Tally 96.0%, 100.0%)
+P6 agree; 0: 97.8%; 0.4: 99.8% (Tally 97.3%, 99.9%)
+P7 agree; +1.5: 21.4%; +3: 62.7%; +4.5: 92.4%; +6: 99.2%; +7.5: 99.9%; +9: 100.0%; +12: 100.0% (all within limits; largest gap 1.0 point at +3, limit about 4.6)
+P8 agree; +3.70 by the same probit interpolation between +3 and +4.5, and +3.70 by root-finding on the simulated curve (Tally about +3.69)
+Largest difference found: numbered results: none beyond rounding (all match to 6 or more significant figures); power: 1.0 percentage point (P7 at +3: 62.7% against 63.7%), within Monte Carlo error.
+Verdict: pass

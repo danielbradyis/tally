@@ -1,0 +1,6 @@
+node_modules/
+tally/Tally.html
+tally/web/
+tally/src-tauri/target/
+.DS_Store
+Thumbs.db

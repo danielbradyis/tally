@@ -1,0 +1,180 @@
+{
+ "id": "wkappa",
+ "test": "Weighted kappa",
+ "family": "counts",
+ "for": "How well do two raters agree when scoring the same individuals on an ordered scale, counting near misses as partial agreement?",
+ "plain": "Like kappa, but a score of 2 against 3 counts as nearly agreeing, and the lowest score against the highest as not agreeing at all. The weights follow the score values used, so the lowest score anyone gave against the highest counts as no agreement. If nobody used the ends of the scale, the weights cover only the scores that were used.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "independent-ratings",
+   "title": "Raters working independently",
+   "plain": "If one rater could see the other's answers, their agreement says nothing about how reliable the scoring is."
+  },
+  {
+   "id": "ordered",
+   "title": "Values that can be put in order",
+   "plain": "You can say which of two values is larger, even if the gaps between values are not equal (scores, ratings, counts, measurements)."
+  }
+ ],
+ "notFor": "Not for categories with no order (use kappa). The result depends on the weights chosen, which should be set before the data.",
+ "example": {
+  "title": "Two raters scoring tartar on horse teeth",
+  "question": "Do two raters give the same tartar score (1 to 3, ordered) to the same photographs, counting a near miss as better than a far one?",
+  "source": "Roig-Pons and Briefer Freymond, Zenodo (2025), doi:10.5281/zenodo.16994565. CC BY 4.0, attribution kept.",
+  "licence": "CC BY 4.0",
+  "rows": "The 49 horses scored by both raters (one horse where rater 2 gave no score is left out).",
+  "dataSha": "5bff71125f25f0514373ecb1ddf81b86808a60180cdd17e621894fe881825f14"
+ },
+ "result": {
+  "words": "Rater 1 and Rater 2 gave the same score to 36 of 49 horses (73%; weighted observed agreement 87%). Agreement exceeded that expected by chance (linearly weighted κ = 0.62, 95% CI 0.43 to 0.81, z = 5.43, P < 0.001).",
+  "head": [
+   "Rater 1 (rows), Rater 2 (columns)",
+   "1",
+   "2",
+   "3"
+  ],
+  "rows": [
+   [
+    "1",
+    "4",
+    "3",
+    "0"
+   ],
+   [
+    "2",
+    "0",
+    "10",
+    "6"
+   ],
+   [
+    "3",
+    "0",
+    "4",
+    "22"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "wkappa",
+   "scale": "categories",
+   "weights": "linear",
+   "effect": {
+    "kind": "kappa",
+    "estimate": 0.619246861924686,
+    "ci": [
+     0.43030131826313694,
+     0.8081924055862351
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "weighted_kappa_linear_fce",
+    "se": 0.09640255900206711,
+    "scores": "levels_given"
+   },
+   "test": {
+    "statistic": "z",
+    "value": 5.43369929497106,
+    "df": null,
+    "se0": 0.11396413903467291,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "z_under_no_agreement_beyond_chance",
+    "p": 5.519757020985712e-8,
+    "shown": "5.5e-8",
+    "belowFloor": false
+   },
+   "resultClass": "C0_difference",
+   "table": {
+    "levels": [
+     1,
+     2,
+     3
+    ],
+    "counts": [
+     [
+      4,
+      3,
+      0
+     ],
+     [
+      0,
+      10,
+      6
+     ],
+     [
+      0,
+      4,
+      22
+     ]
+    ],
+    "rows": "first",
+    "columns": "second"
+   },
+   "agreement": {
+    "observed": 0.8673469387755102,
+    "expected": 0.6516034985422741
+   },
+   "counts": {
+    "pairs": 49,
+    "lostPairs": 0,
+    "total": 49
+   },
+   "checks": [
+    {
+     "id": "pairs",
+     "on": "units",
+     "value": 49,
+     "threshold": 30,
+     "outcome": "enough_pairs",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "quadratic_weights",
+    "basis": "other_weights_fixed_in_advance",
+    "result": {
+     "effect": {
+      "kind": "kappa",
+      "estimate": 0.7197536295644522,
+      "level": 0.95,
+      "method": "weighted_kappa_quadratic_fce",
+      "se": 0.08007072833376971,
+      "scores": "levels_given"
+     },
+     "test": {
+      "statistic": "z",
+      "value": 5.12980300828815,
+      "df": null,
+      "se0": 0.14030823959546918,
+      "sided": "two",
+      "alpha": 0.05,
+      "method": "z_under_no_agreement_beyond_chance",
+      "p": 2.9004554344732e-7,
+      "shown": "2.9e-7",
+      "belowFloor": false
+     },
+     "resultClass": "C0_difference"
+    },
+    "sameClass": true
+   }
+  }
+ },
+ "report": {
+  "methods": "Agreement between Rater 1 and Rater 2 was measured with Cohen's weighted kappa (linear weights from the score values, over the range of scores used), with a 95% confidence interval from the Fleiss, Cohen and Everitt (1969) variance (α = 0.05).",
+  "results": "Rater 1 and Rater 2 gave the same score to 36 of 49 horses (73%; weighted observed agreement 87%). Agreement exceeded that expected by chance (linearly weighted κ = 0.62, 95% CI 0.43 to 0.81, z = 5.43, P < 0.001)."
+ },
+ "figure": {
+  "file": "wkappa.svg",
+  "legend": "Agreement table of Rater 1 (rows) and Rater 2 (columns): the number of horses in each pair of ratings (n = 49). Outlined cells: the two agree.",
+  "svgSha": "71b32ceeaa8af3fda39bfd2fb41196890408fb627cd48eb3fb5e471c409b8c32"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

@@ -1,0 +1,189 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: C38, then C35 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: One value per cage, then Analysis of covariance (ANCOVA): the end value allowing for the start value
+Reason: The mice in a cage share what was given, so each cage, not each mouse, is one independent unit. Tally takes one value per cage (the mean of its mice) and compares those. Each was measured at the start and at the end. The analysis of covariance compares the end values between the sides, allowing for each start value; it removes much of the variation that was there before anything was given, and is more sensitive than comparing the end values or the changes (Vickers and Altman 2001, BMJ 323:1123). The 1 result shown as well is tested too, Holm among themselves, and labelled secondary: supporting only, never a finding on its own.
+Cautions: Several people measure every mouse: the value analysed is the mean of their readings for each mouse, so the mouse stays the unit; each person's own leaning is the same on both sides and cancels. Report how well they agree: the intraclass correlation, two-way random effects, absolute agreement, for the mean of the people, ICC(A,k), with its 95% interval, and for one person, ICC(A,1), if one person will measure alone later (McGraw and Wong 1996, Psychol Methods 1:30; Koo and Li 2016, J Chiropr Med 15:155). You will set the order of measuring yourselves. If all of one side are measured first, the time of measuring goes with the side and cannot be told apart from it. Tally's random order, or the sides taken in turn, keeps them apart (ARRIVE 2.0, item 4b). The mice are measured at different times of day: record the time of each, and measure both sides at each time, so that the time of day does not go with the side. More than one person prepares or gives what is given: each should do it for both sides in about equal numbers, so that the person does not go with the side, and the person who gives it should not be the one who measures (blinding; ARRIVE 2.0, item 5). What is given comes from more than one lot or batch, and only one side has it. Use one lot for the whole study if you can; otherwise record the lot of each mouse. Lots add spread on that side, and mice that share a lot are not independent of each other, so the result covers these lots, and with one or two lots it says nothing about how lots differ (Lazic, Clarke-Williams and Munafò 2018, PLoS Biol 16:e2005282). A term for the start day does not take it out: a lot on one side only is not removed by it.
+Not asked in this tester, and what was used instead:
+- Whether averages or a tendency to be larger matter: not asked; averages.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy mice take part.
+- The mice come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Several results, each by its own test; two-sided, 5% level, 95% intervals not adjusted.
+Assumptions of the test: 
+1. result 1: test: One value per cage, then Analysis of covariance (ANCOVA): the end value allowing for the start value
+2. result 1: one value per holder (mean), number of holders by side: side A: 6; side B: 6
+3. result 1: n by side: side A: 6; side B: 6
+4. result 1: mean by side: side A: 25.1329; side B: 26.8679
+5. result 1: mean start by side: side A: 24.97; side B: 24.3421
+6. result 1: common slope of end on start: 0.366537
+7. result 1: adjusted difference in the end value, side B minus side A: 1.96515
+8. result 1: 95% interval: 0.796772, 3.13354
+9. result 1: t: 3.80482
+10. result 1: df: 9
+11. result 1: p: 0.00418625
+12. also 1 (secondary): test: One value per cage, then Analysis of covariance (ANCOVA): the end value allowing for the start value
+13. also 1 (secondary): one value per holder (mean), number of holders by side: side A: 6; side B: 6
+14. also 1 (secondary): n by side: side A: 6; side B: 6
+15. also 1 (secondary): mean by side: side A: 10.2608; side B: 11.8171
+16. also 1 (secondary): mean start by side: side A: 9.94667; side B: 10.1913
+17. also 1 (secondary): common slope of end on start: 0.911256
+18. also 1 (secondary): adjusted difference in the end value, side B minus side A: 1.33337
+19. also 1 (secondary): 95% interval: 0.0532151, 2.61353
+20. also 1 (secondary): t: 2.35619
+21. also 1 (secondary): df: 9
+22. also 1 (secondary): p, not corrected: 0.0428679
+23. secondary results (also 1), Holm-adjusted p among themselves (1); supporting only, never a finding on their own: 0.0428679
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1).
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above, one value per holder first. 
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 1.2 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A 6 holders of 4, side B 6 holders of 4; the smallest difference that would matter +2; SD 2.45403; share of the variation between holders 0.2 (a default); how closely two readings of one follow each other 0.5 (a default). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET. The SD used for every figure is not the spread of the dataset (1.89737) but the one-sided upper 80% confidence limit of the SD, 1.89737 x sqrt(9 / chi-square 0.20 point with 9 df) = 2.45403 (1.293 times; Browne 1995): a spread measured on few is more often too small than too large, and planning at this limit reaches the target power for at least 80 in 100 of the earlier samples the spread could have come from (Browne 1995; Tally's Statistics policy 3.1 and 3.2). No figure below it is given.
+P1. Power at the smallest difference that would matter (+2): 82.7%. In plain words: a study like this would find it about 8 times in 10.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): 5.9%
+P3. Power if the earlier spread is exactly right (SD 1.89737): 95.5%
+P4. Power if the unmarked ± was a standard deviation, not a standard error (SD 0.776031, the same factor applied as to the SE reading): 100.0%. Read as a standard error it gives the larger spread, so the figures above are the safer ones; check the paper if you can.
+P5. Power if the share of the variation between holders is lower or higher (the cautious range around the default): 0.05: 78.2%; 0.5: 94.1%
+P6. Power if two readings of one follow each other less or more closely (the cautious range around the default): 0.2: 65.7%; 0.9: 99.9%
+P7. Could fewer do? (the trialist asked) No. Judged at the high end of the spreads (SD 2.45403), 6 cages on each side is the smallest number that reaches 80%: 81.2%; with 5: 70.6% (10000 made-up studies each, the same seeds for every number; Monte Carlo SE 0.4 points).
+P8. Power curve (size of the difference: power): +0.5: 11.1%; +1: 30.8%; +1.5: 58.3%; +2: 82.7%; +2.5: 94.4%; +3: 98.9%; +4: 100.0%
+P9. Smallest difference found in 80 of 100 studies like this one (8 times in 10): about +1.93 (where the curve crosses 80%, by a straight line between the two nearest points on the probit scale, between +1.5 and +2)
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Mice
+- You will buy 48 mice from a supplier.
+- They will live together, 4 to a cage.
+- Half the cages will get high-fat diet (a different food).
+- The others will get the usual food.
+- The mice in a cage share one portion.
+- You will measure body weight and blood glucose every week for 8 weeks.
+- Several people will measure every mouse.
+- They will be measured at different times of day.
+- You will set the order of measuring yourselves.
+- More than one person will prepare high-fat diet.
+- High-fat diet will be made in a new lot every week.
+- Does high-fat diet change body weight in mice?
+- You expect a rise. The test is two-sided, so a fall would also be reported.
+- Body weight comes first. Also shown: blood glucose.
+- The last reading counts, allowing for where each started.
+- You will have 6 cages with high-fat diet and 6 without.
+- Tally picks at random which cages get high-fat diet.
+- The person measuring sees only a code for each, until the end.
+- The result will apply to the 48 female C57BL/6J mice of the set age (all that are available); males are not studied, so it says nothing about them.
+- It can show a change of about +1.93 g in body weight, 8 times in 10 (P9 above, from the same simulation).
+Main result: Body weight (g)
+Sides in the dataset:
+- side A: without high-fat diet (in the dataset: 24 rows, 6 values of the column "holder", 4 rows each)
+- side B: high-fat diet (in the dataset: 24 rows, 6 values of the column "holder", 4 rows each)
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Body weight
+- also 1: Blood glucose
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 48 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+- How closely the end reading of one follows its start reading: 0.5 (a default), within holders when there are holders.
+- Several results for each one: 2, each in its own column.
+- The made-up effect: side B +2 against side A. Nothing else has an effect.
+- A holder's own share of the variation is one value for each holder, the same in its start and its end readings (not drawn again at the end); the link between the two readings above is within holders.
+- Here a holder is a cage: every line that says "holder" means one cage.
+- Several results: result 1, also 1. Only the main result's numbers come from the trialist; each of the others is made with the tester's illustrative numbers for its kind and the same standardised effect as the main result (1.05 SDs; for a yes or no, SDs of the hidden bell-shaped value), in the direction of the question; a time takes its illustrative smallest difference instead, as it has no spread; two results of one mouse are linked with correlation 0.5 between readings taken at the same time (when one result is allowed for its start value and another is not, the values the analysis uses correlate somewhat less, about 0.75 x r / sqrt(1 - rho + rho^2); for a count less again, as its own noise is not bell-shaped; times are made independently): A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, ILLUSTRATION ONLY.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (from the earlier questions)
+- Smallest difference that would matter, used as the made-up effect: 2 (from the earlier questions)
+- Spread (standard deviation): 1.89737 (the earlier ± 0.6 read as SE (not marked SD, so read the safer way), times the square root of 10)
+- The ± was not marked, so Tally read it as a standard error, the safer reading. If it was really a standard deviation, the plan asks for more than it needs: check the paper if you can.
+
+<<< DATASET
+id	side	holder	result 1 start	result 1 end	also 1 start	also 1 end
+S001	side A	H01	25.88	25.44	11.32	12.65
+S002	side A	H01	24.82	21.01	11.95	9.39
+S003	side A	H01	26.82	27.03	14.68	15.77
+S004	side A	H01	23.77	24.3	10.61	12.17
+S005	side A	H02	25.11	25.85	8.21	11.49
+S006	side A	H02	25.45	24.55	8.05	7.18
+S007	side A	H02	24.17	24.17	9.18	8.45
+S008	side A	H02	23.16	23.06	8.58	8.99
+S009	side A	H03	23.4	25.21	8.5	7.68
+S010	side A	H03	25.79	27.27	10.4	10.74
+S011	side A	H03	29.2	27.29	11.4	10.8
+S012	side A	H03	20.89	22.7	6.36	6.54
+S013	side A	H04	22.21	25.86	6.52	8.62
+S014	side A	H04	22.89	26.37	6.58	11.29
+S015	side A	H04	25.1	24.64	10.98	11.93
+S016	side A	H04	26.34	25.54	11.38	9.69
+S017	side A	H05	25.47	21.67	10.42	8.52
+S018	side A	H05	25.24	22.14	11.48	9.7
+S019	side A	H05	26.22	26.3	11.3	11.89
+S020	side A	H05	27.17	26.93	8.9	10.83
+S021	side A	H06	22.09	26.42	9.05	10.39
+S022	side A	H06	24.49	27.66	8.73	8.99
+S023	side A	H06	26.17	28.01	12.09	13.53
+S024	side A	H06	27.43	23.77	12.05	9.03
+S025	side B	H07	24.6	28.45	9.08	15.41
+S026	side B	H07	24.5	29.28	9.94	12.6
+S027	side B	H07	24.38	23.93	12.73	14.26
+S028	side B	H07	27.14	29.53	11.49	13.72
+S029	side B	H08	24.31	26.63	11.25	12.72
+S030	side B	H08	21.86	26.11	8.49	11.58
+S031	side B	H08	23.71	27.41	10.3	12.75
+S032	side B	H08	23.8	26.24	9.07	12.87
+S033	side B	H09	25.41	28.23	10.21	12.37
+S034	side B	H09	22.64	24.34	8.62	10.26
+S035	side B	H09	23.19	24.09	8.27	7.42
+S036	side B	H09	22.98	26.76	9.75	11.33
+S037	side B	H10	23.59	26.63	10.56	11.47
+S038	side B	H10	25.04	27.1	10.17	10.55
+S039	side B	H10	26.16	27.21	11.51	12.25
+S040	side B	H10	26.1	29.22	12.37	12.67
+S041	side B	H11	23.02	25.14	7.11	8.45
+S042	side B	H11	25.44	28.55	9.09	12.1
+S043	side B	H11	25.36	28.35	8.79	8.96
+S044	side B	H11	29.09	27.76	14.04	11.24
+S045	side B	H12	23.08	26.83	11.66	12.13
+S046	side B	H12	20.66	25.33	9.63	10.46
+S047	side B	H12	23.91	28.29	10.08	14.53
+S048	side B	H12	24.24	23.42	10.38	11.51
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+11. <agree or disagree>; your value; how you computed it (function and options)
+12. <agree or disagree>; your value; how you computed it (function and options)
+13. <agree or disagree>; your value; how you computed it (function and options)
+14. <agree or disagree>; your value; how you computed it (function and options)
+15. <agree or disagree>; your value; how you computed it (function and options)
+16. <agree or disagree>; your value; how you computed it (function and options)
+17. <agree or disagree>; your value; how you computed it (function and options)
+18. <agree or disagree>; your value; how you computed it (function and options)
+19. <agree or disagree>; your value; how you computed it (function and options)
+20. <agree or disagree>; your value; how you computed it (function and options)
+21. <agree or disagree>; your value; how you computed it (function and options)
+22. <agree or disagree>; your value; how you computed it (function and options)
+23. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P9; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

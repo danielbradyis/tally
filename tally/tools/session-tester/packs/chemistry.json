@@ -1,0 +1,201 @@
+{
+  "format": 1,
+  "version": 1,
+  "id": "chemistry",
+  "name": "Chemistry in the lab",
+  "field": "Physical sciences and engineering: chemistry",
+  "words": {
+    "falls_ill": "is lost or spoiled",
+    "lost_item": "vial",
+    "subject": "sample",
+    "subjects": "samples",
+    "holder": "batch",
+    "holders": "batches",
+    "place": "instrument",
+    "places": "instruments",
+    "line": "Compound or material",
+    "line_examples": "ethanol, a polymer, a zeolite",
+    "alone": "on their own",
+    "together": "in one batch",
+    "sample_eg": "a small amount of the product",
+    "same_conditions": "temperature, pressure and stirring speed",
+    "pick_bias": "the nicest-looking crystals"
+  },
+  "features": {
+    "sexes": false,
+    "sexes_apart": false,
+    "housing": "choice",
+    "social": false,
+    "origin": false,
+    "age": false,
+    "reuse": false,
+    "crossover": true,
+    "endpoint": false,
+    "consent": false,
+    "length": true
+  },
+  "source_options": [
+    {
+      "id": "own",
+      "label": "Made in our own lab"
+    },
+    {
+      "id": "bought",
+      "label": "Bought from a supplier"
+    },
+    {
+      "id": "several",
+      "label": "From several batches"
+    },
+    {
+      "id": "nd",
+      "label": "Not decided yet"
+    }
+  ],
+  "measures": [
+    {
+      "id": "yield",
+      "label": "Yield",
+      "kind": "number",
+      "unit": "%"
+    },
+    {
+      "id": "purity",
+      "label": "Purity",
+      "kind": "number",
+      "unit": "%"
+    },
+    {
+      "id": "conc",
+      "label": "Concentration",
+      "kind": "number",
+      "unit": "mM"
+    },
+    {
+      "id": "ph",
+      "label": "pH",
+      "kind": "number"
+    },
+    {
+      "id": "mp",
+      "label": "Melting point",
+      "kind": "number",
+      "unit": "°C"
+    },
+    {
+      "id": "abs",
+      "label": "Absorbance",
+      "kind": "number",
+      "unit": "AU"
+    },
+    {
+      "id": "rt",
+      "label": "Retention time",
+      "kind": "number",
+      "unit": "min"
+    },
+    {
+      "id": "clarity",
+      "label": "How clear or coloured it looked",
+      "kind": "score"
+    }
+  ],
+  "given_forms": [
+    {
+      "id": "reagent",
+      "label": "A different catalyst or reagent",
+      "reach": true,
+      "usual": [
+        "The usual catalyst or reagent",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "temp",
+      "label": "A different temperature",
+      "reach": true,
+      "usual": [
+        "The usual temperature",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "solvent",
+      "label": "A different solvent",
+      "reach": true,
+      "usual": [
+        "The usual solvent",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    },
+    {
+      "id": "method",
+      "label": "A different method or procedure",
+      "usual": [
+        "The usual method",
+        "Something else (type it)",
+        "Don't know yet"
+      ]
+    }
+  ],
+  "length_units": [
+    "hours",
+    "days",
+    "weeks"
+  ],
+  "overrides": {
+    "o_together": {
+      "text": "Will the {subjects} be run on their own or in one {holder}?",
+      "text_done": "Were the {subjects} run on their own or in one {holder}?",
+      "options": {
+        "alone": "On their own",
+        "together": "In one {holder}"
+      }
+    },
+    "o_reach": {
+      "text": "Does {given} reach a whole {holder} together, or each {subject} separately?",
+      "options": {
+        "shared": "A whole {holder} together",
+        "each": "Each {subject} separately"
+      }
+    },
+    "o_differs": {
+      "text": "Will you change something for some of the {subjects}, to see what it does?",
+      "text_done": "Did you change something for some of the {subjects}, to see what it does?",
+      "options": {
+        "no": "No, I will run them all the same way"
+      },
+      "options_done": {
+        "no": "No, I ran them all the same way"
+      }
+    },
+    "s_holders": {
+      "text": "At most, how many {holders} could be made at the same time?"
+    },
+    "s_place": {
+      "text": "How many {places} will the {holders} be run on?",
+      "options": {
+        "own": "{Given} needs its own {place}"
+      }
+    },
+    "s_start": {
+      "text": "Will all the {holders} be started on the same day?",
+      "options": {
+        "same": "Yes, the same day",
+        "several": "No, spread over several days"
+      }
+    }
+  },
+  "default_per_holder": 3,
+  "large_n": 100,
+  "holder_diff_options": [
+    {"id": "none", "label": "Nothing"},
+    {"id": "day", "label": "Day the reaction was run"},
+    {"id": "operator", "label": "Person who ran it"},
+    {"id": "instrument", "label": "Instrument"},
+    {"id": "lot", "label": "Reagent lot"}
+  ]
+}

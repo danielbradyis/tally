@@ -1,0 +1,163 @@
+{
+ "id": "logonesample",
+ "test": "One-sample t-test on log values",
+ "family": "parametric",
+ "for": "Does the typical (geometric mean) value of one group differ from a known value? Gives the ratio to that value with a 95% confidence interval.",
+ "plain": "For values that change by percentages, such as fold changes: works on a log scale and asks whether the typical value is a different multiple of the value you named, for example whether a fold change differs from 1.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "positive",
+   "title": "Every value above zero",
+   "plain": "A log scale needs every value to be above zero. Tally never adds a small number to zeros silently, because that changes the answer."
+  },
+  {
+   "id": "lognormal-groups",
+   "title": "Each group roughly bell-shaped on a log scale",
+   "plain": "After taking logarithms, each group's values look like they came from a bell shape. Typical of growth, concentrations and expression levels."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  }
+ ],
+ "notFor": "Not for values of zero or below, two groups, or a reference value chosen after seeing the data.",
+ "example": {
+  "title": "Triglycerides against 150 mg/dL",
+  "question": "Is the typical triglyceride level of adults different from 150 mg/dL, the upper limit of a normal fasting level?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 5,000-person sample. Patel et al. 2016, Zenodo 4998455. The 150 mg/dL limit: NCEP Expert Panel, ATP III, JAMA 285:2486 (2001).",
+  "licence": "CC0",
+  "rows": "The same 40 adults as in the test on logs of two groups.",
+  "dataSha": "3f257e5ebb67f180148fe46c68e385bd2ea3b622f46148085907eb8ecb4a5032"
+ },
+ "result": {
+  "words": "Triglycerides was lower than the reference value of 150 mg/dL (geometric mean 125.1 mg/dL, ratio to 150 mg/dL: 0.83, 95% CI 0.71 to 0.98; t(39) = −2.32, two-sided P = 0.026). Hedges’ g was −0.36 (95% CI −0.67 to −0.04). Forty values were analysed.",
+  "head": [
+   "Measurement",
+   "n",
+   "Geometric mean"
+  ],
+  "rows": [
+   [
+    "Triglycerides (mg/dL)",
+    "40",
+    "125.1"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "logonesample",
+   "scale": "log",
+   "groups": [
+    {
+     "name": "Triglycerides (mg/dL)",
+     "n": 40,
+     "mean": 142.225,
+     "sd": 87.97099973782153,
+     "median": 125.5,
+     "geometricMean": 125.10046552786659
+    }
+   ],
+   "effect": {
+    "kind": "ratio",
+    "estimate": 0.8340031035191109,
+    "ci": [
+     0.7120062513163121,
+     0.9769031878492628
+    ],
+    "level": 0.95,
+    "of": [
+     "mean",
+     "fixed_value"
+    ],
+    "fixedValue": 150,
+    "method": "one_sample_t_on_natural_logs"
+   },
+   "standardised": {
+    "kind": "hedges_d_one_sample",
+    "estimate": -0.35995800750751955,
+    "ci": [
+     -0.6719512653784558,
+     -0.043649587148384544
+    ],
+    "level": 0.95,
+    "sd": "sample",
+    "method": "nct_inversion",
+    "correction": "exact_J"
+   },
+   "test": {
+    "statistic": "t",
+    "value": -2.3215562512947576,
+    "df": 39,
+    "se": 0.07818813577450177,
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.02557219296725293,
+    "shown": "0.026",
+    "belowFloor": false
+   },
+   "resultClass": "C0_difference",
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "residuals_from_group_means",
+     "statistic": "W",
+     "value": 0.9653357993823307,
+     "p": 0.2537284765801724,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 40,
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     40
+    ],
+    "total": 40
+   },
+   "sensitivity": {
+    "id": "raw_scale",
+    "basis": "policy_9_2",
+    "result": {
+     "effect": {
+      "kind": "difference",
+      "estimate": -7.775000000000006,
+      "level": 0.95,
+      "fixedValue": 150,
+      "method": "one_sample_t"
+     },
+     "test": {
+      "statistic": "t",
+      "value": -0.5589730452327362,
+      "df": 39,
+      "se": 13.909436360679567,
+      "sided": "two",
+      "alpha": 0.05,
+      "p": 0.5793759316564864,
+      "shown": "0.58",
+      "belowFloor": false
+     },
+     "resultClass": "C0_inconclusive"
+    },
+    "sameClass": false
+   }
+  }
+ },
+ "report": {
+  "methods": "Triglycerides was compared with the value 150 mg/dL using a one-sample t-test on natural-log-transformed values (two-sided, α = 0.05); the result is given as the ratio of the geometric mean to 150 mg/dL.",
+  "results": "Triglycerides was lower than the reference value of 150 mg/dL (geometric mean 125.1 mg/dL, ratio to 150 mg/dL: 0.83, 95% CI 0.71 to 0.98; t(39) = −2.32, two-sided P = 0.026). Hedges’ g was −0.36 (95% CI −0.67 to −0.04). Forty values were analysed."
+ },
+ "figure": {
+  "file": "logonesample.svg",
+  "legend": "Triglycerides (mg/dL) of people (n = 40 people). Each dot is one person. Bracket: mean and 95% CI. Dashed line: the reference value, 150 mg/dL.",
+  "svgSha": "e8fbf8c9e86836f72c3da217d7522a2b954c5dec7b74f083e1dcca1ed326b704"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

@@ -1,0 +1,82 @@
+{
+  "version": "example 1",
+  "settings": {
+    "version": "Three-screen example, 10 November 2026",
+    "title": "Tally question trial",
+    "notice": "Thank you for trying Tally's questions. Answer as if you were planning your own study. Nothing you type leaves this computer until you choose to send it.\n\nAt the bottom of every screen you can comment, mark words that are unclear or confusing, and move on with Next anyway.",
+    "last": "Thank you, that is everything.\n\nPlease tap Save results and email the file, or tap Copy all and paste the text into an email.",
+    "email": "tally@oscail.app"
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Your study",
+      "before": "What you are studying",
+      "opening": "Let's start light.",
+      "done": "Your study is done."
+    },
+    {
+      "id": "s2",
+      "title": "Your question",
+      "before": "What you want to find out",
+      "opening": "Now, what you want to find out.",
+      "done": "Your question is done.",
+      "lock": true
+    },
+    {
+      "id": "s3",
+      "title": "The numbers",
+      "before": "How many you have",
+      "opening": "Last part: the numbers.",
+      "done": "The numbers are done.",
+      "stop": false
+    }
+  ],
+  "screens": [
+    {
+      "id": "e_kind",
+      "section": "s1",
+      "type": "choice",
+      "text": "What kind of study are you planning?",
+      "options": [
+        {
+          "id": "exp",
+          "label": "An experiment: I change something and measure what happens"
+        },
+        {
+          "id": "obs",
+          "label": "I observe or measure, without changing anything"
+        },
+        {
+          "id": "nd",
+          "label": "I don't know yet"
+        }
+      ]
+    },
+    {
+      "id": "e_aim",
+      "section": "s2",
+      "type": "text",
+      "text": "In a sentence, what do you want to find out?",
+      "placeholder": "For example: does the new method change the result?"
+    },
+    {
+      "id": "e_n",
+      "section": "s3",
+      "type": "number",
+      "text": "Roughly how many {subjects} will you study?"
+    }
+  ],
+  "packs": [
+    {
+      "id": "general",
+      "name": "Any study",
+      "field": "Example",
+      "words": {
+        "subjects": "subjects",
+        "subject": "subject"
+      },
+      "features": {}
+    }
+  ]
+}

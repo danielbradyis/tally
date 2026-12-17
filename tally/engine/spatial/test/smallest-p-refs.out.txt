@@ -1,0 +1,13 @@
+transect of 4, x = 1:4 : orderings 24 
+  Moran: at the largest I 2  at the smallest I 2  smallest p positive 0.08333333333  negative 0.08333333333  two-sided 0.1666666667 
+  Geary: at the smallest C 2  at the largest C 2  smallest p positive 0.08333333333  negative 0.08333333333  two-sided 0.1666666667 
+transect of 5, x = 1:5 : orderings 120 
+  Moran: at the largest I 8  at the smallest I 4  smallest p positive 0.06666666667  negative 0.03333333333  two-sided 0.06666666667 
+  Geary: at the smallest C 2  at the largest C 4  smallest p positive 0.01666666667  negative 0.03333333333  two-sided 0.03333333333 
+transect of 6, x = c(1, 2, 4, 7, 11, 16) : orderings 720 
+  Moran: at the largest I 2  at the smallest I 2  smallest p positive 0.002777777778  negative 0.002777777778  two-sided 0.005555555556 
+  Geary: at the smallest C 2  at the largest C 2  smallest p positive 0.002777777778  negative 0.002777777778  two-sided 0.005555555556 
+transect of 5 with ties, x = c(1, 1, 2, 3, 3) : orderings 120 
+  Moran: at the largest I 8  at the smallest I 16  smallest p positive 0.06666666667  negative 0.1333333333  two-sided 0.1333333333 
+  Geary: at the smallest C 8  at the largest C 16  smallest p positive 0.06666666667  negative 0.1333333333  two-sided 0.1333333333 
+Monte Carlo, M = 999 (Phipson and Smyth 2010, (b + 1)/(M + 1)): one-sided 0.001  two-sided 0.002 

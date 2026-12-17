@@ -1,0 +1,13 @@
+Choice: agree, team means with sexes averaged then Welch's t is a valid cluster-level analysis for 4 v 4 randomised teams with sex balanced by design; it differs only in method from my mixed model (team random intercept, sex fixed), which gives a similar answer (difference 2.61, p 0.135 by Wald z; not one of Tally's results).
+1. agree; side A: 4, side B: 4; pandas groupby(side, holder, sex) mean, then (female mean + male mean)/2 per holder
+2. agree; side A: 4, side B: 4; count of holder values per side
+3. agree; side A: 39.17, side B: 42.49875; numpy mean of holder values
+4. agree; side A: 2.284700, side B: 2.555411; numpy std(ddof=1) of holder values
+5. agree; 3.32875; mean B minus mean A
+6. agree; -0.877715, 7.535215; scipy.stats.ttest_ind(B, A, equal_var=False).confidence_interval(0.95)
+7. agree; 1.942194; scipy.stats.ttest_ind(B, A, equal_var=False).statistic
+8. agree; 5.926306; scipy.stats.ttest_ind(..., equal_var=False).df (Welch-Satterthwaite)
+9. agree; 0.100737; scipy.stats.ttest_ind(..., equal_var=False).pvalue, two-sided
+Power: own simulation, 20000 runs per figure (numpy default_rng seed 12345, common random numbers across figures), same design (8 teams of 3, sex pattern as in the dataset, sex effect 2*sqrt(share)*SD between males and females, rest split holder share/residual, values rounded to 2 dp, team mean of sex means, Welch two-sided at 5%); tolerance 3 x sqrt(SE_Tally^2 + SE_mine^2). P1 agree; 21.1% (Tally 20.7). P2 agree; 3.9% (Tally 4.5; Tally's 4.5% lies within 2.1 points of 5%, as does mine). P3 agree; SD 4.5: 34.4% (36.6, diff 2.2, tolerance 4.7); SD 9: 11.3% (11.7). P4 agree; 0.05: 25.6% (24.9); 0.5: 16.0% (18.5, diff 2.5, tolerance 3.8). P5 agree; 0: 17.4% (16.9); 0.4: 27.1% (27.7). P6 agree; +1 4.9, +2 8.0, +3 13.4, +4 21.1, +5 30.9, +6 42.3, +8 65.5 (68.6, diff 3.1, tolerance 4.5), +12 94.1. P7 agree; +9.52 by the same probit interpolation between +8 and +12 (+9.49 by root-finding on the simulated curve), against Tally's +9.35, a gap explained by the Monte Carlo error at +8. Formula check (statsmodels TTestIndPower on holder means, Student df 6, so slightly higher than Welch as expected): P1 24.3%, null 5.0%.
+Largest difference found: power at +8, 65.5% against Tally's 68.6% (3.1 points, within the 4.5-point Monte Carlo tolerance); all numbered results 1 to 9 match to at least 6 significant figures.
+Verdict: pass

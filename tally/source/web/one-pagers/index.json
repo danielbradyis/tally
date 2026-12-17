@@ -1,0 +1,238 @@
+[
+ {
+  "id": "additive",
+  "test": "Additive model (a general linear model with no interaction)"
+ },
+ {
+  "id": "ancova",
+  "test": "Analysis of covariance (ANCOVA): the end value allowing for the start value"
+ },
+ {
+  "id": "anova",
+  "test": "One-way ANOVA"
+ },
+ {
+  "id": "binomial",
+  "test": "Exact binomial test"
+ },
+ {
+  "id": "blandaltman",
+  "test": "Bland-Altman limits of agreement"
+ },
+ {
+  "id": "catslope",
+  "test": "Multinomial model of the change over time (ratio of relative risk ratios per unit of time)"
+ },
+ {
+  "id": "chisq",
+  "test": "Pearson chi-square test"
+ },
+ {
+  "id": "chisqgof",
+  "test": "Chi-square goodness-of-fit test"
+ },
+ {
+  "id": "clusteredcat",
+  "test": "Multinomial model with a robust variance by holder (relative risk ratios)"
+ },
+ {
+  "id": "cmh",
+  "test": "Cochran-Mantel-Haenszel test"
+ },
+ {
+  "id": "cochranq",
+  "test": "Cochran's Q test"
+ },
+ {
+  "id": "cox3",
+  "test": "Cox model with all three questions and every interaction (hazard ratios)"
+ },
+ {
+  "id": "coxinteraction",
+  "test": "Cox model with the line, what is given and their interaction (ratio of hazard ratios)"
+ },
+ {
+  "id": "crossover3",
+  "test": "Crossover model with the individual, the period and the condition"
+ },
+ {
+  "id": "crossovertime",
+  "test": "Cox model stratified by each one, with the condition and the period"
+ },
+ {
+  "id": "fisher",
+  "test": "Fisher's exact test"
+ },
+ {
+  "id": "fourpl",
+  "test": "Four-parameter logistic curve"
+ },
+ {
+  "id": "friedman",
+  "test": "Friedman test"
+ },
+ {
+  "id": "gcmh",
+  "test": "Generalised Cochran-Mantel-Haenszel test"
+ },
+ {
+  "id": "icluster",
+  "test": "Hazard model for deaths seen at checks, with the line and what is given (ratio of hazard ratios)"
+ },
+ {
+  "id": "kaplanmeier",
+  "test": "Kaplan-Meier curves and the log-rank test"
+ },
+ {
+  "id": "kappa",
+  "test": "Cohen's kappa"
+ },
+ {
+  "id": "kruskal",
+  "test": "Kruskal-Wallis test"
+ },
+ {
+  "id": "logit2",
+  "test": "Logistic model with both questions and their interaction (odds ratios)"
+ },
+ {
+  "id": "logit3",
+  "test": "Logistic model with all three questions and every interaction (odds ratios)"
+ },
+ {
+  "id": "logonesample",
+  "test": "One-sample t-test on log values"
+ },
+ {
+  "id": "logpairedt",
+  "test": "Paired t-test on log values"
+ },
+ {
+  "id": "logrmanova",
+  "test": "Repeated-measures ANOVA on log values"
+ },
+ {
+  "id": "logtwoway",
+  "test": "Two-way ANOVA on log values"
+ },
+ {
+  "id": "logwelch",
+  "test": "Welch's t-test on log values"
+ },
+ {
+  "id": "logwelchanova",
+  "test": "Welch's ANOVA on log values"
+ },
+ {
+  "id": "logxover",
+  "test": "Crossover analysis on log values with the period as a term"
+ },
+ {
+  "id": "mainlandgart",
+  "test": "Mainland-Gart test"
+ },
+ {
+  "id": "mannwhitney",
+  "test": "Mann-Whitney test"
+ },
+ {
+  "id": "mcnemar",
+  "test": "McNemar's exact test"
+ },
+ {
+  "id": "mixedanova",
+  "test": "Mixed between-within ANOVA"
+ },
+ {
+  "id": "nbthreeway",
+  "test": "Negative binomial model with all three questions and every interaction (rate ratios)"
+ },
+ {
+  "id": "nbtwoway",
+  "test": "Negative binomial model with both questions and their interaction (rate ratios)"
+ },
+ {
+  "id": "onesample",
+  "test": "One-sample t-test"
+ },
+ {
+  "id": "ordinal2",
+  "test": "Proportional-odds model with both questions and their interaction (cumulative odds ratios)"
+ },
+ {
+  "id": "ordinal3",
+  "test": "Proportional-odds model with all three questions and every interaction (cumulative odds ratios)"
+ },
+ {
+  "id": "pairedt",
+  "test": "Paired t-test"
+ },
+ {
+  "id": "pearson",
+  "test": "Pearson's correlation"
+ },
+ {
+  "id": "rmanova",
+  "test": "Repeated-measures ANOVA"
+ },
+ {
+  "id": "spearman",
+  "test": "Spearman's rank correlation"
+ },
+ {
+  "id": "splitsex",
+  "test": "Welch's t test on the holder values, with the sex difference in each holder"
+ },
+ {
+  "id": "stratlogrank",
+  "test": "Stratified log-rank test"
+ },
+ {
+  "id": "student",
+  "test": "Student's t-test"
+ },
+ {
+  "id": "twoway",
+  "test": "Two-way ANOVA"
+ },
+ {
+  "id": "vanelteren",
+  "test": "van Elteren's stratified rank test"
+ },
+ {
+  "id": "vanelteren3",
+  "test": "Stratified rank test (CMH mean scores)"
+ },
+ {
+  "id": "vialfrailty",
+  "test": "Cox model with a shared frailty for each holder (hazard ratio)"
+ },
+ {
+  "id": "welch",
+  "test": "Welch's t-test"
+ },
+ {
+  "id": "welchanova",
+  "test": "Welch's ANOVA"
+ },
+ {
+  "id": "wilcoxon",
+  "test": "Wilcoxon signed-rank test"
+ },
+ {
+  "id": "wilcoxon1",
+  "test": "Wilcoxon signed-rank test against a value"
+ },
+ {
+  "id": "wkappa",
+  "test": "Weighted kappa"
+ },
+ {
+  "id": "xover",
+  "test": "Crossover analysis with the period as a term"
+ },
+ {
+  "id": "xoverrank",
+  "test": "Crossover analysis on ranks with the period as a term"
+ }
+]

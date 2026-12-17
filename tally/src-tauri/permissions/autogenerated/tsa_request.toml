@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-tsa-request"
+description = "Enables the tsa_request command without any pre-configured scope."
+commands.allow = ["tsa_request"]
+
+[[permission]]
+identifier = "deny-tsa-request"
+description = "Denies the tsa_request command without any pre-configured scope."
+commands.deny = ["tsa_request"]

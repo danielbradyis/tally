@@ -1,0 +1,147 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "10.1", "name": "4PL, 5PL, IC50"},
+ "cases": [
+  {"id": "4pl.falling", "method": "log-logistic curve (4 parameters): estimates, Gauss-Newton standard errors, residual SD", "data": {"x": [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], "y": [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621], "start given to R": {"b": 1.4, "c": 8, "d": 100, "e": 4.2}}, "reference": {"kind": "R", "tool": "R, minpack.lm", "version": "R 4.3.3, minpack.lm 1.2.4", "call": "minpack.lm::nlsLM(y ~ c + (d - c) / (1 + exp(b * (log(x) - log(e))))); coef(summary(m))", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.falling"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["LL4", [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621], {}], "read": {"b": "estimates.b", "se b": "se.b", "c": "estimates.c", "se c": "se.c", "d": "estimates.d", "se d": "se.d", "e": "estimates.e", "se e": "se.e", "residual SD": "sigma", "residual sum of squares": "rss"}, "load": true},
+   "expected": [
+    {"name": "b", "value": 1.35162403148384, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se b", "value": 0.099988721171645, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "c", "value": 8.26933682734992, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se c", "value": 1.67270147244874, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "d", "value": 103.325251483406, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se d", "value": 1.43935079813062, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "e", "value": 3.82319241230396, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se e", "value": 0.224419592884376, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "residual SD", "value": 2.84856521512575, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "residual sum of squares", "value": 137.943504342015, "tolerance": {"rel": 2e-06, "abs": 1e-09}}
+   ]},
+  {"id": "4pl.falling.drc", "method": "the same curve by drc (its optimiser stops near 1e-5): estimates", "data": {"x": [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], "y": [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621]}, "reference": {"kind": "R", "tool": "R, drc", "version": "R 4.3.3, drc 4.0.0", "call": "drc::drm(y ~ x, fct = LL.4())", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.falling.drc"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["LL4", [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621], {}], "read": {"b": "estimates.b", "c": "estimates.c", "d": "estimates.d", "e": "estimates.e"}, "load": true},
+   "expected": [
+    {"name": "b", "value": 1.35162351084311, "tolerance": {"rel": 0.0003, "abs": 0.002}},
+    {"name": "c", "value": 8.26929750001213, "tolerance": {"rel": 0.0003, "abs": 0.002}},
+    {"name": "d", "value": 103.325240227879, "tolerance": {"rel": 0.0003, "abs": 0.002}},
+    {"name": "e", "value": 3.82319808742687, "tolerance": {"rel": 0.0003, "abs": 0.002}}
+   ]},
+  {"id": "4pl.falling.ic50.ed10", "method": "the dose giving 10% of the effect (ED10; ED50 is the IC50) with its delta-method standard error; the same dose by drc", "data": {"x": [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], "y": [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621]}, "reference": {"kind": "R", "tool": "R, car, drc", "version": "R 4.3.3, car 3.1.2, drc 4.0.0", "call": "car::deltaMethod(nls fit, \"e * q^(1 / b)\"); drc::ED(m, 10)", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.falling.ic50.ed10"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsEd", "args": ["LL4", [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621], {}, 10], "read": {"ED10": "estimate", "ED10 se": "se", "ED10 by drc": "estimate"}, "load": true},
+   "expected": [
+    {"name": "ED10", "value": 0.752365992706583, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "ED10 se", "value": 0.0959159368287433, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "ED10 by drc", "value": 0.752366638394967, "tolerance": {"rel": 0.0003, "abs": 1e-12}}
+   ]},
+  {"id": "4pl.falling.ic50.ed50", "method": "the dose giving 50% of the effect (ED50; ED50 is the IC50) with its delta-method standard error; the same dose by drc", "data": {"x": [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], "y": [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621]}, "reference": {"kind": "R", "tool": "R, car, drc", "version": "R 4.3.3, car 3.1.2, drc 4.0.0", "call": "car::deltaMethod(nls fit, \"e * q^(1 / b)\"); drc::ED(m, 50)", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.falling.ic50.ed50"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsEd", "args": ["LL4", [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621], {}, 50], "read": {"ED50": "estimate", "ED50 se": "se", "ED50 by drc": "estimate"}, "load": true},
+   "expected": [
+    {"name": "ED50", "value": 3.82319241230396, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "ED50 se", "value": 0.224419592884376, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "ED50 by drc", "value": 3.82319808742687, "tolerance": {"rel": 0.0003, "abs": 1e-12}}
+   ]},
+  {"id": "4pl.falling.ic50.ed90", "method": "the dose giving 90% of the effect (ED90; ED50 is the IC50) with its delta-method standard error; the same dose by drc", "data": {"x": [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], "y": [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621]}, "reference": {"kind": "R", "tool": "R, car, drc", "version": "R 4.3.3, car 3.1.2, drc 4.0.0", "call": "car::deltaMethod(nls fit, \"e * q^(1 / b)\"); drc::ED(m, 90)", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.falling.ic50.ed90"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsEd", "args": ["LL4", [0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100], [99.656, 103.052, 102.437, 102.505, 98.212, 101.546, 91.823, 87.773, 93.887, 63.663, 60.606, 63.381, 26.628, 27.6, 32.11, 13.452, 19.355, 12.92, 11.357, 9.485, 3.621], {}, 90], "read": {"ED90": "estimate", "ED90 se": "se", "ED90 by drc": "estimate"}, "load": true},
+   "expected": [
+    {"name": "ED90", "value": 19.4277789841559, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "ED90 se", "value": 2.71729177144442, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "ED90 by drc", "value": 19.4278199879872, "tolerance": {"rel": 0.0003, "abs": 1e-12}}
+   ]},
+  {"id": "4pl.rising", "method": "log-logistic curve (4 parameters): estimates, Gauss-Newton standard errors, residual SD", "data": {"x": [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], "y": [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059], "start given to R": {"b": -1.8, "c": 5, "d": 60, "e": 7.5}}, "reference": {"kind": "R", "tool": "R, minpack.lm", "version": "R 4.3.3, minpack.lm 1.2.4", "call": "minpack.lm::nlsLM(y ~ c + (d - c) / (1 + exp(b * (log(x) - log(e))))); coef(summary(m))", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.rising"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["LL4", [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059], {}], "read": {"b": "estimates.b", "se b": "se.b", "c": "estimates.c", "se c": "se.c", "d": "estimates.d", "se d": "se.d", "e": "estimates.e", "se e": "se.e", "residual SD": "sigma", "residual sum of squares": "rss"}, "load": true},
+   "expected": [
+    {"name": "b", "value": -1.85927031860526, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se b", "value": 0.109038610796377, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "c", "value": 4.77417321867141, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se c", "value": 0.65422907603096, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "d", "value": 59.4970466609926, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se d", "value": 0.806015769226113, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "e", "value": 7.08268111085688, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se e", "value": 0.232731143240856, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "residual SD", "value": 1.10222106570152, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "residual sum of squares", "value": 14.5786953321143, "tolerance": {"rel": 2e-06, "abs": 1e-09}}
+   ]},
+  {"id": "4pl.rising.drc", "method": "the same curve by drc (its optimiser stops near 1e-5): estimates", "data": {"x": [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], "y": [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059]}, "reference": {"kind": "R", "tool": "R, drc", "version": "R 4.3.3, drc 4.0.0", "call": "drc::drm(y ~ x, fct = LL.4())", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.rising.drc"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["LL4", [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059], {}], "read": {"b": "estimates.b", "c": "estimates.c", "d": "estimates.d", "e": "estimates.e"}, "load": true},
+   "expected": [
+    {"name": "b", "value": -1.85927383404841, "tolerance": {"rel": 0.0003, "abs": 0.002}},
+    {"name": "c", "value": 4.7741950102865, "tolerance": {"rel": 0.0003, "abs": 0.002}},
+    {"name": "d", "value": 59.4970384050629, "tolerance": {"rel": 0.0003, "abs": 0.002}},
+    {"name": "e", "value": 7.08268661708311, "tolerance": {"rel": 0.0003, "abs": 0.002}}
+   ]},
+  {"id": "4pl.rising.ic50.ed10", "method": "the dose giving 10% of the effect (ED10; ED50 is the IC50) with its delta-method standard error; the same dose by drc", "data": {"x": [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], "y": [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059]}, "reference": {"kind": "R", "tool": "R, car, drc", "version": "R 4.3.3, car 3.1.2, drc 4.0.0", "call": "car::deltaMethod(nls fit, \"e * q^(1 / b)\"); drc::ED(m, 10)", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.rising.ic50.ed10"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsEd", "args": ["LL4", [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059], {}, 10], "read": {"ED10": "estimate", "ED10 se": "se", "ED10 by drc": "estimate"}, "load": true},
+   "expected": [
+    {"name": "ED10", "value": 2.17251477354511, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "ED10 se", "value": 0.158854940460505, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "ED10 by drc", "value": 2.17252131686648, "tolerance": {"rel": 0.0003, "abs": 1e-12}}
+   ]},
+  {"id": "4pl.rising.ic50.ed50", "method": "the dose giving 50% of the effect (ED50; ED50 is the IC50) with its delta-method standard error; the same dose by drc", "data": {"x": [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], "y": [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059]}, "reference": {"kind": "R", "tool": "R, car, drc", "version": "R 4.3.3, car 3.1.2, drc 4.0.0", "call": "car::deltaMethod(nls fit, \"e * q^(1 / b)\"); drc::ED(m, 50)", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.rising.ic50.ed50"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsEd", "args": ["LL4", [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059], {}, 50], "read": {"ED50": "estimate", "ED50 se": "se", "ED50 by drc": "estimate"}, "load": true},
+   "expected": [
+    {"name": "ED50", "value": 7.08268111085688, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "ED50 se", "value": 0.232731143240856, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "ED50 by drc", "value": 7.08268661708311, "tolerance": {"rel": 0.0003, "abs": 1e-12}}
+   ]},
+  {"id": "4pl.rising.ic50.ed90", "method": "the dose giving 90% of the effect (ED90; ED50 is the IC50) with its delta-method standard error; the same dose by drc", "data": {"x": [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], "y": [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059]}, "reference": {"kind": "R", "tool": "R, car, drc", "version": "R 4.3.3, car 3.1.2, drc 4.0.0", "call": "car::deltaMethod(nls fit, \"e * q^(1 / b)\"); drc::ED(m, 90)", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.rising.ic50.ed90"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsEd", "args": ["LL4", [0.5, 0.5, 1, 1, 2, 2, 4, 4, 8, 8, 16, 16, 32, 32, 64, 64], [6.08, 5.326, 6.075, 4.152, 11.571, 8.931, 19.443, 17.841, 36.159, 34.028, 49.553, 50.484, 55.879, 55.851, 58.637, 59.059], {}, 90], "read": {"ED90": "estimate", "ED90 se": "se", "ED90 by drc": "estimate"}, "load": true},
+   "expected": [
+    {"name": "ED90", "value": 23.0904628723103, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "ED90 se", "value": 1.85004413319607, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "ED90 by drc", "value": 23.0904292290961, "tolerance": {"rel": 0.0003, "abs": 1e-12}}
+   ]},
+  {"id": "4pl.six.points", "method": "log-logistic curve (4 parameters): estimates, Gauss-Newton standard errors, residual SD", "data": {"x": [1, 3, 10, 30, 100, 300], "y": [46.892, 43.765, 34.283, 22.371, 10.752, 4.098], "start given to R": {"b": 1.1, "c": 2, "d": 50, "e": 22}}, "reference": {"kind": "R", "tool": "R, minpack.lm", "version": "R 4.3.3, minpack.lm 1.2.4", "call": "minpack.lm::nlsLM(y ~ c + (d - c) / (1 + exp(b * (log(x) - log(e))))); coef(summary(m))", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.six.points"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["LL4", [1, 3, 10, 30, 100, 300], [46.892, 43.765, 34.283, 22.371, 10.752, 4.098], {}], "read": {"b": "estimates.b", "se b": "se.b", "c": "estimates.c", "se c": "se.c", "d": "estimates.d", "se d": "se.d", "e": "estimates.e", "se e": "se.e", "residual SD": "sigma", "residual sum of squares": "rss"}, "load": true},
+   "expected": [
+    {"name": "b", "value": 0.914834372410927, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se b", "value": 0.0593956454738964, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "c", "value": -0.433102329395957, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se c", "value": 1.17255031788344, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "d", "value": 49.6566438509857, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se d", "value": 0.809607270348444, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "e", "value": 24.8606868576351, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se e", "value": 1.4592796152254, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "residual SD", "value": 0.427098637045823, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "residual sum of squares", "value": 0.3648264915328, "tolerance": {"rel": 2e-06, "abs": 1e-09}}
+   ]},
+  {"id": "4pl.six.points.drc", "method": "the same curve by drc (its optimiser stops near 1e-5): estimates", "data": {"x": [1, 3, 10, 30, 100, 300], "y": [46.892, 43.765, 34.283, 22.371, 10.752, 4.098]}, "reference": {"kind": "R", "tool": "R, drc", "version": "R 4.3.3, drc 4.0.0", "call": "drc::drm(y ~ x, fct = LL.4())", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.six.points.drc"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["LL4", [1, 3, 10, 30, 100, 300], [46.892, 43.765, 34.283, 22.371, 10.752, 4.098], {}], "read": {"b": "estimates.b", "c": "estimates.c", "d": "estimates.d", "e": "estimates.e"}, "load": true},
+   "expected": [
+    {"name": "b", "value": 0.914864137534393, "tolerance": {"rel": 0.0003, "abs": 0.002}},
+    {"name": "c", "value": -0.432591345804349, "tolerance": {"rel": 0.0003, "abs": 0.002}},
+    {"name": "d", "value": 49.6562965916442, "tolerance": {"rel": 0.0003, "abs": 0.002}},
+    {"name": "e", "value": 24.8604583278813, "tolerance": {"rel": 0.0003, "abs": 0.002}}
+   ]},
+  {"id": "4pl.six.points.ic50.ed10", "method": "the dose giving 10% of the effect (ED10; ED50 is the IC50) with its delta-method standard error; the same dose by drc", "data": {"x": [1, 3, 10, 30, 100, 300], "y": [46.892, 43.765, 34.283, 22.371, 10.752, 4.098]}, "reference": {"kind": "R", "tool": "R, car, drc", "version": "R 4.3.3, car 3.1.2, drc 4.0.0", "call": "car::deltaMethod(nls fit, \"e * q^(1 / b)\"); drc::ED(m, 10)", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.six.points.ic50.ed10"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsEd", "args": ["LL4", [1, 3, 10, 30, 100, 300], [46.892, 43.765, 34.283, 22.371, 10.752, 4.098], {}, 10], "read": {"ED10": "estimate", "ED10 se": "se", "ED10 by drc": "estimate"}, "load": true},
+   "expected": [
+    {"name": "ED10", "value": 2.25131530376649, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "ED10 se", "value": 0.330447570738347, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "ED10 by drc", "value": 2.25147053568573, "tolerance": {"rel": 0.0003, "abs": 1e-12}}
+   ]},
+  {"id": "4pl.six.points.ic50.ed50", "method": "the dose giving 50% of the effect (ED50; ED50 is the IC50) with its delta-method standard error; the same dose by drc", "data": {"x": [1, 3, 10, 30, 100, 300], "y": [46.892, 43.765, 34.283, 22.371, 10.752, 4.098]}, "reference": {"kind": "R", "tool": "R, car, drc", "version": "R 4.3.3, car 3.1.2, drc 4.0.0", "call": "car::deltaMethod(nls fit, \"e * q^(1 / b)\"); drc::ED(m, 50)", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.six.points.ic50.ed50"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsEd", "args": ["LL4", [1, 3, 10, 30, 100, 300], [46.892, 43.765, 34.283, 22.371, 10.752, 4.098], {}, 50], "read": {"ED50": "estimate", "ED50 se": "se", "ED50 by drc": "estimate"}, "load": true},
+   "expected": [
+    {"name": "ED50", "value": 24.8606868576351, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "ED50 se", "value": 1.4592796152254, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "ED50 by drc", "value": 24.8604583278813, "tolerance": {"rel": 0.0003, "abs": 1e-12}}
+   ]},
+  {"id": "4pl.six.points.ic50.ed90", "method": "the dose giving 90% of the effect (ED90; ED50 is the IC50) with its delta-method standard error; the same dose by drc", "data": {"x": [1, 3, 10, 30, 100, 300], "y": [46.892, 43.765, 34.283, 22.371, 10.752, 4.098]}, "reference": {"kind": "R", "tool": "R, car, drc", "version": "R 4.3.3, car 3.1.2, drc 4.0.0", "call": "car::deltaMethod(nls fit, \"e * q^(1 / b)\"); drc::ED(m, 90)", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "4pl.six.points.ic50.ed90"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsEd", "args": ["LL4", [1, 3, 10, 30, 100, 300], [46.892, 43.765, 34.283, 22.371, 10.752, 4.098], {}, 90], "read": {"ED90": "estimate", "ED90 se": "se", "ED90 by drc": "estimate"}, "load": true},
+   "expected": [
+    {"name": "ED90", "value": 274.53007137622, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "ED90 se", "value": 50.6046375831177, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "ED90 by drc", "value": 274.506096560612, "tolerance": {"rel": 0.0003, "abs": 1e-12}}
+   ]},
+  {"id": "5pl.asymmetric.two.minima", "method": "log-logistic curve (5 parameters): estimates, Gauss-Newton standard errors, residual SD", "data": {"x": [0.1, 0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 0.3, 1, 1, 1, 1, 3, 3, 3, 3, 10, 10, 10, 10, 30, 30, 30, 30, 100, 100, 100, 100, 300, 300, 300, 300], "y": [99.455, 98.335, 97.139, 98.162, 96.897, 95.104, 93.62, 96.128, 80.471, 85.142, 84.65, 81.248, 58.834, 56.137, 52.643, 53.96, 17.715, 18.986, 20.545, 18.953, 11.058, 11.986, 7.217, 8.51, 2.245, 6.426, 5.035, 5.373, 4.913, 6.097, 8.161, 5.428], "start given to R": {"b": -1.7, "c": 100, "d": 5.7, "e": 4.8, "f": 0.63}}, "reference": {"kind": "R", "tool": "R, minpack.lm", "version": "R 4.3.3, minpack.lm 1.2.4", "call": "minpack.lm::nlsLM(y ~ c + (d - c) / (1 + exp(b * (log(x) - log(e))))^f); coef(summary(m))", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "5pl.asymmetric.two.minima"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["LL5", [0.1, 0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 0.3, 1, 1, 1, 1, 3, 3, 3, 3, 10, 10, 10, 10, 30, 30, 30, 30, 100, 100, 100, 100, 300, 300, 300, 300], [99.455, 98.335, 97.139, 98.162, 96.897, 95.104, 93.62, 96.128, 80.471, 85.142, 84.65, 81.248, 58.834, 56.137, 52.643, 53.96, 17.715, 18.986, 20.545, 18.953, 11.058, 11.986, 7.217, 8.51, 2.245, 6.426, 5.035, 5.373, 4.913, 6.097, 8.161, 5.428], {}], "read": {"b": "estimates.b", "se b": "se.b", "c": "estimates.c", "se c": "se.c", "d": "estimates.d", "se d": "se.d", "e": "estimates.e", "se e": "se.e", "f": "estimates.f", "se f": "se.f", "residual SD": "sigma", "residual sum of squares": "rss"}, "load": true},
+   "expected": [
+    {"name": "b", "value": -1.69905752241909, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se b", "value": 0.177595148760957, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "c", "value": 99.8483170078696, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se c", "value": 1.42420248954989, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "d", "value": 5.73535454987749, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se d", "value": 0.683338141438346, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "e", "value": 4.80140960640686, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se e", "value": 0.988938962802666, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "f", "value": 0.634290903103022, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se f", "value": 0.161859300698957, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "residual SD", "value": 1.92307306068621, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "residual sum of squares", "value": 99.8516699119001, "tolerance": {"rel": 2e-06, "abs": 1e-09}}
+   ]},
+  {"id": "5pl.asymmetric.clear", "method": "log-logistic curve (5 parameters): estimates, Gauss-Newton standard errors, residual SD", "data": {"x": [0.03, 0.03, 0.03, 0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100, 300, 300, 300, 1000, 1000, 1000], "y": [92.065, 91.316, 90.961, 91.291, 90.864, 88.571, 89.384, 90.564, 89.226, 84.142, 86.048, 85.635, 69.851, 71.289, 70.424, 38.461, 38.12, 39.199, 22.434, 22.415, 22.819, 16.39, 13.113, 14.022, 12.696, 12.245, 10.352, 10.746, 11.342, 12.368], "start given to R": {"b": 2.0, "c": 10, "d": 90, "e": 3.0, "f": 0.4}}, "reference": {"kind": "R", "tool": "R, minpack.lm", "version": "R 4.3.3, minpack.lm 1.2.4", "call": "minpack.lm::nlsLM(y ~ c + (d - c) / (1 + exp(b * (log(x) - log(e))))^f); coef(summary(m))", "storedIn": "engine/reference/cases-by-hand/make/batch4.py", "at": "5pl.asymmetric.clear"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "nlsFit", "args": ["LL5", [0.03, 0.03, 0.03, 0.1, 0.1, 0.1, 0.3, 0.3, 0.3, 1, 1, 1, 3, 3, 3, 10, 10, 10, 30, 30, 30, 100, 100, 100, 300, 300, 300, 1000, 1000, 1000], [92.065, 91.316, 90.961, 91.291, 90.864, 88.571, 89.384, 90.564, 89.226, 84.142, 86.048, 85.635, 69.851, 71.289, 70.424, 38.461, 38.12, 39.199, 22.434, 22.415, 22.819, 16.39, 13.113, 14.022, 12.696, 12.245, 10.352, 10.746, 11.342, 12.368], {}], "read": {"b": "estimates.b", "se b": "se.b", "c": "estimates.c", "se c": "se.c", "d": "estimates.d", "se d": "se.d", "e": "estimates.e", "se e": "se.e", "f": "estimates.f", "se f": "se.f", "residual SD": "sigma", "residual sum of squares": "rss"}, "load": true},
+   "expected": [
+    {"name": "b", "value": 1.66090677624093, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se b", "value": 0.137927983765023, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "c", "value": 10.897999241583, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se c", "value": 0.588053053400889, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "d", "value": 90.6402128957302, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se d", "value": 0.388828100224949, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "e", "value": 3.70200685831477, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se e", "value": 0.533931183691968, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "f", "value": 0.565183148588633, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "se f", "value": 0.0967739980068774, "tolerance": {"rel": 2e-05, "abs": 1e-12}},
+    {"name": "residual SD", "value": 1.06512051249858, "tolerance": {"rel": 2e-06, "abs": 1e-09}},
+    {"name": "residual sum of squares", "value": 28.3620426536309, "tolerance": {"rel": 2e-06, "abs": 1e-09}}
+   ]}
+ ]}

@@ -1,0 +1,1471 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Tally field pack, format 1",
+ "description": "The words and answer lists Tally's questions use for one kind of study. \"format\" is the version of this format; \"version\" is the pack's own version, raised whenever any of its words changes. \"added\" holds other species or subjects of the study, each with its own words. Ids in one list are never repeated. A key this format does not name is ignored. MIT License, Copyright (c) 2026 Daniel Brady.",
+ "type": "object",
+ "propertyNames": {
+  "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+  "not": {
+   "enum": [
+    "prototype",
+    "constructor",
+    "__defineGetter__",
+    "__defineSetter__",
+    "hasOwnProperty",
+    "__lookupGetter__",
+    "__lookupSetter__",
+    "isPrototypeOf",
+    "propertyIsEnumerable",
+    "toString",
+    "valueOf",
+    "__proto__",
+    "toLocaleString"
+   ]
+  }
+ },
+ "required": [
+  "format",
+  "version",
+  "id",
+  "name",
+  "field",
+  "words",
+  "features",
+  "measures",
+  "given_forms",
+  "default_per_holder",
+  "large_n"
+ ],
+ "properties": {
+  "format": {
+   "const": 1
+  },
+  "version": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 1000000000
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9-]{0,39}$",
+   "not": {
+    "enum": [
+     "prototype",
+     "constructor",
+     "__defineGetter__",
+     "__defineSetter__",
+     "hasOwnProperty",
+     "__lookupGetter__",
+     "__lookupSetter__",
+     "isPrototypeOf",
+     "propertyIsEnumerable",
+     "toString",
+     "valueOf",
+     "__proto__",
+     "toLocaleString"
+    ]
+   }
+  },
+  "name": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 200,
+   "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+  },
+  "field": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 200,
+   "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+  },
+  "words": {
+   "type": "object",
+   "propertyNames": {
+    "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+    "not": {
+     "enum": [
+      "prototype",
+      "constructor",
+      "__defineGetter__",
+      "__defineSetter__",
+      "hasOwnProperty",
+      "__lookupGetter__",
+      "__lookupSetter__",
+      "isPrototypeOf",
+      "propertyIsEnumerable",
+      "toString",
+      "valueOf",
+      "__proto__",
+      "toLocaleString"
+     ]
+    }
+   },
+   "required": [
+    "subject",
+    "subjects",
+    "holder",
+    "holders",
+    "place",
+    "places",
+    "sample_eg",
+    "pick_bias"
+   ],
+   "properties": {
+    "subject": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "subjects": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "holder": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "holders": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "place": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "places": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "sample_eg": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "pick_bias": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "line_one": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "line_each": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "line_all": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "line": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "line_examples": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "line_q": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "line_name_q": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "line_name_eg": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "origin": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "origins": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "donor": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "same_conditions": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "lost_item": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "repeat_eg": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "falls_ill": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "shared_say": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "leave": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "people": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "drop_word": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "age_eg": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "end_eg": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "welfare_check": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "live": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "live_done": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "alone": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "together": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    },
+    "stock": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+    }
+   },
+   "additionalProperties": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 200,
+    "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+   }
+  },
+  "features": {
+   "type": "object",
+   "propertyNames": {
+    "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+    "not": {
+     "enum": [
+      "prototype",
+      "constructor",
+      "__defineGetter__",
+      "__defineSetter__",
+      "hasOwnProperty",
+      "__lookupGetter__",
+      "__lookupSetter__",
+      "isPrototypeOf",
+      "propertyIsEnumerable",
+      "toString",
+      "valueOf",
+      "__proto__",
+      "toLocaleString"
+     ]
+    }
+   },
+   "required": [
+    "sexes",
+    "housing",
+    "social",
+    "origin",
+    "age",
+    "reuse",
+    "crossover",
+    "endpoint",
+    "consent",
+    "length"
+   ],
+   "properties": {
+    "sexes": {
+     "type": "boolean"
+    },
+    "housing": {
+     "enum": [
+      "always",
+      "choice",
+      "none"
+     ]
+    },
+    "social": {
+     "type": "boolean"
+    },
+    "origin": {
+     "type": "boolean"
+    },
+    "age": {
+     "type": "boolean"
+    },
+    "reuse": {
+     "type": "boolean"
+    },
+    "crossover": {
+     "type": "boolean"
+    },
+    "endpoint": {
+     "type": "boolean"
+    },
+    "consent": {
+     "type": "boolean"
+    },
+    "length": {
+     "type": "boolean"
+    },
+    "sexes_apart": {
+     "type": "boolean"
+    },
+    "settle": {
+     "type": "boolean"
+    },
+    "donor_sex": {
+     "type": "boolean"
+    },
+    "mating": {
+     "type": "boolean"
+    },
+    "sleep_rule": {
+     "type": "boolean"
+    },
+    "monitors": {
+     "type": "boolean"
+    },
+    "holder_unit": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": {
+    "type": "boolean"
+   }
+  },
+  "measures": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "label",
+     "kind"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+      "not": {
+       "enum": [
+        "prototype",
+        "constructor",
+        "__defineGetter__",
+        "__defineSetter__",
+        "hasOwnProperty",
+        "__lookupGetter__",
+        "__lookupSetter__",
+        "isPrototypeOf",
+        "propertyIsEnumerable",
+        "toString",
+        "valueOf",
+        "__proto__",
+        "toLocaleString"
+       ]
+      }
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "kind": {
+      "enum": [
+       "number",
+       "count",
+       "yesno",
+       "time",
+       "ask",
+       "score",
+       "category"
+      ]
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "noun": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "event": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "sample_of": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "sample": {
+      "type": "boolean"
+     },
+     "all_reach": {
+      "type": "boolean"
+     },
+     "auto": {
+      "type": "boolean"
+     },
+     "usual_change": {
+      "type": "object",
+      "required": [
+       "text",
+       "source"
+      ],
+      "properties": {
+       "text": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "source": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       }
+      }
+     }
+    }
+   },
+   "minItems": 1
+  },
+  "given_forms": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "label",
+     "usual"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+      "not": {
+       "enum": [
+        "prototype",
+        "constructor",
+        "__defineGetter__",
+        "__defineSetter__",
+        "hasOwnProperty",
+        "__lookupGetter__",
+        "__lookupSetter__",
+        "isPrototypeOf",
+        "propertyIsEnumerable",
+        "toString",
+        "valueOf",
+        "__proto__",
+        "toLocaleString"
+       ]
+      }
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "usual": {
+      "type": "array",
+      "maxItems": 50,
+      "items": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 200,
+       "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+      }
+     },
+     "made": {
+      "type": "boolean"
+     },
+     "vehicle": {
+      "type": "boolean"
+     },
+     "reach": {
+      "type": "boolean"
+     },
+     "live": {
+      "type": "boolean"
+     },
+     "food": {
+      "type": "boolean"
+     },
+     "replaces": {
+      "type": "boolean"
+     },
+     "replaces_eg": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "usual_name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "give_q": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "vehicle_is": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     }
+    }
+   },
+   "minItems": 1
+  },
+  "default_per_holder": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 1000000000
+  },
+  "large_n": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 1000000000
+  },
+  "line_options": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "label"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+      "not": {
+       "enum": [
+        "prototype",
+        "constructor",
+        "__defineGetter__",
+        "__defineSetter__",
+        "hasOwnProperty",
+        "__lookupGetter__",
+        "__lookupSetter__",
+        "isPrototypeOf",
+        "propertyIsEnumerable",
+        "toString",
+        "valueOf",
+        "__proto__",
+        "toLocaleString"
+       ]
+      }
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "made": {
+      "type": "boolean"
+     },
+     "note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     }
+    }
+   }
+  },
+  "source_options": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "label"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+      "not": {
+       "enum": [
+        "prototype",
+        "constructor",
+        "__defineGetter__",
+        "__defineSetter__",
+        "hasOwnProperty",
+        "__lookupGetter__",
+        "__lookupSetter__",
+        "isPrototypeOf",
+        "propertyIsEnumerable",
+        "toString",
+        "valueOf",
+        "__proto__",
+        "toLocaleString"
+       ]
+      }
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "made": {
+      "type": "boolean"
+     },
+     "note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     }
+    }
+   }
+  },
+  "holder_diff_options": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "label"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+      "not": {
+       "enum": [
+        "prototype",
+        "constructor",
+        "__defineGetter__",
+        "__defineSetter__",
+        "hasOwnProperty",
+        "__lookupGetter__",
+        "__lookupSetter__",
+        "isPrototypeOf",
+        "propertyIsEnumerable",
+        "toString",
+        "valueOf",
+        "__proto__",
+        "toLocaleString"
+       ]
+      }
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "made": {
+      "type": "boolean"
+     },
+     "note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     }
+    }
+   }
+  },
+  "related_options": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "label"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+      "not": {
+       "enum": [
+        "prototype",
+        "constructor",
+        "__defineGetter__",
+        "__defineSetter__",
+        "hasOwnProperty",
+        "__lookupGetter__",
+        "__lookupSetter__",
+        "isPrototypeOf",
+        "propertyIsEnumerable",
+        "toString",
+        "valueOf",
+        "__proto__",
+        "toLocaleString"
+       ]
+      }
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "made": {
+      "type": "boolean"
+     },
+     "note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     }
+    }
+   }
+  },
+  "related_known_options": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "label"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+      "not": {
+       "enum": [
+        "prototype",
+        "constructor",
+        "__defineGetter__",
+        "__defineSetter__",
+        "hasOwnProperty",
+        "__lookupGetter__",
+        "__lookupSetter__",
+        "isPrototypeOf",
+        "propertyIsEnumerable",
+        "toString",
+        "valueOf",
+        "__proto__",
+        "toLocaleString"
+       ]
+      }
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "made": {
+      "type": "boolean"
+     },
+     "note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     }
+    }
+   }
+  },
+  "records_options": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "label"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+      "not": {
+       "enum": [
+        "prototype",
+        "constructor",
+        "__defineGetter__",
+        "__defineSetter__",
+        "hasOwnProperty",
+        "__lookupGetter__",
+        "__lookupSetter__",
+        "isPrototypeOf",
+        "propertyIsEnumerable",
+        "toString",
+        "valueOf",
+        "__proto__",
+        "toLocaleString"
+       ]
+      }
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "made": {
+      "type": "boolean"
+     },
+     "note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     }
+    }
+   }
+  },
+  "age_units": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 200,
+    "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+   }
+  },
+  "length_units": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 200,
+    "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+   }
+  },
+  "overrides": {
+   "type": "object",
+   "propertyNames": {
+    "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+    "not": {
+     "enum": [
+      "prototype",
+      "constructor",
+      "__defineGetter__",
+      "__defineSetter__",
+      "hasOwnProperty",
+      "__lookupGetter__",
+      "__lookupSetter__",
+      "isPrototypeOf",
+      "propertyIsEnumerable",
+      "toString",
+      "valueOf",
+      "__proto__",
+      "toLocaleString"
+     ]
+    }
+   },
+   "additionalProperties": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [],
+    "properties": {
+     "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "text_done": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "options": {
+      "type": "object",
+      "propertyNames": {
+       "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+       "not": {
+        "enum": [
+         "prototype",
+         "constructor",
+         "__defineGetter__",
+         "__defineSetter__",
+         "hasOwnProperty",
+         "__lookupGetter__",
+         "__lookupSetter__",
+         "isPrototypeOf",
+         "propertyIsEnumerable",
+         "toString",
+         "valueOf",
+         "__proto__",
+         "toLocaleString"
+        ]
+       }
+      },
+      "additionalProperties": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 200,
+       "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+      }
+     },
+     "options_done": {
+      "type": "object",
+      "propertyNames": {
+       "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+       "not": {
+        "enum": [
+         "prototype",
+         "constructor",
+         "__defineGetter__",
+         "__defineSetter__",
+         "hasOwnProperty",
+         "__lookupGetter__",
+         "__lookupSetter__",
+         "isPrototypeOf",
+         "propertyIsEnumerable",
+         "toString",
+         "valueOf",
+         "__proto__",
+         "toLocaleString"
+        ]
+       }
+      },
+      "additionalProperties": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 200,
+       "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+      }
+     }
+    }
+   }
+  },
+  "added": {
+   "type": "array",
+   "maxItems": 12,
+   "items": {
+    "type": "object",
+    "propertyNames": {
+     "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+     "not": {
+      "enum": [
+       "prototype",
+       "constructor",
+       "__defineGetter__",
+       "__defineSetter__",
+       "hasOwnProperty",
+       "__lookupGetter__",
+       "__lookupSetter__",
+       "isPrototypeOf",
+       "propertyIsEnumerable",
+       "toString",
+       "valueOf",
+       "__proto__",
+       "toLocaleString"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "words"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+      "not": {
+       "enum": [
+        "prototype",
+        "constructor",
+        "__defineGetter__",
+        "__defineSetter__",
+        "hasOwnProperty",
+        "__lookupGetter__",
+        "__lookupSetter__",
+        "isPrototypeOf",
+        "propertyIsEnumerable",
+        "toString",
+        "valueOf",
+        "__proto__",
+        "toLocaleString"
+       ]
+      }
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+     },
+     "words": {
+      "type": "object",
+      "propertyNames": {
+       "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$",
+       "not": {
+        "enum": [
+         "prototype",
+         "constructor",
+         "__defineGetter__",
+         "__defineSetter__",
+         "hasOwnProperty",
+         "__lookupGetter__",
+         "__lookupSetter__",
+         "isPrototypeOf",
+         "propertyIsEnumerable",
+         "toString",
+         "valueOf",
+         "__proto__",
+         "toLocaleString"
+        ]
+       }
+      },
+      "required": [
+       "subject",
+       "subjects"
+      ],
+      "properties": {
+       "subject": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "subjects": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "line_one": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "line_each": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "line_all": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "line": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "line_examples": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "line_q": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "line_name_q": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "line_name_eg": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "origin": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "origins": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "holder": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "holders": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "sample_eg": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       },
+       "falls_ill": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+       }
+      },
+      "additionalProperties": false
+     }
+    }
+   }
+  },
+  "social_why": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 2000,
+   "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+  },
+  "social_more": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 2000,
+   "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+  },
+  "records_more": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 2000,
+   "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+  },
+  "default_per_origin": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 1000000000
+  },
+  "default_per_origin_note": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 2000,
+   "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+  },
+  "default_per_holder_note": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 2000,
+   "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+  },
+  "max_one_origin": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 1000000000
+  },
+  "max_one_origin_note": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 2000,
+   "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+  },
+  "large_n_note": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 2000,
+   "pattern": "^[^\\u0000-\\u001f\\u007f]*[^\\s\\u0000-\\u001f\\u007f][^\\u0000-\\u001f\\u007f]*$"
+  }
+ }
+}

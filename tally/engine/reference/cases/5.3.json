@@ -1,0 +1,69 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"5.3","name":"Dunnett exact"},
+ "cases": [
+  {"id":"cases.21","method":"cases.21","data":{"storedIn":"engine/distributions/test/mvt_reference.json","at":"/cases/21"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"make_mvt_reference.py | 1.4.1","storedIn":"engine/distributions/test/mvt_reference.json","at":"/cases/21"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":48},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"c","value":2.6165,"tolerance":{"rel":1e-9,"relFloor":1e-300}}
+   ]},
+  {"id":"G1.dunnett.k3","method":"dunnettDist; 3 treatments against a control of 8; treatment n [5, 6, 7]; df 22; rho_ij = lambda_i lambda_j, lambda_i = sqrt(n_i/(n_0 + n_i)); crit = two-sided 95% critical value of max |T_i|; p.at2.5 = P(max |T_i| >= 2.5). The integrator reproduces the critical value of G1.dunnett.1 (2.399137143953841, SciPy) to 1e-8.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/7/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"NumPy 2.5.5, SciPy 1.18.1","call":"NumPy 2.5.5 (formula coded here): product-correlation integral, 600 x 600 Gauss-Legendre; SciPy brentq","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/7"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":2.5372611179835305,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p.at2.5","value":0.054077142583759064,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.crit","value":2.5372611179831552,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.p.at2.5","value":0.05407714258371943,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"G1.dunnett.k4","method":"dunnettDist; 4 treatments against a control of 8; treatment n [5, 6, 7, 4]; df 25; rho_ij = lambda_i lambda_j, lambda_i = sqrt(n_i/(n_0 + n_i)); crit = two-sided 95% critical value of max |T_i|; p.at2.5 = P(max |T_i| >= 2.5). The integrator reproduces the critical value of G1.dunnett.1 (2.399137143953841, SciPy) to 1e-8.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/8/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"NumPy 2.5.5, SciPy 1.18.1","call":"NumPy 2.5.5 (formula coded here): product-correlation integral, 600 x 600 Gauss-Legendre; SciPy brentq","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/8"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":2.6314294061730714,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p.at2.5","value":0.06638050258460049,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.crit","value":2.6314294061727557,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.p.at2.5","value":0.06638050258456651,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"G1.dunnett.k5","method":"dunnettDist; 5 treatments against a control of 8; treatment n [5, 6, 7, 4, 6]; df 30; rho_ij = lambda_i lambda_j, lambda_i = sqrt(n_i/(n_0 + n_i)); crit = two-sided 95% critical value of max |T_i|; p.at2.5 = P(max |T_i| >= 2.5). The integrator reproduces the critical value of G1.dunnett.1 (2.399137143953841, SciPy) to 1e-8.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/9/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"NumPy 2.5.5, SciPy 1.18.1","call":"NumPy 2.5.5 (formula coded here): product-correlation integral, 600 x 600 Gauss-Legendre; SciPy brentq","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/9"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":2.6833630773036545,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p.at2.5","value":0.07515554030272742,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.crit","value":2.683363077303318,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.p.at2.5","value":0.07515554030269012,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"G1.dunnett.k6","method":"dunnettDist; 6 treatments against a control of 8; treatment n [5, 6, 7, 4, 6, 8]; df 37; rho_ij = lambda_i lambda_j, lambda_i = sqrt(n_i/(n_0 + n_i)); crit = two-sided 95% critical value of max |T_i|; p.at2.5 = P(max |T_i| >= 2.5). The integrator reproduces the critical value of G1.dunnett.1 (2.399137143953841, SciPy) to 1e-8.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/10/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"NumPy 2.5.5, SciPy 1.18.1","call":"NumPy 2.5.5 (formula coded here): product-correlation integral, 600 x 600 Gauss-Legendre; SciPy brentq","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/10"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":2.7142182153895065,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p.at2.5","value":0.08162503387997155,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.crit","value":2.7142182153889585,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.p.at2.5","value":0.08162503387993514,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"G1.dunnett.k7","method":"dunnettDist; 7 treatments against a control of 8; treatment n [5, 6, 7, 4, 6, 8, 5]; df 41; rho_ij = lambda_i lambda_j, lambda_i = sqrt(n_i/(n_0 + n_i)); crit = two-sided 95% critical value of max |T_i|; p.at2.5 = P(max |T_i| >= 2.5). The integrator reproduces the critical value of G1.dunnett.1 (2.399137143953841, SciPy) to 1e-8.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/11/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"NumPy 2.5.5, SciPy 1.18.1","call":"NumPy 2.5.5 (formula coded here): product-correlation integral, 600 x 600 Gauss-Legendre; SciPy brentq","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/11"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":2.7559117556095507,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p.at2.5","value":0.09046214088787241,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.crit","value":2.75591175560926,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.p.at2.5","value":0.09046214088783922,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"G1.dunnett.k8","method":"dunnettDist; 8 treatments against a control of 8; treatment n [5, 6, 7, 4, 6, 8, 5, 7]; df 47; rho_ij = lambda_i lambda_j, lambda_i = sqrt(n_i/(n_0 + n_i)); crit = two-sided 95% critical value of max |T_i|; p.at2.5 = P(max |T_i| >= 2.5). The integrator reproduces the critical value of G1.dunnett.1 (2.399137143953841, SciPy) to 1e-8.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/12/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"NumPy 2.5.5, SciPy 1.18.1","call":"NumPy 2.5.5 (formula coded here): product-correlation integral, 600 x 600 Gauss-Legendre; SciPy brentq","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/12"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":2.7829096940889246,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p.at2.5","value":0.097203930882095,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.crit","value":2.782909694088633,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.p.at2.5","value":0.09720393088206114,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"G1.dunnett.k9","method":"dunnettDist; 9 treatments against a control of 8; treatment n [5, 6, 7, 4, 6, 8, 5, 7, 6]; df 52; rho_ij = lambda_i lambda_j, lambda_i = sqrt(n_i/(n_0 + n_i)); crit = two-sided 95% critical value of max |T_i|; p.at2.5 = P(max |T_i| >= 2.5). The integrator reproduces the critical value of G1.dunnett.1 (2.399137143953841, SciPy) to 1e-8.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/13/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"NumPy 2.5.5, SciPy 1.18.1","call":"NumPy 2.5.5 (formula coded here): product-correlation integral, 600 x 600 Gauss-Legendre; SciPy brentq","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/13"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":2.8106040650437696,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p.at2.5","value":0.10444884868733428,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.crit","value":2.810604065043625,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.p.at2.5","value":0.10444884868730975,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"G1.dunnett.k10","method":"dunnettDist; 10 treatments against a control of 8; treatment n [5, 6, 7, 4, 6, 8, 5, 7, 6, 4]; df 55; rho_ij = lambda_i lambda_j, lambda_i = sqrt(n_i/(n_0 + n_i)); crit = two-sided 95% critical value of max |T_i|; p.at2.5 = P(max |T_i| >= 2.5). The integrator reproduces the critical value of G1.dunnett.1 (2.399137143953841, SciPy) to 1e-8.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/14/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"NumPy 2.5.5, SciPy 1.18.1","call":"NumPy 2.5.5 (formula coded here): product-correlation integral, 600 x 600 Gauss-Legendre; SciPy brentq","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/14"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":58},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":2.8420628881656307,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"p.at2.5","value":0.11305190242938556,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.crit","value":2.8420628881653425,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"checks.1.values.p.at2.5","value":0.11305190242935159,"tolerance":{"rel":1e-10,"relFloor":1e-300}}
+   ]},
+  {"id":"G1.dunnett.1","method":"dunnett; control A, two-sided, single-step; rho = 1/sqrt((1 + n0/n1)(1 + n0/n2)); general-purpose tools integrate by Monte Carlo and agree to 3 or 4 digits only","data":{"storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/12/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy, NumPy); no library routine is named","version":"SciPy 1.18.1, NumPy 2.5.4","call":"NumPy 2.5.4 (formula coded here) + SciPy 1.18.1 multivariate_normal and quad (bivariate t integrated to about 1e-10)","storedIn":"docs/research/2026-11-followup/reference-values.json","at":"/cases/12"},"test":{"file":"engine/distributions/test/mvt.test.mjs","line":67},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"crit","value":2.399137143953841,"tolerance":{"rel":1e-10,"relFloor":1e-300}},
+    {"name":"B.p","value":0.0001821876841269221,"tolerance":{"rel":1e-9,"relFloor":1e-300}},
+    {"name":"C.p","value":0.2070297622792272,"tolerance":{"rel":1e-9,"relFloor":1e-300}}
+   ]}
+ ]}

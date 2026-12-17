@@ -1,0 +1,11 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"26.3","name":"Cluster design effect"},
+ "cases": [
+  {"id":"C26.3.deff.equal.1","method":"designEffect; Equal cluster sizes: 1 + (m - 1) icc. Python side: built from first principles (sum of the full correlation matrix of 20 clusters of 20, over N); R side: the closed form. Worst agreement with R: 6.9e-16 relative.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/8/args"},"reference":{"kind":"independent code","tool":"code written for the check (NumPy); no library routine is named","version":"NumPy 2.5.5","call":"own NumPy code (variance of a mean under exchangeable correlation)","storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/8"},"test":{"file":"engine/power/test/power.test.mjs","line":256},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"effectiveN","value":205.12820512820514,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"C26.3.deff.eldridge.1","method":"designEffect; Unequal cluster sizes, Eldridge, Ashby and Kerry 2006: 1 + ((cv^2 + 1) mbar - 1) icc, with cv = SD / mean of the cluster sizes and the SD taken with divisor k (not k - 1); with that divisor the form is exact for the unweighted mean of all units. Python side: from the full correlation matrix; R side: the closed form. Worst agreement with R: 7.6e-16 relative.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/9/args"},"reference":{"kind":"independent code","tool":"code written for the check (NumPy); no library routine is named","version":"NumPy 2.5.5","call":"own NumPy code (variance of a mean under exchangeable correlation)","storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/9"},"test":{"file":"engine/power/test/power.test.mjs","line":256},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"cv","value":0.5873670062235365,"tolerance":{"rel":1e-8}}
+   ]}
+ ]}

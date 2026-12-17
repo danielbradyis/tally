@@ -1,0 +1,107 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"1.19","name":"One variance vs claimed value"},
+ "cases": [
+  {"id":"one.normal_12_15.two-sided.0.95.4.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/20/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/20"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"variance","value":5.344469549399607,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"statistic","value":14.69729126084892,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.39355739949345425,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":2.681981429117319,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":15.40698210605066,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.normal_12_15.greater.0.9.1.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/21/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/21"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":58.78916504339568,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":1.554962838258311e-8,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":3.403133780445931,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"variance","value":5.344469549399607,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.normal_12_15.less.0.99.9.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/22/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/22"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":6.532129449266186,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.16439041984923103,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":19.253142636485876,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.unequal_7_23.two-sided.0.95.4.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/23/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/23"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"variance","value":1.5293919715624762,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"statistic","value":2.2940879573437143,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.2184732779565879,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":0.635069102735741,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":7.416167215055955,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.unequal_7_23.greater.0.9.1.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/24/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/24"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":9.176351829374857,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.16390038371211213,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":0.8620630896776265,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"variance","value":1.5293919715624762,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.unequal_7_23.less.0.99.9.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/25/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/25"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":1.0195946477083175,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.015141402772808787,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":10.522249257972181,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.heavy_t3_30_25.two-sided.0.95.4.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/26/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/26"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"variance","value":2.022557703618924,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"statistic","value":14.663543351237198,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.025070015633091282,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":1.2828355444905069,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":3.6551325075646464,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.heavy_t3_30_25.greater.0.9.1.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/27/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/27"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":58.65417340494879,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.0009054574595553515,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":1.5005876243472038,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"variance","value":2.022557703618924,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.heavy_t3_30_25.less.0.99.9.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/28/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/28"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":6.517130378327644,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.000003977624713954653,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":4.114218797607641,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.small_5_6.two-sided.0.95.4.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/29/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/29"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"variance","value":0.5800289904026998,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.06948628657294882,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":0.2082075070870453,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":4.789486132732234,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.small_5_6.greater.0.9.1.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/30/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/30"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":2.3201159616107994,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.6771090664204965,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":0.2982368731283148,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"variance","value":0.5800289904026998,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.small_5_6.less.0.99.9.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/31/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/31"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":0.2577906624011999,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.0076265289447550256,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":7.80895970621776,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.skewed_40_40.two-sided.0.95.4.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/32/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/32"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"variance","value":5.030061505460504,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"statistic","value":49.04309967823991,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.2601275783525151,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":3.3752958893791885,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":8.293299529027914,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.skewed_40_40.greater.0.9.1.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/33/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/33"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":196.17239871295965,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":7.818635693132485e-23,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.0","value":3.8723507193787707,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"variance","value":5.030061505460504,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"one.skewed_40_40.less.0.99.9.0","method":"oneVariance","data":{"storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/34/args"},"reference":{"kind":"SciPy","tool":"SciPy, NumPy","version":"SciPy 1.18.1, NumPy 2.5.3","call":"SciPy 1.18.1, NumPy 2.5.3","storedIn":"engine/basictests/test/reference_variances.json","at":"/cases/34"},"test":{"file":"engine/basictests/test/variances.test.mjs","line":17},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":21.79693319032885,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"p","value":0.011799601203410356,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"ci.1","value":9.155740956434041,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]}
+ ]}

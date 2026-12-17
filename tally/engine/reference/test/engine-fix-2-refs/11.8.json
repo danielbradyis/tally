@@ -1,0 +1,3879 @@
+{
+  "format": "tally-reference-cases/1",
+  "statistic": {
+    "id": "11.8",
+    "name": "DeltaDeltaCq, Pfaffl"
+  },
+  "cases": [
+    {
+      "id": "H11.8.livak.basic",
+      "method": "2^-ddCq (Livak and Schmittgen 2001): efficiencies omitted, one reference gene, Welch t on log2 NRQ",
+      "data": {
+        "wells": [
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.1
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.35
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 23.9
+          },
+          {
+            "sample": "c4",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.35
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.2
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.05
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.3
+          },
+          {
+            "sample": "c4",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.2
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22.05
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 21.8
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22.4
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22.05
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.25
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.15
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.1
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control"
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'control', method = 'delta_delta_ct')$relative_expression; stats::t.test(log2NRQ[group == 'treated'], log2NRQ[group == 'control'], var.equal = FALSE, conf.level = 0.95)"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 4.17709512970966,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 4.1053351355617,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 0.0647040577400861,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 3.55923840155337e-06,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "log2FoldChange",
+          "value": 2.0625,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldChange",
+          "value": 4.17709512970966,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiLow",
+          "value": 2.92419151509254,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiHigh",
+          "value": 5.96681976286084,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "t",
+          "value": 9.81980506061964,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 5.9748068525361,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.210034719352143,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "p",
+          "value": 6.5915844308404e-05,
+          "tolerance": {
+            "rel": 1e-07,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.1
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.35
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 23.9
+              },
+              {
+                "sample": "c4",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.35
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.2
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.05
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.3
+              },
+              {
+                "sample": "c4",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.2
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22.05
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 21.8
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22.4
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22.05
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.25
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.15
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.1
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control"
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.7.relative",
+          "lastSampleNrq": "samples.7.nrq",
+          "lastSampleNormalisationFactor": "samples.7.normalisationFactor",
+          "log2FoldChange": "comparison.log2FoldChange",
+          "foldChange": "comparison.foldChange",
+          "foldCiLow": "comparison.foldCi.0",
+          "foldCiHigh": "comparison.foldCi.1",
+          "t": "comparison.t",
+          "df": "comparison.df",
+          "se": "comparison.se",
+          "p": "comparison.p"
+        }
+      },
+      "note": "Tally should also warn efficiency_assumed_2 and one_reference_gene."
+    },
+    {
+      "id": "H11.8.livak.techwells",
+      "method": "2^-ddCq with technical wells averaged on the Cq scale first; n is biological samples",
+      "data": {
+        "wells": [
+          {
+            "sample": "a1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 25.12
+          },
+          {
+            "sample": "a1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 25.31
+          },
+          {
+            "sample": "a1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 25.2
+          },
+          {
+            "sample": "a1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 17.95
+          },
+          {
+            "sample": " a1 ",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.02
+          },
+          {
+            "sample": "a1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.08
+          },
+          {
+            "sample": "a1",
+            "group": "control",
+            "gene": "ACTB",
+            "cq": 15.2
+          },
+          {
+            "sample": "a2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.8
+          },
+          {
+            "sample": "a2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.95
+          },
+          {
+            "sample": "a2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": "Undetermined"
+          },
+          {
+            "sample": "a2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 17.6
+          },
+          {
+            "sample": "a2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 17.71
+          },
+          {
+            "sample": "a3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 25.6
+          },
+          {
+            "sample": "a3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 25.44
+          },
+          {
+            "sample": "a3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 25.52
+          },
+          {
+            "sample": "a3",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.2
+          },
+          {
+            "sample": "a3",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.31
+          },
+          {
+            "sample": "a3",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.25
+          },
+          {
+            "sample": "b1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23.1
+          },
+          {
+            "sample": "b1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23.22
+          },
+          {
+            "sample": "b1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23.05
+          },
+          {
+            "sample": "b1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.01
+          },
+          {
+            "sample": "b1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 17.9
+          },
+          {
+            "sample": "b1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 17.97
+          },
+          {
+            "sample": "b2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22.7
+          },
+          {
+            "sample": "b2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22.81
+          },
+          {
+            "sample": "b2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22.66
+          },
+          {
+            "sample": "b2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 17.75
+          },
+          {
+            "sample": "b2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 17.8
+          },
+          {
+            "sample": "b2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 17.69
+          },
+          {
+            "sample": "b3",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": "24.1"
+          },
+          {
+            "sample": "b3",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23.95
+          },
+          {
+            "sample": "b3",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 24.02
+          },
+          {
+            "sample": "b3",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.4
+          },
+          {
+            "sample": "b3",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.35
+          },
+          {
+            "sample": "b3",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.44
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control",
+        "efficiencies": {
+          "GOI": 2,
+          "REF": 2
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'control', method = 'delta_delta_ct')$relative_expression; stats::t.test(log2NRQ[group == 'treated'], log2NRQ[group == 'control'], var.equal = FALSE, conf.level = 0.95)"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 3.92069960772648,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 3.0314331330208,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 0.0202397226858117,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 2.89768727156753e-06,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "log2FoldChange",
+          "value": 1.97111111111111,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldChange",
+          "value": 3.92069960772648,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiLow",
+          "value": 2.22468446591204,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiHigh",
+          "value": 6.90969243034859,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "t",
+          "value": 10.1391294934679,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 2.04919727758115,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.194406345473839,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "p",
+          "value": 0.00883113016082853,
+          "tolerance": {
+            "rel": 1e-07,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "a1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 25.12
+              },
+              {
+                "sample": "a1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 25.31
+              },
+              {
+                "sample": "a1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 25.2
+              },
+              {
+                "sample": "a1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 17.95
+              },
+              {
+                "sample": " a1 ",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.02
+              },
+              {
+                "sample": "a1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.08
+              },
+              {
+                "sample": "a1",
+                "group": "control",
+                "gene": "ACTB",
+                "cq": 15.2
+              },
+              {
+                "sample": "a2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.8
+              },
+              {
+                "sample": "a2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.95
+              },
+              {
+                "sample": "a2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": "Undetermined"
+              },
+              {
+                "sample": "a2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 17.6
+              },
+              {
+                "sample": "a2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 17.71
+              },
+              {
+                "sample": "a3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 25.6
+              },
+              {
+                "sample": "a3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 25.44
+              },
+              {
+                "sample": "a3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 25.52
+              },
+              {
+                "sample": "a3",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.2
+              },
+              {
+                "sample": "a3",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.31
+              },
+              {
+                "sample": "a3",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.25
+              },
+              {
+                "sample": "b1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23.1
+              },
+              {
+                "sample": "b1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23.22
+              },
+              {
+                "sample": "b1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23.05
+              },
+              {
+                "sample": "b1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.01
+              },
+              {
+                "sample": "b1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 17.9
+              },
+              {
+                "sample": "b1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 17.97
+              },
+              {
+                "sample": "b2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22.7
+              },
+              {
+                "sample": "b2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22.81
+              },
+              {
+                "sample": "b2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22.66
+              },
+              {
+                "sample": "b2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 17.75
+              },
+              {
+                "sample": "b2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 17.8
+              },
+              {
+                "sample": "b2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 17.69
+              },
+              {
+                "sample": "b3",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": "24.1"
+              },
+              {
+                "sample": "b3",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23.95
+              },
+              {
+                "sample": "b3",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 24.02
+              },
+              {
+                "sample": "b3",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.4
+              },
+              {
+                "sample": "b3",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.35
+              },
+              {
+                "sample": "b3",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.44
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control",
+            "efficiencies": {
+              "GOI": 2,
+              "REF": 2
+            }
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.5.relative",
+          "lastSampleNrq": "samples.5.nrq",
+          "lastSampleNormalisationFactor": "samples.5.normalisationFactor",
+          "log2FoldChange": "comparison.log2FoldChange",
+          "foldChange": "comparison.foldChange",
+          "foldCiLow": "comparison.foldCi.0",
+          "foldCiHigh": "comparison.foldCi.1",
+          "t": "comparison.t",
+          "df": "comparison.df",
+          "se": "comparison.se",
+          "p": "comparison.p"
+        }
+      },
+      "note": "df must come from 6 samples, not from the wells. Tally should report undetermined = 1 and otherGeneWells = 1, read the text Cq '24.1' as a number and treat ' a1 ' as sample a1."
+    },
+    {
+      "id": "H11.8.pfaffl.oneRef",
+      "method": "Pfaffl (2001) ratio: one reference gene, measured efficiencies, Welch t on log2 NRQ",
+      "data": {
+        "wells": [
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 26.4
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 26.15
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 26.72
+          },
+          {
+            "sample": "c4",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 26.31
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 19.8
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 19.65
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "REF",
+            "cq": 20.02
+          },
+          {
+            "sample": "c4",
+            "group": "control",
+            "gene": "REF",
+            "cq": 19.77
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 28.05
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 28.4
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 27.86
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 28.33
+          },
+          {
+            "sample": "t5",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 28.1
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 19.9
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 20.11
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 19.7
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 19.95
+          },
+          {
+            "sample": "t5",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 19.85
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control",
+        "efficiencies": {
+          "GOI": 1.87,
+          "REF": 2.02
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'control', method = 'delta_delta_ct')$relative_expression; stats::t.test(log2NRQ[group == 'treated'], log2NRQ[group == 'control'], var.equal = FALSE, conf.level = 0.95)"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 0.356085254360792,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 0.353772536663646,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 0.0264530370279103,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 8.68510986346921e-07,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "log2FoldChange",
+          "value": -1.48970540055405,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldChange",
+          "value": 0.356085254360793,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiLow",
+          "value": 0.329910163939252,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiHigh",
+          "value": 0.384337077885658,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "t",
+          "value": -31.9840756892506,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 6.99573466750812,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.0465764718364118,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "p",
+          "value": 7.61814927276516e-09,
+          "tolerance": {
+            "rel": 1e-07,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 26.4
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 26.15
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 26.72
+              },
+              {
+                "sample": "c4",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 26.31
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 19.8
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 19.65
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "REF",
+                "cq": 20.02
+              },
+              {
+                "sample": "c4",
+                "group": "control",
+                "gene": "REF",
+                "cq": 19.77
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 28.05
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 28.4
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 27.86
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 28.33
+              },
+              {
+                "sample": "t5",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 28.1
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 19.9
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 20.11
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 19.7
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 19.95
+              },
+              {
+                "sample": "t5",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 19.85
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control",
+            "efficiencies": {
+              "GOI": 1.87,
+              "REF": 2.02
+            }
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.8.relative",
+          "lastSampleNrq": "samples.8.nrq",
+          "lastSampleNormalisationFactor": "samples.8.normalisationFactor",
+          "log2FoldChange": "comparison.log2FoldChange",
+          "foldChange": "comparison.foldChange",
+          "foldCiLow": "comparison.foldCi.0",
+          "foldCiHigh": "comparison.foldCi.1",
+          "t": "comparison.t",
+          "df": "comparison.df",
+          "se": "comparison.se",
+          "p": "comparison.p"
+        }
+      },
+      "note": "Also asserted in R against Pfaffl's ratio of group means. Tally should warn efficiency_outside_90_110 for GOI and one_reference_gene."
+    },
+    {
+      "id": "H11.8.pfaffl.threeRefs",
+      "method": "efficiency-corrected ratio with the geometric mean of three reference genes (Vandesompele 2002; Hellemans 2007)",
+      "data": {
+        "wells": [
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 27.2
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 27.5
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 26.9
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF1",
+            "cq": 20.1
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF1",
+            "cq": 20.4
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "REF1",
+            "cq": 19.9
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF2",
+            "cq": 23.3
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF2",
+            "cq": 23.5
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "REF2",
+            "cq": 23
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF3",
+            "cq": 16.8
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF3",
+            "cq": 17.1
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "REF3",
+            "cq": 16.6
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 25.1
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 25.6
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 24.9
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 25.3
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF1",
+            "cq": 20.2
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF1",
+            "cq": 20.5
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "REF1",
+            "cq": 20
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "REF1",
+            "cq": 20.3
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF2",
+            "cq": 23.4
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF2",
+            "cq": 23.6
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "REF2",
+            "cq": 23.1
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "REF2",
+            "cq": 23.2
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF3",
+            "cq": 16.9
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF3",
+            "cq": 17
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "REF3",
+            "cq": 16.7
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "REF3",
+            "cq": 17.2
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF1",
+          "REF2",
+          "REF3"
+        ],
+        "control": "control",
+        "efficiencies": {
+          "GOI": 1.95,
+          "REF1": 2,
+          "REF2": 1.91,
+          "REF3": 2.08
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'control', method = 'delta_delta_ct')$relative_expression; stats::t.test(log2NRQ[group == 'treated'], log2NRQ[group == 'control'], var.equal = FALSE, conf.level = 0.95)"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 4.00275258701724,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 3.98491325449753,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 0.049657150776446,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 9.25001709805336e-07,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "log2FoldChange",
+          "value": 2.00099244447528,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldChange",
+          "value": 4.00275258701724,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiLow",
+          "value": 3.5061876451394,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiHigh",
+          "value": 4.56964369693232,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "t",
+          "value": 29.6787516616991,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 3.80254561530084,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.0674217186519198,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "p",
+          "value": 1.21492619664878e-05,
+          "tolerance": {
+            "rel": 1e-07,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 27.2
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 27.5
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 26.9
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF1",
+                "cq": 20.1
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF1",
+                "cq": 20.4
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "REF1",
+                "cq": 19.9
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF2",
+                "cq": 23.3
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF2",
+                "cq": 23.5
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "REF2",
+                "cq": 23
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF3",
+                "cq": 16.8
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF3",
+                "cq": 17.1
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "REF3",
+                "cq": 16.6
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 25.1
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 25.6
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 24.9
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 25.3
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF1",
+                "cq": 20.2
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF1",
+                "cq": 20.5
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "REF1",
+                "cq": 20
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "REF1",
+                "cq": 20.3
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF2",
+                "cq": 23.4
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF2",
+                "cq": 23.6
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "REF2",
+                "cq": 23.1
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "REF2",
+                "cq": 23.2
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF3",
+                "cq": 16.9
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF3",
+                "cq": 17
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "REF3",
+                "cq": 16.7
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "REF3",
+                "cq": 17.2
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF1",
+              "REF2",
+              "REF3"
+            ],
+            "control": "control",
+            "efficiencies": {
+              "GOI": 1.95,
+              "REF1": 2,
+              "REF2": 1.91,
+              "REF3": 2.08
+            }
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.6.relative",
+          "lastSampleNrq": "samples.6.nrq",
+          "lastSampleNormalisationFactor": "samples.6.normalisationFactor",
+          "log2FoldChange": "comparison.log2FoldChange",
+          "foldChange": "comparison.foldChange",
+          "foldCiLow": "comparison.foldCi.0",
+          "foldCiHigh": "comparison.foldCi.1",
+          "t": "comparison.t",
+          "df": "comparison.df",
+          "se": "comparison.se",
+          "p": "comparison.p"
+        }
+      },
+      "note": "pcr is given the row mean of the scaled reference Cq, which is the geometric mean of the reference quantities."
+    },
+    {
+      "id": "H11.8.n2",
+      "method": "2^-ddCq with two biological samples in each group",
+      "data": {
+        "wells": [
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 23.9
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.6
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 17.2
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 17.5
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 21.7
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22.1
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 17.4
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 17.3
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control",
+        "efficiencies": {
+          "GOI": 2,
+          "REF": 2
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'control', method = 'delta_delta_ct')$relative_expression; stats::t.test(log2NRQ[group == 'treated'], log2NRQ[group == 'control'], var.equal = FALSE, conf.level = 0.95)"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 5.09824250927705,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 4.28709385014517,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 0.0358968235936573,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 6.19699399075497e-06,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "log2FoldChange",
+          "value": 2.35,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldChange",
+          "value": 5.09824250927705,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiLow",
+          "value": 1.87497858550108,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiHigh",
+          "value": 13.862599223475,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "t",
+          "value": 7.34016680876447,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 1.90805902383655,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.320156211871643,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "p",
+          "value": 0.0205091324248439,
+          "tolerance": {
+            "rel": 1e-07,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 23.9
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.6
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 17.2
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 17.5
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 21.7
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22.1
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 17.4
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 17.3
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control",
+            "efficiencies": {
+              "GOI": 2,
+              "REF": 2
+            }
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.3.relative",
+          "lastSampleNrq": "samples.3.nrq",
+          "lastSampleNormalisationFactor": "samples.3.normalisationFactor",
+          "log2FoldChange": "comparison.log2FoldChange",
+          "foldChange": "comparison.foldChange",
+          "foldCiLow": "comparison.foldCi.0",
+          "foldCiHigh": "comparison.foldCi.1",
+          "t": "comparison.t",
+          "df": "comparison.df",
+          "se": "comparison.se",
+          "p": "comparison.p"
+        }
+      },
+      "note": "Tally should warn fewer_than_3_biological_samples_in_a_group."
+    },
+    {
+      "id": "H11.8.n1",
+      "method": "2^-ddCq with one biological sample in each group: a ratio, no test",
+      "data": {
+        "wells": [
+          {
+            "sample": "k1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.2
+          },
+          {
+            "sample": "k1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.3
+          },
+          {
+            "sample": "k1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.4
+          },
+          {
+            "sample": "k1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18
+          },
+          {
+            "sample": "k1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "k1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.2
+          },
+          {
+            "sample": "k2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22
+          },
+          {
+            "sample": "k2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22.2
+          },
+          {
+            "sample": "k2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 22.1
+          },
+          {
+            "sample": "k2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "k2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18
+          },
+          {
+            "sample": "k2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.2
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control",
+        "efficiencies": {
+          "GOI": 2,
+          "REF": 2
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'control', method = 'delta_delta_ct')$relative_expression"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 4.59479341998814,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 4.59479341998814,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 0.0625,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 3.55923840155337e-06,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "k1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.2
+              },
+              {
+                "sample": "k1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.3
+              },
+              {
+                "sample": "k1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.4
+              },
+              {
+                "sample": "k1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18
+              },
+              {
+                "sample": "k1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "k1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.2
+              },
+              {
+                "sample": "k2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22
+              },
+              {
+                "sample": "k2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22.2
+              },
+              {
+                "sample": "k2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 22.1
+              },
+              {
+                "sample": "k2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "k2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18
+              },
+              {
+                "sample": "k2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.2
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control",
+            "efficiencies": {
+              "GOI": 2,
+              "REF": 2
+            }
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.1.relative",
+          "lastSampleNrq": "samples.1.nrq",
+          "lastSampleNormalisationFactor": "samples.1.normalisationFactor"
+        }
+      },
+      "note": "Expected outcome in Tally: ok true, comparison.ok false with reason fewer_than_2_biological_samples_in_a_group, warning technical_wells_are_not_n. Only the ratio is a number. R: stats::t.test stopped with \"not enough 'x' observations\"; no test value is recorded."
+    },
+    {
+      "id": "H11.8.zeroSpread",
+      "method": "2^-ddCq with identical samples in each group: a ratio, no test",
+      "data": {
+        "wells": [
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 25
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 25
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 25
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control",
+        "efficiencies": {
+          "GOI": 2,
+          "REF": 2
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'control', method = 'delta_delta_ct')$relative_expression"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 4,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 4,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 0.03125,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 3.814697265625e-06,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 25
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 25
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 25
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control",
+            "efficiencies": {
+              "GOI": 2,
+              "REF": 2
+            }
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.5.relative",
+          "lastSampleNrq": "samples.5.nrq",
+          "lastSampleNormalisationFactor": "samples.5.normalisationFactor"
+        }
+      },
+      "note": "Expected outcome in Tally: comparison.ok false (the reason comes from the Welch routine in results.mjs); no t of Infinity or NaN. R: stats::t.test stopped with \"data are essentially constant\"; no test value is recorded."
+    },
+    {
+      "id": "H11.8.floatNoise",
+      "method": "2^-ddCq where samples of a group differ only in the last binary places",
+      "data": {
+        "wells": [
+          {
+            "sample": "f1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.3
+          },
+          {
+            "sample": "f2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.3
+          },
+          {
+            "sample": "f3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.3
+          },
+          {
+            "sample": "f4",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.3
+          },
+          {
+            "sample": "f1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "f2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "f3",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "f4",
+            "group": "control",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "f5",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23.3
+          },
+          {
+            "sample": "f6",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23.3
+          },
+          {
+            "sample": "f7",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23.3
+          },
+          {
+            "sample": "f8",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 23.3
+          },
+          {
+            "sample": "f5",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "f6",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "f7",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.1
+          },
+          {
+            "sample": "f8",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 18.1
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control",
+        "efficiencies": {
+          "GOI": 2,
+          "REF": 2
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'control', method = 'delta_delta_ct')$relative_expression"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 2,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 2,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 0.0272047051030038,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 3.55923840155335e-06,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "f1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.3
+              },
+              {
+                "sample": "f2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.3
+              },
+              {
+                "sample": "f3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.3
+              },
+              {
+                "sample": "f4",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.3
+              },
+              {
+                "sample": "f1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "f2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "f3",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "f4",
+                "group": "control",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "f5",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23.3
+              },
+              {
+                "sample": "f6",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23.3
+              },
+              {
+                "sample": "f7",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23.3
+              },
+              {
+                "sample": "f8",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 23.3
+              },
+              {
+                "sample": "f5",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "f6",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "f7",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.1
+              },
+              {
+                "sample": "f8",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 18.1
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control",
+            "efficiencies": {
+              "GOI": 2,
+              "REF": 2
+            }
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.7.relative",
+          "lastSampleNrq": "samples.7.nrq",
+          "lastSampleNormalisationFactor": "samples.7.normalisationFactor"
+        }
+      },
+      "note": "Expected outcome in Tally: the ratio as given; the comparison should be refused, or at least must not report a t statistic made of rounding noise. R: stats::t.test stopped with \"data are essentially constant\"; no test value is recorded."
+    },
+    {
+      "id": "H11.8.bounds.lateCq",
+      "method": "efficiency-corrected ratio with E at the allowed bounds 3 and 1.5 and Cq above 35",
+      "data": {
+        "wells": [
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 39.2
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 39.6
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 38.9
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 8.4
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 8.7
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "REF",
+            "cq": 8.2
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 36.4
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 36.9
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 36.1
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 8.5
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 8.3
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 8.6
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control",
+        "efficiencies": {
+          "GOI": 3,
+          "REF": 1.5
+        }
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'control', method = 'delta_delta_ct')$relative_expression; stats::t.test(log2NRQ[group == 'treated'], log2NRQ[group == 'control'], var.equal = FALSE, conf.level = 0.95)"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 21.1789868170631,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 33.4447900978676,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 1.95122581219869e-16,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 0.0305925143287422,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "log2FoldChange",
+          "value": 4.40456166868591,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldChange",
+          "value": 21.1789868170631,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiLow",
+          "value": 7.49776104323807,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiHigh",
+          "value": 59.8244569292939,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "t",
+          "value": 9.11606192157852,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 3.14581475114303,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.48316495725637,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "p",
+          "value": 0.00230212002062721,
+          "tolerance": {
+            "rel": 1e-07,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 39.2
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 39.6
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 38.9
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 8.4
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 8.7
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "REF",
+                "cq": 8.2
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 36.4
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 36.9
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 36.1
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 8.5
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 8.3
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 8.6
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control",
+            "efficiencies": {
+              "GOI": 3,
+              "REF": 1.5
+            }
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.5.relative",
+          "lastSampleNrq": "samples.5.nrq",
+          "lastSampleNormalisationFactor": "samples.5.normalisationFactor",
+          "log2FoldChange": "comparison.log2FoldChange",
+          "foldChange": "comparison.foldChange",
+          "foldCiLow": "comparison.foldCi.0",
+          "foldCiHigh": "comparison.foldCi.1",
+          "t": "comparison.t",
+          "df": "comparison.df",
+          "se": "comparison.se",
+          "p": "comparison.p"
+        }
+      },
+      "note": "The bounds are inclusive, so no refusal. Tally should warn cq_above_35 (count 6) and efficiency_outside_90_110 for both genes. lastSampleNrq is tiny: relative tolerance only."
+    },
+    {
+      "id": "H11.8.paired",
+      "method": "efficiency-corrected ratio, paired: t on within-sample differences of log2 NRQ",
+      "data": {
+        "wells": [
+          {
+            "sample": "p1",
+            "group": "before",
+            "gene": "GOI",
+            "cq": 25.3
+          },
+          {
+            "sample": "p2",
+            "group": "before",
+            "gene": "GOI",
+            "cq": 26.1
+          },
+          {
+            "sample": "p3",
+            "group": "before",
+            "gene": "GOI",
+            "cq": 24.8
+          },
+          {
+            "sample": "p4",
+            "group": "before",
+            "gene": "GOI",
+            "cq": 25.7
+          },
+          {
+            "sample": "p5",
+            "group": "before",
+            "gene": "GOI",
+            "cq": 25
+          },
+          {
+            "sample": "p1",
+            "group": "before",
+            "gene": "REF",
+            "cq": 18.9
+          },
+          {
+            "sample": "p2",
+            "group": "before",
+            "gene": "REF",
+            "cq": 19.6
+          },
+          {
+            "sample": "p3",
+            "group": "before",
+            "gene": "REF",
+            "cq": 18.4
+          },
+          {
+            "sample": "p4",
+            "group": "before",
+            "gene": "REF",
+            "cq": 19.2
+          },
+          {
+            "sample": "p5",
+            "group": "before",
+            "gene": "REF",
+            "cq": 18.8
+          },
+          {
+            "sample": "p1",
+            "group": "after",
+            "gene": "GOI",
+            "cq": 24.1
+          },
+          {
+            "sample": "p2",
+            "group": "after",
+            "gene": "GOI",
+            "cq": 25.2
+          },
+          {
+            "sample": "p3",
+            "group": "after",
+            "gene": "GOI",
+            "cq": 23.9
+          },
+          {
+            "sample": "p4",
+            "group": "after",
+            "gene": "GOI",
+            "cq": 24.3
+          },
+          {
+            "sample": "p1",
+            "group": "after",
+            "gene": "REF",
+            "cq": 19
+          },
+          {
+            "sample": "p2",
+            "group": "after",
+            "gene": "REF",
+            "cq": 19.5
+          },
+          {
+            "sample": "p3",
+            "group": "after",
+            "gene": "REF",
+            "cq": 18.5
+          },
+          {
+            "sample": "p4",
+            "group": "after",
+            "gene": "REF",
+            "cq": 19.1
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "before",
+        "efficiencies": {
+          "GOI": 1.94,
+          "REF": 1.99
+        },
+        "paired": true
+      },
+      "reference": {
+        "kind": "R",
+        "tool": "R, stats, pcr",
+        "version": "R version 4.3.3 (2024-02-29); pcr 1.2.2; jsonlite 2.0.0",
+        "call": "pcr::pcr_analyze(data.frame(target = meanCq_target * log2(E_target), ref = rowMeans(meanCq_ref * log2(E_ref))), group_var = group, reference_gene = 'ref', reference_group = 'before', method = 'delta_delta_ct')$relative_expression; stats::t.test(log2NRQ[group == 'after'], log2NRQ[group == 'before'], paired = TRUE, conf.level = 0.95)"
+      },
+      "expected": [
+        {
+          "name": "groupFoldChange",
+          "value": 2.07291695091767,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleRelative",
+          "value": 2.29393450164105,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "lastSampleNrq",
+          "value": 0.0518217079109366,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "lastSampleNormalisationFactor",
+          "value": 1.95842182602576e-06,
+          "tolerance": {
+            "rel": 1e-09
+          }
+        },
+        {
+          "name": "log2FoldChange",
+          "value": 1.05166231765364,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldChange",
+          "value": 2.07291695091767,
+          "tolerance": {
+            "rel": 1e-09,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiLow",
+          "value": 1.59922647524418,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "foldCiHigh",
+          "value": 2.68691442514153,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "t",
+          "value": 8.94193335854635,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "df",
+          "value": 3,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "se",
+          "value": 0.117610171702801,
+          "tolerance": {
+            "rel": 1e-08,
+            "abs": 1e-12
+          }
+        },
+        {
+          "name": "p",
+          "value": 0.00295094192092911,
+          "tolerance": {
+            "rel": 1e-07,
+            "abs": 1e-12
+          }
+        }
+      ],
+      "test": {
+        "file": "engine/reference/test/cases-by-hand.test.mjs"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "p1",
+                "group": "before",
+                "gene": "GOI",
+                "cq": 25.3
+              },
+              {
+                "sample": "p2",
+                "group": "before",
+                "gene": "GOI",
+                "cq": 26.1
+              },
+              {
+                "sample": "p3",
+                "group": "before",
+                "gene": "GOI",
+                "cq": 24.8
+              },
+              {
+                "sample": "p4",
+                "group": "before",
+                "gene": "GOI",
+                "cq": 25.7
+              },
+              {
+                "sample": "p5",
+                "group": "before",
+                "gene": "GOI",
+                "cq": 25
+              },
+              {
+                "sample": "p1",
+                "group": "before",
+                "gene": "REF",
+                "cq": 18.9
+              },
+              {
+                "sample": "p2",
+                "group": "before",
+                "gene": "REF",
+                "cq": 19.6
+              },
+              {
+                "sample": "p3",
+                "group": "before",
+                "gene": "REF",
+                "cq": 18.4
+              },
+              {
+                "sample": "p4",
+                "group": "before",
+                "gene": "REF",
+                "cq": 19.2
+              },
+              {
+                "sample": "p5",
+                "group": "before",
+                "gene": "REF",
+                "cq": 18.8
+              },
+              {
+                "sample": "p1",
+                "group": "after",
+                "gene": "GOI",
+                "cq": 24.1
+              },
+              {
+                "sample": "p2",
+                "group": "after",
+                "gene": "GOI",
+                "cq": 25.2
+              },
+              {
+                "sample": "p3",
+                "group": "after",
+                "gene": "GOI",
+                "cq": 23.9
+              },
+              {
+                "sample": "p4",
+                "group": "after",
+                "gene": "GOI",
+                "cq": 24.3
+              },
+              {
+                "sample": "p1",
+                "group": "after",
+                "gene": "REF",
+                "cq": 19
+              },
+              {
+                "sample": "p2",
+                "group": "after",
+                "gene": "REF",
+                "cq": 19.5
+              },
+              {
+                "sample": "p3",
+                "group": "after",
+                "gene": "REF",
+                "cq": 18.5
+              },
+              {
+                "sample": "p4",
+                "group": "after",
+                "gene": "REF",
+                "cq": 19.1
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "before",
+            "efficiencies": {
+              "GOI": 1.94,
+              "REF": 1.99
+            },
+            "paired": true
+          }
+        ],
+        "read": {
+          "groupFoldChange": "groups.1.geometricMeanRelative",
+          "lastSampleRelative": "samples.7.relative",
+          "lastSampleNrq": "samples.7.nrq",
+          "lastSampleNormalisationFactor": "samples.7.normalisationFactor",
+          "log2FoldChange": "comparison.log2FoldChange",
+          "foldChange": "comparison.foldChange",
+          "foldCiLow": "comparison.foldCi.0",
+          "foldCiHigh": "comparison.foldCi.1",
+          "t": "comparison.t",
+          "df": "comparison.df",
+          "se": "comparison.se",
+          "p": "comparison.p"
+        }
+      },
+      "note": "p5 has no 'after' and is left out: Tally should warn sample_without_pair_left_out and report 4 pairs."
+    }
+  ],
+  "refusals": [
+    {
+      "id": "H11.8.refuse.percentTyped",
+      "method": "efficiency typed as a per cent",
+      "data": {
+        "wells": [
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 26.4
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 26.15
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 26.72
+          },
+          {
+            "sample": "c4",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 26.31
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 19.8
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 19.65
+          },
+          {
+            "sample": "c3",
+            "group": "control",
+            "gene": "REF",
+            "cq": 20.02
+          },
+          {
+            "sample": "c4",
+            "group": "control",
+            "gene": "REF",
+            "cq": 19.77
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 28.05
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 28.4
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 27.86
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 28.33
+          },
+          {
+            "sample": "t5",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 28.1
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 19.9
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 20.11
+          },
+          {
+            "sample": "t3",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 19.7
+          },
+          {
+            "sample": "t4",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 19.95
+          },
+          {
+            "sample": "t5",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 19.85
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control",
+        "efficiencies": {
+          "GOI": 95,
+          "REF": 98
+        }
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 26.4
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 26.15
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 26.72
+              },
+              {
+                "sample": "c4",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 26.31
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 19.8
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 19.65
+              },
+              {
+                "sample": "c3",
+                "group": "control",
+                "gene": "REF",
+                "cq": 20.02
+              },
+              {
+                "sample": "c4",
+                "group": "control",
+                "gene": "REF",
+                "cq": 19.77
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 28.05
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 28.4
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 27.86
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 28.33
+              },
+              {
+                "sample": "t5",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 28.1
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 19.9
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 20.11
+              },
+              {
+                "sample": "t3",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 19.7
+              },
+              {
+                "sample": "t4",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 19.95
+              },
+              {
+                "sample": "t5",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 19.85
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control",
+            "efficiencies": {
+              "GOI": 95,
+              "REF": 98
+            }
+          }
+        ]
+      },
+      "expectedOutcome": {
+        "ok": false,
+        "reason": "efficiency_not_an_amplification_factor"
+      },
+      "note": "Expected outcome: ok false, detail.gene GOI, detail.given 95, detail.allowed [1.5, 3]. No reference number exists."
+    },
+    {
+      "id": "H11.8.refuse.noTargetCq",
+      "method": "a sample with no determined well of the target gene",
+      "data": {
+        "wells": [
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 23.9
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "GOI",
+            "cq": 24.6
+          },
+          {
+            "sample": "c1",
+            "group": "control",
+            "gene": "REF",
+            "cq": 17.2
+          },
+          {
+            "sample": "c2",
+            "group": "control",
+            "gene": "REF",
+            "cq": 17.5
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": 21.7
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "GOI",
+            "cq": "Undetermined"
+          },
+          {
+            "sample": "t1",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 17.4
+          },
+          {
+            "sample": "t2",
+            "group": "treated",
+            "gene": "REF",
+            "cq": 17.3
+          }
+        ],
+        "target": "GOI",
+        "references": [
+          "REF"
+        ],
+        "control": "control"
+      },
+      "obtain": {
+        "by": "engine-call",
+        "module": "engine/results/qpcr.mjs",
+        "load": true,
+        "fn": "normalise",
+        "args": [
+          {
+            "wells": [
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 23.9
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "GOI",
+                "cq": 24.6
+              },
+              {
+                "sample": "c1",
+                "group": "control",
+                "gene": "REF",
+                "cq": 17.2
+              },
+              {
+                "sample": "c2",
+                "group": "control",
+                "gene": "REF",
+                "cq": 17.5
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": 21.7
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "GOI",
+                "cq": "Undetermined"
+              },
+              {
+                "sample": "t1",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 17.4
+              },
+              {
+                "sample": "t2",
+                "group": "treated",
+                "gene": "REF",
+                "cq": 17.3
+              }
+            ],
+            "target": "GOI",
+            "references": [
+              "REF"
+            ],
+            "control": "control"
+          }
+        ]
+      },
+      "expectedOutcome": {
+        "ok": false,
+        "reason": "sample_without_gene"
+      },
+      "note": "Expected outcome: ok false, detail.sample t2, detail.gene GOI. A quantity below detection has no log; no reference number exists."
+    }
+  ]
+}

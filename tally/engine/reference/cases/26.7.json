@@ -1,0 +1,19 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"26.7","name":"Pilot SD upper limit, safeguard power"},
+ "cases": [
+  {"id":"C26.7.pilotsd.1","method":"pilotSdUpper; One-sided upper confidence limit on a pilot SD (Browne 1995): s sqrt((n - 1) / chi2 quantile(1 - conf, n - 1)). R: qchisq. Worst agreement with R: 2.8e-15 relative.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/11/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy","storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/11"},"test":{"file":"engine/power/test/power.test.mjs","line":327},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"factor80","value":1.2160468477276118,"tolerance":{"rel":1e-8}},
+    {"name":"ucl80","value":14.592562172731341,"tolerance":{"rel":1e-8}},
+    {"name":"factor95","value":1.459689439396242,"tolerance":{"rel":1e-8}},
+    {"name":"ucl95","value":17.516273272754905,"tolerance":{"rel":1e-8}},
+    {"name":"ucl80 (2)","value":14.592562172731341,"tolerance":{"asTested":1e-8}}
+   ]},
+  {"id":"C26.7.safeguard.1","method":"safeguardPower; Safeguard power (Perugini, Gallucci and Costantini 2014): plan with the lower limit of the two-sided 60% confidence interval of the earlier study's d (its 20th centile), not with d itself. The limit comes from the noncentral t: the ncp at which the observed t is the 80th centile, times sqrt(1/n1 + 1/n2). n per group is real-valued (round up). R: MBESS ci.smd where installed, base R uniroot on pt otherwise; pwr.t.test for n (its root search stops at about 1e-5 in n, so the two n fields carry their own tolerance). Worst agreement with R: 1.4e-12 relative on the tight fields; 2.3e-05 absolute (nPerGroupNaive) on the fields with their own tolerance (tol.absByField).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/12/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"own SciPy code (noncentral t interval; Perugini et al. 2014)","storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/12"},"test":{"file":"engine/power/test/power.test.mjs","line":330},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"dSafeguard","value":0.32371513123368795,"tolerance":{"rel":0.000001}},
+    {"name":"ncpLower","value":1.0236771277587666,"tolerance":{"rel":0.000001}},
+    {"name":"nPerGroupSafeguard","value":150.7659813157766,"tolerance":{"abs":0.001}},
+    {"name":"nPerGroupNaive","value":44.58578934112468,"tolerance":{"abs":0.0001}},
+    {"name":"dSafeguard (2)","value":0.32371513123368795,"tolerance":{"asTested":0.000001}}
+   ]}
+ ]}

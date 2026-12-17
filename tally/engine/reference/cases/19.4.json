@@ -1,0 +1,27 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"19.4","name":"AMOVA with phi-statistics"},
+ "cases": [
+  {"id":"19.4.amova.2level","method":"AMOVA, 12 haplotypes x 8 SNPs, three unequal populations (4, 5, 3)","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/22/inputs"},"reference":{"kind":"R","tool":"R, pegas, ade4","version":"pegas 1.4, ade4 1.7.22, R 4.3.3","call":"R pegas 1.4 amova, ade4 1.7.22 amova; own R code (Excoffier et al. 1992)","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/22"},"test":{"file":"engine/results/test/popgen.test.mjs","line":167},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"phi_ST","value":0.168378468608236,"tolerance":{"rel":1e-8}},
+    {"name":"python.phi_ST","value":0.16837846860823633,"tolerance":{"rel":1e-8}}
+   ]},
+  {"id":"19.4.amova.3level","method":"hierarchical AMOVA, 15 haplotypes x 8 SNPs: groups G1 (P1, P2) and G2 (P3, P4); phi_CT, phi_SC, phi_ST","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/23/inputs"},"reference":{"kind":"R","tool":"R, pegas, ade4","version":"pegas 1.4, ade4 1.7.22, R 4.3.3","call":"R pegas 1.4 amova, ade4 1.7.22 amova; own R code (Excoffier et al. 1992)","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/23"},"test":{"file":"engine/results/test/popgen.test.mjs","line":167},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"phi_ST","value":0.252986242977867,"tolerance":{"rel":1e-8}},
+    {"name":"python.phi_ST","value":0.25298624297786687,"tolerance":{"rel":1e-8}},
+    {"name":"phi_CT","value":0.223745517748474,"tolerance":{"rel":1e-8}},
+    {"name":"phi_SC","value":0.0376689937358952,"tolerance":{"rel":1e-8}},
+    {"name":"python.phi_CT","value":0.22374551774847354,"tolerance":{"rel":1e-8}},
+    {"name":"python.phi_SC","value":0.037668993735895204,"tolerance":{"rel":1e-8}},
+    {"name":"ade4_amova.statphi.1.Phi","value":0.037668993735895,"tolerance":{"rel":1e-8}},
+    {"name":"phi_ST (2)","value":0.252986242977867,"tolerance":{"rel":1e-15}},
+    {"name":"python.phi_CT (2)","value":0.22374551774847354,"tolerance":{"rel":1e-10}},
+    {"name":"phi_ST (3)","value":0.252986242977867,"tolerance":{"rel":1e-12}}
+   ]},
+  {"id":"19.4.amova.exact6","method":"20 labelled assignments (the observed and its swap give the same phi_ST).","data":{"storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/24/inputs"},"reference":{"kind":"R","tool":"R, pegas, ade4","version":"pegas 1.4, ade4 1.7.22, R 4.3.3","call":"R pegas 1.4 amova, ade4 1.7.22 amova; own R code (Excoffier et al. 1992)","storedIn":"docs/jobs/batch6/refs-batch6.json","at":"/cases/24"},"test":{"file":"engine/results/test/popgen.test.mjs","line":167},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"phi_ST","value":0.72093023255814,"tolerance":{"rel":1e-8}},
+    {"name":"python.phi_ST","value":0.7209302325581396,"tolerance":{"rel":1e-8}},
+    {"name":"ade4_amova.statphi.0.Phi","value":0.720930232558139,"tolerance":{"rel":1e-8}}
+   ]}
+ ]}

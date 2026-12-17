@@ -1,0 +1,26 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.3","name":"Paired t"},
+ "cases": [
+  {"id":"paired: pairedt against SciPy: t, df, P, interval, d_z with its noncentral-t interval, Shapiro-Wilk","method":"pairedt against SciPy: t, df, P, interval, d_z with its noncentral-t interval, Shapiro-Wilk","data":{"storedIn":"engine/results/test/paired.test.mjs","at":"test \"pairedt against SciPy: t, df, P, interval, d_z with its noncentral-t interval, Shapiro-Wilk\""},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"except the stored cases of docs/research/2026-11-16 R reference values/refs-2.json, read at run time). REF below is the output of the script at the end. (comment at line 2)","storedIn":"engine/results/test/paired.test.mjs","at":"line 4"},"test":{"file":"engine/results/test/paired.test.mjs","line":21},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"value at line 4","value":0.6799999999999999,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"value at line 4 (2)","value":5.30990790421261,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"value at line 4 (3)","value":0.00048743414894797474,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"value at line 4 (4)","value":1.5345241730393577,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"value at line 4 (5)","value":0.9395966146362833,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"value at line 4 (6)","value":0.5485335773566095,"tolerance":{"rel":0.000001,"relFloor":1}}
+   ]},
+  {"id":"cases.197","method":"pairedT","data":{"storedIn":"tests/refs.json","at":"/cases/197/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/197"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"t","value":1.8358500802706654,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.08770670275255783,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ci.0","value":-0.13067716991592448,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ci.1","value":1.6837705032492587,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.198","method":"pairedT","data":{"storedIn":"tests/refs.json","at":"/cases/198/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/198"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"t","value":4.808965345264855,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p","value":0.004845236803146654,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ci.0","value":161.30534315984926,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"ci.1","value":531.7946568401505,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

@@ -1,0 +1,115 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: row 31 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: Spearman's rank correlation
+Reason: At least one of the two measures is a score or a count, where the steps may not be equal. Spearman's correlation uses the ranks, so it needs only a steady rise or fall. Both are measured, so neither is put first: the correlation is given, with no line, and it does not say which goes first. Nothing was given on purpose, so whatever the result, it shows how things go together in these participants, not what makes them so: other differences that go with them could be the reason (STROBE, Vandenbroucke and others 2007, PLoS Med 4:e297, item 20).
+Not asked in this tester, and what was used instead:
+- Both taken as measured: nothing is given on purpose, so neither is set by the trialist (the register's question F75 is not asked on this route).
+SEX AND GENDER (what the trialist chose, the wording with its source, and Tally's rules; nothing here is a test)
+- The study needs: sex.
+- Age of those who answer: 16 or 17 and over. The bands are practice read from large studies (sex only below about 11; an optional gender question with "not sure" from about 11 to 15; adult wording from 16 or 17), not a rule: no authority sets a minimum age.
+- Wording chosen for the form: The US National Academies two questions (2022). Sex: "What sex were you assigned at birth, on your original birth certificate?" Female; Male; (Don’t know); (Prefer not to answer). Gender: "What is your current gender? [Mark only one]" Female; Male; Transgender; "[If respondent is AIAN:] Two-Spirit"; "I use a different term: [free text]"; (Don’t know); (Prefer not to answer). The brackets are printed so in the source, which does not say in the pages read what they mean on a form people fill in themselves. Two-Spirit is offered only to American Indian or Alaska Native respondents, in automated collection where race is asked first. Source: NASEM 2022, Measuring Sex, Gender Identity, and Sexual Orientation, Recommendation 4 (Summary and chapter 6) (https://www.nationalacademies.org/read/26424/chapter/2; checked word for word on 11 November 2026). Who objects: The Sullivan review calls "sex assigned at birth" inaccurate, and since 2025 US federal agency forms that require sex "shall not request gender identity" (Executive Order 14168). Sources change: compare again with the source on the day the form is printed.
+- Tally takes no side between the wordings. Sex and gender are never one combined question; the definition is printed beside the question; a gender or trans question is voluntary.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy participants take part.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Spearman's rank correlation; two-sided.
+Assumptions of the test: Independent pairs; only the order of each measure is used (p by the t approximation, as SciPy).
+1. n: 40
+2. Spearman's rho: 0.234074
+3. p: 0.146015
+
+POWER AND PRECISION BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3. Generator: Tally stats.js rng, sfc32-v2. Monte Carlo standard error at most 1.6 percentage points on a share. Each made-up study is drawn by the generator of the dataset and goes through the same analysis as the results above.
+What these figures are: the share of made-up studies of 40 pairs in which the test of the correlation gives p below 0.05 (two-sided), at each true correlation on the hidden scale. No smallest correlation that matters is asked (that would be a statistics question), so no single power is given: the curve and the correlation found 8 times in 10 say what the study can find (Statistics policy 3.3).
+Checking: Fisher's z gives the power of Pearson's test (z = atanh(r) x sqrt(n - 3)); for Spearman, simulate. A share agrees within 3 x sqrt(SE1^2 + SE2^2).
+P1. False-alarm rate with no correlation (the null run): 5.0%
+P2. Power curve (true correlation: power): 0.1: 9.6%; 0.2: 21.5%; 0.3: 41.6%; 0.4: 68.9%; 0.5: 87.8%; 0.6: 97.8%; 0.7: 99.9%; 0.8: 100.0%; 0.9: 100.0%
+P3. Correlation found in 80 of 100 studies: about 0.452; by Fisher's z formula for Pearson's r, 0.431
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Psychology experiment
+- The study uses 40 participants.
+- Half are female and half male, 20 of each.
+- Each will take part one at a time.
+- All the participants are treated the same.
+- You will measure a rating and a questionnaire total once, at the end.
+- Does rating go with questionnaire total?
+- Both are measured: the question is whether they rise and fall together, not which comes first.
+- The main result is rating.
+- The result will apply to the 40 participants of the set age (all that are available).
+Main result: A rating
+Columns in the dataset:
+- measure A: A rating
+- measure B: A questionnaire total
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 40 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 0 decimal places when made; every result uses the rounded values.
+- Measure B has no numbers from the trialist: it is an illustration on a standard scale (mean 0, SD 1). The two measures are made from hidden bell-shaped values with correlation 0.431.
+- The made-up correlation is the one a study of 40 pairs finds 8 times in 10 (0.431, by Fisher's z); there is no smallest correlation that matters to aim at.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value: 25 (typed on the numbers screen)
+- Smallest difference that would matter: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	measure A	measure B
+S001	20	-0.41
+S002	26	0.03
+S003	20	0.73
+S004	21	1.74
+S005	21	-1.27
+S006	23	0.21
+S007	27	1.35
+S008	26	-0.65
+S009	27	-0.2
+S010	27	-0.23
+S011	26	-0.62
+S012	22	-1.49
+S013	24	-0.2
+S014	23	-1.75
+S015	19	0.83
+S016	27	0.58
+S017	29	2.11
+S018	34	1.39
+S019	24	-0.5
+S020	30	0.04
+S021	29	-1.71
+S022	24	-1.05
+S023	34	2.62
+S024	26	0
+S025	17	0.03
+S026	27	-0.71
+S027	17	-0.56
+S028	31	-1.23
+S029	19	0.97
+S030	23	-0.34
+S031	30	1.31
+S032	33	1.01
+S033	28	1.1
+S034	23	-1.21
+S035	34	2.03
+S036	23	2.12
+S037	22	-0.95
+S038	30	0.37
+S039	30	-1.75
+S040	22	-0.2
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P3; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

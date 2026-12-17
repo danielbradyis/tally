@@ -1,0 +1,10 @@
+{
+ "o_sex": { "tap": ["[data-opt=both]"] },
+ "o_cross": { "note": "test comment", "tap": ["[data-opt=one]"], "about": "C32 inside C38: women and men train in the same teams, and the whole team gets it." },
+ "q_sex": { "tap": ["[data-opt=allow]"] },
+ "o_together": { "tap": ["[data-opt=together]"] },
+ "o_per_holder": { "fill": { "#n-in": 3 } },
+ "o_reach": { "tap": ["[data-opt=shared]"] },
+ "s_holders": { "fill": { "#n-in": 8 } },
+ "__visit": ["q_sex", "o_reach", "s_holders"]
+}

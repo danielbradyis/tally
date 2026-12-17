@@ -1,0 +1,319 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=online]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=avail]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=total]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=msg]"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "a praise message"
+  }
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=u0]"
+  ]
+ },
+ "o_amounts": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_cross": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=agree]"
+  ]
+ },
+ "o_summary": {
+  "note": "people path comment",
+  "tap": "[data-opt=right]"
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=m_total]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=startend]"
+  ]
+ },
+ "q_allow": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "q_second": {
+  "tap": [
+   "[data-opt=yes]"
+  ],
+  "fill2": {
+   "[data-typein=yes]": "time of day"
+  }
+ },
+ "q_second_n": {
+  "fill": {
+   "#n-in": 2
+  }
+ },
+ "q_second_mix": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "q_dir": {
+  "tap": [
+   "[data-opt=up]"
+  ]
+ },
+ "q_summary": {
+  "tap": "[data-opt=right]"
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=alone]"
+  ]
+ },
+ "s_sample": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_amount": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_whenday": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_place": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_runs": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_start": {
+  "tap": "[data-opt=several]",
+  "fill2": {
+   "[data-typein=several]": "3"
+  }
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=self_online]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=paper]"
+  ]
+ },
+ "s_e_mean": {
+  "fill": {
+   "#n-in": 30
+  }
+ },
+ "s_e_pm": {
+  "fill": {
+   "#n-in": 6
+  }
+ },
+ "s_e_pmkind": {
+  "tap": [
+   "[data-opt=se]"
+  ]
+ },
+ "s_e_n": {
+  "fill": {
+   "#n-in": 40
+  }
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=n]": 80
+  }
+ },
+ "r_smallest": {
+  "fill": {
+   "#n-in": 4
+  },
+  "tap": [
+   ".numrow .pills .pill:first-child"
+  ]
+ },
+ "o_split": {
+  "tap": [
+   "[data-opt=other]"
+  ],
+  "fill2": {
+   "[data-typein=other]": 30
+  }
+ },
+ "s_drop": {
+  "tap": "[data-opt=some]",
+  "fill2": {
+   "[data-typein=some]": "8"
+  }
+ },
+ "s_picture": {
+  "tap": "[data-opt=right]"
+ },
+ "r_number": {
+  "tap": "[data-opt=right]",
+  "expect": [
+   "With 50 and 30"
+  ]
+ },
+ "s_prep": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_prep_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_live": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_giver": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_mplace": {
+  "tap": [
+   "[data-opt=online]"
+  ]
+ },
+ "r_pick": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_look2": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_aware": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=codes]"
+  ]
+ },
+ "r_stop": {
+  "tap": [
+   "[data-opt=keep]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=other]"
+  ],
+  "fill2": {
+   "[data-typein=other]": "Finished in under two minutes"
+  }
+ },
+ "r_excl_link": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "r_missing": {
+  "tap": [
+   "[data-opt=ns]"
+  ]
+ },
+ "r_register": {
+  "tap": "[data-opt=yes]",
+  "fill2": {
+   "[data-typein=yes]": "OSF"
+  }
+ },
+ "r_check": {
+  "tap": "[data-opt=right]"
+ },
+ "__visit": [
+  "r_aware",
+  "r_stop",
+  "r_excl_link",
+  "r_missing",
+  "q_second_n",
+  "q_second_mix"
+ ],
+ "__never": [
+  "r_leave",
+  "r3_one",
+  "r_carers"
+ ]
+}

@@ -1,0 +1,117 @@
+
+:root{--ink:#1d2b3a;--text:#2b3440;--grey:#5b6775;--faint:#8a97a6;--blue:#2f5f8a;--blue-soft:#e1eaf4;--blue-wash:#eef3f8;--line:#dde3ea;--hair:#e9edf2;--page:#ffffff;--card:#ffffff;
+ --shadow:0 14px 36px -14px rgba(30,50,80,.30),0 1px 3px rgba(30,50,80,.07);
+ --t-title:30px;--t-h2:19px;--t-lead:17px;--t-body:15px;--t-small:13px;--t-cap:11px;--bar:52px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--page)}
+body{width:1440px;min-height:900px;position:relative;font-family:Lexend,sans-serif;font-weight:300;font-size:var(--t-body);line-height:1.55;color:var(--text);background:var(--page);-webkit-font-smoothing:antialiased}
+b,strong,th{font-weight:600}i{font-style:italic}a{color:var(--blue);text-decoration:none}
+
+/* thin top bar, fixed; holds only permanent things. No fill, no rule: it is part of the page. */
+.bar{position:fixed;left:0;top:0;width:1440px;height:var(--bar);display:flex;align-items:center;justify-content:space-between;padding:0 32px;background:var(--page);z-index:20}
+.bar .brand,.bar .right{width:420px;display:flex;align-items:baseline;gap:14px;font-size:var(--t-small);color:var(--grey)}
+.route{font-size:var(--t-small);font-weight:400;color:var(--grey);padding:4px 12px;border-radius:6px;box-shadow:inset 0 0 0 1px var(--line);white-space:nowrap}
+.bar .brand b{font-size:20px;font-weight:600;color:var(--blue);letter-spacing:-.2px}
+.bar .right{justify-content:flex-end;gap:22px}
+.tabs{display:flex;gap:4px;font-size:15px;font-weight:400}
+.tabs a{padding:6px 18px;border-radius:8px;color:var(--grey)}
+.tabs a.on{background:var(--blue-soft);color:var(--blue);font-weight:600}
+
+.page{padding:calc(var(--bar) + 28px) 64px 48px;position:relative}
+h1{font-size:var(--t-title);font-weight:300;line-height:1.25;color:var(--ink);letter-spacing:-.2px}
+h2{font-size:var(--t-h2);font-weight:400;line-height:1.3;color:var(--ink)}
+h3{font-size:var(--t-body);font-weight:600;color:var(--ink)}
+.lead{font-size:var(--t-lead);line-height:1.55;color:var(--ink);font-weight:400}
+.small{font-size:var(--t-small);line-height:1.5}.muted{color:var(--grey)}
+.cap{font-size:var(--t-cap);letter-spacing:.16em;text-transform:uppercase;color:var(--grey);font-weight:600}
+.num{font-variant-numeric:tabular-nums}.nw{white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 22px;border-radius:8px;font-weight:600;font-size:var(--t-body);background:var(--blue);color:#fff;white-space:nowrap}
+.btn.soft{background:var(--blue-soft);color:var(--blue)}
+.link,.copy{color:var(--blue);font-weight:400;font-size:var(--t-body)}
+.links{display:flex;gap:28px;font-size:var(--t-body);color:var(--blue);font-weight:400}
+.copy{display:inline-flex;align-items:center;gap:7px}
+.copy::before{content:"";width:12px;height:12px;border:1.5px solid var(--blue);border-radius:3px;box-shadow:-3px -3px 0 -1.5px var(--page),-3px -3px 0 0 var(--blue)}
+.chip{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--blue-soft);color:var(--blue);font-size:var(--t-small);font-weight:600}
+
+.float{background:var(--card);border-radius:18px;box-shadow:var(--shadow)}
+.menu{padding:10px;width:250px}
+.mi{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 12px;border-radius:8px;font-size:var(--t-body);color:var(--text);font-weight:400}
+.mi.on{background:var(--blue-soft);color:var(--blue);font-weight:600}.mi.off{color:var(--faint)}
+.mi small{font-size:var(--t-small);color:var(--faint);font-weight:300}
+.menu hr{border:0;height:1px;background:var(--hair);margin:6px 8px}
+.ctx{position:absolute;z-index:10;width:230px;padding:8px;border-radius:12px}
+.ctx .mi{padding:6px 10px;font-size:var(--t-body)}
+.bubble{position:absolute;z-index:10;max-width:320px;padding:14px 18px;border-radius:14px;background:var(--card);box-shadow:var(--shadow);font-size:var(--t-small);line-height:1.5;color:var(--text)}
+.bubble::after{content:"";position:absolute;left:28px;width:14px;height:14px;background:var(--card);transform:rotate(45deg)}
+.bubble.up::after{top:-7px}.bubble.down::after{bottom:-7px}
+.swatches{display:flex;gap:8px;padding:6px 10px}.swatches i{width:18px;height:18px;border-radius:50%;display:block}.swatches i.on{box-shadow:0 0 0 2px var(--card),0 0 0 3.5px var(--blue)}
+
+/* results tables: no boxes; one rule under the head, hairlines between rows; everything centred except the first column */
+table{border-collapse:collapse}
+table.t{width:100%;font-size:var(--t-body);font-weight:300}
+table.t th{font-weight:600;color:var(--ink);font-size:13px;padding:8px 12px;border-bottom:1.5px solid var(--ink);text-align:center;vertical-align:bottom;line-height:1.3}
+table.t td{padding:9px 12px;border-bottom:1px solid var(--hair);text-align:center;font-variant-numeric:tabular-nums;vertical-align:top}
+table.t th:first-child,table.t td:first-child{text-align:left}
+table.t tr.note td{padding-top:0;font-size:var(--t-small);color:var(--grey);text-align:left}
+table.t tr.nb td{border-bottom:0;padding-bottom:3px}
+table.t tr.pick td:first-child{color:var(--ink);font-weight:600}
+
+/* the sheet: a spreadsheet grid, compact, sized to its data, text centred */
+table.sheet{font-size:var(--t-small);font-weight:300;background:var(--card)}
+table.sheet th,table.sheet td{min-width:76px;height:28px;padding:0 10px;border:1px solid var(--line);text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.sheet th{font-weight:600;color:var(--ink);background:var(--blue-wash)}
+table.sheet td.sel{outline:2px solid var(--blue);outline-offset:-1px;background:var(--blue-wash);font-weight:600;color:var(--ink)}
+table.sheet td.calc{color:var(--blue)}
+table.sheet tr.gap td{height:7px;min-width:0;padding:0;border:0;background:var(--page)}
+table.sheet td.used{background:var(--blue-soft);box-shadow:inset 0 0 0 1.5px var(--blue)}table.sheet th.sel{background:var(--blue-soft);color:var(--blue)}
+/* the one grey control for unsuitable items, closed by default: <div class="nots">Not suitable for your data set</div>, add .open when opened, then <div class="nots-list">…</div> (always grey, never blue) */
+.nots{display:inline-flex;align-items:center;gap:12px;height:40px;padding:0 16px;border-radius:8px;background:var(--hair);color:var(--grey);font-size:var(--t-body);font-weight:400}
+.nots::after{content:"";width:7px;height:7px;border-right:1.5px solid var(--grey);border-bottom:1.5px solid var(--grey);transform:rotate(45deg);margin-top:-4px}.nots.open::after{transform:rotate(-135deg);margin-top:4px}
+.nots-list{margin-top:10px;color:var(--faint);overflow-y:auto}
+
+/* the right-hand workspace: formula bar, buttons and tools live here, never around the sheet */
+.work{position:absolute;right:32px;top:calc(var(--bar) + 20px);width:340px;padding:22px 22px 24px}
+.work .cap{margin:18px 0 8px}.work .cap:first-child{margin-top:0}
+.field{display:flex;align-items:center;height:38px;padding:0 12px;border-radius:8px;background:var(--blue-wash);font-size:var(--t-body);color:var(--ink);font-weight:400}
+
+/* results: sentence, graph, legend */
+.sent{font-size:var(--t-lead);line-height:1.6;color:var(--ink);font-weight:400}
+.leg{font-size:var(--t-body);line-height:1.6;color:var(--text)}
+.figure{display:inline-block;line-height:0}
+svg.fig{display:block}svg.fig text{cursor:text}
+
+/* ONE help button, the same place and size on every screen (Daniel 20 Nov, Part 6 item 2): bottom-right, 24px in. Opens the help for that page.
+   Markup, last thing in <body>: <a class="helpbtn" aria-label="Help for this page">Help</a>. There is no help text strip at the bottom of any screen. */
+.helpbtn{position:fixed;right:24px;bottom:24px;height:36px;padding:0 18px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:var(--blue-wash);color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue);font-size:var(--t-small);font-weight:600;line-height:1;z-index:30}
+
+/* ONE anchor for floating cards and ONE for right-click menus, the same top-left on every screen; only the size varies (Part 6 item 3).
+   Both the cards (column card, formula card) and the right-click menus (cell, point): left 880, top 80, so they never cover the sheet's first columns; only the size varies (cards up to 520 wide, menus about 400). */
+.float.card,.float.fcard{position:fixed!important;left:880px!important;top:80px!important;right:auto!important;bottom:auto!important;margin:0!important;z-index:15}
+.float.ctx,.ctx.float{position:fixed!important;left:880px!important;top:80px!important;right:auto!important;bottom:auto!important;margin:0!important;z-index:16}
+
+/* Tally's recommendation as ONE large solid-blue button (Daniel 20 Nov): white text, radius 10, small right chevron. Heading, then the test's name. */
+.float.reco{background:var(--blue);border-radius:10px;position:relative;padding-right:96px}
+.float.reco .chev{position:absolute;right:44px;top:50%;width:20px;height:20px;border-right:4px solid #fff;border-top:4px solid #fff;transform:translateY(-50%) rotate(45deg)}
+
+/* One border round a block of selected cells (Daniel 20 Nov): mark every cell of the block class "blk"; the first also "bt" (top edge), the last also "bb" (bottom edge); a single cell gets both. Left and right edges come from blk itself. Never outline cells one by one. */
+table.sheet td.blk{box-shadow:inset 2px 0 0 var(--blue),inset -2px 0 0 var(--blue)}
+table.sheet td.blk.bt{box-shadow:inset 2px 0 0 var(--blue),inset -2px 0 0 var(--blue),inset 0 2px 0 var(--blue)}
+table.sheet td.blk.bb{box-shadow:inset 2px 0 0 var(--blue),inset -2px 0 0 var(--blue),inset 0 -2px 0 var(--blue)}
+table.sheet td.blk.bt.bb{box-shadow:inset 0 0 0 2px var(--blue)}
+
+/* ONE selection style for every sheet screen (Daniel 20 Nov, Part 8 item 4): a thin 1.5px Tally-blue border round the whole selection, top edge included, pale fill inside.
+   Mark each selected cell "lit blk"; the first cell of a run also "bt" (top edge), the last also "bb" (bottom edge); a single separate cell gets both. Left and right edges always show.
+   Separate cells each have their own border; touching cells share one border. Do not repeat these rules in a page. */
+table.sheet :is(td,th).lit{background:var(--blue-soft)}
+table.sheet :is(td,th).lit.blk{box-shadow:inset 1.5px 0 0 var(--blue),inset -1.5px 0 0 var(--blue),var(--selt,inset 0 0 #0000),var(--selb,inset 0 0 #0000)}
+table.sheet :is(td,th).lit.blk.bt{--selt:inset 0 1.5px 0 var(--blue)}
+table.sheet :is(td,th).lit.blk.bb{--selb:inset 0 -1.5px 0 var(--blue)}
+
+/* Quiet sheet references (Daniel 20 Nov, Part 8 item 5): column letters sit in the header cell, row numbers in the gutter. 11px is the one allowed small size. */
+table.sheet .cl,table.sheet .rl{font-family:inherit;font-style:normal;font-size:11px;font-weight:400;line-height:1;color:#8a97a6;background:none;border:0;box-shadow:none;border-radius:0;min-width:0;height:auto;padding:0;margin:0}
+table.sheet .cl{display:inline-block;margin-right:7px;vertical-align:baseline;letter-spacing:.02em}
+table.sheet .cl.on,table.sheet th.lit .cl,table.sheet th.lit .rl,table.sheet .rl.on{color:var(--ink)}
+table.sheet tbody th.rn{vertical-align:middle;text-align:right;padding:0 8px 0 0}
+table.sheet thead tr.nm th.rn{vertical-align:bottom;padding-bottom:8px}
+table.sheet .rl{display:block}

@@ -1,0 +1,6 @@
+{
+ "o_measures": { "tap": ["[data-opt=bw]", "[data-opt=glu]"], "note": "Two measures, both main results." },
+ "q_main": { "tap": ["[data-opt=several]"], "note": "Audit item 4: several main results." },
+ "q_both": { "tap": ["[data-opt=one]"], "note": "One change is enough: Holm across the main results." },
+ "__visit": ["q_main", "q_both"]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tally</title>
+<!-- @@favicon -->
+<style>
+/* @@css */
+</style>
+</head>
+<body class="nlook boot-hide">
+<header id="bar">
+  <button id="brand" type="button" class="brand" title="Tally, part of Oscail Institute"><span class="logo" aria-hidden="true"><!-- @@logo --></span><span class="bt"><b>Tally</b><small>Oscail Institute</small></span></button>
+  <nav id="views" role="tablist" aria-label="Views">
+    <button type="button" role="tab" data-view="data">Data</button>
+    <button type="button" role="tab" data-view="analyse">Analyse</button>
+    <button type="button" role="tab" data-view="learn">Learn</button>
+  </nav>
+  <div id="docname" class="docname"></div>
+  <div class="barbtns">
+    <button type="button" id="bOpen" title="Open an Excel workbook, or a CSV or TSV table (Ctrl+O)">Open</button>
+    <button type="button" id="bSave" title="Save the table (Ctrl+S)">Save</button>
+    <button type="button" id="bTheme" aria-pressed="false" title="Switch between Day and Night">Night</button>
+    <button type="button" id="bMore" title="More">More</button>
+  </div>
+</header>
+<nav id="rail" aria-label="Project"></nav>
+<aside id="sidebar" aria-label="Projects and folders"></aside>
+<main>
+  <section id="home" class="view" aria-label="Home" hidden></section>
+  <section id="plan" class="view" aria-label="Plan" hidden></section>
+  <section id="questions" class="view" aria-label="Plan questions" hidden></section>
+  <section id="result" class="view" aria-label="Result" hidden></section>
+  <section id="figures" class="view" aria-label="Figures" hidden></section>
+  <section id="report" class="view" aria-label="Report" hidden></section>
+  <section id="start" class="view" aria-label="Start" hidden></section>
+  <section id="data" class="view" aria-label="Data" hidden></section>
+  <section id="analyse" class="view" aria-label="Analyse" hidden></section>
+  <section id="learn" class="view" aria-label="Learn" hidden></section>
+</main>
+<div id="msg" role="status" aria-live="polite" hidden></div>
+<input type="file" id="fileIn" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
+<!-- @@scripts -->
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-trail-append"
+description = "Enables the trail_append command without any pre-configured scope."
+commands.allow = ["trail_append"]
+
+[[permission]]
+identifier = "deny-trail-append"
+description = "Denies the trail_append command without any pre-configured scope."
+commands.deny = ["trail_append"]

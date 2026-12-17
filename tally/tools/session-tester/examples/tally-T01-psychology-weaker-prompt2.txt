@@ -1,0 +1,141 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: no test (tied to one side) ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: NONE, ON PURPOSE. No test and no p value are given for this study.
+Reason: No test and no p value: the site belongs to one side only and cannot be split, so what was given and the site are one and the same thing in these data. Any difference between the sides could come from the site alone, and no analysis can separate the two: there is one of each on a side, so nothing measures how much two of them differ when the same thing is given (Hurlbert 1984, Ecol Monogr 54:187, simple pseudoreplication; Murray, Varnell and Blitstein 2004, Am J Public Health 94:423, and Varnell, Murray and Baker 2001, Stat Med 20:3729, one group per condition; Lazic, Clarke-Williams and Munafo 2018, PLoS Biol 16:e2005282). The readings are described by side instead. The trialist was told on the screen that Tally cannot give a fair comparison.
+Without the tie, Tally's choice would have been C32 with C35: the additive model: the sides compared, allowing for sex and the start value (no interaction). It is not run.
+Not asked in this tester, and what was used instead:
+- Whether averages or a tendency to be larger matter: not asked; averages.
+SEX AND GENDER (what the trialist chose, the wording with its source, and Tally's rules; nothing here is a test)
+- The study needs: sex.
+- Age of those who answer: 16 or 17 and over. The bands are practice read from large studies (sex only below about 11; an optional gender question with "not sure" from about 11 to 15; adult wording from 16 or 17), not a rule: no authority sets a minimum age.
+- Wording chosen for the form: The US National Academies two questions (2022). Sex: "What sex were you assigned at birth, on your original birth certificate?" Female; Male; (Don’t know); (Prefer not to answer). Gender: "What is your current gender? [Mark only one]" Female; Male; Transgender; "[If respondent is AIAN:] Two-Spirit"; "I use a different term: [free text]"; (Don’t know); (Prefer not to answer). The brackets are printed so in the source, which does not say in the pages read what they mean on a form people fill in themselves. Two-Spirit is offered only to American Indian or Alaska Native respondents, in automated collection where race is asked first. Source: NASEM 2022, Measuring Sex, Gender Identity, and Sexual Orientation, Recommendation 4 (Summary and chapter 6) (https://www.nationalacademies.org/read/26424/chapter/2; checked word for word on 11 November 2026). Who objects: The Sullivan review calls "sex assigned at birth" inaccurate, and since 2025 US federal agency forms that require sex "shall not request gender identity" (Executive Order 14168). Sources change: compare again with the source on the day the form is printed.
+- Tally takes no side between the wordings. Sex and gender are never one combined question; the definition is printed beside the question; a gender or trans question is voluntary.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy participants take part.
+
+TALLY'S RESULTS ON THE DATASET
+No test. The readings described by side. NOT SEPARABLE FROM THE SITE: every figure below describes this dataset only, and any difference could come from the site alone.
+No p value, no interval and no standard error of the difference is given: each would be a test in another form, built on the spread within a side, which says nothing about how much two rooms, days or people differ.
+1. n by side: side A: 12; side B: 12
+2. mean end value by side: side A: 24.58; side B: 33.48
+3. SD end value by side (n - 1): side A: 4.92903; side B: 6.1812
+4. median end value by side: side A: 24.535; side B: 32.11
+5. lowest and highest end value by side: side A: 17.89, 36.25; side B: 23.89, 45.17
+6. difference in means end value, side B minus side A (described, not tested): 8.9
+7. mean start value by side: side A: 24.5825; side B: 25.2667
+8. mean change (end minus start) by side: side A: -0.0025; side B: 8.21333
+9. difference in mean change, side B minus side A (described, not tested): 8.21583
+10. end-value difference allowing for the start value, side B minus side A (the slope pooled within the sides; allowing for the start value only, not for sex; described, not tested): 8.42708
+11. difference at the start, side B minus side A, in pooled SDs of the start value (n - 2; no small-sample correction): 0.119279
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- The person measuring knew which had what (readings may lean towards the expected result, most for scores read by eye); the person analysing knew which had what (exclusions and choices may lean towards the expected result); the participants themselves knew which had what (expectations may change what they do or report). Effects measured without blinding come out larger on average: in animal studies non-blinded assessors exaggerated odds ratios by 59% on average (Bello and others 2014, J Clin Epidemiol 67:973, mostly subjective outcomes), and across 83 matched pairs of evolutionary biology studies the non-blind one had the larger effect in 63% (Holman and others 2015, PLoS Biol 13:e1002190). Read the size of the difference as possibly overstated.
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1), with the blinding limit above in the same sentence.
+- No confident wording: never "clearly", "strongly" or "proves"; the size is read as possibly overstated.
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+No power statement for the study as planned: Tally gives no test for it, so there is no analysis whose power could be stated.
+
+A BETTER SET-UP, AND WHAT IT BUYS (the same numbers, the same generator and the same analysis code as any other power figure of Tally)
+What each figure is: the share of 1000 made-up studies of the better set-up in which its test gives p below 0.05 (two-sided), at the smallest difference that would matter (+6). Seed 4239404935 (derived from the dataset's seed 3544959528); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3. Generator: Tally stats.js rng, sfc32-v2. Monte Carlo standard error at most 1.6 percentage points. Everything not named in a figure is as stated under THE DATASET.
+P1. 2 sites on each side, drawn by lot, 6 participants in each (24 in all), the site as the unit, one value for each (the mean of its participants, each sex first) (C38 with C32, then C35); share of the variation between sites 0.05 (a default): 19.3%, about 2 times in 10
+P2. 4 sites on each side, drawn by lot, 3 participants in each (24 in all), the site as the unit, one value for each (the mean of its participants, each sex first) (C38 with C32, then C35); share of the variation between sites 0.05 (a default): 83.1%, about 8 times in 10
+P3. 6 sites on each side, drawn by lot, 2 participants in each (24 in all), the site as the unit, one value for each (the mean of its participants, each sex first) (C38 with C32, then C35); share of the variation between sites 0.05 (a default): 96.7%, about 10 times in 10
+P4. 4 sites on each side, drawn by lot, 3 participants in each (24 in all), the site as the unit, one value for each (the mean of its participants, each sex first) (C38 with C32, then C35); share of the variation between sites 0.01 (a default): 82.7%, about 8 times in 10
+P5. 4 sites on each side, drawn by lot, 3 participants in each (24 in all), the site as the unit, one value for each (the mean of its participants, each sex first) (C38 with C32, then C35); share of the variation between sites 0.2 (a default): 85.9%, about 9 times in 10
+P6. who gets it drawn by lot within each level of the site (each room, session, day or person then has both sides); Tally's choice would then be C32 with C35: the additive model: the sides compared, allowing for sex, the site and the start value (no interaction): 98.8%, about 10 times in 10
+Checking these: simulate the same test yourself. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. With places or holders, the participants of a side fill them in consecutive blocks (the first ones made in the first place, and so on), and the test uses one value per place (the mean of its participants), whose variance is SD^2 x (share + (1 - share) / number in each). Then a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE).
+- A LABELLED WEAKER COMPARISON, with the label "Comparison with an assumption that cannot be tested". Both sides have a start value, so two figures use it; both are in the numbered lines above, described, not tested: the difference in mean change, and the end-value difference allowing for the start value. What the difference in mean change buys: a difference between the two sites that stays the same from start to end cancels in it (in the other figure it cancels only in part). What neither buys: anything else that changed at one site between start and end cannot be told from what was given, and with one site on each side nothing can check that. No test and no interval are valid for this layout, so none is given (What Works Clearinghouse Handbook 5.0: does not meet its standards; Cochrane EPOC leaves such studies out). The two figures rest on different assumptions: for groups that existed beforehand they cannot both be unbiased and can disagree (Van Breukelen 2006), and nothing in this layout says which to trust. The numbered line "difference at the start" says how far apart the sides began: the What Works Clearinghouse asks for 0.25 SDs or less before it accepts a comparison of groups that existed beforehand, and only with two or more sites on each side (the line here is the plain figure). If the site was chosen because its earlier results were poor, part of any change is the usual drift back towards the average.
+- In the made-up studies of "who gets it drawn by lot within each level of the site (each room, session, day or person then has both sides)", the site has two levels, given in turn on each side: counting the participants of a side from 0 as j, the level of the first thing allowed for is floor(j / 2^s) mod 2 + 1, of the second floor(j / 2^(s + 1)) mod 2 + 1, of the third floor(j / 2^(s + 2)) mod 2 + 1, and so on, where s is 1 when there is sex and the subjects alternate in sex, otherwise 0. With few on a side a level can hold one side or one sex only; the numbered lines say how many each level has.
+- The share of the variation between sites is not known: 0.05 is used, with 0.01 and 0.2 at 4 a side (A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source for studies of this kind; Murray, Varnell and Blitstein 2004, Am J Public Health 94:423, say only that most such trials have small values). With 2 or 3 on each side the test is weak and rests on the sites being alike; 4 or more is the usual advice.
+- A site's own share of the variation is one value for each site, the same in the start and the end readings of its participants (not drawn again at the end).
+- If every site must have it in the end: a stepped wedge, in which the sites start it one after another in an order drawn at random. No figure is given: its analysis must allow for the sites and for time together, which Tally does not do; the effect can be mixed up with any change over time; and when sites differ little, giving it to some and not to others at the same time finds more with the same numbers (Hemming and others 2015, BMJ 350:h391). Ask a statistician.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Psychology experiment
+- The study uses 24 participants.
+- Half are female and half male, 12 of each.
+- Each will take part one at a time.
+- Half the participants will get the new programme (a different task or condition).
+- The others will get the same task without the key part.
+- You will measure a questionnaire total at the start and at the end.
+- Does the new programme change a questionnaire total in participants,
+- either way?
+- Sex is taken into account.
+- The last reading counts, allowing for where each started.
+- You will have 12 participants with the new programme and 12 without.
+- Tally picks at random which participants get the new programme.
+- The person measuring will know who had what.
+- The result will apply to the 24 participants of the set age (all that are available).
+- Tally gives no test: the site belongs to one side only (the new programme needs a site of its own, a site being where the participants take part: all on one side are at one site and all on the other side at another, though each is picked at random), so the readings are described for each side, not compared.
+Main result: A questionnaire total (points)
+Sides in the dataset:
+- side A: without the new programme (in the dataset: 12 rows)
+- side B: the new programme (in the dataset: 12 rows)
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 24 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- How closely the end reading of one follows its start reading: 0.65 (a default), within holders when there are holders.
+- The made-up effect: side B +6 against side A.
+- Sex has a made-up effect as well: 0.2 of the variation lies between the sexes, so males are 0.894 SDs above females on every side (4.47 in the unit of the main result; A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source for its size: sex changes more than half of the numeric traits of mice (Karp and others 2017, Nat Commun 8:15475), so an effect of sex is the realistic case, and a clear one shows whether sex is handled). The shift is in the start reading as well as the end reading of each one, so the start value already carries part of it: allowing for the start takes out a share of the sex difference equal to the slope of the end on the start within each sex, rho (0.65 here), and sex as a further term takes out the rest.
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the effect of what was given is the same at every level.
+- How the sexes are spread: they alternate female, male through all the subjects in the order they are made, the first side first.
+- Tied to one side: the site. The column site follows the side exactly. Whether it has an effect of its own cannot be seen in any dataset of this shape; none was made up.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	sex	site	start	end
+S001	side A	female	site 1	19.42	20.16
+S002	side A	male	site 1	24.15	30.37
+S003	side A	female	site 1	26.04	17.89
+S004	side A	male	site 1	22.62	24.56
+S005	side A	female	site 1	27.66	24.51
+S006	side A	male	site 1	25.33	23.44
+S007	side A	female	site 1	23.14	25.09
+S008	side A	male	site 1	22.45	20.79
+S009	side A	female	site 1	21.68	20.77
+S010	side A	male	site 1	18.04	24.91
+S011	side A	female	site 1	25.43	26.22
+S012	side A	male	site 1	39.03	36.25
+S013	side B	female	site 2	20.67	30.24
+S014	side B	male	site 2	27.79	25.85
+S015	side B	female	site 2	19.02	32.6
+S016	side B	male	site 2	35.09	40.34
+S017	side B	female	site 2	19.09	23.89
+S018	side B	male	site 2	19.45	30.24
+S019	side B	female	site 2	21.86	29.8
+S020	side B	male	site 2	31.95	38.71
+S021	side B	female	site 2	28.74	36.37
+S022	side B	male	site 2	30.09	36.93
+S023	side B	female	site 2	18.15	31.62
+S024	side B	male	site 2	31.3	45.17
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree that no test should be given>, <one line why; if you disagree, the test you would use and what it assumes>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+11. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P6; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

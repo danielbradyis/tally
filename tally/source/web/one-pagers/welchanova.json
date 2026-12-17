@@ -1,0 +1,243 @@
+{
+ "id": "welchanova",
+ "test": "Welch's ANOVA",
+ "family": "parametric",
+ "for": "Do the means of three or more independent groups differ? Followed by the Games-Howell comparison of every pair (or Welch t tests of each group against a control, with Holm's correction).",
+ "plain": "The many-group version of Welch's t test: asks whether any of the group averages differ, without assuming the groups are equally variable. Then compares each pair, correcting for the number of comparisons so false alarms stay rare.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-groups",
+   "title": "Each group roughly bell-shaped, or large",
+   "plain": "Each group's values look like they came from a bell shape. With larger groups this matters less, because averages of many values are close to bell-shaped anyway."
+  },
+  {
+   "id": "outliers",
+   "title": "No extreme values that are errors",
+   "plain": "One wrong or very unusual value can move a mean a long way. Check any unusual value before you trust the result."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not for the same units measured more than once or for units that share a cage, class or litter and are counted as separate. It says that some group differs, not which.",
+ "example": {
+  "title": "Reading scores by class size",
+  "question": "Do kindergarten classes of different types differ in reading score? Pupils in one class are not independent, so the class is the unit.",
+  "source": "Achilles et al., Tennessee STAR project, Harvard Dataverse doi:10.7910/DVN/SIWH9F (2008); Finn and Achilles, Am Educ Res J 27:557 (1990). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "Kindergarten, 1985. One value per class: the mean reading scaled score of its pupils. The first 15 classes of each type in teacher-code order (45 classes). Classes were assigned within 79 schools and the analysis ignores school, so classes of one school are not independent. Types: small; regular; aide is a regular class with a full-time aide.",
+  "dataSha": "277a04857f8d1d84f3c9211acf0e754569465b9ac8d7c83dd088af70dc081757"
+ },
+ "result": {
+  "words": "Reading score did not differ significantly among the 3 class types (Welch's F(2, 25.09) = 1.81, P = 0.18), and no pair differed significantly (mean differences: regular minus small, −2.37 scaled score, Holm-adjusted P = 0.75; aide minus small, −9.80 scaled score, Holm-adjusted P = 0.31; aide minus regular, −7.43 scaled score, Holm-adjusted P = 0.46).",
+  "head": [
+   "Class type",
+   "Classes",
+   "Reading score (scaled score), mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "small",
+    "15",
+    "437.6 (426.7 to 448.5)"
+   ],
+   [
+    "regular",
+    "15",
+    "435.2 (423.8 to 446.7)"
+   ],
+   [
+    "aide",
+    "15",
+    "427.8 (422.1 to 433.6)"
+   ],
+   [
+    "Welch's t-test, pair of class types",
+    "Difference (scaled score) (95% CI)",
+    "Hedges' g (95% CI)",
+    "P"
+   ],
+   [
+    "regular minus small",
+    "−2.4 (−17.5 to 12.7)",
+    "−0.11 (−0.81 to 0.58)",
+    "0.7502"
+   ],
+   [
+    "aide minus regular",
+    "−7.4 (−19.9 to 5.0)",
+    "−0.44 (−1.14 to 0.27)",
+    "0.4557"
+   ],
+   [
+    "aide minus small",
+    "−9.8 (−21.8 to 2.2)",
+    "−0.61 (−1.31 to 0.11)",
+    "0.3094"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "welch_anova",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "small",
+     "n": 15,
+     "mean": 437.6066666666666,
+     "sd": 19.72201332328445,
+     "median": 429.5
+    },
+    {
+     "name": "regular",
+     "n": 15,
+     "mean": 435.2333333333334,
+     "sd": 20.687424291330316,
+     "median": 430.8
+    },
+    {
+     "name": "aide",
+     "n": 15,
+     "mean": 427.8066666666666,
+     "sd": 10.373969254592867,
+     "median": 429.3
+    }
+   ],
+   "leftOut": [],
+   "test": {
+    "statistic": "F",
+    "value": 1.814021002745479,
+    "df": [
+     2,
+     25.088233009421085
+    ],
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.18373286456426396,
+    "shown": "0.18",
+    "belowFloor": false
+   },
+   "effect": {
+    "kind": "difference",
+    "level": 0.95,
+    "family": {
+     "adjustment": "holm",
+     "size": 3,
+     "of": "all_pairs",
+     "control": null
+    },
+    "pairs": [
+     {
+      "estimate": -2.373333333333221,
+      "simultaneous": "bonferroni",
+      "t": -0.321597493194445,
+      "df": 27.936292291939047,
+      "p": 0.750151604050356,
+      "shown": "0.75",
+      "belowFloor": false,
+      "pHolm": 0.750151604050356,
+      "pHolmShown": "0.75",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": -9.800000000000011,
+      "simultaneous": "bonferroni",
+      "t": -1.703249947333387,
+      "df": 21.196297942192828,
+      "p": 0.10314105153860186,
+      "shown": "0.10",
+      "belowFloor": false,
+      "pHolm": 0.30942315461580555,
+      "pHolmShown": "0.31",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     },
+     {
+      "estimate": -7.42666666666679,
+      "simultaneous": "bonferroni",
+      "t": -1.2428646431067996,
+      "df": 20.622257101046454,
+      "p": 0.227864182040064,
+      "shown": "0.23",
+      "belowFloor": false,
+      "pHolm": 0.455728364080128,
+      "pHolmShown": "0.46",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "residuals_standardised_within_group",
+     "statistic": "W",
+     "value": 0.9524737645368002,
+     "p": 0.06304936330068456,
+     "threshold": 0.05,
+     "outcome": "no_departure",
+     "n": 45,
+     "switchesTest": false
+    },
+    {
+     "id": "units_per_group",
+     "on": "games_howell",
+     "statistic": "smallest_n",
+     "value": 15,
+     "threshold": 6,
+     "outcome": "at_or_above_threshold",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "games_howell",
+    "basis": "TA-G1-3",
+    "result": {
+     "pairs": [
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "counts": {
+    "byGroup": [
+     15,
+     15,
+     15
+    ],
+    "total": 45
+   },
+   "units": {
+    "stated": true,
+    "n": 45,
+    "rows": 45
+   },
+   "warnings": []
+  }
+ },
+ "report": {
+  "methods": "Small, regular and aide were compared with Welch's one-way ANOVA, followed by Welch's t-test of each pair with Holm's correction (α = 0.05).",
+  "results": "Reading score did not differ significantly among the 3 class types (Welch's F(2, 25.09) = 1.81, P = 0.18), and no pair differed significantly (mean differences: regular minus small, −2.37 scaled score, Holm-adjusted P = 0.75; aide minus small, −9.80 scaled score, Holm-adjusted P = 0.31; aide minus regular, −7.43 scaled score, Holm-adjusted P = 0.46)."
+ },
+ "figure": {
+  "file": "welchanova.svg",
+  "legend": "Reading score of classes on three class types. Each dot is one class (n = 15 classes per class type). Bracket: mean and 95% CI. Brackets above: Welch's t-test for each pair of class types, Holm-adjusted P.",
+  "svgSha": "d8e5ab1434ee9691fc77e83019d8abb4c37ed3aceb823a7a8070d9bcd63fd618"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

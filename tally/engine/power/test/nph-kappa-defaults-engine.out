@@ -1,0 +1,10 @@
+kappa {"kappa0":0.4,"kappa1":0.6,"prevalence":0.5} {"nExact":164.82607070336866,"n":165,"power":0.8004134550433558,"method":"analytic","assumes":["same_prevalence_both_raters"]}
+kappa {"kappa0":0.4,"kappa1":0.6,"prevalence":0.5,"sides":1} {"nExact":129.83370187504113,"n":130,"power":0.800445371969972,"method":"analytic","assumes":["same_prevalence_both_raters"]}
+kappa {"kappa0":0.4,"kappa1":0.6,"prevalence":0.2} {"nExact":240.51151132773902,"n":241,"power":0.8007951412828082,"method":"analytic","assumes":["same_prevalence_both_raters"]}
+kappa {"kappa0":0,"kappa1":0.6,"prevalence":0.5} {"nExact":21.80239030420737,"n":22,"power":0.8035274844561175,"method":"analytic","assumes":["same_prevalence_both_raters"]}
+nph "logrank" {"nExact":259.5126517147047,"n":260,"power":0.8007352963357847,"test":"logrank","method":"lakatos","assumes":["piecewise_exponential_survival","uniform_accrual","dropout_same_in_both_groups"],"events":137.39564684113174}
+nph "maxcombo" {"nExact":215.2925800114355,"n":216,"power":0.8013184387885688,"test":"maxcombo","method":"maxcombo_asymptotic","assumes":["piecewise_exponential_survival","uniform_accrual","dropout_same_in_both_groups"],"events":114.1440758372479}
+nph "fh" {"nExact":203.78282417071577,"n":204,"power":0.8004175625376595,"test":"fh","method":"weighted_lakatos","assumes":["piecewise_exponential_survival","uniform_accrual","dropout_same_in_both_groups"],"events":107.80273829073413}
+nph "logrank" {"nExact":132.54423924750137,"n":133,"power":0.8013445858288223,"test":"logrank","method":"lakatos","assumes":["piecewise_exponential_survival","uniform_accrual","dropout_same_in_both_groups"],"events":66.93976671559015}
+eta 0.05268025782891314
+sim power at n {"power":0.80225,"mcse":0.006297716600086098,"events":137.35325,"test":"logrank","method":"simulation","reps":4000,"seed":1,"assumes":["piecewise_exponential_survival","uniform_accrual","dropout_same_in_both_groups"]}

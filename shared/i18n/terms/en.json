@@ -1,0 +1,885 @@
+{
+ "_meta": {
+  "what": "Communal Oscail Office terms. Every program shows these, so they read the same everywhere.",
+  "rules": "office/i18n/glossary.md. A term changes only by a log entry in office/i18n/log.md.",
+  "seeded": "2026-10-25, copied from the first Oscail program to be translated. See office/i18n/log.md.",
+  "count": 175
+ },
+ "terms": {
+  "Open": {
+   "group": "Actions",
+   "meaning": "Button: open a file. Verb.",
+   "kind": "Text in the interface"
+  },
+  "Save": {
+   "group": "Actions",
+   "meaning": "Save changes into the same file.",
+   "kind": "Text in the interface"
+  },
+  "Save copy": {
+   "group": "Actions",
+   "meaning": "Save as a new file, leaving the original unchanged (Save As).",
+   "kind": "Tools panel button label (keep it as short as the English)"
+  },
+  "Cancel": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Close": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Delete": {
+   "group": "Actions",
+   "meaning": "Button or menu item: delete (remove) something. The keyboard key has its own string, \"Key name: Delete\".",
+   "kind": "Tooltip (shown on hover)"
+  },
+  "Remove": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Copy": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Tools panel button label (keep it as short as the English)"
+  },
+  "Undo": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Redo": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Tools panel button label (keep it as short as the English)"
+  },
+  "Reply": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Stop": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Select": {
+   "group": "Actions",
+   "meaning": "Tool name: the normal pointer, to select text and marks.",
+   "kind": "Text in the interface"
+  },
+  "Done": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Discard": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Go back": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Save anyway": {
+   "group": "Actions",
+   "meaning": "Button: go ahead and save despite the warning.",
+   "kind": "Text in the interface"
+  },
+  "Save changes?": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Close without saving": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Save & close": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Remove from list": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Tooltip (shown on hover)"
+  },
+  "Delete reply": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Tooltip (shown on hover)"
+  },
+  "Replace it with mine": {
+   "group": "Actions",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Settings": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Shortcuts and tips": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "More": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Recent": {
+   "group": "Interface",
+   "meaning": "Heading: recently opened files.",
+   "kind": "Heading"
+  },
+  "All": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Text": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Grey hint inside an empty field"
+  },
+  "Yes": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Label read aloud by screen readers"
+  },
+  "No": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Label read aloud by screen readers"
+  },
+  "or": {
+   "group": "Interface",
+   "meaning": "Between two buttons: Open PDF, or drop a file.",
+   "kind": "Text in the interface"
+  },
+  "Languages": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Label beside a setting"
+  },
+  "More languages…": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "On this computer": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Group name": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Label read aloud by screen readers"
+  },
+  "Group options": {
+   "group": "Interface",
+   "meaning": "",
+   "kind": "Tooltip (shown on hover)"
+  },
+  "Information": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Warning": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Error": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "No matches": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Searching…": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Press Enter to search": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Saving…": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Saved ": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Save failed: ": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Error message in the Options bar (stays until closed)"
+  },
+  "Export failed: ": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Error message in the Options bar (stays until closed)"
+  },
+  "Opening ": {
+   "group": "Messages",
+   "meaning": "Followed by a file's name.",
+   "kind": "Text in the interface"
+  },
+  "Could not open ": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Error message in the Options bar (stays until closed)"
+  },
+  "Could not remove ": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Error message in the Options bar (stays until closed)"
+  },
+  "Could not add ": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Error message in the Options bar (stays until closed)"
+  },
+  "Downloading ": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "All changes saved": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Tooltip (shown on hover)"
+  },
+  "Unsaved changes inside": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "No messages yet.": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "unknown error": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "storage error": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "limit reached": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "done": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "opened": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "failed": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "refused: offline": {
+   "group": "Messages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Key name: Ctrl": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Shift": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Alt": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Esc": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Enter": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Delete": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Tab": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Left": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Right": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Up": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Down": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Click": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Double-click": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Triple-click": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Drag": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Key name: Mouse wheel": {
+   "group": "Key names",
+   "meaning": "In the Shortcuts window: the name of a keyboard key or mouse action as people know it in your language (German: Strg, Umschalt, Entf). Give only the name, without \"Key name:\".",
+   "kind": "Text in the interface"
+  },
+  "Rectangle": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Rounded rectangle": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Ellipse": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Line": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Triangle": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Diamond": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Pentagon": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Hexagon": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Star": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Arrow": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Double arrow": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Right arrow": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Left arrow": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Up arrow": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Down arrow": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Speech bubble": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Thought bubble": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Explosion bubble": {
+   "group": "Shapes",
+   "meaning": "A spiky comic-style shape, like a bang or explosion bubble in comics.",
+   "kind": "Text in the interface"
+  },
+  "Cloud": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Callout": {
+   "group": "Shapes",
+   "meaning": "A speech-bubble shape with a pointer, used to label something.",
+   "kind": "Text in the interface"
+  },
+  "Heart": {
+   "group": "Shapes",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Tick": {
+   "group": "Shapes",
+   "meaning": "A check mark shape (✓).",
+   "kind": "Text in the interface"
+  },
+  "Cross": {
+   "group": "Shapes",
+   "meaning": "A cross shape (✗), meaning wrong or no.",
+   "kind": "Text in the interface"
+  },
+  "Solid line": {
+   "group": "Lines",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Dotted line": {
+   "group": "Lines",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Wavy line": {
+   "group": "Lines",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "English": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "German": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Spanish": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "French": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Italian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Portuguese": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Dutch": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Polish": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Czech": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Slovak": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Slovenian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Croatian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Serbian (Cyrillic)": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Bulgarian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Romanian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Hungarian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Swedish": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Danish": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Norwegian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Finnish": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Icelandic": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Estonian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Latvian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Lithuanian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Greek": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Russian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Ukrainian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Turkish": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Irish": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Welsh": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Catalan": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Basque": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Galician": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Latin": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Chinese (simplified)": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Chinese (traditional)": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Japanese": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Korean": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Arabic": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Hebrew": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Hindi": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Bengali": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Tamil": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Vietnamese": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Thai": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Indonesian": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Malay": {
+   "group": "Languages",
+   "meaning": "",
+   "kind": "Text in the interface"
+  },
+  "Yellow": {
+   "group": "Colours",
+   "meaning": "Colour name (highlight palette). Adjective form used on its own as a name.",
+   "kind": "Text in the interface"
+  },
+  "Light green": {
+   "group": "Colours",
+   "meaning": "Colour name: a pale green.",
+   "kind": "Text in the interface"
+  },
+  "Light blue": {
+   "group": "Colours",
+   "meaning": "Colour name: a pale blue.",
+   "kind": "Text in the interface"
+  },
+  "Pink": {
+   "group": "Colours",
+   "meaning": "Colour name.",
+   "kind": "Text in the interface"
+  },
+  "Peach": {
+   "group": "Colours",
+   "meaning": "Colour name: a pale orange-pink.",
+   "kind": "Text in the interface"
+  },
+  "Lavender": {
+   "group": "Colours",
+   "meaning": "Colour name: a pale purple.",
+   "kind": "Text in the interface"
+  },
+  "Red": {
+   "group": "Colours",
+   "meaning": "Colour name.",
+   "kind": "Text in the interface"
+  },
+  "Blue": {
+   "group": "Colours",
+   "meaning": "Colour name.",
+   "kind": "Text in the interface"
+  },
+  "Green": {
+   "group": "Colours",
+   "meaning": "Colour name.",
+   "kind": "Text in the interface"
+  },
+  "Orange": {
+   "group": "Colours",
+   "meaning": "Colour name.",
+   "kind": "Text in the interface"
+  },
+  "Purple": {
+   "group": "Colours",
+   "meaning": "Colour name.",
+   "kind": "Text in the interface"
+  },
+  "Black": {
+   "group": "Colours",
+   "meaning": "Colour name.",
+   "kind": "Text in the interface"
+  },
+  "Continue": {
+   "group": "Actions",
+   "meaning": "Button: go on with what was started (after a warning).",
+   "kind": "Text in the interface"
+  },
+  "Next": {
+   "group": "Actions",
+   "meaning": "Button: go to the next item (change, page, step).",
+   "kind": "Text in the interface"
+  },
+  "Previous": {
+   "group": "Actions",
+   "meaning": "Button: go to the previous item.",
+   "kind": "Text in the interface"
+  },
+  "Something went wrong": {
+   "group": "Messages",
+   "meaning": "Heading of an unexpected error message.",
+   "kind": "Text in the interface"
+  },
+  "Online": {
+   "group": "Interface",
+   "meaning": "Status word: connections to the internet are allowed.",
+   "kind": "Text in the interface"
+  },
+  "Offline": {
+   "group": "Interface",
+   "meaning": "Status word or setting: no network connections are made.",
+   "kind": "Text in the interface"
+  },
+  "Top left": {
+   "group": "Positions",
+   "meaning": "Position on a page or slide (where a watermark or number goes).",
+   "kind": "Text in the interface"
+  },
+  "Top centre": {
+   "group": "Positions",
+   "meaning": "Position on a page: top, centred.",
+   "kind": "Text in the interface"
+  },
+  "Top right": {
+   "group": "Positions",
+   "meaning": "Position on a page.",
+   "kind": "Text in the interface"
+  },
+  "Bottom left": {
+   "group": "Positions",
+   "meaning": "Position on a page.",
+   "kind": "Text in the interface"
+  },
+  "Bottom centre": {
+   "group": "Positions",
+   "meaning": "Position on a page: bottom, centred.",
+   "kind": "Text in the interface"
+  },
+  "Bottom right": {
+   "group": "Positions",
+   "meaning": "Position on a page.",
+   "kind": "Text in the interface"
+  }
+ }
+}

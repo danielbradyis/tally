@@ -1,0 +1,82 @@
+[package]
+name = "oscail-tally"
+version = "1.0.0-beta.1"
+description = "Tally (Oscail Office): tables, statistics and graphs that explain themselves"
+authors = ["Daniel Brady"]
+license = "MIT"
+repository = ""
+edition = "2024"
+rust-version = "1.90"
+
+[lib]
+name = "app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7.3", features = [] }
+
+# All dependencies are MIT or Apache-2.0.
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "2.12.4", features = [] }
+tauri-plugin-log = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-window-state = "2"
+# Seal keys (src/seal_key.rs; tally/seal/NOTES.md S1 and S10). ed25519-dalek is BSD-3-Clause, zeroize is
+# Apache-2.0 OR MIT, the rest MIT OR Apache-2.0. keyring-core gives the store interface and the mock store the tests use.
+ed25519-dalek = "3.0.0"
+keyring = "4.2.0"
+keyring-core = "1.0.1"
+getrandom = "0.4.3"
+zeroize = "1.9.2"
+sha2 = "0.11.1"
+base64 = "0.22"
+# Unicode NFC for names before they are signed (tally/seal/NOTES.md, Common rules). Unicode-3.0, already in the tree
+# through url and idna, so no new crate.
+icu_normalizer = { version = "2.3.0", default-features = false, features = ["compiled_data"] }
+
+# The project file, .tally (src/project_file.rs): read and written only by shared/oscail-format (AGENTS.md rule 10).
+# MIT; it brings zip (MIT), flate2 (MIT OR Apache-2.0) and their own small dependencies (THIRD_PARTY_LICENSES.md).
+oscail-format = { path = "../../shared/oscail-format" }
+
+# The network side of sealing (src/seal_net.rs): an HTTP client with TLS by rustls (ring provider) and the operating
+# system's root store (rustls-native-certs); no gzip, no webpki-roots (rustls-platform-verifier was not taken: it pulls
+# webpki-root-certs, CDLA-Permissive-2.0, which cargo deny refuses). ureq MIT OR Apache-2.0, rustls and
+# rustls-native-certs Apache-2.0 OR ISC OR MIT, ring Apache-2.0 AND ISC.
+ureq = { version = "3.5.2", default-features = false, features = ["rustls-no-provider"] }
+rustls-native-certs = "0.8.3"
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+
+# The Linux presence check (src/presence.rs; tally/seal/NOTES.md S1 and S10): polkit over the system bus. Both MIT.
+[target.'cfg(target_os = "linux")'.dependencies]
+zbus = "6.3.0"
+zbus_polkit = "6.0.0"
+# zbus's own runtime (MIT, already in the tree through zbus), to wait for a reply off Tauri's async runtime.
+zruntime = { version = "0.2.3", features = ["helper"] }
+
+# Windows presence check: Windows Hello through UserConsentVerifier. MIT OR Apache-2.0, already in the tree through Tauri.
+# Win32_Storage_FileSystem: GetFileInformationByHandle, a file's identity and link count (lib.rs file_id).
+[target.'cfg(target_os = "windows")'.dependencies]
+windows = { version = "0.62.2", features = ["Security_Credentials_UI", "Win32_System_WinRT", "Win32_UI_WindowsAndMessaging", "Win32_Foundation", "Win32_Storage_FileSystem"] }
+windows-future = "0.3.2"
+
+# macOS presence check: LocalAuthentication. Zlib OR Apache-2.0 OR MIT (MIT taken), objc2 and block2 already in the tree.
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6.5"
+block2 = "0.6.2"
+objc2-foundation = { version = "0.3.2", features = ["NSError", "NSString"] }
+objc2-local-authentication = { version = "0.3.2", default-features = false, features = ["std", "block2", "LAContext", "LAError"] }
+
+[dev-dependencies]
+# Test certificates for the local TLS server in src/seal_net_tests.rs (MIT OR Apache-2.0; tests only, not shipped).
+rcgen = { version = "0.14.10", default-features = false, features = ["crypto", "ring"] }
+
+# Low-memory release build (this PC has 7.7 GB): no LTO, more codegen units, size-optimised.
+[profile.release]
+opt-level = "s"
+codegen-units = 16
+lto = false

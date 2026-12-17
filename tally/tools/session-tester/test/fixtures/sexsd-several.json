@@ -1,0 +1,166 @@
+{
+ "made_by": "test/make-sexsd-fixtures.mjs",
+ "dataset": {
+  "columns": [
+   "id",
+   "side",
+   "sex",
+   "body weight",
+   "fat mass"
+  ],
+  "rows": [
+   [
+    "S001",
+    "side A",
+    "female",
+    30.7,
+    29.26
+   ],
+   [
+    "S002",
+    "side A",
+    "male",
+    31.41,
+    29.15
+   ],
+   [
+    "S003",
+    "side A",
+    "female",
+    31.47,
+    37.56
+   ],
+   [
+    "S004",
+    "side A",
+    "male",
+    25.14,
+    25.92
+   ],
+   [
+    "S005",
+    "side A",
+    "female",
+    29.77,
+    30.36
+   ],
+   [
+    "S006",
+    "side A",
+    "male",
+    25.44,
+    27.4
+   ],
+   [
+    "S007",
+    "side A",
+    "female",
+    28.84,
+    39.85
+   ],
+   [
+    "S008",
+    "side A",
+    "male",
+    29.79,
+    31.9
+   ],
+   [
+    "S009",
+    "side A",
+    "female",
+    38.34,
+    40.62
+   ],
+   [
+    "S010",
+    "side B",
+    "male",
+    30.29,
+    32.91
+   ],
+   [
+    "S011",
+    "side B",
+    "female",
+    36.52,
+    29.26
+   ],
+   [
+    "S012",
+    "side B",
+    "male",
+    31.69,
+    33.78
+   ],
+   [
+    "S013",
+    "side B",
+    "female",
+    30.79,
+    26.81
+   ],
+   [
+    "S014",
+    "side B",
+    "male",
+    31.73,
+    29.81
+   ],
+   [
+    "S015",
+    "side B",
+    "female",
+    29.69,
+    33.35
+   ],
+   [
+    "S016",
+    "side B",
+    "male",
+    34.37,
+    32.24
+   ],
+   [
+    "S017",
+    "side B",
+    "female",
+    27.3,
+    30.59
+   ],
+   [
+    "S018",
+    "side B",
+    "male",
+    30.61,
+    29.56
+   ]
+  ],
+  "seed": 704,
+  "generator": "Tally stats.js rng, sfc32-v2",
+  "digits": 2,
+  "notes": [
+   "Several results for each one: 2, each in its own column."
+  ],
+  "results": [
+   {
+    "col": "body weight",
+    "kind": "number",
+    "role": "main",
+    "columns": {
+     "value": "body weight"
+    },
+    "digits": 2
+   },
+   {
+    "col": "fat mass",
+    "kind": "number",
+    "role": "main",
+    "columns": {
+     "value": "fat mass"
+    },
+    "digits": 2
+   }
+  ]
+ }
+}

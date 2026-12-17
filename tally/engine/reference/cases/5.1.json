@@ -1,0 +1,38 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"5.1","name":"Holm, Bonferroni, Sidak"},
+ "cases": [
+  {"id":"bh1995.holm","method":"holm","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/1"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/1"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.3","value":0.11399999999999999,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.8","value":0.32130000000000003,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"uniform20.bonferroni","method":"bonferroni","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/11"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/11"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p.10","value":0.976129,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"uniform20.holm","method":"holm","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/12"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/12"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.1","value":0.43962199999999996,"tolerance":{"abs":1e-12}},
+    {"name":"p.10","value":0.976129,"tolerance":{"abs":1e-12}},
+    {"name":"adjusted.17","value":0.26692,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"mixed30.holm","method":"holm","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/23"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/23"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.0","value":0.76921637,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"mixed30.bonferroni","method":"bonferroni","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/22"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/22"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p.18","value":0.99050722,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"zeros_ones.holm","method":"holm","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/45"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/45"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.3","value":0.6000000000000001,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"small_many.bonferroni","method":"bonferroni","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/77"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/77"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p.8","value":0.0678915561,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"small_many.holm","method":"holm","data":{"storedIn":"engine/multiplicity/test/reference.json","at":"/cases/78"},"reference":{"kind":"Python","tool":"statsmodels, NumPy, SciPy","version":"statsmodels 0.15.0, NumPy 2.5.3, SciPy 1.18.1","call":"make_reference.py, statsmodels 0.15.0, numpy 2.5.3, scipy 1.18.1","storedIn":"engine/multiplicity/test/reference.json","at":"/cases/78"},"test":{"file":"engine/multiplicity/test/stepup.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"adjusted.9","value":2.3100000000000002e-8,"tolerance":{"abs":1e-12}}
+   ]}
+ ]}

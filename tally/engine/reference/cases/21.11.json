@@ -1,0 +1,76 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"21.11","name":"Change-point (Pettitt, PELT)"},
+ "cases": [
+  {"id":"cases.pelt.0","method":"three_steps_n300","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/pelt/0"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/pelt/0"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sigma","value":0.9358692602544727,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"cases.pelt.1","method":"one_step_n60","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/pelt/1"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/pelt/1"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sigma","value":0.5929513314662592,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"cases.pelt.4","method":"noise_n200","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/pelt/4"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/pelt/4"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sigma","value":2.1246024900097615,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"cases.pelt.5","method":"many_n500","data":{"storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/pelt/5"},"reference":{"kind":"Python","tool":"pymannkendall, ruptures","version":"pymannkendall 1.4.3, ruptures 1.1.10","call":"pymannkendall 1.4.3; ruptures 1.1.10; brute force with exact fractions","storedIn":"engine/ranks/test/b1_reference.json","at":"/cases/pelt/5"},"test":{"file":"engine/ranks/test/b1_reference.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sigma","value":0.9636507494409216,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"pettitt.shift.40","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/11/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R formula","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/11"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.000777913282277222,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"pettitt.ties.30","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/12/args"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"R formula","storedIn":"engine/ranks/test/r_ranks2.json","at":"/cases/12"},"test":{"file":"engine/ranks/test/ranks2.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.54051120235079,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"pettitt.exact.8","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/17/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/17"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":42},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0285714285714286,"tolerance":{"abs":1e-12}},
+    {"name":"p (2)","value":0.0285714285714286,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.exact.8.approx","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/18/args"},"reference":{"kind":"R","tool":"R, trend","version":"trend 1.1.10","call":"R function trend::pettitt.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/18"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pApprox","value":0.138966902445603,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.exact.9.approx","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/20/args"},"reference":{"kind":"R","tool":"R, trend","version":"trend 1.1.10","call":"R function trend::pettitt.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/20"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pApprox","value":0.103331213757769,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.null.9","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/21/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/21"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":42},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.485119047619048,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.null.9.approx","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/22/args"},"reference":{"kind":"R","tool":"R, trend","version":"trend 1.1.10","call":"R function trend::pettitt.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/22"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pApprox","value":0.688307573730825,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.ties.10","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/23/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/23"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":42},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.00793650793650794,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.ties.10.approx","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/24/args"},"reference":{"kind":"R","tool":"R, trend","version":"trend 1.1.10","call":"R function trend::pettitt.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/24"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pApprox","value":0.066142502976602,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.ties.11","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/25/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/25"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":42},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0352669552669553,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.ties.11.approx","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/26/args"},"reference":{"kind":"R","tool":"R, trend","version":"trend 1.1.10","call":"R function trend::pettitt.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/26"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pApprox","value":0.151147749426122,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.ties.heavy.12","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/27/args"},"reference":{"kind":"independent code","tool":"code written for the check (R); no library routine is named","version":"not recorded","call":"R brute force","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/27"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":42},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0141414141414141,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.ties.heavy.12.approx","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/28/args"},"reference":{"kind":"R","tool":"R, trend","version":"trend 1.1.10","call":"R function trend::pettitt.test","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/28"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pApprox","value":0.0919067296286862,"tolerance":{"abs":1e-12}}
+   ]},
+  {"id":"pettitt.mc.20","method":"pettitt","data":{"storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/29/args"},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"R Monte Carlo","storedIn":"engine/ranks/test/r_ties4.json","at":"/cases/29"},"test":{"file":"engine/ranks/test/r_ties4.test.mjs","line":38},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.839115,"tolerance":{"abs":0.00183712422535195}}
+   ]}
+ ]}

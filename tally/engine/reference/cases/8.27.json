@@ -1,0 +1,216 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"8.27","name":"Named curve forms"},
+ "cases": [
+  {"id":"cases.LINE","method":"cases.LINE","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/LINE/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/LINE"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":2.586655128205134,"tolerance":{"abs":2.596655128205134e-8}},
+    {"name":"se.a","value":0.3247683204137068,"tolerance":{"abs":3.247683204137068e-8}},
+    {"name":"estimates.b","value":1.750215734265734,"tolerance":{"abs":1.7602157342657343e-8}},
+    {"name":"se.b","value":0.05001370451182563,"tolerance":{"abs":5.0013704511825624e-9}},
+    {"name":"rss","value":3.576960013764576,"tolerance":{"abs":3.576960013764576e-9}},
+    {"name":"sigma","value":0.5980769192808377,"tolerance":{"abs":5.9807691928083776e-9}}
+   ]},
+  {"id":"cases.QUAD","method":"cases.QUAD","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/QUAD/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/QUAD"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":2.119704120879124,"tolerance":{"abs":2.129704120879124e-8}},
+    {"name":"se.a","value":0.7814189124226157,"tolerance":{"abs":7.814189124226157e-8}},
+    {"name":"estimates.b","value":-1.417853521478523,"tolerance":{"abs":1.427853521478523e-8}},
+    {"name":"se.b","value":0.3302550110569393,"tolerance":{"abs":3.3025501105693926e-8}},
+    {"name":"estimates.c","value":0.376390084915085,"tolerance":{"abs":3.86390084915085e-9}},
+    {"name":"se.c","value":0.02892821687243375,"tolerance":{"abs":2.892821687243375e-9}},
+    {"name":"rss","value":10.052142877799747,"tolerance":{"abs":1.0052142877799748e-8}},
+    {"name":"sigma","value":1.056837151220552,"tolerance":{"abs":1.0568371512205521e-8}}
+   ]},
+  {"id":"cases.CUBIC","method":"cases.CUBIC","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/CUBIC/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/CUBIC"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":0.760575904977374,"tolerance":{"abs":7.70575904977374e-9}},
+    {"name":"se.a","value":0.3477178827309935,"tolerance":{"abs":3.477178827309935e-8}},
+    {"name":"estimates.b","value":2.260765129641598,"tolerance":{"abs":2.2707651296415982e-8}},
+    {"name":"se.b","value":0.2467500158509441,"tolerance":{"abs":2.467500158509441e-8}},
+    {"name":"estimates.c","value":-1.408143934496875,"tolerance":{"abs":1.4181439344968748e-8}},
+    {"name":"se.c","value":0.06860269477295343,"tolerance":{"abs":6.860269477295343e-9}},
+    {"name":"estimates.d","value":0.5798852689793866,"tolerance":{"abs":5.8988526897938665e-9}},
+    {"name":"se.d","value":0.02868064640870914,"tolerance":{"abs":2.8680646408709138e-9}},
+    {"name":"rss","value":8.098747383771823,"tolerance":{"abs":8.098747383771824e-9}},
+    {"name":"sigma","value":0.8580499764938373,"tolerance":{"abs":8.580499764938373e-9}}
+   ]},
+  {"id":"cases.LOGX","method":"cases.LOGX","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/LOGX/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/LOGX"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":2.092930534868569,"tolerance":{"abs":2.102930534868569e-8}},
+    {"name":"se.a","value":0.2623348464886818,"tolerance":{"abs":2.6233484648868183e-8}},
+    {"name":"estimates.b","value":2.901084567617045,"tolerance":{"abs":2.911084567617045e-8}},
+    {"name":"se.b","value":0.08646394293580795,"tolerance":{"abs":8.646394293580794e-9}},
+    {"name":"rss","value":2.105164534313981,"tolerance":{"abs":2.105164534313981e-9}},
+    {"name":"sigma","value":0.4588207203597044,"tolerance":{"abs":4.588207203597044e-9}}
+   ]},
+  {"id":"cases.POWER","method":"cases.POWER","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/POWER/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/POWER"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":2.486533314255691,"tolerance":{"abs":0.0000035525052306186597}},
+    {"name":"se.a","value":0.1065971916362969,"tolerance":{"abs":0.000001065971916362969}},
+    {"name":"estimates.b","value":0.7011031684233537,"tolerance":{"abs":8.072230636338948e-7}},
+    {"name":"se.b","value":0.0106119895210541,"tolerance":{"abs":1.06119895210541e-7}},
+    {"name":"rss","value":3.992688360824029,"tolerance":{"abs":3.992688360824029e-9}},
+    {"name":"sigma","value":0.6318772318120055,"tolerance":{"abs":6.318772318120055e-9}}
+   ]},
+  {"id":"cases.INVERSE","method":"cases.INVERSE","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/INVERSE/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/INVERSE"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":1.033639478711025,"tolerance":{"abs":1.043639478711025e-8}},
+    {"name":"se.a","value":0.1207928269187498,"tolerance":{"abs":1.207928269187498e-8}},
+    {"name":"estimates.b","value":4.033823160863319,"tolerance":{"abs":4.0438231608633194e-8}},
+    {"name":"se.b","value":0.08936581582991757,"tolerance":{"abs":8.936581582991757e-9}},
+    {"name":"rss","value":1.184034789065229,"tolerance":{"abs":1.184034789065229e-9}},
+    {"name":"sigma","value":0.3440980658279306,"tolerance":{"abs":3.4409806582793062e-9}}
+   ]},
+  {"id":"cases.HILL","method":"cases.HILL","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/HILL/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/HILL"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.Vmax","value":100.80284366022067,"tolerance":{"abs":0.00011616951753101852}},
+    {"name":"se.Vmax","value":1.536667387079785,"tolerance":{"abs":0.000015366673870797852}},
+    {"name":"estimates.K","value":5.06973410026337,"tolerance":{"abs":0.000006441692477292047}},
+    {"name":"se.K","value":0.1371958377028678,"tolerance":{"abs":0.0000013719583770286783}},
+    {"name":"estimates.n","value":2.010274814557147,"tolerance":{"abs":0.0000030404074460513063}},
+    {"name":"se.n","value":0.1030132631494159,"tolerance":{"abs":0.0000010301326314941592}},
+    {"name":"rss","value":46.96788354120935,"tolerance":{"abs":4.696788354120936e-8}},
+    {"name":"sigma","value":2.066351275716546,"tolerance":{"abs":2.066351275716546e-8}}
+   ]},
+  {"id":"cases.EXP2","method":"cases.EXP2","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/EXP2/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/EXP2"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a1","value":57.8982639164608,"tolerance":{"abs":0.00006787048450850382}},
+    {"name":"se.a1","value":0.9972220592043024,"tolerance":{"abs":0.000009972220592043025}},
+    {"name":"estimates.k1","value":1.222877122694476,"tolerance":{"abs":0.0000016038989283766948}},
+    {"name":"se.k1","value":0.03810218056822187,"tolerance":{"abs":3.8102180568221875e-7}},
+    {"name":"estimates.a2","value":31.11915539195401,"tolerance":{"abs":0.00003789494919242019}},
+    {"name":"se.a2","value":0.6775793800466181,"tolerance":{"abs":0.0000067757938004661815}},
+    {"name":"estimates.k2","value":0.1082327970776648,"tolerance":{"abs":1.8159389672993824e-7}},
+    {"name":"se.k2","value":0.007336109965227346,"tolerance":{"abs":7.336109965227346e-8}},
+    {"name":"estimates.c","value":5.14073336823015,"tolerance":{"abs":0.000010208827041807503}},
+    {"name":"se.c","value":0.5068093673577352,"tolerance":{"abs":0.000005068093673577352}},
+    {"name":"rss","value":5.635750588314155,"tolerance":{"abs":5.6357505883141555e-9}},
+    {"name":"sigma","value":0.5446268924837759,"tolerance":{"abs":5.44626892483776e-9}},
+    {"name":"estimates.k1 (2)","value":1.222877122694476,"tolerance":{"abs":0.00001}}
+   ]},
+  {"id":"cases.GAUSS","method":"cases.GAUSS","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/GAUSS/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/GAUSS"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.A","value":9.647852568227961,"tolerance":{"abs":0.000011711173068894587}},
+    {"name":"se.A","value":0.2063320500666628,"tolerance":{"abs":0.000002063320500666628}},
+    {"name":"estimates.m","value":4.963684711107808,"tolerance":{"abs":0.0000053406514751970425}},
+    {"name":"se.m","value":0.03769667640892351,"tolerance":{"abs":3.7696676408923517e-7}},
+    {"name":"estimates.s","value":1.526537024319574,"tolerance":{"abs":0.0000019035413294244317}},
+    {"name":"se.s","value":0.03770043051048578,"tolerance":{"abs":3.770043051048578e-7}},
+    {"name":"rss","value":1.720068301474167,"tolerance":{"abs":1.720068301474167e-9}},
+    {"name":"sigma","value":0.3505167920854421,"tolerance":{"abs":3.5051679208544214e-9}}
+   ]},
+  {"id":"cases.ARRHENIUS","method":"cases.ARRHENIUS","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/ARRHENIUS/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/cases/ARRHENIUS"},"test":{"file":"engine/nls/test/forms.test.mjs","line":47},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.A","value":1069580598.971969,"tolerance":{"abs":2788.272777119879}},
+    {"name":"se.A","value":171869217.814791,"tolerance":{"abs":1718.69217814791}},
+    {"name":"estimates.Ea","value":50186.46098599528,"tolerance":{"abs":0.054638349802003626}},
+    {"name":"se.Ea","value":445.1888816008345,"tolerance":{"abs":0.004451888816008345}},
+    {"name":"rss","value":0.1928479867471461,"tolerance":{"abs":1.928479867471461e-10}},
+    {"name":"sigma","value":0.132407081226162,"tolerance":{"abs":1.32407081226162e-9}}
+   ]},
+  {"id":"cases.LINE.year","method":"cases.LINE.year","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/LINE.year/x"},"reference":{"kind":"independent code","tool":"code written for the check (mpmath, Python); no library routine is named","version":"mpmath 1.4.1, Python 3.13.18","call":"tool: {\"python\":\"3.13.18\",\"mpmath\":\"1.4.1\",\"method\":\"exact rational normal equations (fractions), 50-digit square roots\",\"command\":\"python3 make-forms-shifted-refs.py\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/LINE.year"},"test":{"file":"engine/nls/test/forms.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":-1998.1172494172495,"tolerance":{"abs":0.00022867376965892084}},
+    {"name":"se.a","value":28.862044717195896,"tolerance":{"abs":0.000028862044717195894}},
+    {"name":"estimates.b","value":0.9951048951048951,"tolerance":{"abs":1.1383051053930784e-7}},
+    {"name":"se.b","value":0.01432002102881834,"tolerance":{"abs":1.432002102881834e-8}},
+    {"name":"rss","value":0.29324009324009326,"tolerance":{"abs":2.932400932400933e-9}}
+   ]},
+  {"id":"cases.QUAD.year","method":"cases.QUAD.year","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/QUAD.year/x"},"reference":{"kind":"independent code","tool":"code written for the check (mpmath, Python); no library routine is named","version":"mpmath 1.4.1, Python 3.13.18","call":"tool: {\"python\":\"3.13.18\",\"mpmath\":\"1.4.1\",\"method\":\"exact rational normal equations (fractions), 50-digit square roots\",\"command\":\"python3 make-forms-shifted-refs.py\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/QUAD.year"},"test":{"file":"engine/nls/test/forms.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":195128.786013986,"tolerance":{"abs":0.03948779882646196}},
+    {"name":"se.a","value":19974.920225063357,"tolerance":{"abs":0.019974920225063357}},
+    {"name":"estimates.b","value":-194.6657842157842,"tolerance":{"abs":0.000039287924600291815}},
+    {"name":"se.b","value":19.821346178713398,"tolerance":{"abs":0.000019821346178713396}},
+    {"name":"estimates.c","value":0.04855144855144855,"tolerance":{"abs":9.772371470393637e-9}},
+    {"name":"se.c","value":0.004917226615248782,"tolerance":{"abs":4.9172266152487815e-9}},
+    {"name":"rss","value":0.29043956043956043,"tolerance":{"abs":2.9043956043956045e-9}}
+   ]},
+  {"id":"cases.QUAD.date","method":"cases.QUAD.date","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/QUAD.date/x"},"reference":{"kind":"independent code","tool":"code written for the check (mpmath, Python); no library routine is named","version":"mpmath 1.4.1, Python 3.13.18","call":"tool: {\"python\":\"3.13.18\",\"mpmath\":\"1.4.1\",\"method\":\"exact rational normal equations (fractions), 50-digit square roots\",\"command\":\"python3 make-forms-shifted-refs.py\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/QUAD.date"},"test":{"file":"engine/nls/test/forms.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":98293689.83046953,"tolerance":{"abs":19.789187019196497}},
+    {"name":"se.a","value":9959818.036149545,"tolerance":{"abs":9.959818036149544}},
+    {"name":"estimates.b","value":-4369.11933066933,"tolerance":{"abs":0.0008795164181870272}},
+    {"name":"se.b","value":442.60448512009424,"tolerance":{"abs":0.0004426044851200942}},
+    {"name":"estimates.c","value":0.04855144855144855,"tolerance":{"abs":9.772371470393637e-9}},
+    {"name":"se.c","value":0.004917226615248782,"tolerance":{"abs":4.9172266152487815e-9}},
+    {"name":"rss","value":0.29043956043956043,"tolerance":{"abs":2.9043956043956045e-9}}
+   ]},
+  {"id":"cases.CUBIC.kelvin","method":"cases.CUBIC.kelvin","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/CUBIC.kelvin/x"},"reference":{"kind":"independent code","tool":"code written for the check (mpmath, Python); no library routine is named","version":"mpmath 1.4.1, Python 3.13.18","call":"tool: {\"python\":\"3.13.18\",\"mpmath\":\"1.4.1\",\"method\":\"exact rational normal equations (fractions), 50-digit square roots\",\"command\":\"python3 make-forms-shifted-refs.py\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/CUBIC.kelvin"},"test":{"file":"engine/nls/test/forms.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":-55380.430864468864,"tolerance":{"abs":0.011954546571887157}},
+    {"name":"se.a","value":6416.503485440271,"tolerance":{"abs":0.006416503485440271}},
+    {"name":"estimates.b","value":533.1532505272505,"tolerance":{"abs":0.00011524097010690084}},
+    {"name":"se.b","value":61.92564505417579,"tolerance":{"abs":0.00006192564505417579}},
+    {"name":"estimates.c","value":-1.7123120213120213,"tolerance":{"abs":3.703954545790175e-7}},
+    {"name":"se.c","value":0.19916425244781538,"tolerance":{"abs":1.9916425244781537e-7}},
+    {"name":"estimates.d","value":0.001834887334887335,"tolerance":{"abs":3.969509857124186e-10}},
+    {"name":"se.d","value":0.00021346225222368517,"tolerance":{"abs":2.1346225222368516e-10}},
+    {"name":"rss","value":0.27022977022977024,"tolerance":{"abs":2.7022977022977023e-9}}
+   ]},
+  {"id":"cases.LINE.million","method":"cases.LINE.million","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/LINE.million/x"},"reference":{"kind":"independent code","tool":"code written for the check (mpmath, Python); no library routine is named","version":"mpmath 1.4.1, Python 3.13.18","call":"tool: {\"python\":\"3.13.18\",\"mpmath\":\"1.4.1\",\"method\":\"exact rational normal equations (fractions), 50-digit square roots\",\"command\":\"python3 make-forms-shifted-refs.py\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/LINE.million"},"test":{"file":"engine/nls/test/forms.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":-995102.8515151516,"tolerance":{"abs":0.11383038494053448}},
+    {"name":"se.a","value":14320.099789019321,"tolerance":{"abs":0.01432009978901932}},
+    {"name":"estimates.b","value":0.9951048951048951,"tolerance":{"abs":1.1383051053930784e-7}},
+    {"name":"se.b","value":0.01432002102881834,"tolerance":{"abs":1.432002102881834e-8}},
+    {"name":"rss","value":0.29324009324009326,"tolerance":{"abs":2.932400932400933e-9}}
+   ]},
+  {"id":"cases.LOGX.far","method":"cases.LOGX.far","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/LOGX.far/x"},"reference":{"kind":"independent code","tool":"code written for the check (mpmath, Python); no library routine is named","version":"mpmath 1.4.1, Python 3.13.18","call":"tool: {\"python\":\"3.13.18\",\"mpmath\":\"1.4.1\",\"method\":\"exact rational normal equations (fractions), 50-digit square roots\",\"command\":\"python3 make-forms-shifted-refs.py\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/LOGX.far"},"test":{"file":"engine/nls/test/forms.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":-6909.6953660193285,"tolerance":{"abs":0.0007902429443850021}},
+    {"name":"se.a","value":99.27340778306917,"tolerance":{"abs":0.00009927340778306918}},
+    {"name":"estimates.b","value":1000.5753771219017,"tolerance":{"abs":0.00011441744380046877}},
+    {"name":"se.b","value":14.3599060882786,"tolerance":{"abs":0.000014359906088278598}},
+    {"name":"rss","value":0.29166356156472617,"tolerance":{"abs":2.9166356156472618e-9}}
+   ]},
+  {"id":"cases.INVERSE.far","method":"cases.INVERSE.far","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/INVERSE.far/x"},"reference":{"kind":"independent code","tool":"code written for the check (mpmath, Python); no library routine is named","version":"mpmath 1.4.1, Python 3.13.18","call":"tool: {\"python\":\"3.13.18\",\"mpmath\":\"1.4.1\",\"method\":\"exact rational normal equations (fractions), 50-digit square roots\",\"command\":\"python3 make-forms-shifted-refs.py\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms-shifted.json","at":"/cases/INVERSE.far"},"test":{"file":"engine/nls/test/forms.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":1008.0895783749867,"tolerance":{"abs":0.00011514637621954834}},
+    {"name":"se.a","value":14.337418382049682,"tolerance":{"abs":0.000014337418382049681}},
+    {"name":"estimates.b","value":-1006064.204339883,"tolerance":{"abs":0.11502243973545388}},
+    {"name":"se.b","value":14416.01930146558,"tolerance":{"abs":0.014416019301465579}},
+    {"name":"rss","value":0.2907506629387815,"tolerance":{"abs":2.907506629387815e-9}}
+   ]},
+  {"id":"extra.POWER.negative","method":"extra.POWER.negative","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/extra/POWER.negative/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/extra/POWER.negative"},"test":{"file":"engine/nls/test/forms.test.mjs","line":146},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a","value":-2.545889426619232,"tolerance":{"abs":0.000003486418041592731}},
+    {"name":"se.a","value":0.09405286149734995,"tolerance":{"abs":9.405286149734996e-7}},
+    {"name":"estimates.b","value":0.6954736259948352,"tolerance":{"abs":7.870198652338779e-7}},
+    {"name":"se.b","value":0.009154623923904263,"tolerance":{"abs":9.154623923904264e-8}},
+    {"name":"rss","value":3.020654651492749,"tolerance":{"abs":3.0206546514927493e-9}}
+   ]},
+  {"id":"extra.GAUSS.dip","method":"extra.GAUSS.dip","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/extra/GAUSS.dip/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/extra/GAUSS.dip"},"test":{"file":"engine/nls/test/forms.test.mjs","line":146},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.A","value":-9.895953454252604,"tolerance":{"abs":0.00001193380822778916}},
+    {"name":"se.A","value":0.2037854773536556,"tolerance":{"abs":0.000002037854773536556}},
+    {"name":"estimates.m","value":5.042503309864298,"tolerance":{"abs":0.0000053940326859409285}},
+    {"name":"se.m","value":0.03515293760766308,"tolerance":{"abs":3.5152937607663084e-7}},
+    {"name":"estimates.s","value":1.478364274429493,"tolerance":{"abs":0.0000018299104326677622}},
+    {"name":"se.s","value":0.03515461582382694,"tolerance":{"abs":3.515461582382694e-7}},
+    {"name":"rss","value":1.624975211060122,"tolerance":{"abs":1.6249752110601222e-9}}
+   ]},
+  {"id":"extra.HILL.negative","method":"extra.HILL.negative","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/extra/HILL.negative/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/extra/HILL.negative"},"test":{"file":"engine/nls/test/forms.test.mjs","line":146},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.Vmax","value":-99.1605367017655,"tolerance":{"abs":0.00011661363138226237}},
+    {"name":"se.Vmax","value":1.745309468049687,"tolerance":{"abs":0.000017453094680496872}},
+    {"name":"estimates.K","value":4.802755813434866,"tolerance":{"abs":0.000006303180371669325}},
+    {"name":"se.K","value":0.1500424558234459,"tolerance":{"abs":0.0000015004245582344594}},
+    {"name":"estimates.n","value":2.079988505218028,"tolerance":{"abs":0.000003376319031042281}},
+    {"name":"se.n","value":0.1296330525824253,"tolerance":{"abs":0.0000012963305258242531}},
+    {"name":"rss","value":67.93684208514455,"tolerance":{"abs":6.793684208514455e-8}}
+   ]},
+  {"id":"extra.EXP2.risefall","method":"extra.EXP2.risefall","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/extra/EXP2.risefall/x"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::nls (Gauss-Newton, tol 1e-6: its numerical derivatives allow no tighter), stats::lm\",\"command\":\"Rscript make-forms-refs.R\",\"gasConstant\":8.314462618}","storedIn":"docs/jobs/partly-finish/c/refs/refs-forms.json","at":"/extra/EXP2.risefall"},"test":{"file":"engine/nls/test/forms.test.mjs","line":146},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"estimates.a1","value":-82.39599046808189,"tolerance":{"abs":0.00010018986179284971}},
+    {"name":"se.a1","value":1.779387132476782,"tolerance":{"abs":0.00001779387132476782}},
+    {"name":"estimates.k1","value":1.524953203135047,"tolerance":{"abs":0.00000215937465501955}},
+    {"name":"se.k1","value":0.06344214518845032,"tolerance":{"abs":6.344214518845033e-7}},
+    {"name":"estimates.a2","value":80.0810809611507,"tolerance":{"abs":0.00009391891545040894}},
+    {"name":"se.a2","value":1.383783448925824,"tolerance":{"abs":0.000013837834489258243}},
+    {"name":"estimates.k2","value":0.1566026878272368,"tolerance":{"abs":2.0528759810014301e-7}},
+    {"name":"se.k2","value":0.004868491027290621,"tolerance":{"abs":4.8684910272906214e-8}},
+    {"name":"estimates.c","value":0.881236799084245,"tolerance":{"abs":0.000005478748680903078}},
+    {"name":"se.c","value":0.4597511881818833,"tolerance":{"abs":0.000004597511881818833}},
+    {"name":"rss","value":14.612547813595969,"tolerance":{"abs":1.4612547813595969e-8}}
+   ]}
+ ]}

@@ -1,0 +1,363 @@
+{
+ "id": "ordinal2",
+ "test": "Proportional-odds model with both questions and their interaction (cumulative odds ratios)",
+ "family": "nonparametric",
+ "for": "Does an ordered score (for example a severity grade or a count of tries) differ with a treatment, and does its effect depend on a second factor (for example sex)?",
+ "plain": "Compares ordered scores as cumulative odds ratios: above 1, higher scores are more likely. It uses only the order of the scores, not the gaps between them. It first asks whether the effect of the treatment depends on the second factor, then gives that effect where it is read.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "ordered",
+   "title": "Values that can be put in order",
+   "plain": "You can say which of two values is larger, even if the gaps between values are not equal (scores, ratings, counts, measurements)."
+  },
+  {
+   "id": "proportional-odds",
+   "title": "The same ratio at every cut of the score",
+   "plain": "The treatment should shift the whole score up or down by about the same amount, not change only the low or only the high scores."
+  }
+ ],
+ "notFor": "Not for measurements with equal steps (use two-way ANOVA) or for unordered categories. Not when the treatment changes only the low or only the high scores. Read the interaction first.",
+ "example": {
+  "title": "Nights before mating by adult and juvenile noise in female field crickets",
+  "question": "Does traffic noise heard as an adult change how many nights a female cricket goes without mating, and does that depend on the noise she heard as a juvenile?",
+  "source": "Welsh et al., Consistent traffic noise impacts few fitness-related traits in a field cricket, BMC Ecology and Evolution; Zenodo 10426209 (Dryad doi:10.5061/dryad.9w0vt4bnx). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "The 63 females of those crickets. The score is the nights without mating before the first mating, 0 to 4 (4: did not mate in the four nights tried). Crickets were reared in shared boxes, so they are not fully independent and the P values are optimistic.",
+  "dataSha": "b23ffe25c80cfb135facba978798bcd50712f08bb6f1c3c70dc2116af851127c"
+ },
+ "result": {
+  "words": "There was no significant interaction between adult noise and juvenile noise for nights without mating (proportional-odds model, LR χ²(1) = 0.05, P = 0.82). Across all juvenile noise groups, the cumulative odds ratio for 70 dBA against silent (above 1: higher scores) was 1.11 (95% CI 0.42 to 2.92; Holm-adjusted P = 0.83).",
+  "head": [
+   "Adult noise",
+   "Juvenile noise",
+   "n",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "rows": [
+   [
+    "silent",
+    "70 dBA",
+    "16",
+    "9",
+    "3",
+    "0",
+    "2",
+    "2"
+   ],
+   [
+    "silent",
+    "silent",
+    "15",
+    "8",
+    "5",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "70 dBA",
+    "70 dBA",
+    "13",
+    "8",
+    "0",
+    "2",
+    "1",
+    "2"
+   ],
+   [
+    "70 dBA",
+    "silent",
+    "19",
+    "9",
+    "6",
+    "1",
+    "1",
+    "2"
+   ],
+   [
+    "Term",
+    "df",
+    "LR χ²",
+    "P"
+   ],
+   [
+    "Adult noise × Juvenile noise",
+    "1",
+    "0.05",
+    "0.8211"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "ordinal_two_way",
+   "scale": "log",
+   "factors": {
+    "factor": "factor",
+    "by": "by"
+   },
+   "levels": {
+    "factor": [
+     "silent",
+     "70 dBA"
+    ],
+    "by": [
+     "70 dBA",
+     "silent"
+    ],
+    "score": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "unusedLevels": [],
+   "cells": [
+    {
+     "levels": {
+      "factor": "silent",
+      "by": "70 dBA"
+     },
+     "n": 16,
+     "counts": [
+      9,
+      3,
+      0,
+      2,
+      2
+     ],
+     "medianRank": 0
+    },
+    {
+     "levels": {
+      "factor": "silent",
+      "by": "silent"
+     },
+     "n": 15,
+     "counts": [
+      8,
+      5,
+      0,
+      0,
+      2
+     ],
+     "medianRank": 0
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "by": "70 dBA"
+     },
+     "n": 13,
+     "counts": [
+      8,
+      0,
+      2,
+      1,
+      2
+     ],
+     "medianRank": 0
+    },
+    {
+     "levels": {
+      "factor": "70 dBA",
+      "by": "silent"
+     },
+     "n": 19,
+     "counts": [
+      9,
+      6,
+      1,
+      1,
+      2
+     ],
+     "medianRank": 1
+    }
+   ],
+   "model": {
+    "kind": "proportional_odds",
+    "link": "logit",
+    "thresholds": [
+     0.188117951761556,
+     1.1947985128904515,
+     1.4786382416861998,
+     1.9591793132168929
+    ],
+    "thresholdNames": [
+     "0|1",
+     "1|2",
+     "2|3",
+     "3|4"
+    ],
+    "logLik": -78.63368569047412,
+    "terms": [
+     "factor",
+     "by",
+     "factor:by"
+    ]
+   },
+   "test": {
+    "term": "factor:by",
+    "statistic": "LR",
+    "value": 0.051126982521111586,
+    "df": 1,
+    "p": 0.8211137166002713,
+    "shown": "0.82",
+    "belowFloor": false,
+    "present": false
+   },
+   "interaction": {
+    "term": "factor:by",
+    "statistic": "LR",
+    "value": 0.051126982521111586,
+    "df": 1,
+    "p": 0.8211137166002713,
+    "shown": "0.82",
+    "belowFloor": false,
+    "present": false
+   },
+   "effect": {
+    "kind": "ratio",
+    "measure": "cumulative_odds_ratio",
+    "direction": "higher_score",
+    "level": 0.95,
+    "interval": "profile",
+    "report": "main_effect",
+    "reason": "no_interaction",
+    "family": {
+     "adjustment": "holm",
+     "size": 1,
+     "rule": "each_against_control",
+     "control": "silent"
+    },
+    "contrasts": [
+     {
+      "estimate": 1.1111549457769403,
+      "logEstimate": 0.10539996607889439,
+      "se": 0.49156915870476764,
+      "interval": "profile",
+      "z": 0.2144153354873037,
+      "statistic": "LR",
+      "value": 0.045950840374530344,
+      "df": 1,
+      "p": 0.8302651847554606,
+      "shown": "0.83",
+      "belowFloor": false,
+      "pHolm": 0.8302651847554606,
+      "pHolmShown": "0.83",
+      "resultClass": "C0_inconclusive",
+      "rangeNotAdjustedNote": false
+     }
+    ]
+   },
+   "checks": [
+    {
+     "id": "proportional_odds",
+     "method": "likelihood_ratio_partial",
+     "on": "interaction_model",
+     "switchesTest": false,
+     "basis": "each_term",
+     "allTermsReason": "separation",
+     "threshold": 0.05,
+     "terms": [
+      null,
+      null,
+      null
+     ],
+     "outcome": "not_computable"
+    },
+    {
+     "id": "proportional_odds_brant",
+     "method": "brant",
+     "on": "interaction_model",
+     "switchesTest": false,
+     "outcome": "not_computable",
+     "reason": "rank-lost",
+     "nonNested": 0
+    },
+    {
+     "id": "units_per_cell",
+     "statistic": "smallest_n",
+     "value": 13,
+     "outcome": "unequal_cells",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "total": 63,
+    "byCell": [
+     16,
+     15,
+     13,
+     19
+    ]
+   },
+   "sensitivity": {
+    "id": "probit_link",
+    "basis": "link_choice",
+    "result": {
+     "interaction": {
+      "term": "factor:by",
+      "statistic": "LR",
+      "value": 0.028901591928843118,
+      "df": 1,
+      "p": 0.8650064544862653,
+      "shown": "0.87",
+      "belowFloor": false,
+      "present": false
+     },
+     "contrasts": [
+      null
+     ],
+     "kind": "difference",
+     "scale": "latent"
+    },
+    "sameClass": true
+   },
+   "sensitivityPartial": {
+    "id": "partial_proportional_odds",
+    "basis": "proportional_odds_assumption",
+    "relaxed": [
+     "factor"
+    ],
+    "parallel": "other_terms",
+    "switchesTest": false,
+    "score": {
+     "statistic": "chi2",
+     "all": {
+      "value": 58.061635106974165,
+      "df": 9,
+      "p": 3.1629312377935206e-9
+     },
+     "value": 35.8974511348765,
+     "df": 3,
+     "p": 7.871696517639987e-8,
+     "shown": "7.9e-8",
+     "belowFloor": false
+    },
+    "outcome": "not_computable",
+    "reason": "separation"
+   }
+  }
+ },
+ "report": {
+  "methods": "Nights without mating was analysed with a proportional-odds (cumulative logit) model with adult noise, juvenile noise and their interaction (Type III likelihood-ratio tests in the sum-to-zero coding, the highest interaction first); cumulative odds ratios of adult noise are given with profile-likelihood 95% confidence intervals, not adjusted, and P values adjusted by Holm's correction (α = 0.05).",
+  "results": "There was no significant interaction between adult noise and juvenile noise for nights without mating (proportional-odds model, LR χ²(1) = 0.05, P = 0.82). Across all juvenile noise groups, the cumulative odds ratio for 70 dBA against silent (above 1: higher scores) was 1.11 (95% CI 0.42 to 2.92; Holm-adjusted P = 0.83)."
+ },
+ "figure": {
+  "file": "ordinal2.svg",
+  "legend": "Share of crickets at each score of nights without mating (colours; key) by adult noise within each level of juvenile noise (n = 13 to 19 crickets per group).",
+  "svgSha": "ddb02c6f53d74c84d142ea77c52f8d396fa6c6b56aad22bee7b255749a76fb3a"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

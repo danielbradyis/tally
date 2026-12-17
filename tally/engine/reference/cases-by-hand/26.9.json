@@ -1,0 +1,24 @@
+{"format": "tally-reference-cases/1", "statistic": {"id": "26.9", "name": "ICC sensitivity range"},
+ "cases": [
+  {"id": "icc.range.five.groups.unequal", "method": "intraclass correlation from a one-way layout with its interval from the ANOVA F and the size n0 (the form the ICC package labels THD), level 0.95", "data": {"groups": [[4.1, 5.2, 6.0], [7.2, 6.6, 8.1, 7.7], [5.0, 5.9, 4.4], [9.1, 8.2, 7.9, 8.8, 9.5], [6.1, 5.5]], "level": 0.95}, "reference": {"kind": "R", "tool": "R, ICC", "version": "R 4.3.3, ICC 2.4.0", "call": "ICC::ICCest(g, y, alpha, CI.type = \"THD\")", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "icc.range.five.groups.unequal"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "power", "args": ["iccRange", {"y": [[4.1, 5.2, 6.0], [7.2, 6.6, 8.1, 7.7], [5.0, 5.9, 4.4], [9.1, 8.2, 7.9, 8.8, 9.5], [6.1, 5.5]], "conf": 0.95, "interval": "searle_n0"}], "read": {"ICC": "icc", "lower": "lower", "upper": "upper", "group size n0": "groupSize"}, "load": true},
+   "expected": [
+    {"name": "ICC", "value": 0.844822850865147, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "lower", "value": 0.522252474507581, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "upper", "value": 0.980382803968991, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "group size n0", "value": 3.32352941176471, "tolerance": {"rel": 1e-09, "abs": 1e-12}}
+   ]},
+  {"id": "icc.range.equal.groups", "method": "intraclass correlation from a one-way layout with its interval from the ANOVA F and the size n0 (the form the ICC package labels THD), level 0.95", "data": {"groups": [[10.2, 11.4, 9.9, 10.8], [12.5, 13.1, 12.0, 11.7], [9.1, 10.0, 9.6, 8.8], [11.0, 11.9, 12.3, 10.5], [13.3, 12.2, 12.9, 13.8], [10.1, 9.4, 10.9, 10.3]], "level": 0.95}, "reference": {"kind": "R", "tool": "R, ICC", "version": "R 4.3.3, ICC 2.4.0", "call": "ICC::ICCest(g, y, alpha, CI.type = \"THD\")", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "icc.range.equal.groups"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "power", "args": ["iccRange", {"y": [[10.2, 11.4, 9.9, 10.8], [12.5, 13.1, 12.0, 11.7], [9.1, 10.0, 9.6, 8.8], [11.0, 11.9, 12.3, 10.5], [13.3, 12.2, 12.9, 13.8], [10.1, 9.4, 10.9, 10.3]], "conf": 0.95, "interval": "searle_n0"}], "read": {"ICC": "icc", "lower": "lower", "upper": "upper", "group size n0": "groupSize"}, "load": true},
+   "expected": [
+    {"name": "ICC", "value": 0.804196763850942, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "lower", "value": 0.509407806333464, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "upper", "value": 0.964875052207913, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "group size n0", "value": 4.0, "tolerance": {"rel": 1e-09, "abs": 1e-12}}
+   ]},
+  {"id": "icc.range.three.groups.level.90", "method": "intraclass correlation from a one-way layout with its interval from the ANOVA F and the size n0 (the form the ICC package labels THD), level 0.9", "data": {"groups": [[5.1, 7.9, 6.2, 4.4, 8.8], [9.0, 8.2, 10.7], [7.4, 6.9, 5.8, 8.1, 6.6, 7.0, 5.5]], "level": 0.9}, "reference": {"kind": "R", "tool": "R, ICC", "version": "R 4.3.3, ICC 2.4.0", "call": "ICC::ICCest(g, y, alpha, CI.type = \"THD\")", "storedIn": "engine/reference/cases-by-hand/make/batch8.py", "at": "icc.range.three.groups.level.90"}, "test": {"file": "engine/reference/test/cases-by-hand.test.mjs", "line": 30}, "obtain": {"by": "engine-call", "module": "engine/reference/call.mjs", "fn": "power", "args": ["iccRange", {"y": [[5.1, 7.9, 6.2, 4.4, 8.8], [9.0, 8.2, 10.7], [7.4, 6.9, 5.8, 8.1, 6.6, 7.0, 5.5]], "conf": 0.9, "interval": "searle_n0"}], "read": {"ICC": "icc", "lower": "lower", "upper": "upper", "group size n0": "groupSize"}, "load": true},
+   "expected": [
+    {"name": "ICC", "value": 0.440910932955265, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "lower", "value": 0.0440549474194504, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "upper", "value": 0.950492929642156, "tolerance": {"rel": 1e-09, "abs": 1e-12}},
+    {"name": "group size n0", "value": 4.73333333333333, "tolerance": {"rel": 1e-09, "abs": 1e-12}}
+   ]}
+ ]}

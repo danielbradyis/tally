@@ -1,0 +1,34 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"26.1","name":"Power for t, ANOVA, proportions, correlation, log-rank"},
+ "cases": [
+  {"id":"G7.power.1","method":"powerT; power from the noncentral t, both rejection tails counted; n rounded up.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/2/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0 TTestIndPower","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/2"},"test":{"file":"engine/power/test/power.test.mjs","line":32},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"nPerGroup.exact","value":63.76561058891169,"tolerance":{"rel":0.000001}},
+    {"name":"power.at64","value":0.8014595579222542,"tolerance":{"rel":0.000001}},
+    {"name":"nPerGroup.exact (2)","value":63.76561058891169,"tolerance":{"asTested":0.000001}},
+    {"name":"checks.0.values.power.at64","value":0.8014595579222541,"tolerance":{"rel":1e-11}},
+    {"name":"checks.0.values.power.at64 (2)","value":0.8014595579222541,"tolerance":{"asTested":1e-11}}
+   ]},
+  {"id":"G7.power.paired.1","method":"powerT; Criterion proposed on 17 November under TA-G7-4 (MASTER_SPEC.md, two-agent consensus, pipeline/tally-v1/QUESTIONS.md); from the catalogue (reference values 2, batch C).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/3/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0 TTestPower","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/3"},"test":{"file":"engine/power/test/power.test.mjs","line":36},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"nPairs.exact","value":31.171682634669796,"tolerance":{"rel":0.000001}},
+    {"name":"power.atN","value":0.9077895994746441,"tolerance":{"rel":0.000001}}
+   ]},
+  {"id":"G7.powerAnova.1","method":"powerAnova; Cohen's f; noncentrality lambda = f^2 x total N; one-way, equal groups. Criterion proposed on 17 November under TA-G7-4 (MASTER_SPEC.md, two-agent consensus, pipeline/tally-v1/QUESTIONS.md); from the catalogue (reference values 2, batch C).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/4/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0 FTestAnovaPower","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/4"},"test":{"file":"engine/power/test/power.test.mjs","line":40},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"nPerGroup.exact","value":44.59927430675453,"tolerance":{"rel":0.000001}},
+    {"name":"power.atN","value":0.8039869128651758,"tolerance":{"rel":0.000001}},
+    {"name":"nPerGroup.exact (2)","value":44.59927430675453,"tolerance":{"asTested":0.000001}},
+    {"name":"power.atN (2)","value":0.8039869128651758,"tolerance":{"rel":1e-12}}
+   ]},
+  {"id":"C26.2.equivalence.1","method":"powerTost; Equivalence by two one-sided t tests (TOST), two groups, limits -margin and +margin, each test at alpha. Exact power: the probability that both tests reject, integrated over the pooled SD (Phillips 1990; the Owen's Q form). R: PowerTOST power.TOST(method = 'exact', design = 'parallel', logscale = FALSE). Worst agreement with R: 1.4e-13 relative.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/6/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"own SciPy code (numerical integration, Phillips 1990)","storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/6"},"test":{"file":"engine/power/test/power.test.mjs","line":288},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"power","value":0.5425179439160974,"tolerance":{"rel":1e-7}},
+    {"name":"power (2)","value":0.5425179439160974,"tolerance":{"asTested":1e-7}},
+    {"name":"power (3)","value":0.5425179439160974,"tolerance":{"asTested":1e-7}},
+    {"name":"power (4)","value":0.5425179439160974,"tolerance":{"asTested":1e-7}}
+   ]},
+  {"id":"C26.2.equivalence.2","method":"powerTost; Tiny unequal groups (6 and 9). Same method as C26.2.equivalence.1. Worst agreement with R: 1.0e-12 relative.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/7/args"},"reference":{"kind":"independent code","tool":"code written for the check (SciPy); no library routine is named","version":"SciPy 1.18.1","call":"own SciPy code (numerical integration, Phillips 1990)","storedIn":"docs/research/2026-11-16 R reference values/refs-step1.json","at":"/cases/7"},"test":{"file":"engine/power/test/power.test.mjs","line":288},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"power","value":0.0554966506961007,"tolerance":{"rel":1e-7}}
+   ]}
+ ]}

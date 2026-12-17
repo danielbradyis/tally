@@ -1,0 +1,194 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: row 17 ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: Two-way ANOVA
+Reason: Two things were varied together, with different individuals in every combination. Two-way ANOVA reports, fixed before any data are seen: the effect of what was given averaged over the sexes, each weighted equally (the result); the effect within each; and the difference between those two effects (the interaction), each with a 95% interval. No interaction p value decides what is reported (ICH E9, section 5.7; Gelman and Stern 2006, Am Stat 60:328). The words "differs by sex" are used only because sex was asked about before the data, only when the interval of the difference excludes zero, and then as exploratory: a study sized for the effect is not sized for that difference (a difference as large as the effect needs about four times the numbers). If the two effects point opposite ways, a warning says so. The 1 result shown as well is tested too, Holm among themselves, and labelled secondary: supporting only, never a finding on its own.
+Not asked in this tester, and what was used instead:
+- Whether averages or a tendency to be larger matter: not asked; averages.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only healthy mice take part.
+- The mice come from a supplier: name it in the report.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Several results, each by its own test; two-sided, 5% level, 95% intervals not adjusted.
+Assumptions of the test: 
+1. result 1: test: Two-way ANOVA, with a spread of its own for each sex
+2. result 1: n by side: side A: 12; side B: 12
+3. result 1: mean by side: side A: 24.6733; side B: 30.8025
+4. result 1: levels of sex: female, male
+5. result 1: SD of each sex, pooled across the sides (female, male): 2.7582, 4.29798
+6. result 1: df of each SD: 10, 10
+7. result 1: difference, side B minus side A, averaged over the sexes with equal weight: 6.12917
+8. result 1: standard error (a variance for each sex): 1.47423
+9. result 1: 95% interval: 3.0194, 9.23893
+10. result 1: t: 4.15754
+11. result 1: df (Satterthwaite): 17.0423
+12. result 1: p: 0.00065626
+13. result 1: sex (male minus female, averaged over the sides): estimate, t, df, p: 3.4825, 2.36225, 17.0423, 0.0303205
+14. result 1: interaction (difference between the sides for female minus that for male): estimate, t, df, p: 7.74833, 2.62792, 17.0423, 0.017605
+15. result 1: effect, side B minus side A, averaged over the levels of sex with equal weight (the result): estimate, 95% interval: 6.12917, 3.0194, 9.23893
+16. result 1: effect, side B minus side A, within sex female: estimate, 95% interval: 10.0033, 6.45514, 13.5515
+17. result 1: effect, side B minus side A, within sex male: estimate, 95% interval: 2.255, -3.27399, 7.78399
+18. result 1: difference between those two effects (female minus male; the interaction): estimate, 95% interval, p: 7.74833, 1.5288, 13.9679, 0.017605
+19. result 1: reading of the difference (fixed before the data; no p value switches it): differs by sex: EXPLORATORY. The interval of the difference excludes zero, and sex was asked about before any data; the study was not sized for this difference (a difference as large as the effect needs about four times the numbers), so it is a lead to check, not a finding
+20. also 1 (secondary): test: Two-way ANOVA, with a spread of its own for each sex
+21. also 1 (secondary): n by side: side A: 12; side B: 12
+22. also 1 (secondary): mean by side: side A: 10.7375; side B: 12.7258
+23. also 1 (secondary): levels of sex: female, male
+24. also 1 (secondary): SD of each sex, pooled across the sides (female, male): 1.47036, 1.14142
+25. also 1 (secondary): df of each SD: 10, 10
+26. also 1 (secondary): difference, side B minus side A, averaged over the sexes with equal weight: 1.98833
+27. also 1 (secondary): standard error (a variance for each sex): 0.53734
+28. also 1 (secondary): 95% interval: 0.863028, 3.11364
+29. also 1 (secondary): t: 3.70033
+30. also 1 (secondary): df (Satterthwaite): 18.8416
+31. also 1 (secondary): p, not corrected: 0.00153626
+32. also 1 (secondary): sex (male minus female, averaged over the sides): estimate, t, df, p: 0.436667, 0.812645, 18.8416, 0.426571
+33. also 1 (secondary): interaction (difference between the sides for female minus that for male): estimate, t, df, p: 2.43, 2.26114, 18.8416, 0.0357806
+34. also 1 (secondary): effect, side B minus side A, averaged over the levels of sex with equal weight (the result): estimate, 95% interval: 1.98833, 0.863028, 3.11364
+35. also 1 (secondary): effect, side B minus side A, within sex female: estimate, 95% interval: 3.20333, 1.31184, 5.09483
+36. also 1 (secondary): effect, side B minus side A, within sex male: estimate, 95% interval: 0.773333, -0.695012, 2.24168
+37. also 1 (secondary): difference between those two effects (female minus male; the interaction): estimate, 95% interval, p: 2.43, 0.179389, 4.68061, 0.0357806
+38. also 1 (secondary): reading of the difference (fixed before the data; no p value switches it): differs by sex: EXPLORATORY. The interval of the difference excludes zero, and sex was asked about before any data; the study was not sized for this difference (a difference as large as the effect needs about four times the numbers), so it is a lead to check, not a finding
+39. secondary results (also 1), Holm-adjusted p among themselves (1); supporting only, never a finding on their own: 0.00153626
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- The person measuring knew which had what (readings may lean towards the expected result, most for scores read by eye); the person analysing knew which had what (exclusions and choices may lean towards the expected result); the people who care for them knew which had what (care and handling may differ between the sides). Effects measured without blinding come out larger on average: in animal studies non-blinded assessors exaggerated odds ratios by 59% on average (Bello and others 2014, J Clin Epidemiol 67:973, mostly subjective outcomes), and across 83 matched pairs of evolutionary biology studies the non-blind one had the larger effect in 63% (Holman and others 2015, PLoS Biol 13:e1002190). Read the size of the difference as possibly overstated.
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1), with the blinding limit above in the same sentence.
+- No confident wording: never "clearly", "strongly" or "proves"; the size is read as possibly overstated.
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above. 
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 1.1 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A n 12, side B n 12; the smallest difference that would matter +6; SD 5; share of the variation that lies between the levels of what is allowed for (sex) 0.2 in all (a default, not the trialist's; see THE DATASET). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET.
+P1. Power at the smallest difference that would matter (+6): 86.6%. In plain words: a study like this would find it about 9 times in 10.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): 4.1%
+P3. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 3.75: 98.6%; SD 7.5: 53.6%
+P4. Power if what is allowed for matters not at all, or twice as much as assumed (its share of the variation; the total spread stays the same): 0: 77.9%; 0.4: 94.8%
+P5. Power if one sex varies more (the trialist said it might; Drobniak and others 2024, Biol Sex Differ, whose ratios 1.44 and 1.73 are taken; they say these may be the more extreme cases). Every figure above has the females' spread 1.73 times the males', the average of the two variances held at the stated SD, and the two-way analysis with a spread of its own for each sex. The stated SD (5) is the whole spread; the part that varies within each sex, once the share between the levels of what is allowed for (the sexes, any block) is taken out, has SD 4.47214 on average, and that is what is split: with the ratio 1.73, females 5.4756 and males 3.16509; with 1.44, 5.1948 and 3.6075; raised, the males stay at 4.47214. Here: both sexes alike: 87.4%; average held, ratio 1.44: 86.9%; the males at the stated SD and the females 1.44 times as spread: 69.9%; the same, 1.73 times: 59.1%. The held figures keep the total spread as stated; the raised ones add to it
+P6. False-alarm rate of the usual two-way ANOVA with one pooled spread, on the same made-up studies with no effect: 4.4%. It is not used here because, with one sex more variable, it gives too many false alarms when that sex is the smaller group on both sides (about 8.6% with 2 of 5 on each side and spreads 1.73 times apart, in independent simulations; up to about 7.9% in the alternating layout of these made-up data, at 4 and 3 a side), which this figure need not show for these sizes
+P7. The sexes split by their spreads (Neyman allocation; the spread given is taken as the average of the two sexes, so the females' SD is 6.12191 and the males' 3.53868, a ratio of 1.73; these hold the whole spread, and within each sex, once the share between the levels of what is allowed for (the sexes, any block) is taken out, the SDs used are 5.4756 and 3.16509): the smallest number on each side that reaches 80% is 10 (6 females and 4 males on each side, at least 3 in each cell): 82.3%; with 9: 76.4%. The present plan has 12 on each side, the sexes about equal; split this way, the same 12 on each side gives 89.3%. 10000 made-up studies each, with the analysis above (a spread of its own for each sex).
+P8. Power curve (size of the difference: power): +1.5: 12.5%; +3: 33.8%; +4.5: 64.0%; +6: 86.6%; +7.5: 97.4%; +9: 99.9%; +12: 100.0%
+P9. Smallest difference found in 80 of 100 studies like this one (8 times in 10): about +5.47 (where the curve crosses 80%, by a straight line between the two nearest points on the probit scale, between +4.5 and +6)
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Mice
+- You will buy 24 mice from a supplier.
+- Half are female and half male, 12 of each.
+- Each will live alone.
+- Half the mice will get the new programme (a different food).
+- The others will get the usual food.
+- You will measure body weight and blood glucose once, at the end of 8 days.
+- Does the new programme change body weight in mice,
+- either way?
+- Body weight comes first. Also shown: blood glucose.
+- It also asks whether the new programme acts differently in females and males.
+- You will have 12 mice with the new programme and 12 without.
+- Tally picks at random which mice get the new programme.
+- The person measuring will know who had what.
+- The result will apply to the 24 mice of the set age (all that are available).
+- It can show a change of about +5.47 g in body weight, 8 times in 10 (P9 above, from the same simulation).
+Main result: Body weight (g)
+Sides in the dataset:
+- side A: without the new programme (in the dataset: 12 rows)
+- side B: the new programme (in the dataset: 12 rows)
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Body weight
+- also 1: Blood glucose
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 24 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Several results for each one: 2, each in its own column.
+- The made-up effect: side B +6 against side A.
+- Sex has a made-up effect as well: 0.2 of the variation lies between the sexes, so males are 0.894 SDs above females on every side (4.47 in the unit of the main result; A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, with no measured source for its size: sex changes more than half of the numeric traits of mice (Karp and others 2017, Nat Commun 8:15475), so an effect of sex is the realistic case, and a clear one shows whether sex is handled).
+- These shares come out of the stated spread first, so the spread of the whole dataset stays as stated; the share between holders and the link between two readings of one apply to what is left. No interaction is made up: the effect of what was given is the same at every level.
+- How the sexes are spread: they alternate female, male through all the subjects in the order they are made, the first side first.
+- One sex varies more (asked on the numbers screen: females): within each sex, the spread of the females is 1.73 times that of the males (the larger of the two ratios in Drobniak and others 2024, Biol Sex Differ, which they say may be the more extreme cases), with the average of the two variances kept at the stated spread. It applies to the part of each reading that varies from one mouse to the next: SD 5.48 for females and 3.17 for males, once the shares of what is allowed for are taken out. The two-way analysis therefore gives each sex a spread of its own (see the test above).
+- Several results: result 1, also 1. Only the main result's numbers come from the trialist; each of the others is made with the tester's illustrative numbers for its kind and the same standardised effect as the main result (1.2 SDs; for a yes or no, SDs of the hidden bell-shaped value), in the direction of the question; a time takes its illustrative smallest difference instead, as it has no spread; two results of one mouse are linked with correlation 0.5 between readings taken at the same time (when one result is allowed for its start value and another is not, the values the analysis uses correlate somewhat less, about 0.75 x r / sqrt(1 - rho + rho^2); for a count less again, as its own noise is not bell-shaped; times are made independently): A DEFAULT OF THIS TESTER, NOT THE TRIALIST'S, ILLUSTRATION ONLY.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	side	sex	result 1	also 1
+S001	side A	female	18.7	11.59
+S002	side A	male	25.07	10.13
+S003	side A	female	26.57	8.21
+S004	side A	male	27.32	11.33
+S005	side A	female	20.98	10.36
+S006	side A	male	31.36	11.86
+S007	side A	female	18.96	8.93
+S008	side A	male	35.48	13.6
+S009	side A	female	17.85	10.05
+S010	side A	male	24.8	12.47
+S011	side A	female	22.91	10.33
+S012	side A	male	26.08	9.99
+S013	side B	female	33.68	14.44
+S014	side B	male	36.13	12.81
+S015	side B	female	32.2	12.89
+S016	side B	male	29.83	11.18
+S017	side B	female	31.89	15.77
+S018	side B	male	32.95	12.22
+S019	side B	female	28.97	11.05
+S020	side B	male	31	12.18
+S021	side B	female	31.16	12.29
+S022	side B	male	30.77	13.63
+S023	side B	female	28.09	12.25
+S024	side B	male	22.96	12
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+9. <agree or disagree>; your value; how you computed it (function and options)
+10. <agree or disagree>; your value; how you computed it (function and options)
+11. <agree or disagree>; your value; how you computed it (function and options)
+12. <agree or disagree>; your value; how you computed it (function and options)
+13. <agree or disagree>; your value; how you computed it (function and options)
+14. <agree or disagree>; your value; how you computed it (function and options)
+15. <agree or disagree>; your value; how you computed it (function and options)
+16. <agree or disagree>; your value; how you computed it (function and options)
+17. <agree or disagree>; your value; how you computed it (function and options)
+18. <agree or disagree>; your value; how you computed it (function and options)
+19. <agree or disagree>; your value; how you computed it (function and options)
+20. <agree or disagree>; your value; how you computed it (function and options)
+21. <agree or disagree>; your value; how you computed it (function and options)
+22. <agree or disagree>; your value; how you computed it (function and options)
+23. <agree or disagree>; your value; how you computed it (function and options)
+24. <agree or disagree>; your value; how you computed it (function and options)
+25. <agree or disagree>; your value; how you computed it (function and options)
+26. <agree or disagree>; your value; how you computed it (function and options)
+27. <agree or disagree>; your value; how you computed it (function and options)
+28. <agree or disagree>; your value; how you computed it (function and options)
+29. <agree or disagree>; your value; how you computed it (function and options)
+30. <agree or disagree>; your value; how you computed it (function and options)
+31. <agree or disagree>; your value; how you computed it (function and options)
+32. <agree or disagree>; your value; how you computed it (function and options)
+33. <agree or disagree>; your value; how you computed it (function and options)
+34. <agree or disagree>; your value; how you computed it (function and options)
+35. <agree or disagree>; your value; how you computed it (function and options)
+36. <agree or disagree>; your value; how you computed it (function and options)
+37. <agree or disagree>; your value; how you computed it (function and options)
+38. <agree or disagree>; your value; how you computed it (function and options)
+39. <agree or disagree>; your value; how you computed it (function and options)
+Power: <agree or disagree> for each of P1 to P9; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

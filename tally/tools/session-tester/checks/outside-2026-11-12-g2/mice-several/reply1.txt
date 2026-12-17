@@ -1,0 +1,5 @@
+Test: Two-way linear model (ANOVA) of body weight on group (new food vs usual) plus sex as a blocking factor, two-sided test of the group effect; with Holm (or Bonferroni) correction across the two co-primary results (body weight and blood glucose), since "one is enough".
+Reason: Randomised two-group comparison of a continuous outcome with sex balanced and to be taken into account, each mouse housed alone so the mouse is the unit; adjusting for sex removes its large effect on weight and gains precision.
+Assumptions: Independent mice, roughly normal residuals, similar residual spread in each group (and sex), additive group and sex effects (no strong group by sex interaction).
+Would you first ask the trialist anything? Yes: is the measurement once at the end of 8 days, and should the group by sex interaction be tested or only adjusted for?
+Confidence: medium

@@ -1,0 +1,37 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"6.6","name":"Cramer V with interval, phi"},
+ "cases": [
+  {"id":"chisq.r3","method":"chisq.r3","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/chisq/r3/table"},"reference":{"kind":"SciPy","tool":"SciPy, mpmath, R","version":"SciPy 1.18.1, mpmath 1.4.1","call":"Intervals on overall effect sizes (effectci.mjs; anova, twoway, chisq). References: test/make_refs_effectci.py, output in test/refs-effectci.json: SciPy 1.18.1 ncf / ncx2 with brentq, and an mpmath 1.4.1 Poisson-mixture series (50 digits, independent of Boost). R is not installed here. Worked examples: the table in tally/docs/research/2026-11-22 effect-size intervals.md (k = 3: 0 to 0.62, 0.08 to ","storedIn":"engine/results/test/refs-effectci.json","at":"/chisq/r3"},"test":{"file":"engine/results/test/effectci.test.mjs","line":69},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":15.704887218045112,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"V","value":0.25580662633166473,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"Vcorrected","value":0.22239962835368643,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"lambda.0","value":1.9056397466456818,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.0","value":1.9056397466456831,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.1","value":31.399099128712415,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.0","value":0.08910760692008103,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"ci.1","value":0.3617037181215703,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"chisq.weak","method":"chisq.weak","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/chisq/weak/table"},"reference":{"kind":"SciPy","tool":"SciPy, mpmath, R","version":"SciPy 1.18.1, mpmath 1.4.1","call":"Intervals on overall effect sizes (effectci.mjs; anova, twoway, chisq). References: test/make_refs_effectci.py, output in test/refs-effectci.json: SciPy 1.18.1 ncf / ncx2 with brentq, and an mpmath 1.4.1 Poisson-mixture series (50 digits, independent of Boost). R is not installed here. Worked examples: the table in tally/docs/research/2026-11-22 effect-size intervals.md (k = 3: 0 to 0.62, 0.08 to ","storedIn":"engine/results/test/refs-effectci.json","at":"/chisq/weak"},"test":{"file":"engine/results/test/effectci.test.mjs","line":69},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"chi2","value":0.5960907779089597,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"V","value":0.09650864419743703,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"lambda.1","value":5.388059182117272,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.1","value":5.388059182117273,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.1","value":0.2901524163617845,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"chisq.bin","method":"chisq.bin","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/chisq/bin/table"},"reference":{"kind":"SciPy","tool":"SciPy, mpmath, R","version":"SciPy 1.18.1, mpmath 1.4.1","call":"Intervals on overall effect sizes (effectci.mjs; anova, twoway, chisq). References: test/make_refs_effectci.py, output in test/refs-effectci.json: SciPy 1.18.1 ncf / ncx2 with brentq, and an mpmath 1.4.1 Poisson-mixture series (50 digits, independent of Boost). R is not installed here. Worked examples: the table in tally/docs/research/2026-11-22 effect-size intervals.md (k = 3: 0 to 0.62, 0.08 to ","storedIn":"engine/results/test/refs-effectci.json","at":"/chisq/bin"},"test":{"file":"engine/results/test/effectci.test.mjs","line":69},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"V","value":0.30618621784789724,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"Vcorrected","value":0.286585781671754,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"lambda.0","value":0.6003936908576403,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.0","value":0.6003936908576369,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda.1","value":22.076623682988803,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"lambda_mpmath.1","value":22.0766236829888,"tolerance":{"rel":1e-7,"relFloor":1}},
+    {"name":"ci.0","value":0.08663094790962698,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"ci.1","value":0.5253168529919443,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"chisq.huge","method":"chisq.huge","data":{"storedIn":"engine/results/test/refs-effectci.json","at":"/chisq/huge/table"},"reference":{"kind":"SciPy","tool":"SciPy, mpmath, R","version":"SciPy 1.18.1, mpmath 1.4.1","call":"Intervals on overall effect sizes (effectci.mjs; anova, twoway, chisq). References: test/make_refs_effectci.py, output in test/refs-effectci.json: SciPy 1.18.1 ncf / ncx2 with brentq, and an mpmath 1.4.1 Poisson-mixture series (50 digits, independent of Boost). R is not installed here. Worked examples: the table in tally/docs/research/2026-11-22 effect-size intervals.md (k = 3: 0 to 0.62, 0.08 to ","storedIn":"engine/results/test/refs-effectci.json","at":"/chisq/huge"},"test":{"file":"engine/results/test/effectci.test.mjs","line":69},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"Vcorrected","value":0.799988748795769,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]}
+ ]}

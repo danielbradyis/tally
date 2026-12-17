@@ -1,0 +1,11 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"13.3","name":"McNemar, Cochran Q"},
+ "cases": [
+  {"id":"tables: mcnemar: exact P against statsmodels, matched OR against SciPy, Newcombe paired from the formula","method":"mcnemar: exact P against statsmodels, matched OR against SciPy, Newcombe paired from the formula","data":{"storedIn":"engine/results/test/tables.test.mjs","at":"test \"mcnemar: exact P against statsmodels, matched OR against SciPy, Newcombe paired from the formula\""},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, R","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results/tables.mjs against SciPy 1.18.1, statsmodels 0.15.0 and R (base, mantelhaen.test, fisher.test). (comment at line 1)","storedIn":"engine/results/test/tables.test.mjs","at":"line 9"},"test":{"file":"engine/results/test/tables.test.mjs","line":89},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"mcnemar p","value":0.076812744140625,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]},
+  {"id":"tables: cochranq against statsmodels, with Holm over all pairs of conditions","method":"cochranq against statsmodels, with Holm over all pairs of conditions","data":{"storedIn":"engine/results/test/tables.test.mjs","at":"test \"cochranq against statsmodels, with Holm over all pairs of conditions\""},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels, R","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results/tables.mjs against SciPy 1.18.1, statsmodels 0.15.0 and R (base, mantelhaen.test, fisher.test). (comment at line 1)","storedIn":"engine/results/test/tables.test.mjs","at":"line 9"},"test":{"file":"engine/results/test/tables.test.mjs","line":128},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.4065696597405992,"tolerance":{"rel":1e-10,"relFloor":1}}
+   ]}
+ ]}

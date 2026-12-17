@@ -1,0 +1,142 @@
+{
+ "id": "binomial",
+ "test": "Exact binomial test",
+ "family": "counts",
+ "for": "Does the split between two outcomes differ from an expected ratio (for example 3 : 1)? Gives the observed proportion with its 95% interval.",
+ "plain": "Works out exactly how likely every possible split would be if the expected ratio were true, and adds up the splits that are as unlikely as yours or more so.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "yes-no",
+   "title": "Each individual counted once",
+   "plain": "Every individual adds one to exactly one box of the table. If the same individual is counted twice, the test thinks it has more evidence than it does."
+  }
+ ],
+ "notFor": "Not for two groups (use Fisher's exact test) or for an expected share chosen after seeing the data. It needs a yes or no for each unit and one expected share set before the data.",
+ "example": {
+  "title": "Resistance to a bacterial parasite in Daphnia clones",
+  "question": "A single dominant gene predicts that half of the backcross clones are resistant. Is the share different from one half?",
+  "source": "Luijckx, Fienberg, Duneau and Ebert, Heredity (2012), doi:10.1038/hdy.2011.122; Zenodo 4989726 (Dryad doi:10.5061/dryad.6j1qv1m3). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "All 164 backcross clones; resistant is \"yes\" (no parasite attached), susceptible is \"no\".",
+  "dataSha": "f64f124f14c2e0556582f86e73f37d7f30e43d12aaacb32d3867082edbce8729"
+ },
+ "result": {
+  "words": "The proportion of clones classed as resistant did not differ significantly from the expected 50% (1 to 1) (84/164 clones, 51.2%, 95% CI 43.3% to 59.1%; exact binomial test, P = 0.81). In total, 164 answers were analysed.",
+  "head": [
+   "Resistant",
+   "Count",
+   "Share (%)",
+   "Expected (%)"
+  ],
+  "rows": [
+   [
+    "Yes",
+    "84",
+    "51.2",
+    "50.0"
+   ],
+   [
+    "No",
+    "80",
+    "48.8",
+    "50.0"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "binomial",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "yes",
+     "n": 84
+    },
+    {
+     "name": "no",
+     "n": 80
+    }
+   ],
+   "proportion": {
+    "estimate": 0.5121951219512195,
+    "ci": [
+     0.43303606971890135,
+     0.5909055233829934
+    ],
+    "level": 0.95,
+    "method": "clopper_pearson",
+    "wilson": {
+     "ci": [
+      0.4362950420323061,
+      0.5875369719891712
+     ],
+     "level": 0.95
+    }
+   },
+   "effect": {
+    "kind": "difference",
+    "estimate": 0.012195121951219523,
+    "ci": [
+     -0.06696393028109865,
+     0.0909055233829934
+    ],
+    "level": 0.95,
+    "of": [
+     "share",
+     "expected_share"
+    ],
+    "expected": 0.5,
+    "method": "clopper_pearson"
+   },
+   "test": {
+    "statistic": "k",
+    "value": 84,
+    "n": 164,
+    "method": "exact_central",
+    "sided": "two",
+    "alpha": 0.05,
+    "p": 0.8148707813473876,
+    "shown": "0.81",
+    "belowFloor": false,
+    "pMinlike": 0.8148707813473877,
+    "pMinlikeShown": "0.81"
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "smallest_possible_p",
+     "statistic": "p_min_two_sided",
+     "value": 8.552847072295085e-50,
+     "threshold": 0.05,
+     "outcome": "can_reach_alpha",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_exact_test"
+   },
+   "counts": {
+    "byGroup": [
+     84,
+     80
+    ],
+    "total": 164
+   }
+  }
+ },
+ "report": {
+  "methods": "The share of units with resistant was compared with the expected ratio 1 : 1 using the exact binomial test (two-sided, α = 0.05); the observed proportion is given with a Wilson 95% interval.",
+  "results": "The proportion of clones classed as resistant did not differ significantly from the expected 50% (1 to 1) (84/164 clones, 51.2%, 95% CI 43.3% to 59.1%; exact binomial test, P = 0.81). In total, 164 answers were analysed."
+ },
+ "figure": {
+  "file": "binomial.svg",
+  "legend": "Share of clones with a yes for resistant (%; n = 164 clones). The point is the share and the bars its 95% CI; the dashed line is the expected share, 50% (1 to 1).",
+  "svgSha": "06e486fde2afaaf99f83b42372c6f1688fba7e6d4b029d0565986d9abf30ef90"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

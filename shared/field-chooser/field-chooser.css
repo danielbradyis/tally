@@ -1,0 +1,39 @@
+/* Oscail field chooser (field-chooser.js). One copy for every program. The colours are the host's: --nl-* in Tally, else the suite's
+   shared/theme.css (--ink, --muted, --line, --accent, --panel), else the fallbacks here. No red: the accent is the host's. */
+.fchooser { --fc-ink: var(--nl-ink, var(--ink, #1d2b3a)); --fc-grey: var(--nl-grey, var(--muted, #5b6775)); --fc-line: var(--nl-head, var(--line, #c3ccd6)); --fc-hair: var(--nl-hair, var(--line, #e6eaf0));
+  --fc-accent: var(--nl-blue, var(--accent, #2f5f8a)); --fc-wash: var(--nl-blue-f, var(--accent-soft, #eaf0f6)); --fc-soft: var(--nl-soft, var(--bubble, #f6f8fa)); --fc-card: var(--nl-card, var(--panel, #fff));
+  display: flex; flex-direction: column; gap: .6rem; min-width: 0; color: var(--fc-ink); font-size: 1rem; line-height: 1.3; }
+.fchooser .fsearch { display: flex; align-items: center; gap: .7rem; height: 2.8rem; padding: 0 1rem; border: 1.5px solid var(--fc-line); border-radius: .6rem; background: var(--fc-card); }
+.fchooser .fsearch:focus-within { border-color: var(--fc-accent); }
+.fchooser .fq { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; color: inherit; font: inherit; }
+.fchooser .fq::placeholder { color: var(--fc-grey); opacity: .8; font-weight: 300; }
+.fchooser svg { flex: none; width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.fchooser .mag { color: var(--fc-grey); }
+.fchooser .fcount { margin: 0; min-height: 0; font-size: .9375rem; color: var(--fc-ink); }
+.fchooser .fcount:empty { display: none; }
+.fchooser .fchips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.fchooser .fchips[hidden] { display: none; }
+.fchooser .fchip { display: inline-flex; align-items: center; gap: .45rem; min-height: 2rem; padding: 0 .7rem; border: 0; border-radius: .5rem; background: var(--fc-wash); color: var(--fc-accent); font: inherit; font-size: .9375rem; cursor: pointer; }
+.fchooser .fchip.first { font-weight: 600; }
+.fchooser .fchip svg { width: .85rem; height: .85rem; }
+.fchooser .fchip:focus-visible, .fchooser .fn:focus-visible > .frow { outline: 2px solid var(--fc-accent); outline-offset: 2px; }
+.fchooser .ftree { display: flex; flex-direction: column; gap: .45rem; min-width: 0; }
+.fchooser .fn { outline: 0; min-width: 0; }
+.fchooser .fn:focus > .frow { outline: 2px solid var(--fc-accent); outline-offset: 2px; }
+.fchooser .frow { display: flex; align-items: center; gap: .65rem; width: fit-content; max-width: 100%; min-height: 2.4rem; padding: .3rem .85rem; border: 1px solid var(--fc-line); border-radius: .6rem; background: var(--fc-card); cursor: pointer; }
+.fchooser .frow:hover { border-color: var(--fc-accent); }
+.fchooser .nm { min-width: 0; overflow-wrap: anywhere; }
+.fchooser .fn-domain > .frow { width: auto; min-height: 3rem; padding: 0 1.1rem; border-color: transparent; background: var(--fc-soft); color: var(--fc-accent); font-size: 1.125rem; font-weight: 600; }
+.fchooser .fn-domain > .frow .chev { margin-left: auto; }
+.fchooser .fn-study > .frow { min-height: 2.1rem; font-size: .9375rem; }
+.fchooser .fn.on > .frow { border: 2px solid var(--fc-accent); padding: calc(.3rem - 1px) calc(.85rem - 1px); background: var(--fc-wash); }
+.fchooser .fn-domain.on > .frow { padding: 0 calc(1.1rem - 1px); }
+.fchooser .fkids { display: flex; flex-direction: column; gap: .2rem; margin: .3rem 0 .4rem .75rem; padding-left: .75rem; border-left: 1.5px solid var(--fc-hair); }
+.fchooser .fn-panel > .frow .chev, .fchooser .fn-domain > .frow .chev { color: var(--fc-accent); }
+.fchooser .bx { flex: none; display: flex; align-items: center; justify-content: center; width: 1.25rem; height: 1.25rem; border: 1.8px solid var(--fc-grey); border-radius: .3rem; background: var(--fc-card); }
+.fchooser .bx.on { border-color: var(--fc-accent); background: var(--fc-accent); }
+.fchooser .bx svg { width: 1rem; height: 1rem; color: var(--fc-card); stroke-width: 3; }
+.fchooser .hit { font-weight: 600; color: var(--fc-accent); }
+.fchooser .mw { color: var(--fc-grey); font-weight: 300; font-size: .9375rem; margin-left: -.2rem; }
+.fchooser .mw .hit { font-weight: 300; color: inherit; }
+.fchooser .onote { color: var(--fc-grey); font-weight: 300; font-size: .9375rem; }

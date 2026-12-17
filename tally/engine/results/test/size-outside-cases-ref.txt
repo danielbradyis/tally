@@ -1,0 +1,2 @@
+chisq 3 groups, 2 outcomes, w 0.3: total 108 per group 36
+two-way 2x2, main effect f 0.25: total 128 per cell 32

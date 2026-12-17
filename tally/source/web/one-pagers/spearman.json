@@ -1,0 +1,119 @@
+{
+ "id": "spearman",
+ "test": "Spearman's rank correlation",
+ "family": "nonparametric",
+ "for": "Do two measurements tend to rise or fall together, in a line or a curve?",
+ "plain": "Ranks each measurement from smallest to largest and checks whether the two rankings agree. Works for any steady rise or fall, curved or straight, and resists extreme values.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "monotonic",
+   "title": "A steady rise or fall",
+   "plain": "As one measurement goes up, the other keeps going up (or keeps going down), in a line or a curve."
+  }
+ ],
+ "notFor": "Not for a relationship that rises and then falls. It measures only whether one rises as the other rises; a correlation does not show cause.",
+ "example": {
+  "title": "Age and systolic blood pressure in adults",
+  "question": "Does systolic blood pressure rise with age?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 40 of 41,474 people. Patel et al. 2016, Zenodo 4998455, CC0.",
+  "licence": "CC0",
+  "rows": "Every 40th adult with a systolic reading, the first 40 (tools/build-field-examples.mjs).",
+  "dataSha": "b900e9cbf58604875f635b6d442a3f6bd42974d6228142690636d94f2be26816"
+ },
+ "result": {
+  "words": "Age and systolic pressure were positively correlated (Spearman ρ = 0.42, 95% CI 0.11 to 0.65, t approximation on 38 degrees of freedom, two-sided P = 0.0076). Forty complete pairs were analysed.",
+  "head": [
+   "Measurement",
+   "Median"
+  ],
+  "rows": [
+   [
+    "Age (years)",
+    "40.0"
+   ],
+   [
+    "Systolic pressure (mmHg)",
+    "115.3"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "spearman",
+   "scale": "ranks",
+   "groups": [
+    {
+     "name": "Age (years)",
+     "n": 40,
+     "mean": 41.65,
+     "sd": 15.289597603331323,
+     "median": 40
+    },
+    {
+     "name": "Systolic pressure (mmHg)",
+     "n": 40,
+     "mean": 118.89250000000001,
+     "sd": 17.0188340240588,
+     "median": 115.3
+    }
+   ],
+   "effect": {
+    "kind": "correlation",
+    "estimate": 0.4159973702395061,
+    "ci": [
+     0.10656865937753877,
+     0.6519651220185615
+    ],
+    "level": 0.95,
+    "of": [
+     1,
+     0
+    ],
+    "method": "spearman_bonett_wright"
+   },
+   "test": {
+    "statistic": "rho",
+    "value": 0.4159973702395061,
+    "df": 38,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "t_approximation",
+    "p": 0.007590104450299086,
+    "shown": "0.0076",
+    "belowFloor": false
+   },
+   "resultClass": "C0_difference",
+   "checks": [
+    {
+     "id": "ties",
+     "on": "either_measure",
+     "outcome": "ties_present",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "pairs": 40,
+    "lostPairs": 0,
+    "total": 40
+   },
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_ranks"
+   }
+  }
+ },
+ "report": {
+  "methods": "The association between Age and Systolic pressure was assessed with Spearman's rank correlation (t approximation, two-sided, α = 0.05).",
+  "results": "Age and systolic pressure were positively correlated (Spearman ρ = 0.42, 95% CI 0.11 to 0.65, t approximation on 38 degrees of freedom, two-sided P = 0.0076). Forty complete pairs were analysed."
+ },
+ "figure": {
+  "file": "spearman.svg",
+  "legend": "Systolic pressure (mmHg) against age (years) (n = 40 people). Each dot is one person.",
+  "svgSha": "79f11b19f29893bb44c2cdaa9c305077f264c6bad049ab63f27914dc1e5f8bca"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

@@ -1,0 +1,34 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"4.2","name":"2x2 crossover"},
+ "cases": [
+  {"id":"paired: xover (log) against statsmodels OLS with unit, period and treatment: ratio, intervals at 95 and 90, P, CV, perio","method":"xover (log) against statsmodels OLS with unit, period and treatment: ratio, intervals at 95 and 90, P, CV, period estimate; unequal orders","data":{"storedIn":"engine/results/test/paired.test.mjs","at":"test \"xover (log) against statsmodels OLS with unit, period and treatment: ratio, intervals at 95 and 90, P, CV, period estimate; unequal orders\""},"reference":{"kind":"R","tool":"R","version":"not recorded","call":"except the stored cases of docs/research/2026-11-16 R reference values/refs-2.json, read at run time). REF below is the output of the script at the end. (comment at line 2)","storedIn":"engine/results/test/paired.test.mjs","at":"line 4"},"test":{"file":"engine/results/test/paired.test.mjs","line":126},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"value at line 4","value":0.03114248880008779,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"value at line 4 (2)","value":0.002612253410307282,"tolerance":{"rel":1e-8,"relFloor":1}},
+    {"name":"value at line 4 (3)","value":0.07282948179200276,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"value at line 4 (4)","value":0.016631997419667893,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"value at line 4 (5)","value":5.92399999999999,"tolerance":{"rel":1e-9,"relFloor":1}},
+    {"name":"value at line 4 (6)","value":0.00179613326126712,"tolerance":{"rel":1e-8,"relFloor":1}}
+   ]},
+  {"id":"G1.crossover.1","method":"crossover2x2; seed 1506: 12 subjects, sequences TR and RT (6 each), log y = 4.6 + subject N(0, 0.3) + period 2: 0.05 + T: 0.04 + N(0, 0.12), y to 1 dp. T/R ratio with 90% CI (bioequivalence form); within-subject CV = sqrt(exp(MSE) - 1); carry-over by Student t on subject log sums between sequences (Grizzle 1965). Criterion proposed on 17 November under TA-G1-7 (MASTER_SPEC.md, two-agent consensus, pipeline/tally-v1/QUESTIONS.md); from the catalogue (reference values 2, batch C).","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/25/args"},"reference":{"kind":"Python","tool":"statsmodels","version":"statsmodels 0.15.0","call":"statsmodels 0.15.0 OLS on log y (subject, period, treatment fixed)","storedIn":"docs/research/2026-11-16 R reference values/refs-2.json","at":"/cases/25"},"test":{"file":"engine/results/test/paired.test.mjs","line":138},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"ratio","value":1.009251582170529,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"ratio.ci90.lo","value":0.9701801380760744,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"ratio.ci90.hi","value":1.0498965255397197,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"diff.log","value":0.009209048419269616,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"se","value":0.021783950724305202,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"p.treatment","value":0.6814279866995882,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"cvWithin","value":0.053397568307950935,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"period.est","value":0.043562413639397946,"tolerance":{"rel":1e-10,"relFloor":1}},
+    {"name":"diff.log (2)","value":0.009209048419269616,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"se (2)","value":0.021783950724305202,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"ratio (2)","value":1.009251582170529,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"ratio.ci90.lo (2)","value":0.9701801380760744,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"ratio.ci90.hi (2)","value":1.0498965255397197,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"p.treatment (2)","value":0.6814279866995882,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"period.est (2)","value":0.043562413639397946,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"p.period","value":0.0734188485318021,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"cvWithin (2)","value":0.053397568307950935,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"carryover.t","value":0.32360237038288137,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}},
+    {"name":"carryover.p","value":0.7529050814207278,"tolerance":{"rel":1e-10,"abs":1.0000000000000001e-19}}
+   ]}
+ ]}

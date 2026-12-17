@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-trail-read"
+description = "Enables the trail_read command without any pre-configured scope."
+commands.allow = ["trail_read"]
+
+[[permission]]
+identifier = "deny-trail-read"
+description = "Denies the trail_read command without any pre-configured scope."
+commands.deny = ["trail_read"]

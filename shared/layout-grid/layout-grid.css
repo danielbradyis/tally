@@ -1,0 +1,158 @@
+/* Oscail Office shared/layout-grid/layout-grid.css
+   Uses host theme variables (--nl-* in Tally, falling back to shared/theme.css tokens).
+   MIT License, Copyright (c) 2026 Daniel Brady. */
+
+.olg-root {
+  --olg-bg: var(--nl-card, var(--nl-bg, var(--bg, #ffffff)));
+  --olg-surface: var(--nl-soft, var(--nl-surface, var(--surface, #f8fafc)));
+  --olg-ink: var(--nl-ink, var(--ink, #1e293b));
+  --olg-muted: var(--nl-grey, var(--nl-muted, var(--muted, #64748b)));
+  --olg-line: var(--nl-line, var(--line, #cbd5e1));
+  --olg-accent: var(--nl-blue, var(--nl-accent, var(--accent, #2563eb)));
+  --olg-edge-ring: #94a3b8;
+  --olg-cell-line: var(--nl-grey, var(--muted, #64748b));   /* cell edges at least 3:1 against the page */
+  --olg-warn-bg: #fef3c7;
+  --olg-warn-ink: #92400e;
+  font-family: inherit;
+  color: var(--olg-ink);
+  background: var(--olg-bg);
+  border: 1px solid var(--olg-line);
+  border-radius: 8px;
+  padding: 12px;
+  user-select: none;
+}
+:root[data-theme="dark"] .olg-root {
+  --olg-warn-bg: #3b2d14;
+  --olg-warn-ink: #fcd34d;
+}
+
+.olg-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.olg-tabs,
+.olg-palette,
+.olg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.olg-btn {
+  appearance: none;
+  border: 1px solid var(--olg-line);
+  background: var(--olg-surface);
+  color: var(--olg-ink);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.olg-btn:hover {
+  border-color: var(--olg-accent);
+}
+
+.olg-btn[aria-pressed="true"],
+.olg-btn[aria-selected="true"] {
+  border-color: var(--olg-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--olg-accent) 22%, transparent);
+  font-weight: 600;
+}
+
+.olg-swatch {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  display: inline-block;
+  flex: 0 0 auto;
+}
+
+.olg-grid-wrap {
+  overflow-x: auto;
+  padding: 4px 0;
+}
+
+.olg-grid {
+  display: grid;
+  gap: 4px;
+  align-items: stretch;
+}
+
+.olg-hdr {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--olg-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 4px;
+}
+
+.olg-cell {
+  min-width: 44px;
+  min-height: 38px;
+  border: 1px solid var(--olg-cell-line);
+  border-radius: 5px;
+  background: var(--olg-surface);
+  color: var(--olg-ink);
+  font-size: 0.78rem;
+  padding: 3px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  line-height: 1.15;
+}
+
+.olg-cell.is-edge-shown {
+  border-style: dashed;
+  border-color: var(--olg-edge-ring);
+}
+
+.olg-cell.is-selected {
+  outline: 2px solid var(--olg-accent);
+  outline-offset: 1px;
+  z-index: 1;
+}
+
+.olg-cell-group {
+  font-weight: 600;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.olg-cell-unit {
+  font-size: 0.7rem;
+  opacity: 0.85;
+}
+
+.olg-status {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--olg-surface);
+  border: 1px solid var(--olg-line);
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+
+.olg-status.is-warn {
+  background: var(--olg-warn-bg);
+  color: var(--olg-warn-ink);
+  border-color: #f59e0b;
+}

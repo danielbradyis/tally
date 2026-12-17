@@ -1,0 +1,21 @@
+{ "made": "make_refs_cluster_audit.R on 400 data sets a cell from cluster-audit.mjs dump (R 4.3.3; lme4, pbkrtest, geepack, survival 3.5.8)", "rows": [
+{"method":"holders","cell":{"G":8,"m":4,"icc":0.3,"ratio":2,"het":true},"sets":400,"both":400,"rTypeI":0.0725,"tallyTypeI":0.0725,"mcse":0.013,"same":true,"maxAbsPDiff":4.66e-06,"medianAbsPDiff":3.53e-10},
+{"method":"holders","cell":{"G":5,"m":4,"icc":0.05},"sets":400,"both":400,"rTypeI":0.0275,"tallyTypeI":0.0275,"mcse":0.0082,"same":true,"maxAbsPDiff":0,"medianAbsPDiff":1.21e-10},
+{"method":"holders_3groups","cell":{"G":8,"m":4,"icc":0.3,"k":3},"sets":400,"both":400,"rTypeI":0.055,"tallyTypeI":0.055,"mcse":0.0114,"same":true,"maxAbsPDiff":0,"medianAbsPDiff":1.27e-09},
+{"method":"growth","cell":{"G":5,"m":4,"icc":0},"sets":400,"both":400,"rTypeI":0.06,"tallyTypeI":0.06,"mcse":0.0119,"same":true,"maxAbsPDiff":9.53e-06,"medianAbsPDiff":2.33e-15},
+{"method":"growth_slope_option","cell":{"G":5,"m":4,"icc":0.3,"slopeSd":0.3,"fitSlope":true},"sets":400,"both":400,"rTypeI":0.055,"tallyTypeI":0.055,"mcse":0.0114,"same":true,"maxAbsPDiff":0.0505,"medianAbsPDiff":8.2e-07},
+{"method":"clustered_measure","cell":{"G":5,"m":4,"icc":0.05,"outcome":"measure"},"sets":400,"both":400,"rTypeI":0.025,"tallyTypeI":0.025,"mcse":0.0078,"same":true,"maxAbsPDiff":1.11e-15,"medianAbsPDiff":1.87e-16},
+{"method":"clustered_binary","cell":{"G":5,"m":4,"icc":0.05,"outcome":"binary"},"sets":400,"both":399,"rTypeI":0.0276,"tallyTypeI":0.0276,"mcse":0.0082,"same":true,"maxAbsPDiff":1.25e-15,"medianAbsPDiff":2.22e-16},
+{"method":"clustered_count","cell":{"G":5,"m":4,"icc":0.05,"outcome":"count"},"sets":400,"both":400,"rTypeI":0.03,"tallyTypeI":0.03,"mcse":0.0085,"same":true,"maxAbsPDiff":2.33e-15,"medianAbsPDiff":3.33e-16},
+{"method":"geeslope_binary","cell":{"G":5,"m":4,"icc":0.05,"outcome":"binary"},"sets":400,"both":399,"rTypeI":0.0125,"tallyTypeI":0.0125,"mcse":0.0056,"same":true,"maxAbsPDiff":0.0019,"medianAbsPDiff":4.43e-06},
+{"method":"geeslope_count","cell":{"G":5,"m":4,"icc":0.05,"outcome":"count"},"sets":400,"both":400,"rTypeI":0.0225,"tallyTypeI":0.0225,"mcse":0.0074,"same":true,"maxAbsPDiff":0.0001,"medianAbsPDiff":7.47e-07},
+{"method":"kaplanmeier_cluster","cell":{"G":3,"m":10,"icc":0},"sets":400,"both":400,"rTypeI":0.1425,"tallyTypeI":0.0675,"mcse":0.0125,"same":false,"maxAbsPDiff":null,"medianAbsPDiff":null},
+{"method":"stratlogrank_cluster","cell":{"G":3,"m":10,"icc":0,"strata":2},"sets":400,"both":400,"rTypeI":0.205,"tallyTypeI":0.12,"mcse":0.0162,"same":false,"maxAbsPDiff":null,"medianAbsPDiff":null},
+{"method":"coxinteraction_cluster","cell":{"G":3,"m":10,"icc":0,"daily":false},"sets":400,"both":400,"rTypeI":0.14,"tallyTypeI":0.0525,"mcse":0.0112,"same":false,"maxAbsPDiff":null,"medianAbsPDiff":null},
+{"method":"crossovertime_subjects","cell":{"G":5,"m":2,"icc":0.05},"sets":400,"both":328,"rTypeI":0.061,"tallyTypeI":0.061,"mcse":0.0132,"same":true,"maxAbsPDiff":7.52e-08,"medianAbsPDiff":1.3e-15},
+{"method":"splitsex_main","cell":{"G":3,"m":"u","icc":0.3,"ratio":2,"het":true},"sets":400,"both":400,"rTypeI":0.0675,"tallyTypeI":0.0675,"mcse":0.0125,"same":true,"maxAbsPDiff":1.33e-15,"medianAbsPDiff":1.11e-16},
+{"method":"splitsex_interaction","cell":{"G":5,"m":5,"icc":0.05},"sets":400,"both":400,"rTypeI":0.05,"tallyTypeI":0.05,"mcse":0.0109,"same":true,"maxAbsPDiff":1.67e-15,"medianAbsPDiff":1.53e-16},
+{"method":"rmanova","cell":{"G":5,"m":3,"icc":0.05},"sets":400,"both":400,"rTypeI":0.0775,"tallyTypeI":0.0275,"mcse":0.0082,"same":false,"maxAbsPDiff":null,"medianAbsPDiff":null},
+{"method":"friedman","cell":{"G":5,"m":3,"icc":0.3,"nonspherical":true},"sets":400,"both":400,"rTypeI":0.0475,"tallyTypeI":0.0475,"mcse":0.0106,"same":true,"maxAbsPDiff":3.33e-16,"medianAbsPDiff":5.55e-17},
+{"method":"icc","cell":{"G":5,"m":3,"icc":0},"sets":400,"both":400,"rTypeI":0.0475,"tallyTypeI":0.0475,"mcse":0.0106,"same":true,"maxAbsPDiff":7.22e-16,"medianAbsPDiff":1.11e-16}
+]}

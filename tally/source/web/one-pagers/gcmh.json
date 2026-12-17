@@ -1,0 +1,202 @@
+{
+ "id": "gcmh",
+ "test": "Generalised Cochran-Mantel-Haenszel test",
+ "family": "nonparametric",
+ "for": "Do the answers (categories, or yes or no in three or more groups) differ between the groups, once something known, such as sex, batch or day, is taken into account?",
+ "plain": "Compares the groups batch by batch, so differences between the batches do not look like differences between the groups, then adds the batches up into one answer.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "expected-counts",
+   "title": "Enough expected in every box",
+   "plain": "The chi-square shortcut works only when every box would hold a fair number of individuals if nothing were going on. With very few, its p value can be misleading."
+  },
+  {
+   "id": "no-interaction",
+   "title": "The same effect at every level of what is allowed for",
+   "plain": "The groups differ by about the same amount in each batch, each sex or each day. If one batch shows the opposite, the average difference can mislead."
+  }
+ ],
+ "notFor": "Not for ordered scores (use the stratified rank test), and not when strata hold very few individuals each. It says whether the groups differ, not which; read the odds ratios for that.",
+ "example": {
+  "title": "High blood pressure by age band, women and men apart",
+  "question": "Does high blood pressure differ between three age bands, once sex is taken into account?",
+  "source": "NHANES 1999 to 2006 (US National Center for Health Statistics), 5,000-person sample. Patel et al. 2016, Zenodo 4998455.",
+  "licence": "CC0",
+  "rows": "Every 10th adult (20 years or older) in the 5,000-person sample with the value, at most 400. These are survey data: the groups were not given anything, so the result describes them and says nothing of cause.",
+  "dataSha": "881c8546b0326be295eac18b7a6a1ff0a1b538a465d802fcbed2ecc3f33c8538"
+ },
+ "result": {
+  "words": "The groups differed in high blood pressure, in a stratified analysis with 2 strata (Generalised Cochran-Mantel-Haenszel test, χ²(2) = 53.41, P < 0.001). Relative to 20 to 39, the Mantel-Haenszel odds ratio was 6.78 (95% CI 2.68 to 17.15) for 40 to 59; 18.71 (95% CI 7.59 to 46.11) for 60 or over. The 95% CIs are not adjusted for multiple comparisons.",
+  "head": [
+   "Age band",
+   "no",
+   "yes",
+   "n"
+  ],
+  "rows": [
+   [
+    "20 to 39",
+    "86",
+    "7",
+    "93"
+   ],
+   [
+    "40 to 59",
+    "42",
+    "23",
+    "65"
+   ],
+   [
+    "60 or over",
+    "37",
+    "52",
+    "89"
+   ],
+   [
+    "Estimate",
+    "Value"
+   ],
+   [
+    "Mantel-Haenszel odds ratio, 40 to 59 against 20 to 39",
+    "6.78 (95% CI 2.68 to 17.15)"
+   ],
+   [
+    "Mantel-Haenszel odds ratio, 60 or over against 20 to 39",
+    "18.71 (95% CI 7.59 to 46.11)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "gcmh",
+   "scale": "raw",
+   "outcomes": [
+    "0",
+    "1"
+   ],
+   "groups": [
+    {
+     "name": "20 to 39",
+     "n": 93,
+     "byOutcome": [
+      86,
+      7
+     ],
+     "shares": [
+      0.9247311827956989,
+      0.07526881720430108
+     ]
+    },
+    {
+     "name": "40 to 59",
+     "n": 65,
+     "byOutcome": [
+      42,
+      23
+     ],
+     "shares": [
+      0.6461538461538462,
+      0.35384615384615387
+     ]
+    },
+    {
+     "name": "60 or over",
+     "n": 89,
+     "byOutcome": [
+      37,
+      52
+     ],
+     "shares": [
+      0.4157303370786517,
+      0.5842696629213483
+     ]
+    }
+   ],
+   "strata": [
+    {
+     "key": "female",
+     "n": 132,
+     "used": true
+    },
+    {
+     "key": "male",
+     "n": 115,
+     "used": true
+    }
+   ],
+   "effect": null,
+   "test": {
+    "statistic": "chi2",
+    "value": 53.40964977855799,
+    "df": 2,
+    "sided": null,
+    "alpha": 0.05,
+    "p": 2.524886791441562e-12,
+    "shown": "2.5e-12",
+    "belowFloor": false
+   },
+   "resultClass": "C0_difference",
+   "resultClassBasis": "p",
+   "checks": [
+    {
+     "id": "strata_used",
+     "method": "count",
+     "on": "strata",
+     "value": 2,
+     "of": 2,
+     "outcome": "ok",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   },
+   "counts": {
+    "byGroup": [
+     93,
+     65,
+     89
+    ],
+    "total": 247,
+    "strata": 2
+   },
+   "each": [
+    {
+     "group": 1,
+     "effect": {
+      "kind": "ratio",
+      "measure": "odds_ratio",
+      "estimate": 6.782239720034995,
+      "level": 0.95,
+      "method": "mantel_haenszel_rbg"
+     }
+    },
+    {
+     "group": 2,
+     "effect": {
+      "kind": "ratio",
+      "measure": "odds_ratio",
+      "estimate": 18.708279310983517,
+      "level": 0.95,
+      "method": "mantel_haenszel_rbg"
+     }
+    }
+   ]
+  }
+ },
+ "report": {
+  "methods": "High blood pressure was compared between the age band groups 20 to 39, 40 to 59 and 60 or over inside each sex with the generalised Cochran-Mantel-Haenszel test for general association (α = 0.05); each group was set against 20 to 39 by the Mantel-Haenszel odds ratio of each answer against the rest, with 95% intervals that are not adjusted.",
+  "results": "The groups differed in high blood pressure, in a stratified analysis with 2 strata (Generalised Cochran-Mantel-Haenszel test, χ²(2) = 53.41, P < 0.001). Relative to 20 to 39, the Mantel-Haenszel odds ratio was 6.78 (95% CI 2.68 to 17.15) for 40 to 59; 18.71 (95% CI 7.59 to 46.11) for 60 or over. The 95% CIs are not adjusted for multiple comparisons."
+ },
+ "figure": {
+  "file": "gcmh.svg",
+  "legend": "Share of people with a yes for high blood pressure (%) by group (20 to 39 n = 93, 40 to 59 n = 65, 60 or over n = 89), over all 2 strata. The test compares the groups inside each stratum.",
+  "svgSha": "2c386380dcad3ae1573320f49f4bc22c8d2e595b3ecc1cd0cfe1d9ed85a63489"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

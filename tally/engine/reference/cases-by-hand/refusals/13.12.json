@@ -1,0 +1,62 @@
+{
+ "format": "tally-reference-refusals/1",
+ "statistic": {
+  "id": "13.12",
+  "name": "Sensitivity, specificity, ROC, DeLong"
+ },
+ "refusals": [
+  {
+   "id": "partial.auc.refuse.one.class",
+   "method": "Partial AUC when every unit has the condition: R refuses",
+   "data": {
+    "score": [
+     0.2,
+     0.5,
+     0.7,
+     0.9
+    ],
+    "outcome": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "source": {
+    "tool": "R, pROC",
+    "version": "R version 4.3.3 (2024-02-29), pROC 1.18.5",
+    "call": "pROC::roc(o, s, levels = c(0, 1))",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-gaps/13.12.R",
+    "says": "No control observation."
+   },
+   "engine": {
+    "module": "engine/results/index.mjs",
+    "load": true,
+    "fn": "partial_auc",
+    "args": [
+     {
+      "score": [
+       0.2,
+       0.5,
+       0.7,
+       0.9
+      ],
+      "outcome": [
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "positive": 1
+     }
+    ]
+   },
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 53
+   }
+  }
+ ]
+}

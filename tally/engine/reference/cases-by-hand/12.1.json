@@ -1,0 +1,397 @@
+{
+ "format": "tally-reference-cases/1",
+ "statistic": {
+  "id": "12.1",
+  "name": "Kaplan-Meier"
+ },
+ "cases": [
+  {
+   "id": "q88e.km.censor-then-death.snapped",
+   "method": "Kaplan-Meier, R's default answer for the same animals: a censoring at 0.3 and a death at 0.1 + 0.2",
+   "data": {
+    "time": [
+     0.1,
+     0.3,
+     0.3,
+     0.5,
+     0.7,
+     0.9
+    ],
+    "event": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, survival",
+    "version": "survival 3.5.8, R version 4.3.3 (2024-02-29)",
+    "call": "survfit(Surv(time, event) ~ 1, conf.type = \"log-log\", conf.int = 0.95) on the times as entered (timefix = TRUE, the default); se = surv * std.err; median = summary(fit)$table[\"median\"]; atRiskAtDeath = n.risk at death number 2; survival, se, lower, upper read at the last time <= 0.4",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q88-survival-ties.R"
+   },
+   "expected": [
+    {
+     "name": "survival",
+     "value": 0.6666666666666667,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "se",
+     "value": 0.1924500897298753,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "lower",
+     "value": 0.19461663680623487,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "upper",
+     "value": 0.9044341643225164,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "median",
+     "value": 0.5,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "atRiskAtDeath",
+     "value": 5,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "survival",
+    "load": true,
+    "args": [
+     "km",
+     {
+      "time": [
+       0.1,
+       0.3,
+       0.3,
+       0.5,
+       0.7,
+       0.9
+      ],
+      "event": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "at": [
+       0.4
+      ]
+     }
+    ],
+    "read": {
+     "survival": "groups.0.at.0.survival",
+     "se": "groups.0.at.0.se",
+     "lower": "groups.0.at.0.lower",
+     "upper": "groups.0.at.0.upper",
+     "median": "groups.0.median",
+     "atRiskAtDeath": "groups.0.atRisk.1"
+    }
+   },
+   "note": "The data here are the entered times after survival::aeqSurv. Tally reaches R's default answer only when the caller has snapped the times first; on the entered times it gives the .asEntered answer. (refs-wire, 29 Nov 2026: out of date; since engine-fix-3b the engine merges near-equal times itself, so the entered times give this answer too; the .asEntered cases were dropped.)"
+  },
+  {
+   "id": "q88e.km.entry-then-death.snapped",
+   "method": "Kaplan-Meier, R's default answer for the same animals: one row enters at 0.3 and another dies at 0.1 + 0.2",
+   "data": {
+    "start": [
+     0,
+     0,
+     0.3,
+     0,
+     0
+    ],
+    "stop": [
+     0.3,
+     0.5,
+     0.6,
+     0.8,
+     0.9
+    ],
+    "event": [
+     1,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, survival",
+    "version": "survival 3.5.8, R version 4.3.3 (2024-02-29)",
+    "call": "survfit(Surv(start, stop, event) ~ 1, conf.type = \"log-log\", conf.int = 0.95) on the times as entered (timefix = TRUE, the default); se = surv * std.err; median = summary(fit)$table[\"median\"]; atRiskAtDeath = n.risk at death number 1; survival, se, lower, upper read at the last time <= 0.4",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q88-survival-ties.R"
+   },
+   "expected": [
+    {
+     "name": "survival",
+     "value": 0.75,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "se",
+     "value": 0.21650635094610965,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "lower",
+     "value": 0.12794691759514587,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "upper",
+     "value": 0.9605486422850784,
+     "tolerance": {
+      "rel": 1e-8,
+      "abs": 1e-10
+     }
+    },
+    {
+     "name": "median",
+     "value": 0.8,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "atRiskAtDeath",
+     "value": 4,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "survival",
+    "load": true,
+    "args": [
+     "km",
+     {
+      "start": [
+       0,
+       0,
+       0.3,
+       0,
+       0
+      ],
+      "stop": [
+       0.3,
+       0.5,
+       0.6,
+       0.8,
+       0.9
+      ],
+      "event": [
+       1,
+       1,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "at": [
+       0.4
+      ]
+     }
+    ],
+    "read": {
+     "survival": "groups.0.at.0.survival",
+     "se": "groups.0.at.0.se",
+     "lower": "groups.0.at.0.lower",
+     "upper": "groups.0.at.0.upper",
+     "median": "groups.0.median",
+     "atRiskAtDeath": "groups.0.atRisk.0"
+    }
+   },
+   "note": "The data here are the entered times after survival::aeqSurv. Tally reaches R's default answer only when the caller has snapped the times first; on the entered times it gives the .asEntered answer. (refs-wire, 29 Nov 2026: out of date; since engine-fix-3b the engine merges near-equal times itself, so the entered times give this answer too; the .asEntered cases were dropped.)"
+  },
+  {
+   "id": "q88e.km.n2-one-step-apart.rDefault",
+   "method": "Kaplan-Meier, near-equal times merged (R default): n = 2, deaths at 0.3 and 0.1 + 0.2",
+   "data": {
+    "time": [
+     0.3,
+     0.30000000000000004
+    ],
+    "event": [
+     1,
+     1
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, survival",
+    "version": "survival 3.5.8, R version 4.3.3 (2024-02-29)",
+    "call": "as the .asEntered case of the script, with timefix = TRUE (the default); the numbers are those the script printed in its note (15 significant digits)",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q88-survival-ties.R"
+   },
+   "expected": [
+    {
+     "name": "survival0",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-12,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "median",
+     "value": 0.3,
+     "tolerance": {
+      "rel": 1e-12,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "survival",
+    "load": true,
+    "args": [
+     "km",
+     {
+      "time": [
+       0.3,
+       0.30000000000000004
+      ],
+      "event": [
+       1,
+       1
+      ]
+     }
+    ],
+    "read": {
+     "survival0": "groups.0.survival.0",
+     "median": "groups.0.median"
+    }
+   },
+   "note": "Source note: Two steps in Tally and in R with timefix = FALSE. R's default merges the two deaths: 1 time, survival 0 there, median 0.3."
+  },
+  {
+   "id": "q88e.km.n1",
+   "method": "Kaplan-Meier: n = 1, one death at 0.1 + 0.2",
+   "data": {
+    "time": [
+     0.30000000000000004
+    ],
+    "event": [
+     1
+    ]
+   },
+   "reference": {
+    "kind": "R",
+    "tool": "R, survival",
+    "version": "survival 3.5.8, R version 4.3.3 (2024-02-29)",
+    "call": "survfit(Surv(time, event) ~ 1, conf.type = \"log-log\", timefix = FALSE); median = summary(fit)$table[\"median\"]; survival0 = surv[1]",
+    "script": "docs/jobs/engine-review-2026-11-29/verify-out-refs-fix/refs-q88-survival-ties.R"
+   },
+   "expected": [
+    {
+     "name": "median",
+     "value": 0.30000000000000004,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    },
+    {
+     "name": "survival0",
+     "value": 0,
+     "tolerance": {
+      "rel": 1e-10,
+      "abs": 1e-12
+     }
+    }
+   ],
+   "test": {
+    "file": "engine/reference/test/cases-by-hand.test.mjs",
+    "line": 30
+   },
+   "obtain": {
+    "by": "engine-call",
+    "module": "engine/reference/call.mjs",
+    "fn": "survival",
+    "load": true,
+    "args": [
+     "km",
+     {
+      "time": [
+       0.30000000000000004
+      ],
+      "event": [
+       1
+      ]
+     }
+    ],
+    "read": {
+     "median": "groups.0.median",
+     "survival0": "groups.0.survival.0"
+    }
+   },
+   "note": "Nothing to merge: R gives the same answer with timefix TRUE and FALSE (asserted). se and limits are not numbers here (survival 0) and are not compared."
+  }
+ ]
+}

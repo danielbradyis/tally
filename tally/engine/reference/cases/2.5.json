@@ -1,0 +1,160 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"2.5","name":"Mann-Whitney, probability of superiority"},
+ "cases": [
+  {"id":"mann_whitney_fly","method":"mann_whitney_fly","data":{"storedIn":"engine/results/test/refs.json","at":"/mann_whitney_fly/data"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results against SciPy 1.18.1 and statsmodels 0.15.0 (refs.json, made by make_refs.py). (opening comment of the test file)","storedIn":"engine/results/test/refs.json","at":"/mann_whitney_fly"},"test":{"file":"engine/results/test/results.test.mjs","line":106},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.004329004329004329,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"hl","value":-13.099999999999998,"tolerance":{"rel":1e-12,"relFloor":1}},
+    {"name":"ps","value":0.027777777777777776,"tolerance":{"rel":1e-12,"relFloor":1}}
+   ]},
+  {"id":"mann_whitney_ties","method":"mann_whitney_ties","data":{"storedIn":"engine/results/test/refs.json","at":"/mann_whitney_ties/data"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/engine/results against SciPy 1.18.1 and statsmodels 0.15.0 (refs.json, made by make_refs.py). (opening comment of the test file)","storedIn":"engine/results/test/refs.json","at":"/mann_whitney_ties"},"test":{"file":"engine/results/test/results.test.mjs","line":111},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p_exact","value":0.019813519813519812,"tolerance":{"rel":1e-9,"relFloor":1}}
+   ]},
+  {"id":"two.units.mannWhitney","method":"two.units.mannWhitney","data":{"storedIn":"engine/results/test/refs-group-doors-units.json","at":"/two/units/mannWhitney"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/docs/jobs/group-doors-units/reference.py | versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/results/test/refs-group-doors-units.json","at":"/two/units/mannWhitney"},"test":{"file":"engine/results/test/group-doors-units.test.mjs","line":33},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.1111111111111111,"tolerance":{"rel":1e-10,"abs":1e-310}}
+   ]},
+  {"id":"two.rows.mannWhitney","method":"two.rows.mannWhitney","data":{"storedIn":"engine/results/test/refs-group-doors-units.json","at":"/two/rows/mannWhitney"},"reference":{"kind":"SciPy","tool":"SciPy, statsmodels","version":"SciPy 1.18.1, statsmodels 0.15.0","call":"tally/docs/jobs/group-doors-units/reference.py | versions: {\"scipy\":\"1.18.1\",\"statsmodels\":\"0.15.0\"}","storedIn":"engine/results/test/refs-group-doors-units.json","at":"/two/rows/mannWhitney"},"test":{"file":"engine/results/test/group-doors-units.test.mjs","line":33},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.003604424919541355,"tolerance":{"rel":1e-10,"abs":1e-310}}
+   ]},
+  {"id":"mw.scipy.1","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/6/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 mannwhitneyu(method='exact')","storedIn":"engine/ranks/test/reference.json","at":"/cases/6"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.8595182595182594,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pGreater","value":0.16783216783216787,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.33566433566433573,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p (2)","value":0.33566433566433573,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"mw.scipy.2","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/7/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 mannwhitneyu(method='exact')","storedIn":"engine/ranks/test/reference.json","at":"/cases/7"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.9666599362857271,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pGreater","value":0.037294766524810945,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.07458953304962189,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]},
+  {"id":"mw.scipy.3","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/8/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1 mannwhitneyu(method='exact')","storedIn":"engine/ranks/test/reference.json","at":"/cases/8"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.9855260681347638,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"pGreater","value":0.01756070016939582,"tolerance":{"rel":1e-10,"abs":1e-300}},
+    {"name":"p","value":0.03512140033879164,"tolerance":{"rel":1e-10,"abs":1e-300}}
+   ]},
+  {"id":"mw.ties.1","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/0/args"},"reference":{"kind":"R","tool":"R, exactRankTests, coin","version":"R 4.6.2, coin 1.4.6, exactRankTests 0.8.37","call":"R exactRankTests::wilcox.exact, agrees with coin::wilcox_test(exact) to 1e-12; two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/0"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.0555555555555556,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.968253968253968,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"p","value":0.111111111111111,"tolerance":{"rel":1e-10,"relFloor":1e-12}}
+   ]},
+  {"id":"mw.ties.2","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/1/args"},"reference":{"kind":"R","tool":"R, exactRankTests, coin","version":"R 4.6.2, coin 1.4.6, exactRankTests 0.8.37","call":"R exactRankTests::wilcox.exact, agrees with coin::wilcox_test(exact) to 1e-12; two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/1"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.84965034965035,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.167832167832168,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"p","value":0.335664335664336,"tolerance":{"rel":1e-10,"relFloor":1e-12}}
+   ]},
+  {"id":"mw.ties.3","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/2/args"},"reference":{"kind":"R","tool":"R, exactRankTests, coin","version":"R 4.6.2, coin 1.4.6, exactRankTests 0.8.37","call":"R exactRankTests::wilcox.exact, agrees with coin::wilcox_test(exact) to 1e-12; two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/2"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.0218531468531469,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.983216783216783,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"p","value":0.0437062937062937,"tolerance":{"rel":1e-10,"relFloor":1e-12}}
+   ]},
+  {"id":"mw.noties.4","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/3/args"},"reference":{"kind":"R","tool":"R, exactRankTests, coin","version":"R 4.6.2, coin 1.4.6, exactRankTests 0.8.37","call":"R exactRankTests::wilcox.exact, agrees with coin::wilcox_test(exact) to 1e-12; two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/3"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.937229437229437,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.0887445887445888,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"p","value":0.177489177489178,"tolerance":{"rel":1e-10,"relFloor":1e-12}}
+   ]},
+  {"id":"mw.ties.5","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/r_reference.json","at":"/cases/4/args"},"reference":{"kind":"R","tool":"R, exactRankTests, coin","version":"R 4.6.2, coin 1.4.6, exactRankTests 0.8.37","call":"R exactRankTests::wilcox.exact, agrees with coin::wilcox_test(exact) to 1e-12; two-sided = twice the smaller tail","storedIn":"engine/ranks/test/r_reference.json","at":"/cases/4"},"test":{"file":"engine/ranks/test/r_check.test.mjs","line":24},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.196438494426111,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"pGreater","value":0.812996858662493,"tolerance":{"rel":1e-10,"relFloor":1e-12}},
+    {"name":"p","value":0.392876988852221,"tolerance":{"rel":1e-10,"relFloor":1e-12}}
+   ]},
+  {"id":"cases.201","method":"mannWhitney; report: exact p = 1/3 (statrs exact-tail defect)","data":{"storedIn":"tests/refs.json","at":"/cases/201/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/201"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.3333333333333333,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p (2)","value":0.3333333333333333,"tolerance":{"rel":1e-14,"abs":1e-12}}
+   ]},
+  {"id":"cases.204","method":"mannWhitney","data":{"storedIn":"tests/refs.json","at":"/cases/204/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/204"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.02593210023550581,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.205","method":"mannWhitney","data":{"storedIn":"tests/refs.json","at":"/cases/205/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/205"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.6233595356671733,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.206","method":"mannWhitney","data":{"storedIn":"tests/refs.json","at":"/cases/206/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/206"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.012966050117752904,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.207","method":"mannWhitney","data":{"storedIn":"tests/refs.json","at":"/cases/207/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/207"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.31167976783358664,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.208","method":"mannWhitney","data":{"storedIn":"tests/refs.json","at":"/cases/208/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/208"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.9898256198565797,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.209","method":"mannWhitney","data":{"storedIn":"tests/refs.json","at":"/cases/209/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/209"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.6963517072221797,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.210","method":"mannWhitney; report: U1 = 1, p = 0.1641597285","data":{"storedIn":"tests/refs.json","at":"/cases/210/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/210"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.16415972847851523,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.211","method":"mannWhitney","data":{"storedIn":"tests/refs.json","at":"/cases/211/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/211"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0021645021645021645,"tolerance":{"rel":1e-9,"abs":1e-12}},
+    {"name":"p (2)","value":0.0021645021645021645,"tolerance":{"rel":1e-12,"abs":1e-12}}
+   ]},
+  {"id":"cases.212","method":"mannWhitney; ties, large: asymptotic","data":{"storedIn":"tests/refs.json","at":"/cases/212/args"},"reference":{"kind":"SciPy","tool":"SciPy","version":"SciPy 1.18.1","call":"SciPy 1.18.1","storedIn":"tests/refs.json","at":"/cases/212"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.2666660789158233,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"mw.brute.1","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/0/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all subsets, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/0"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.22077922077922077,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.8225108225108225,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.44155844155844154,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.44155844155844154,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"mw.brute.2","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/1/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all subsets, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/1"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.21818181818181817,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.8265734265734266,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.43636363636363634,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]},
+  {"id":"mw.brute.3","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/2/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all subsets, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/2"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.3554778554778555,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.6745337995337995,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.710955710955711,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.710955710955711,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"mw.brute.4","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/3/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all subsets, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/3"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.02097902097902098,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.9895104895104895,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.04195804195804196,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.04195804195804196,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"mw.brute.5","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/4/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all subsets, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/4"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.05194805194805195,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.9906759906759907,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.1038961038961039,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p (2)","value":0.1038961038961039,"tolerance":{"rel":1e-14,"abs":1e-300}}
+   ]},
+  {"id":"mw.brute.6","method":"mannWhitney","data":{"storedIn":"engine/ranks/test/reference.json","at":"/cases/5/args"},"reference":{"kind":"independent code","tool":"code written for the check; no library routine is named","version":"not recorded","call":"brute force, all subsets, exact fractions","storedIn":"engine/ranks/test/reference.json","at":"/cases/5"},"test":{"file":"engine/ranks/test/ranks.test.mjs","line":29},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pLess","value":0.37902097902097903,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"pGreater","value":0.6473526473526473,"tolerance":{"rel":1e-12,"abs":1e-300}},
+    {"name":"p","value":0.7580419580419581,"tolerance":{"rel":1e-12,"abs":1e-300}}
+   ]},
+  {"id":"cases.213","method":"mannWhitney; ties: every relabelling","data":{"storedIn":"tests/refs.json","at":"/cases/213/args"},"reference":{"kind":"independent code","tool":"code written for the check (Python); no library routine is named","version":"Python 3.13.18","call":"Python enumeration","storedIn":"tests/refs.json","at":"/cases/213"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.1830522418757713,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]},
+  {"id":"cases.214","method":"mannWhitney; ties: every relabelling","data":{"storedIn":"tests/refs.json","at":"/cases/214/args"},"reference":{"kind":"independent code","tool":"code written for the check (Python); no library routine is named","version":"Python 3.13.18","call":"Python enumeration","storedIn":"tests/refs.json","at":"/cases/214"},"test":{"file":"tests/stats.test.mjs","line":51},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.9101192924722337,"tolerance":{"rel":1e-9,"abs":1e-12}}
+   ]}
+ ]}

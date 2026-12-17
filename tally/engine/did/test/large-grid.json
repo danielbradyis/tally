@@ -1,0 +1,20 @@
+{"about":"did-13 large-panel coverage: node test/large-coverage.mjs <reps> <sizes> <designs> (999 draws). after = the did-13 default (fast exact jackknife, t intervals; bands need 5 treated and comparison units above 200 units). band4 = the band with 4 (run before that floor; 50,000-unit k4one ran after it, so no band4). 1,000 reps at 10,000 units, 500 at 50,000 (Monte Carlo SE about 0.007 and 0.010 near 0.95).","rows":[
+{"n":10000,"design":"k3one","reps":1000,"after":{"pointwise":0.965,"simultaneous":null,"runs":1000,"withheld":0}},
+{"n":10000,"design":"k4one","reps":1000,"after":{"pointwise":0.979,"simultaneous":null,"runs":1000,"withheld":0,"band4":0.93}},
+{"n":10000,"design":"k5one","reps":1000,"after":{"pointwise":0.984,"simultaneous":0.979,"runs":1000,"withheld":0}},
+{"n":10000,"design":"c3","reps":1000,"after":{"pointwise":0.965,"simultaneous":null,"runs":1000,"withheld":0}},
+{"n":10000,"design":"c4","reps":1000,"after":{"pointwise":0.977,"simultaneous":null,"runs":1000,"withheld":0,"band4":0.92}},
+{"n":10000,"design":"c5","reps":1000,"after":{"pointwise":0.983,"simultaneous":0.98,"runs":1000,"withheld":0}},
+{"n":10000,"design":"c3:notyet","reps":1000,"after":{"pointwise":0.963,"simultaneous":null,"runs":1000,"withheld":0}},
+{"n":10000,"design":"c4:notyet","reps":1000,"after":{"pointwise":0.974,"simultaneous":null,"runs":1000,"withheld":0,"band4":0.95}},
+{"n":10000,"design":"c5:notyet","reps":1000,"after":{"pointwise":0.978,"simultaneous":0.982,"runs":1000,"withheld":0}},
+{"n":50000,"design":"c4","reps":500,"after":{"pointwise":0.976,"simultaneous":null,"runs":500,"withheld":0,"band4":0.916}},
+{"n":50000,"design":"c5","reps":500,"after":{"pointwise":0.982,"simultaneous":0.972,"runs":500,"withheld":0}},
+{"n":50000,"design":"c3:notyet","reps":500,"after":{"pointwise":0.964,"simultaneous":null,"runs":500,"withheld":0}},
+{"n":50000,"design":"c4:notyet","reps":500,"after":{"pointwise":0.975,"simultaneous":null,"runs":500,"withheld":0,"band4":0.948}},
+{"n":50000,"design":"c5:notyet","reps":500,"after":{"pointwise":0.978,"simultaneous":0.982,"runs":500,"withheld":0}},
+{"n":50000,"design":"k3one","reps":500,"after":{"pointwise":0.962,"simultaneous":null,"runs":500,"withheld":0}},
+{"n":50000,"design":"k4one","reps":500,"after":{"pointwise":0.978,"simultaneous":null,"runs":500,"withheld":0}},
+{"n":50000,"design":"k5one","reps":500,"after":{"pointwise":0.978,"simultaneous":0.972,"runs":500,"withheld":0}},
+{"n":50000,"design":"c3","reps":500,"after":{"pointwise":0.963,"simultaneous":null,"runs":500,"withheld":0}}
+]}

@@ -1,0 +1,259 @@
+{
+ "id": "crossover3",
+ "test": "Crossover model with the individual, the period and the condition",
+ "family": "parametric",
+ "for": "Each individual had three or more conditions, one after the other: does the measurement differ between the conditions, and which pairs differ?",
+ "plain": "Compares the conditions within each individual and allows for the order of the periods, so a drift over the periods is not taken for an effect.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "continuous",
+   "title": "A measurement where the mean makes sense",
+   "plain": "Numbers such as weights, lengths or concentrations, where the gap between 10 and 20 means the same as between 20 and 30."
+  },
+  {
+   "id": "normal-groups",
+   "title": "Each group roughly bell-shaped, or large",
+   "plain": "Each group's values look like they came from a bell shape. With larger groups this matters less, because averages of many values are close to bell-shaped anyway."
+  },
+  {
+   "id": "no-carry-over",
+   "title": "No carry-over between periods",
+   "plain": "The effect of the first condition must have worn off before the second starts; otherwise part of it is counted under the wrong condition."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not when the effect of one condition may last into the next period, or for groups of different units (use a test of groups). Not for scores or counts.",
+ "example": {
+  "title": "Raynaud attack score on placebo, low-dose and high-dose sildenafil",
+  "question": "Does on-demand sildenafil lower the daily Raynaud score, when each patient has placebo, a low dose and a high dose, one week each, in a random order?",
+  "source": "Roustit M, Giai J, Gaget O, et al. Data from: On-demand sildenafil as a treatment for Raynaud phenomenon: a series of n-of-1 trials. Zenodo 4935051 (Dryad doi:10.5061/dryad.c670tq2). CC0 1.0.",
+  "licence": "CC0",
+  "rows": "The first three-week block of each of the 38 patients: the mean daily Raynaud condition score (0 to 10) of each week, rounded to 2 decimals.",
+  "dataSha": "8af9bb058db145c1c630cc4feeaaa3efd539667829d884dbe6ab9db70ebe6dfc"
+ },
+ "result": {
+  "words": "Daily Raynaud score did not differ significantly between the conditions (F(1.62, 58.23) = 0.53, P = 0.55, Greenhouse-Geisser corrected). Daily Raynaud score did not differ significantly between placebo and low dose (mean difference, low dose minus placebo: −0.04, 95% CI −0.35 to 0.26, Holm-adjusted P = 1.0). Daily Raynaud score did not differ significantly between placebo and high dose (mean difference, high dose minus placebo: 0.15, 95% CI −0.25 to 0.54, Holm-adjusted P = 1.0). Daily Raynaud score did not differ significantly between low dose and high dose (mean difference, high dose minus low dose: 0.19, 95% CI −0.28 to 0.66, Holm-adjusted P = 1.0).",
+  "head": [
+   "Treatment",
+   "Patients",
+   "Daily Raynaud score, mean (95% CI)"
+  ],
+  "rows": [
+   [
+    "placebo",
+    "38",
+    "1.95 (1.45 to 2.44)"
+   ],
+   [
+    "low dose",
+    "38",
+    "1.89 (1.29 to 2.50)"
+   ],
+   [
+    "high dose",
+    "38",
+    "2.14 (1.46 to 2.82)"
+   ],
+   [
+    "Linear model with the individual, the period and the condition, pair of treatments",
+    "Difference (95% CI)",
+    "P"
+   ],
+   [
+    "low dose minus placebo",
+    "−0.04 (−0.35 to 0.26)",
+    "1"
+   ],
+   [
+    "high dose minus low dose",
+    "0.19 (−0.28 to 0.66)",
+    "1"
+   ],
+   [
+    "high dose minus placebo",
+    "0.15 (−0.25 to 0.54)",
+    "1"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "crossover3",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "placebo",
+     "n": 38,
+     "mean": 1.9473684210526316,
+     "sd": 1.5096190394868578,
+     "median": 1.58
+    },
+    {
+     "name": "low dose",
+     "n": 38,
+     "mean": 1.892894736842105,
+     "sd": 1.8397971508260815,
+     "median": 1.375
+    },
+    {
+     "name": "high dose",
+     "n": 38,
+     "mean": 2.13921052631579,
+     "sd": 2.0707491549168635,
+     "median": 1.335
+    }
+   ],
+   "cautions": [
+    {
+     "id": "orders_not_balanced_over_periods",
+     "on": "test"
+    },
+    {
+     "id": "orders_not_balanced_over_periods",
+     "on": "effect"
+    }
+   ],
+   "test": {
+    "statistic": "F",
+    "value": 0.5298839361646533,
+    "df": [
+     1.6175308934243244,
+     58.23111216327568
+    ],
+    "dfUncorrected": [
+     2,
+     72
+    ],
+    "correction": "greenhouse_geisser",
+    "epsilon": 0.8087654467121622,
+    "sided": "upper",
+    "alpha": 0.05,
+    "adjustedFor": [
+     "unit",
+     "period"
+    ],
+    "p": 0.5538363952423391,
+    "shown": "0.55",
+    "belowFloor": false
+   },
+   "effect": {
+    "kind": "difference",
+    "level": 0.95,
+    "family": {
+     "adjustment": "holm",
+     "size": 3,
+     "of": "all_pairs",
+     "control": null,
+     "error": "separate_per_pair"
+    },
+    "pairs": [
+     {
+      "estimate": -0.04490867282745469,
+      "simultaneous": "bonferroni",
+      "t": -0.2971206467524248,
+      "df": 36,
+      "se": 0.15114625428529965,
+      "p": 0.7680821197466042,
+      "shown": "0.77",
+      "belowFloor": false,
+      "pHolm": 1,
+      "pHolmShown": "1.0",
+      "resultClass": "C0_inconclusive"
+     },
+     {
+      "estimate": 0.1475276274768666,
+      "simultaneous": "bonferroni",
+      "t": 0.7607376118862648,
+      "df": 36,
+      "se": 0.19392708493940344,
+      "p": 0.45176803926670706,
+      "shown": "0.45",
+      "belowFloor": false,
+      "pHolm": 1,
+      "pHolmShown": "1.0",
+      "resultClass": "C0_inconclusive"
+     },
+     {
+      "estimate": 0.1924363003043213,
+      "simultaneous": "bonferroni",
+      "t": 0.8270987989487575,
+      "df": 36,
+      "se": 0.23266422409137555,
+      "p": 0.4136300048445574,
+      "shown": "0.41",
+      "belowFloor": false,
+      "pHolm": 1,
+      "pHolmShown": "1.0",
+      "resultClass": "C0_inconclusive"
+     }
+    ]
+   },
+   "withinUnit": {
+    "mse": 0.6995174731438264,
+    "sd": 0.8363716118710788,
+    "df": 72
+   },
+   "checks": [
+    {
+     "id": "residual_shape",
+     "method": "shapiro_wilk",
+     "on": "residuals_standardised",
+     "statistic": "W",
+     "value": 0.906971919683805,
+     "p": 7.916042948342102e-7,
+     "threshold": 0.05,
+     "outcome": "departure",
+     "n": 114,
+     "switchesTest": false
+    },
+    {
+     "id": "uncorrected_f",
+     "statistic": "F",
+     "value": 0.5298839361646533,
+     "df": [
+      2,
+      72
+     ],
+     "p": 0.5909510418313386,
+     "switchesTest": false
+    },
+    {
+     "id": "carry_over",
+     "outcome": "assumed_not_tested",
+     "switchesTest": false
+    }
+   ],
+   "counts": {
+    "byGroup": [
+     38,
+     38,
+     38
+    ],
+    "total": 38,
+    "unit": "unit_with_every_reading"
+   },
+   "sensitivity": {
+    "id": null,
+    "reason": "none_named_for_complete_data"
+   }
+  }
+ },
+ "report": {
+  "methods": "The 3 treatment conditions (placebo, low dose and high dose) were given to each patient in turn, in a random order, and daily Raynaud score was analysed with a linear model with the patient, the period and the condition (F test with the Greenhouse-Geisser correction), followed by each pair of conditions with Holm's correction; the 95% confidence intervals are not adjusted (two-sided, α = 0.05). Carry-over was assumed absent, not tested.",
+  "results": "Daily Raynaud score did not differ significantly between the conditions (F(1.62, 58.23) = 0.53, P = 0.55, Greenhouse-Geisser corrected). Daily Raynaud score did not differ significantly between placebo and low dose (mean difference, low dose minus placebo: −0.04, 95% CI −0.35 to 0.26, Holm-adjusted P = 1.0). Daily Raynaud score did not differ significantly between placebo and high dose (mean difference, high dose minus placebo: 0.15, 95% CI −0.25 to 0.54, Holm-adjusted P = 1.0). Daily Raynaud score did not differ significantly between low dose and high dose (mean difference, high dose minus low dose: 0.19, 95% CI −0.28 to 0.66, Holm-adjusted P = 1.0)."
+ },
+ "figure": {
+  "file": "crossover3.svg",
+  "legend": "Daily Raynaud score of patients under each condition, each had in turn (n = 38 patients). Each dot is one patient; tied values sit side by side. Grey lines join the readings of each patient. Bold mark: mean.",
+  "svgSha": "f9bf4d33b384a76539eb0fe48217a313d0b0d5ef079c47ef00df581d952101d1"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

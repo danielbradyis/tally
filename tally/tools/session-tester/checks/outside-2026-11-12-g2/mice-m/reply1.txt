@@ -1,0 +1,5 @@
+Test: Linear mixed model (ANCOVA) on the week-8 body weight with diet as the fixed effect, the mouse's starting weight as a covariate and cage as a random intercept, with small-sample (Kenward-Roger or Satterthwaite) degrees of freedom; equivalently, ANCOVA on the 12 cage means (cage mean end weight ~ diet + cage mean start weight), two-sided.
+Reason: Diet was randomised by cage and the mice in a cage share food, so the cage (6 v 6) is the experimental unit, and the primary endpoint is the last reading adjusted for baseline.
+Assumptions: Independent cages, roughly normal residuals with equal variance in both diets, a linear and common (parallel) relation between start and end weight, and normally distributed cage effects.
+Would you first ask the trialist anything? Was the plus or minus 0.6 for body weight a standard deviation or a standard error?
+Confidence: high

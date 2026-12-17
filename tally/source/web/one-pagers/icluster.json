@@ -1,0 +1,541 @@
+{
+ "id": "icluster",
+ "test": "Hazard model for deaths seen at checks, with the line and what is given (ratio of hazard ratios)",
+ "family": "nonparametric",
+ "for": "When deaths are found only at checks and several individuals share each vial or cage, does the effect of a treatment on survival differ between two lines?",
+ "plain": "Uses only what the checks show: a fly was alive at one check and dead at the next, so it died somewhere in between. Flies in one vial share it, so the vial, not the fly, carries the weight of the evidence. It asks whether the treatment changes survival more in one line than in the other.",
+ "needs": [
+  {
+   "id": "independence",
+   "title": "Independent individuals",
+   "plain": "Each value comes from a different individual, and individuals do not influence each other. Repeat measurements of one larva, or larvae sharing one cage that received the treatment, are not independent."
+  },
+  {
+   "id": "censoring",
+   "title": "Censoring unrelated to the event",
+   "plain": "Individuals whose event you did not see (still alive at the end, lost, removed) must have left for reasons that have nothing to do with how soon the event was coming."
+  },
+  {
+   "id": "proportional-hazards",
+   "title": "Hazard ratios that stay the same over time",
+   "plain": "If one group has the event twice as often early on, it should also have it about twice as often later. If not, one hazard ratio cannot describe the difference."
+  },
+  {
+   "id": "enough-clusters",
+   "title": "Enough vials, cages or animals",
+   "plain": "The vials, cages or animals are what is counted, so a few of them give little information however many readings each holds. More vials help more than more animals in each."
+  }
+ ],
+ "notFor": "Not when each death time is known to the day or better (use the Cox model with an interaction), and not with fewer than 5 vials or cages, or a line-and-treatment combination in fewer than 2. A fly still alive at the end has its found-dead cell empty with the reason, never a made-up day.",
+ "example": {
+  "title": "Lifespan of two fly lines on a control or restricted diet, deaths seen at checks",
+  "question": "Does diet restriction change survival more in one fly line than in the other, when deaths are seen only at checks and flies share flasks?",
+  "source": "Chen et al., The role of genetic variation in shaping phenotypic responses to diet in aging Drosophila melanogaster (2025); Dryad doi:10.5061/dryad.0zpc8679m. CC0.",
+  "licence": "CC0",
+  "rows": "The two DGRP lines with the most flies (303 and 427), both diets, three flasks each (12 flasks, 1176 flies). Each death was recorded at a check; the day last seen alive is the flask's previous recorded day, so an interval may be longer than the real one. Flies removed before death are \"Lost\".",
+  "dataSha": "8017bfad4f46c91d75333a375a53e3bda05e84f94b85d5e8d32debec00f6db0b"
+ },
+ "result": {
+  "words": "There was no significant interaction between diet and line (Diet × Line interaction in a proportional-hazards model with the flask as the cluster: ratio of hazard ratios 0.40, 95% CI 0.037 to 4.23; t(6.9) = −0.93, P = 0.39). Within line 427, the hazard did not differ significantly between restricted and control (hazard ratio 2.35, 95% CI 0.13 to 41.44; Holm-adjusted P = 0.86). Within line 303, the hazard did not differ significantly between restricted and control (hazard ratio 0.93, 95% CI 0.45 to 1.93; Holm-adjusted P = 0.86). The 95% CIs are not adjusted for multiple comparisons.",
+  "head": [
+   "Diet",
+   "Line",
+   "n",
+   "Events",
+   "Median time to death, 95% CI (d)"
+  ],
+  "rows": [
+   [
+    "control",
+    "line 427",
+    "253",
+    "198",
+    "35 (32 to 35)"
+   ],
+   [
+    "restricted",
+    "line 427",
+    "311",
+    "280",
+    "20 (8 to 23)"
+   ],
+   [
+    "control",
+    "line 303",
+    "331",
+    "249",
+    "26 (26 to 26)"
+   ],
+   [
+    "restricted",
+    "line 303",
+    "281",
+    "238",
+    "29 (26 to 29)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "icluster",
+   "scale": "log",
+   "groups": [
+    {
+     "within": "line 427",
+     "treatment": "control",
+     "n": 253,
+     "deaths": 198,
+     "clusters": 3
+    },
+    {
+     "within": "line 427",
+     "treatment": "restricted",
+     "n": 311,
+     "deaths": 280,
+     "clusters": 3
+    },
+    {
+     "within": "line 303",
+     "treatment": "control",
+     "n": 331,
+     "deaths": 249,
+     "clusters": 3
+    },
+    {
+     "within": "line 303",
+     "treatment": "restricted",
+     "n": 281,
+     "deaths": 238,
+     "clusters": 3
+    }
+   ],
+   "counts": {
+    "cells": [
+     253,
+     311,
+     331,
+     281
+    ],
+    "total": 1176,
+    "deaths": [
+     198,
+     280,
+     249,
+     238
+    ],
+    "clusters": 12
+   },
+   "level": 0.95,
+   "effect": {
+    "kind": "ratio",
+    "measure": "ratio_of_hazard_ratios",
+    "estimate": 0.3975205204184393,
+    "coefficient": -0.9225087225260205,
+    "se": 0.9961355299602586,
+    "seScale": "log",
+    "df": 6.852392010119046,
+    "designDf": 7.7552866643389535,
+    "variance": "CR2",
+    "ci": [
+     0.03731649032616157,
+     4.234657728327725
+    ],
+    "t": -0.9260875601564222,
+    "p": 0.38585514221347056,
+    "pShown": "0.39",
+    "level": 0.95,
+    "of": [
+     [
+      "line 303",
+      "line 427"
+     ],
+     [
+      "restricted",
+      "control"
+     ]
+    ],
+    "method": "piecewise_ph_gee_independence",
+    "term": "within_x_treatment",
+    "estimand": "population_averaged",
+    "resultClass": "C0_inconclusive"
+   },
+   "test": {
+    "statistic": "t",
+    "value": -0.9260875601564222,
+    "df": 6.852392010119046,
+    "designDf": 7.7552866643389535,
+    "sided": "two",
+    "alpha": 0.05,
+    "method": "gee_cr2_bm_t",
+    "p": 0.38585514221347056,
+    "shown": "0.39",
+    "belowFloor": false
+   },
+   "follow": {
+    "method": "simple_effects",
+    "adjustment": "holm",
+    "size": 2,
+    "effects": [
+     {
+      "within": "line 427",
+      "kind": "ratio",
+      "measure": "hazard_ratio",
+      "level": 0.95,
+      "method": "piecewise_ph_gee_independence",
+      "estimate": 2.350121464483159,
+      "coefficient": 0.8544670138344501,
+      "se": 0.9567659203891173,
+      "seScale": "log",
+      "df": 3.3568291272179445,
+      "designDf": 3.9136321772392546,
+      "variance": "CR2",
+      "t": 0.8930784381272044,
+      "p": 0.4311914517450076,
+      "pShown": "0.43",
+      "pHolm": 0.8623829034900152,
+      "pHolmShown": "0.86",
+      "resultClass": "C0_inconclusive"
+     },
+     {
+      "within": "line 303",
+      "kind": "ratio",
+      "measure": "hazard_ratio",
+      "level": 0.95,
+      "method": "piecewise_ph_gee_independence",
+      "estimate": 0.9342215076078902,
+      "coefficient": -0.06804170869157034,
+      "se": 0.25654401824662215,
+      "seScale": "log",
+      "df": 3.8542929942274844,
+      "designDf": 3.851000653277201,
+      "variance": "CR2",
+      "t": -0.2652243040262983,
+      "p": 0.8044140877986579,
+      "pShown": "0.80",
+      "pHolm": 0.8623829034900152,
+      "pHolmShown": "0.86",
+      "resultClass": "C0_inconclusive"
+     }
+    ]
+   },
+   "line": [
+    {
+     "treatment": "control",
+     "kind": "ratio",
+     "measure": "hazard_ratio",
+     "of": [
+      "line 303",
+      "line 427"
+     ],
+     "level": 0.95,
+     "method": "piecewise_ph_gee_independence",
+     "role": "information",
+     "estimate": 1.481502771960407,
+     "coefficient": 0.39305695907961913,
+     "se": 0.2286410050756338,
+     "seScale": "log",
+     "df": 3.8764469980173324,
+     "designDf": 3.836269100092697,
+     "variance": "CR2",
+     "ci": [
+      0.7789472496056666,
+      2.817713862443816
+     ],
+     "t": 1.7191009064607505,
+     "p": 0.16299648215276205,
+     "pShown": "0.16"
+    },
+    {
+     "treatment": "restricted",
+     "kind": "ratio",
+     "measure": "hazard_ratio",
+     "of": [
+      "line 303",
+      "line 427"
+     ],
+     "level": 0.95,
+     "method": "piecewise_ph_gee_independence",
+     "role": "information",
+     "estimate": 0.5889277529110615,
+     "coefficient": -0.5294517634464013,
+     "se": 0.9621644500618242,
+     "seScale": "log",
+     "df": 3.129494332607499,
+     "designDf": 3.924199088663744,
+     "variance": "CR2",
+     "ci": [
+      0.02956857903787559,
+      11.729880482406555
+     ],
+     "t": -0.5502715917350524,
+     "p": 0.618985662350222,
+     "pShown": "0.62"
+    }
+   ],
+   "model": {
+    "bins": [
+     {
+      "from": 0,
+      "to": 14,
+      "rows": 1244,
+      "deaths": 250
+     },
+     {
+      "from": 14,
+      "to": 26,
+      "rows": 1207,
+      "deaths": 328
+     },
+     {
+      "from": 26,
+      "to": 35,
+      "rows": 713,
+      "deaths": 345
+     },
+     {
+      "from": 35,
+      "to": 43,
+      "rows": 67,
+      "deaths": 42
+     }
+    ],
+    "edges": [
+     0,
+     14,
+     26,
+     35,
+     43
+    ],
+    "K": 4,
+    "rows": 3231,
+    "names": [
+     "(Intercept)",
+     "bin2",
+     "bin3",
+     "bin4",
+     "w",
+     "t",
+     "wt"
+    ],
+    "coefficients": [
+     -4.418017446713253,
+     0.7434595950645894,
+     1.858089815001653,
+     2.785306630070343,
+     0.39305695907961913,
+     0.8544670138344501,
+     -0.9225087225260205
+    ],
+    "se": [
+     0.4572734472307255,
+     0.5699960613901438,
+     0.5876396574780351,
+     0.9165045727407127,
+     0.2718015444340703,
+     1.5454966054742945,
+     1.601572942792886
+    ],
+    "df": 5,
+    "correlation": "independence",
+    "variance": "MD",
+    "inference": "CR2",
+    "covCR2": [
+     [
+      0.14854907476361345,
+      -0.1734627121799029,
+      -0.15756539651441895,
+      -0.17365876905854352,
+      -0.04405115540799347,
+      -0.07732429467273615,
+      0.08661678607506725
+     ],
+     [
+      -0.1734627121799029,
+      0.2624707283404382,
+      0.22382198153852137,
+      0.10603946425902819,
+      0.018303139236041113,
+      0.07297895793133657,
+      -0.06873327927532998
+     ],
+     [
+      -0.15756539651441895,
+      0.22382198153852137,
+      0.227262236034529,
+      0.08502496298522325,
+      0.011299667153508625,
+      0.05152549194364194,
+      -0.0738066870035062
+     ],
+     [
+      -0.17365876905854352,
+      0.10603946425902819,
+      0.08502496298522325,
+      0.539791445097377,
+      0.13377302222902313,
+      0.14730710890175144,
+      -0.16971884235664758
+     ],
+     [
+      -0.04405115540799347,
+      0.018303139236041113,
+      0.011299667153508625,
+      0.13377302222902313,
+      0.052276709201996,
+      0.0369305855661428,
+      -0.05940113714421435
+     ],
+     [
+      -0.07732429467273615,
+      0.07297895793133657,
+      0.05152549194364194,
+      0.14730710890175144,
+      0.0369305855661428,
+      0.9154010264180348,
+      -0.9209360935845584
+     ],
+     [
+      0.08661678607506725,
+      -0.06873327927532998,
+      -0.0738066870035062,
+      -0.16971884235664758,
+      -0.05940113714421435,
+      -0.9209360935845584,
+      0.9922859940492053
+     ]
+    ],
+    "link": "cloglog",
+    "clusters": 12,
+    "n": 3231
+   },
+   "resultClass": "C0_inconclusive",
+   "checks": [
+    {
+     "id": "clusters",
+     "value": 12,
+     "minPerCell": 3,
+     "threshold": 5,
+     "outcome": "ok",
+     "switchesTest": false
+    },
+    {
+     "id": "bins",
+     "value": 4,
+     "maxBins": 4,
+     "switchesTest": false
+    },
+    {
+     "id": "cluster_leverage",
+     "method": "max_trace_of_cluster_hat_matrix",
+     "value": 0.6642295251774109,
+     "switchesTest": false
+    },
+    {
+     "id": "effective_df",
+     "value": 6.852392010119046,
+     "designDf": 7.7552866643389535,
+     "threshold": 3,
+     "warn": 8,
+     "outcome": "few",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": "weibull_aft_cluster_cr2",
+    "basis": "parametric_interval_censored",
+    "information": true,
+    "result": {
+     "effect": {
+      "kind": "ratio",
+      "measure": "ratio_of_hazard_ratios",
+      "estimate": 0.457975752882417,
+      "coefficient": -0.7809390375741588,
+      "se": 0.8960805827290504,
+      "seScale": "log",
+      "df": 3.641053623262226,
+      "designDf": 7.7552866643389535,
+      "variance": "CR2",
+      "t": -0.8715053675148018,
+      "p": 0.4371605093499165,
+      "pShown": "0.44",
+      "resultClass": "C0_inconclusive",
+      "method": "weibull_aft_robust_cr2_t"
+     },
+     "scale": 0.5679229585670675,
+     "coefficients": [
+      3.45908621701396,
+      -0.11760283271625202,
+      -0.4336947301439968,
+      0.4435132086796346,
+      -0.5657695057860093
+     ],
+     "robustCov": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "logLik": -3280.8581379642483
+    },
+    "scaled": {
+     "estimate": 0.457975752882417,
+     "coefficient": -0.7809390375741588,
+     "ci": [
+      0.17355608204131642,
+      1.2084957655260156
+     ],
+     "se": 0.4408550645475758,
+     "seScale": "log",
+     "t": -1.7714189999735892,
+     "df": 11,
+     "p": 0.10415624789302862,
+     "pShown": "0.10",
+     "information": true
+    },
+    "sameClass": true
+   },
+   "information": {
+    "manclDeRouen": {
+     "estimate": 0.3975205204184393,
+     "coefficient": -0.9225087225260205,
+     "ci": [
+      0.0064770958672097055,
+      24.397132201444776
+     ],
+     "se": 1.601572942792886,
+     "seScale": "log",
+     "t": -0.5760016905114003,
+     "df": 5,
+     "p": 0.5895684512265017,
+     "pShown": "0.59",
+     "variance": "MD",
+     "information": true,
+     "method": "gee_md_t",
+     "simple": [
+      null,
+      null
+     ],
+     "line": [
+      null,
+      null
+     ]
+    }
+   },
+   "warnings": [
+    "unequal_cluster_sizes",
+    "few_effective_clusters"
+   ],
+   "validated": "reference"
+  }
+ },
+ "report": {
+  "methods": "Deaths were known only to lie between the last check alive and the check found dead (flies still alive or lost were censored at their last check). They were analysed with a proportional-hazards model on those intervals (baseline hazard constant within bins of check times; GEE, the flask as the cluster) with diet, line and their interaction; the ratio of hazard ratios has a CR2 95% interval and a t test on the Bell-McCaffrey degrees of freedom (α = 0.05), followed by the hazard ratio of diet within each line with Holm's correction.",
+  "results": "There was no significant interaction between diet and line (Diet × Line interaction in a proportional-hazards model with the flask as the cluster: ratio of hazard ratios 0.40, 95% CI 0.037 to 4.23; t(6.9) = −0.93, P = 0.39). Within line 427, the hazard did not differ significantly between restricted and control (hazard ratio 2.35, 95% CI 0.13 to 41.44; Holm-adjusted P = 0.86). Within line 303, the hazard did not differ significantly between restricted and control (hazard ratio 0.93, 95% CI 0.45 to 1.93; Holm-adjusted P = 0.86). The 95% CIs are not adjusted for multiple comparisons."
+ },
+ "figure": {
+  "file": "icluster.svg",
+  "legend": "Kaplan-Meier curves of diet at each level of line (n = 253 to 331 flies per group), each death placed at the check it was found (the test uses the interval since the last check alive). Each tick is one or more flies still alive or lost at their last check.",
+  "svgSha": "67c0dd3e36d2b8032ec05e8f3007aeee179df1bc2ef13d53f3ac5b3f26d21ecd"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

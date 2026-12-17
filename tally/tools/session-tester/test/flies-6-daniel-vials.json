@@ -1,0 +1,392 @@
+{
+ "g_data": {
+  "tap": [
+   "[data-opt=plan]"
+  ]
+ },
+ "o_org": {
+  "tap": [
+   "[data-opt=pack]"
+  ]
+ },
+ "o_sex": {
+  "tap": [
+   "[data-opt=both]"
+  ]
+ },
+ "o_line": {
+  "tap": [
+   "[data-opt=l2]",
+   "[data-opt=l1]"
+  ],
+  "note": "Daniel's trial 1, 19 November 2026 (notes.csv): Oregon-R and Canton-S"
+ },
+ "o_source": {
+  "tap": [
+   "[data-opt=have]"
+  ]
+ },
+ "o_chosen": {
+  "tap": [
+   "[data-opt=random]"
+  ]
+ },
+ "o_measures": {
+  "tap": [
+   "[data-opt=climb]",
+   "[data-opt=act]"
+  ]
+ },
+ "o_units": {
+  "tap": [
+   "[data-opt=climb]"
+  ]
+ },
+ "q_main": {
+  "tap": [
+   "[data-opt=several]"
+  ]
+ },
+ "o_differs": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "o_form": {
+  "tap": [
+   "[data-opt=inj]"
+  ]
+ },
+ "o_given": {
+  "fill": {
+   "#t-in": "B. subtilis"
+  }
+ },
+ "o_vehicle": {
+  "tap": [
+   "[data-opt=saline]"
+  ]
+ },
+ "o_usual": {
+  "tap": [
+   "[data-opt=u0]"
+  ]
+ },
+ "o_amounts": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_elig": {
+  "tap": [
+   "[data-opt=age]",
+   "[data-opt=healthy]"
+  ]
+ },
+ "q_aim": {
+  "tap": [
+   "[data-opt=all]"
+  ]
+ },
+ "q_both": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "o_when": {
+  "tap": [
+   "[data-opt=daily]"
+  ]
+ },
+ "o_length": {
+  "fill": {
+   "#n-in": 2
+  },
+  "tap": [
+   "[data-unit=weeks]"
+  ]
+ },
+ "q_course": {
+  "tap": [
+   "[data-opt=last]"
+  ]
+ },
+ "q_allow": {
+  "tap": [
+   "[data-opt=age]",
+   "[data-opt=sex]"
+  ]
+ },
+ "q_allow_age": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "q_second": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "q_sex": {
+  "tap": [
+   "[data-opt=allow]"
+  ]
+ },
+ "q_line": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "q_dir": {
+  "tap": [
+   "[data-opt=either]"
+  ]
+ },
+ "o_together": {
+  "tap": [
+   "[data-opt=together]"
+  ],
+  "expect": "Will the flies be kept one to a vial, or several to a vial?",
+  "note": "Daniel's trial 1 (fault 34): 'Will they all be in one container or vial'. His flies were kept several to a vial; he tapped Alone under the old words."
+ },
+ "s_sample": {
+  "tap": [
+   "[data-opt=climb]",
+   "[data-opt=act]"
+  ]
+ },
+ "s_pool_any": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_pool_which": {
+  "tap": [
+   "[data-opt=climb]",
+   "[data-opt=act]"
+  ]
+ },
+ "s_pool_n": {
+  "fill": {
+   "#n-in": 10
+  }
+ },
+ "s_repeat_any": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_parent": {
+  "tap": [
+   "[data-opt=self]"
+  ]
+ },
+ "s_amount": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_whenday": {
+  "tap": [
+   "[data-opt=once]"
+  ]
+ },
+ "s_place": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_runs": {
+  "tap": "[data-opt=more]",
+  "fill2": {
+   "[data-typein=more]": "3"
+  }
+ },
+ "s_start": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "o_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_interim": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "o_earlier": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_low": {
+  "tap": [
+   "[data-nd]"
+  ]
+ },
+ "s_high": {
+  "tap": [
+   "[data-nd]"
+  ]
+ },
+ "o_about": {
+  "fill": {
+   "[data-f=nf]": 500,
+   "[data-f=nm]": 500
+  },
+  "tap": [
+   "[data-fpill=related][data-v=several]",
+   "[data-fpill=related_known][data-v=known]"
+  ]
+ },
+ "o_limit_big": {
+  "tap": [
+   "[data-opt=max]"
+  ]
+ },
+ "r_smallest": {
+  "tap": [
+   "[data-nd]"
+  ]
+ },
+ "o_split": {
+  "tap": [
+   "[data-opt=half]"
+  ]
+ },
+ "s_drop": {
+  "tap": [
+   "[data-opt=none]"
+  ]
+ },
+ "s_prep": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_prep_who": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_live": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_live_start": {
+  "tap": [
+   "[data-opt=fresh]"
+  ]
+ },
+ "s_live_same": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_live_grow": {
+  "tap": [
+   "[data-opt=density]"
+  ]
+ },
+ "s_live_check": {
+  "tap": [
+   "[data-opt=no]"
+  ]
+ },
+ "s_live_new": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_giver": {
+  "tap": [
+   "[data-opt=me]"
+  ]
+ },
+ "s_mday": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_mtime": {
+  "tap": [
+   "[data-opt=same]"
+  ]
+ },
+ "s_mplace": {
+  "tap": [
+   "[data-opt=one]"
+  ]
+ },
+ "s_morder": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_pick": {
+  "tap": [
+   "[data-opt=tally]"
+  ]
+ },
+ "r_conceal": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_look2": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_codes": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_carers": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_analyst": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "s_settle": {
+  "fill": {
+   "#n-in": 1
+  },
+  "tap": [
+   "[data-unit=weeks]"
+  ]
+ },
+ "r_other_excl": {
+  "tap": [
+   "[data-opt=ill]"
+  ],
+  "note": "Daniel's trial 1 answer was 'Yes, for a reason set now: sick'; the screen is now a list, and 'falls ill' is that reason"
+ },
+ "r_excl_link": {
+  "tap": [
+   "[data-opt=yes]"
+  ]
+ },
+ "r_register": {
+  "tap": [
+   "[data-opt=yes]"
+  ],
+  "fill2": {
+   "[data-typein=yes]": "zenodo"
+  }
+ },
+ "o_per_holder": {
+  "fill": {
+   "#n-in": 10
+  }
+ }
+}

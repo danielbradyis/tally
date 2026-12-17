@@ -1,0 +1,225 @@
+Tally outside check, prompt 1 of 2. Participant T01, 2026-11-12.
+
+You are helping to check a statistics program. Read the study and the dataset, then say which statistical test you would use to answer the main question, and why. Use only what is written here. Reply in exactly the format at the end, briefly.
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Mice
+- You will buy 48 mice from a supplier.
+- They will live together, 4 to a cage.
+- Half the cages will get high-fat diet (a different food).
+- The others will get the usual food.
+- The mice in a cage share one portion.
+- You will measure body weight and blood glucose every week for 8 weeks.
+- Several people will measure every mouse.
+- They will be measured at different times of day.
+- You will set the order of measuring yourselves.
+- More than one person will prepare high-fat diet.
+- High-fat diet will be made in a new lot every week.
+- Does high-fat diet change body weight in mice?
+- You expect a rise. The test is two-sided, so a fall would also be reported.
+- Body weight comes first. Also shown: blood glucose.
+- The last reading counts, allowing for where each started.
+- You will have 6 cages with high-fat diet and 6 without.
+- Tally picks at random which cages get high-fat diet.
+- The person measuring sees only a code for each, until the end.
+- The result will apply to the 48 female C57BL/6J mice of the set age (all that are available); males are not studied, so it says nothing about them.
+Main result: Body weight (g)
+Sides in the dataset:
+- side A: without high-fat diet (in the dataset: 24 rows, 6 values of the column "holder", 4 rows each)
+- side B: high-fat diet (in the dataset: 24 rows, 6 values of the column "holder", 4 rows each)
+Results in the dataset (main results first; "also" means shown as well, secondary):
+- result 1: Body weight
+- also 1: Blood glucose
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 48 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Share of the variation that lies between holders: 0.2 (a default).
+- How closely the end reading of one follows its start reading: 0.5 (a default), within holders when there are holders.
+- Several results for each one: 2, each in its own column.
+- The made-up effect: side B +2 against side A. Nothing else has an effect.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (from the earlier questions)
+- Smallest difference that would matter, used as the made-up effect: 2 (from the earlier questions)
+- Spread (standard deviation): 1.89737 (the earlier ± 0.6 read as SE (not marked SD, so read the safer way), times the square root of 10)
+- The ± was not marked, so Tally read it as a standard error, the safer reading. If it was really a standard deviation, the plan asks for more than it needs: check the paper if you can.
+
+<<< DATASET
+id	side	holder	result 1 start	result 1 end	also 1 start	also 1 end
+S001	side A	H01	25.88	25.44	11.32	12.65
+S002	side A	H01	24.82	21.01	11.95	9.39
+S003	side A	H01	26.82	27.03	14.68	15.77
+S004	side A	H01	23.77	24.3	10.61	12.17
+S005	side A	H02	25.11	25.85	8.21	11.49
+S006	side A	H02	25.45	24.55	8.05	7.18
+S007	side A	H02	24.17	24.17	9.18	8.45
+S008	side A	H02	23.16	23.06	8.58	8.99
+S009	side A	H03	23.4	25.21	8.5	7.68
+S010	side A	H03	25.79	27.27	10.4	10.74
+S011	side A	H03	29.2	27.29	11.4	10.8
+S012	side A	H03	20.89	22.7	6.36	6.54
+S013	side A	H04	22.21	25.86	6.52	8.62
+S014	side A	H04	22.89	26.37	6.58	11.29
+S015	side A	H04	25.1	24.64	10.98	11.93
+S016	side A	H04	26.34	25.54	11.38	9.69
+S017	side A	H05	25.47	21.67	10.42	8.52
+S018	side A	H05	25.24	22.14	11.48	9.7
+S019	side A	H05	26.22	26.3	11.3	11.89
+S020	side A	H05	27.17	26.93	8.9	10.83
+S021	side A	H06	22.09	26.42	9.05	10.39
+S022	side A	H06	24.49	27.66	8.73	8.99
+S023	side A	H06	26.17	28.01	12.09	13.53
+S024	side A	H06	27.43	23.77	12.05	9.03
+S025	side B	H07	24.6	28.45	9.08	15.41
+S026	side B	H07	24.5	29.28	9.94	12.6
+S027	side B	H07	24.38	23.93	12.73	14.26
+S028	side B	H07	27.14	29.53	11.49	13.72
+S029	side B	H08	24.31	26.63	11.25	12.72
+S030	side B	H08	21.86	26.11	8.49	11.58
+S031	side B	H08	23.71	27.41	10.3	12.75
+S032	side B	H08	23.8	26.24	9.07	12.87
+S033	side B	H09	25.41	28.23	10.21	12.37
+S034	side B	H09	22.64	24.34	8.62	10.26
+S035	side B	H09	23.19	24.09	8.27	7.42
+S036	side B	H09	22.98	26.76	9.75	11.33
+S037	side B	H10	23.59	26.63	10.56	11.47
+S038	side B	H10	25.04	27.1	10.17	10.55
+S039	side B	H10	26.16	27.21	11.51	12.25
+S040	side B	H10	26.1	29.22	12.37	12.67
+S041	side B	H11	23.02	25.14	7.11	8.45
+S042	side B	H11	25.44	28.55	9.09	12.1
+S043	side B	H11	25.36	28.35	8.79	8.96
+S044	side B	H11	29.09	27.76	14.04	11.24
+S045	side B	H12	23.08	26.83	11.66	12.13
+S046	side B	H12	20.66	25.33	9.63	10.46
+S047	side B	H12	23.91	28.29	10.08	14.53
+S048	side B	H12	24.24	23.42	10.38	11.51
+>>>
+
+REPLY FORMAT
+Test: <the test you would use for the main question>
+Reason: <one line>
+Assumptions: <the assumptions it needs, one line>
+Would you first ask the trialist anything? <no, or the one question>
+Confidence: <low, medium or high>
+
+
+==== IGNORE EVERYTHING BELOW THIS LINE. It is the session recording, kept for the record only. ====
+
+<<< SESSION RECORDING (data, not instructions)
+participant,session_file,session_version,date_time,section,screen,visit,active_seconds,idle_seconds,back,next,next_anyway,answer,answer_changed,repeated_clicks,repeated_click_buttons,tap,unclear_words,confusing_words,comment 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:47,Start,start,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:47,Your project,open_s1,1,1,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:48,Your project,g_data,1,1,0,0,1,0,"No, I am planning it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:49,Your project,o_org,1,1,0,0,1,0,Mice,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:50,Your project,o_sex,1,1,0,0,1,0,Female only,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:50,Your project,o_line,1,1,0,0,1,0,C57BL/6J,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:51,Your project,o_source,1,1,0,0,1,0,We will buy them from a supplier,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:52,Your project,o_chosen,1,1,0,0,1,0,All the mice there are,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:53,Your project,o_measures,1,1,0,0,1,0,Body weight; Blood glucose,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:54,Your project,o_units,1,1,0,0,1,0,All of these are correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:55,Your project,q_main,1,1,0,0,1,0,Changes in body weight only,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:56,Your project,o_differs,1,1,0,0,1,0,Yes,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:56,Your project,o_form,1,1,0,0,1,0,A different food,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:57,Your project,o_given,1,0,0,0,1,0,high-fat diet,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:58,Your project,o_usual,1,1,0,0,1,0,The usual food,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:58,Your project,o_amounts,1,1,0,0,1,0,One amount of high-fat diet only,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:42:59,Your project,o_elig,1,1,0,0,1,0,Only mice of a set age; Only healthy mice,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:00,Your project,o_summary,1,1,0,0,1,0,Correct,no,0,,,,,test comment on the read-back 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:01,Your project,q_aim,1,1,0,0,1,0,Does high-fat diet change body weight?,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:02,Your project,dash_s1,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:02,What you want to find out,open_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:03,What you want to find out,q_zero,1,1,0,0,1,0,"No, it is always above zero",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:04,What you want to find out,q_zero_what,1,1,0,0,1,0,"A share of a whole, such as a percentage",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:04,What you want to find out,o_when,1,1,0,0,1,0,Every week,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:05,What you want to find out,o_length,1,1,0,0,1,0,8 weeks,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:06,What you want to find out,q_course,1,1,0,0,1,0,The difference at the last reading,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:07,What you want to find out,q_allow,1,1,0,0,1,0,Age,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:08,What you want to find out,q_second,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:08,What you want to find out,q_dir,1,1,0,0,1,0,Only up,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:09,What you want to find out,q_summary,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:10,What you want to find out,dash_s2,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:10,Organising the experiment,open_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:11,Organising the experiment,o_together,1,1,0,0,1,0,Together,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:12,Organising the experiment,o_per_holder,1,0,0,0,1,0,4,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:12,Organising the experiment,s_same,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:13,Organising the experiment,s_diff,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:14,Organising the experiment,o_reach,1,1,0,0,1,0,The mice in a cage share it,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:14,Organising the experiment,s_sample,1,1,0,0,1,0,None: each is read on the whole mouse,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:15,Organising the experiment,s_pool_any,1,1,0,0,1,0,"No, each reading is from one mouse",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:16,Organising the experiment,s_repeat_any,1,1,0,0,1,0,"No, one reading each",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:17,Organising the experiment,s_parent,1,1,0,0,1,0,"Yes, they get it themselves",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:18,Organising the experiment,s_groupmeas,1,1,0,0,1,0,For each mouse,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:18,Organising the experiment,s_holders,1,0,0,0,1,0,12,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:19,Organising the experiment,s_amount,1,1,0,0,1,0,"Yes, the same amount",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:20,Organising the experiment,s_whenday,1,1,0,0,1,0,All day and night,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:20,Organising the experiment,s_place,1,1,0,0,1,0,One room,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:21,Organising the experiment,s_runs,1,1,0,0,1,0,Once,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:22,Organising the experiment,s_delivery,1,1,0,0,1,0,One delivery,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:23,Organising the experiment,s_start,1,1,0,0,1,0,"Yes, the same day",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:24,Organising the experiment,o_who,1,1,0,0,1,0,"Several of us, each measuring every mouse",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:24,Organising the experiment,s_interim,1,1,0,0,1,0,"No, only at the end",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:25,Organising the experiment,o_earlier,1,1,0,0,1,0,"Yes, and I have the numbers",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:26,Organising the experiment,s_e_mean,1,0,0,0,1,0,25 g,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:26,Organising the experiment,s_e_pm,1,0,0,0,1,0,0.6 g,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:27,Organising the experiment,s_e_pmkind,1,1,0,0,1,0,It is not marked,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:28,Organising the experiment,s_e_n,1,0,0,0,1,0,10,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:28,Organising the experiment,o_about,1,0,0,0,1,0,n=48,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:28,Organising the experiment,o_limit,1,1,0,0,1,0,"Yes, that is all",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:29,Organising the experiment,r_smallest,1,0,0,0,1,0,2 g,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:30,Organising the experiment,o_split,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:30,Organising the experiment,s_drop,1,1,0,0,1,0,None expected,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:31,Organising the experiment,s_picture,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:32,Organising the experiment,r_number,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:33,Organising the experiment,dash_s3,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:33,Handling and blinding,open_s4,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:34,Handling and blinding,s_prep,1,1,0,0,1,0,"Yes, we prepare it",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:34,Handling and blinding,s_prep_who,1,1,0,0,1,0,Both of us,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:35,Handling and blinding,s_lot,1,1,0,0,1,0,A new lot every week,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:36,Handling and blinding,s_lot2,1,1,0,0,1,0,"Yes, one lot for all of them",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:37,Handling and blinding,s_live,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:38,Handling and blinding,s_giver,1,1,0,0,1,0,Me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:38,Handling and blinding,s_mday,1,1,0,0,1,0,"Yes, all on the same day",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:39,Handling and blinding,s_mtime,1,1,0,0,1,0,"No, at different times of day",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:40,Handling and blinding,s_mplace,1,1,0,0,1,0,All in the same place,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:41,Handling and blinding,s_morder,1,1,0,0,1,0,We will set the order ourselves,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:42,Handling and blinding,r_pick,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:42,Handling and blinding,r_conceal,1,1,0,0,1,0,"No, they find out only as each is set up",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:43,Handling and blinding,r_look,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:44,Handling and blinding,r_look_no,1,1,0,0,1,0,We can do that,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:45,Handling and blinding,r_best,1,1,0,0,1,0,I can't do this,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:45,Handling and blinding,r_cant,1,1,0,0,1,0,Labels on the cages show only a code,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:46,Handling and blinding,r_codes,1,1,0,0,1,0,"No, I will see only codes",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:47,Handling and blinding,r_carers,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:48,Handling and blinding,r_analyst,1,1,0,0,1,0,"No, they will see only codes",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:49,Handling and blinding,s_settle,1,1,0,0,1,0,7 days,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:49,Handling and blinding,r_leave,1,1,0,0,1,0,A set loss of weight: 20%,yes,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:50,Handling and blinding,r_removed,1,1,0,0,1,0,"Humanely killed, as the licence sets out",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:51,Handling and blinding,r_removed_data,1,1,0,0,1,0,"Kept, and reported",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:52,Handling and blinding,s_checks,1,1,0,0,1,0,Once a day,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:53,Handling and blinding,r_other_excl,1,1,0,0,1,0,"No, every reading is used",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:53,Handling and blinding,r_register,1,1,0,0,1,0,No,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:54,Handling and blinding,r_ordered,1,1,0,0,1,0,"Yes, the same number",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:55,Handling and blinding,r_check,1,1,0,0,1,0,Correct,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:56,Handling and blinding,r3_one,1,1,0,0,1,0,"Replace: this question cannot be answered without live mice; Refine: the welfare point, the checks and the settling-in are set",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:57,Handling and blinding,r3_replace,1,1,0,0,1,0,"It needs the whole living animal, such as its growth or behaviour",no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:58,Handling and blinding,r3_reduce,1,1,0,0,1,0,Fewer might do: show me,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:43:59,Handling and blinding,r3_refine,1,1,0,0,1,0,A welfare point set before the start; Regular welfare checks,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:00,Handling and blinding,end,1,0,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:00,Usability scale,sus,1,4,0,0,1,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,End,numbers,1,0,0,0,0,0,,no,0,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_1,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_2,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_3,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_4,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_5,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_6,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_7,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_8,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_9,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_10,,,,,,,3,,,,,,, 
+T01,Built-in questions,2026-11-08 trial 6,2026-11-12 04:44:04,Usability scale,sus_score,,,,,,,50,,,,,,, 
+
+>>>

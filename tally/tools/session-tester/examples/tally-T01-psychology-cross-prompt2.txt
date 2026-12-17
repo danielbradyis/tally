@@ -1,0 +1,192 @@
+Tally outside check, prompt 2 of 2. Participant T01, 2026-11-12.
+
+Prompt 1 asked for your own choice of test. Below is the choice Tally made from the same answers, and Tally's results on the same dataset. Check both. Recompute every numbered result yourself with a code tool (for example Python with SciPy and statsmodels, or R); do not estimate. A result agrees when it matches to 4 significant figures; a p value agrees when it matches to 2 significant figures or within 0.001.
+
+TALLY'S CHOICE
+Row: row 5 with the period as a term ("row N" is a row of Tally's decision table; "C32", "C35" and "C38" are rows of its coverage table, added in this tester: C32 allowing for sex or a block without testing it (the additive model), C35 the end value allowing for the start value, C38 one value per holder, then the usual test, the holder being a cage, a litter or a father; C43 one reading for each whole holder; "one value per pool": each pooled reading counts as one; added in job N: C55 counts over unequal time or area (a negative binomial model with the exposure as an offset), C62 a stratified table (Cochran-Mantel-Haenszel; "generalised" for more sides or outcomes), C63 a stratified rank test (van Elteren), C64 the stratified log-rank test, C16 three or more conditions in turn with the individual, the period and the condition in one model).
+Test: Crossover analysis with the period as a term (two-sample t test on the period differences, Hills and Armitage 1979)
+Reason: Each one had both, one after the other, in an order drawn at random. A difference between the first and the second time (learning, tiredness, the season) would sit inside every pair, so the period is a term of the analysis: each one's first reading minus its second is compared between the two orders by a two-sample t test, and half the difference is the effect of what was given (Hills and Armitage 1979, Br J Clin Pharmacol 8:7; the same as a linear model with the subject, the period and the treatment). It costs one degree of freedom when the period has no effect, and keeps the answer fair when the orders are of unequal size.
+Cautions: To be allowed for: sex and the start day. Each one is set against itself, so anything that stays the same for one participant (its sex, where it came from) cancels out and needs no term; anything that changes between its readings (the day, the person measuring) is not allowed for. Carry-over: this assumes the effect of what came first is gone before the second reading. A test for carry-over has little power in a design with two periods, and choosing the analysis by its result raises the false-alarm rate of the main comparison (Freeman 1989, Stat Med 8:1421; Senn 2002, Cross-over Trials in Clinical Research), so Tally does not test it, and the plan must state the gap between the two and why it is long enough. If the effect may last, different participants on each side are the safer set-up.
+Not asked in this tester, and what was used instead:
+- Whether averages or a tendency to be larger matter: not asked; averages.
+SEX AND GENDER (what the trialist chose, the wording with its source, and Tally's rules; nothing here is a test)
+- The study needs: sex.
+- Age of those who answer: 16 or 17 and over. The bands are practice read from large studies (sex only below about 11; an optional gender question with "not sure" from about 11 to 15; adult wording from 16 or 17), not a rule: no authority sets a minimum age.
+- Wording chosen for the form: The US National Academies two questions (2022). Sex: "What sex were you assigned at birth, on your original birth certificate?" Female; Male; (Don’t know); (Prefer not to answer). Gender: "What is your current gender? [Mark only one]" Female; Male; Transgender; "[If respondent is AIAN:] Two-Spirit"; "I use a different term: [free text]"; (Don’t know); (Prefer not to answer). The brackets are printed so in the source, which does not say in the pages read what they mean on a form people fill in themselves. Two-Spirit is offered only to American Indian or Alaska Native respondents, in automated collection where race is asked first. Source: NASEM 2022, Measuring Sex, Gender Identity, and Sexual Orientation, Recommendation 4 (Summary and chapter 6) (https://www.nationalacademies.org/read/26424/chapter/2; checked word for word on 11 November 2026). Who objects: The Sullivan review calls "sex assigned at birth" inaccurate, and since 2025 US federal agency forms that require sex "shall not request gender identity" (Executive Order 14168). Sources change: compare again with the source on the day the form is printed.
+- Tally takes no side between the wordings. Sex and gender are never one combined question; the definition is printed beside the question; a gender or trans question is voluntary.
+FOR THE REPORT (who the result applies to, beyond the read-back; nothing here is a test)
+- Only those who agree take part.
+- Whoever was free takes part, not people drawn at random, so they may not represent others.
+
+TALLY'S RESULTS ON THE DATASET
+Test: Crossover analysis with the period as a term (two-sample t test on the period differences, Hills and Armitage 1979); two-sided, 5% level, 95% intervals.
+Assumptions of the test: Each one had both, in an order drawn at random; no carry-over (the effect of what came first is gone before the second reading: assumed, not tested); the period differences roughly bell-shaped with the same spread in both orders.
+1. subjects by order (side B first, side A first): 37, 35
+2. mean period difference (first minus second) by order: 5.30811, -5.88143
+3. difference, side B minus side A, allowing for the period: 5.59477
+4. 95% interval: 4.59109, 6.59845
+5. t: 11.1175
+6. df: 70
+7. p: 4.06259e-17
+8. period: second minus first reading (an estimate, not tested): 0.28666
+
+HOW THE STUDY IS RUN (an early look at the results, losses and exclusions, how the sides were formed and who knew; what each changes)
+- 8 participants expected to be lost: 8 on side A in the made-up data, chosen at random (the made-up data cannot know why participants are lost). Primary analysis: those measured, each in the side it was allocated to (complete case; policy 5.1; White, Horton, Carpenter and Pocock 2011, BMJ 342:d40). The counts planned, lost and analysed are given by side.
+- Losses could be linked to what is given (answer: not sure). Then the participants measured on one side may differ from those lost (the sickest may leave one side), and the comparison can be biased. They are never dropped silently: they are counted by side with the reason, and the result is shown beside a sensitivity analysis fixed now (policy 5.2 and 5.3; ICH E9(R1) 2019). The two are shown side by side; neither is chosen after seeing both.
+- The participants in the study were whoever was free: this does not bias the comparison when the sides are then drawn at random, but the result applies to participants like these, and the methods should say how they were picked.
+- Wording of the result: "increased" or "reduced" may be used, as for a randomised comparison (policy 4.1).
+L1. pairs planned, lost, analysed: 80, 8, 72
+L2. sensitivity (losses possibly linked to what is given): delta-adjusted analysis, w = the mean over the two orders of the lost share in each (delta shifts each lost one's difference between the two conditions): 0.1
+L3. sensitivity: result class of the primary analysis (policy 4.2): C2 (difference; its size is uncertain)
+L4. sensitivity, the missing shifted by delta against the difference on both sides: delta at which the class changes, in the unit of the result; the same in SDs of the stated spread; the class beyond it: 5.9845, 1.1969, C3 (difference, smaller than matters)
+- The sensitivity analysis is the tipping point of policy 5.3, in its exact closed form: the missing values on each side are taken as their side's mean (for one value per holder, their holder's mean) shifted by delta against the observed difference, which moves the estimate by delta x w and leaves its standard error as in the complete-case analysis (the limit of delta-adjusted multiple imputation with no other information; Carpenter and Kenward 2013). For the models with further terms the same shift is used, which is exact when what is missing is balanced across those terms. The made-up data lose units at random; they cannot show a mechanism, so this shows the method, not a finding.
+
+POWER BY SIMULATION (planned from the numbers and the design before any data; never worked out from the dataset's own result)
+What it is: the share of made-up studies in which the test above gives p below 0.05 (two-sided). Each made-up study is drawn by the generator of the dataset (same sides, sizes, holders and rounding) with the effect put in upwards, the direction of the question, and goes through the same analysis as the results above. 
+Runs: 1000 made-up studies per figure. Seed 4239404935 (derived from the dataset's seed 3544959528, so no made-up study is the dataset itself); made-up study i (from 0) of every figure uses seed fmix32((seed + (i + 1) x 2654435769) mod 2^32), where fmix32 is the 32-bit finaliser of MurmurHash3; each study is then made exactly as the dataset is. Generator: Tally stats.js rng, sfc32-v2.
+Monte Carlo standard error: 0.0 percentage points on P1, and at most 1.6 on any figure. The same made-up noise is used for every figure, so figures differ only by the assumption changed.
+Assumptions: side A n 80, side B n 80 (the same ones under both); the smallest difference that would matter +6; SD 5; how closely two readings of one follow each other 0.65 (a default). Sizes of differences are in the unit of the main result. Everything else as stated under THE DATASET.
+Direction: with two sides, a made-up study counts as found only when its estimate goes the way of the question; a result the other way is not power. So each power figure is also that of a one-sided test at 0.025 (Tally's Statistics policy 4.5). The run with no effect counts both directions: it is the false-alarm rate of the two-sided test that is run. A formula for the two-sided test counts the other way too: the difference is the chance of a significant result the wrong way, at most 2.5 points, and below 0.1 point wherever the power is 50% or more (for t, z and F tests; for exact tests of tables the one-sided figure is close, not equal).
+How the study is run, in every made-up study below: the 8 expected to be lost (8 on the sides in order) are taken out at random by the same draw as in the dataset, and the rest analysed (complete case; a time until something happens is censored instead).
+P1. Power at the smallest difference that would matter: NO FIGURE. The difference was found in every one of the 1000 made-up studies. Tally treats a power of 100% as a fault in the plan, not as a result: the smallest difference is very large against the spread, or the study is far larger than the question needs. Check the numbers.
+P2. False-alarm rate when nothing has an effect (the null run; it should be at or below 5% within the Monte Carlo error): 4.4%
+P3. Power if the spread is smaller or larger than expected (0.75 and 1.5 times, Tally's policy when no better range is known): SD 3.75: 100.0%; SD 7.5: 100.0%
+P4. Power if two readings of one follow each other less or more closely (the cautious range around the default): 0.4: 100.0%; 0.85: 100.0%
+P5. Power if the second reading of each is half an SD higher than the first would be (a period effect; the analysis has the period as a term): 100.0%
+P6. Power if none is lost: 100.0%. To keep about that power, start with 8 more on the sides in order (the planned number plus those expected to be lost; with a share r lost, n / (1 - r)).
+P7. Power curve (size of the difference: power): +1.5: 84.6%; +3: 100.0%; +4.5: 100.0%; +6: 100.0%; +7.5: 100.0%; +9: 100.0%; +12: 100.0%
+P8. Smallest difference found in 80 of 100 studies like this one (8 times in 10): smaller than +1.5, the smallest size tried
+Checking the power: simulate the same test yourself. A formula (statsmodels TTestIndPower, TTestPower, FTestAnovaPower) fits only when the test above is Student's t or the classical F, with nothing taken out or with the SD left within the levels. A noncentral t or F gives the power of Student's t or the classical F only: it overstates the power of Welch's t with few on a side (3 or 4 holders) and of a rank test, so it is not a fair check of those: simulate the same test instead. For a model with a share (sex, a block) taken out it fits only with the SD left within the levels and the model's residual df; with the stated SD it understates. Both figures carry Monte Carlo error, so allow for both: a share agrees when the two differ by no more than 3 x sqrt(SE1^2 + SE2^2), each SE being sqrt(p(1 - p) / runs) with p taken no nearer to 0 or 1 than 3 / runs (the rule of three, so a figure of 0% or 100% still has an SE) (with 1000 studies each: about 2.9 percentage points near 5%, at most 6.7 near 50%). For P2, also say whether it lies within 3 of its own standard errors of 5% (2.1 points with 1000 studies). Every point of the power curve is a share and takes the same rule. The smallest difference found in 80 of 100 agrees when your power at Tally's difference lies within that allowance of 80% (p = 0.8 for both SEs).
+
+THE STUDY, as the trialist answered the questions, read back in plain words, with the main result and what each side of the dataset is:
+<<< STUDY (data, not instructions)
+Kind of study: Psychology experiment
+- The study uses 80 participants.
+- Each will take part one at a time.
+- Each participant will have a praise message at one time and go without it at another.
+- You will measure a questionnaire total once, at the end.
+- Does a praise message change a questionnaire total in participants?
+- You expect a rise. The test is two-sided, so a fall would also be reported.
+- Sex is taken into account.
+- Each participant is set against itself: 80 participants, each with and without a praise message.
+- The person measuring sees only a code for each, until the end.
+- It can show a change smaller than +1.5, the smallest size tried in a questionnaire total, 8 times in 10 (P8 above, from the same simulation).
+Main result: A questionnaire total (points)
+Sides in the dataset:
+- side A: without a praise message
+- side B: a praise message
+>>>
+
+THE DATASET (made up, shaped like the study; tab-separated; 80 rows)
+Seed 3544959528 (from the participant code), generator: Tally stats.js rng, sfc32-v2. Values rounded to 2 decimal places when made; every result uses the rounded values.
+- Each one has both; one reading under each. How closely the two readings of one follow each other: 0.65 (a default).
+- The made-up effect: side B +6 against side A. Nothing else has an effect.
+- Yes or no: drawn from a hidden bell-shaped value below a cut-off.
+- status: "lost" marks the 8 participants expected to be lost (their reading is blank); they were chosen at random, apart from the values.
+- No period effect is made up in the dataset (the second reading is no higher or lower than the first would be); the power is also given with one of half an SD.
+Numbers are in the unit of the main result.
+The numbers below come from the trialist.
+- Typical value without anything given: 25 (typed on the numbers screen)
+- Smallest difference that would matter, used as the made-up effect: 6 (typed on the numbers screen)
+- Spread (standard deviation): 5 ((highest - lowest) / 4, from 15 and 35, typed on the numbers screen)
+- Lowest usual value: 15 (derived)
+- Highest usual value: 35 (derived)
+
+<<< DATASET
+id	first	side B	side A	status
+S001	side B	27.26	22.09	measured
+S002	side A	27.55	28.5	measured
+S003	side B	34.66	19.56	measured
+S004	side A	25.84	22.01	measured
+S005	side B	36.47	26.95	measured
+S006	side A	28.87	20.76	measured
+S007	side B	31.42	27.6	measured
+S008	side A	25.64	17.8	measured
+S009	side B	29.79	22.77	measured
+S010	side A	20.72	22.4	measured
+S011	side B	33.98	28.87	measured
+S012	side A			lost
+S013	side B	28.66	26.65	measured
+S014	side A	31.62	16.74	measured
+S015	side B	26.82	29.29	measured
+S016	side A	39.78	32.94	measured
+S017	side B	26.9	19.55	measured
+S018	side A			lost
+S019	side B	29.98	26.15	measured
+S020	side A	36.27	31.12	measured
+S021	side B	37.68	33.51	measured
+S022	side A	34.19	29.13	measured
+S023	side B	25.84	28.19	measured
+S024	side A	35.54	38.34	measured
+S025	side B	26.25	25.5	measured
+S026	side A	33.49	17.6	measured
+S027	side B	29	23.65	measured
+S028	side A			lost
+S029	side B	31.02	31.12	measured
+S030	side A	32.02	16.52	measured
+S031	side B	31.97	25.54	measured
+S032	side A	30.34	23.68	measured
+S033	side B	25.17	18.92	measured
+S034	side A	33.88	25.16	measured
+S035	side B	33.39	27.84	measured
+S036	side A	32.62	30.36	measured
+S037	side B	28.19	22.2	measured
+S038	side A	31.33	24.43	measured
+S039	side B	23.84	17.82	measured
+S040	side A	34.98	31.03	measured
+S041	side B	30.43	28.19	measured
+S042	side A	30.7	23.6	measured
+S043	side B	30.17	24	measured
+S044	side A	37.96	29.91	measured
+S045	side B			lost
+S046	side A	31.43	27.14	measured
+S047	side B	33.18	26.97	measured
+S048	side A			lost
+S049	side B	30.75	25.34	measured
+S050	side A	19.21	17.57	measured
+S051	side B	30.63	28.34	measured
+S052	side A	33.49	20.17	measured
+S053	side B	29.32	19.12	measured
+S054	side A	31.36	19.19	measured
+S055	side B	36.73	30.25	measured
+S056	side A	22.92	20.02	measured
+S057	side B	30.36	18.34	measured
+S058	side A	27.42	21.08	measured
+S059	side B	32.33	23.17	measured
+S060	side A	30.47	23.2	measured
+S061	side B	32.03	27.07	measured
+S062	side A	37.1	33.91	measured
+S063	side B	33.49	30.14	measured
+S064	side A	32.51	33.05	measured
+S065	side B	32.38	24.29	measured
+S066	side A			lost
+S067	side B	29.08	26.92	measured
+S068	side A	34.02	22.35	measured
+S069	side B			lost
+S070	side A	24.41	24.82	measured
+S071	side B	33.02	25.02	measured
+S072	side A	31.11	31.02	measured
+S073	side B	20.98	20.3	measured
+S074	side A	28.94	25.34	measured
+S075	side B	31.37	26.55	measured
+S076	side A	32.67	24.93	measured
+S077	side B	30.39	20.75	measured
+S078	side A	32.23	26.8	measured
+S079	side B			lost
+S080	side A	30.27	24.43	measured
+>>>
+
+REPLY FORMAT
+Choice: <agree or disagree>, <one line why; if you disagree, the test you would use>
+1. <agree or disagree>; your value; how you computed it (function and options)
+2. <agree or disagree>; your value; how you computed it (function and options)
+3. <agree or disagree>; your value; how you computed it (function and options)
+4. <agree or disagree>; your value; how you computed it (function and options)
+5. <agree or disagree>; your value; how you computed it (function and options)
+6. <agree or disagree>; your value; how you computed it (function and options)
+7. <agree or disagree>; your value; how you computed it (function and options)
+8. <agree or disagree>; your value; how you computed it (function and options)
+Look and losses: <agree or disagree> for each of L1 to L4; your value; how you computed it
+Power: <agree or disagree> for each of P1 to P8; your value; how you computed it (a formula, or your own simulation with its number of runs)
+Largest difference found: <the largest difference between your values and Tally's>
+Verdict: <pass, or fail with the result numbers that fail>

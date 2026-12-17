@@ -1,0 +1,142 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"23.10","name":"Profile-likelihood intervals, LR tests"},
+ "cases": [
+  {"id":"poisson.steps.0","method":"poisson.steps.0","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/poisson/steps/0"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/poisson/steps/0"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":15.597924627407323,"tolerance":{"abs":1e-9}},
+    {"name":"p","value":0.00007834052707058951,"tolerance":{"abs":7.834052707058952e-14}}
+   ]},
+  {"id":"poisson.steps.1","method":"poisson.steps.1","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/poisson/steps/1"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/poisson/steps/1"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":0.5118976232664352,"tolerance":{"abs":1e-9}},
+    {"name":"p","value":0.47431854135670604,"tolerance":{"abs":4.743185413567061e-10}}
+   ]},
+  {"id":"poisson.steps.2","method":"poisson.steps.2","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/poisson/steps/2"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/poisson/steps/2"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":31},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":5.425508284558873,"tolerance":{"abs":1e-9}},
+    {"name":"p","value":0.14316255856600257,"tolerance":{"abs":1.431625585660026e-10}}
+   ]},
+  {"id":"poisson.first.vs.last","method":"poisson.first.vs.last","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/poisson/first.vs.last"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/poisson/first.vs.last"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":35},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":21.53533053523263,"tolerance":{"abs":1e-9}},
+    {"name":"p","value":0.0006415151298447487,"tolerance":{"abs":6.415151298447488e-13}}
+   ]},
+  {"id":"normal","method":"normal","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/normal"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/normal"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":43},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"statistic","value":64.52704846457127,"tolerance":{"abs":1e-9}},
+    {"name":"p","value":9.730372339460065e-15,"tolerance":{"abs":9.730372339460066e-24}}
+   ]},
+  {"id":"boundary.0","method":"boundary.0","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/boundary/0"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/boundary/0"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.03681913506015139,"tolerance":{"abs":3.681913506015139e-11}}
+   ]},
+  {"id":"boundary.2","method":"boundary.2","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/boundary/2"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/boundary/2"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":2.8665157187919396e-7,"tolerance":{"abs":2.86651571879194e-16}}
+   ]},
+  {"id":"boundary.3","method":"boundary.3","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/boundary/3"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/boundary/3"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.01484382258827663,"tolerance":{"abs":1.484382258827663e-11}}
+   ]},
+  {"id":"boundary.4","method":"boundary.4","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/boundary/4"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/boundary/4"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.006863506604022889,"tolerance":{"abs":6.86350660402289e-12}}
+   ]},
+  {"id":"tails.0","method":"tails.0","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/0"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/0"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":2.539628589470865e-10,"tolerance":{"abs":2.539628589470865e-19}}
+   ]},
+  {"id":"tails.1","method":"tails.1","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/1"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/1"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":4.218541107192042e-43,"tolerance":{"abs":4.218541107192042e-52}}
+   ]},
+  {"id":"tails.2","method":"tails.2","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/2"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/2"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":2.1010145162641344e-306,"tolerance":{"abs":1.0000000000000022e-300}}
+   ]},
+  {"id":"tails.3","method":"tails.3","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/3"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/3"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.9999999983185123,"tolerance":{"abs":9.999999983185123e-10}}
+   ]},
+  {"id":"tails.4","method":"tails.4","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/4"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/tails/4"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"p","value":0.0009206823961486663,"tolerance":{"abs":9.206823961486663e-13}}
+   ]},
+  {"id":"sigma.1","method":"sigma.1","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/1"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/1"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":0.30853753872598694,"tolerance":{"abs":3.085375387259869e-11}},
+    {"name":"pTwo","value":0.6170750774519739,"tolerance":{"abs":6.170750774519739e-11}}
+   ]},
+  {"id":"sigma.2","method":"sigma.2","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/2"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/2"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":0.15865525393145705,"tolerance":{"abs":1.5865525393145705e-11}},
+    {"name":"pTwo","value":0.3173105078629141,"tolerance":{"abs":3.173105078629141e-11}}
+   ]},
+  {"id":"sigma.3","method":"sigma.3","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/3"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/3"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":0.050000000000000044,"tolerance":{"abs":5.0000000000000045e-12}},
+    {"name":"pTwo","value":0.10000000000000009,"tolerance":{"abs":1.0000000000000009e-11}}
+   ]},
+  {"id":"sigma.4","method":"sigma.4","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/4"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/4"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":0.022750131948179212,"tolerance":{"abs":2.2750131948179213e-12}},
+    {"name":"pTwo","value":0.045500263896358424,"tolerance":{"abs":4.550026389635843e-12}}
+   ]},
+  {"id":"sigma.5","method":"sigma.5","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/5"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/5"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":0.0013498980316300946,"tolerance":{"abs":1.3498980316300946e-13}},
+    {"name":"pTwo","value":0.002699796063260189,"tolerance":{"abs":2.6997960632601893e-13}}
+   ]},
+  {"id":"sigma.6","method":"sigma.6","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/6"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/6"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":0.000031671241833119924,"tolerance":{"abs":3.1671241833119924e-15}},
+    {"name":"pTwo","value":0.00006334248366623985,"tolerance":{"abs":6.334248366623985e-15}}
+   ]},
+  {"id":"sigma.7","method":"sigma.7","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/7"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/7"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":2.866515718791939e-7,"tolerance":{"abs":2.866515718791939e-17}},
+    {"name":"pTwo","value":5.733031437583878e-7,"tolerance":{"abs":5.733031437583879e-17}}
+   ]},
+  {"id":"sigma.8","method":"sigma.8","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/8"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/8"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":9.86587645037698e-10,"tolerance":{"abs":9.865876450376982e-20}},
+    {"name":"pTwo","value":1.973175290075396e-9,"tolerance":{"abs":1.9731752900753963e-19}}
+   ]},
+  {"id":"sigma.9","method":"sigma.9","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/9"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/9"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":6.220960574271785e-16,"tolerance":{"abs":6.220960574271785e-26}},
+    {"name":"pTwo","value":1.244192114854357e-15,"tolerance":{"abs":1.244192114854357e-25}}
+   ]},
+  {"id":"sigma.10","method":"sigma.10","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/10"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/10"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":7.619853024160527e-24,"tolerance":{"abs":7.619853024160527e-34}},
+    {"name":"pTwo","value":1.5239706048321054e-23,"tolerance":{"abs":1.5239706048321054e-33}}
+   ]},
+  {"id":"sigma.11","method":"sigma.11","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/11"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/11"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":2.7536241186062337e-89,"tolerance":{"abs":2.753624118606234e-99}},
+    {"name":"pTwo","value":5.5072482372124675e-89,"tolerance":{"abs":5.507248237212468e-99}}
+   ]},
+  {"id":"sigma.12","method":"sigma.12","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/12"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/sigma/12"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":19},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"pOne","value":5.725571222524577e-300,"tolerance":{"abs":1.0000000005725571e-300}},
+    {"name":"pTwo","value":1.1451142445049154e-299,"tolerance":{"abs":1.0000000011451143e-300}}
+   ]},
+  {"id":"fromP.0","method":"fromP.0","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/fromP/0"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/fromP/0"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":67},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"zTwo","value":0.6744897501960817,"tolerance":{"abs":1e-9}}
+   ]},
+  {"id":"fromP.1","method":"fromP.1","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/fromP/1"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/fromP/1"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":67},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"zOne","value":0.47523284924708337,"tolerance":{"abs":1e-9}}
+   ]},
+  {"id":"fromP.2","method":"fromP.2","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/fromP/2"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/fromP/2"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":67},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"zOne","value":1.6448536269514726,"tolerance":{"abs":1.6448536269514728e-9}},
+    {"name":"zTwo","value":1.9599639845400538,"tolerance":{"abs":1.959963984540054e-9}}
+   ]},
+  {"id":"fromP.3","method":"fromP.3","data":{"storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/fromP/3"},"reference":{"kind":"R","tool":"R","version":"R 4.3.3","call":"tool: {\"R\":\"R version 4.3.3 (2024-02-29)\",\"functions\":\"stats::glm, lm, logLik, anova, pchisq, pnorm, qnorm, trigamma\",\"command\":\"Rscript make-lrtest-refs.R\"}","storedIn":"docs/jobs/partly-finish/c/refs/refs-lrtest.json","at":"/fromP/3"},"test":{"file":"engine/glm/test/lrtest.test.mjs","line":67},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"zOne","value":2.3263478740408408,"tolerance":{"abs":2.3263478740408407e-9}},
+    {"name":"zTwo","value":2.5758293035489,"tolerance":{"abs":2.5758293035489e-9}}
+   ]}
+ ]}

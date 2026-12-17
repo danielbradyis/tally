@@ -1,0 +1,6 @@
+{
+ "o_measures": { "tap": ["[data-opt=rt]"], "note": "Reaction time: a number." },
+ "o_cross": { "tap": ["[data-opt=both]"], "note": "Each participant has every condition, one after the other." },
+ "o_amounts": { "tap": ["[data-opt=amounts]"], "note": "Three conditions in turn: the model with the participant, the period and the condition (C16)." },
+ "__visit": ["o_amounts"]
+}

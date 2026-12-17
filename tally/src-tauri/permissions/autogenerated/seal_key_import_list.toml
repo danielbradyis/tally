@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-seal-key-import-list"
+description = "Enables the seal_key_import_list command without any pre-configured scope."
+commands.allow = ["seal_key_import_list"]
+
+[[permission]]
+identifier = "deny-seal-key-import-list"
+description = "Denies the seal_key_import_list command without any pre-configured scope."
+commands.deny = ["seal_key_import_list"]

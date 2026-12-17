@@ -1,0 +1,15 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"12.11","name":"Time-varying Cox"},
+ "cases": [
+  {"id":"G6.coxTv.1","method":"coxTimeVarying; Counting-process rows (start, stop]; trt is the treatment in force during the row. HR CI is the Wald 95% interval. NumPy and lifelines agree with R to 9.7e-10 or better.","data":{"storedIn":"docs/research/2026-11-16 R reference values/refs-glmm-surv-svy-causal.json","at":"/cases/3/args"},"reference":{"kind":"R","tool":"R, survival","version":"R 4.3.3, survival 3.5.8","call":"R version 4.3.3 (2024-02-29) survival 3.5.8 coxph, ties = efron (numbers only)","storedIn":"docs/research/2026-11-16 R reference values/refs-glmm-surv-svy-causal.json","at":"/cases/3"},"test":{"file":"engine/survival/test/survival.test.mjs","line":25},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"coef","value":-0.547484424816822,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"se","value":0.504840815601923,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"hr","value":0.578402998040498,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"hr.ci.0","value":0.215035049906049,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"hr.ci.1","value":1.55579301275957,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"logLik","value":-89.5721935805953,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"logLik.null","value":-90.1945420113991,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"z","value":-1.08446941668941,"tolerance":{"rel":1e-8,"abs":0}},
+    {"name":"p","value":0.278156720002531,"tolerance":{"rel":1e-8,"abs":0}}
+   ]}
+ ]}

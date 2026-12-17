@@ -1,0 +1,230 @@
+{
+ "id": "friedman",
+ "test": "Friedman test",
+ "family": "nonparametric",
+ "for": "Do values tend to be larger in some of three or more conditions measured in the same individuals? Followed by Wilcoxon signed-rank tests of every pair with Holm's correction.",
+ "plain": "Within each individual, puts its values in order from smallest to largest, then asks whether some conditions keep coming out near the top. Uses only the order, so it suits scores and is robust to extreme values.",
+ "needs": [
+  {
+   "id": "paired-units",
+   "title": "Independent pairs, matched by individual",
+   "plain": "Each pair is one individual measured twice (or two matched individuals), matched by their ID or their row, and different individuals do not influence each other."
+  },
+  {
+   "id": "ordered",
+   "title": "Values that can be put in order",
+   "plain": "You can say which of two values is larger, even if the gaps between values are not equal (scores, ratings, counts, measurements)."
+  },
+  {
+   "id": "multiplicity",
+   "title": "A correction for many comparisons",
+   "plain": "Each extra comparison is another chance of a false alarm. Tally corrects the pairwise p values so the chance of any false alarm across all of them stays at about 5% (a little above with very small groups)."
+  }
+ ],
+ "notFor": "Not for separate groups of units (use Kruskal-Wallis) or for units missing a reading. It says that some condition differs, not which.",
+ "example": {
+  "title": "Muscle force at three times after caffeine",
+  "question": "Does maximal voluntary contraction force change over three time points after caffeine?",
+  "source": "Popesco et al., J Neurophysiol 136:94 (2026). Zenodo 20510676. CC BY 4.0; a subset of the data set.",
+  "licence": "CC BY 4.0",
+  "rows": "The caffeine condition, the 16 people measured at all three times. The data set does not state the unit of force.",
+  "dataSha": "c29a1fb335a3043022db6f790ee2cdd5708be6a1df69ae1e1f9dd5110df17c02"
+ },
+ "result": {
+  "words": "Maximal voluntary contraction was higher at Time 1 and at Time 2 than at Time 3; Time 1 and Time 2 did not differ significantly (typical difference, Time 2 minus Time 1: 0.90, 95% CI −4.56 to 7.28; P = 0.78). Friedman test, χ²(2) = 9.5, P = 0.0087. P values are Holm-adjusted for the three pairs. The 95% CIs are for each pair alone and are not adjusted; the P values are.",
+  "head": [
+   "Condition",
+   "People",
+   "Maximal voluntary contraction, median"
+  ],
+  "rows": [
+   [
+    "Time 1",
+    "16",
+    "161.90"
+   ],
+   [
+    "Time 2",
+    "16",
+    "161.93"
+   ],
+   [
+    "Time 3",
+    "16",
+    "148.60"
+   ],
+   [
+    "Wilcoxon signed-rank test, pair of conditions",
+    "P"
+   ],
+   [
+    "Time 1 and Time 2",
+    "0.782"
+   ],
+   [
+    "Time 2 and Time 3",
+    "0.0428"
+   ],
+   [
+    "Time 1 and Time 3",
+    "0.0125"
+   ],
+   [
+    "Pair of conditions",
+    "Maximal voluntary contraction, typical difference (95% CI)"
+   ],
+   [
+    "Time 2 against Time 1",
+    "0.90 (−4.56 to 7.28)"
+   ],
+   [
+    "Time 3 against Time 2",
+    "−15.10 (−23.27 to −4.82)"
+   ],
+   [
+    "Time 3 against Time 1",
+    "−12.69 (−22.35 to −7.47)"
+   ]
+  ],
+  "engine": {
+   "ok": true,
+   "analysis": "friedman",
+   "scale": "raw",
+   "groups": [
+    {
+     "name": "Time 1",
+     "n": 16,
+     "mean": 163.976875,
+     "sd": 31.57684483261957,
+     "median": 161.9
+    },
+    {
+     "name": "Time 2",
+     "n": 16,
+     "mean": 164.925625,
+     "sd": 32.93301686124934,
+     "median": 161.925
+    },
+    {
+     "name": "Time 3",
+     "n": 16,
+     "mean": 150.80125,
+     "sd": 25.558296206907066,
+     "median": 148.605
+    }
+   ],
+   "effect": {
+    "kind": "concordance",
+    "estimate": 0.296875,
+    "ci": null,
+    "reason": "interval_not_built",
+    "method": "kendall_w_tie_corrected",
+    "meanRankCorrelation": 0.25,
+    "rankSums": [
+     38,
+     36,
+     22
+    ],
+    "level": 0.95,
+    "family": {
+     "adjustment": "holm",
+     "size": 3,
+     "of": "all_pairs",
+     "control": null
+    },
+    "pairs": [
+     {
+      "estimate": 0.899999999999995,
+      "achievedLevel": 0.9556884765625,
+      "method": "hodges_lehmann_one_sample_exact",
+      "V": 74,
+      "signedRankMethod": "exact",
+      "ties": false,
+      "zeros": 0,
+      "p": 0.781951904296875,
+      "shown": "0.78",
+      "belowFloor": false,
+      "pHolm": 0.781951904296875,
+      "pHolmShown": "0.78",
+      "resultClass": "C0_inconclusive"
+     },
+     {
+      "estimate": -12.68749999999999,
+      "achievedLevel": 0.9556884765625,
+      "method": "hodges_lehmann_one_sample_exact",
+      "V": 15,
+      "signedRankMethod": "exact",
+      "ties": false,
+      "zeros": 0,
+      "p": 0.004180908203125,
+      "shown": "0.0042",
+      "belowFloor": false,
+      "pHolm": 0.012542724609375,
+      "pHolmShown": "0.013",
+      "resultClass": "C0_difference"
+     },
+     {
+      "estimate": -15.0975,
+      "achievedLevel": 0.9556884765625,
+      "method": "hodges_lehmann_one_sample_exact",
+      "V": 24,
+      "signedRankMethod": "exact",
+      "ties": false,
+      "zeros": 0,
+      "p": 0.021392822265625,
+      "shown": "0.021",
+      "belowFloor": false,
+      "pHolm": 0.04278564453125,
+      "pHolmShown": "0.043",
+      "resultClass": "C0_difference"
+     }
+    ]
+   },
+   "test": {
+    "statistic": "chi2",
+    "value": 9.5,
+    "df": 2,
+    "sided": "upper",
+    "alpha": 0.05,
+    "method": "chi_square_approximation_tie_corrected",
+    "p": 0.008651695203120634,
+    "shown": "0.0087",
+    "belowFloor": false
+   },
+   "checks": [
+    {
+     "id": "units",
+     "statistic": "n_units",
+     "value": 16,
+     "threshold": 10,
+     "outcome": "at_or_above_threshold",
+     "note": "threshold_is_a_choice",
+     "switchesTest": false
+    }
+   ],
+   "sensitivity": {
+    "id": null,
+    "reason": "counts_only"
+   },
+   "counts": {
+    "byGroup": [
+     16,
+     16,
+     16
+    ],
+    "total": 16,
+    "unit": "unit_with_every_reading"
+   }
+  }
+ },
+ "report": {
+  "methods": "Time 1, Time 2 and Time 3 were compared with the Friedman test (chi-square approximation, tie-corrected), followed by Wilcoxon signed-rank tests of every pair with Holm's correction (α = 0.05).",
+  "results": "Maximal voluntary contraction was higher at Time 1 and at Time 2 than at Time 3; Time 1 and Time 2 did not differ significantly (typical difference, Time 2 minus Time 1: 0.90, 95% CI −4.56 to 7.28; P = 0.78). Friedman test, χ²(2) = 9.5, P = 0.0087. P values are Holm-adjusted for the three pairs. The 95% CIs are for each pair alone and are not adjusted; the P values are."
+ },
+ "figure": {
+  "file": "friedman.svg",
+  "legend": "Maximal voluntary contraction of people under 3 conditions (n = 16 people). Each dot is one person; tied values sit side by side. Grey lines join the readings of each person. Bold mark: median.  Figure 2. Each pair of conditions listed in the table. Bold mark: Hodges-Lehmann estimate. Bracket: 95% CI. Dashed line: no difference.",
+  "svgSha": "40c1d2a7fed6bbd81182a5871b6b5f757eb808e66c5a79f83bd55784f78c7226"
+ },
+ "madeBy": "tools/one-pagers/make.mjs"
+}

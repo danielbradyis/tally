@@ -1,0 +1,12 @@
+{"format":"tally-reference-cases/1","statistic":{"id":"16.1","name":"Percent agreement, Cohen kappa"},
+ "cases": [
+  {"id":"assoc: kappa matches statsmodels cohens_kappa (Fleiss-Cohen-Everitt SEs) and stats.js","method":"kappa matches statsmodels cohens_kappa (Fleiss-Cohen-Everitt SEs) and stats.js","data":{"storedIn":"engine/results/test/assoc.test.mjs","at":"test \"kappa matches statsmodels cohens_kappa (Fleiss-Cohen-Everitt SEs) and stats.js\""},"reference":{"kind":"Python","tool":"statsmodels","version":"not recorded","call":"statsmodels cohens_kappa: kappa, std_kappa, std_kappa0, pvalue_two_sided, kappa_low, kappa_upp (comment at line 93)","storedIn":"engine/results/test/assoc.test.mjs","at":"line 94"},"test":{"file":"engine/results/test/assoc.test.mjs","line":108},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"stats.js kappa","value":0.6296296296296297,"tolerance":{"abs":1e-14}},
+    {"name":"stats.js se","value":0.11242614769116095,"tolerance":{"abs":1e-14}}
+   ]},
+  {"id":"assoc: wkappa linear and quadratic match statsmodels; linear matches stats.js; the other weights are the sensitivity","method":"wkappa linear and quadratic match statsmodels; linear matches stats.js; the other weights are the sensitivity","data":{"storedIn":"engine/results/test/assoc.test.mjs","at":"test \"wkappa linear and quadratic match statsmodels; linear matches stats.js; the other weights are the sensitivity\""},"reference":{"kind":"Python","tool":"statsmodels","version":"not recorded","call":"statsmodels cohens_kappa: kappa, std_kappa, std_kappa0, pvalue_two_sided, kappa_low, kappa_upp (comment at line 93)","storedIn":"engine/results/test/assoc.test.mjs","at":"line 96"},"test":{"file":"engine/results/test/assoc.test.mjs","line":117},"obtain":{"by":"test-run"},
+   "expected": [
+    {"name":"sens","value":0.8543689320388349,"tolerance":{"abs":1e-13}}
+   ]}
+ ]}
