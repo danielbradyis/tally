@@ -1,5 +1,7 @@
 # Tally
 
+> **Tally is in beta.** Please confirm your results independently and tell us what you find: [tally@oscail.app](mailto:tally@oscail.app). Your feedback shapes the next version.
+
 **Statistics with confidence.** Free, open source software to plan, analyse and report experiments. You do not have to pick the statistical test: describe your experiment and your data, and Tally rules out what does not fit.
 
 **Public Beta (`v1.0-beta`)** from [Oscail Institute](https://github.com/danielbradyis/tally), a vibe coding institute opening barriers so everyone can access the software they need, and a "no clones" zone built from the ground up around real user needs.
