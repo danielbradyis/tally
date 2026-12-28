@@ -4,7 +4,7 @@
 
 **Statistics with confidence.** Free, open source software to plan, analyse and report experiments. You do not have to pick the statistical test: describe your experiment and your data, and Tally rules out what does not fit.
 
-**Public Beta (`v1.0-beta`)** from [Oscail Institute](https://github.com/danielbradyis/tally), a vibe coding institute opening barriers so everyone can access the software they need, and a "no clones" zone built from the ground up around real user needs.
+**Public Beta (`v1.0.0-beta.2`)** from [Oscail Institute](https://github.com/danielbradyis/tally), a vibe coding institute opening barriers so everyone can access the software they need, and a "no clones" zone built from the ground up around real user needs.
 
 Every calculation is verified against R and SciPy with automated tests. Tally is ready to use and shaped by its community: verify critical publication results, test your own workflows and send feedback.
 
@@ -17,7 +17,7 @@ Every calculation is verified against R and SciPy with automated tests. Tally is
 - **Private.** Works offline. No account, no subscription, no telemetry.
 
 ## Get started
-Download the Windows installer from the [releases page](https://github.com/danielbradyis/tally/releases/latest), then read the [How to use Tally](docs/HOW-TO-USE-TALLY.md) guide.
+Download the Windows installer or the offline Mac/Linux/browser file from the [releases page](https://github.com/danielbradyis/tally/releases/tag/v1.0.0-beta.2), then read the [How to use Tally](docs/HOW-TO-USE-TALLY.md) guide.
 
 ## Help shape Tally
 1. **Support the work:** [ko-fi.com/oscailoffice](https://ko-fi.com/oscailoffice)
